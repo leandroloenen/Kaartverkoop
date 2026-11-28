@@ -2444,9 +2444,9 @@
    "comp": "Eredivisie",
    "aftrap": "2026-11-29T14:30",
    "fases": [],
-   "nu": true,
+   "nu": false,
    "info": false,
-   "noot": "Nu in de verkoop; startmoment onbekend.",
+   "noot": "",
    "bron": "https://ticketshop.fortunasittard.nl/verkoop/Fortuna-Sittard---SC-Heerenveen-Eredivisie-Thuis",
    "auto": true
   },
@@ -2493,9 +2493,9 @@
    "comp": "Eredivisie",
    "aftrap": "2026-11-28T16:30",
    "fases": [],
-   "nu": true,
+   "nu": false,
    "info": false,
-   "noot": "Nu in de verkoop; startmoment onbekend.",
+   "noot": "",
    "bron": "",
    "auto": true,
    "eerst_nu": "2026-11-25"
@@ -2969,7 +2969,7 @@
     ]
    ],
    "nu": true,
-   "info": false,
+   "info": true,
    "noot": "Algemene verkoop is gestart (startmoment niet getoond).",
    "bron": "https://www.bayer04.de/en-us/shop/tickets/home-matches",
    "auto": true,
@@ -3006,7 +3006,7 @@
    "aftrap": "2027-03-03T19:30",
    "fases": [],
    "nu": true,
-   "info": false,
+   "info": true,
    "noot": "Algemene verkoop is gestart (startmoment niet getoond).",
    "bron": "https://www.bayer04.de/en-us/shop/tickets/home-matches",
    "auto": true,
@@ -4962,6 +4962,18 @@
    "tegen": "Aston Villa",
    "comp": "Premier League",
    "aftrap": "2026-12-21T21:00",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Kaarten voor leden; zie de ticketsite van Chelsea voor het verkoopmoment.",
+   "bron": "https://www.chelseafc.com/en/tickets/mens-tickets",
+   "auto": true
+  },
+  {
+   "club": "chelsea",
+   "tegen": "Newcastle United",
+   "comp": "Premier League",
+   "aftrap": "2027-01-03T15:00",
    "fases": [],
    "nu": false,
    "info": true,
@@ -7228,39 +7240,6 @@
    "eerst_nu": "2026-11-13"
   },
   {
-   "club": "psv",
-   "tegen": "Vitesse",
-   "comp": "KNVB Beker",
-   "aftrap": "2026-12-16T21:00",
-   "fases": [
-    [
-     "seizoen",
-     "2026-11-09",
-     "Seizoen Club Card-houders"
-    ],
-    [
-     "lid",
-     "2026-11-16",
-     "Betalende leden"
-    ],
-    [
-     "clubkaart",
-     "2026-11-17",
-     "Club Card-houders en supportersvereniging"
-    ],
-    [
-     "vrij",
-     "2026-11-20",
-     "Vrije verkoop"
-    ]
-   ],
-   "nu": false,
-   "info": false,
-   "noot": "",
-   "bron": "https://www.psv.nl/media/artikel/nieuws-losse-verkoop-bekerduel-komende-maandag-van-start?bc_rec",
-   "auto": true
-  },
-  {
    "club": "koeln",
    "tegen": "SV 07 Elversberg",
    "comp": "Bundesliga",
@@ -7402,29 +7381,6 @@
    "info": true,
    "noot": "",
    "bron": "https://fc.de/mannschaften/maenner/spielplan",
-   "auto": true
-  },
-  {
-   "club": "werder-bremen",
-   "tegen": "Borussia Mönchengladbach",
-   "comp": "Bundesliga",
-   "aftrap": "2026-11-27T20:30",
-   "fases": [
-    [
-     "lid",
-     "2026-09-21T10:30",
-     "Bestelperiode leden opent"
-    ],
-    [
-     "lid",
-     "2026-09-28T10:30",
-     "Bestelperiode leden sluit"
-    ]
-   ],
-   "nu": false,
-   "info": false,
-   "noot": "Of er vrije verkoop komt, is nog niet bekend.",
-   "bron": "https://www.werder.de/tickets/maenner/heimspiele",
    "auto": true
   },
   {
@@ -9177,8 +9133,8 @@
    "aftrap": "2026-12-05T21:30",
    "fases": [],
    "nu": false,
-   "info": true,
-   "noot": "Nog niet in de verkoop.",
+   "info": false,
+   "noot": "",
    "bron": "https://scbraga.pt/en/ticketing",
    "auto": true
   },
@@ -9712,18 +9668,6 @@
    "fx": true
   },
   {
-   "club": "chelsea",
-   "tegen": "Newcastle United",
-   "comp": "Premier League",
-   "aftrap": "2027-01-03T15:00",
-   "fases": [],
-   "nu": false,
-   "info": true,
-   "noot": "Verkoopinfo volgt: de club heeft de kaartverkoop voor deze wedstrijd nog niet bekendgemaakt.",
-   "bron": "",
-   "fx": true
-  },
-  {
    "club": "forest",
    "tegen": "Hull City",
    "comp": "Premier League",
@@ -10064,6 +10008,78 @@
    "tegen": "Brentford",
    "comp": "Premier League",
    "aftrap": "2027-02-06T16:00",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Verkoopinfo volgt: de club heeft de kaartverkoop voor deze wedstrijd nog niet bekendgemaakt.",
+   "bron": "",
+   "fx": true
+  },
+  {
+   "club": "coventry",
+   "tegen": "Liverpool",
+   "comp": "Premier League",
+   "aftrap": "2027-02-10T21:00",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Verkoopinfo volgt: de club heeft de kaartverkoop voor deze wedstrijd nog niet bekendgemaakt.",
+   "bron": "",
+   "fx": true
+  },
+  {
+   "club": "hull-city",
+   "tegen": "Sunderland",
+   "comp": "Premier League",
+   "aftrap": "2027-02-10T21:00",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Verkoopinfo volgt: de club heeft de kaartverkoop voor deze wedstrijd nog niet bekendgemaakt.",
+   "bron": "",
+   "fx": true
+  },
+  {
+   "club": "aston-villa",
+   "tegen": "AFC Bournemouth",
+   "comp": "Premier League",
+   "aftrap": "2027-02-10T21:00",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Verkoopinfo volgt: de club heeft de kaartverkoop voor deze wedstrijd nog niet bekendgemaakt.",
+   "bron": "",
+   "fx": true
+  },
+  {
+   "club": "newcastle",
+   "tegen": "Chelsea",
+   "comp": "Premier League",
+   "aftrap": "2027-02-10T21:00",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Verkoopinfo volgt: de club heeft de kaartverkoop voor deze wedstrijd nog niet bekendgemaakt.",
+   "bron": "",
+   "fx": true
+  },
+  {
+   "club": "fulham",
+   "tegen": "Nottingham Forest",
+   "comp": "Premier League",
+   "aftrap": "2027-02-10T21:00",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Verkoopinfo volgt: de club heeft de kaartverkoop voor deze wedstrijd nog niet bekendgemaakt.",
+   "bron": "",
+   "fx": true
+  },
+  {
+   "club": "ipswich-town",
+   "tegen": "Arsenal",
+   "comp": "Premier League",
+   "aftrap": "2027-02-10T21:00",
    "fases": [],
    "nu": false,
    "info": true,
@@ -12016,7 +12032,7 @@
    ]
   ]
  },
- "bijgewerkt": "2026-11-27",
+ "bijgewerkt": "2026-11-28",
  "SCHATTING": {
   "union": {
    "n": 1,
