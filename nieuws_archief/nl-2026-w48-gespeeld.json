@@ -585,6 +585,19 @@
   ]
  },
  {
+  "k": "valencia",
+  "naam": "Valencia CF",
+  "tegen": "0:0",
+  "comp": "La Liga",
+  "aftrap": "2026-11-29",
+  "stadion": "Mestalla",
+  "stad": "Valencia",
+  "status": "Kaartverkoop is open",
+  "waarom": [
+   "Gespeeld in Mestalla (Valencia)."
+  ]
+ },
+ {
   "k": "ado",
   "naam": "ADO Den Haag",
   "tegen": "FC Utrecht",
@@ -620,7 +633,6 @@
   "stad": "Rotterdam",
   "status": "Verkoop is gestart",
   "waarom": [
-   "Te combineren met Excelsior - Telstar in Rotterdam op zaterdag 28 november.",
    "Gespeeld in Kuip (Rotterdam)."
   ]
  },
@@ -826,6 +838,19 @@
   "stadion": "Stadio Giuseppe Sinigaglia",
   "stad": "Como",
   "status": "Kaartverkoop is open",
+  "waarom": [
+   "Gespeeld in Stadio Giuseppe Sinigaglia (Como)."
+  ]
+ },
+ {
+  "k": "como",
+  "naam": "Como 1907",
+  "tegen": "Juventus",
+  "comp": "Serie A",
+  "aftrap": "2026-11-29T20:45",
+  "stadion": "Stadio Giuseppe Sinigaglia",
+  "stad": "Como",
+  "status": "Verkoopinfo volgt",
   "waarom": [
    "Gespeeld in Stadio Giuseppe Sinigaglia (Como)."
   ]
