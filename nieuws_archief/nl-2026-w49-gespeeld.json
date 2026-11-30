@@ -359,6 +359,28 @@
   ]
  },
  {
+  "k": "bayern",
+  "naam": "Bayern München",
+  "tegen": "SC Paderborn",
+  "comp": "Bundesliga",
+  "aftrap": "2026-12-04T20:30",
+  "stadion": "",
+  "stad": "",
+  "status": "Verkoopinfo volgt",
+  "waarom": []
+ },
+ {
+  "k": "union-sg",
+  "naam": "Union SG",
+  "tegen": "Westerlo",
+  "comp": "Croky Cup",
+  "aftrap": "2026-12-04T21:00",
+  "stadion": "",
+  "stad": "",
+  "status": "Kaartverkoop is open",
+  "waarom": []
+ },
+ {
   "k": "sporting",
   "naam": "Sporting CP",
   "tegen": "Marítimo",
@@ -499,6 +521,19 @@
   "status": "Verkoop is gestart",
   "waarom": [
    "Gespeeld in Elland Road (Leeds)."
+  ]
+ },
+ {
+  "k": "manutd",
+  "naam": "Manchester United",
+  "tegen": "Coventry City",
+  "comp": "Premier League",
+  "aftrap": "2026-12-05T16:00",
+  "stadion": "Old Trafford",
+  "stad": "Manchester",
+  "status": "Verkoopinfo volgt",
+  "waarom": [
+   "Gespeeld in Old Trafford (Manchester)."
   ]
  },
  {

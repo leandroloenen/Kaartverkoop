@@ -359,6 +359,28 @@
   ]
  },
  {
+  "k": "bayern",
+  "naam": "Bayern München",
+  "tegen": "SC Paderborn",
+  "comp": "Bundesliga",
+  "aftrap": "2026-12-04T20:30",
+  "stadion": "",
+  "stad": "",
+  "status": "Sale info to follow",
+  "waarom": []
+ },
+ {
+  "k": "union-sg",
+  "naam": "Union SG",
+  "tegen": "Westerlo",
+  "comp": "Croky Cup",
+  "aftrap": "2026-12-04T21:00",
+  "stadion": "",
+  "stad": "",
+  "status": "Tickets on sale",
+  "waarom": []
+ },
+ {
   "k": "sporting",
   "naam": "Sporting CP",
   "tegen": "Marítimo",
@@ -499,6 +521,19 @@
   "status": "Sale has started",
   "waarom": [
    "Played at Elland Road (Leeds)."
+  ]
+ },
+ {
+  "k": "manutd",
+  "naam": "Manchester United",
+  "tegen": "Coventry City",
+  "comp": "Premier League",
+  "aftrap": "2026-12-05T16:00",
+  "stadion": "Old Trafford",
+  "stad": "Manchester",
+  "status": "Sale info to follow",
+  "waarom": [
+   "Played at Old Trafford (Manchester)."
   ]
  },
  {
