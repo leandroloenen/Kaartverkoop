@@ -75,7 +75,9 @@ TXT = {
         "club_intro": "Op deze pagina zie je per thuiswedstrijd van {naam} wanneer de kaartverkoop begint, en voor wie (seizoenkaarthouders, leden of vrije verkoop). Laatst gecontroleerd op {datum}.",
         "club_h2_wedstrijden": "Komende wedstrijden en verkoopmomenten",
         "club_officieel": 'Officiële tickets koop je op <a href="{url}" rel="noopener">de ticketsite van {naam}</a>.',
-        "bron_lbl": "Bron", "faq": "Veelgestelde vragen", "faq_q": "Wanneer gaat de kaartverkoop van {naam} open?",
+        "bron_lbl": "Bron", "meld_club": "\U0001F514 Mail mij zodra er een nieuw verkoopmoment van {naam} bekend is", "meld_wed": "\U0001F514 Mail mij als het verkoopmoment bekend is",
+        "meld_email": "Je e-mailadres", "meld_knop": "Meld mij aan", "meld_akkoord": 'Ik ga akkoord met de <a href="{privacy}">privacyverklaring</a>. Je krijgt eerst een bevestigingsmail.',
+        "meld_ok": "Bijna klaar! Klik op de link in de bevestigingsmail (kijk ook in je spam).", "meld_fout": "Aanmelden is niet gelukt. Controleer je e-mailadres en probeer het later opnieuw.", "meld_druk": "Je hebt vandaag al vaak geprobeerd. Probeer het morgen opnieuw.", "faq": "Veelgestelde vragen", "faq_q": "Wanneer gaat de kaartverkoop van {naam} open?",
         "ant_volgende": "De eerstvolgende bekende verkoopstart is {datum}: {label} voor {naam} – {tegen}.",
         "ant_open": "Voor een of meer thuiswedstrijden van {naam} is de verkoop al open. Zie de lijst hierboven.",
         "ant_geen": "Er is op dit moment geen verkoopstart voor {naam} bekend. Wij werken dit overzicht dagelijks bij.",
@@ -155,7 +157,9 @@ TXT = {
         "club_intro": "On this page you can see, for each home match of {naam}, when ticket sales start and for whom (season ticket holders, members or general sale). Last checked on {datum}.",
         "club_h2_wedstrijden": "Upcoming matches and sale moments",
         "club_officieel": 'You can buy official tickets on <a href="{url}" rel="noopener">the {naam} ticket site</a>.',
-        "bron_lbl": "Source", "faq": "Frequently asked questions", "faq_q": "When do {naam} ticket sales open?",
+        "bron_lbl": "Source", "meld_club": "\U0001F514 E-mail me when a new ticket sale moment for {naam} is known", "meld_wed": "\U0001F514 E-mail me when the sale moment is known",
+        "meld_email": "Your e-mail address", "meld_knop": "Sign me up", "meld_akkoord": 'I agree to the <a href="{privacy}">privacy policy</a>. You will first get a confirmation e-mail.',
+        "meld_ok": "Almost done! Click the link in the confirmation e-mail (check your spam folder too).", "meld_fout": "Signing up failed. Check your e-mail address and try again later.", "meld_druk": "You have already tried many times today. Please try again tomorrow.", "faq": "Frequently asked questions", "faq_q": "When do {naam} ticket sales open?",
         "ant_volgende": "The next known sale start is {datum}: {label} for {naam} – {tegen}.",
         "ant_open": "For one or more home matches of {naam}, sales are already open. See the list above.",
         "ant_geen": "No sale start is known for {naam} at the moment. We update this overview daily.",
@@ -212,7 +216,11 @@ h2{margin-top:1.8em}h3{font-weight:800;font-size:1.15rem;margin:1.4em 0 .3em}.mu
 .voorbij{opacity:.55}.label{display:inline-block;font-size:.8rem;font-weight:600;border:1px solid var(--line);border-radius:99px;padding:1px 9px;margin-left:6px}
 .nu{color:var(--open)}nav.clubs a{display:inline-block;margin:2px 10px 2px 0}.terug{font-weight:600}footer{margin-top:3em;font-size:.85rem}
 .waarom{margin:.5em 0 0;padding-left:1.1em;font-size:.92rem;color:var(--mute)}.waarom-k{font-size:.8rem;font-weight:700;margin-top:.6em;text-transform:uppercase;letter-spacing:.03em}
-.tijd{font-weight:700}"""
+.tijd{font-weight:700}
+.meldblok{margin:10px 0;border:1px dashed var(--line);border-radius:10px;padding:8px 12px;background:var(--card)}.meldblok summary{cursor:pointer;font-weight:600}
+form.meld{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:8px}form.meld input[type=email]{flex:1 1 220px;padding:9px 10px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);font:inherit}
+form.meld button{padding:9px 14px;border:0;border-radius:8px;background:var(--accent);color:#14213d;cursor:pointer;font:inherit;font-weight:700}
+form.meld label{flex:1 1 100%;font-size:.85rem;color:var(--mute)}form.meld .hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}.meld-status{flex:1 1 100%;font-size:.9rem}"""
 
 
 MENU_CSS = """.topmenu{position:relative;display:flex;align-items:center;justify-content:space-between;gap:10px;max-width:820px;margin:0 auto;padding:12px 16px 0;font-family:system-ui,-apple-system,"Segoe UI",sans-serif}
@@ -348,7 +356,7 @@ def lees_verhaal(pad):
     return meta, tekst
 
 
-def kaartje(w, club_naam, club_url, vandaag, href=None):
+def kaartje(w, club_naam, club_url, vandaag, href=None, meld_club=None):
     aftrap = datum(w["aftrap"])
     labels = ""
     if w.get("nu"):
@@ -364,6 +372,8 @@ def kaartje(w, club_naam, club_url, vandaag, href=None):
     if str(w.get("bron", "")).startswith("http"):
         bron_dom = re.sub(r"^https?://(www\.)?", "", w["bron"]).split("/")[0]
         noot += f'<div class="mute" style="font-size:.85rem">{tr("bron_lbl")}: <a href="{e(w["bron"])}" rel="noopener nofollow">{e(bron_dom)}</a></div>'
+    if meld_club and w.get("info") and not w.get("fases") and not w.get("nu"):
+        noot += melding_formulier(meld_club, club_naam, w["tegen"], w["aftrap"][:10])
     titel = f'{e(club_naam)} – {e(w["tegen"])}'
     if href:
         titel = f'<a href="{e(href)}">{titel}</a>'
@@ -392,6 +402,27 @@ def hreflang_tags(pad, alt_pad):
         en, nl = f"{CFG['basis']}/en/{pad}", f"{CFG['basis']}/{alt_pad}"
     return (f'<link rel="alternate" hreflang="nl" href="{e(nl)}"><link rel="alternate" hreflang="en" href="{e(en)}">'
             f'<link rel="alternate" hreflang="x-default" href="{e(nl)}">')
+
+
+MELD_JS = """<script>document.addEventListener("submit",function(ev){var f=ev.target;if(!f.classList||!f.classList.contains("meld"))return;ev.preventDefault();
+var s=f.querySelector(".meld-status"),b=f.querySelector("button");b.disabled=true;
+fetch(f.dataset.url+"/aanmelden",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({email:f.querySelector("input[type=email]").value,club:f.dataset.club,naam:f.dataset.naam,tegen:f.dataset.tegen,datum:f.dataset.datum,taal:f.dataset.taal,website:f.querySelector(".hp").value})})
+.then(function(r){if(r.ok){s.textContent=f.dataset.ok;f.querySelector("input[type=email]").value=""}else{s.textContent=r.status==429?f.dataset.druk:f.dataset.fout;b.disabled=false}})
+.catch(function(){s.textContent=f.dataset.fout;b.disabled=false})});</script>"""
+
+
+def melding_formulier(club, naam, tegen="", datum="", privacy="../../privacy/", titel=""):
+    """Inschrijfformulier voor de e-mailmelding; alleen als site.json een meldingen_url heeft."""
+    if not CFG.get("meldingen_url"):
+        return ""
+    kop = titel or (tr("meld_wed") if datum else tr("meld_club", naam=naam))
+    return (f'<details class="meldblok"><summary>{e(kop)}</summary>'
+            f'<form class="meld" data-url="{e(CFG["meldingen_url"])}" data-club="{e(club)}" data-naam="{e(naam)}" data-tegen="{e(tegen)}" data-datum="{e(datum)}" data-taal="{TAAL}" '
+            f'data-ok="{e(tr("meld_ok"))}" data-fout="{e(tr("meld_fout"))}" data-druk="{e(tr("meld_druk"))}">'
+            f'<input type="email" required maxlength="254" autocomplete="email" placeholder="{e(tr("meld_email"))}" aria-label="{e(tr("meld_email"))}">'
+            f'<input type="text" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">'
+            f'<button type="submit">{e(tr("meld_knop"))}</button>'
+            f'<label>{tr("meld_akkoord", privacy=e(privacy))}</label><span class="meld-status" role="status"></span></form></details>')
 
 
 def seo_ld(url, titel, gecontroleerd, faq=None):
@@ -464,7 +495,7 @@ def tekstpagina_over(aantal_clubs, aantal_wedstrijden, bijgewerkt, waarom_md):
 <p><a href="../privacy/">Read our privacy policy</a>.</p>"""
 
 
-def tekstpagina_privacy(bijgewerkt):
+def _privacy_basis(bijgewerkt):
     nm = e(CFG["sitenaam"])
     cookies = '<a href="#" onclick="window.cookieInstellingen&&cookieInstellingen();return false">{}</a>'
     if TAAL == "nl":
@@ -514,6 +545,39 @@ def tekstpagina_privacy(bijgewerkt):
 <p>You may ask for access to, correction or deletion of the data we hold about you, and object to processing. Because we do not keep personal data ourselves, Google carries out the request for Analytics. You can withdraw your consent at any time via {cookies.format("Cookie settings")}. Do you have a complaint? Please contact us, or file a complaint with the Dutch Data Protection Authority (Autoriteit Persoonsgegevens).</p>
 <h2>Links to other sites</h2>
 <p>We link to the ticket sites of clubs. The privacy policy of the club in question applies to those sites.</p>"""
+
+
+def tekstpagina_privacy(bijgewerkt):
+    """Privacyverklaring; met een alinea over e-mailmeldingen als die functie aan staat."""
+    tekst = _privacy_basis(bijgewerkt)
+    if not CFG.get("meldingen_url"):
+        return tekst
+    if TAAL == "nl":
+        vervangingen = [
+            ("Op deze site kun je geen account aanmaken en geen formulieren invullen. Wij vragen je dus niet om persoonsgegevens.",
+             "Op deze site kun je geen account aanmaken. Alleen als je je aanmeldt voor een e-mailmelding vragen wij om je e-mailadres."),
+            ("<ul>\n<li><strong>Instellingen op je eigen apparaat.",
+             "<ul>\n<li><strong>E-mailmeldingen (alleen als je je aanmeldt).</strong> Als je je aanmeldt, bewaren wij je e-mailadres, de gekozen club of wedstrijd en je taal. Eerst sturen wij een bevestigingsmail; pas na jouw klik wordt de aanmelding actief. Wij mailen je alleen over het verkoopmoment waarvoor je je hebt aangemeld, en in elke mail staat een afmeldlink. Na afmelden verwijderen wij je aanmelding. Een aanmelding voor één wedstrijd verwijderen wij na de melding, of uiterlijk een week na de wedstrijd. Je gegevens staan bij Cloudflare (opslag) en de e-mails worden verstuurd via Brevo (Frankrijk).</li>\n<li><strong>Instellingen op je eigen apparaat."),
+            ("<li>Het tonen van de site (hosting)", "<li>E-mailmeldingen: om je het gevraagde bericht te sturen. Grondslag: jouw toestemming (je aanmelding en bevestiging).</li>\n<li>Het tonen van de site (hosting)"),
+            ("Omdat wij zelf geen persoonsgegevens bijhouden, bepaalt Google bij Analytics de uitvoering.",
+             "Je e-mailadres kun je op elk moment laten verwijderen via de afmeldlink in elke mail, of door ons te mailen. Bij Analytics bepaalt Google de uitvoering."),
+            ("Google en GitHub zijn gevestigd", "Cloudflare (opslag van meldingen) en Brevo (versturen van e-mail) verwerken je e-mailadres in onze opdracht. Google en GitHub zijn gevestigd"),
+        ]
+    else:
+        vervangingen = [
+            ("On this site you cannot create an account or fill in forms. We therefore do not ask you for personal data.",
+             "On this site you cannot create an account. Only if you sign up for an e-mail alert do we ask for your e-mail address."),
+            ("<ul>\n<li><strong>Settings on your own device.",
+             "<ul>\n<li><strong>E-mail alerts (only if you sign up).</strong> If you sign up, we store your e-mail address, the club or match you chose and your language. We first send a confirmation e-mail; your sign-up only becomes active after you click it. We only e-mail you about the sale moment you signed up for, and every e-mail has an unsubscribe link. After you unsubscribe we delete your sign-up. A sign-up for a single match is deleted after the alert, or at the latest a week after the match. Your data is stored at Cloudflare and the e-mails are sent via Brevo (France).</li>\n<li><strong>Settings on your own device."),
+            ("<li>Showing the site (hosting)", "<li>E-mail alerts: to send you the message you asked for. Legal basis: your consent (your sign-up and confirmation).</li>\n<li>Showing the site (hosting)"),
+            ("Because we do not keep personal data ourselves, Google carries out the request for Analytics.",
+             "You can have your e-mail address deleted at any time via the unsubscribe link in every e-mail, or by e-mailing us. For Analytics, Google carries out the request."),
+            ("Google and GitHub are based", "Cloudflare (storing alerts) and Brevo (sending e-mail) process your e-mail address on our behalf. Google and GitHub are based"),
+        ]
+    for a, b in vervangingen:
+        assert a in tekst, a
+        tekst = tekst.replace(a, b, 1)
+    return tekst
 
 
 def laad_tips(taal):
@@ -974,8 +1038,8 @@ def bouw_taal(taal, data, tips, index_bron, vandaag, bijgewerkt):
         sc = schatting.get(k)
         if sc and sc["n"] >= 2:
             antwoord += tr("ant_schatting", naam=naam, mediaan=sc["mediaan"], n=sc["n"])
-        inhoud = f"<h1>{e(tr('club_h1', naam=naam))}</h1><p><strong>{e(antwoord)}</strong></p><p>{e(tr('club_intro', naam=naam, datum=datum(vandaag.date().isoformat(), False)))}</p>"
-        inhoud += f"<h2>{tr('club_h2_wedstrijden')}</h2>" + "".join(kaartje(w, naam, club.get("url", ""), vandaag, href=(f"../../wedstrijd/{WED_SLUG[(k, w['aftrap'][:10])]}/" if (k, w["aftrap"][:10]) in WED_SLUG else None)) for w in wedstrijden)
+        inhoud = f"<h1>{e(tr('club_h1', naam=naam))}</h1><p><strong>{e(antwoord)}</strong></p><p>{e(tr('club_intro', naam=naam, datum=datum(vandaag.date().isoformat(), False)))}</p>{melding_formulier(k, naam)}{MELD_JS if CFG.get("meldingen_url") else ""}"
+        inhoud += f"<h2>{tr('club_h2_wedstrijden')}</h2>" + "".join(kaartje(w, naam, club.get("url", ""), vandaag, href=(f"../../wedstrijd/{WED_SLUG[(k, w['aftrap'][:10])]}/" if (k, w["aftrap"][:10]) in WED_SLUG else None), meld_club=k) for w in wedstrijden)
         if club.get("url"):
             inhoud += "<p>" + tr("club_officieel", url=e(club["url"]), naam=e(naam)) + "</p>"
         inhoud += f"<h2>{tr('faq')}</h2><h3>{e(tr('faq_q', naam=naam))}</h3><p>{e(antwoord)}</p>"
@@ -1195,7 +1259,7 @@ def main():
     basis = site["basis_url"].rstrip("/")
     bew = site.get("bewaartermijn", "2 maanden")
     CFG.update({"basis": basis, "ga": site.get("ga_id", "").strip(), "email": site.get("contact_email", "").strip(),
-                "beheerder": site.get("beheerder", "").strip(), "sitenaam": site["sitenaam"], "bewaartermijn": bew,
+                "beheerder": site.get("beheerder", "").strip(), "meldingen_url": site.get("meldingen_url", "").strip().rstrip("/"), "sitenaam": site["sitenaam"], "bewaartermijn": bew,
                 "bewaartermijn_en": re.sub(r"\bmaanden\b", "months", re.sub(r"\bmaand\b", "month", re.sub(r"\bjaar\b", "year", bew)))})
     vandaag = datetime.datetime.now(NL)
     if os.environ.get("BOUW_VANDAAG"):  # alleen om te testen
