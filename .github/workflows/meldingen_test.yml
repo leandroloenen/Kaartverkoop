@@ -1,0 +1,27 @@
+name: Test e-mailmelding
+
+on:
+  workflow_dispatch:
+    inputs:
+      club:
+        description: "Clubsleutel waarop je je hebt aangemeld voor 'alle nieuwe verkoopmomenten' (bijvoorbeeld ajax)"
+        required: true
+        default: "ajax"
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Testmelding versturen
+        env:
+          MELDINGEN_URL: ${{ secrets.MELDINGEN_URL }}
+          MELDINGEN_SLEUTEL: ${{ secrets.MELDINGEN_SLEUTEL }}
+          TEST_CLUB: ${{ github.event.inputs.club }}
+        run: python scripts/meldingen_test.py
