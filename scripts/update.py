@@ -15,6 +15,7 @@ Regels:
 """
 import datetime
 import json
+import os
 import re
 import sys
 import unicodedata
@@ -87,6 +88,24 @@ def bereken_schatting(wedstrijden):
     for club, lijst in per_club.items():
         lijst.sort()
         uit[club] = {"n": len(lijst), "mediaan": lijst[len(lijst) // 2], "min": lijst[0], "max": lijst[-1]}
+    return uit
+
+
+def heeft_verkoop(w):
+    return bool(w.get("fases")) or bool(w.get("nu"))
+
+
+def zoek_meldingen(oud, nieuw, clubs):
+    """Wedstrijden die gisteren nog 'verkoopinfo volgt' waren en nu een verkoopmoment hebben."""
+    vroeger = {dag(w): w for w in oud}
+    vandaag = datetime.date.today().isoformat()
+    uit = []
+    for w in nieuw:
+        o = vroeger.get(dag(w))
+        if o is None or heeft_verkoop(o) or not heeft_verkoop(w) or w["aftrap"][:10] < vandaag or w["club"] not in clubs:
+            continue
+        uit.append({"club": w["club"], "naam": clubs[w["club"]]["naam"], "tegen": w["tegen"], "comp": w.get("comp", ""),
+                    "aftrap": w["aftrap"], "nu": bool(w.get("nu")), "fases": w.get("fases", [])})
     return uit
 
 
@@ -198,6 +217,12 @@ def main():
         print(f"[football-data] WAARSCHUWING: wedstrijdlijst mislukt ({str(fout).splitlines()[0][:150]}); oude lijst blijft staan")
         wedstrijden += [w for w in json.loads(origineel)["WEDSTRIJDEN"] if w.get("fx")]
     data["WEDSTRIJDEN"] = wedstrijden
+    pad_uit = os.environ.get("MELDINGEN_UIT")
+    if pad_uit:
+        meldingen = zoek_meldingen(json.loads(origineel)["WEDSTRIJDEN"], wedstrijden, data["CLUBS"])
+        Path(pad_uit).write_text(json.dumps(meldingen, ensure_ascii=False), encoding="utf-8")
+        for m in meldingen:
+            print(f"[meldingen] verkoopmoment nu bekend: {m['naam']} - {m['tegen']} op {m['aftrap'][:10]}")
     data["SCHATTING"] = bereken_schatting(wedstrijden)
     if json.dumps(data, sort_keys=True) != origineel:
         data["bijgewerkt"] = datetime.date.today().isoformat()
