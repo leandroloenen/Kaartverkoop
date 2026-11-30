@@ -195,20 +195,23 @@ def parse_monaco(tekst, club="monaco", bron=""):
 
 
 # ---------------------------------------------------------------- Lyon (de eerstvolgende thuiswedstrijden op de startpagina van de ticketshop)
-LYON = re.compile(r"^[A-ZÉÛ]{3,4}\.? (\d{1,2}) ([A-ZÉÛ]{3,5})\.?\n(OL – [^\n]+)\n([^\n·]+)·[^\n]*·\s*(\d{1,2})h(\d{2})\n([^\n]*)", re.M)
+# Per wedstrijd: 'Ligue 1 McDonald's • Journée 14' / '13 décembre 20:45' / stadion / lege regel / LYON / vs / TEGENSTANDER / Réserver
+LYON = re.compile(r"^([^\n•]+) • [^\n]*\n(\d{1,2}) ([A-Za-zéèûôîÉ]+)(?: (\d{4}))? (\d{1,2}):(\d{2})\n[^\n]*\n\n([^\n]+)\nvs\n([^\n]+)\n([^\n]*)", re.M)
 
 
 def parse_lyon(tekst, club="lyon", bron=""):
     uit = []
     for m in LYON.finditer(tekst):
-        maand = maand_fr(m.group(2))
+        if m.group(7).strip().upper() != "LYON":
+            continue
+        maand = maand_any(m.group(3))
         if not maand:
             continue
-        aftrap = _aftrap(int(m.group(1)), maand, int(m.group(5)), int(m.group(6)), False)
+        aftrap = _aftrap(int(m.group(2)), maand, int(m.group(5)), int(m.group(6)), False, jaar=int(m.group(4)) if m.group(4) else None)
         if not aftrap or not _toekomst(aftrap):
             continue
-        status = "open" if "réserver" in m.group(7).lower() else None
-        uit.append(wedstrijd(club, schoon(m.group(3)), comp(m.group(4)), aftrap, status, bron=bron))
+        status = "open" if "réserver" in m.group(9).lower() else "nog_niet"
+        uit.append(wedstrijd(club, schoon(m.group(8)), comp(m.group(1)), aftrap, status, bron=bron))
     return uit
 
 
@@ -512,45 +515,44 @@ def parse_arsenal(tekst, club="arsenal", bron=""):
 
 
 # ---------------------------------------------------------------- Union SG (kalender; de pagina toont per keer één competitie, nu de Pro League)
-UN_DATUM = re.compile(r"^(?:[A-Za-z]+\.? )(\d{1,2})[./](\d{2})$")
+UN_KOP = re.compile(r"^(?:Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday) (\d{1,2})\.(\d{2})$")
+UN_RIJ = re.compile(r"^(?:Mon|Tue|Wed|Thu|Fri|Sat|Sun)\.? (\d{1,2})/(\d{2})$")
 UN_TIJD = re.compile(r"^(\d{2}):(\d{2})(?: \| .*)?$")
+UNION = "Union Saint-Gilloise"
 
 
 def parse_union_sg(tekst, club="union-sg", bron="", competitie="Jupiler Pro League"):
-    """De regels van een wedstrijd staan in wisselende volgorde: soms eerst de datum (eerste wedstrijd), soms eerst de teams.
-    De clubnaam die als eerste staat is de thuisploeg. 'Get tickets' hoort bij de wedstrijd die er net voor staat."""
+    """Eerst de eerstvolgende wedstrijd ('Sunday 13.12' / '18:30 | stadion' / thuis / VS / uit / 'Get tickets'),
+    daarna per wedstrijd vier regels: thuis, uit, 'Sun. 20/12', '18:30'. De eerst genoemde club speelt thuis.
+    Een tijd als 01:00 of 02:00 is een plaatsvervanger voor 'tijd nog niet bekend'."""
     regels = [r.strip() for r in tekst.splitlines() if r.strip()]
     start = next((i for i, r in enumerate(regels) if r == "Belgian Cup"), 0)
-    eind = next((i for i, r in enumerate(regels) if r == "Ranking"), len(regels))
+    eind = next((i for i in range(start, len(regels)) if regels[i] == "Ranking"), len(regels))
     regels = regels[start + 1:eind]
-    teams, datum, uit, laatste = [], None, [], None
+    uit = []
+
+    def voeg_toe(thuis, tegen, dag, maand, uur, minuut, open_verkoop):
+        if thuis != UNION:
+            return
+        tbc = uur < 3
+        aftrap = _aftrap(dag, maand, uur, minuut, tbc)
+        if aftrap and _toekomst(aftrap):
+            uit.append(wedstrijd(club, schoon(tegen), competitie, aftrap, "open" if open_verkoop else "nog_niet", bron=bron, tbc=tbc))
+
     i = 0
     while i < len(regels):
-        r = regels[i]
-        d = UN_DATUM.match(r)
-        if d:
-            tijd = next((UN_TIJD.match(x) for x in regels[i + 1:i + 3] if UN_TIJD.match(x)), None)
-            datum = (int(d.group(1)), int(d.group(2)), int(tijd.group(1)) if tijd else 0, int(tijd.group(2)) if tijd else 0)
-        elif r == "Union Saint-Gilloise":
-            teams.append("UNION")
-        elif r == "alt" and i + 1 < len(regels):
-            teams.append(regels[i + 1])
-            i += 1
-        elif r == "Get tickets" and laatste is not None:
-            laatste["nu"], laatste["info"], laatste["noot"] = True, False, OPEN
-        if len(teams) == 2 and datum:
-            if teams[0] == "UNION":
-                dag, maand, uur, minuut = datum
-                tbc = uur in (0, 1, 2)  # 01:00 en 02:00 zijn plaatsvervangers voor 'tijd nog niet bekend'
-                aftrap = _aftrap(dag, maand, uur, minuut, tbc)
-                if aftrap and _toekomst(aftrap):
-                    laatste = wedstrijd(club, schoon(teams[1]), competitie, aftrap, "nog_niet", bron=bron, tbc=tbc)
-                    uit.append(laatste)
-                else:
-                    laatste = None
-            else:
-                laatste = None
-            teams, datum = [], None
+        k = UN_KOP.match(regels[i])
+        if k and i + 4 < len(regels) and UN_TIJD.match(regels[i + 1]) and regels[i + 3].upper() == "VS":
+            tijd = UN_TIJD.match(regels[i + 1])
+            open_verkoop = i + 5 < len(regels) and regels[i + 5] == "Get tickets"
+            voeg_toe(regels[i + 2], regels[i + 4], int(k.group(1)), int(k.group(2)), int(tijd.group(1)), int(tijd.group(2)), open_verkoop)
+            i += 6 if open_verkoop else 5
+            continue
+        if i + 3 < len(regels) and UN_RIJ.match(regels[i + 2]) and UN_TIJD.match(regels[i + 3]):
+            d, tijd = UN_RIJ.match(regels[i + 2]), UN_TIJD.match(regels[i + 3])
+            voeg_toe(regels[i], regels[i + 1], int(d.group(1)), int(d.group(2)), int(tijd.group(1)), int(tijd.group(2)), False)
+            i += 4
+            continue
         i += 1
     return uit
 
@@ -697,5 +699,5 @@ CLUBS = [
     ("genk", "KRC Genk", "BE", "https://www.krcgenk.be/nl/kalender/wedstrijdkalender", parse_genk),
 ]
 
-UITGEZET = {"union-sg"}  # tijdelijk uit: de tekst die de update van de Union-site leest, wijkt af van de tekst uit een gewone browser (verkeerde tegenstanders)
+UITGEZET = {"arsenal", "bayern", "club-brugge"}  # de sites geven de update een foutpagina, 'Access Denied' of een bot-controle; deze wedstrijden komen uit de wedstrijdlijst (fixtures.py) of niet
 ALLE = [_maak(*c) for c in CLUBS if c[0] not in UITGEZET]
