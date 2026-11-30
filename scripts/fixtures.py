@@ -22,6 +22,13 @@ PAUZE = 7  # seconden tussen verzoeken (gratis plan: 10 per minuut)
 NOOT = "Verkoopinfo volgt: de club heeft de kaartverkoop voor deze wedstrijd nog niet bekendgemaakt."
 NOOT_TIJD = " Aanvangstijd nog niet bevestigd."
 
+# Clubs waarvan de eigen ticketsite de update buitensluit: ze komen alleen met hun wedstrijdlijst op de site ('Verkoopinfo volgt').
+EXTRA_CLUBS = {
+    "arsenal": {"naam": "Arsenal", "land": "EN", "mijn": "vrij", "url": "https://www.arsenal.com/tickets/men"},
+    "bayern": {"naam": "Bayern München", "land": "DE", "mijn": "vrij", "url": "https://tickets.fcbayern.com/internetverkaufanfragen/EventList.aspx"},
+    "manutd": {"naam": "Manchester United", "land": "EN", "mijn": "vrij", "url": "https://www.manutd.com/en/tickets-and-hospitality"},
+}
+
 STOP = {"fc", "afc", "cf", "sc", "ac", "as", "ss", "us", "rc", "rcd", "ca", "sl", "cp", "fk", "bk", "vfb", "vfl", "tsg", "fsv",
         "sv", "calcio", "ssc", "bc", "osc", "losc", "olympique", "de", "del", "the", "club", "clube", "balompie", "hove", "albion",
         "hotspur", "and", "e"}
