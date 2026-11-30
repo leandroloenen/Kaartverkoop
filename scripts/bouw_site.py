@@ -1,3 +1,4 @@
+#!/usr/bin/env python3
 """Bouwt de losse pagina's voor zoekmachines uit data.json, in het Nederlands (hoofdmap) en in het Engels (map en/).
 
 Per taal: een pagina per club, per competitie, een overzicht van alle clubs, tips, Over en Privacy. Daarnaast de hoofdpagina,
@@ -404,7 +405,7 @@ def hreflang_tags(pad, alt_pad):
             f'<link rel="alternate" hreflang="x-default" href="{e(nl)}">')
 
 
-MELD_JS = """<script>document.addEventListener("submit",function(ev){var f=ev.target;if(!f.classList||!f.classList.contains("meld"))return;ev.preventDefault();
+MELD_JS = """<script>(function(){var h=location.hash;if(h.indexOf("#meld")===0){var d=document.getElementById(h.slice(1));if(d){d.open=true;d.scrollIntoView()}}})();document.addEventListener("submit",function(ev){var f=ev.target;if(!f.classList||!f.classList.contains("meld"))return;ev.preventDefault();
 var s=f.querySelector(".meld-status"),b=f.querySelector("button");b.disabled=true;
 fetch(f.dataset.url+"/aanmelden",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({email:f.querySelector("input[type=email]").value,club:f.dataset.club,naam:f.dataset.naam,tegen:f.dataset.tegen,datum:f.dataset.datum,taal:f.dataset.taal,website:f.querySelector(".hp").value})})
 .then(function(r){if(r.ok){s.textContent=f.dataset.ok;f.querySelector("input[type=email]").value=""}else{s.textContent=r.status==429?f.dataset.druk:f.dataset.fout;b.disabled=false}})
@@ -416,13 +417,31 @@ def melding_formulier(club, naam, tegen="", datum="", privacy="../../privacy/", 
     if not CFG.get("meldingen_url"):
         return ""
     kop = titel or (tr("meld_wed") if datum else tr("meld_club", naam=naam))
-    return (f'<details class="meldblok"><summary>{e(kop)}</summary>'
+    return (f'<details class="meldblok" id="{"meld-" + datum if datum else "meld"}"><summary>{e(kop)}</summary>'
             f'<form class="meld" data-url="{e(CFG["meldingen_url"])}" data-club="{e(club)}" data-naam="{e(naam)}" data-tegen="{e(tegen)}" data-datum="{e(datum)}" data-taal="{TAAL}" '
             f'data-ok="{e(tr("meld_ok"))}" data-fout="{e(tr("meld_fout"))}" data-druk="{e(tr("meld_druk"))}">'
             f'<input type="email" required maxlength="254" autocomplete="email" placeholder="{e(tr("meld_email"))}" aria-label="{e(tr("meld_email"))}">'
             f'<input type="text" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">'
             f'<button type="submit">{e(tr("meld_knop"))}</button>'
             f'<label>{tr("meld_akkoord", privacy=e(privacy))}</label><span class="meld-status" role="status"></span></form></details>')
+
+
+INDEX_MELD_FUNCTIE = """const MELD_LBL=LANG==="en"?"E-mail me when the sale moment is known":"Mail mij als het verkoopmoment bekend is";
+function slugNaam(t){return t.normalize("NFKD").replace(/[^\\x00-\\x7F]/g,"").toLowerCase().replace(/\\./g,"").replace(/[^a-z0-9]+/g,"-").replace(/^-+|-+$/g,"")}
+function meldKnop(r,c){return r.info&&!r.nu?`<div class="note"><a href="club/${slugNaam(c.naam)}/#meld-${r.w.aftrap.slice(0,10)}">\\u{1F514} ${MELD_LBL}</a></div>`:""}
+"""
+
+
+def patch_index_meld(s):
+    """Zet op de hoofdpagina bij 'Verkoopinfo volgt' een knop die naar het meldingenformulier op de clubpagina springt."""
+    if "function meldKnop" in s:
+        return s
+    anker = '+schatting(r)+`<div class="foot">'
+    if anker not in s or "function toon(){" not in s:
+        print("LET OP: meldingenknop niet op de hoofdpagina gezet (onderdeel niet gevonden)")
+        return s
+    s = s.replace(anker, '+schatting(r)+meldKnop(r,c)+`<div class="foot">', 1)
+    return s.replace("function toon(){", INDEX_MELD_FUNCTIE + "function toon(){", 1)
 
 
 def seo_ld(url, titel, gecontroleerd, faq=None):
@@ -1186,6 +1205,8 @@ def bouw_taal(taal, data, tips, index_bron, vandaag, bijgewerkt):
         tag = f"<!--GA-->{analytics_tag('')}<!--/GA-->"
         s = re.sub(r"<!--GA-->.*?<!--/GA-->", lambda m: tag, s, flags=re.S) if "<!--GA-->" in s else s.replace("</head>", tag + "</head>", 1)
         s = re.sub(r"<!--CLUBS-->.*?<!--/CLUBS-->", lambda m: blok, s, flags=re.S) if "<!--CLUBS-->" in s else s.replace("</main>", blok + "</main>", 1)
+        if CFG.get("meldingen_url"):
+            s = patch_index_meld(s)
         nblok = f"<!--NIEUWS-->{nieuws_home}<!--/NIEUWS-->"
         if "<!--NIEUWS-->" in s:
             s = re.sub(r"<!--NIEUWS-->.*?<!--/NIEUWS-->", lambda m: nblok, s, flags=re.S)
