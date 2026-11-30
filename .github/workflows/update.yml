@@ -23,6 +23,7 @@ jobs:
       - name: Gegevens ophalen
         env:
           FOOTBALL_DATA_TOKEN: ${{ secrets.FOOTBALL_DATA_TOKEN }}
+          MELDINGEN_UIT: ${{ runner.temp }}/meldingen_nieuw.json
         run: python scripts/update.py
       - name: Pagina's voor zoekmachines bouwen
         continue-on-error: true   # lukt dit niet, dan wordt de update zelf toch opgeslagen
@@ -33,3 +34,10 @@ jobs:
           git config user.email "update-bot@users.noreply.github.com"
           git add -A
           git diff --staged --quiet || (git commit -m "Dagelijkse update" && git push)
+      - name: E-mailmeldingen versturen
+        continue-on-error: true   # lukt dit niet, dan blijft de site gewoon staan
+        env:
+          MELDINGEN_UIT: ${{ runner.temp }}/meldingen_nieuw.json
+          MELDINGEN_URL: ${{ secrets.MELDINGEN_URL }}
+          MELDINGEN_SLEUTEL: ${{ secrets.MELDINGEN_SLEUTEL }}
+        run: python scripts/meldingen.py
