@@ -5,5 +5,6 @@
   "ga_id": "G-YN9RFZ322G",
   "beheerder": "Leandro Loenen",
   "contact_email": "leandro_loenen@hotmail.com",
-  "bewaartermijn": "2 maanden"
+  "bewaartermijn": "2 maanden",
+  "meldingen_url": "https://meldingen.leandroloenen.workers.dev"
 }
