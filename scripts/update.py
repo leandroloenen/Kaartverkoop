@@ -111,6 +111,8 @@ def zoek_meldingen(oud, nieuw, clubs):
 
 def voeg_fixtures_toe(data, wedstrijden):
     """Vul de agenda aan met thuiswedstrijden uit football-data.org waar nog geen verkoopinfo van is."""
+    for k, c in fixtures.EXTRA_CLUBS.items():  # clubs zonder werkende ticketsite-lezer
+        data["CLUBS"].setdefault(k, dict(c))
     rijen, gezien = fixtures.haal_fixtures(data["CLUBS"], _tekst.NL)
     if not rijen:
         # geen token of niets gekregen: houd de vorige lijst vast, anders verdwijnt alles bij een storing
