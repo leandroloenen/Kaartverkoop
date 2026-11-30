@@ -1,0 +1,840 @@
+[
+ {
+  "k": "cagliari",
+  "naam": "Cagliari Calcio",
+  "tegen": "Milan",
+  "comp": "Serie A",
+  "aftrap": "2026-11-30T20:45",
+  "stadion": "Unipol Domus",
+  "stad": "Cagliari",
+  "status": "Verkoopinfo volgt",
+  "waarom": [
+   "Gespeeld in Unipol Domus (Cagliari)."
+  ]
+ },
+ {
+  "k": "rcd-espanyol",
+  "naam": "RCD Espanyol",
+  "tegen": "Getafe",
+  "comp": "La Liga",
+  "aftrap": "2026-11-30T21:00",
+  "stadion": "RCDE Stadium",
+  "stad": "Barcelona (Cornellà)",
+  "status": "Verkoopinfo volgt",
+  "waarom": [
+   "Gespeeld in RCDE Stadium (Barcelona (Cornellà))."
+  ]
+ },
+ {
+  "k": "benfica",
+  "naam": "SL Benfica",
+  "tegen": "Famalicão",
+  "comp": "Primeira Liga",
+  "aftrap": "2026-11-30T21:15",
+  "stadion": "",
+  "stad": "",
+  "status": "Kaartverkoop is open",
+  "waarom": [
+   "Ook zonder lidmaatschap te koop (vrije verkoop)."
+  ]
+ },
+ {
+  "k": "stuttgart",
+  "naam": "VfB Stuttgart",
+  "tegen": "SG Dynamo Dresden",
+  "comp": "DFB-Pokal",
+  "aftrap": "2026-12-01T18:00",
+  "stadion": "MHPArena",
+  "stad": "Stuttgart",
+  "status": "Verkoop is gestart",
+  "waarom": [
+   "Bekerwedstrijd: de winnaar gaat door, dus het is alles of niets.",
+   "Gespeeld in MHPArena (Stuttgart)."
+  ]
+ },
+ {
+  "k": "inter",
+  "naam": "Inter",
+  "tegen": "Genoa",
+  "comp": "Serie A",
+  "aftrap": "2026-12-01T20:00",
+  "stadion": "San Siro",
+  "stad": "Milaan",
+  "status": "Kaartverkoop is open",
+  "waarom": [
+   "Gespeeld in San Siro (Milaan)."
+  ]
+ },
+ {
+  "k": "willem2",
+  "naam": "Willem II",
+  "tegen": "Excelsior",
+  "comp": "KNVB Beker",
+  "aftrap": "2026-12-01T20:00",
+  "stadion": "Koning Willem II Stadion",
+  "stad": "Tilburg",
+  "status": "Kaartverkoop is open",
+  "waarom": [
+   "Bekerwedstrijd: de winnaar gaat door, dus het is alles of niets.",
+   "Ook zonder lidmaatschap te koop (vrije verkoop).",
+   "Gespeeld in Koning Willem II Stadion (Tilburg)."
+  ]
+ },
+ {
+  "k": "gladbach",
+  "naam": "Borussia Mönchengladbach",
+  "tegen": "SV Darmstadt 98",
+  "comp": "DFB-Pokal",
+  "aftrap": "2026-12-01T20:45",
+  "stadion": "Borussia-Park",
+  "stad": "Mönchengladbach",
+  "status": "Verkoop is gestart",
+  "waarom": [
+   "Bekerwedstrijd: de winnaar gaat door, dus het is alles of niets.",
+   "Ook zonder lidmaatschap te koop (vrije verkoop).",
+   "Gespeeld in Borussia-Park (Mönchengladbach)."
+  ]
+ },
+ {
+  "k": "coventry",
+  "naam": "Coventry City",
+  "tegen": "Ipswich Town",
+  "comp": "Premier League",
+  "aftrap": "2026-12-01T21:00",
+  "stadion": "Coventry Building Society Arena",
+  "stad": "Coventry",
+  "status": "Verkoop is gestart",
+  "waarom": [
+   "Gespeeld in Coventry Building Society Arena (Coventry)."
+  ]
+ },
+ {
+  "k": "gae",
+  "naam": "Go Ahead Eagles",
+  "tegen": "TOP Oss",
+  "comp": "KNVB Beker",
+  "aftrap": "2026-12-01T21:00",
+  "stadion": "Adelaarshorst",
+  "stad": "Deventer",
+  "status": "Verkoop is gestart",
+  "waarom": [
+   "Bekerwedstrijd: de winnaar gaat door, dus het is alles of niets.",
+   "Gespeeld in Adelaarshorst (Deventer)."
+  ]
+ },
+ {
+  "k": "leverkusen",
+  "naam": "Bayer Leverkusen",
+  "tegen": "RB Leipzig",
+  "comp": "DFB-Pokal",
+  "aftrap": "2026-12-02T18:00",
+  "stadion": "BayArena",
+  "stad": "Leverkusen",
+  "status": "Kaartverkoop is open",
+  "waarom": [
+   "Bekerwedstrijd: de winnaar gaat door, dus het is alles of niets.",
+   "Gespeeld in BayArena (Leverkusen)."
+  ]
+ },
+ {
+  "k": "heerenveen",
+  "naam": "SC Heerenveen",
+  "tegen": "De Treffers",
+  "comp": "KNVB Beker",
+  "aftrap": "2026-12-02T18:45",
+  "stadion": "Abe Lenstra Stadion",
+  "stad": "Heerenveen",
+  "status": "Kaartverkoop is open",
+  "waarom": [
+   "Bekerwedstrijd: de winnaar gaat door, dus het is alles of niets.",
+   "Gespeeld in Abe Lenstra Stadion (Heerenveen)."
+  ]
+ },
+ {
+  "k": "chelsea",
+  "naam": "Chelsea",
+  "tegen": "Crystal Palace",
+  "comp": "Premier League",
+  "aftrap": "2026-12-02T20:30",
+  "stadion": "Stamford Bridge",
+  "stad": "Londen",
+  "status": "Verkoopinfo volgt",
+  "waarom": [
+   "Stadsderby: beide clubs komen uit Londen.",
+   "Te combineren met Tottenham Hotspur - Fulham in Londen op donderdag 3 december.",
+   "Gespeeld in Stamford Bridge (Londen)."
+  ]
+ },
+ {
+  "k": "hull-city",
+  "naam": "Hull City",
+  "tegen": "Nottingham Forest",
+  "comp": "Premier League",
+  "aftrap": "2026-12-02T20:30",
+  "stadion": "MKM Stadium",
+  "stad": "Hull",
+  "status": "Verkoopinfo volgt",
+  "waarom": [
+   "Gespeeld in MKM Stadium (Hull)."
+  ]
+ },
+ {
+  "k": "liverpool",
+  "naam": "Liverpool",
+  "tegen": "Sunderland",
+  "comp": "Premier League",
+  "aftrap": "2026-12-02T20:30",
+  "stadion": "Anfield",
+  "stad": "Liverpool",
+  "status": "Verkoopinfo volgt",
+  "waarom": [
+   "Gespeeld in Anfield (Liverpool)."
+  ]
+ },
+ {
+  "k": "mancity",
+  "naam": "Manchester City",
+  "tegen": "Leeds United",
+  "comp": "Premier League",
+  "aftrap": "2026-12-02T20:30",
+  "stadion": "Etihad Stadium",
+  "stad": "Manchester",
+  "status": "Kaartverkoop is open",
+  "waarom": [
+   "Gespeeld in Etihad Stadium (Manchester)."
+  ]
+ },
+ {
+  "k": "frankfurt",
+  "naam": "Eintracht Frankfurt",
+  "tegen": "Borussia Dortmund",
+  "comp": "DFB-Pokal",
+  "aftrap": "2026-12-02T20:45",
+  "stadion": "Deutsche Bank Park",
+  "stad": "Frankfurt",
+  "status": "Kaartverkoop is open",
+  "waarom": [
+   "Bekerwedstrijd: de winnaar gaat door, dus het is alles of niets.",
+   "Gespeeld in Deutsche Bank Park (Frankfurt)."
+  ]
+ },
+ {
+  "k": "bournemouth",
+  "naam": "AFC Bournemouth",
+  "tegen": "Brighton",
+  "comp": "Premier League",
+  "aftrap": "2026-12-02T21:00",
+  "stadion": "Vitality Stadium",
+  "stad": "Bournemouth",
+  "status": "Verkoop is gestart",
+  "waarom": [
+   "Gespeeld in Vitality Stadium (Bournemouth)."
+  ]
+ },
+ {
+  "k": "como",
+  "naam": "Como 1907",
+  "tegen": "US Cremonese",
+  "comp": "Coppa Italia",
+  "aftrap": "2026-12-02T21:00",
+  "stadion": "Stadio Giuseppe Sinigaglia",
+  "stad": "Como",
+  "status": "Kaartverkoop is open",
+  "waarom": [
+   "Bekerwedstrijd: de winnaar gaat door, dus het is alles of niets.",
+   "Gespeeld in Stadio Giuseppe Sinigaglia (Como)."
+  ]
+ },
+ {
+  "k": "fortuna",
+  "naam": "Fortuna Sittard",
+  "tegen": "FC Twente",
+  "comp": "KNVB Beker",
+  "aftrap": "2026-12-02T21:00",
+  "stadion": "Fortuna Sittard Stadion",
+  "stad": "Sittard",
+  "status": "Kaartverkoop is open",
+  "waarom": [
+   "Bekerwedstrijd: de winnaar gaat door, dus het is alles of niets.",
+   "Gespeeld in Fortuna Sittard Stadion (Sittard)."
+  ]
+ },
+ {
+  "k": "aston-villa",
+  "naam": "Aston Villa",
+  "tegen": "Everton",
+  "comp": "Premier League",
+  "aftrap": "2026-12-02T21:15",
+  "stadion": "Villa Park",
+  "stad": "Birmingham",
+  "status": "Verkoop is gestart",
+  "waarom": [
+   "Ook zonder lidmaatschap te koop (vrije verkoop).",
+   "Gespeeld in Villa Park (Birmingham)."
+  ]
+ },
+ {
+  "k": "brentford",
+  "naam": "Brentford",
+  "tegen": "Arsenal",
+  "comp": "Premier League",
+  "aftrap": "2026-12-02T21:15",
+  "stadion": "Gtech Community Stadium",
+  "stad": "Londen",
+  "status": "Kaartverkoop is open",
+  "waarom": [
+   "Stadsderby: beide clubs komen uit Londen.",
+   "Te combineren met Tottenham Hotspur - Fulham in Londen op donderdag 3 december.",
+   "Gespeeld in Gtech Community Stadium (Londen)."
+  ]
+ },
+ {
+  "k": "newcastle",
+  "naam": "Newcastle United",
+  "tegen": "Manchester United",
+  "comp": "Premier League",
+  "aftrap": "2026-12-02T21:15",
+  "stadion": "St James' Park",
+  "stad": "Newcastle upon Tyne",
+  "status": "Verkoop is gestart",
+  "waarom": [
+   "Gespeeld in St James' Park (Newcastle upon Tyne)."
+  ]
+ },
+ {
+  "k": "barcelona",
+  "naam": "FC Barcelona",
+  "tegen": "Atlético Madrid",
+  "comp": "La Liga",
+  "aftrap": "2026-12-02T21:30",
+  "stadion": "Camp Nou",
+  "stad": "Barcelona",
+  "status": "Kaartverkoop is open",
+  "waarom": [
+   "Gespeeld in Camp Nou (Barcelona)."
+  ]
+ },
+ {
+  "k": "juventus",
+  "naam": "Juventus",
+  "tegen": "Sassuolo",
+  "comp": "Coppa Italia",
+  "aftrap": "2026-12-03T20:00",
+  "stadion": "Allianz Stadium",
+  "stad": "Turijn",
+  "status": "Kaartverkoop is open",
+  "waarom": [
+   "Bekerwedstrijd: de winnaar gaat door, dus het is alles of niets.",
+   "Ook zonder lidmaatschap te koop (vrije verkoop).",
+   "Gespeeld in Allianz Stadium (Turijn)."
+  ]
+ },
+ {
+  "k": "tottenham",
+  "naam": "Tottenham Hotspur",
+  "tegen": "Fulham",
+  "comp": "Premier League",
+  "aftrap": "2026-12-03T21:00",
+  "stadion": "Tottenham Hotspur Stadium",
+  "stad": "Londen",
+  "status": "Kaartverkoop is open",
+  "waarom": [
+   "Stadsderby: beide clubs komen uit Londen.",
+   "Te combineren met Brentford - Arsenal in Londen op woensdag 2 december.",
+   "Gespeeld in Tottenham Hotspur Stadium (Londen)."
+  ]
+ },
+ {
+  "k": "telstar",
+  "naam": "SC Telstar",
+  "tegen": "FC Groningen",
+  "comp": "Eredivisie",
+  "aftrap": "2026-12-04T20:00",
+  "stadion": "BUKO Stadion",
+  "stad": "Velsen-Zuid",
+  "status": "Verkoop is gestart",
+  "waarom": [
+   "Ook zonder lidmaatschap te koop (vrije verkoop).",
+   "Gespeeld in BUKO Stadion (Velsen-Zuid)."
+  ]
+ },
+ {
+  "k": "sporting",
+  "naam": "Sporting CP",
+  "tegen": "Marítimo",
+  "comp": "Primeira Liga",
+  "aftrap": "2026-12-04T21:15",
+  "stadion": "",
+  "stad": "",
+  "status": "Kaartverkoop is open",
+  "waarom": []
+ },
+ {
+  "k": "everton",
+  "naam": "Everton",
+  "tegen": "Fulham",
+  "comp": "Premier League",
+  "aftrap": "2026-12-05",
+  "stadion": "Hill Dickinson Stadium",
+  "stad": "Liverpool",
+  "status": "Verkoop is gestart",
+  "waarom": [
+   "Gespeeld in Hill Dickinson Stadium (Liverpool)."
+  ]
+ },
+ {
+  "k": "chelsea",
+  "naam": "Chelsea",
+  "tegen": "Liverpool",
+  "comp": "Premier League",
+  "aftrap": "2026-12-05T13:30",
+  "stadion": "Stamford Bridge",
+  "stad": "Londen",
+  "status": "Verkoop is gestart",
+  "waarom": [
+   "Te combineren met Tottenham Hotspur - Arsenal in Londen op zondag 6 december.",
+   "Gespeeld in Stamford Bridge (Londen)."
+  ]
+ },
+ {
+  "k": "freiburg",
+  "naam": "SC Freiburg",
+  "tegen": "TSG Hoffenheim",
+  "comp": "Bundesliga",
+  "aftrap": "2026-12-05T14:30",
+  "stadion": "Europa-Park Stadion",
+  "stad": "Freiburg",
+  "status": "Kaartverkoop is open",
+  "waarom": [
+   "Gespeeld in Europa-Park Stadion (Freiburg)."
+  ]
+ },
+ {
+  "k": "monza",
+  "naam": "AC Monza",
+  "tegen": "Como 1907",
+  "comp": "Serie A",
+  "aftrap": "2026-12-05T15:00",
+  "stadion": "Stadio Brianteo",
+  "stad": "Monza",
+  "status": "Verkoopinfo volgt",
+  "waarom": [
+   "Gespeeld in Stadio Brianteo (Monza)."
+  ]
+ },
+ {
+  "k": "union",
+  "naam": "1. FC Union Berlin",
+  "tegen": "Hamburger SV",
+  "comp": "Bundesliga",
+  "aftrap": "2026-12-05T15:30",
+  "stadion": "Stadion An der Alten Försterei",
+  "stad": "Berlijn",
+  "status": "Verkoopinfo volgt",
+  "waarom": [
+   "Gespeeld in Stadion An der Alten Försterei (Berlijn)."
+  ]
+ },
+ {
+  "k": "leverkusen",
+  "naam": "Bayer Leverkusen",
+  "tegen": "Borussia Mönchengladbach",
+  "comp": "Bundesliga",
+  "aftrap": "2026-12-05T15:30",
+  "stadion": "BayArena",
+  "stad": "Leverkusen",
+  "status": "Verkoopinfo volgt",
+  "waarom": [
+   "Gespeeld in BayArena (Leverkusen)."
+  ]
+ },
+ {
+  "k": "leipzig",
+  "naam": "RB Leipzig",
+  "tegen": "1. FSV Mainz 05",
+  "comp": "Bundesliga",
+  "aftrap": "2026-12-05T15:30",
+  "stadion": "Red Bull Arena",
+  "stad": "Leipzig",
+  "status": "Kaartverkoop is open",
+  "waarom": [
+   "Gespeeld in Red Bull Arena (Leipzig)."
+  ]
+ },
+ {
+  "k": "bournemouth",
+  "naam": "AFC Bournemouth",
+  "tegen": "Hull City",
+  "comp": "Premier League",
+  "aftrap": "2026-12-05T16:00",
+  "stadion": "Vitality Stadium",
+  "stad": "Bournemouth",
+  "status": "Verkoopinfo volgt",
+  "waarom": [
+   "Gespeeld in Vitality Stadium (Bournemouth)."
+  ]
+ },
+ {
+  "k": "aston-villa",
+  "naam": "Aston Villa",
+  "tegen": "Crystal Palace",
+  "comp": "Premier League",
+  "aftrap": "2026-12-05T16:00",
+  "stadion": "Villa Park",
+  "stad": "Birmingham",
+  "status": "Verkoop is gestart",
+  "waarom": [
+   "Ook zonder lidmaatschap te koop (vrije verkoop).",
+   "Gespeeld in Villa Park (Birmingham)."
+  ]
+ },
+ {
+  "k": "leeds",
+  "naam": "Leeds United",
+  "tegen": "Ipswich Town",
+  "comp": "Premier League",
+  "aftrap": "2026-12-05T16:00",
+  "stadion": "Elland Road",
+  "stad": "Leeds",
+  "status": "Verkoop is gestart",
+  "waarom": [
+   "Gespeeld in Elland Road (Leeds)."
+  ]
+ },
+ {
+  "k": "willem2",
+  "naam": "Willem II",
+  "tegen": "Feyenoord",
+  "comp": "Eredivisie",
+  "aftrap": "2026-12-05T16:30",
+  "stadion": "Koning Willem II Stadion",
+  "stad": "Tilburg",
+  "status": "Kaartverkoop is open",
+  "waarom": [
+   "Gespeeld in Koning Willem II Stadion (Tilburg)."
+  ]
+ },
+ {
+  "k": "lille",
+  "naam": "Lille OSC",
+  "tegen": "Auxerre",
+  "comp": "Ligue 1",
+  "aftrap": "2026-12-05T17:15",
+  "stadion": "",
+  "stad": "",
+  "status": "Kaartverkoop is open",
+  "waarom": []
+ },
+ {
+  "k": "frankfurt",
+  "naam": "Eintracht Frankfurt",
+  "tegen": "SV Werder Bremen",
+  "comp": "Bundesliga",
+  "aftrap": "2026-12-05T18:30",
+  "stadion": "Deutsche Bank Park",
+  "stad": "Frankfurt",
+  "status": "Kaartverkoop is open",
+  "waarom": [
+   "Gespeeld in Deutsche Bank Park (Frankfurt)."
+  ]
+ },
+ {
+  "k": "forest",
+  "naam": "Nottingham Forest",
+  "tegen": "Brighton & Hove Albion",
+  "comp": "Premier League",
+  "aftrap": "2026-12-05T18:30",
+  "stadion": "City Ground",
+  "stad": "Nottingham",
+  "status": "Verkoop is gestart",
+  "waarom": [
+   "Gespeeld in City Ground (Nottingham)."
+  ]
+ },
+ {
+  "k": "villarreal",
+  "naam": "Villarreal CF",
+  "tegen": "Real Sociedad",
+  "comp": "La Liga",
+  "aftrap": "2026-12-05T18:30",
+  "stadion": "Estadio de la Cerámica",
+  "stad": "Vila-real",
+  "status": "Kaartverkoop is open",
+  "waarom": [
+   "Gespeeld in Estadio de la Cerámica (Vila-real)."
+  ]
+ },
+ {
+  "k": "sparta",
+  "naam": "Sparta Rotterdam",
+  "tegen": "N.E.C.",
+  "comp": "Eredivisie",
+  "aftrap": "2026-12-05T18:45",
+  "stadion": "Sparta Stadion Het Kasteel",
+  "stad": "Rotterdam",
+  "status": "Kaartverkoop is open",
+  "waarom": [
+   "Gespeeld in Sparta Stadion Het Kasteel (Rotterdam)."
+  ]
+ },
+ {
+  "k": "az",
+  "naam": "AZ",
+  "tegen": "PSV",
+  "comp": "Eredivisie",
+  "aftrap": "2026-12-05T20:00",
+  "stadion": "AFAS Stadion",
+  "stad": "Alkmaar",
+  "status": "Kaartverkoop is open",
+  "waarom": [
+   "Gespeeld in AFAS Stadion (Alkmaar)."
+  ]
+ },
+ {
+  "k": "monaco",
+  "naam": "AS Monaco",
+  "tegen": "Angers",
+  "comp": "Ligue 1",
+  "aftrap": "2026-12-05T20:45",
+  "stadion": "",
+  "stad": "",
+  "status": "Kaartverkoop is open",
+  "waarom": []
+ },
+ {
+  "k": "brentford",
+  "naam": "Brentford",
+  "tegen": "Manchester City",
+  "comp": "Premier League",
+  "aftrap": "2026-12-05T21:00",
+  "stadion": "Gtech Community Stadium",
+  "stad": "Londen",
+  "status": "Kaartverkoop is open",
+  "waarom": [
+   "Te combineren met Tottenham Hotspur - Arsenal in Londen op zondag 6 december.",
+   "Gespeeld in Gtech Community Stadium (Londen)."
+  ]
+ },
+ {
+  "k": "barcelona",
+  "naam": "FC Barcelona",
+  "tegen": "Celta de Vigo",
+  "comp": "La Liga",
+  "aftrap": "2026-12-05T21:00",
+  "stadion": "Camp Nou",
+  "stad": "Barcelona",
+  "status": "Kaartverkoop is open",
+  "waarom": [
+   "Gespeeld in Camp Nou (Barcelona)."
+  ]
+ },
+ {
+  "k": "fortuna",
+  "naam": "Fortuna Sittard",
+  "tegen": "PEC Zwolle",
+  "comp": "Eredivisie",
+  "aftrap": "2026-12-05T21:00",
+  "stadion": "Fortuna Sittard Stadion",
+  "stad": "Sittard",
+  "status": "Kaartverkoop is open",
+  "waarom": [
+   "Gespeeld in Fortuna Sittard Stadion (Sittard)."
+  ]
+ },
+ {
+  "k": "braga",
+  "naam": "SC Braga",
+  "tegen": "FC Arouca",
+  "comp": "Primeira Liga",
+  "aftrap": "2026-12-05T21:30",
+  "stadion": "",
+  "stad": "",
+  "status": "Verkoopinfo volgt",
+  "waarom": []
+ },
+ {
+  "k": "heerenveen",
+  "naam": "SC Heerenveen",
+  "tegen": "SC Cambuur",
+  "comp": "Eredivisie",
+  "aftrap": "2026-12-06T12:15",
+  "stadion": "Abe Lenstra Stadion",
+  "stad": "Heerenveen",
+  "status": "Verkoopinfo volgt",
+  "waarom": [
+   "Gespeeld in Abe Lenstra Stadion (Heerenveen)."
+  ]
+ },
+ {
+  "k": "stpauli",
+  "naam": "FC St. Pauli",
+  "tegen": "Heidenheim",
+  "comp": "2. Bundesliga",
+  "aftrap": "2026-12-06T13:30",
+  "stadion": "Millerntor-Stadion",
+  "stad": "Hamburg",
+  "status": "Verkoopinfo volgt",
+  "waarom": [
+   "Gespeeld in Millerntor-Stadion (Hamburg)."
+  ]
+ },
+ {
+  "k": "wolfsburg",
+  "naam": "VfL Wolfsburg",
+  "tegen": "1. FC Magdeburg",
+  "comp": "2. Bundesliga",
+  "aftrap": "2026-12-06T13:30",
+  "stadion": "Volkswagen Arena",
+  "stad": "Wolfsburg",
+  "status": "Verkoop is gestart",
+  "waarom": [
+   "Gespeeld in Volkswagen Arena (Wolfsburg)."
+  ]
+ },
+ {
+  "k": "osasuna",
+  "naam": "CA Osasuna",
+  "tegen": "Elche CF",
+  "comp": "La Liga",
+  "aftrap": "2026-12-06T14:00",
+  "stadion": "Estadio El Sadar",
+  "stad": "Pamplona",
+  "status": "Kaartverkoop is open",
+  "waarom": [
+   "Gespeeld in Estadio El Sadar (Pamplona)."
+  ]
+ },
+ {
+  "k": "lazio",
+  "naam": "SS Lazio",
+  "tegen": "Atalanta",
+  "comp": "Serie A",
+  "aftrap": "2026-12-06T14:00",
+  "stadion": "Stadio Olimpico",
+  "stad": "Rome",
+  "status": "Verkoop is gestart",
+  "waarom": [
+   "Ook zonder lidmaatschap te koop (vrije verkoop).",
+   "Gespeeld in Stadio Olimpico (Rome)."
+  ]
+ },
+ {
+  "k": "ajax",
+  "naam": "Ajax",
+  "tegen": "FC Utrecht",
+  "comp": "Eredivisie",
+  "aftrap": "2026-12-06T14:30",
+  "stadion": "Johan Cruijff ArenA",
+  "stad": "Amsterdam",
+  "status": "Verkoop is gestart",
+  "waarom": [
+   "Gespeeld in Johan Cruijff ArenA (Amsterdam)."
+  ]
+ },
+ {
+  "k": "gae",
+  "naam": "Go Ahead Eagles",
+  "tegen": "FC Twente",
+  "comp": "Eredivisie",
+  "aftrap": "2026-12-06T14:30",
+  "stadion": "Adelaarshorst",
+  "stad": "Deventer",
+  "status": "Verkoopinfo volgt",
+  "waarom": [
+   "Gespeeld in Adelaarshorst (Deventer)."
+  ]
+ },
+ {
+  "k": "newcastle",
+  "naam": "Newcastle United",
+  "tegen": "Sunderland",
+  "comp": "Premier League",
+  "aftrap": "2026-12-06T15:00",
+  "stadion": "St James' Park",
+  "stad": "Newcastle upon Tyne",
+  "status": "Verkoop is gestart",
+  "waarom": [
+   "Gespeeld in St James' Park (Newcastle upon Tyne)."
+  ]
+ },
+ {
+  "k": "schalke",
+  "naam": "Schalke 04",
+  "tegen": "Borussia Dortmund",
+  "comp": "Bundesliga",
+  "aftrap": "2026-12-06T15:30",
+  "stadion": "Veltins-Arena",
+  "stad": "Gelsenkirchen",
+  "status": "Verkoopinfo volgt",
+  "waarom": [
+   "Gespeeld in Veltins-Arena (Gelsenkirchen)."
+  ]
+ },
+ {
+  "k": "ado",
+  "naam": "ADO Den Haag",
+  "tegen": "Excelsior",
+  "comp": "Eredivisie",
+  "aftrap": "2026-12-06T16:45",
+  "stadion": "Bingoal Stadion",
+  "stad": "Den Haag",
+  "status": "Kaartverkoop is open",
+  "waarom": [
+   "Ook zonder lidmaatschap te koop (vrije verkoop).",
+   "Gespeeld in Bingoal Stadion (Den Haag)."
+  ]
+ },
+ {
+  "k": "juventus",
+  "naam": "Juventus",
+  "tegen": "Udinese",
+  "comp": "Serie A",
+  "aftrap": "2026-12-06T17:00",
+  "stadion": "Allianz Stadium",
+  "stad": "Turijn",
+  "status": "Kaartverkoop is open",
+  "waarom": [
+   "Ook zonder lidmaatschap te koop (vrije verkoop).",
+   "Gespeeld in Allianz Stadium (Turijn)."
+  ]
+ },
+ {
+  "k": "tottenham",
+  "naam": "Tottenham Hotspur",
+  "tegen": "Arsenal",
+  "comp": "Premier League",
+  "aftrap": "2026-12-06T17:30",
+  "stadion": "Tottenham Hotspur Stadium",
+  "stad": "Londen",
+  "status": "Kaartverkoop is open",
+  "waarom": [
+   "Stadsderby: beide clubs komen uit Londen.",
+   "Te combineren met Brentford - Manchester City in Londen op zaterdag 5 december.",
+   "Gespeeld in Tottenham Hotspur Stadium (Londen)."
+  ]
+ },
+ {
+  "k": "milan",
+  "naam": "AC Milan",
+  "tegen": "Parma Calcio 1913",
+  "comp": "Serie A",
+  "aftrap": "2026-12-06T20:45",
+  "stadion": "San Siro",
+  "stad": "Milaan",
+  "status": "Verkoopinfo volgt",
+  "waarom": [
+   "Gespeeld in San Siro (Milaan)."
+  ]
+ },
+ {
+  "k": "marseille",
+  "naam": "Olympique Marseille",
+  "tegen": "Nice",
+  "comp": "Ligue 1",
+  "aftrap": "2026-12-06T20:45",
+  "stadion": "",
+  "stad": "",
+  "status": "Kaartverkoop is open",
+  "waarom": []
+ }
+]
