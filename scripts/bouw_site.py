@@ -109,6 +109,35 @@ TXT = {
         "faq_a_wed_waar": "{club} – {tegen} staat gepland op {datum} ({comp}){plaats}.",
         "faq_plaats": ", in {stadion}",
         "faq_q_wed_koop": "Waar koop ik tickets voor {club} – {tegen}?",
+        "g_seizoen": "Seizoenkaarthouders", "g_lid": "Leden", "g_clubkaart": "Clubkaarthouders", "g_vrij": "Vrije verkoop", "g_kids": "Kidsclubleden",
+        "zo_h2": "Zo werkt de kaartverkoop bij {naam}",
+        "zo_intro_1": "Op basis van 1 wedstrijd waarvan we de verkoopfases hebben vastgelegd, verloopt de kaartverkoop bij {naam} zo (een indicatie):",
+        "zo_intro_n": "Op basis van {n} wedstrijden waarvan we de verkoopfases hebben vastgelegd, verloopt de kaartverkoop bij {naam} meestal zo:",
+        "zo_stap": "{groep}: ca. {dagen} dagen voor de wedstrijd", "zo_stap0": "{groep}: pas op de dag van de wedstrijd",
+        "zo_tijd": ", meestal om {tijd} uur (Nederlandse tijd)", "zo_n1": " (1 wedstrijd)", "zo_nn": " ({n} wedstrijden)",
+        "zo_vrij_ja": "Bij {nv} van de {n} wedstrijden zagen we een vrije verkoop, waarvoor je geen lid of houder hoeft te zijn.",
+        "zo_vrij_nee": "Bij deze wedstrijden zagen we nog geen vrije verkoop. Dat kan betekenen dat de kaarten eerst naar leden of houders gaan, of dat de vrije verkoop pas later wordt bekendgemaakt.",
+        "zo_rang": 'Vergelijk met andere clubs: <a href="{href}">bij welke clubs is het makkelijk of moeilijk om kaarten te krijgen?</a>',
+        "zo_kort": "{groep} (ca. {dagen} dagen vooraf)", "zo_kort0": "{groep} (op de dag van de wedstrijd)",
+        "faq_q_zo": "Hoe verloopt de kaartverkoop bij {naam}?", "faq_a_zo": "Op basis van onze waarnemingen: {stappen}.",
+        "faq_q_wie": "Moet ik lid zijn om kaarten te kopen bij {naam}?",
+        "rang_titel": "Makkelijk of moeilijk aan voetbalkaarten komen? Overzicht per club | {site}",
+        "rang_beschr": "Bij welke clubs kun je makkelijk kaarten krijgen en bij welke moeilijk? Overzicht op basis van de verkoopfases die we zagen: vrije verkoop of alleen voorverkoop.",
+        "rang_h1": "Bij welke clubs kun je makkelijk of moeilijk kaarten krijgen?",
+        "rang_ant": "Van de {n} clubs waarvan we genoeg verkoopfases hebben vastgelegd, zagen we bij {nv} een vrije verkoop (kaarten zonder lidmaatschap). Bij {nz} clubs zagen we tot nu toe alleen voorverkoop voor leden of houders. Dit is een indicatie op basis van onze waarnemingen, geen garantie: of een wedstrijd uitverkocht raakt, zien we niet.",
+        "rang_intro": "Laatst bijgewerkt op {datum}. We tellen alleen clubs waarvan we minstens 2 wedstrijden met bekende verkoopfases hebben vastgelegd. Het overzicht wordt dagelijks bijgewerkt en wordt nauwkeuriger naarmate we meer wedstrijden vastleggen.",
+        "rang_h2_vrij": "Clubs met vrije verkoop", "rang_t_vrij": "Bij deze clubs zagen we een vrije verkoop, waarvoor je geen lid hoeft te zijn. Gesorteerd op hoe vaak dat voorkwam.",
+        "rang_item_vrij": "vrije verkoop bij {nv} van {n} wedstrijden",
+        "rang_h2_voor": "Clubs met (tot nu toe) alleen voorverkoop", "rang_t_voor": "Bij deze clubs zagen we alleen verkoop voor leden of houders. Dat kan betekenen dat kaarten zonder lidmaatschap moeilijk te krijgen zijn, maar ook dat de vrije verkoop pas later bekend wordt.",
+        "rang_item_voor": "{n} wedstrijden, geen vrije verkoop gezien",
+        "rang_h2_band": "Hoe moeilijk is het volgens Soccertrippers?", "rang_t_band": "Een externe beoordeling voor een beperkt aantal clubs. Die hebben wij niet zelf vastgesteld.",
+        "rang_h2_vroeg": "Hoe vroeg begint de verkoop?", "rang_t_vroeg": "Zo veel dagen voor de wedstrijd ging de verkoop open, volgens onze waarnemingen (clubs met minstens 2 waarnemingen).",
+        "rang_item_vroeg": "ca. {mediaan} dagen vooraf ({n} waarnemingen)",
+        "rang_h2_weinig": "Te weinig gegevens", "rang_t_weinig": "Van deze clubs hebben we nog te weinig wedstrijden met bekende verkoopfases:",
+        "rang_faq_q1": "Bij welke clubs is het makkelijk om kaarten te krijgen?",
+        "rang_faq_a1": "Bij deze clubs zagen we het vaakst een vrije verkoop zonder lidmaatschap: {lijst}. Het is een indicatie op basis van onze waarnemingen, geen garantie dat er kaarten beschikbaar blijven.",
+        "rang_faq_q2": "Waar is dit overzicht op gebaseerd?",
+        "rang_faq_a2": "Op de verkoopfases per wedstrijd die we dagelijks van de officiële clubsites verzamelen en bewaren. We kijken of er een vrije verkoop is (zonder lidmaatschap) en hoeveel dagen voor de wedstrijd de verkoop begint. Of een wedstrijd uitverkocht raakt, zien we niet.",
         "wed_h2_koop": "Zo koop je tickets",
         "wed_tips": 'Uitleg over verkoopfases en wat je doet als een wedstrijd is uitverkocht vind je bij de <a href="{href}">tips</a>.',
         "wed_meer": "Meer wedstrijden van {club}",
@@ -209,6 +238,35 @@ TXT = {
         "faq_a_wed_waar": "{club} vs {tegen} is scheduled for {datum} ({comp}){plaats}.",
         "faq_plaats": ", at {stadion}",
         "faq_q_wed_koop": "Where do I buy tickets for {club} vs {tegen}?",
+        "g_seizoen": "Season ticket holders", "g_lid": "Members", "g_clubkaart": "Club card holders", "g_vrij": "General sale", "g_kids": "Kids club members",
+        "zo_h2": "How ticket sales work at {naam}",
+        "zo_intro_1": "Based on 1 match for which we recorded the sale phases, ticket sales at {naam} work like this (an indication):",
+        "zo_intro_n": "Based on {n} matches for which we recorded the sale phases, ticket sales at {naam} usually work like this:",
+        "zo_stap": "{groep}: about {dagen} days before the match", "zo_stap0": "{groep}: only on match day",
+        "zo_tijd": ", usually at {tijd} (Dutch time)", "zo_n1": " (1 match)", "zo_nn": " ({n} matches)",
+        "zo_vrij_ja": "For {nv} of the {n} matches we saw a general sale, for which you do not need to be a member or holder.",
+        "zo_vrij_nee": "For these matches we have not seen a general sale yet. That may mean tickets go to members or holders first, or that the general sale is announced later.",
+        "zo_rang": 'Compare with other clubs: <a href="{href}">which clubs make it easy or hard to get tickets?</a>',
+        "zo_kort": "{groep} (about {dagen} days before)", "zo_kort0": "{groep} (on match day)",
+        "faq_q_zo": "How do ticket sales work at {naam}?", "faq_a_zo": "Based on our observations: {stappen}.",
+        "faq_q_wie": "Do I need to be a member to buy tickets at {naam}?",
+        "rang_titel": "Easy or hard to get football tickets? Overview per club | {site}",
+        "rang_beschr": "At which clubs is it easy to get tickets, and at which is it hard? Overview based on the sale phases we recorded: general sale or presale only.",
+        "rang_h1": "At which clubs is it easy or hard to get tickets?",
+        "rang_ant": "Of the {n} clubs for which we recorded enough sale phases, we saw a general sale (tickets without membership) at {nv}. At {nz} clubs we have so far only seen presales for members or holders. This is an indication based on our observations, not a guarantee: we cannot see whether a match sells out.",
+        "rang_intro": "Last updated on {datum}. We only count clubs for which we recorded at least 2 matches with known sale phases. The overview is updated daily and becomes more accurate as we record more matches.",
+        "rang_h2_vrij": "Clubs with a general sale", "rang_t_vrij": "At these clubs we saw a general sale, for which you do not need to be a member. Sorted by how often that happened.",
+        "rang_item_vrij": "general sale for {nv} of {n} matches",
+        "rang_h2_voor": "Clubs with (so far) presale only", "rang_t_voor": "At these clubs we only saw sales for members or holders. That may mean tickets are hard to get without membership, but also that the general sale is announced later.",
+        "rang_item_voor": "{n} matches, no general sale seen",
+        "rang_h2_band": "How hard is it according to Soccertrippers?", "rang_t_band": "An external rating for a limited number of clubs. We did not determine these ourselves.",
+        "rang_h2_vroeg": "How early do sales start?", "rang_t_vroeg": "This many days before the match sales opened, according to our observations (clubs with at least 2 observations).",
+        "rang_item_vroeg": "about {mediaan} days before ({n} observations)",
+        "rang_h2_weinig": "Not enough data", "rang_t_weinig": "For these clubs we have recorded too few matches with known sale phases:",
+        "rang_faq_q1": "At which clubs is it easy to get tickets?",
+        "rang_faq_a1": "At these clubs we most often saw a general sale without membership: {lijst}. It is an indication based on our observations, not a guarantee that tickets stay available.",
+        "rang_faq_q2": "What is this overview based on?",
+        "rang_faq_a2": "On the sale phases per match that we collect daily from official club sites and store. We check whether there is a general sale (without membership) and how many days before the match sales start. We cannot see whether a match sells out.",
         "wed_h2_koop": "How to buy tickets",
         "wed_tips": 'Explanations of sale phases and what to do if a match is sold out can be found in the <a href="{href}">tips</a>.',
         "wed_meer": "More {club} matches",
@@ -1039,6 +1097,77 @@ def bouw_nieuws(taal, ander, data, toekomst, clubs, slugs, mijn_tips, schrijf, v
 
 
 
+RANG_PAD = {"nl": "kaarten-krijgen/", "en": "getting-tickets/"}
+STAT = {}   # club -> verkoopstatistieken uit data.json + archief (taalonafhankelijk, gevuld in main)
+
+
+def bereken_stat(data, hist):
+    """Per club: welke doelgroepen, hoeveel dagen voor de wedstrijd en hoe vaak er een vrije verkoop was."""
+    recs = dict(hist)
+    for w in data["WEDSTRIJDEN"]:
+        if w.get("fases"):
+            recs[f'{w["club"]}|{w["aftrap"][:10]}|{w["tegen"]}'] = w
+    per_club = {}
+    for r in recs.values():
+        groepen = {}
+        for f in r.get("fases", []):
+            if len(f) > 2 and ("niet vermeld" in f[2] or "onbekend" in f[2]):
+                continue  # doelgroep onbekend: telt niet mee
+            if f[0] not in groepen or f[1] < groepen[f[0]]:
+                groepen[f[0]] = f[1]
+        if not groepen:
+            continue
+        c = per_club.setdefault(r["club"], {"n": 0, "vrij": 0, "g": {}})
+        c["n"] += 1
+        c["vrij"] += "vrij" in groepen
+        for g, start in groepen.items():
+            dagen = (datetime.date.fromisoformat(r["aftrap"][:10]) - datetime.date.fromisoformat(start[:10])).days
+            if dagen >= 0:
+                c["g"].setdefault(g, []).append((dagen, start[11:16] if len(start) > 10 else ""))
+    uit = {}
+    for k, c in per_club.items():
+        groepen = {}
+        for g, lijst in c["g"].items():
+            dagen = sorted(d for d, _ in lijst)
+            tijden = [t for _, t in lijst if t]
+            tijd = ""
+            if tijden:
+                top = max(set(tijden), key=lambda t: (tijden.count(t), t))
+                tijd = top if tijden.count(top) * 2 >= len(tijden) else ""
+            groepen[g] = {"n": len(dagen), "mediaan": dagen[len(dagen) // 2], "tijd": tijd}
+        uit[k] = {"n": c["n"], "vrij": c["vrij"], "groepen": groepen}
+    return uit
+
+
+def verkoop_stappen(st):
+    """De doelgroepen van een club, van vroegste naar laatste verkoopstart."""
+    return sorted(st["groepen"].items(), key=lambda gi: (-gi[1]["mediaan"], gi[0]))
+
+
+def vrij_zin(st):
+    return tr("zo_vrij_ja", nv=st["vrij"], n=st["n"]) if st["vrij"] else tr("zo_vrij_nee")
+
+
+def zo_werkt_html(k, naam):
+    """Sectie 'Zo werkt de kaartverkoop bij ...' en de bijbehorende FAQ-vragen; leeg als er geen gegevens zijn."""
+    st = STAT.get(k)
+    if not st or not st["groepen"]:
+        return "", []
+    items, kort = "", []
+    for g, i in verkoop_stappen(st):
+        groep = tr("g_" + g) if ("g_" + g) in TXT[TAAL] else g
+        regel = tr("zo_stap0", groep=groep) if i["mediaan"] == 0 else tr("zo_stap", groep=groep, dagen=i["mediaan"])
+        if i["tijd"]:
+            regel += tr("zo_tijd", tijd=i["tijd"])
+        regel += tr("zo_n1") if i["n"] == 1 else tr("zo_nn", n=i["n"])
+        items += f"<li>{e(regel)}</li>"
+        kort.append(tr("zo_kort0", groep=groep) if i["mediaan"] == 0 else tr("zo_kort", groep=groep, dagen=i["mediaan"]))
+    intro = tr("zo_intro_1", naam=naam) if st["n"] == 1 else tr("zo_intro_n", naam=naam, n=st["n"])
+    html_ = f"<h2>{e(tr('zo_h2', naam=naam))}</h2><p>{e(intro)}</p><ol>{items}</ol><p>{e(vrij_zin(st))}</p>"
+    faq = [(tr("faq_q_zo", naam=naam), tr("faq_a_zo", stappen="; ".join(kort))), (tr("faq_q_wie", naam=naam), vrij_zin(st))]
+    return html_, faq
+
+
 def bouw_taal(taal, data, tips, index_bron, vandaag, bijgewerkt):
     """Bouw alle pagina's van een taal. Nederlands komt in de hoofdmap, Engels in en/."""
     global TAAL
@@ -1116,10 +1245,14 @@ def bouw_taal(taal, data, tips, index_bron, vandaag, bijgewerkt):
         if sc and sc["n"] >= 2:
             antwoord += tr("ant_schatting", naam=naam, mediaan=sc["mediaan"], n=sc["n"])
         inhoud = f"<h1>{e(tr('club_h1', naam=naam))}</h1><p><strong>{e(antwoord)}</strong></p><p>{e(tr('club_intro', naam=naam, datum=datum(vandaag.date().isoformat(), False)))}</p>{melding_formulier(k, naam)}{MELD_JS if CFG.get("meldingen_url") else ""}"
+        zo_html, zo_faq = zo_werkt_html(k, naam)
         inhoud += f"<h2>{tr('club_h2_wedstrijden')}</h2>" + "".join(kaartje(w, naam, club.get("url", ""), vandaag, href=(f"../../wedstrijd/{WED_SLUG[(k, w['aftrap'][:10])]}/" if (k, w["aftrap"][:10]) in WED_SLUG else None), meld_club=k) for w in wedstrijden)
         if club.get("url"):
             inhoud += "<p>" + tr("club_officieel", url=e(club["url"]), naam=e(naam)) + "</p>"
-        faq = [(tr("faq_q", naam=naam), antwoord), (tr("faq_q_koop", naam=naam), tr("faq_a_koop", naam=naam))]
+        inhoud += zo_html
+        if len(STAT) >= 2:
+            inhoud += "<p>" + tr("zo_rang", href=f"../../{RANG_PAD[taal]}") + "</p>"
+        faq = [(tr("faq_q", naam=naam), antwoord), (tr("faq_q_koop", naam=naam), tr("faq_a_koop", naam=naam))] + zo_faq
         if sc and sc["n"] >= 2:
             faq.append((tr("faq_q_vroeg", naam=naam), tr("faq_a_vroeg", naam=naam, mediaan=sc["mediaan"], n=sc["n"])))
         if meta_nl.get("stadion"):
@@ -1232,6 +1365,43 @@ def bouw_taal(taal, data, tips, index_bron, vandaag, bijgewerkt):
             f'<a href="../../club/{slugs[k]}/">{e(clubs[k]["naam"])}</a>' for k in sorted({k for k, _ in rijen}, key=lambda x: clubs[x]["naam"])) + "</nav>"
         pad = f"competitie/{cs}/"
         schrijf(pad, pagina(tr("comp_titel", comp=comp, site=sitenaam), tr("comp_beschr", comp=comp), pad, inhoud, seo_ld(f"{basis_taal()}/{pad}", tr("comp_titel", comp=comp, site=sitenaam), vandaag.date().isoformat()), nav_html("../../")))
+
+    # ---------- overzicht: makkelijk of moeilijk aan kaarten komen
+    def club_naam_link(k):
+        naam_k = data["CLUBS"].get(k, {}).get("naam", k)
+        return f'<a href="../club/{slugs[k]}/">{e(naam_k)}</a>' if k in slugs else e(naam_k)
+
+    genoeg = {k: st for k, st in STAT.items() if st["n"] >= 2 and k in data["CLUBS"]}
+    if len(genoeg) >= 4:
+        met_vrij = sorted((k for k, st in genoeg.items() if st["vrij"]), key=lambda k: (-genoeg[k]["vrij"] / genoeg[k]["n"], -genoeg[k]["n"], k))
+        zonder = sorted((k for k, st in genoeg.items() if not st["vrij"]), key=lambda k: (-genoeg[k]["n"], k))
+        weinig = sorted((k for k, st in STAT.items() if st["n"] < 2 and k in data["CLUBS"]), key=lambda k: data["CLUBS"][k]["naam"])
+        antwoord = tr("rang_ant", n=len(genoeg), nv=len(met_vrij), nz=len(zonder))
+        inhoud = f"<h1>{e(tr('rang_h1'))}</h1><p><strong>{e(antwoord)}</strong></p><p>{e(tr('rang_intro', datum=datum(vandaag.date().isoformat(), False)))}</p>"
+        inhoud += f"<h2>{tr('rang_h2_vrij')}</h2><p>{e(tr('rang_t_vrij'))}</p><ul>" + "".join(
+            f"<li>{club_naam_link(k)}: {e(tr('rang_item_vrij', nv=genoeg[k]['vrij'], n=genoeg[k]['n']))}</li>" for k in met_vrij) + "</ul>"
+        if zonder:
+            inhoud += f"<h2>{tr('rang_h2_voor')}</h2><p>{e(tr('rang_t_voor'))}</p><ul>" + "".join(
+                f"<li>{club_naam_link(k)}: {e(tr('rang_item_voor', n=genoeg[k]['n']))}</li>" for k in zonder) + "</ul>"
+        banden = [(k, c["band"]) for k, c in data["CLUBS"].items() if c.get("band") in data.get("BANDEN", {})]
+        if banden:
+            volgorde = list(data["BANDEN"])
+            banden.sort(key=lambda kb: (volgorde.index(kb[1]), data["CLUBS"][kb[0]]["naam"]))
+            inhoud += f"<h2>{tr('rang_h2_band')}</h2><p>{e(tr('rang_t_band'))}</p><ul>" + "".join(
+                f"<li>{club_naam_link(k)}: {e(data['BANDEN'][b])}</li>" for k, b in banden) + "</ul>"
+        vroeg = sorted(((k, v) for k, v in data.get("SCHATTING", {}).items() if v["n"] >= 2 and k in data["CLUBS"]), key=lambda kv: (-kv[1]["mediaan"], kv[0]))
+        if vroeg:
+            inhoud += f"<h2>{tr('rang_h2_vroeg')}</h2><p>{e(tr('rang_t_vroeg'))}</p><ul>" + "".join(
+                f"<li>{club_naam_link(k)}: {e(tr('rang_item_vroeg', mediaan=v['mediaan'], n=v['n']))}</li>" for k, v in vroeg) + "</ul>"
+        if weinig:
+            inhoud += f"<h2>{tr('rang_h2_weinig')}</h2><p>{e(tr('rang_t_weinig'))} " + ", ".join(club_naam_link(k) for k in weinig) + "</p>"
+        top = ", ".join(data["CLUBS"][k]["naam"] for k in met_vrij[:5])
+        faq = [(tr("rang_faq_q1"), tr("rang_faq_a1", lijst=top)), (tr("rang_faq_q2"), tr("rang_faq_a2"))]
+        inhoud += faq_html(faq)
+        pad = RANG_PAD[taal]
+        alt = RANG_PAD[ander]
+        schrijf(pad, pagina(tr("rang_titel", site=sitenaam), tr("rang_beschr"), pad, inhoud,
+                            seo_ld(f"{basis_taal()}/{pad}", tr("rang_titel", site=sitenaam), vandaag.date().isoformat(), faq), nav_html("../"), "clubs", alt_pad=alt))
 
     # ---------- tips voor het kopen van kaarten
     mijn_tips = tips[taal]
@@ -1348,6 +1518,7 @@ Laatste gegevenswijziging / last data change: {bijgewerkt}
 - [Over deze site]({basis}/over/) · [About]({basis}/en/over/)
 - Clubpagina: {basis}/club/<club>/ (EN: {basis}/en/club/<club>/): verkoopmomenten per thuiswedstrijd + veelgestelde vragen / sale dates per home match + FAQ
 - Wedstrijdpagina: {basis}/wedstrijd/<club>-<tegenstander>-<datum>/ (EN: {basis}/en/wedstrijd/...): wanneer begint de kaartverkoop voor deze wedstrijd? / when do tickets for this match go on sale?
+- Overzicht makkelijk/moeilijk kaarten krijgen: {basis}/kaarten-krijgen/ (EN: {basis}/en/getting-tickets/)
 - Competitiepagina: {basis}/competitie/<competitie>/ (EN: {basis}/en/competitie/<competition>/)
 - Sitemap: {basis}/sitemap.xml
 
@@ -1377,6 +1548,12 @@ def main():
     for w in data["WEDSTRIJDEN"]:
         if aware(w["aftrap"]).date() >= vandaag.date() and w["club"] in data["CLUBS"]:
             WED_SLUG[(w["club"], w["aftrap"][:10])] = f'{slug(data["CLUBS"][w["club"]]["naam"])}-{slug(w["tegen"])}-{w["aftrap"][:10]}'
+    try:
+        hist = json.loads((ROOT / "historie.json").read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        hist = {}
+    STAT.clear()
+    STAT.update(bereken_stat(data, hist))
     data_en = vertaal.vertaal_data(data)
     (ROOT / "data_en.json").write_text(json.dumps(data_en, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     tips = {"nl": laad_tips("nl"), "en": laad_tips("en")}
