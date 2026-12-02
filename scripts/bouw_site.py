@@ -1,4 +1,3 @@
-#!/usr/bin/env python3
 """Bouwt de losse pagina's voor zoekmachines uit data.json, in het Nederlands (hoofdmap) en in het Engels (map en/).
 
 Per taal: een pagina per club, per competitie, een overzicht van alle clubs, tips, Over en Privacy. Daarnaast de hoofdpagina,
@@ -32,7 +31,6 @@ e = html.escape
 CFG = {}
 TAAL = "nl"
 PAGINAS = []  # (taal, pad, pad in de andere taal of None): voor sitemap en hreflang
-PILOT_COMPS = {"Eredivisie", "Premier League"}  # proef: een eigen pagina per wedstrijd voor deze competities
 WED_SLUG = {}   # (club, datum) -> adres van de wedstrijdpagina; voor beide talen gelijk (gevuld in main)
 
 TXT = {
@@ -93,6 +91,24 @@ TXT = {
         "wed_gestart": "Alle bekende verkoopfasen voor {club} – {tegen} zijn gestart. Kijk op de ticketsite van de club of er nog kaarten zijn.",
         "wed_beschr": "{club} – {tegen} tickets: volgende verkoopmoment {datum}, {label}. Alle verkoopfasen per doelgroep.",
         "wed_beschr_gestart": "Wanneer ging de kaartverkoop voor {club} – {tegen} open? Alle verkoopfasen per doelgroep, dagelijks bijgewerkt.",
+        "wed_open": "De kaartverkoop voor {club} – {tegen} is al open. Kijk op de ticketsite van de club of er nog kaarten zijn.",
+        "wed_volgt": "Voor {club} – {tegen} is nog geen verkoopmoment bekend: de club heeft de kaartverkoop voor deze wedstrijd nog niet bekendgemaakt. Wij werken dit dagelijks bij.",
+        "wed_beschr_open": "{club} – {tegen} tickets: de kaartverkoop is open. Alle verkoopfasen per doelgroep, dagelijks bijgewerkt.",
+        "wed_beschr_volgt": "{club} – {tegen} tickets: de club heeft het verkoopmoment nog niet bekendgemaakt. Wij werken dit dagelijks bij.",
+        "faq_q_koop": "Hoe koop ik kaarten voor {naam}?",
+        "faq_a_koop": "Officiële tickets koop je via de ticketsite van {naam}. Wij verkopen zelf geen kaarten. Vaak is er eerst een voorverkoop voor seizoenkaarthouders of leden en daarna een vrije verkoop; op deze pagina zie je per wedstrijd wanneer welke fase begint.",
+        "faq_q_vroeg": "Hoeveel dagen voor de wedstrijd begint de kaartverkoop van {naam} meestal?",
+        "faq_a_vroeg": "Volgens onze waarnemingen opent {naam} de verkoop meestal ongeveer {mediaan} dagen voor de wedstrijd (op basis van {n} waarnemingen).",
+        "faq_q_stadion": "Waar speelt {naam} zijn thuiswedstrijden?",
+        "faq_a_stadion": "{naam} speelt zijn thuiswedstrijden in {stadion}{stad}.",
+        "faq_stad": " in {stad}",
+        "faq_q_meld": "Hoe krijg ik een melding als de kaartverkoop van {naam} bekend is?",
+        "faq_a_meld": "Laat je e-mailadres achter via het formulier op deze pagina. Je krijgt dan een e-mail zodra er een nieuw verkoopmoment bekend is. Dat is gratis en je kunt je altijd weer afmelden.",
+        "faq_q_wed_wanneer": "Wanneer begint de kaartverkoop voor {club} – {tegen}?",
+        "faq_q_wed_waar": "Wanneer wordt {club} – {tegen} gespeeld?",
+        "faq_a_wed_waar": "{club} – {tegen} staat gepland op {datum} ({comp}){plaats}.",
+        "faq_plaats": ", in {stadion}",
+        "faq_q_wed_koop": "Waar koop ik tickets voor {club} – {tegen}?",
         "wed_h2_koop": "Zo koop je tickets",
         "wed_tips": 'Uitleg over verkoopfases en wat je doet als een wedstrijd is uitverkocht vind je bij de <a href="{href}">tips</a>.',
         "wed_meer": "Meer wedstrijden van {club}",
@@ -175,6 +191,24 @@ TXT = {
         "wed_gestart": "All known sale phases for {club} vs {tegen} have started. Check the club's ticket site to see whether tickets are still available.",
         "wed_beschr": "{club} vs {tegen} tickets: next on sale date {datum}, {label}. All sale phases per audience.",
         "wed_beschr_gestart": "When did ticket sales for {club} vs {tegen} open? All sale phases per audience, updated daily.",
+        "wed_open": "Ticket sales for {club} vs {tegen} are already open. Check the club's ticket site to see whether tickets are still available.",
+        "wed_volgt": "No on-sale date is known yet for {club} vs {tegen}: the club has not announced ticket sales for this match. We update this daily.",
+        "wed_beschr_open": "{club} vs {tegen} tickets: ticket sales are open. All sale phases per audience, updated daily.",
+        "wed_beschr_volgt": "{club} vs {tegen} tickets: the club has not announced the on-sale date yet. We update this daily.",
+        "faq_q_koop": "How do I buy tickets for {naam}?",
+        "faq_a_koop": "Buy official tickets through the {naam} ticket site. We do not sell tickets ourselves. There is often a presale for season ticket holders or members first, followed by a general sale; on this page you can see for each match when each phase starts.",
+        "faq_q_vroeg": "How many days before the match do ticket sales for {naam} usually start?",
+        "faq_a_vroeg": "According to our observations, {naam} usually opens sales about {mediaan} days before the match (based on {n} observations).",
+        "faq_q_stadion": "Where does {naam} play its home matches?",
+        "faq_a_stadion": "{naam} plays its home matches at {stadion}{stad}.",
+        "faq_stad": " in {stad}",
+        "faq_q_meld": "How do I get notified when ticket sales for {naam} are announced?",
+        "faq_a_meld": "Leave your e-mail address using the form on this page. You will then receive an e-mail as soon as a new sale moment is known. It is free and you can unsubscribe at any time.",
+        "faq_q_wed_wanneer": "When do ticket sales start for {club} vs {tegen}?",
+        "faq_q_wed_waar": "When is {club} vs {tegen} played?",
+        "faq_a_wed_waar": "{club} vs {tegen} is scheduled for {datum} ({comp}){plaats}.",
+        "faq_plaats": ", at {stadion}",
+        "faq_q_wed_koop": "Where do I buy tickets for {club} vs {tegen}?",
         "wed_h2_koop": "How to buy tickets",
         "wed_tips": 'Explanations of sale phases and what to do if a match is sold out can be found in the <a href="{href}">tips</a>.',
         "wed_meer": "More {club} matches",
@@ -452,6 +486,11 @@ def seo_ld(url, titel, gecontroleerd, faq=None):
         lijst.append({"@context": "https://schema.org", "@type": "FAQPage",
                       "mainEntity": [{"@type": "Question", "name": v, "acceptedAnswer": {"@type": "Answer", "text": a}} for v, a in faq]})
     return '<script type="application/ld+json">' + json.dumps(lijst, ensure_ascii=False) + "</script>"
+
+
+def faq_html(faq):
+    """Zichtbaar FAQ-blok; dezelfde vragen gaan als FAQPage in de schema.org-gegevens."""
+    return f"<h2>{tr('faq')}</h2>" + "".join(f"<h3>{e(v)}</h3><p>{e(a)}</p>" for v, a in faq)
 
 
 def pagina(titel, beschrijving, pad, inhoud, jsonld="", nav="", actief="", alt_pad="=", terug=True):
@@ -1061,7 +1100,15 @@ def bouw_taal(taal, data, tips, index_bron, vandaag, bijgewerkt):
         inhoud += f"<h2>{tr('club_h2_wedstrijden')}</h2>" + "".join(kaartje(w, naam, club.get("url", ""), vandaag, href=(f"../../wedstrijd/{WED_SLUG[(k, w['aftrap'][:10])]}/" if (k, w["aftrap"][:10]) in WED_SLUG else None), meld_club=k) for w in wedstrijden)
         if club.get("url"):
             inhoud += "<p>" + tr("club_officieel", url=e(club["url"]), naam=e(naam)) + "</p>"
-        inhoud += f"<h2>{tr('faq')}</h2><h3>{e(tr('faq_q', naam=naam))}</h3><p>{e(antwoord)}</p>"
+        faq = [(tr("faq_q", naam=naam), antwoord), (tr("faq_q_koop", naam=naam), tr("faq_a_koop", naam=naam))]
+        if sc and sc["n"] >= 2:
+            faq.append((tr("faq_q_vroeg", naam=naam), tr("faq_a_vroeg", naam=naam, mediaan=sc["mediaan"], n=sc["n"])))
+        if meta_nl.get("stadion"):
+            stad = tr("faq_stad", stad=meta_nl["stad"]) if meta_nl.get("stad") else ""
+            faq.append((tr("faq_q_stadion", naam=naam), tr("faq_a_stadion", naam=naam, stadion=meta_nl["stadion"], stad=stad)))
+        if CFG.get("meldingen_url"):
+            faq.append((tr("faq_q_meld", naam=naam), tr("faq_a_meld")))
+        inhoud += faq_html(faq)
         if verhaal.strip():
             inhoud += "<h2>" + e(tr("club_over", naam=naam)) + "</h2>" + mini_markdown(verhaal)
         pad = f"club/{slugs[k]}/"
@@ -1075,7 +1122,7 @@ def bouw_taal(taal, data, tips, index_bron, vandaag, bijgewerkt):
                                "location": {"@type": "Place", "name": meta_nl["stadion"],
                                             "address": {"@type": "PostalAddress", "addressLocality": meta_nl.get("stad", "")}}})
             jsonld = '<script type="application/ld+json">' + json.dumps(events, ensure_ascii=False) + "</script>"
-        jsonld += seo_ld(url, tr("club_titel", naam=naam, site=sitenaam), vandaag.date().isoformat(), [(tr("faq_q", naam=naam), antwoord)])
+        jsonld += seo_ld(url, tr("club_titel", naam=naam, site=sitenaam), vandaag.date().isoformat(), faq)
         beschrijving = tr("club_beschr", naam=naam)
         if volgende and len(volgende[1]) > 2 and volgende[1][2]:
             beschrijving = tr("club_beschr_volgende", naam=naam, datum=datum(volgende[1][1]), label=volgende[1][2])
@@ -1083,7 +1130,7 @@ def bouw_taal(taal, data, tips, index_bron, vandaag, bijgewerkt):
                 beschrijving = beschrijving[:157].rsplit(" ", 1)[0] + "..."
         schrijf(pad, pagina(tr("club_titel", naam=naam, site=sitenaam), beschrijving, pad, inhoud, jsonld, nav_html("../../"), "clubs"))
 
-    # ---------- wedstrijdpagina's (proef: Eredivisie en Premier League, alleen wedstrijden met bekende verkoopfases)
+    # ---------- wedstrijdpagina's (alle komende thuiswedstrijden, ook als het verkoopmoment nog niet bekend is)
     wmap = UIT / "wedstrijd"
     gebouwd = set()
     for k, club in clubs.items():
@@ -1105,13 +1152,19 @@ def bouw_taal(taal, data, tips, index_bron, vandaag, bijgewerkt):
                 beschrijving = tr("wed_beschr", club=naam, tegen=w["tegen"], datum=datum(volgende_w[1]), label=label)
                 if len(beschrijving) > 160:
                     beschrijving = beschrijving[:157].rsplit(" ", 1)[0] + "..."
-            else:
+            elif w.get("nu"):
+                antwoord = tr("wed_open", club=naam, tegen=w["tegen"])
+                beschrijving = tr("wed_beschr_open", club=naam, tegen=w["tegen"])
+            elif w.get("fases"):
                 antwoord = tr("wed_gestart", club=naam, tegen=w["tegen"])
                 beschrijving = tr("wed_beschr_gestart", club=naam, tegen=w["tegen"])
+            else:
+                antwoord = tr("wed_volgt", club=naam, tegen=w["tegen"])
+                beschrijving = tr("wed_beschr_volgt", club=naam, tegen=w["tegen"])
             inhoud = f"<h1>{e(tr('wed_h1', club=naam, tegen=w['tegen']))}</h1>"
             inhoud += f"<p>{e(tr('wed_intro', comp=w['comp'], datum=datum(w['aftrap']), bij=datum(vandaag.date().isoformat(), False)))}</p>"
             inhoud += f"<p><strong>{e(antwoord)}</strong></p>"
-            inhoud += kaartje(w, naam, club.get("url", ""), vandaag)
+            inhoud += kaartje(w, naam, club.get("url", ""), vandaag, meld_club=k) + (MELD_JS if CFG.get("meldingen_url") else "")
             inhoud += f"<h2>{tr('wed_h2_koop')}</h2>"
             if club.get("url"):
                 inhoud += "<p>" + tr("club_officieel", url=e(club["url"]), naam=e(naam)) + "</p>"
@@ -1127,7 +1180,12 @@ def bouw_taal(taal, data, tips, index_bron, vandaag, bijgewerkt):
                       "eventStatus": "https://schema.org/EventScheduled", "url": f"{basis_taal()}/{pad}",
                       "location": {"@type": "Place", "name": meta_nl["stadion"], "address": {"@type": "PostalAddress", "addressLocality": meta_nl.get("stad", "")}}}
                 jsonld = '<script type="application/ld+json">' + json.dumps(ev, ensure_ascii=False) + "</script>"
-            jsonld += seo_ld(f"{basis_taal()}/{pad}", tr("wed_titel", club=naam, tegen=w["tegen"], site=sitenaam), vandaag.date().isoformat())
+            plaats = tr("faq_plaats", stadion=meta_nl["stadion"]) if meta_nl.get("stadion") else ""
+            faq = [(tr("faq_q_wed_wanneer", club=naam, tegen=w["tegen"]), antwoord),
+                   (tr("faq_q_wed_waar", club=naam, tegen=w["tegen"]), tr("faq_a_wed_waar", club=naam, tegen=w["tegen"], datum=datum(w["aftrap"]), comp=w["comp"], plaats=plaats)),
+                   (tr("faq_q_wed_koop", club=naam, tegen=w["tegen"]), tr("faq_a_koop", naam=naam))]
+            inhoud += faq_html(faq)
+            jsonld += seo_ld(f"{basis_taal()}/{pad}", tr("wed_titel", club=naam, tegen=w["tegen"], site=sitenaam), vandaag.date().isoformat(), faq)
             schrijf(pad, pagina(tr("wed_titel", club=naam, tegen=w["tegen"], site=sitenaam), beschrijving, pad, inhoud, jsonld, nav_html("../../"), "clubs"))
     # Pagina's van wedstrijden die niet meer in de lijst staan (gespeeld of verwijderd): stuur door naar de clubpagina
     if wmap.exists():
@@ -1150,7 +1208,7 @@ def bouw_taal(taal, data, tips, index_bron, vandaag, bijgewerkt):
         rijen.sort(key=lambda kw: kw[1]["aftrap"])
         cs = slug(comp)
         inhoud = f"<h1>{e(tr('comp_h1', comp=comp))}</h1><p>{e(tr('comp_intro', comp=comp, datum=datum(vandaag.date().isoformat(), False)))}</p>"
-        inhoud += "".join(kaartje(w, clubs[k]["naam"], "", vandaag) for k, w in rijen[:40])
+        inhoud += "".join(kaartje(w, clubs[k]["naam"], "", vandaag, href=(f"../../wedstrijd/{WED_SLUG[(k, w['aftrap'][:10])]}/" if (k, w["aftrap"][:10]) in WED_SLUG else None)) for k, w in rijen[:40])
         inhoud += f'<p class="mute">{tr("comp_meer")}</p><nav class="clubs">' + "".join(
             f'<a href="../../club/{slugs[k]}/">{e(clubs[k]["naam"])}</a>' for k in sorted({k for k, _ in rijen}, key=lambda x: clubs[x]["naam"])) + "</nav>"
         pad = f"competitie/{cs}/"
@@ -1239,7 +1297,12 @@ def schrijf_sitemap(lms):
         regels.append(f"<url><loc>{e(url)}</loc><lastmod>{lms}</lastmod>{extra}</url>\n")
     (ROOT / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" '
                                       'xmlns:xhtml="http://www.w3.org/1999/xhtml">\n' + "".join(regels) + "</urlset>\n", encoding="utf-8")
-    (ROOT / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {basis}/sitemap.xml\n", encoding="utf-8")
+    ai_bots = ["OAI-SearchBot", "ChatGPT-User", "GPTBot", "PerplexityBot", "Perplexity-User", "ClaudeBot", "Claude-SearchBot", "Claude-User",
+               "Google-Extended", "Applebot-Extended", "Bingbot"]
+    robots = "# Alle zoekmachines en AI-assistenten zijn welkom. / All search engines and AI assistants are welcome.\n"
+    robots += "".join(f"User-agent: {b}\nAllow: /\n\n" for b in ai_bots)
+    robots += f"User-agent: *\nAllow: /\n\nSitemap: {basis}/sitemap.xml\n"
+    (ROOT / "robots.txt").write_text(robots, encoding="utf-8")
     return len(gezien)
 
 
@@ -1263,7 +1326,10 @@ Laatste gegevenswijziging / last data change: {bijgewerkt}
 - [Nieuws (NL)]({basis}/nieuws/) · [News (EN)]({basis}/en/nieuws/)
 - [Tips (NL)]({basis}/tips/) · [Tips (EN)]({basis}/en/tips/)
 - [Over deze site]({basis}/over/) · [About]({basis}/en/over/)
-- Clubpagina: {basis}/club/<club>/ (EN: {basis}/en/club/<club>/)
+- Clubpagina: {basis}/club/<club>/ (EN: {basis}/en/club/<club>/): verkoopmomenten per thuiswedstrijd + veelgestelde vragen / sale dates per home match + FAQ
+- Wedstrijdpagina: {basis}/wedstrijd/<club>-<tegenstander>-<datum>/ (EN: {basis}/en/wedstrijd/...): wanneer begint de kaartverkoop voor deze wedstrijd? / when do tickets for this match go on sale?
+- Competitiepagina: {basis}/competitie/<competitie>/ (EN: {basis}/en/competitie/<competition>/)
+- Sitemap: {basis}/sitemap.xml
 
 ## Competities / Competitions
 {", ".join(comps)}
@@ -1289,7 +1355,7 @@ def main():
     idx = ROOT / "index.html"
     index_bron = idx.read_text(encoding="utf-8") if idx.exists() else ""
     for w in data["WEDSTRIJDEN"]:
-        if w["comp"] in PILOT_COMPS and w.get("fases") and aware(w["aftrap"]).date() >= vandaag.date() and w["club"] in data["CLUBS"]:
+        if aware(w["aftrap"]).date() >= vandaag.date() and w["club"] in data["CLUBS"]:
             WED_SLUG[(w["club"], w["aftrap"][:10])] = f'{slug(data["CLUBS"][w["club"]]["naam"])}-{slug(w["tegen"])}-{w["aftrap"][:10]}'
     data_en = vertaal.vertaal_data(data)
     (ROOT / "data_en.json").write_text(json.dumps(data_en, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
