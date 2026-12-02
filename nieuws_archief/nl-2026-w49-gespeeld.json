@@ -130,7 +130,7 @@
   "aftrap": "2026-12-02T18:00",
   "stadion": "BayArena",
   "stad": "Leverkusen",
-  "status": "Kaartverkoop is open",
+  "status": "Verkoopinfo volgt",
   "waarom": [
    "Bekerwedstrijd: de winnaar gaat door, dus het is alles of niets.",
    "Gespeeld in BayArena (Leverkusen)."
@@ -274,6 +274,20 @@
   ]
  },
  {
+  "k": "aston-villa",
+  "naam": "Aston Villa",
+  "tegen": "More Info Everton",
+  "comp": "Premier League",
+  "aftrap": "2026-12-02T21:15",
+  "stadion": "Villa Park",
+  "stad": "Birmingham",
+  "status": "Verkoop is gestart",
+  "waarom": [
+   "Ook zonder lidmaatschap te koop (vrije verkoop).",
+   "Gespeeld in Villa Park (Birmingham)."
+  ]
+ },
+ {
   "k": "brentford",
   "naam": "Brentford",
   "tegen": "Arsenal",
@@ -352,7 +366,7 @@
   "aftrap": "2026-12-04T20:00",
   "stadion": "BUKO Stadion",
   "stad": "Velsen-Zuid",
-  "status": "Verkoop is gestart",
+  "status": "Kaartverkoop is open",
   "waarom": [
    "Ook zonder lidmaatschap te koop (vrije verkoop).",
    "Gespeeld in BUKO Stadion (Velsen-Zuid)."
@@ -721,8 +735,9 @@
   "aftrap": "2026-12-06T13:30",
   "stadion": "Volkswagen Arena",
   "stad": "Wolfsburg",
-  "status": "Verkoop is gestart",
+  "status": "Verkoop start woensdag 2 december 2026 om 09:45",
   "waarom": [
+   "Ook zonder lidmaatschap te koop (vrije verkoop).",
    "Gespeeld in Volkswagen Arena (Wolfsburg)."
   ]
  },
@@ -857,6 +872,19 @@
   "stadion": "San Siro",
   "stad": "Milaan",
   "status": "Verkoopinfo volgt",
+  "waarom": [
+   "Gespeeld in San Siro (Milaan)."
+  ]
+ },
+ {
+  "k": "milan",
+  "naam": "AC Milan",
+  "tegen": "Parma",
+  "comp": "Serie A",
+  "aftrap": "2026-12-06T20:45",
+  "stadion": "San Siro",
+  "stad": "Milaan",
+  "status": "Kaartverkoop is open",
   "waarom": [
    "Gespeeld in San Siro (Milaan)."
   ]

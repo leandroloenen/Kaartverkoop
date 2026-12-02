@@ -275,6 +275,38 @@
   ]
  },
  {
+  "k": "brentford",
+  "naam": "Brentford",
+  "tegen": "Arsenal",
+  "comp": "Premier League",
+  "aftrap": "2026-12-02T21:15",
+  "stadion": "Gtech Community Stadium",
+  "stad": "Londen",
+  "moment": "2026-12-01T14:00",
+  "label": "All my bees members with 75+ taps",
+  "waarom": [
+   "Stadsderby: beide clubs komen uit Londen.",
+   "Te combineren met Tottenham Hotspur - Fulham in Londen op donderdag 3 december.",
+   "Gespeeld in Gtech Community Stadium (Londen)."
+  ]
+ },
+ {
+  "k": "brentford",
+  "naam": "Brentford",
+  "tegen": "Arsenal",
+  "comp": "Premier League",
+  "aftrap": "2026-12-02T21:15",
+  "stadion": "Gtech Community Stadium",
+  "stad": "Londen",
+  "moment": "2026-12-01T16:00",
+  "label": "Season ticket and premium seat holders (+1 extra ticket)",
+  "waarom": [
+   "Stadsderby: beide clubs komen uit Londen.",
+   "Te combineren met Tottenham Hotspur - Fulham in Londen op donderdag 3 december.",
+   "Gespeeld in Gtech Community Stadium (Londen)."
+  ]
+ },
+ {
   "k": "sunderland",
   "naam": "Sunderland",
   "tegen": "Liverpool",
@@ -290,6 +322,21 @@
   ]
  },
  {
+  "k": "wolfsburg",
+  "naam": "VfL Wolfsburg",
+  "tegen": "1. FC Magdeburg",
+  "comp": "2. Bundesliga",
+  "aftrap": "2026-12-06T13:30",
+  "stadion": "Volkswagen Arena",
+  "stad": "Wolfsburg",
+  "moment": "2026-12-02T09:45",
+  "label": "Vrije verkoop",
+  "waarom": [
+   "Ook zonder lidmaatschap te koop (vrije verkoop).",
+   "Gespeeld in Volkswagen Arena (Wolfsburg)."
+  ]
+ },
+ {
   "k": "leeds",
   "naam": "Leeds United",
   "tegen": "Fulham",
@@ -301,6 +348,21 @@
   "label": "Fase 3: loting opent voor alle leden",
   "waarom": [
    "Gespeeld in Elland Road (Leeds)."
+  ]
+ },
+ {
+  "k": "real-madrid",
+  "naam": "Real Madrid",
+  "tegen": "Osasuna",
+  "comp": "La Liga",
+  "aftrap": "2026-12-13T21:00",
+  "stadion": "Santiago Bernabéu",
+  "stad": "Madrid",
+  "moment": "2026-12-02T11:00",
+  "label": "Leden zonder seizoenkaart (20% korting)",
+  "waarom": [
+   "Ook zonder lidmaatschap te koop (vrije verkoop).",
+   "Gespeeld in Santiago Bernabéu (Madrid)."
   ]
  },
  {
@@ -335,6 +397,21 @@
   ]
  },
  {
+  "k": "real-madrid",
+  "naam": "Real Madrid",
+  "tegen": "Osasuna",
+  "comp": "La Liga",
+  "aftrap": "2026-12-13T21:00",
+  "stadion": "Santiago Bernabéu",
+  "stad": "Madrid",
+  "moment": "2026-12-03T11:00",
+  "label": "Madridistas Platinum/Premium",
+  "waarom": [
+   "Ook zonder lidmaatschap te koop (vrije verkoop).",
+   "Gespeeld in Santiago Bernabéu (Madrid)."
+  ]
+ },
+ {
   "k": "everton",
   "naam": "Everton",
   "tegen": "Sunderland",
@@ -346,6 +423,36 @@
   "label": "Forever Blue leden: verkoopvenster",
   "waarom": [
    "Gespeeld in Hill Dickinson Stadium (Liverpool)."
+  ]
+ },
+ {
+  "k": "real-madrid",
+  "naam": "Real Madrid",
+  "tegen": "Osasuna",
+  "comp": "La Liga",
+  "aftrap": "2026-12-13T21:00",
+  "stadion": "Santiago Bernabéu",
+  "stad": "Madrid",
+  "moment": "2026-12-04T09:00",
+  "label": "Vrije verkoop",
+  "waarom": [
+   "Ook zonder lidmaatschap te koop (vrije verkoop).",
+   "Gespeeld in Santiago Bernabéu (Madrid)."
+  ]
+ },
+ {
+  "k": "feyenoord",
+  "naam": "Feyenoord",
+  "tegen": "PSV",
+  "comp": "Eredivisie",
+  "aftrap": "2027-01-10T14:30",
+  "stadion": "Kuip",
+  "stad": "Rotterdam",
+  "moment": "2026-12-04T12:00",
+  "label": "Leden Het Legioen / Junior Kameraadjes (max. 1 ticket)",
+  "waarom": [
+   "Te combineren met Sparta Rotterdam - Excelsior in Rotterdam op zaterdag 9 januari.",
+   "Gespeeld in Kuip (Rotterdam)."
   ]
  },
  {
