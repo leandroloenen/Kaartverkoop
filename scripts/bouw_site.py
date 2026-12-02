@@ -466,6 +466,25 @@ function meldKnop(r,c){return r.info&&!r.nu?`<div class="note"><a href="club/${s
 """
 
 
+INDEX_WED_FUNCTIE = """function slugNaamW(t){return t.normalize("NFKD").replace(/[^\\x00-\\x7F]/g,"").toLowerCase().replace(/\\./g,"").replace(/[^a-z0-9]+/g,"-").replace(/^-+|-+$/g,"")}
+function wedKop(c,w,af){const t=c.naam+" \u2013 "+w.tegen;const n=new Date();n.setHours(0,0,0,0);if(af<n)return t;return `<a class="matchlink" href="wedstrijd/${slugNaamW(c.naam)}-${slugNaamW(w.tegen)}-${w.aftrap.slice(0,10)}/">${t}</a>`}
+"""
+
+
+def patch_index_wedstrijd(s):
+    """Maak op de hoofdpagina de wedstrijdtitel een link naar de wedstrijdpagina (alleen voor komende wedstrijden). Mag vaker draaien."""
+    if "function wedKop(" in s:
+        return s
+    oud = '<div class="match">${c.naam} \u2013 ${r.w.tegen}</div>'.replace("\\u2013", "\u2013")
+    oud = '<div class="match">${c.naam} – ${r.w.tegen}</div>'
+    if oud not in s or "function toon(){" not in s or "</style>" not in s:
+        print("LET OP: wedstrijdlinks niet op de hoofdpagina gezet (onderdeel niet gevonden)")
+        return s
+    s = s.replace(oud, '<div class="match">${wedKop(c,r.w,af)}</div>', 1)
+    s = s.replace("function toon(){", INDEX_WED_FUNCTIE + "function toon(){", 1)
+    return s.replace("</style>", ".match a{color:inherit;text-decoration:none}.match a:hover{text-decoration:underline}</style>", 1)
+
+
 def patch_index_meld(s):
     """Zet op de hoofdpagina bij 'Verkoopinfo volgt' een knop die naar het meldingenformulier op de clubpagina springt."""
     if "function meldKnop" in s:
@@ -1263,6 +1282,7 @@ def bouw_taal(taal, data, tips, index_bron, vandaag, bijgewerkt):
         tag = f"<!--GA-->{analytics_tag('')}<!--/GA-->"
         s = re.sub(r"<!--GA-->.*?<!--/GA-->", lambda m: tag, s, flags=re.S) if "<!--GA-->" in s else s.replace("</head>", tag + "</head>", 1)
         s = re.sub(r"<!--CLUBS-->.*?<!--/CLUBS-->", lambda m: blok, s, flags=re.S) if "<!--CLUBS-->" in s else s.replace("</main>", blok + "</main>", 1)
+        s = patch_index_wedstrijd(s)
         if CFG.get("meldingen_url"):
             s = patch_index_meld(s)
         nblok = f"<!--NIEUWS-->{nieuws_home}<!--/NIEUWS-->"
