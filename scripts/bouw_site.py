@@ -138,6 +138,7 @@ TXT = {
         "rang_faq_a1": "Bij deze clubs zagen we het vaakst een vrije verkoop zonder lidmaatschap: {lijst}. Het is een indicatie op basis van onze waarnemingen, geen garantie dat er kaarten beschikbaar blijven.",
         "rang_faq_q2": "Waar is dit overzicht op gebaseerd?",
         "rang_faq_a2": "Op de verkoopfases per wedstrijd die we dagelijks van de officiële clubsites verzamelen en bewaren. We kijken of er een vrije verkoop is (zonder lidmaatschap) en hoeveel dagen voor de wedstrijd de verkoop begint. Of een wedstrijd uitverkocht raakt, zien we niet.",
+        "club_pagina": "Clubpagina {naam}",
         "wed_h2_koop": "Zo koop je tickets",
         "wed_tips": 'Uitleg over verkoopfases en wat je doet als een wedstrijd is uitverkocht vind je bij de <a href="{href}">tips</a>.',
         "wed_meer": "Meer wedstrijden van {club}",
@@ -267,6 +268,7 @@ TXT = {
         "rang_faq_a1": "At these clubs we most often saw a general sale without membership: {lijst}. It is an indication based on our observations, not a guarantee that tickets stay available.",
         "rang_faq_q2": "What is this overview based on?",
         "rang_faq_a2": "On the sale phases per match that we collect daily from official club sites and store. We check whether there is a general sale (without membership) and how many days before the match sales start. We cannot see whether a match sells out.",
+        "club_pagina": "Club page {naam}",
         "wed_h2_koop": "How to buy tickets",
         "wed_tips": 'Explanations of sale phases and what to do if a match is sold out can be found in the <a href="{href}">tips</a>.',
         "wed_meer": "More {club} matches",
@@ -436,20 +438,25 @@ def mini_markdown(tekst):
 
 
 def lees_verhaal(pad):
+    """Lees een .md-bestand met kopgegevens (titel, beschrijving, ...) tussen --- regels. Tegen Windows-regeleinden en BOM bestand."""
     if not pad.exists():
         return {}, ""
-    tekst = pad.read_text(encoding="utf-8")
+    tekst = pad.read_text(encoding="utf-8").lstrip("\ufeff").replace("\r\n", "\n").replace("\r", "\n")
     meta = {}
-    m = re.match(r"^---\n(.*?)\n---\n(.*)$", tekst, re.S)
+    m = re.match(r"^\s*---[ \t]*\n(.*?)\n---[ \t]*(?:\n(.*))?$", tekst, re.S)
     if m:
         for regel in m.group(1).splitlines():
             k, _, v = regel.partition(":")
-            meta[k.strip()] = v.strip()
-        tekst = m.group(2)
+            v = v.strip()
+            if len(v) > 1 and v[0] == v[-1] and v[0] in "\"'":
+                v = v[1:-1]
+            if k.strip():
+                meta[k.strip().lower()] = v
+        tekst = m.group(2) or ""
     return meta, tekst
 
 
-def kaartje(w, club_naam, club_url, vandaag, href=None, meld_club=None):
+def kaartje(w, club_naam, club_url, vandaag, href=None, meld_club=None, club_pag=None):
     aftrap = datum(w["aftrap"])
     labels = ""
     if w.get("nu"):
@@ -465,6 +472,8 @@ def kaartje(w, club_naam, club_url, vandaag, href=None, meld_club=None):
     if str(w.get("bron", "")).startswith("http"):
         bron_dom = re.sub(r"^https?://(www\.)?", "", w["bron"]).split("/")[0]
         noot += f'<div class="mute" style="font-size:.85rem">{tr("bron_lbl")}: <a href="{e(w["bron"])}" rel="noopener nofollow">{e(bron_dom)}</a></div>'
+    if club_pag:
+        noot += f'<div class="mute" style="font-size:.85rem"><a href="{e(club_pag)}">{e(tr("club_pagina", naam=club_naam))}</a></div>'
     if meld_club and w.get("info") and not w.get("fases") and not w.get("nu"):
         noot += melding_formulier(meld_club, club_naam, w["tegen"], w["aftrap"][:10])
     titel = f'{e(club_naam)} – {e(w["tegen"])}'
@@ -541,6 +550,24 @@ def patch_index_wedstrijd(s):
     s = s.replace(oud, '<div class="match">${wedKop(c,r.w,af)}</div>', 1)
     s = s.replace("function toon(){", INDEX_WED_FUNCTIE + "function toon(){", 1)
     return s.replace("</style>", ".match a{color:inherit;text-decoration:none}.match a:hover{text-decoration:underline}</style>", 1)
+
+
+INDEX_CLUB_FUNCTIE = """function slugClub(t){return t.normalize("NFKD").replace(/[^\\x00-\\x7F]/g,"").toLowerCase().replace(/\\./g,"").replace(/[^a-z0-9]+/g,"-").replace(/^-+|-+$/g,"")}
+function clubLink(c){const s=slugClub(c.naam);return CLUBPAG.has(s)?`<a href="club/${s}/">${LANG==="en"?"Club page ":"Clubpagina "}${c.naam}</a>`:""}
+"""
+
+
+def patch_index_clubpagina(s, clubslugs):
+    """Zet op elke wedstrijdkaart op de hoofdpagina ook een link naar de eigen clubpagina. De lijst met bestaande clubpagina's wordt elke run ververst."""
+    lijst = "const CLUBPAG=new Set(" + json.dumps(sorted(clubslugs)) + ");/*CLUBPAG*/"
+    if "/*CLUBPAG*/" in s:
+        return re.sub(r"const CLUBPAG=new Set\(.*?\);/\*CLUBPAG\*/", lambda m: lijst, s, flags=re.S)
+    oud = "${L.ticketpagina}${c.naam}</a></div></div>"
+    if oud not in s or "function toon(){" not in s:
+        print("LET OP: clubpaginalink niet op de hoofdpagina gezet (onderdeel niet gevonden)")
+        return s
+    s = s.replace(oud, "${L.ticketpagina}${c.naam}</a>${clubLink(c)}</div></div>", 1)
+    return s.replace("function toon(){", lijst + "\n" + INDEX_CLUB_FUNCTIE + "function toon(){", 1)
 
 
 def patch_index_meld(s):
@@ -728,8 +755,21 @@ def laad_tips(taal):
             volgorde = int(meta.get("volgorde", "99"))
         except ValueError:
             volgorde = 99
-        lijst.append({"stem": pad.stem, "slug": meta.get("slug") or slug(re.sub(r"^\d+-", "", pad.stem)), "titel": meta.get("titel") or pad.stem,
-                      "beschrijving": meta.get("beschrijving", ""), "volgorde": volgorde, "tekst": tekst})
+        titel = meta.get("titel", "")
+        if not titel:  # geen kopgegevens: gebruik de eerste kop (# ...) of maak een titel van de bestandsnaam
+            kop = re.match(r"^\s*#\s+(.+?)\s*\n", tekst)
+            if kop:
+                titel, tekst = kop.group(1), tekst[kop.end():]
+            else:
+                titel = re.sub(r"^\d+-", "", pad.stem).replace("-", " ").capitalize()
+        beschrijving = meta.get("beschrijving", "")
+        if not beschrijving:  # eerste alinea, ingekort
+            alinea = next((b for b in re.split(r"\n\s*\n", tekst.strip()) if b.strip() and not b.lstrip().startswith(("#", "-", "*", "|"))), "")
+            beschrijving = re.sub(r"[*_`]|\[(.*?)\]\(.*?\)", lambda m_: m_.group(1) or "", " ".join(alinea.split()))
+            if len(beschrijving) > 155:
+                beschrijving = beschrijving[:152].rsplit(" ", 1)[0] + "..."
+        lijst.append({"stem": pad.stem, "slug": meta.get("slug") or slug(re.sub(r"^\d+-", "", pad.stem)), "titel": titel,
+                      "beschrijving": beschrijving, "volgorde": volgorde, "tekst": tekst})
     lijst.sort(key=lambda x: (x["volgorde"], x["titel"]))
     return lijst
 
@@ -1360,7 +1400,7 @@ def bouw_taal(taal, data, tips, index_bron, vandaag, bijgewerkt):
         rijen.sort(key=lambda kw: kw[1]["aftrap"])
         cs = slug(comp)
         inhoud = f"<h1>{e(tr('comp_h1', comp=comp))}</h1><p>{e(tr('comp_intro', comp=comp, datum=datum(vandaag.date().isoformat(), False)))}</p>"
-        inhoud += "".join(kaartje(w, clubs[k]["naam"], "", vandaag, href=(f"../../wedstrijd/{WED_SLUG[(k, w['aftrap'][:10])]}/" if (k, w["aftrap"][:10]) in WED_SLUG else None)) for k, w in rijen[:40])
+        inhoud += "".join(kaartje(w, clubs[k]["naam"], "", vandaag, href=(f"../../wedstrijd/{WED_SLUG[(k, w['aftrap'][:10])]}/" if (k, w["aftrap"][:10]) in WED_SLUG else None), club_pag=f"../../club/{slugs[k]}/") for k, w in rijen[:40])
         inhoud += f'<p class="mute">{tr("comp_meer")}</p><nav class="clubs">' + "".join(
             f'<a href="../../club/{slugs[k]}/">{e(clubs[k]["naam"])}</a>' for k in sorted({k for k, _ in rijen}, key=lambda x: clubs[x]["naam"])) + "</nav>"
         pad = f"competitie/{cs}/"
@@ -1453,6 +1493,7 @@ def bouw_taal(taal, data, tips, index_bron, vandaag, bijgewerkt):
         s = re.sub(r"<!--GA-->.*?<!--/GA-->", lambda m: tag, s, flags=re.S) if "<!--GA-->" in s else s.replace("</head>", tag + "</head>", 1)
         s = re.sub(r"<!--CLUBS-->.*?<!--/CLUBS-->", lambda m: blok, s, flags=re.S) if "<!--CLUBS-->" in s else s.replace("</main>", blok + "</main>", 1)
         s = patch_index_wedstrijd(s)
+        s = patch_index_clubpagina(s, set(slugs.values()))
         if CFG.get("meldingen_url"):
             s = patch_index_meld(s)
         nblok = f"<!--NIEUWS-->{nieuws_home}<!--/NIEUWS-->"
