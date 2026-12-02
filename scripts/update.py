@@ -27,6 +27,7 @@ import fixtures  # noqa: E402
 from clubs import tekst as _tekst  # noqa: E402
 
 DATA = Path(__file__).resolve().parent.parent / "data.json"
+HISTORIE = Path(__file__).resolve().parent.parent / "historie.json"
 
 
 def zonder_accenten(tekst):
@@ -89,6 +90,31 @@ def bereken_schatting(wedstrijden):
         lijst.sort()
         uit[club] = {"n": len(lijst), "mediaan": lijst[len(lijst) // 2], "min": lijst[0], "max": lijst[-1]}
     return uit
+
+
+def werk_historie_bij(wedstrijden):
+    """Bewaar elke wedstrijd waarvan we verkoopfases zagen, ook als die later uit de lijst verdwijnt.
+    Daaruit rekent bouw_site.py statistieken uit (hoeveel dagen vooraf, welke doelgroepen, vrije verkoop of niet)."""
+    try:
+        oud = json.loads(HISTORIE.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        oud = {}
+    nieuw = dict(oud)
+    vandaag = datetime.date.today().isoformat()
+    for w in wedstrijden:
+        if not w.get("fases") and not w.get("nu"):
+            continue
+        sleutel = f'{w["club"]}|{w["aftrap"][:10]}|{w["tegen"]}'
+        rec = oud.get(sleutel, {})
+        fases = {(f[0], f[1]): f for f in rec.get("fases", [])}  # oude fases blijven staan, ook als de club ze van de site haalt
+        for f in w.get("fases", []):
+            fases[(f[0], f[1])] = f
+        nieuw[sleutel] = {"club": w["club"], "tegen": w["tegen"], "comp": w.get("comp", ""), "aftrap": w["aftrap"],
+                          "fases": sorted(fases.values(), key=lambda f: f[1]),
+                          "eerst_gezien": rec.get("eerst_gezien", vandaag), "eerst_nu": w.get("eerst_nu") or rec.get("eerst_nu")}
+    if nieuw != oud:
+        HISTORIE.write_text(json.dumps(nieuw, ensure_ascii=False, sort_keys=True, indent=0), encoding="utf-8")
+        print(f"historie.json bijgewerkt ({len(nieuw)} wedstrijden in het archief)")
 
 
 def heeft_verkoop(w):
@@ -226,6 +252,10 @@ def main():
         for m in meldingen:
             print(f"[meldingen] verkoopmoment nu bekend: {m['naam']} - {m['tegen']} op {m['aftrap'][:10]}")
     data["SCHATTING"] = bereken_schatting(wedstrijden)
+    try:
+        werk_historie_bij(wedstrijden)
+    except Exception as fout:  # noqa: BLE001
+        print(f"[historie] WAARSCHUWING: archief niet bijgewerkt ({str(fout).splitlines()[0][:150]})")
     if json.dumps(data, sort_keys=True) != origineel:
         data["bijgewerkt"] = datetime.date.today().isoformat()
         DATA.write_text(json.dumps(data, ensure_ascii=False, indent=1), encoding="utf-8")
