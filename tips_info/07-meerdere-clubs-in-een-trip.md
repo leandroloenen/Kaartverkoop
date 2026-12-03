@@ -4,7 +4,7 @@ beschrijving: Welke steden en regio's in Europa zijn ideaal voor een voetbalweek
 volgorde: 7
 slug: meerdere-clubs-in-een-trip
 ---
-Een voetbalreis is extra de moeite waard als je er meer dan één wedstrijd uit haalt. In sommige regio's liggen de stadions zo dicht bij elkaar dat je in één weekend twee, soms zelfs drie wedstrijden kunt bezoeken. Hieronder eerst de klassiekers, daarna een overzicht van meer regio's, en tot slot hoe je zoiets slim plant.
+Een voetbalreis is extra de moeite waard als je er meer dan één wedstrijd uit haalt. In sommige regio's liggen de stadions zo dicht bij elkaar dat je in één weekend twee, soms zelfs drie wedstrijden kunt bezoeken. Hieronder eerst de klassiekers, daarna een overzicht van meer regio's, en tot slot hoe je zoiets slim plant. Meer combinaties vind je in deel 2 over [wedstrijden combineren in Nederland](/tips/wedstrijden-combineren-in-nederland/) en deel 3 over [combinaties in Engeland, Spanje, Italië, Frankrijk, Duitsland en Portugal](/tips/wedstrijden-combineren-in-europa/).
 
 ## Manchester en Liverpool
 
@@ -16,7 +16,7 @@ In het Ruhrgebied liggen de steden en stadions dicht bij elkaar en is het openba
 
 ## Noord-Italië
 
-Rond Milaan liggen meer clubs dan je denkt. [Internazionale](/club/internazionale/) en [AC Milan](/club/ac-milan/) delen San Siro en spelen dus nooit op hetzelfde moment thuis, maar je kunt ze in dezelfde reis combineren met [Atalanta](/club/atalanta/) in Bergamo en [Como 1907](/club/como-1907/) aan het meer van Como. Beide steden liggen ongeveer 50 kilometer van Milaan en zijn met de trein te bereiken in zo'n driekwartier tot een uur. Ook [AC Monza](/club/ac-monza/) ligt vlakbij. Een weekend met een wedstrijd in Milaan, een in Bergamo en daar tussendoor een middag aan het meer is een van de leukste voetbalcombinaties van Europa.
+Rond Milaan liggen meer clubs dan je denkt. [Internazionale](/club/inter/) en [AC Milan](/club/ac-milan/) delen San Siro en spelen dus nooit op hetzelfde moment thuis, maar je kunt ze in dezelfde reis combineren met [Atalanta](/club/atalanta/) in Bergamo en [Como 1907](/club/como-1907/) aan het meer van Como. Beide steden liggen ongeveer 50 kilometer van Milaan en zijn met de trein te bereiken in zo'n driekwartier tot een uur. Ook [AC Monza](/club/ac-monza/) ligt vlakbij. Een weekend met een wedstrijd in Milaan, een in Bergamo en daar tussendoor een middag aan het meer is een van de leukste voetbalcombinaties van Europa.
 
 ## Londen
 
