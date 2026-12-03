@@ -1,23 +1,23 @@
 ---
-naam: Internazionale
+naam: Inter
 stad: Milaan
 stadion: San Siro
 land: Italië
 ---
 ## Het stadion
-San Siro, officieel Stadio Giuseppe Meazza (circa 75.000 plaatsen), ligt in het westen van Milaan en is een van de bekendste stadions van Europa. Het stadion heeft drie ringen met steile tribunes en opvallende ronde trappentorens aan de buitenkant. Het wordt gedeeld met AC Milan en heeft een imposant, bijna monumentaal karakter. Er is een museum en een stadiontour waarbij je tot aan het veld komt. Er worden plannen gemaakt voor een nieuw stadion, dus controleer de actuele situatie.
+Het Stadio Giuseppe Meazza, beter bekend als San Siro (circa 75.800 plaatsen), opende in 1926 en ligt in het westen van Milaan. Inter deelt het stadion met AC Milan. Het is een van de meest legendarische stadions van Europa, met drie ringen, steile tribunes en de spiraalvormige trappen aan de buitenkant. De blauw-zwarte kleuren van Inter zie je op de Curva Nord en overal in het stadion. Naast de wedstrijden is er een museum met rondleidingen.
 
 ## De wedstrijdbeleving
-De sfeer bij Inter is trots en luid, met de Curva Nord als hart van de fanatieke supporters. Het stadion kleurt blauw en zwart en op Europese avonden is de sfeer indrukwekkend. De Derby della Madonnina tegen Milan is een van de meest spectaculaire wedstrijden in het voetbal.
+De sfeer in San Siro is groots en intens. De Curva Nord zingt de hele wedstrijd, vult het stadion met vlaggen, vuurwerk en choreografieën, en de rest van de tribunes zingt mee. Bij de Derby della Madonnina tegen AC Milan, bij Europese avonden en bij duels met Juventus staat het stadion op zijn kop.
 
 ## Bereikbaarheid
-Met metrolijn 5 (lila) naar San Siro Stadio, of tram 16 vanaf het centrum.
+Het stadion ligt ongeveer 6 km van het centrum van Milaan. Je neemt de metro (lijn M5) naar San Siro Stadio en loopt het laatste stuk; ook tram 16 rijdt in de buurt. Met de auto is parkeren duur en lastig.
 
 ## Kaarten kopen
-Via de officiële clubsite. Voor de derby tegen Milan en grote avonden erg lastig; voor andere wedstrijden vaak beter haalbaar. Stadiontours zijn een goed alternatief.
+Via de officiële clubsite. Kaarten zijn voor veel wedstrijden goed te krijgen, maar de prijzen zijn hoog. Voor de Derby della Madonnina, Juventus en Europese toppers zijn ze snel uitverkocht en duur.
 
 ## De stad
-Zie Milan: de Duomo, de Galleria Vittorio Emanuele II, La Scala, het Castello Sforzesco en de Navigli.
+Milaan heeft de Duomo, de Galleria Vittorio Emanuele II, het Castello Sforzesco, Het Laatste Avondmaal van Da Vinci, het operahuis La Scala en de Navigli. Het is een wereldstad voor mode, design en eten.
 
 ## Waarom een bezoek de moeite waard is
-Inter is een van de grote namen in het voetbal en speelt in een van de beroemdste stadions ter wereld. De wedstrijd is vaak spectaculair en de sfeer is groots. Milaan biedt mode, kunst, architectuur en uitstekende restaurants, dus je maakt er een complete stedentrip van. Wie San Siro wil zien voor het verandert, doet er goed aan niet lang te wachten.
+Inter is een van de grootste clubs van Italië en een stadion waar de geschiedenis van het Europese voetbal tastbaar is. De sfeer is intens, de wedstrijd is een spektakel en Milaan is een stad met veel cultuur, mode en eetcultuur. Je combineert de wedstrijd makkelijk met een stedentrip. Wie één echte Italiaanse voetbalavond wil meemaken, kiest Inter.
