@@ -11,6 +11,9 @@ ZELF_HOOFDLETTERS = {"FC", "SC", "SV", "TSG", "FSV", "AS", "AC", "RB", "BSC", "A
 SPECIAAL = {"vfb": "VfB", "vfl": "VfL", "m'gladbach": "M'gladbach"}
 
 
+LAATSTE = {"tekst": ""}  # de laatst gelezen paginatekst; update.py bewaart die als een club niets (bruikbaars) oplevert
+
+
 def haal_tekst(pagina, testbestand="", locale="nl-NL"):
     """Geef de zichtbare tekst van een pagina. Met testbestand lezen we dat in plaats van de site."""
     if testbestand:
@@ -29,7 +32,9 @@ def haal_tekst(pagina, testbestand="", locale="nl-NL"):
             for _ in range(3):  # scrollen zodat lange lijsten volledig laden
                 page.evaluate("window.scrollTo(0, document.body.scrollHeight)")
                 page.wait_for_timeout(1200)
-            return page.inner_text("body")
+            tekst = page.inner_text("body")
+            LAATSTE["tekst"] = "ADRES: " + pagina + "\n\n" + tekst
+            return tekst
         finally:
             browser.close()
 
