@@ -775,8 +775,13 @@ def laad_tips(taal):
 
 
 def verhaal_voor(k, naam, taal):
+    namen = []
     for sleutel in (k, slug(naam)):
-        meta, tekst = lees_verhaal(ROOT / MAPPEN[taal]["clubs"] / f"{sleutel}.md")
+        if taal == "en":
+            namen.append(f"{sleutel}-en")  # Engelse bestanden mogen <sleutel>-en.md heten; dat is onderscheidend bij het uploaden
+        namen.append(sleutel)
+    for bestand in namen:
+        meta, tekst = lees_verhaal(ROOT / MAPPEN[taal]["clubs"] / f"{bestand}.md")
         if tekst.strip():
             return meta, tekst
     return {}, ""
