@@ -770,6 +770,11 @@ def laad_tips(taal):
                 beschrijving = beschrijving[:152].rsplit(" ", 1)[0] + "..."
         lijst.append({"stem": pad.stem, "slug": meta.get("slug") or slug(re.sub(r"^\d+-", "", pad.stem)), "titel": titel,
                       "beschrijving": beschrijving, "volgorde": volgorde, "tekst": tekst})
+    uniek = {}
+    for t in lijst:  # twee bestanden met dezelfde slug: het bestand met -en in de naam wint (handig bij het uploaden van Engelse versies)
+        if t["slug"] not in uniek or t["stem"].endswith("-en"):
+            uniek[t["slug"]] = t
+    lijst = list(uniek.values())
     lijst.sort(key=lambda x: (x["volgorde"], x["titel"]))
     return lijst
 
