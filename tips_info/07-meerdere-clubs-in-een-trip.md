@@ -1,5 +1,5 @@
 ---
-titel: Meerdere wedstrijden in één trip combineren
+titel: Wedstrijden combineren in één trip
 beschrijving: Welke steden en regio's in Europa zijn ideaal voor een voetbalweekend met twee wedstrijden, en hoe plan je dat slim - Manchester en Liverpool, het Ruhrgebied, Noord-Italië, Londen, Lissabon en meer.
 volgorde: 7
 slug: meerdere-clubs-in-een-trip
