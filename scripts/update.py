@@ -117,6 +117,21 @@ def werk_historie_bij(wedstrijden):
         print(f"historie.json bijgewerkt ({len(nieuw)} wedstrijden in het archief)")
 
 
+DIAGNOSE = Path(__file__).resolve().parent / "diagnose"
+
+
+def bewaar_diagnose(club):
+    """Bewaar de tekst die we net van de clubpagina lazen, zodat we kunnen zien waarom er niets (of te weinig) uit kwam."""
+    tekst = _tekst.LAATSTE.get("tekst", "")
+    if not tekst:
+        return
+    try:
+        DIAGNOSE.mkdir(exist_ok=True)
+        (DIAGNOSE / f"{club}.txt").write_text(tekst[:30000], encoding="utf-8")
+    except OSError:
+        pass
+
+
 def heeft_verkoop(w):
     return bool(w.get("fases")) or bool(w.get("nu"))
 
@@ -173,12 +188,15 @@ def main():
         oud_auto = [w for w in wedstrijden if w.get("auto") and w["club"] == club]
         rest = [w for w in wedstrijden if not (w.get("auto") and w["club"] == club)]
 
+        _tekst.LAATSTE["tekst"] = ""
         try:
             nieuw = module.haal_op()
         except Exception as fout:  # noqa: BLE001
+            bewaar_diagnose(club)
             print(f"[{club}] WAARSCHUWING: ophalen mislukt ({str(fout).splitlines()[0][:150]}); oude gegevens blijven staan")
             continue
         if not nieuw:
+            bewaar_diagnose(club)
             print(f"[{club}] WAARSCHUWING: geen wedstrijden gevonden; oude gegevens blijven staan")
             continue
 
@@ -203,9 +221,18 @@ def main():
                 if sleutel(w) not in nu_k and w["aftrap"][:10] >= datetime.date.today().isoformat():
                     toe.append(w)
 
-        if len(oud_auto) >= 4 and len(toe) < len(oud_auto) / 2:
-            print(f"[{club}] WAARSCHUWING: ineens veel minder wedstrijden ({len(toe)} i.p.v. {len(oud_auto)}); oude gegevens blijven staan")
-            continue
+        vandaag_k = datetime.date.today().isoformat()
+        oud_toekomst = [w for w in oud_auto if w["aftrap"][:10] >= vandaag_k]  # gespeelde wedstrijden tellen niet mee
+        if len(oud_toekomst) >= 4 and len(toe) < len(oud_toekomst) / 2:
+            # Waarschijnlijk las de pagina maar een deel (of is de opmaak veranderd). Wat we wel lazen werkt
+            # we bij; de overige toekomstige wedstrijden houden we vast tot de pagina ze weer laat zien.
+            bewaar_diagnose(club)
+            print(f"[{club}] WAARSCHUWING: ineens veel minder wedstrijden ({len(toe)} i.p.v. {len(oud_toekomst)}); "
+                  f"gevonden wedstrijden bijgewerkt, de rest van de oude gegevens blijft staan")
+            nu_dagen = {dag(w) for w in toe}
+            for w in oud_toekomst:
+                if dag(w) not in nu_dagen:
+                    toe.append(w)
 
         nieuwe_dagen = {dag(w) for w in toe}
         for k, m in handm.items():  # handmatige invoer zonder tijd die de club niet meer noemt
