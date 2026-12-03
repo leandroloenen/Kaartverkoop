@@ -337,6 +337,51 @@
   ]
  },
  {
+  "k": "ado",
+  "naam": "ADO Den Haag",
+  "tegen": "Telstar",
+  "comp": "Eredivisie",
+  "aftrap": "2027-01-10T14:30",
+  "stadion": "Bingoal Stadion",
+  "stad": "Den Haag",
+  "moment": "2026-12-02T10:00",
+  "label": "ADO Den Haag+ and ADO Den Haag Kids",
+  "waarom": [
+   "Available without a membership (general sale).",
+   "Played at Bingoal Stadion (Den Haag)."
+  ]
+ },
+ {
+  "k": "ado",
+  "naam": "ADO Den Haag",
+  "tegen": "PEC Zwolle",
+  "comp": "Eredivisie",
+  "aftrap": "2027-01-16T20:00",
+  "stadion": "Bingoal Stadion",
+  "stad": "Den Haag",
+  "moment": "2026-12-02T10:00",
+  "label": "ADO Den Haag+ and ADO Den Haag Kids",
+  "waarom": [
+   "Available without a membership (general sale).",
+   "Played at Bingoal Stadion (Den Haag)."
+  ]
+ },
+ {
+  "k": "ado",
+  "naam": "ADO Den Haag",
+  "tegen": "Go Ahead Eagles",
+  "comp": "Eredivisie",
+  "aftrap": "2027-01-30T18:45",
+  "stadion": "Bingoal Stadion",
+  "stad": "Den Haag",
+  "moment": "2026-12-02T10:00",
+  "label": "ADO Den Haag+ and ADO Den Haag Kids",
+  "waarom": [
+   "Available without a membership (general sale).",
+   "Played at Bingoal Stadion (Den Haag)."
+  ]
+ },
+ {
   "k": "leeds",
   "naam": "Leeds United",
   "tegen": "Fulham",
@@ -363,6 +408,20 @@
   "waarom": [
    "Available without a membership (general sale).",
    "Played at Santiago Bernabéu (Madrid)."
+  ]
+ },
+ {
+  "k": "benfica",
+  "naam": "SL Benfica",
+  "tegen": "OFI Crete",
+  "comp": "Europa League",
+  "aftrap": "2026-12-10T21:00",
+  "stadion": "",
+  "stad": "",
+  "moment": "2026-12-02T16:00",
+  "label": "General sale",
+  "waarom": [
+   "Available without a membership (general sale)."
   ]
  },
  {
@@ -410,6 +469,18 @@
    "Available without a membership (general sale).",
    "Played at Santiago Bernabéu (Madrid)."
   ]
+ },
+ {
+  "k": "benfica",
+  "naam": "SL Benfica",
+  "tegen": "SC Braga",
+  "comp": "Primeira Liga",
+  "aftrap": "2026-12-14T21:15",
+  "stadion": "",
+  "stad": "",
+  "moment": "2026-12-03T16:00",
+  "label": "Members",
+  "waarom": []
  },
  {
   "k": "everton",
@@ -469,5 +540,17 @@
    "Available without a membership (general sale).",
    "Played at Allianz Stadium (Turijn)."
   ]
+ },
+ {
+  "k": "benfica",
+  "naam": "SL Benfica",
+  "tegen": "SC Braga",
+  "comp": "Primeira Liga",
+  "aftrap": "2026-12-14T21:15",
+  "stadion": "",
+  "stad": "",
+  "moment": "2026-12-04T16:00",
+  "label": "Registered supporters and Casa Benfica members",
+  "waarom": []
  }
 ]

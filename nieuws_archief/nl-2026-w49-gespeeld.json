@@ -354,7 +354,6 @@
   "status": "Kaartverkoop is open",
   "waarom": [
    "Stadsderby: beide clubs komen uit Londen.",
-   "Te combineren met Brentford - Arsenal in Londen op woensdag 2 december.",
    "Gespeeld in Tottenham Hotspur Stadium (Londen)."
   ]
  },
@@ -735,7 +734,7 @@
   "aftrap": "2026-12-06T13:30",
   "stadion": "Volkswagen Arena",
   "stad": "Wolfsburg",
-  "status": "Verkoop start woensdag 2 december 2026 om 09:45",
+  "status": "Verkoop is gestart",
   "waarom": [
    "Ook zonder lidmaatschap te koop (vrije verkoop).",
    "Gespeeld in Volkswagen Arena (Wolfsburg)."
@@ -828,9 +827,8 @@
   "aftrap": "2026-12-06T16:45",
   "stadion": "Bingoal Stadion",
   "stad": "Den Haag",
-  "status": "Kaartverkoop is open",
+  "status": "Verkoopinfo volgt",
   "waarom": [
-   "Ook zonder lidmaatschap te koop (vrije verkoop).",
    "Gespeeld in Bingoal Stadion (Den Haag)."
   ]
  },

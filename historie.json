@@ -1,0 +1,4989 @@
+{
+"acf-fiorentina|2026-12-07|Cagliari": {
+"aftrap": "2026-12-07T20:45",
+"club": "acf-fiorentina",
+"comp": "Serie A",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [
+[
+"clubkaart",
+"2026-11-17T10:00",
+"InViola Premium Card-houders"
+],
+[
+"vrij",
+"2026-11-25T10:00",
+"Vrije verkoop"
+],
+[
+"vrij",
+"2026-12-07T09:00",
+"Wedstrijddag (tarief op de dag zelf)"
+]
+],
+"tegen": "Cagliari"
+},
+"ado|2027-01-10|Telstar": {
+"aftrap": "2027-01-10T14:30",
+"club": "ado",
+"comp": "Eredivisie",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": "2026-12-03",
+"fases": [
+[
+"clubkaart",
+"2026-12-02T10:00",
+"ADO Den Haag+ en ADO Den Haag Kids"
+],
+[
+"vrij",
+"2026-12-09T10:00",
+"Reguliere kaartverkoop"
+]
+],
+"tegen": "Telstar"
+},
+"ado|2027-01-16|PEC Zwolle": {
+"aftrap": "2027-01-16T20:00",
+"club": "ado",
+"comp": "Eredivisie",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": "2026-12-03",
+"fases": [
+[
+"clubkaart",
+"2026-12-02T10:00",
+"ADO Den Haag+ en ADO Den Haag Kids"
+],
+[
+"vrij",
+"2026-12-09T10:00",
+"Reguliere kaartverkoop"
+]
+],
+"tegen": "PEC Zwolle"
+},
+"ado|2027-01-30|Go Ahead Eagles": {
+"aftrap": "2027-01-30T18:45",
+"club": "ado",
+"comp": "Eredivisie",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": "2026-12-03",
+"fases": [
+[
+"clubkaart",
+"2026-12-02T10:00",
+"ADO Den Haag+ en ADO Den Haag Kids"
+],
+[
+"vrij",
+"2026-12-09T10:00",
+"Reguliere kaartverkoop"
+]
+],
+"tegen": "Go Ahead Eagles"
+},
+"ajax|2026-10-31|AZ": {
+"aftrap": "2026-10-31T21:00",
+"club": "ajax",
+"comp": "Eredivisie",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [
+[
+"seizoen",
+"2026-09-22T10:00"
+],
+[
+"lid",
+"2026-09-23T10:00",
+"Leden Supportersvereniging Ajax"
+],
+[
+"clubkaart",
+"2026-09-24T10:00"
+],
+[
+"vrij",
+"2026-09-25T10:00",
+"Vrije verkoop (geverifieerd account)"
+]
+],
+"tegen": "AZ"
+},
+"ajax|2026-11-22|ADO Den Haag": {
+"aftrap": "2026-11-22T14:30",
+"club": "ajax",
+"comp": "Eredivisie",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [
+[
+"seizoen",
+"2026-09-22T10:00"
+],
+[
+"lid",
+"2026-09-23T10:00",
+"Leden Supportersvereniging Ajax"
+],
+[
+"clubkaart",
+"2026-09-24T10:00"
+]
+],
+"tegen": "ADO Den Haag"
+},
+"ajax|2026-12-06|FC Utrecht": {
+"aftrap": "2026-12-06T14:30",
+"club": "ajax",
+"comp": "Eredivisie",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [
+[
+"seizoen",
+"2026-09-22T10:00"
+],
+[
+"lid",
+"2026-09-23T10:00",
+"Leden Supportersvereniging Ajax"
+],
+[
+"clubkaart",
+"2026-09-24T10:00"
+]
+],
+"tegen": "FC Utrecht"
+},
+"ajax|2026-12-13|SC Cambuur": {
+"aftrap": "2026-12-13T20:00",
+"club": "ajax",
+"comp": "Eredivisie",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [
+[
+"seizoen",
+"2026-09-22T10:00"
+],
+[
+"lid",
+"2026-09-23T10:00",
+"Leden Supportersvereniging Ajax"
+],
+[
+"clubkaart",
+"2026-09-24T10:00"
+],
+[
+"vrij",
+"2026-09-25T10:00",
+"Vrije verkoop (geverifieerd account)"
+]
+],
+"tegen": "SC Cambuur"
+},
+"anderlecht|2026-12-10|Hoffenheim": {
+"aftrap": "2026-12-10T18:45",
+"club": "anderlecht",
+"comp": "Europa League",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [],
+"tegen": "Hoffenheim"
+},
+"anderlecht|2026-12-13|Charleroi": {
+"aftrap": "2026-12-13T13:30",
+"club": "anderlecht",
+"comp": "Jupiler Pro League",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [],
+"tegen": "Charleroi"
+},
+"anderlecht|2026-12-27|Sint-Truiden": {
+"aftrap": "2026-12-27T13:30",
+"club": "anderlecht",
+"comp": "Jupiler Pro League",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [],
+"tegen": "Sint-Truiden"
+},
+"aston-villa|2026-12-05|Crystal Palace": {
+"aftrap": "2026-12-05T16:00",
+"club": "aston-villa",
+"comp": "Premier League",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [
+[
+"lid",
+"2026-11-09T10:30",
+"Leden (volwassenen en junioren)"
+],
+[
+"vrij",
+"2026-11-23T10:30",
+"Vrije verkoop"
+]
+],
+"tegen": "Crystal Palace"
+},
+"aston-villa|2026-12-08|Paris Saint-Germain": {
+"aftrap": "2026-12-08T21:00",
+"club": "aston-villa",
+"comp": "Champions League",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [
+[
+"seizoen",
+"2026-11-16T10:30",
+"Seizoenkaarthouders"
+],
+[
+"lid",
+"2026-11-20T10:30",
+"Leden (volwassenen en junioren)"
+]
+],
+"tegen": "Paris Saint-Germain"
+},
+"aston-villa|2026-12-26|Leeds United": {
+"aftrap": "2026-12-26T13:30",
+"club": "aston-villa",
+"comp": "Premier League",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [
+[
+"lid",
+"2026-11-30T10:30",
+"Leden (volwassenen en junioren)"
+]
+],
+"tegen": "Leeds United"
+},
+"az|2026-12-05|PSV": {
+"aftrap": "2026-12-05T20:00",
+"club": "az",
+"comp": "Eredivisie",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": "2026-11-13",
+"fases": [],
+"tegen": "PSV"
+},
+"az|2026-12-10|Sturm Graz": {
+"aftrap": "2026-12-10T18:45",
+"club": "az",
+"comp": "Europa League",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": "2026-11-06",
+"fases": [],
+"tegen": "Sturm Graz"
+},
+"az|2026-12-13|N.E.C.": {
+"aftrap": "2026-12-13T16:45",
+"club": "az",
+"comp": "Eredivisie",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": "2026-11-09",
+"fases": [],
+"tegen": "N.E.C."
+},
+"barcelona|2026-12-05|Celta de Vigo": {
+"aftrap": "2026-12-05T21:00",
+"club": "barcelona",
+"comp": "La Liga",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [],
+"tegen": "Celta de Vigo"
+},
+"barcelona|2026-12-08|Manchester City": {
+"aftrap": "2026-12-08T21:00",
+"club": "barcelona",
+"comp": "Champions League",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [],
+"tegen": "Manchester City"
+},
+"barcelona|2026-12-19|Real Sociedad": {
+"aftrap": "2026-12-19T21:00",
+"club": "barcelona",
+"comp": "La Liga",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [],
+"tegen": "Real Sociedad"
+},
+"barcelona|2027-01-16|Elche": {
+"aftrap": "2027-01-16",
+"club": "barcelona",
+"comp": "La Liga",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": "2026-11-10",
+"fases": [],
+"tegen": "Elche"
+},
+"barcelona|2027-01-27|Como 1907": {
+"aftrap": "2027-01-27T21:00",
+"club": "barcelona",
+"comp": "Champions League",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [],
+"tegen": "Como 1907"
+},
+"barcelona|2027-01-30|Valencia CF": {
+"aftrap": "2027-01-30",
+"club": "barcelona",
+"comp": "La Liga",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": "2026-11-10",
+"fases": [],
+"tegen": "Valencia CF"
+},
+"barcelona|2027-02-20|Levante": {
+"aftrap": "2027-02-20",
+"club": "barcelona",
+"comp": "La Liga",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": "2026-11-10",
+"fases": [],
+"tegen": "Levante"
+},
+"barcelona|2027-03-06|Real Betis": {
+"aftrap": "2027-03-06",
+"club": "barcelona",
+"comp": "La Liga",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": "2026-11-10",
+"fases": [],
+"tegen": "Real Betis"
+},
+"barcelona|2027-03-13|Deportivo de La Coruña": {
+"aftrap": "2027-03-13",
+"club": "barcelona",
+"comp": "La Liga",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": "2026-11-10",
+"fases": [],
+"tegen": "Deportivo de La Coruña"
+},
+"barcelona|2027-04-03|Sevilla": {
+"aftrap": "2027-04-03",
+"club": "barcelona",
+"comp": "La Liga",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": "2026-11-10",
+"fases": [],
+"tegen": "Sevilla"
+},
+"barcelona|2027-04-17|Espanyol": {
+"aftrap": "2027-04-17",
+"club": "barcelona",
+"comp": "La Liga",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": "2026-11-10",
+"fases": [],
+"tegen": "Espanyol"
+},
+"barcelona|2027-05-01|Osasuna": {
+"aftrap": "2027-05-01",
+"club": "barcelona",
+"comp": "La Liga",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": "2026-11-10",
+"fases": [],
+"tegen": "Osasuna"
+},
+"benfica|2026-12-10|OFI Crete": {
+"aftrap": "2026-12-10T21:00",
+"club": "benfica",
+"comp": "Europa League",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": "2026-12-03",
+"fases": [
+[
+"lid",
+"2026-11-13T16:00",
+"Leden"
+],
+[
+"clubkaart",
+"2026-11-14T16:00",
+"Geregistreerde supporters"
+],
+[
+"vrij",
+"2026-12-02T16:00",
+"Algemene verkoop"
+]
+],
+"tegen": "OFI Crete"
+},
+"benfica|2026-12-14|SC Braga": {
+"aftrap": "2026-12-14T21:15",
+"club": "benfica",
+"comp": "Primeira Liga",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [
+[
+"lid",
+"2026-12-03T16:00",
+"Leden"
+],
+[
+"clubkaart",
+"2026-12-04T16:00",
+"Geregistreerde supporters en Casa Benfica-leden"
+]
+],
+"tegen": "SC Braga"
+},
+"betis|2026-11-28|Rayo Vallecano": {
+"aftrap": "2026-11-28T14:00",
+"club": "betis",
+"comp": "La Liga",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": "2026-11-10",
+"fases": [],
+"tegen": "Rayo Vallecano"
+},
+"betis|2026-12-09|Como": {
+"aftrap": "2026-12-09T18:45",
+"club": "betis",
+"comp": "Champions League",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": "2026-11-11",
+"fases": [],
+"tegen": "Como"
+},
+"bournemouth|2026-12-19|Coventry City": {
+"aftrap": "2026-12-19T16:00",
+"club": "bournemouth",
+"comp": "Premier League",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [
+[
+"lid",
+"2026-11-03T11:00",
+"Leden met 27+ thuispunten"
+],
+[
+"lid",
+"2026-11-05T11:00",
+"Leden met 21+ thuispunten"
+],
+[
+"lid",
+"2026-11-08T11:00",
+"Leden met 15+ thuispunten"
+],
+[
+"lid",
+"2026-11-10T11:00",
+"Leden met Cherry Tuesday (1+ thuispunten)"
+]
+],
+"tegen": "Coventry City"
+},
+"bournemouth|2027-01-02|Aston Villa": {
+"aftrap": "2027-01-02T18:30",
+"club": "bournemouth",
+"comp": "Premier League",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [
+[
+"lid",
+"2026-11-24T11:00",
+"Leden met 28+ thuispunten"
+],
+[
+"lid",
+"2026-11-26T11:00",
+"Leden met 22+ thuispunten"
+],
+[
+"lid",
+"2026-11-29T11:00",
+"Leden met 16+ thuispunten"
+],
+[
+"lid",
+"2026-12-01T11:00",
+"Leden met Cherry Tuesday (1+ thuispunten)"
+]
+],
+"tegen": "Aston Villa"
+},
+"brentford|2026-12-05|Manchester City": {
+"aftrap": "2026-12-05T21:00",
+"club": "brentford",
+"comp": "Premier League",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": "2026-11-06",
+"fases": [
+[
+"lid",
+"2026-11-04T15:00",
+"All my bees members with 300+ taps"
+],
+[
+"lid",
+"2026-11-05T15:00",
+"All my bees members with 30+ taps"
+]
+],
+"tegen": "Manchester City"
+},
+"brentford|2026-12-19|Newcastle United": {
+"aftrap": "2026-12-19T13:30",
+"club": "brentford",
+"comp": "Premier League",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": "2026-11-18",
+"fases": [
+[
+"lid",
+"2026-11-17T15:00",
+"All members with 300+ taps"
+],
+[
+"lid",
+"2026-11-19T15:00",
+"All members with 30+ taps"
+]
+],
+"tegen": "Newcastle United"
+},
+"brentford|2027-01-02|Crystal Palace": {
+"aftrap": "2027-01-02T16:00",
+"club": "brentford",
+"comp": "Premier League",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": "2026-11-30",
+"fases": [
+[
+"lid",
+"2026-11-30T15:00",
+"All my bees members"
+]
+],
+"tegen": "Crystal Palace"
+},
+"bvb|2026-10-27|Werder Bremen": {
+"aftrap": "2026-10-27T20:45",
+"club": "bvb",
+"comp": "DFB-Pokal",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [
+[
+"lid",
+"2026-09-25T12:00",
+"Leden (BVB-Mitglieder)"
+],
+[
+"vrij",
+"2026-09-28T12:00"
+]
+],
+"tegen": "Werder Bremen"
+},
+"bvb|2026-11-07|SV Elversberg": {
+"aftrap": "2026-11-07T15:30",
+"club": "bvb",
+"comp": "Bundesliga",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [
+[
+"lid",
+"2026-10-08T12:00",
+"Leden (BVB-Mitglieder)"
+],
+[
+"vrij",
+"2026-10-09T12:00"
+]
+],
+"tegen": "SV Elversberg"
+},
+"bvb|2026-11-29|Bayer Leverkusen": {
+"aftrap": "2026-11-29T19:30",
+"club": "bvb",
+"comp": "Bundesliga",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [
+[
+"lid",
+"2026-10-12T12:00",
+"Leden (BVB-Mitglieder)"
+],
+[
+"vrij",
+"2026-10-13T12:00"
+]
+],
+"tegen": "Bayer Leverkusen"
+},
+"bvb|2026-12-09|Inter Mailand": {
+"aftrap": "2026-12-09T21:00",
+"club": "bvb",
+"comp": "Champions League",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [
+[
+"lid",
+"2026-10-30T12:00",
+"Leden (BVB-Mitglieder) (max. 4 tickets)"
+]
+],
+"tegen": "Inter Mailand"
+},
+"bvb|2026-12-12|FC Augsburg": {
+"aftrap": "2026-12-12T15:30",
+"club": "bvb",
+"comp": "Bundesliga",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [
+[
+"lid",
+"2026-11-09T12:00",
+"Leden (BVB-Mitglieder) (max. 6 tickets)"
+]
+],
+"tegen": "FC Augsburg"
+},
+"bvb|2027-01-08|FSV Mainz 05": {
+"aftrap": "2027-01-08T20:30",
+"club": "bvb",
+"comp": "Bundesliga",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [
+[
+"lid",
+"2026-11-11T12:00",
+"Leden (BVB-Mitglieder) (max. 6 tickets)"
+],
+[
+"vrij",
+"2026-11-16T12:00",
+"Vrije voorverkoop (BVB-Fan) (max. 6 tickets)"
+]
+],
+"tegen": "FSV Mainz 05"
+},
+"bvb|2027-01-16|SC Freiburg": {
+"aftrap": "2027-01-16T15:30",
+"club": "bvb",
+"comp": "Bundesliga",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [
+[
+"lid",
+"2026-11-12T12:00",
+"Leden (BVB-Mitglieder) (max. 6 tickets)"
+]
+],
+"tegen": "SC Freiburg"
+},
+"bvb|2027-01-27|AEK Athens": {
+"aftrap": "2027-01-27T21:00",
+"club": "bvb",
+"comp": "Champions League",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [
+[
+"lid",
+"2026-11-30T12:00",
+"Leden (BVB-Mitglieder) (max. 6 tickets)"
+]
+],
+"tegen": "AEK Athens"
+},
+"cambuur|2026-12-20|FC Groningen": {
+"aftrap": "2026-12-20T14:30",
+"club": "cambuur",
+"comp": "Eredivisie",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": "2026-12-01",
+"fases": [
+[
+"vrij",
+"2026-12-01T13:00",
+"Start verkoop (doelgroep niet vermeld)"
+]
+],
+"tegen": "FC Groningen"
+},
+"chelsea|2026-12-05|Liverpool": {
+"aftrap": "2026-12-05T13:30",
+"club": "chelsea",
+"comp": "Premier League",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [
+[
+"lid",
+"2026-10-26T13:00",
+"Aanvraagvenster voor leden (True Blue+, True Blue, CFC Blue, Junior Blue)"
+]
+],
+"tegen": "Liverpool"
+},
+"como|2026-12-12|Bologna FC 1909": {
+"aftrap": "2026-12-12T20:45",
+"club": "como",
+"comp": "Serie A",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [],
+"tegen": "Bologna FC 1909"
+},
+"como|2027-01-03|US Lecce": {
+"aftrap": "2027-01-03T15:00",
+"club": "como",
+"comp": "Serie A",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [],
+"tegen": "US Lecce"
+},
+"como|2027-01-10|SS Lazio": {
+"aftrap": "2027-01-10T12:30",
+"club": "como",
+"comp": "Serie A",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [],
+"tegen": "SS Lazio"
+},
+"como|2027-01-20|Paris Saint-Germain": {
+"aftrap": "2027-01-20T21:00",
+"club": "como",
+"comp": "Champions League",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [],
+"tegen": "Paris Saint-Germain"
+},
+"como|2027-01-24|SSC Napoli": {
+"aftrap": "2027-01-24",
+"club": "como",
+"comp": "Serie A",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [],
+"tegen": "SSC Napoli"
+},
+"como|2027-02-07|AC Monza": {
+"aftrap": "2027-02-07",
+"club": "como",
+"comp": "Serie A",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [],
+"tegen": "AC Monza"
+},
+"como|2027-02-21|Torino FC": {
+"aftrap": "2027-02-21",
+"club": "como",
+"comp": "Serie A",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [],
+"tegen": "Torino FC"
+},
+"como|2027-02-28|AC Milan": {
+"aftrap": "2027-02-28",
+"club": "como",
+"comp": "Serie A",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [],
+"tegen": "AC Milan"
+},
+"como|2027-03-14|Udinese": {
+"aftrap": "2027-03-14",
+"club": "como",
+"comp": "Serie A",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [],
+"tegen": "Udinese"
+},
+"como|2027-04-04|ACF Fiorentina": {
+"aftrap": "2027-04-04",
+"club": "como",
+"comp": "Serie A",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [],
+"tegen": "ACF Fiorentina"
+},
+"como|2027-04-18|Frosinone": {
+"aftrap": "2027-04-18",
+"club": "como",
+"comp": "Serie A",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [],
+"tegen": "Frosinone"
+},
+"como|2027-05-02|Inter": {
+"aftrap": "2027-05-02",
+"club": "como",
+"comp": "Serie A",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [],
+"tegen": "Inter"
+},
+"como|2027-05-16|Atalanta BC": {
+"aftrap": "2027-05-16",
+"club": "como",
+"comp": "Serie A",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [],
+"tegen": "Atalanta BC"
+},
+"como|2027-05-30|Genoa CFC": {
+"aftrap": "2027-05-30",
+"club": "como",
+"comp": "Serie A",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [],
+"tegen": "Genoa CFC"
+},
+"coventry|2026-12-01|Ipswich Town": {
+"aftrap": "2026-12-01T21:00",
+"club": "coventry",
+"comp": "Premier League",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [
+[
+"lid",
+"2026-11-04T11:00",
+"Sky Blues Members"
+],
+[
+"lid",
+"2026-11-06T11:00",
+"Leden met eerdere aankoopgeschiedenis"
+],
+[
+"lid",
+"2026-11-10T11:00",
+"Kopers van eerdere wedstrijden: tickets doorgeven aan nieuwe supporters"
+]
+],
+"tegen": "Ipswich Town"
+},
+"crystal-palace|2026-12-12|Manchester United": {
+"aftrap": "2026-12-12",
+"club": "crystal-palace",
+"comp": "Premier League",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [
+[
+"lid",
+"2026-11-02",
+"Gold-leden en Season Ticket+-houders (voorrang)"
+],
+[
+"lid",
+"2026-11-05",
+"Overige leden en seizoenkaarthouders"
+],
+[
+"lid",
+"2026-11-10",
+"Gasttickets voor leden en seizoenkaarthouders"
+]
+],
+"tegen": "Manchester United"
+},
+"crystal-palace|2026-12-27|Arsenal": {
+"aftrap": "2026-12-27",
+"club": "crystal-palace",
+"comp": "Premier League",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [
+[
+"lid",
+"2026-11-16",
+"Gold-leden en Season Ticket+-houders (voorrang)"
+],
+[
+"lid",
+"2026-11-19",
+"Overige leden en seizoenkaarthouders"
+],
+[
+"lid",
+"2026-11-24",
+"Gasttickets voor leden en seizoenkaarthouders"
+]
+],
+"tegen": "Arsenal"
+},
+"crystal-palace|2026-12-30|AFC Bournemouth": {
+"aftrap": "2026-12-30",
+"club": "crystal-palace",
+"comp": "Premier League",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [
+[
+"lid",
+"2026-11-16",
+"Gold-leden en Season Ticket+-houders (voorrang)"
+],
+[
+"lid",
+"2026-11-19",
+"Overige leden en seizoenkaarthouders"
+],
+[
+"lid",
+"2026-11-24",
+"Gasttickets voor leden en seizoenkaarthouders"
+]
+],
+"tegen": "AFC Bournemouth"
+},
+"crystal-palace|2027-01-06|Chelsea": {
+"aftrap": "2027-01-06",
+"club": "crystal-palace",
+"comp": "Premier League",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [
+[
+"lid",
+"2026-11-30",
+"Gold-leden en Season Ticket+-houders (voorrang)"
+],
+[
+"lid",
+"2026-12-03",
+"Overige leden en seizoenkaarthouders"
+],
+[
+"lid",
+"2026-12-08",
+"Gasttickets voor leden en seizoenkaarthouders"
+]
+],
+"tegen": "Chelsea"
+},
+"crystal-palace|2027-01-23|Tottenham Hotspur": {
+"aftrap": "2027-01-23",
+"club": "crystal-palace",
+"comp": "Premier League",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [
+[
+"lid",
+"2026-12-14",
+"Gold-leden en Season Ticket+-houders (voorrang)"
+],
+[
+"lid",
+"2026-12-17",
+"Overige leden en seizoenkaarthouders"
+],
+[
+"lid",
+"2026-12-22",
+"Gasttickets voor leden en seizoenkaarthouders"
+]
+],
+"tegen": "Tottenham Hotspur"
+},
+"crystal-palace|2027-02-06|Coventry City": {
+"aftrap": "2027-02-06",
+"club": "crystal-palace",
+"comp": "Premier League",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [
+[
+"lid",
+"2027-01-04",
+"Gold-leden en Season Ticket+-houders (voorrang)"
+],
+[
+"lid",
+"2027-01-07",
+"Overige leden en seizoenkaarthouders"
+],
+[
+"lid",
+"2027-01-12",
+"Gasttickets voor leden en seizoenkaarthouders"
+]
+],
+"tegen": "Coventry City"
+},
+"crystal-palace|2027-02-10|Brentford": {
+"aftrap": "2027-02-10",
+"club": "crystal-palace",
+"comp": "Premier League",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [
+[
+"lid",
+"2027-01-04",
+"Gold-leden en Season Ticket+-houders (voorrang)"
+],
+[
+"lid",
+"2027-01-07",
+"Overige leden en seizoenkaarthouders"
+],
+[
+"lid",
+"2027-01-12",
+"Gasttickets voor leden en seizoenkaarthouders"
+]
+],
+"tegen": "Brentford"
+},
+"crystal-palace|2027-02-27|Sunderland": {
+"aftrap": "2027-02-27",
+"club": "crystal-palace",
+"comp": "Premier League",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [
+[
+"lid",
+"2027-01-04",
+"Gold-leden en Season Ticket+-houders (voorrang)"
+],
+[
+"lid",
+"2027-01-07",
+"Overige leden en seizoenkaarthouders"
+],
+[
+"lid",
+"2027-01-12",
+"Gasttickets voor leden en seizoenkaarthouders"
+]
+],
+"tegen": "Sunderland"
+},
+"crystal-palace|2027-03-13|Fulham": {
+"aftrap": "2027-03-13",
+"club": "crystal-palace",
+"comp": "Premier League",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [
+[
+"lid",
+"2027-02-01",
+"Gold-leden en Season Ticket+-houders (voorrang)"
+],
+[
+"lid",
+"2027-02-04",
+"Overige leden en seizoenkaarthouders"
+],
+[
+"lid",
+"2027-02-09",
+"Gasttickets voor leden en seizoenkaarthouders"
+]
+],
+"tegen": "Fulham"
+},
+"crystal-palace|2027-04-10|Everton": {
+"aftrap": "2027-04-10",
+"club": "crystal-palace",
+"comp": "Premier League",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [
+[
+"lid",
+"2027-03-01",
+"Gold-leden en Season Ticket+-houders (voorrang)"
+],
+[
+"lid",
+"2027-03-04",
+"Overige leden en seizoenkaarthouders"
+],
+[
+"lid",
+"2027-03-09",
+"Gasttickets voor leden en seizoenkaarthouders"
+]
+],
+"tegen": "Everton"
+},
+"crystal-palace|2027-05-01|Aston Villa": {
+"aftrap": "2027-05-01",
+"club": "crystal-palace",
+"comp": "Premier League",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [
+[
+"lid",
+"2027-03-29",
+"Gold-leden en Season Ticket+-houders (voorrang)"
+],
+[
+"lid",
+"2027-04-01",
+"Overige leden en seizoenkaarthouders"
+],
+[
+"lid",
+"2027-04-06",
+"Gasttickets voor leden en seizoenkaarthouders"
+]
+],
+"tegen": "Aston Villa"
+},
+"crystal-palace|2027-05-15|Brighton & Hove Albion": {
+"aftrap": "2027-05-15",
+"club": "crystal-palace",
+"comp": "Premier League",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [
+[
+"lid",
+"2027-04-12",
+"Gold-leden en Season Ticket+-houders (voorrang)"
+],
+[
+"lid",
+"2027-04-15",
+"Overige leden en seizoenkaarthouders"
+],
+[
+"lid",
+"2027-04-20",
+"Gasttickets voor leden en seizoenkaarthouders"
+]
+],
+"tegen": "Brighton & Hove Albion"
+},
+"crystal-palace|2027-05-30|Leeds United": {
+"aftrap": "2027-05-30",
+"club": "crystal-palace",
+"comp": "Premier League",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [
+[
+"lid",
+"2027-04-12",
+"Gold-leden en Season Ticket+-houders (voorrang)"
+],
+[
+"lid",
+"2027-04-15",
+"Overige leden en seizoenkaarthouders"
+],
+[
+"lid",
+"2027-04-20",
+"Gasttickets voor leden en seizoenkaarthouders"
+]
+],
+"tegen": "Leeds United"
+},
+"deportivo|2026-12-08|CELEBRACIÓN 120 ANIVERSARIO": {
+"aftrap": "2026-12-08T16:30",
+"club": "deportivo",
+"comp": "EVENTO",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": "2026-11-27",
+"fases": [],
+"tegen": "CELEBRACIÓN 120 ANIVERSARIO"
+},
+"deportivo|2026-12-13|Athletic Club": {
+"aftrap": "2026-12-13T16:15",
+"club": "deportivo",
+"comp": "La Liga",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": "2026-12-03",
+"fases": [],
+"tegen": "Athletic Club"
+},
+"elche|2026-12-11|Sevilla FC": {
+"aftrap": "2026-12-11T21:00",
+"club": "elche",
+"comp": "La Liga",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": "2026-11-23",
+"fases": [],
+"tegen": "Sevilla FC"
+},
+"everton|2026-12-05|Fulham": {
+"aftrap": "2026-12-05",
+"club": "everton",
+"comp": "Premier League",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [
+[
+"lid",
+"2026-11-09",
+"Forever Blue+ leden: loting"
+],
+[
+"lid",
+"2026-11-13",
+"Forever Blue leden: verkoopvenster"
+]
+],
+"tegen": "Fulham"
+},
+"everton|2026-12-26|Sunderland": {
+"aftrap": "2026-12-26",
+"club": "everton",
+"comp": "Premier League",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [
+[
+"lid",
+"2026-11-30",
+"Forever Blue+ leden: loting"
+],
+[
+"lid",
+"2026-12-04",
+"Forever Blue leden: verkoopvenster"
+]
+],
+"tegen": "Sunderland"
+},
+"everton|2026-12-30|Manchester City": {
+"aftrap": "2026-12-30",
+"club": "everton",
+"comp": "Premier League",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [
+[
+"lid",
+"2026-12-07",
+"Forever Blue+ leden: loting"
+],
+[
+"lid",
+"2026-12-11",
+"Forever Blue leden: verkoopvenster"
+]
+],
+"tegen": "Manchester City"
+},
+"everton|2027-01-06|Aston Villa": {
+"aftrap": "2027-01-06",
+"club": "everton",
+"comp": "Premier League",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [
+[
+"lid",
+"2026-12-14",
+"Forever Blue+ leden: loting"
+],
+[
+"lid",
+"2026-12-18",
+"Forever Blue leden: verkoopvenster"
+]
+],
+"tegen": "Aston Villa"
+},
+"everton|2027-01-23|Brentford": {
+"aftrap": "2027-01-23",
+"club": "everton",
+"comp": "Premier League",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [
+[
+"lid",
+"2027-01-04",
+"Forever Blue+ leden: loting"
+],
+[
+"lid",
+"2027-01-08",
+"Forever Blue leden: verkoopvenster"
+]
+],
+"tegen": "Brentford"
+},
+"everton|2027-02-06|Newcastle United": {
+"aftrap": "2027-02-06",
+"club": "everton",
+"comp": "Premier League",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [
+[
+"lid",
+"2027-01-11",
+"Forever Blue+ leden: loting"
+],
+[
+"lid",
+"2027-01-15",
+"Forever Blue leden: verkoopvenster"
+]
+],
+"tegen": "Newcastle United"
+},
+"everton|2027-02-10|Leeds United": {
+"aftrap": "2027-02-10",
+"club": "everton",
+"comp": "Premier League",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [
+[
+"lid",
+"2027-01-18",
+"Forever Blue+ leden: loting"
+],
+[
+"lid",
+"2027-01-22",
+"Forever Blue leden: verkoopvenster"
+]
+],
+"tegen": "Leeds United"
+},
+"everton|2027-02-27|Nottingham Forest": {
+"aftrap": "2027-02-27",
+"club": "everton",
+"comp": "Premier League",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [
+[
+"lid",
+"2027-02-01",
+"Forever Blue+ leden: loting"
+],
+[
+"lid",
+"2027-02-05",
+"Forever Blue leden: verkoopvenster"
+]
+],
+"tegen": "Nottingham Forest"
+},
+"everton|2027-03-20|Tottenham Hotspur": {
+"aftrap": "2027-03-20",
+"club": "everton",
+"comp": "Premier League",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [
+[
+"lid",
+"2027-02-22",
+"Forever Blue+ leden: loting"
+],
+[
+"lid",
+"2027-02-26",
+"Forever Blue leden: verkoopvenster"
+]
+],
+"tegen": "Tottenham Hotspur"
+},
+"everton|2027-04-17|A.F.C. Bournemouth": {
+"aftrap": "2027-04-17",
+"club": "everton",
+"comp": "Premier League",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [
+[
+"lid",
+"2027-03-22",
+"Forever Blue+ leden: loting"
+],
+[
+"lid",
+"2027-03-26",
+"Forever Blue leden: verkoopvenster"
+]
+],
+"tegen": "A.F.C. Bournemouth"
+},
+"everton|2027-04-24|Brighton & Hove Albion": {
+"aftrap": "2027-04-24",
+"club": "everton",
+"comp": "Premier League",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [
+[
+"lid",
+"2027-03-29",
+"Forever Blue+ leden: loting"
+],
+[
+"lid",
+"2027-04-02",
+"Forever Blue leden: verkoopvenster"
+]
+],
+"tegen": "Brighton & Hove Albion"
+},
+"everton|2027-05-08|Hull City": {
+"aftrap": "2027-05-08",
+"club": "everton",
+"comp": "Premier League",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [
+[
+"lid",
+"2027-04-12",
+"Forever Blue+ leden: loting"
+],
+[
+"lid",
+"2027-04-16",
+"Forever Blue leden: verkoopvenster"
+]
+],
+"tegen": "Hull City"
+},
+"everton|2027-05-23|Arsenal": {
+"aftrap": "2027-05-23",
+"club": "everton",
+"comp": "Premier League",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [
+[
+"lid",
+"2027-04-26",
+"Forever Blue+ leden: loting"
+],
+[
+"lid",
+"2027-04-30",
+"Forever Blue leden: verkoopvenster"
+]
+],
+"tegen": "Arsenal"
+},
+"excelsior|2026-12-19|AZ": {
+"aftrap": "2026-12-19T16:30",
+"club": "excelsior",
+"comp": "Eredivisie",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": "2026-11-18",
+"fases": [],
+"tegen": "AZ"
+},
+"feyenoord|2026-12-20|FC Twente": {
+"aftrap": "2026-12-20T14:30",
+"club": "feyenoord",
+"comp": "Eredivisie",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": "2026-11-13",
+"fases": [
+[
+"seizoen",
+"2026-10-01T10:00",
+"Seizoenkaart-/aandeelhouders (max. 1 ticket)"
+],
+[
+"lid",
+"2026-10-02T10:00",
+"Leden Het Legioen / Junior Kameraadjes (max. 1 ticket)"
+],
+[
+"seizoen",
+"2026-10-02T13:00",
+"Seizoenkaart-/aandeelhouders (max. 3 tickets)"
+],
+[
+"lid",
+"2026-10-02T13:00",
+"Leden Het Legioen / Junior Kameraadjes (max. 4 tickets)"
+],
+[
+"vrij",
+"2026-10-05T13:00",
+"Vrije verkoop (max. 4 tickets)"
+]
+],
+"tegen": "FC Twente"
+},
+"feyenoord|2027-01-10|PSV": {
+"aftrap": "2027-01-10T14:30",
+"club": "feyenoord",
+"comp": "Eredivisie",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [
+[
+"lid",
+"2026-12-04T12:00",
+"Leden Het Legioen / Junior Kameraadjes (max. 1 ticket)"
+],
+[
+"seizoen",
+"2026-12-07T12:00",
+"Seizoenkaart-/aandeelhouders (max. 1 ticket)"
+]
+],
+"tegen": "PSV"
+},
+"feyenoord|2027-01-23|PEC Zwolle": {
+"aftrap": "2027-01-23T18:45",
+"club": "feyenoord",
+"comp": "Eredivisie",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": "2026-11-24",
+"fases": [
+[
+"seizoen",
+"2026-10-01T10:00",
+"Seizoenkaart-/aandeelhouders (max. 1 ticket)"
+],
+[
+"lid",
+"2026-10-02T10:00",
+"Leden Het Legioen / Junior Kameraadjes (max. 1 ticket)"
+],
+[
+"seizoen",
+"2026-10-02T13:00",
+"Seizoenkaart-/aandeelhouders (max. 3 tickets)"
+],
+[
+"lid",
+"2026-10-02T13:00",
+"Leden Het Legioen / Junior Kameraadjes (max. 4 tickets)"
+],
+[
+"vrij",
+"2026-10-05T13:00",
+"Vrije verkoop (max. 4 tickets)"
+]
+],
+"tegen": "PEC Zwolle"
+},
+"feyenoord|2027-01-27|RB Leipzig": {
+"aftrap": "2027-01-27T21:00",
+"club": "feyenoord",
+"comp": "Champions League",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [
+[
+"vrij",
+"2027-01-14",
+"Start verkoop (doelgroep niet vermeld)"
+]
+],
+"tegen": "RB Leipzig"
+},
+"forest|2026-11-27|Chelsea": {
+"aftrap": "2026-11-27T21:00",
+"club": "forest",
+"comp": "Premier League",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [
+[
+"lid",
+"2026-10-19T11:00",
+"MyForest Pro-leden"
+],
+[
+"lid",
+"2026-10-20T11:00",
+"MyForest Plus-leden"
+],
+[
+"lid",
+"2026-10-21T11:00",
+"MyForest Core-leden, Junior Reds, International Reds"
+],
+[
+"lid",
+"2026-10-21T15:00",
+"Loting voor leden: aanvragen openen"
+],
+[
+"lid",
+"2026-10-22T17:00",
+"Loting: uitslag en aankoopvenster opent"
+],
+[
+"lid",
+"2026-10-23T11:00",
+"Tweede verkoop (leden)"
+]
+],
+"tegen": "Chelsea"
+},
+"forest|2026-12-05|Brighton & Hove Albion": {
+"aftrap": "2026-12-05T18:30",
+"club": "forest",
+"comp": "Premier League",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [
+[
+"lid",
+"2026-11-02T11:00",
+"MyForest Pro-leden"
+],
+[
+"lid",
+"2026-11-03T11:00",
+"MyForest Plus-leden"
+],
+[
+"lid",
+"2026-11-04T11:00",
+"MyForest Core-leden, Junior Reds, International Reds"
+],
+[
+"lid",
+"2026-11-04T15:00",
+"Loting voor leden: aanvragen openen"
+],
+[
+"lid",
+"2026-11-05T17:00",
+"Loting: uitslag en aankoopvenster opent"
+],
+[
+"lid",
+"2026-11-06T11:00",
+"Tweede verkoop (leden)"
+]
+],
+"tegen": "Brighton & Hove Albion"
+},
+"forest|2026-12-20|Everton": {
+"aftrap": "2026-12-20T15:00",
+"club": "forest",
+"comp": "Premier League",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [
+[
+"lid",
+"2026-11-16T11:00",
+"MyForest Pro-leden"
+],
+[
+"lid",
+"2026-11-17T11:00",
+"MyForest Plus-leden"
+],
+[
+"lid",
+"2026-11-18T11:00",
+"MyForest Core-leden, Junior Reds, International Reds"
+],
+[
+"lid",
+"2026-11-18T15:00",
+"Loting voor leden: aanvragen openen"
+],
+[
+"lid",
+"2026-11-19T17:00",
+"Loting: uitslag en aankoopvenster opent"
+],
+[
+"lid",
+"2026-11-20T11:00",
+"Tweede verkoop (leden)"
+]
+],
+"tegen": "Everton"
+},
+"fortuna|2026-12-05|PEC Zwolle": {
+"aftrap": "2026-12-05T21:00",
+"club": "fortuna",
+"comp": "Eredivisie",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [],
+"tegen": "PEC Zwolle"
+},
+"fortuna|2026-12-19|Sparta Rotterdam": {
+"aftrap": "2026-12-19T18:45",
+"club": "fortuna",
+"comp": "Eredivisie",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [],
+"tegen": "Sparta Rotterdam"
+},
+"frankfurt|2026-12-02|Borussia Dortmund": {
+"aftrap": "2026-12-02T20:45",
+"club": "frankfurt",
+"comp": "DFB-Pokal",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": "2026-11-18",
+"fases": [],
+"tegen": "Borussia Dortmund"
+},
+"frankfurt|2026-12-05|SV Werder Bremen": {
+"aftrap": "2026-12-05T18:30",
+"club": "frankfurt",
+"comp": "Bundesliga",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": "2026-11-10",
+"fases": [],
+"tegen": "SV Werder Bremen"
+},
+"frankfurt|2027-01-09|FC Schalke 04": {
+"aftrap": "2027-01-09T15:30",
+"club": "frankfurt",
+"comp": "Bundesliga",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [],
+"tegen": "FC Schalke 04"
+},
+"frankfurt|2027-01-16|FC Bayern München": {
+"aftrap": "2027-01-16T18:30",
+"club": "frankfurt",
+"comp": "Bundesliga",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [],
+"tegen": "FC Bayern München"
+},
+"frankfurt|2027-01-24|1. FC Union Berlin": {
+"aftrap": "2027-01-24T15:30",
+"club": "frankfurt",
+"comp": "Bundesliga",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": "2026-11-26",
+"fases": [],
+"tegen": "1. FC Union Berlin"
+},
+"frankfurt|2027-02-05|1. FSV Mainz 05": {
+"aftrap": "2027-02-05",
+"club": "frankfurt",
+"comp": "Bundesliga",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": "2026-11-26",
+"fases": [],
+"tegen": "1. FSV Mainz 05"
+},
+"frankfurt|2027-02-19|RB Leipzig": {
+"aftrap": "2027-02-19",
+"club": "frankfurt",
+"comp": "Bundesliga",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": "2026-11-26",
+"fases": [],
+"tegen": "RB Leipzig"
+},
+"freiburg|2026-12-05|TSG Hoffenheim": {
+"aftrap": "2026-12-05T14:30",
+"club": "freiburg",
+"comp": "Bundesliga",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": "2026-11-25",
+"fases": [
+[
+"lid",
+"2026-11-06T09:30",
+"Mitglieder-Vorverkauf: Joker-Phase (90 Min.)"
+],
+[
+"lid",
+"2026-11-06T12:00",
+"Mitglieder-Vorverkauf (regulär)"
+]
+],
+"tegen": "TSG Hoffenheim"
+},
+"freiburg|2026-12-10|Panathinaikos": {
+"aftrap": "2026-12-10T17:45",
+"club": "freiburg",
+"comp": "Conference League",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [
+[
+"lid",
+"2026-11-06T09:30",
+"Mitglieder-Vorverkauf: Joker-Phase (90 Min.)"
+],
+[
+"lid",
+"2026-11-06T12:00",
+"Mitglieder-Vorverkauf (regulär)"
+]
+],
+"tegen": "Panathinaikos"
+},
+"freiburg|2026-12-20|VfB Stuttgart": {
+"aftrap": "2026-12-20T14:30",
+"club": "freiburg",
+"comp": "Bundesliga",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [
+[
+"lid",
+"2026-11-06T09:30",
+"Mitglieder-Vorverkauf: Joker-Phase (90 Min.)"
+],
+[
+"lid",
+"2026-11-06T12:00",
+"Mitglieder-Vorverkauf (regulär)"
+]
+],
+"tegen": "VfB Stuttgart"
+},
+"fulham|2026-12-26|Brighton & Hove Albion": {
+"aftrap": "2026-12-26T16:00",
+"club": "fulham",
+"comp": "Premier League",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [
+[
+"lid",
+"2026-11-17T10:30",
+"Leden (max. 2 tickets)"
+],
+[
+"seizoen",
+"2026-11-19T10:30",
+"Seizoenkaarthouders (extra kaarten)"
+],
+[
+"vrij",
+"2026-11-23T10:30",
+"Supporters met boekingsgeschiedenis (max. 4 tickets)"
+],
+[
+"vrij",
+"2026-11-25T10:30",
+"Vrije verkoop (max. 4 tickets)"
+]
+],
+"tegen": "Brighton & Hove Albion"
+},
+"fulham|2026-12-30|Arsenal": {
+"aftrap": "2026-12-30T20:30",
+"club": "fulham",
+"comp": "Premier League",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [
+[
+"lid",
+"2026-11-23T10:30",
+"Leden"
+],
+[
+"seizoen",
+"2026-11-25T10:30",
+"Seizoenkaarthouders (extra kaarten)"
+],
+[
+"vrij",
+"2026-11-27T10:30",
+"Supporters met boekingsgeschiedenis"
+]
+],
+"tegen": "Arsenal"
+},
+"gae|2026-12-01|TOP Oss": {
+"aftrap": "2026-12-01T21:00",
+"club": "gae",
+"comp": "KNVB Beker",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [
+[
+"seizoen",
+"2026-11-12T15:00",
+"Seizoenkaart- en clubkaarthouders (extra kaarten)"
+]
+],
+"tegen": "TOP Oss"
+},
+"genk|2026-12-11|OH Leuven": {
+"aftrap": "2026-12-11T20:45",
+"club": "genk",
+"comp": "Jupiler Pro League",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [],
+"tegen": "OH Leuven"
+},
+"genk|2026-12-27|Lommel SK": {
+"aftrap": "2026-12-27T16:00",
+"club": "genk",
+"comp": "Jupiler Pro League",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [],
+"tegen": "Lommel SK"
+},
+"gladbach|2026-12-01|SV Darmstadt 98": {
+"aftrap": "2026-12-01T20:45",
+"club": "gladbach",
+"comp": "DFB-Pokal",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [
+[
+"lid",
+"2026-11-13T10:00",
+"Leden, seizoenkaarthouders en fanclubs"
+],
+[
+"vrij",
+"2026-11-17T10:00",
+"Vrije verkoop"
+]
+],
+"tegen": "SV Darmstadt 98"
+},
+"groningen|2026-08-09|FC Utrecht": {
+"aftrap": "2026-08-09T14:30",
+"club": "groningen",
+"comp": "Eredivisie",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [
+[
+"clubkaart",
+"2026-07-15T10:00",
+"(Seizoen)clubkaarthouders, 2 per houder"
+],
+[
+"vrij",
+"2026-07-22T10:00",
+"Vrije verkoop"
+]
+],
+"tegen": "FC Utrecht"
+},
+"groningen|2026-08-28|Fortuna Sittard": {
+"aftrap": "2026-08-28T20:00",
+"club": "groningen",
+"comp": "Eredivisie",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [
+[
+"clubkaart",
+"2026-07-29T10:00",
+"(Seizoen)clubkaarthouders, 2 per houder"
+],
+[
+"vrij",
+"2026-08-05T10:00",
+"Vrije verkoop"
+]
+],
+"tegen": "Fortuna Sittard"
+},
+"groningen|2026-09-06|FC Twente": {
+"aftrap": "2026-09-06T12:15",
+"club": "groningen",
+"comp": "Eredivisie",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [
+[
+"clubkaart",
+"2026-08-05T10:00",
+"(Seizoen)clubkaarthouders, 2 per houder"
+],
+[
+"clubkaart",
+"2026-08-12T10:00",
+"(Seizoen)clubkaarthouders, 4 per houder"
+]
+],
+"tegen": "FC Twente"
+},
+"groningen|2026-09-18|PEC Zwolle": {
+"aftrap": "2026-09-18T20:00",
+"club": "groningen",
+"comp": "Eredivisie",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [
+[
+"clubkaart",
+"2026-08-19T10:00",
+"(Seizoen)clubkaarthouders, 2 per houder"
+],
+[
+"vrij",
+"2026-08-26T10:00",
+"Vrije verkoop"
+]
+],
+"tegen": "PEC Zwolle"
+},
+"groningen|2026-10-18|Ajax": {
+"aftrap": "2026-10-18T16:45",
+"club": "groningen",
+"comp": "Eredivisie",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [
+[
+"clubkaart",
+"2026-09-16T10:00",
+"(Seizoen)clubkaarthouders, 2 per houder"
+]
+],
+"tegen": "Ajax"
+},
+"groningen|2026-11-01|Sparta Rotterdam": {
+"aftrap": "2026-11-01T16:45",
+"club": "groningen",
+"comp": "Eredivisie",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [
+[
+"clubkaart",
+"2026-09-30T10:00",
+"(Seizoen)clubkaarthouders, 2 per houder"
+],
+[
+"vrij",
+"2026-10-07T10:00",
+"Vrije verkoop"
+]
+],
+"tegen": "Sparta Rotterdam"
+},
+"groningen|2026-11-27|Willem II": {
+"aftrap": "2026-11-27",
+"club": "groningen",
+"comp": "Eredivisie",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [
+[
+"clubkaart",
+"2026-10-28T10:00",
+"(Seizoen)clubkaarthouders, 2 per houder"
+],
+[
+"vrij",
+"2026-11-04T10:00",
+"Vrije verkoop"
+]
+],
+"tegen": "Willem II"
+},
+"groningen|2027-01-10|Go Ahead Eagles": {
+"aftrap": "2027-01-10T16:45",
+"club": "groningen",
+"comp": "Eredivisie",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [
+[
+"clubkaart",
+"2026-12-09T10:00",
+"(Seizoen)clubkaarthouders, 2 per houder"
+],
+[
+"vrij",
+"2026-12-16T10:00",
+"Vrije verkoop"
+]
+],
+"tegen": "Go Ahead Eagles"
+},
+"groningen|2027-01-31|N.E.C.": {
+"aftrap": "2027-01-31",
+"club": "groningen",
+"comp": "Eredivisie",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [
+[
+"clubkaart",
+"2026-12-30T10:00",
+"(Seizoen)clubkaarthouders, 2 per houder"
+],
+[
+"vrij",
+"2027-01-06T10:00",
+"Vrije verkoop"
+]
+],
+"tegen": "N.E.C."
+},
+"heerenveen|2026-12-12|Go Ahead Eagles": {
+"aftrap": "2026-12-12T18:45",
+"club": "heerenveen",
+"comp": "Eredivisie",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": "2026-11-20",
+"fases": [
+[
+"vrij",
+"2026-11-20T09:00",
+"Start verkoop (doelgroep niet vermeld)"
+]
+],
+"tegen": "Go Ahead Eagles"
+},
+"heerenveen|2027-01-15|Sparta Rotterdam": {
+"aftrap": "2027-01-15T20:00",
+"club": "heerenveen",
+"comp": "Eredivisie",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [
+[
+"vrij",
+"2026-12-18T13:00",
+"Start verkoop (doelgroep niet vermeld)"
+]
+],
+"tegen": "Sparta Rotterdam"
+},
+"hoffenheim|2027-01-09|SV Elversberg": {
+"aftrap": "2027-01-09T15:30",
+"club": "hoffenheim",
+"comp": "Bundesliga",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [],
+"tegen": "SV Elversberg"
+},
+"hoffenheim|2027-01-28|Ferencvarosi Tc": {
+"aftrap": "2027-01-28T21:00",
+"club": "hoffenheim",
+"comp": "Europa League",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [],
+"tegen": "Ferencvarosi Tc"
+},
+"hsv|2026-12-11|FC Schalke 04": {
+"aftrap": "2026-12-11T20:30",
+"club": "hsv",
+"comp": "Bundesliga",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": "2026-11-17",
+"fases": [
+[
+"lid",
+"2026-11-10T10:00",
+"Ledenvoorverkoop"
+]
+],
+"tegen": "FC Schalke 04"
+},
+"hsv|2027-01-10|Bayer 04 Leverkusen": {
+"aftrap": "2027-01-10T17:30",
+"club": "hsv",
+"comp": "Bundesliga",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": "2026-11-25",
+"fases": [
+[
+"lid",
+"2026-11-24T10:00",
+"Ledenvoorverkoop"
+],
+[
+"vrij",
+"2026-12-10T10:00",
+"Vrije verkoop"
+]
+],
+"tegen": "Bayer 04 Leverkusen"
+},
+"hsv|2027-01-16|FC Augsburg": {
+"aftrap": "2027-01-16T15:30",
+"club": "hsv",
+"comp": "Bundesliga",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": "2026-12-01",
+"fases": [
+[
+"lid",
+"2026-12-01T10:00",
+"Ledenvoorverkoop"
+],
+[
+"vrij",
+"2026-12-17T10:00",
+"Vrije verkoop"
+]
+],
+"tegen": "FC Augsburg"
+},
+"hsv|2027-01-23|Borussia Dortmund": {
+"aftrap": "2027-01-23T18:30",
+"club": "hsv",
+"comp": "Bundesliga",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [
+[
+"lid",
+"2027-01-19T10:00",
+"Ledenvoorverkoop"
+]
+],
+"tegen": "Borussia Dortmund"
+},
+"hull-city|2026-12-14|Tottenham Hotspur": {
+"aftrap": "2026-12-14T21:00",
+"club": "hull-city",
+"comp": "Premier League",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [
+[
+"lid",
+"2026-11-03T10:30",
+"Leden en supporters met aankoopgeschiedenis (max. 2 tickets)"
+]
+],
+"tegen": "Tottenham Hotspur"
+},
+"hull-city|2026-12-29|Leeds United": {
+"aftrap": "2026-12-29T20:30",
+"club": "hull-city",
+"comp": "Premier League",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [
+[
+"lid",
+"2026-11-25T10:30",
+"Leden en supporters met aankoopgeschiedenis (max. 2 tickets)"
+]
+],
+"tegen": "Leeds United"
+},
+"inter|2026-12-13|Torino": {
+"aftrap": "2026-12-13T14:00",
+"club": "inter",
+"comp": "Serie A",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [],
+"tegen": "Torino"
+},
+"inter|2027-01-03|Sassuolo": {
+"aftrap": "2027-01-03T11:30",
+"club": "inter",
+"comp": "Serie A",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [],
+"tegen": "Sassuolo"
+},
+"inter|2027-01-10|Juventus": {
+"aftrap": "2027-01-10T19:45",
+"club": "inter",
+"comp": "Serie A",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [],
+"tegen": "Juventus"
+},
+"inter|2027-01-19|Liverpool FC": {
+"aftrap": "2027-01-19T20:00",
+"club": "inter",
+"comp": "Champions League",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [
+[
+"seizoen",
+"2026-11-17T12:00",
+"Full-seizoenkaarthouders (extra tickets voor vrienden en familie)"
+],
+[
+"seizoen",
+"2026-11-18T10:00",
+"Plus-seizoenkaarthouders en Inter Club Plus-leden"
+],
+[
+"seizoen",
+"2026-11-18T16:00",
+"Base-seizoenkaarthouders en Inter Club Base-leden"
+],
+[
+"lid",
+"2026-11-19T10:00",
+"Kopers van eerdere thuiswedstrijden (promo)"
+],
+[
+"lid",
+"2026-11-19T16:00",
+"INTERISTA-leden"
+],
+[
+"vrij",
+"2026-11-20T12:00",
+"Vrije verkoop"
+]
+],
+"tegen": "Liverpool FC"
+},
+"inter|2027-01-24|Venezia": {
+"aftrap": "2027-01-24",
+"club": "inter",
+"comp": "Serie A",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [],
+"tegen": "Venezia"
+},
+"inter|2027-02-07|Cagliari": {
+"aftrap": "2027-02-07",
+"club": "inter",
+"comp": "Serie A",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [],
+"tegen": "Cagliari"
+},
+"inter|2027-02-14|AC Milan": {
+"aftrap": "2027-02-14",
+"club": "inter",
+"comp": "Serie A",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [],
+"tegen": "AC Milan"
+},
+"inter|2027-02-28|Atalanta": {
+"aftrap": "2027-02-28",
+"club": "inter",
+"comp": "Serie A",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [],
+"tegen": "Atalanta"
+},
+"inter|2027-03-21|Frosinone": {
+"aftrap": "2027-03-21",
+"club": "inter",
+"comp": "Serie A",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [],
+"tegen": "Frosinone"
+},
+"inter|2027-04-11|Roma": {
+"aftrap": "2027-04-11",
+"club": "inter",
+"comp": "Serie A",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [],
+"tegen": "Roma"
+},
+"inter|2027-04-25|Bologna": {
+"aftrap": "2027-04-25",
+"club": "inter",
+"comp": "Serie A",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [],
+"tegen": "Bologna"
+},
+"inter|2027-05-09|Lecce": {
+"aftrap": "2027-05-09",
+"club": "inter",
+"comp": "Serie A",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [],
+"tegen": "Lecce"
+},
+"inter|2027-05-23|Lazio": {
+"aftrap": "2027-05-23",
+"club": "inter",
+"comp": "Serie A",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [],
+"tegen": "Lazio"
+},
+"ipswich-town|2026-12-26|Brentford": {
+"aftrap": "2026-12-26T16:00",
+"club": "ipswich-town",
+"comp": "Premier League",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [
+[
+"lid",
+"2026-11-17T13:00",
+"Loting voor leden: aanvragen openen"
+],
+[
+"lid",
+"2026-11-20",
+"Loting: uitslag en aankoopvenster opent"
+],
+[
+"lid",
+"2026-11-23T11:00",
+"Tweede verkoop (leden)"
+]
+],
+"tegen": "Brentford"
+},
+"ipswich-town|2026-12-30|Chelsea": {
+"aftrap": "2026-12-30T21:15",
+"club": "ipswich-town",
+"comp": "Premier League",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [
+[
+"lid",
+"2026-11-24T13:00",
+"Loting voor leden: aanvragen openen"
+],
+[
+"lid",
+"2026-11-30T11:00",
+"Tweede verkoop (leden)"
+]
+],
+"tegen": "Chelsea"
+},
+"juventus|2026-12-03|Sassuolo": {
+"aftrap": "2026-12-03T20:00",
+"club": "juventus",
+"comp": "Coppa Italia",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [
+[
+"lid",
+"2026-10-02T15:00",
+"Member (J1897 / Black&White)"
+],
+[
+"seizoen",
+"2026-10-06T15:00",
+"Seizoenkaarthouders (extra kaarten)"
+],
+[
+"clubkaart",
+"2026-10-06T15:00",
+"Juventus Card"
+],
+[
+"vrij",
+"2026-10-06T15:00",
+"Vrije verkoop"
+]
+],
+"tegen": "Sassuolo"
+},
+"juventus|2026-12-06|Udinese": {
+"aftrap": "2026-12-06T17:00",
+"club": "juventus",
+"comp": "Serie A",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": "2026-11-21",
+"fases": [
+[
+"lid",
+"2026-10-02T15:00",
+"Member (J1897 / Black&White)"
+],
+[
+"vrij",
+"2026-10-08T15:00",
+"Vrije verkoop"
+]
+],
+"tegen": "Udinese"
+},
+"juventus|2026-12-14|Monza": {
+"aftrap": "2026-12-14T19:45",
+"club": "juventus",
+"comp": "Serie A",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": "2026-11-21",
+"fases": [
+[
+"lid",
+"2026-10-02T15:00",
+"Member (J1897 / Black&White)"
+],
+[
+"vrij",
+"2026-10-08T15:00",
+"Vrije verkoop"
+]
+],
+"tegen": "Monza"
+},
+"juventus|2027-01-06|Torino": {
+"aftrap": "2027-01-06T11:30",
+"club": "juventus",
+"comp": "Serie A",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [
+[
+"clubkaart",
+"2026-11-24T16:00",
+"Juventus Card"
+]
+],
+"tegen": "Torino"
+},
+"juventus|2027-01-17|Genoa": {
+"aftrap": "2027-01-17",
+"club": "juventus",
+"comp": "Serie A",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": "2026-11-23",
+"fases": [
+[
+"lid",
+"2026-11-30T15:00",
+"Member (J1897 / Black&White)"
+],
+[
+"vrij",
+"2026-12-04T15:00",
+"Vrije verkoop"
+]
+],
+"tegen": "Genoa"
+},
+"juventus|2027-01-24|Cagliari": {
+"aftrap": "2027-01-24",
+"club": "juventus",
+"comp": "Serie A",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": "2026-11-30",
+"fases": [
+[
+"lid",
+"2026-11-30T15:00",
+"Member (J1897 / Black&White)"
+]
+],
+"tegen": "Cagliari"
+},
+"juventus|2027-01-28|Real Sociedad": {
+"aftrap": "2027-01-28T20:00",
+"club": "juventus",
+"comp": "Europa League",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [
+[
+"lid",
+"2026-09-28T15:00",
+"Member (J1897 / Black&White)"
+],
+[
+"vrij",
+"2026-10-01T15:00",
+"Vrije verkoop"
+]
+],
+"tegen": "Real Sociedad"
+},
+"lazio|2026-12-06|Atalanta": {
+"aftrap": "2026-12-06T14:00",
+"club": "lazio",
+"comp": "Serie A",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [
+[
+"vrij",
+"2026-11-24T11:00",
+"Vrije verkoop"
+]
+],
+"tegen": "Atalanta"
+},
+"lazio|2026-12-13|Roma": {
+"aftrap": "2026-12-13T11:30",
+"club": "lazio",
+"comp": "Serie A",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [
+[
+"seizoen",
+"2026-10-27T12:00",
+"Abonnees Sud en Aquilotti (voorrang)"
+],
+[
+"vrij",
+"2026-11-24T11:00",
+"Vrije verkoop"
+]
+],
+"tegen": "Roma"
+},
+"leeds|2026-12-05|Ipswich Town": {
+"aftrap": "2026-12-05T16:00",
+"club": "leeds",
+"comp": "Premier League",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [
+[
+"lid",
+"2026-11-16T14:00",
+"Fase 1: My Leeds Priority-leden (wie het eerst komt, het eerst)"
+],
+[
+"lid",
+"2026-11-17T11:00",
+"Fase 2: loting opent voor leden die vorig seizoen 11+ thuiswedstrijden kochten"
+],
+[
+"lid",
+"2026-11-19T11:00",
+"Fase 3: loting opent voor alle leden"
+]
+],
+"tegen": "Ipswich Town"
+},
+"leeds|2026-12-19|Fulham": {
+"aftrap": "2026-12-19T16:00",
+"club": "leeds",
+"comp": "Premier League",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [
+[
+"lid",
+"2026-11-27T14:00",
+"Fase 1: My Leeds Priority-leden (wie het eerst komt, het eerst)"
+],
+[
+"lid",
+"2026-11-30T11:00",
+"Fase 2: loting opent voor leden die vorig seizoen 11+ thuiswedstrijden kochten"
+],
+[
+"lid",
+"2026-12-02T11:00",
+"Fase 3: loting opent voor alle leden"
+]
+],
+"tegen": "Fulham"
+},
+"leeds|2027-01-01|Everton": {
+"aftrap": "2027-01-01T21:00",
+"club": "leeds",
+"comp": "Premier League",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [
+[
+"lid",
+"2026-12-07T14:00",
+"Fase 1: My Leeds Priority-leden (wie het eerst komt, het eerst)"
+],
+[
+"lid",
+"2026-12-08T11:00",
+"Fase 2: loting opent voor leden die vorig seizoen 11+ thuiswedstrijden kochten"
+],
+[
+"lid",
+"2026-12-10T11:00",
+"Fase 3: loting opent voor alle leden"
+]
+],
+"tegen": "Everton"
+},
+"leipzig|2026-12-05|1. FSV Mainz 05": {
+"aftrap": "2026-12-05T15:30",
+"club": "leipzig",
+"comp": "Bundesliga",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": "2026-11-06",
+"fases": [],
+"tegen": "1. FSV Mainz 05"
+},
+"leipzig|2026-12-19|BV Borussia 09 Dortmund": {
+"aftrap": "2026-12-19T18:30",
+"club": "leipzig",
+"comp": "Bundesliga",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": "2026-12-01",
+"fases": [
+[
+"lid",
+"2026-11-30",
+"Voorverkoop (doelgroep niet vermeld)"
+]
+],
+"tegen": "BV Borussia 09 Dortmund"
+},
+"leipzig|2027-01-12|VfB Stuttgart 1893": {
+"aftrap": "2027-01-12T18:30",
+"club": "leipzig",
+"comp": "Bundesliga",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": "2026-11-06",
+"fases": [
+[
+"lid",
+"2026-12-07",
+"Voorverkoop (doelgroep niet vermeld)"
+]
+],
+"tegen": "VfB Stuttgart 1893"
+},
+"leipzig|2027-01-20|FC Shakhtar Donetsk": {
+"aftrap": "2027-01-20T21:00",
+"club": "leipzig",
+"comp": "Champions League",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": "2026-11-09",
+"fases": [
+[
+"lid",
+"2026-12-07",
+"Voorverkoop (doelgroep niet vermeld)"
+]
+],
+"tegen": "FC Shakhtar Donetsk"
+},
+"leipzig|2027-01-30|SV Werder Bremen": {
+"aftrap": "2027-01-30",
+"club": "leipzig",
+"comp": "Bundesliga",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": "2026-11-06",
+"fases": [],
+"tegen": "SV Werder Bremen"
+},
+"leipzig|2027-02-13|Bayer 04 Leverkusen": {
+"aftrap": "2027-02-13",
+"club": "leipzig",
+"comp": "Bundesliga",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": "2026-11-08",
+"fases": [],
+"tegen": "Bayer 04 Leverkusen"
+},
+"leverkusen|2027-01-21|FC Salzburg": {
+"aftrap": "2027-01-21T21:00",
+"club": "leverkusen",
+"comp": "Europees",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": "2026-11-27",
+"fases": [],
+"tegen": "FC Salzburg"
+},
+"leverkusen|2027-01-24|SV 07 Elversberg": {
+"aftrap": "2027-01-24T17:30",
+"club": "leverkusen",
+"comp": "Bundesliga",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": "2026-11-27",
+"fases": [
+[
+"lid",
+"2026-11-19T08:00",
+"Seizoenkaarthouders en clubleden"
+],
+[
+"vrij",
+"2026-11-27T08:00",
+"Vrije verkoop (niet-leden)"
+]
+],
+"tegen": "SV 07 Elversberg"
+},
+"leverkusen|2027-02-06|FC Augsburg": {
+"aftrap": "2027-02-06T15:30",
+"club": "leverkusen",
+"comp": "Bundesliga",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": "2026-11-27",
+"fases": [
+[
+"lid",
+"2026-11-19T08:00",
+"Seizoenkaarthouders en clubleden"
+],
+[
+"vrij",
+"2026-11-27T08:00",
+"Vrije verkoop (niet-leden)"
+]
+],
+"tegen": "FC Augsburg"
+},
+"leverkusen|2027-02-20|1. FSV Mainz 05": {
+"aftrap": "2027-02-20T15:30",
+"club": "leverkusen",
+"comp": "Bundesliga",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": "2026-11-27",
+"fases": [
+[
+"lid",
+"2026-11-19T08:00",
+"Seizoenkaarthouders en clubleden"
+],
+[
+"vrij",
+"2026-11-27T08:00",
+"Vrije verkoop (niet-leden)"
+]
+],
+"tegen": "1. FSV Mainz 05"
+},
+"leverkusen|2027-03-03|TSG 1899 Hoffenheim": {
+"aftrap": "2027-03-03T19:30",
+"club": "leverkusen",
+"comp": "Bundesliga",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": "2026-11-27",
+"fases": [],
+"tegen": "TSG 1899 Hoffenheim"
+},
+"lille|2026-12-05|Auxerre": {
+"aftrap": "2026-12-05T17:15",
+"club": "lille",
+"comp": "Ligue 1",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [],
+"tegen": "Auxerre"
+},
+"lille|2027-01-03|Strasbourg": {
+"aftrap": "2027-01-03T17:15",
+"club": "lille",
+"comp": "Ligue 1",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [],
+"tegen": "Strasbourg"
+},
+"lille|2027-01-19|Slovan Bratislava": {
+"aftrap": "2027-01-19T21:00",
+"club": "lille",
+"comp": "Champions League",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [],
+"tegen": "Slovan Bratislava"
+},
+"lille|2027-01-23|Paris FC": {
+"aftrap": "2027-01-23T17:15",
+"club": "lille",
+"comp": "Ligue 1",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [],
+"tegen": "Paris FC"
+},
+"lille|2027-02-13|Nice": {
+"aftrap": "2027-02-13",
+"club": "lille",
+"comp": "Ligue 1",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [],
+"tegen": "Nice"
+},
+"lille|2027-02-20|Lorient": {
+"aftrap": "2027-02-20",
+"club": "lille",
+"comp": "Ligue 1",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [],
+"tegen": "Lorient"
+},
+"lille|2027-04-03|Rennes": {
+"aftrap": "2027-04-03",
+"club": "lille",
+"comp": "Ligue 1",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [],
+"tegen": "Rennes"
+},
+"lille|2027-04-10|Toulouse": {
+"aftrap": "2027-04-10",
+"club": "lille",
+"comp": "Ligue 1",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [],
+"tegen": "Toulouse"
+},
+"lille|2027-05-16|Angers": {
+"aftrap": "2027-05-16",
+"club": "lille",
+"comp": "Ligue 1",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [],
+"tegen": "Angers"
+},
+"lille|2027-05-29|Le Mans": {
+"aftrap": "2027-05-29",
+"club": "lille",
+"comp": "Ligue 1",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [],
+"tegen": "Le Mans"
+},
+"liverpool|2026-12-09|FC Porto": {
+"aftrap": "2026-12-09T21:00",
+"club": "liverpool",
+"comp": "Champions League",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [
+[
+"seizoen",
+"2026-11-18T12:00",
+"Priority Right Holders (gegarandeerd)"
+],
+[
+"lid",
+"2026-11-18T15:00",
+"Leden met tegoed 6 (niet gegarandeerd)"
+],
+[
+"lid",
+"2026-11-19T09:15",
+"Leden met tegoed 5 (afhankelijk van beschikbaarheid)"
+],
+[
+"vrij",
+"2026-11-19T11:00",
+"Loting voor inwoners (L-postcode): aanmelden opent"
+],
+[
+"lid",
+"2026-11-20T09:15",
+"Leden met tegoed 4 (afhankelijk van beschikbaarheid)"
+],
+[
+"lid",
+"2026-11-20T16:00",
+"Leden met tegoed 3 (afhankelijk van beschikbaarheid)"
+]
+],
+"tegen": "FC Porto"
+},
+"lyon|2026-12-13|Marseille": {
+"aftrap": "2026-12-13T20:45",
+"club": "lyon",
+"comp": "Ligue 1",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [],
+"tegen": "Marseille"
+},
+"lyon|2027-01-17|Lorient": {
+"aftrap": "2027-01-17T20:45",
+"club": "lyon",
+"comp": "Ligue 1",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": "2026-11-30",
+"fases": [],
+"tegen": "Lorient"
+},
+"lyon|2027-01-28|Bayer Leverkusen": {
+"aftrap": "2027-01-28T21:00",
+"club": "lyon",
+"comp": "Europa League",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": "2026-11-30",
+"fases": [],
+"tegen": "Bayer Leverkusen"
+},
+"mainz|2026-12-13|SC Freiburg": {
+"aftrap": "2026-12-13T15:30",
+"club": "mainz",
+"comp": "Bundesliga",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [
+[
+"lid",
+"2026-10-29T10:00",
+"Mitglieder en Dauerkarteninhaber"
+],
+[
+"vrij",
+"2026-11-09T10:00",
+"Freier Verkauf (max. 10 tickets)"
+]
+],
+"tegen": "SC Freiburg"
+},
+"mainz|2026-12-19|1. FC Köln": {
+"aftrap": "2026-12-19T15:30",
+"club": "mainz",
+"comp": "Bundesliga",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [
+[
+"lid",
+"2026-11-12T10:00",
+"Mitglieder en Dauerkarteninhaber"
+],
+[
+"clubkaart",
+"2026-11-23T10:00",
+"Bestandskunden / 11er-Karteninhaber"
+]
+],
+"tegen": "1. FC Köln"
+},
+"mainz|2027-01-12|TSG 1899 Hoffenheim": {
+"aftrap": "2027-01-12T20:30",
+"club": "mainz",
+"comp": "Bundesliga",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [
+[
+"lid",
+"2026-12-03T10:00",
+"Mitglieder en Dauerkarteninhaber"
+],
+[
+"vrij",
+"2026-12-14T10:00",
+"Freier Verkauf (max. 10 tickets)"
+]
+],
+"tegen": "TSG 1899 Hoffenheim"
+},
+"mancity|2026-12-12|Chelsea": {
+"aftrap": "2026-12-12T18:30",
+"club": "mancity",
+"comp": "Premier League",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": "2026-11-23",
+"fases": [],
+"tegen": "Chelsea"
+},
+"mancity|2026-12-15|Bradford City": {
+"aftrap": "2026-12-15T21:00",
+"club": "mancity",
+"comp": "Premier League",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": "2026-11-12",
+"fases": [],
+"tegen": "Bradford City"
+},
+"mancity|2026-12-19|Hull City": {
+"aftrap": "2026-12-19T16:00",
+"club": "mancity",
+"comp": "Premier League",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [],
+"tegen": "Hull City"
+},
+"mancity|2027-01-03|Tottenham Hotspur": {
+"aftrap": "2027-01-03T17:30",
+"club": "mancity",
+"comp": "Premier League",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [],
+"tegen": "Tottenham Hotspur"
+},
+"mancity|2027-01-16|Nottingham Forest": {
+"aftrap": "2027-01-16T16:00",
+"club": "mancity",
+"comp": "Premier League",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [],
+"tegen": "Nottingham Forest"
+},
+"mancity|2027-01-31|Arsenal": {
+"aftrap": "2027-01-31T17:30",
+"club": "mancity",
+"comp": "Premier League",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": "2026-11-19",
+"fases": [],
+"tegen": "Arsenal"
+},
+"mancity|2027-02-20|Newcastle United": {
+"aftrap": "2027-02-20T16:00",
+"club": "mancity",
+"comp": "Premier League",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [],
+"tegen": "Newcastle United"
+},
+"mancity|2027-03-03|Everton": {
+"aftrap": "2027-03-03T21:00",
+"club": "mancity",
+"comp": "Premier League",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [],
+"tegen": "Everton"
+},
+"marseille|2026-12-06|Nice": {
+"aftrap": "2026-12-06T20:45",
+"club": "marseille",
+"comp": "Ligue 1",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [],
+"tegen": "Nice"
+},
+"marseille|2027-01-15|Lille": {
+"aftrap": "2027-01-15T20:45",
+"club": "marseille",
+"comp": "Ligue 1",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [],
+"tegen": "Lille"
+},
+"marseille|2027-01-28|Anderlecht": {
+"aftrap": "2027-01-28T21:00",
+"club": "marseille",
+"comp": "Europa League",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [],
+"tegen": "Anderlecht"
+},
+"marseille|2027-01-31|Troyes": {
+"aftrap": "2027-01-31T17:15",
+"club": "marseille",
+"comp": "Ligue 1",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [],
+"tegen": "Troyes"
+},
+"marseille|2027-02-12|Angers": {
+"aftrap": "2027-02-12",
+"club": "marseille",
+"comp": "Ligue 1",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [],
+"tegen": "Angers"
+},
+"marseille|2027-03-21|Lyon": {
+"aftrap": "2027-03-21T20:45",
+"club": "marseille",
+"comp": "Ligue 1",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [],
+"tegen": "Lyon"
+},
+"milan|2026-12-06|Parma": {
+"aftrap": "2026-12-06T20:45",
+"club": "milan",
+"comp": "Serie A",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": "2026-12-01",
+"fases": [],
+"tegen": "Parma"
+},
+"milan|2026-12-10|Sunderland FC": {
+"aftrap": "2026-12-10T21:00",
+"club": "milan",
+"comp": "Europa League",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": "2026-12-01",
+"fases": [
+[
+"seizoen",
+"2026-11-04T15:00",
+"Plus-seizoenkaarthouders"
+],
+[
+"seizoen",
+"2026-11-06T15:00",
+"Seizoenkaarthouders"
+],
+[
+"lid",
+"2026-11-06T15:00",
+"Milan Club-leden"
+],
+[
+"vrij",
+"2026-11-09T15:00",
+"Vrije verkoop"
+]
+],
+"tegen": "Sunderland FC"
+},
+"milan|2026-12-19|Como": {
+"aftrap": "2026-12-19T18:00",
+"club": "milan",
+"comp": "Serie A",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": "2026-12-01",
+"fases": [
+[
+"seizoen",
+"2026-11-13T15:00",
+"Seizoenkaarthouders"
+],
+[
+"lid",
+"2026-11-13T15:00",
+"Milan Club-leden"
+],
+[
+"vrij",
+"2026-11-16T15:00",
+"Vrije verkoop"
+]
+],
+"tegen": "Como"
+},
+"monaco|2026-12-05|Angers": {
+"aftrap": "2026-12-05T20:45",
+"club": "monaco",
+"comp": "Ligue 1",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [],
+"tegen": "Angers"
+},
+"monaco|2027-01-02|Nice": {
+"aftrap": "2027-01-02T21:00",
+"club": "monaco",
+"comp": "Ligue 1",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [],
+"tegen": "Nice"
+},
+"monaco|2027-01-17|Brest": {
+"aftrap": "2027-01-17T17:15",
+"club": "monaco",
+"comp": "Ligue 1",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": "2026-11-27",
+"fases": [],
+"tegen": "Brest"
+},
+"monaco|2027-01-30|Paris Saint-Germain": {
+"aftrap": "2027-01-30T17:15",
+"club": "monaco",
+"comp": "Ligue 1",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [],
+"tegen": "Paris Saint-Germain"
+},
+"nec|2026-10-15|Levski Sofia": {
+"aftrap": "2026-10-15T21:00",
+"club": "nec",
+"comp": "Europa League",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [
+[
+"seizoen",
+"2026-09-28T12:00"
+],
+[
+"clubkaart",
+"2026-10-02T12:00"
+]
+],
+"tegen": "Levski Sofia"
+},
+"nec|2026-11-05|Omonia Nicosia": {
+"aftrap": "2026-11-05T18:45",
+"club": "nec",
+"comp": "Europa League",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [
+[
+"seizoen",
+"2026-10-19T12:00"
+],
+[
+"clubkaart",
+"2026-10-21T12:00"
+],
+[
+"kids",
+"2026-10-21T12:00"
+]
+],
+"tegen": "Omonia Nicosia"
+},
+"nec|2026-11-26|Stade Rennes": {
+"aftrap": "2026-11-26T21:00",
+"club": "nec",
+"comp": "Europa League",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [
+[
+"seizoen",
+"2026-10-26T12:00"
+],
+[
+"clubkaart",
+"2026-10-28T12:00"
+],
+[
+"kids",
+"2026-10-28T12:00"
+]
+],
+"tegen": "Stade Rennes"
+},
+"nec|2026-12-20|ADO Den Haag": {
+"aftrap": "2026-12-20T12:15",
+"club": "nec",
+"comp": "Eredivisie",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": "2026-11-30",
+"fases": [
+[
+"clubkaart",
+"2026-11-30T12:00",
+"(Seizoen)clubkaarthouders"
+]
+],
+"tegen": "ADO Den Haag"
+},
+"nec|2027-01-10|SC Cambuur": {
+"aftrap": "2027-01-10T12:15",
+"club": "nec",
+"comp": "Eredivisie",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [
+[
+"clubkaart",
+"2026-12-21T12:00",
+"(Seizoen)clubkaarthouders"
+]
+],
+"tegen": "SC Cambuur"
+},
+"nec|2027-01-21|SL Benfica": {
+"aftrap": "2027-01-21T18:45",
+"club": "nec",
+"comp": "Europa League",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [
+[
+"seizoen",
+"2026-12-07T12:00"
+],
+[
+"clubkaart",
+"2026-12-09T12:00"
+],
+[
+"kids",
+"2026-12-09T12:00"
+]
+],
+"tegen": "SL Benfica"
+},
+"nec|2027-01-24|Willem II": {
+"aftrap": "2027-01-24T14:30",
+"club": "nec",
+"comp": "Eredivisie",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [
+[
+"clubkaart",
+"2027-01-04T12:00",
+"(Seizoen)clubkaarthouders"
+]
+],
+"tegen": "Willem II"
+},
+"newcastle|2026-12-06|Sunderland": {
+"aftrap": "2026-12-06T15:00",
+"club": "newcastle",
+"comp": "Premier League",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [
+[
+"lid",
+"2026-11-09T13:00",
+"Mags Member-loting (inschrijving opent)"
+],
+[
+"lid",
+"2026-11-16T11:00",
+"Mags Member-verkoop"
+]
+],
+"tegen": "Sunderland"
+},
+"newcastle|2026-12-26|Manchester City": {
+"aftrap": "2026-12-26T21:00",
+"club": "newcastle",
+"comp": "Premier League",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [
+[
+"lid",
+"2026-11-23T13:00",
+"Mags Member-loting (inschrijving opent)"
+],
+[
+"lid",
+"2026-11-30T11:00",
+"Mags Member-verkoop"
+]
+],
+"tegen": "Manchester City"
+},
+"newcastle|2026-12-30|Nottingham Forest": {
+"aftrap": "2026-12-30T20:30",
+"club": "newcastle",
+"comp": "Premier League",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [
+[
+"lid",
+"2026-11-30T13:00",
+"Mags Member-loting (inschrijving opent)"
+],
+[
+"lid",
+"2026-12-07T11:00",
+"Mags Member-verkoop"
+]
+],
+"tegen": "Nottingham Forest"
+},
+"osasuna|2026-12-06|Elche CF": {
+"aftrap": "2026-12-06T14:00",
+"club": "osasuna",
+"comp": "La Liga",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": "2026-11-27",
+"fases": [],
+"tegen": "Elche CF"
+},
+"pec|2026-12-12|Excelsior": {
+"aftrap": "2026-12-12T21:00",
+"club": "pec",
+"comp": "Eredivisie",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [],
+"tegen": "Excelsior"
+},
+"pec|2027-01-09|FC Utrecht": {
+"aftrap": "2027-01-09T18:45",
+"club": "pec",
+"comp": "Eredivisie",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [],
+"tegen": "FC Utrecht"
+},
+"pec|2027-01-30|Fortuna Sittard": {
+"aftrap": "2027-01-30T21:00",
+"club": "pec",
+"comp": "Eredivisie",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [],
+"tegen": "Fortuna Sittard"
+},
+"porto|2026-12-13|Estrela da Amadora": {
+"aftrap": "2026-12-13T21:30",
+"club": "porto",
+"comp": "Primeira Liga",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": "2026-11-27",
+"fases": [],
+"tegen": "Estrela da Amadora"
+},
+"psg|2026-12-12|Paris FC": {
+"aftrap": "2026-12-12T17:15",
+"club": "psg",
+"comp": "Ligue 1",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [],
+"tegen": "Paris FC"
+},
+"psg|2027-01-23|Auxerre": {
+"aftrap": "2027-01-23T20:45",
+"club": "psg",
+"comp": "Ligue 1",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [],
+"tegen": "Auxerre"
+},
+"psg|2027-02-07|Marseille": {
+"aftrap": "2027-02-07",
+"club": "psg",
+"comp": "Ligue 1",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [],
+"tegen": "Marseille"
+},
+"psg|2027-02-20|Brest": {
+"aftrap": "2027-02-20",
+"club": "psg",
+"comp": "Ligue 1",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [],
+"tegen": "Brest"
+},
+"psg|2027-02-27|Lens": {
+"aftrap": "2027-02-27",
+"club": "psg",
+"comp": "Ligue 1",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [],
+"tegen": "Lens"
+},
+"psg|2027-03-20|Strasbourg": {
+"aftrap": "2027-03-20",
+"club": "psg",
+"comp": "Ligue 1",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [],
+"tegen": "Strasbourg"
+},
+"psg|2027-04-10|Le Havre": {
+"aftrap": "2027-04-10",
+"club": "psg",
+"comp": "Ligue 1",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [],
+"tegen": "Le Havre"
+},
+"psg|2027-04-17|Lille": {
+"aftrap": "2027-04-17",
+"club": "psg",
+"comp": "Ligue 1",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [],
+"tegen": "Lille"
+},
+"psg|2027-05-01|Angers": {
+"aftrap": "2027-05-01",
+"club": "psg",
+"comp": "Ligue 1",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [],
+"tegen": "Angers"
+},
+"psg|2027-05-16|Nice": {
+"aftrap": "2027-05-16",
+"club": "psg",
+"comp": "Ligue 1",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [],
+"tegen": "Nice"
+},
+"psg|2027-05-29|Toulouse": {
+"aftrap": "2027-05-29",
+"club": "psg",
+"comp": "Ligue 1",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [],
+"tegen": "Toulouse"
+},
+"psv|2026-12-09|Atlético Madrid": {
+"aftrap": "2026-12-09T21:00",
+"club": "psv",
+"comp": "Champions League",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": "2026-11-20",
+"fases": [],
+"tegen": "Atlético Madrid"
+},
+"psv|2027-01-27|VfB Stuttgart": {
+"aftrap": "2027-01-27T21:00",
+"club": "psv",
+"comp": "Champions League",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": "2026-11-13",
+"fases": [],
+"tegen": "VfB Stuttgart"
+},
+"real-madrid|2026-12-13|Osasuna": {
+"aftrap": "2026-12-13T21:00",
+"club": "real-madrid",
+"comp": "La Liga",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [
+[
+"lid",
+"2026-12-02T11:00",
+"Leden zonder seizoenkaart (20% korting)"
+],
+[
+"lid",
+"2026-12-03T11:00",
+"Madridistas Platinum/Premium"
+],
+[
+"vrij",
+"2026-12-04T09:00",
+"Vrije verkoop"
+]
+],
+"tegen": "Osasuna"
+},
+"roma|2026-12-08|Sporting Clube De Portugal": {
+"aftrap": "2026-12-08T21:00",
+"club": "roma",
+"comp": "UEFA",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [],
+"tegen": "Sporting Clube De Portugal"
+},
+"roma|2026-12-19|Juventus": {
+"aftrap": "2026-12-19T20:45",
+"club": "roma",
+"comp": "Serie A",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": "2026-11-17",
+"fases": [],
+"tegen": "Juventus"
+},
+"roma|2027-01-02|Frosinone": {
+"aftrap": "2027-01-02T18:00",
+"club": "roma",
+"comp": "Serie A",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": "2026-12-01",
+"fases": [],
+"tegen": "Frosinone"
+},
+"roma|2027-01-12|Hellas Verona": {
+"aftrap": "2027-01-12T21:00",
+"club": "roma",
+"comp": "UEFA",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": "2026-12-01",
+"fases": [],
+"tegen": "Hellas Verona"
+},
+"sevilla|2026-12-07|Málaga CF": {
+"aftrap": "2026-12-07T21:00",
+"club": "sevilla",
+"comp": "La Liga",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": "2026-11-17",
+"fases": [],
+"tegen": "Málaga CF"
+},
+"sevilla|2026-12-19|Real Racing Club": {
+"aftrap": "2026-12-19T14:00",
+"club": "sevilla",
+"comp": "La Liga",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": "2026-11-30",
+"fases": [],
+"tegen": "Real Racing Club"
+},
+"sevilla|2027-01-10|RC Celta de Vigo": {
+"aftrap": "2027-01-10",
+"club": "sevilla",
+"comp": "La Liga",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [],
+"tegen": "RC Celta de Vigo"
+},
+"sevilla|2027-01-31|Athletic Club": {
+"aftrap": "2027-01-31",
+"club": "sevilla",
+"comp": "La Liga",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [],
+"tegen": "Athletic Club"
+},
+"sevilla|2027-02-14|RCD Espanyol": {
+"aftrap": "2027-02-14",
+"club": "sevilla",
+"comp": "La Liga",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [],
+"tegen": "RCD Espanyol"
+},
+"sevilla|2027-02-21|Real Madrid CF": {
+"aftrap": "2027-02-21",
+"club": "sevilla",
+"comp": "La Liga",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [],
+"tegen": "Real Madrid CF"
+},
+"sevilla|2027-03-07|Real Sociedad": {
+"aftrap": "2027-03-07",
+"club": "sevilla",
+"comp": "La Liga",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [],
+"tegen": "Real Sociedad"
+},
+"sevilla|2027-03-21|Elche CF": {
+"aftrap": "2027-03-21",
+"club": "sevilla",
+"comp": "La Liga",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [],
+"tegen": "Elche CF"
+},
+"sevilla|2027-04-11|Real Club Deportivo de A Coruña": {
+"aftrap": "2027-04-11",
+"club": "sevilla",
+"comp": "La Liga",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [],
+"tegen": "Real Club Deportivo de A Coruña"
+},
+"sevilla|2027-04-21|Levante UD": {
+"aftrap": "2027-04-21",
+"club": "sevilla",
+"comp": "La Liga",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [],
+"tegen": "Levante UD"
+},
+"sevilla|2027-05-16|Villarreal CF": {
+"aftrap": "2027-05-16",
+"club": "sevilla",
+"comp": "La Liga",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [],
+"tegen": "Villarreal CF"
+},
+"sevilla|2027-05-23|Getafe CF": {
+"aftrap": "2027-05-23",
+"club": "sevilla",
+"comp": "La Liga",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [],
+"tegen": "Getafe CF"
+},
+"sparta|2026-12-05|N.E.C.": {
+"aftrap": "2026-12-05T18:45",
+"club": "sparta",
+"comp": "Eredivisie",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [
+[
+"seizoen",
+"2026-10-28T11:00",
+"Seizoenclubkaarthouders (SCC)"
+],
+[
+"clubkaart",
+"2026-10-29T11:00",
+"Clubkaarthouders (CC)"
+]
+],
+"tegen": "N.E.C."
+},
+"sparta|2027-01-09|Excelsior": {
+"aftrap": "2027-01-09T16:30",
+"club": "sparta",
+"comp": "Eredivisie",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": "2026-11-25",
+"fases": [
+[
+"seizoen",
+"2026-11-25T11:00",
+"Seizoenclubkaarthouders (SCC)"
+],
+[
+"clubkaart",
+"2026-11-26T11:00",
+"Clubkaarthouders (CC)"
+]
+],
+"tegen": "Excelsior"
+},
+"sparta|2027-01-24|FC Groningen": {
+"aftrap": "2027-01-24T14:30",
+"club": "sparta",
+"comp": "Eredivisie",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [
+[
+"vrij",
+"2026-12-09T11:00",
+"Start verkoop (doelgroep niet vermeld)"
+]
+],
+"tegen": "FC Groningen"
+},
+"sporting|2026-12-04|Marítimo": {
+"aftrap": "2026-12-04T21:15",
+"club": "sporting",
+"comp": "Primeira Liga",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [],
+"tegen": "Marítimo"
+},
+"sporting|2026-12-16|Atlético Cp": {
+"aftrap": "2026-12-16T21:45",
+"club": "sporting",
+"comp": "Taça de Portugal",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": "2026-12-03",
+"fases": [],
+"tegen": "Atlético Cp"
+},
+"sporting|2027-01-20|FC Barcelona": {
+"aftrap": "2027-01-20T21:00",
+"club": "sporting",
+"comp": "Champions League",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [],
+"tegen": "FC Barcelona"
+},
+"stpauli|2026-12-19|Hertha BSC": {
+"aftrap": "2026-12-19T13:00",
+"club": "stpauli",
+"comp": "2. Bundesliga",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [
+[
+"lid",
+"2026-11-19T15:00",
+"Ledenvoorverkoop"
+]
+],
+"tegen": "Hertha BSC"
+},
+"stuttgart|2026-12-12|1. FC Union Berlin": {
+"aftrap": "2026-12-12T15:30",
+"club": "stuttgart",
+"comp": "Bundesliga",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [
+[
+"lid",
+"2026-11-12T09:00",
+"Leden (Mitglieder) (max. 2 tickets)"
+]
+],
+"tegen": "1. FC Union Berlin"
+},
+"stuttgart|2027-01-09|FC Augsburg": {
+"aftrap": "2027-01-09T15:30",
+"club": "stuttgart",
+"comp": "Bundesliga",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [
+[
+"lid",
+"2026-11-19T09:00",
+"Leden (Mitglieder) (max. 2 tickets)"
+]
+],
+"tegen": "FC Augsburg"
+},
+"stuttgart|2027-01-15|1. FSV Mainz 05": {
+"aftrap": "2027-01-15T20:30",
+"club": "stuttgart",
+"comp": "Bundesliga",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [
+[
+"lid",
+"2026-11-23T09:00",
+"Leden (Mitglieder) (max. 2 tickets)"
+]
+],
+"tegen": "1. FSV Mainz 05"
+},
+"sunderland|2026-12-13|Nottingham Forest": {
+"aftrap": "2026-12-13T15:00",
+"club": "sunderland",
+"comp": "Premier League",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [
+[
+"lid",
+"2026-11-10T16:00",
+"Loting voor leden: aanvragen openen"
+],
+[
+"lid",
+"2026-11-13T13:00",
+"Loting: uitslag en aankoopvenster opent"
+],
+[
+"vrij",
+"2026-11-17T16:00",
+"Vrije verkoop"
+]
+],
+"tegen": "Nottingham Forest"
+},
+"sunderland|2026-12-20|Crystal Palace": {
+"aftrap": "2026-12-20T15:00",
+"club": "sunderland",
+"comp": "Premier League",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [
+[
+"lid",
+"2026-11-17T16:00",
+"Loting voor leden: aanvragen openen"
+],
+[
+"lid",
+"2026-11-20T13:00",
+"Loting: uitslag en aankoopvenster opent"
+],
+[
+"vrij",
+"2026-11-24T16:00",
+"Vrije verkoop"
+]
+],
+"tegen": "Crystal Palace"
+},
+"sunderland|2027-01-02|Hull City": {
+"aftrap": "2027-01-02T16:00",
+"club": "sunderland",
+"comp": "Premier League",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [
+[
+"lid",
+"2026-11-17T16:00",
+"Loting voor leden: aanvragen openen"
+],
+[
+"lid",
+"2026-11-20T13:00",
+"Loting: uitslag en aankoopvenster opent"
+],
+[
+"vrij",
+"2026-11-24T16:00",
+"Vrije verkoop"
+]
+],
+"tegen": "Hull City"
+},
+"sunderland|2027-01-05|Liverpool": {
+"aftrap": "2027-01-05T21:15",
+"club": "sunderland",
+"comp": "Premier League",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [
+[
+"lid",
+"2026-11-24T16:00",
+"Loting voor leden: aanvragen openen"
+],
+[
+"lid",
+"2026-11-27T13:00",
+"Loting: uitslag en aankoopvenster opent"
+],
+[
+"vrij",
+"2026-12-01T16:00",
+"Vrije verkoop"
+]
+],
+"tegen": "Liverpool"
+},
+"sunderland|2027-01-24|Coventry City": {
+"aftrap": "2027-01-24T15:00",
+"club": "sunderland",
+"comp": "Premier League",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [
+[
+"lid",
+"2026-12-15T16:00",
+"Loting voor leden: aanvragen openen"
+],
+[
+"lid",
+"2026-12-18T13:00",
+"Loting: uitslag en aankoopvenster opent"
+],
+[
+"vrij",
+"2026-12-22T16:00",
+"Vrije verkoop"
+]
+],
+"tegen": "Coventry City"
+},
+"sunderland|2027-01-28|Levski Sofia": {
+"aftrap": "2027-01-28T21:00",
+"club": "sunderland",
+"comp": "Europa League",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [
+[
+"lid",
+"2026-12-15T16:00",
+"Loting voor leden: aanvragen openen"
+],
+[
+"vrij",
+"2027-01-08T16:00",
+"Vrije verkoop"
+]
+],
+"tegen": "Levski Sofia"
+},
+"sunderland|2027-02-06|Aston Villa": {
+"aftrap": "2027-02-06T16:00",
+"club": "sunderland",
+"comp": "Premier League",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [
+[
+"lid",
+"2026-12-29T16:00",
+"Loting voor leden: aanvragen openen"
+],
+[
+"lid",
+"2027-01-04T13:00",
+"Loting: uitslag en aankoopvenster opent"
+],
+[
+"vrij",
+"2027-01-07T16:00",
+"Vrije verkoop"
+]
+],
+"tegen": "Aston Villa"
+},
+"telstar|2026-12-04|FC Groningen": {
+"aftrap": "2026-12-04T20:00",
+"club": "telstar",
+"comp": "Eredivisie",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": "2026-11-20",
+"fases": [
+[
+"vrij",
+"2026-11-23",
+"Start verkoop (doelgroep niet vermeld)"
+]
+],
+"tegen": "FC Groningen"
+},
+"telstar|2026-12-18|Willem II": {
+"aftrap": "2026-12-18T20:00",
+"club": "telstar",
+"comp": "Eredivisie",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [
+[
+"vrij",
+"2026-12-07",
+"Start verkoop (doelgroep niet vermeld)"
+]
+],
+"tegen": "Willem II"
+},
+"torino|2026-12-20|Cagliari": {
+"aftrap": "2026-12-20T15:00",
+"club": "torino",
+"comp": "Serie A",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [],
+"tegen": "Cagliari"
+},
+"torino|2027-01-02|Venezia": {
+"aftrap": "2027-01-02T15:00",
+"club": "torino",
+"comp": "Serie A",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [],
+"tegen": "Venezia"
+},
+"torino|2027-01-10|Atalanta": {
+"aftrap": "2027-01-10T18:00",
+"club": "torino",
+"comp": "Serie A",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [],
+"tegen": "Atalanta"
+},
+"torino|2027-01-31|Frosinone": {
+"aftrap": "2027-01-31",
+"club": "torino",
+"comp": "Serie A",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [],
+"tegen": "Frosinone"
+},
+"torino|2027-02-14|Sassuolo": {
+"aftrap": "2027-02-14",
+"club": "torino",
+"comp": "Serie A",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [],
+"tegen": "Sassuolo"
+},
+"torino|2027-02-28|Fiorentina": {
+"aftrap": "2027-02-28",
+"club": "torino",
+"comp": "Serie A",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [],
+"tegen": "Fiorentina"
+},
+"torino|2027-03-14|Inter": {
+"aftrap": "2027-03-14",
+"club": "torino",
+"comp": "Serie A",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [],
+"tegen": "Inter"
+},
+"torino|2027-04-04|Juventus": {
+"aftrap": "2027-04-04",
+"club": "torino",
+"comp": "Serie A",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [],
+"tegen": "Juventus"
+},
+"torino|2027-04-18|Genoa": {
+"aftrap": "2027-04-18",
+"club": "torino",
+"comp": "Serie A",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [],
+"tegen": "Genoa"
+},
+"torino|2027-05-02|Parma": {
+"aftrap": "2027-05-02",
+"club": "torino",
+"comp": "Serie A",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [],
+"tegen": "Parma"
+},
+"torino|2027-05-09|Bologna": {
+"aftrap": "2027-05-09",
+"club": "torino",
+"comp": "Serie A",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [],
+"tegen": "Bologna"
+},
+"torino|2027-05-23|Napoli": {
+"aftrap": "2027-05-23",
+"club": "torino",
+"comp": "Serie A",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [],
+"tegen": "Napoli"
+},
+"tottenham|2026-12-03|Fulham": {
+"aftrap": "2026-12-03T21:00",
+"club": "tottenham",
+"comp": "Premier League",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [],
+"tegen": "Fulham"
+},
+"tottenham|2026-12-06|Arsenal": {
+"aftrap": "2026-12-06T17:30",
+"club": "tottenham",
+"comp": "Premier League",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [],
+"tegen": "Arsenal"
+},
+"tottenham|2026-12-26|Bournemouth": {
+"aftrap": "2026-12-26T16:00",
+"club": "tottenham",
+"comp": "Premier League",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [],
+"tegen": "Bournemouth"
+},
+"tottenham|2026-12-29|Brighton and Hove Albion": {
+"aftrap": "2026-12-29T20:30",
+"club": "tottenham",
+"comp": "Premier League",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [],
+"tegen": "Brighton and Hove Albion"
+},
+"tottenham|2027-01-17|Leeds United": {
+"aftrap": "2027-01-17T17:30",
+"club": "tottenham",
+"comp": "Premier League",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": "2026-11-19",
+"fases": [],
+"tegen": "Leeds United"
+},
+"tottenham|2027-01-31|Sunderland": {
+"aftrap": "2027-01-31T15:00",
+"club": "tottenham",
+"comp": "Premier League",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": "2026-11-19",
+"fases": [],
+"tegen": "Sunderland"
+},
+"tottenham|2027-02-10|Manchester City": {
+"aftrap": "2027-02-10T21:00",
+"club": "tottenham",
+"comp": "Premier League",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": "2026-11-17",
+"fases": [],
+"tegen": "Manchester City"
+},
+"tottenham|2027-02-27|Liverpool": {
+"aftrap": "2027-02-27T16:00",
+"club": "tottenham",
+"comp": "Premier League",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [
+[
+"lid",
+"2027-01-18T11:00",
+"One Hotspur+ (leden) - 10.00 uur UK-tijd"
+],
+[
+"lid",
+"2027-01-19T11:00",
+"One Hotspur (leden) - 10.00 uur UK-tijd"
+]
+],
+"tegen": "Liverpool"
+},
+"tottenham|2027-03-13|Nottingham Forest": {
+"aftrap": "2027-03-13T16:00",
+"club": "tottenham",
+"comp": "Premier League",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [
+[
+"lid",
+"2027-01-18T11:00",
+"One Hotspur+ (leden) - 10.00 uur UK-tijd"
+],
+[
+"lid",
+"2027-01-19T11:00",
+"One Hotspur (leden) - 10.00 uur UK-tijd"
+]
+],
+"tegen": "Nottingham Forest"
+},
+"tottenham|2027-04-10|Brentford": {
+"aftrap": "2027-04-10T15:00",
+"club": "tottenham",
+"comp": "Premier League",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [
+[
+"lid",
+"2027-01-18T11:00",
+"One Hotspur+ (leden) - 10.00 uur UK-tijd"
+],
+[
+"lid",
+"2027-01-19T11:00",
+"One Hotspur (leden) - 10.00 uur UK-tijd"
+]
+],
+"tegen": "Brentford"
+},
+"tottenham|2027-04-24|Hull City": {
+"aftrap": "2027-04-24T15:00",
+"club": "tottenham",
+"comp": "Premier League",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [
+[
+"lid",
+"2027-03-08T11:00",
+"One Hotspur+ (leden) - 10.00 uur UK-tijd"
+],
+[
+"lid",
+"2027-03-09T11:00",
+"One Hotspur (leden) - 10.00 uur UK-tijd"
+]
+],
+"tegen": "Hull City"
+},
+"tottenham|2027-05-08|Chelsea": {
+"aftrap": "2027-05-08T15:00",
+"club": "tottenham",
+"comp": "Premier League",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [
+[
+"lid",
+"2027-03-08T11:00",
+"One Hotspur+ (leden) - 10.00 uur UK-tijd"
+],
+[
+"lid",
+"2027-03-09T11:00",
+"One Hotspur (leden) - 10.00 uur UK-tijd"
+]
+],
+"tegen": "Chelsea"
+},
+"tottenham|2027-05-23|Manchester United": {
+"aftrap": "2027-05-23T15:00",
+"club": "tottenham",
+"comp": "Premier League",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [
+[
+"lid",
+"2027-03-08T11:00",
+"One Hotspur+ (leden) - 10.00 uur UK-tijd"
+],
+[
+"lid",
+"2027-03-09T11:00",
+"One Hotspur (leden) - 10.00 uur UK-tijd"
+]
+],
+"tegen": "Manchester United"
+},
+"twente|2026-12-17|Kairat Almaty": {
+"aftrap": "2026-12-17T21:00",
+"club": "twente",
+"comp": "Conference League",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [],
+"tegen": "Kairat Almaty"
+},
+"twente|2027-01-08|Fortuna Sittard": {
+"aftrap": "2027-01-08T20:00",
+"club": "twente",
+"comp": "Eredivisie",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": "2026-12-01",
+"fases": [
+[
+"clubkaart",
+"2026-12-01T09:00",
+"(Seizoen)clubkaarthouders"
+]
+],
+"tegen": "Fortuna Sittard"
+},
+"twente|2027-01-23|SC Heerenveen": {
+"aftrap": "2027-01-23T20:00",
+"club": "twente",
+"comp": "Eredivisie",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [
+[
+"clubkaart",
+"2026-12-08T09:00",
+"(Seizoen)clubkaarthouders"
+]
+],
+"tegen": "SC Heerenveen"
+},
+"twente|2027-01-31|SC Cambuur": {
+"aftrap": "2027-01-31T14:30",
+"club": "twente",
+"comp": "Eredivisie",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [
+[
+"vrij",
+"2026-12-15T09:00",
+"Start verkoop (doelgroep niet vermeld)"
+]
+],
+"tegen": "SC Cambuur"
+},
+"union-sg|2026-12-04|Westerlo": {
+"aftrap": "2026-12-04T21:00",
+"club": "union-sg",
+"comp": "Croky Cup",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [],
+"tegen": "Westerlo"
+},
+"union|2026-11-20|Bayer Leverkusen": {
+"aftrap": "2026-11-20T18:30",
+"club": "union",
+"comp": "Bundesliga",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": "2026-11-11",
+"fases": [],
+"tegen": "Bayer Leverkusen"
+},
+"us-sassuolo|2026-11-22|Genoa": {
+"aftrap": "2026-11-22T15:00",
+"club": "us-sassuolo",
+"comp": "Serie A",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [
+[
+"seizoen",
+"2026-11-12T10:00",
+"Seizoenkaarthouders (korting op 2 tickets)"
+],
+[
+"vrij",
+"2026-11-17T16:00",
+"Vrije verkoop"
+]
+],
+"tegen": "Genoa"
+},
+"utrecht|2026-12-12|Fortuna Sittard": {
+"aftrap": "2026-12-12T16:30",
+"club": "utrecht",
+"comp": "Eredivisie",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": "2026-11-12",
+"fases": [],
+"tegen": "Fortuna Sittard"
+},
+"utrecht|2026-12-19|SC Heerenveen": {
+"aftrap": "2026-12-19T21:00",
+"club": "utrecht",
+"comp": "Eredivisie",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": "2026-11-18",
+"fases": [
+[
+"vrij",
+"2026-11-18T09:30",
+"Start verkoop (doelgroep niet vermeld)"
+]
+],
+"tegen": "SC Heerenveen"
+},
+"valencia|2026-12-19|RCD Espanyol": {
+"aftrap": "2026-12-19T16:15",
+"club": "valencia",
+"comp": "La Liga",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": "2026-11-30",
+"fases": [],
+"tegen": "RCD Espanyol"
+},
+"venezia|2026-11-27|Bologna": {
+"aftrap": "2026-11-27T20:45",
+"club": "venezia",
+"comp": "Serie A",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [
+[
+"seizoen",
+"2026-11-10T10:00",
+"Seizoenkaarthouders (voorrang)"
+],
+[
+"clubkaart",
+"2026-11-13T10:00",
+"Supporter Card-houders (met korting)"
+],
+[
+"vrij",
+"2026-11-16T10:00",
+"Vrije verkoop"
+]
+],
+"tegen": "Bologna"
+},
+"venezia|2026-12-07|Sassuolo": {
+"aftrap": "2026-12-07T18:30",
+"club": "venezia",
+"comp": "Serie A",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [
+[
+"seizoen",
+"2026-11-17T10:00",
+"Seizoenkaarthouders (voorrang)"
+],
+[
+"clubkaart",
+"2026-11-20T10:00",
+"Supporter Card-houders (met korting)"
+],
+[
+"vrij",
+"2026-11-23T10:00",
+"Vrije verkoop"
+]
+],
+"tegen": "Sassuolo"
+},
+"villarreal|2026-12-05|Real Sociedad": {
+"aftrap": "2026-12-05T18:30",
+"club": "villarreal",
+"comp": "La Liga",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": "2026-11-17",
+"fases": [],
+"tegen": "Real Sociedad"
+},
+"villarreal|2026-12-08|Sabah": {
+"aftrap": "2026-12-08T18:45",
+"club": "villarreal",
+"comp": "Champions League",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": "2026-11-17",
+"fases": [],
+"tegen": "Sabah"
+},
+"villarreal|2026-12-12|Rayo Vallecano": {
+"aftrap": "2026-12-12T16:15",
+"club": "villarreal",
+"comp": "La Liga",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": "2026-11-23",
+"fases": [],
+"tegen": "Rayo Vallecano"
+},
+"werder-bremen|2026-12-13|Bayer 04 Leverkusen": {
+"aftrap": "2026-12-13T19:30",
+"club": "werder-bremen",
+"comp": "Bundesliga",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [
+[
+"lid",
+"2026-10-19T10:30",
+"Bestelperiode leden opent"
+],
+[
+"lid",
+"2026-10-26T10:30",
+"Bestelperiode leden sluit"
+]
+],
+"tegen": "Bayer 04 Leverkusen"
+},
+"werder-bremen|2027-01-10|1. FC Union Berlin": {
+"aftrap": "2027-01-10T15:30",
+"club": "werder-bremen",
+"comp": "Bundesliga",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [
+[
+"lid",
+"2026-11-02T10:30",
+"Bestelperiode leden opent"
+],
+[
+"lid",
+"2026-11-09T10:30",
+"Bestelperiode leden sluit"
+]
+],
+"tegen": "1. FC Union Berlin"
+},
+"werder-bremen|2027-01-17|SV Elversberg": {
+"aftrap": "2027-01-17T15:30",
+"club": "werder-bremen",
+"comp": "Bundesliga",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [
+[
+"lid",
+"2026-11-23T10:30",
+"Bestelperiode leden opent"
+],
+[
+"lid",
+"2026-11-30T10:30",
+"Bestelperiode leden sluit"
+]
+],
+"tegen": "SV Elversberg"
+},
+"werder-bremen|2027-01-22|SC Freiburg": {
+"aftrap": "2027-01-22T20:30",
+"club": "werder-bremen",
+"comp": "Bundesliga",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [
+[
+"lid",
+"2026-11-30T10:30",
+"Bestelperiode leden opent"
+],
+[
+"lid",
+"2026-12-07T10:30",
+"Bestelperiode leden sluit"
+]
+],
+"tegen": "SC Freiburg"
+},
+"werder-bremen|2027-02-05|FC Köln": {
+"aftrap": "2027-02-05",
+"club": "werder-bremen",
+"comp": "Bundesliga",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [
+[
+"lid",
+"2026-12-14T10:30",
+"Bestelperiode leden opent"
+],
+[
+"lid",
+"2026-12-21T10:30",
+"Bestelperiode leden sluit"
+]
+],
+"tegen": "FC Köln"
+},
+"werder-bremen|2027-02-19|Borussia Dortmund": {
+"aftrap": "2027-02-19",
+"club": "werder-bremen",
+"comp": "Bundesliga",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [
+[
+"lid",
+"2027-01-11T10:30",
+"Bestelperiode leden opent"
+],
+[
+"lid",
+"2027-01-18T10:30",
+"Bestelperiode leden sluit"
+]
+],
+"tegen": "Borussia Dortmund"
+},
+"werder-bremen|2027-03-02|1. FSV Mainz 05": {
+"aftrap": "2027-03-02",
+"club": "werder-bremen",
+"comp": "Bundesliga",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [
+[
+"lid",
+"2027-01-18T10:30",
+"Bestelperiode leden opent"
+],
+[
+"lid",
+"2027-01-25T10:30",
+"Bestelperiode leden sluit"
+]
+],
+"tegen": "1. FSV Mainz 05"
+},
+"werder-bremen|2027-03-12|VfB Stuttgart": {
+"aftrap": "2027-03-12",
+"club": "werder-bremen",
+"comp": "Bundesliga",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [
+[
+"lid",
+"2027-01-25T10:30",
+"Bestelperiode leden opent"
+],
+[
+"lid",
+"2027-02-01T10:30",
+"Bestelperiode leden sluit"
+]
+],
+"tegen": "VfB Stuttgart"
+},
+"werder-bremen|2027-04-09|Eintracht Frankfurt": {
+"aftrap": "2027-04-09",
+"club": "werder-bremen",
+"comp": "Bundesliga",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [
+[
+"lid",
+"2027-02-08T10:30",
+"Bestelperiode leden opent"
+],
+[
+"lid",
+"2027-02-15T10:30",
+"Bestelperiode leden sluit"
+]
+],
+"tegen": "Eintracht Frankfurt"
+},
+"werder-bremen|2027-04-23|FC Bayern München": {
+"aftrap": "2027-04-23",
+"club": "werder-bremen",
+"comp": "Bundesliga",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [
+[
+"lid",
+"2027-02-22T10:30",
+"Bestelperiode leden opent"
+],
+[
+"lid",
+"2027-03-01T10:30",
+"Bestelperiode leden sluit"
+]
+],
+"tegen": "FC Bayern München"
+},
+"werder-bremen|2027-05-14|FC Schalke 04": {
+"aftrap": "2027-05-14",
+"club": "werder-bremen",
+"comp": "Bundesliga",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [
+[
+"lid",
+"2027-03-08T10:30",
+"Bestelperiode leden opent"
+],
+[
+"lid",
+"2027-03-15T10:30",
+"Bestelperiode leden sluit"
+]
+],
+"tegen": "FC Schalke 04"
+},
+"willem2|2026-12-05|Feyenoord": {
+"aftrap": "2026-12-05T16:30",
+"club": "willem2",
+"comp": "Eredivisie",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": "2026-10-31",
+"fases": [],
+"tegen": "Feyenoord"
+},
+"willem2|2026-12-13|ADO Den Haag": {
+"aftrap": "2026-12-13T14:30",
+"club": "willem2",
+"comp": "Eredivisie",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": "2026-10-31",
+"fases": [],
+"tegen": "ADO Den Haag"
+},
+"wolfsburg|2026-12-06|1. FC Magdeburg": {
+"aftrap": "2026-12-06T13:30",
+"club": "wolfsburg",
+"comp": "2. Bundesliga",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [
+[
+"lid",
+"2026-11-10T09:45",
+"Seizoenkaarthouders en leden"
+],
+[
+"vrij",
+"2026-12-02T09:45",
+"Vrije verkoop"
+]
+],
+"tegen": "1. FC Magdeburg"
+},
+"wolfsburg|2026-12-19|Arminia Bielefeld": {
+"aftrap": "2026-12-19T13:00",
+"club": "wolfsburg",
+"comp": "2. Bundesliga",
+"eerst_gezien": "2026-12-03",
+"eerst_nu": null,
+"fases": [
+[
+"lid",
+"2026-11-17T09:45",
+"Seizoenkaarthouders en leden"
+],
+[
+"vrij",
+"2026-11-24T09:45",
+"Vrije verkoop"
+]
+],
+"tegen": "Arminia Bielefeld"
+}
+}
