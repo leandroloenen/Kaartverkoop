@@ -399,10 +399,12 @@
   "tegen": "Marítimo",
   "comp": "Primeira Liga",
   "aftrap": "2026-12-04T21:15",
-  "stadion": "",
-  "stad": "",
+  "stadion": "Estádio José Alvalade",
+  "stad": "Lissabon",
   "status": "Kaartverkoop is open",
-  "waarom": []
+  "waarom": [
+   "Gespeeld in Estádio José Alvalade (Lissabon)."
+  ]
  },
  {
   "k": "everton",
@@ -478,7 +480,7 @@
   "aftrap": "2026-12-05T15:30",
   "stadion": "BayArena",
   "stad": "Leverkusen",
-  "status": "Verkoopinfo volgt",
+  "status": "Kaartverkoop is open",
   "waarom": [
    "Gespeeld in BayArena (Leverkusen)."
   ]
@@ -568,10 +570,12 @@
   "tegen": "Auxerre",
   "comp": "Ligue 1",
   "aftrap": "2026-12-05T17:15",
-  "stadion": "",
-  "stad": "",
+  "stadion": "Stade Pierre-Mauroy",
+  "stad": "Lille",
   "status": "Kaartverkoop is open",
-  "waarom": []
+  "waarom": [
+   "Gespeeld in Stade Pierre-Mauroy (Lille)."
+  ]
  },
  {
   "k": "frankfurt",
@@ -644,10 +648,12 @@
   "tegen": "Angers",
   "comp": "Ligue 1",
   "aftrap": "2026-12-05T20:45",
-  "stadion": "",
-  "stad": "",
+  "stadion": "Stade Louis II",
+  "stad": "Monaco",
   "status": "Kaartverkoop is open",
-  "waarom": []
+  "waarom": [
+   "Gespeeld in Stade Louis II (Monaco)."
+  ]
  },
  {
   "k": "brentford",
@@ -695,10 +701,12 @@
   "tegen": "FC Arouca",
   "comp": "Primeira Liga",
   "aftrap": "2026-12-05T21:30",
-  "stadion": "",
-  "stad": "",
+  "stadion": "Estádio Municipal de Braga",
+  "stad": "Braga",
   "status": "Verkoopinfo volgt",
-  "waarom": []
+  "waarom": [
+   "Gespeeld in Estádio Municipal de Braga (Braga)."
+  ]
  },
  {
   "k": "heerenveen",
@@ -893,9 +901,11 @@
   "tegen": "Nice",
   "comp": "Ligue 1",
   "aftrap": "2026-12-06T20:45",
-  "stadion": "",
-  "stad": "",
+  "stadion": "Orange Vélodrome",
+  "stad": "Marseille",
   "status": "Kaartverkoop is open",
-  "waarom": []
+  "waarom": [
+   "Gespeeld in Orange Vélodrome (Marseille)."
+  ]
  }
 ]

@@ -1871,6 +1871,96 @@
    "auto": true
   },
   {
+   "club": "stuttgart",
+   "tegen": "LOSC Lille",
+   "comp": "Champions League",
+   "aftrap": "2026-12-09T21:00",
+   "fases": [],
+   "nu": false,
+   "info": false,
+   "noot": "Mitgliederverkauf (ledenverkoop) loopt nu.",
+   "bron": "https://tickets.vfb.de/shop?wes=empty_session_103&language=1&shopid=103&nextstate=2&lpShortcutId=5",
+   "auto": true
+  },
+  {
+   "club": "stuttgart",
+   "tegen": "1. FC Union Berlin",
+   "comp": "Bundesliga",
+   "aftrap": "2026-12-12T15:30",
+   "fases": [
+    [
+     "lid",
+     "2026-11-12T09:00",
+     "Leden (Mitglieder) (max. 2 tickets)"
+    ]
+   ],
+   "nu": false,
+   "info": true,
+   "noot": "",
+   "bron": "https://tickets.vfb.de/shop?wes=empty_session_103&language=1&shopid=103&nextstate=2&lpShortcutId=5",
+   "auto": true
+  },
+  {
+   "club": "stuttgart",
+   "tegen": "FC Augsburg",
+   "comp": "Bundesliga",
+   "aftrap": "2027-01-09T15:30",
+   "fases": [
+    [
+     "lid",
+     "2026-11-19T09:00",
+     "Leden (Mitglieder) (max. 2 tickets)"
+    ]
+   ],
+   "nu": false,
+   "info": false,
+   "noot": "Mitgliederverkauf (ledenverkoop) loopt nu.",
+   "bron": "https://tickets.vfb.de/shop?wes=empty_session_103&language=1&shopid=103&nextstate=2&lpShortcutId=5",
+   "auto": true
+  },
+  {
+   "club": "stuttgart",
+   "tegen": "1. FSV Mainz 05",
+   "comp": "Bundesliga",
+   "aftrap": "2027-01-15T20:30",
+   "fases": [
+    [
+     "lid",
+     "2026-11-23T09:00",
+     "Leden (Mitglieder) (max. 2 tickets)"
+    ]
+   ],
+   "nu": false,
+   "info": false,
+   "noot": "Mitgliederverkauf (ledenverkoop) loopt nu.",
+   "bron": "https://tickets.vfb.de/shop?wes=empty_session_103&language=1&shopid=103&nextstate=2&lpShortcutId=5",
+   "auto": true
+  },
+  {
+   "club": "stuttgart",
+   "tegen": "Club Brugge KV",
+   "comp": "Champions League",
+   "aftrap": "2027-01-19T21:00",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "",
+   "bron": "https://tickets.vfb.de/shop?wes=empty_session_103&language=1&shopid=103&nextstate=2&lpShortcutId=5",
+   "auto": true
+  },
+  {
+   "club": "stuttgart",
+   "tegen": "FC Bayern München",
+   "comp": "Bundesliga",
+   "aftrap": "2027-01-23T15:30",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "",
+   "bron": "https://tickets.vfb.de/shop?wes=empty_session_103&language=1&shopid=103&nextstate=2&lpShortcutId=5",
+   "auto": true
+  },
+  {
    "club": "nec",
    "tegen": "ADO Den Haag",
    "comp": "Eredivisie",
@@ -2559,11 +2649,12 @@
    "comp": "Bundesliga",
    "aftrap": "2026-12-05T15:30",
    "fases": [],
-   "nu": false,
+   "nu": true,
    "info": false,
-   "noot": "Verkoop start binnenkort; datum nog niet bekend.",
+   "noot": "Algemene verkoop is gestart (startmoment niet getoond).",
    "bron": "https://www.bayer04.de/en-us/shop/tickets/home-matches",
-   "auto": true
+   "auto": true,
+   "eerst_nu": "2026-12-03"
   },
   {
    "club": "leverkusen",
@@ -3194,96 +3285,6 @@
    "bron": "https://adodenhaag.nl/nl/tickets/kaartverkoop",
    "auto": true,
    "eerst_nu": "2026-12-03"
-  },
-  {
-   "club": "stuttgart",
-   "tegen": "LOSC Lille",
-   "comp": "Champions League",
-   "aftrap": "2026-12-09T21:00",
-   "fases": [],
-   "nu": false,
-   "info": false,
-   "noot": "Mitgliederverkauf (ledenverkoop) loopt nu.",
-   "bron": "https://tickets.vfb.de/shop?wes=empty_session_103&language=1&shopid=103&nextstate=2&lpShortcutId=5",
-   "auto": true
-  },
-  {
-   "club": "stuttgart",
-   "tegen": "1. FC Union Berlin",
-   "comp": "Bundesliga",
-   "aftrap": "2026-12-12T15:30",
-   "fases": [
-    [
-     "lid",
-     "2026-11-12T09:00",
-     "Leden (Mitglieder) (max. 2 tickets)"
-    ]
-   ],
-   "nu": false,
-   "info": true,
-   "noot": "",
-   "bron": "https://tickets.vfb.de/shop?wes=empty_session_103&language=1&shopid=103&nextstate=2&lpShortcutId=5",
-   "auto": true
-  },
-  {
-   "club": "stuttgart",
-   "tegen": "FC Augsburg",
-   "comp": "Bundesliga",
-   "aftrap": "2027-01-09T15:30",
-   "fases": [
-    [
-     "lid",
-     "2026-11-19T09:00",
-     "Leden (Mitglieder) (max. 2 tickets)"
-    ]
-   ],
-   "nu": false,
-   "info": false,
-   "noot": "Mitgliederverkauf (ledenverkoop) loopt nu.",
-   "bron": "https://tickets.vfb.de/shop?wes=empty_session_103&language=1&shopid=103&nextstate=2&lpShortcutId=5",
-   "auto": true
-  },
-  {
-   "club": "stuttgart",
-   "tegen": "1. FSV Mainz 05",
-   "comp": "Bundesliga",
-   "aftrap": "2027-01-15T20:30",
-   "fases": [
-    [
-     "lid",
-     "2026-11-23T09:00",
-     "Leden (Mitglieder) (max. 2 tickets)"
-    ]
-   ],
-   "nu": false,
-   "info": false,
-   "noot": "Mitgliederverkauf (ledenverkoop) loopt nu.",
-   "bron": "https://tickets.vfb.de/shop?wes=empty_session_103&language=1&shopid=103&nextstate=2&lpShortcutId=5",
-   "auto": true
-  },
-  {
-   "club": "stuttgart",
-   "tegen": "Club Brugge KV",
-   "comp": "Champions League",
-   "aftrap": "2027-01-19T21:00",
-   "fases": [],
-   "nu": false,
-   "info": true,
-   "noot": "",
-   "bron": "https://tickets.vfb.de/shop?wes=empty_session_103&language=1&shopid=103&nextstate=2&lpShortcutId=5",
-   "auto": true
-  },
-  {
-   "club": "stuttgart",
-   "tegen": "FC Bayern München",
-   "comp": "Bundesliga",
-   "aftrap": "2027-01-23T15:30",
-   "fases": [],
-   "nu": false,
-   "info": true,
-   "noot": "",
-   "bron": "https://tickets.vfb.de/shop?wes=empty_session_103&language=1&shopid=103&nextstate=2&lpShortcutId=5",
-   "auto": true
   },
   {
    "club": "hoffenheim",
@@ -6014,9 +6015,9 @@
   },
   {
    "club": "inter",
-   "tegen": "Juventus",
+   "tegen": "Torino",
    "comp": "Serie A",
-   "aftrap": "2027-01-10T19:45",
+   "aftrap": "2026-12-13T14:00",
    "fases": [],
    "nu": true,
    "info": false,
@@ -6026,9 +6027,9 @@
   },
   {
    "club": "inter",
-   "tegen": "Torino",
+   "tegen": "Juventus",
    "comp": "Serie A",
-   "aftrap": "2026-12-13T14:00",
+   "aftrap": "2027-01-10T19:45",
    "fases": [],
    "nu": true,
    "info": false,
@@ -12154,9 +12155,9 @@
    "max": 14
   },
   "leverkusen": {
-   "n": 5,
+   "n": 6,
    "mediaan": 71,
-   "min": 55,
+   "min": 2,
    "max": 96
   },
   "brentford": {

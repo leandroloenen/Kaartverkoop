@@ -416,12 +416,14 @@
   "tegen": "OFI Crete",
   "comp": "Europa League",
   "aftrap": "2026-12-10T21:00",
-  "stadion": "",
-  "stad": "",
+  "stadion": "Estádio da Luz",
+  "stad": "Lissabon",
   "moment": "2026-12-02T16:00",
   "label": "Algemene verkoop",
   "waarom": [
-   "Ook zonder lidmaatschap te koop (vrije verkoop)."
+   "Europese avond in Estádio da Luz.",
+   "Ook zonder lidmaatschap te koop (vrije verkoop).",
+   "Gespeeld in Estádio da Luz (Lissabon)."
   ]
  },
  {
@@ -476,11 +478,13 @@
   "tegen": "SC Braga",
   "comp": "Primeira Liga",
   "aftrap": "2026-12-14T21:15",
-  "stadion": "",
-  "stad": "",
+  "stadion": "Estádio da Luz",
+  "stad": "Lissabon",
   "moment": "2026-12-03T16:00",
   "label": "Leden",
-  "waarom": []
+  "waarom": [
+   "Gespeeld in Estádio da Luz (Lissabon)."
+  ]
  },
  {
   "k": "everton",
@@ -547,10 +551,12 @@
   "tegen": "SC Braga",
   "comp": "Primeira Liga",
   "aftrap": "2026-12-14T21:15",
-  "stadion": "",
-  "stad": "",
+  "stadion": "Estádio da Luz",
+  "stad": "Lissabon",
   "moment": "2026-12-04T16:00",
   "label": "Geregistreerde supporters en Casa Benfica-leden",
-  "waarom": []
+  "waarom": [
+   "Gespeeld in Estádio da Luz (Lissabon)."
+  ]
  }
 ]
