@@ -179,6 +179,19 @@ def parse_frans(tekst, club, thuisnaam, bron=""):
         if not aftrap or not _toekomst(aftrap):
             continue
         uit.append(wedstrijd(club, schoon(m.group(2)), competitie, aftrap, _status_fr(blok), bron=bron, tbc=tbc))
+    return _ontdubbel(uit)
+
+
+def _ontdubbel(wedstrijden):
+    """Dezelfde tegenstander binnen drie dagen (de club noemt hem soms twee keer, bijv. 'Angers' en 'Angers SCO'): houd er één over, liefst die met aftraptijd."""
+    uit = []
+    for w in wedstrijden:
+        d = datetime.fromisoformat(str(w["aftrap"])[:10])
+        dubbel = next((x for x in uit if x["tegen"].lower() == w["tegen"].lower() and abs((datetime.fromisoformat(str(x["aftrap"])[:10]) - d).days) <= 3), None)
+        if dubbel is None:
+            uit.append(w)
+        elif "T" not in str(dubbel["aftrap"]) and "T" in str(w["aftrap"]):
+            uit[uit.index(dubbel)] = w
     return uit
 
 
@@ -671,7 +684,10 @@ def haal_psg(adres, test, sleutel="psg"):
         print(f"[psg] lezen op de site mislukt: {str(fout).splitlines()[0][:120]}")
     pad = Path(__file__).resolve().parent.parent / "handmatig" / "psg.txt"
     if not uit and not test and pad.exists():
-        print("[psg] site niet leesbaar: tekst uit scripts/handmatig/psg.txt gebruikt")
+        from time import time as _nu
+
+        dagen = int((_nu() - pad.stat().st_mtime) / 86400)
+        print(f"[psg] site niet leesbaar: tekst uit scripts/handmatig/psg.txt gebruikt (bestand is {dagen} dagen oud)" + (" - VERVERS DIT BESTAND, de statussen kunnen niet meer kloppen" if dagen > 7 else ""))
         uit = parse_psg(pad.read_text(encoding="utf-8").replace("\xa0", " "), sleutel, adres + " (handmatig)")
     return uit
 
