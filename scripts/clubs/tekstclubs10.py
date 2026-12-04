@@ -59,7 +59,7 @@ def haal_newcastle(pagina, test, sleutel="newcastle"):
 
 # ---------------------------------------------------------------- Brighton
 BR_MAAND = re.compile(r"^(January|February|March|April|May|June|July|August|September|October|November|December) (\d{4})$", re.M)
-BR_RIJ = re.compile(r"^\w+ (\d{1,2}) ([A-Za-z]{3})\n(\d{1,2}):(\d{2})\n(am|pm)\n(?:GMT|BST)\n[^\n]+\n(?:Watch On\n)?([^\n]+)\n([^\n]+)\nMATCH CENTRE", re.M)
+BR_RIJ = re.compile(r"^\w+ (\d{1,2}) ([A-Za-z]{3})\n(\d{1,2}):(\d{2})\n(am|pm)\n(?:GMT(?:[+-]\d+)?|BST)\n[^\n]+\n(?:Watch On\n)?([^\n]+)\n([^\n]+)\nMATCH CENTRE", re.M)
 BR_EUROPA = {"universitatea craiova", "monaco", "panathinaikos"}
 NOOT_BRIGHTON = "Verkoopmomenten staan in een nieuwsbericht per wedstrijd en worden hier (nog) niet getoond."
 BR_NAMEN = {"Spurs": "Tottenham Hotspur", "Forest": "Nottingham Forest", "Man Utd": "Manchester United", "Man City": "Manchester City",
