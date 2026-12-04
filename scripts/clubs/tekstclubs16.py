@@ -76,10 +76,13 @@ def parse_fulham_artikel(tekst, club="fulham", bron=""):
 def haal_fulham(pagina, test, sleutel="fulham"):
     testmap = os.environ.get("FULHAM_DETAIL_MAP", "")
     uit = []
-    for adres, tekst in t.haal_paginas(pagina, r"/news/\d{4}/[a-z]+/\d+/[a-z0-9-]*(?:home-tickets|h-tickets)/?$", 10, testmap):
-        w = parse_fulham_artikel(tekst, sleutel, adres)
-        if w and not any(x["tegen"] == w["tegen"] and x["aftrap"] == w["aftrap"] for x in uit):
-            uit.append(w)
+    for start in (pagina, "https://www.fulhamfc.com/news/2026/november/18/arsenal-h-tickets/"):
+        for adres, tekst in t.haal_paginas(start, r"/news/\d{4}/[a-z]+/\d+/[a-z0-9-]*(?:home-tickets|h-tickets)/?$", 10, testmap):
+            w = parse_fulham_artikel(tekst, sleutel, adres)
+            if w and not any(x["tegen"] == w["tegen"] and x["aftrap"] == w["aftrap"] for x in uit):
+                uit.append(w)
+        if testmap:
+            break
     return uit
 
 
