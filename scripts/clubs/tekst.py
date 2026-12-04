@@ -39,6 +39,38 @@ def haal_tekst(pagina, testbestand="", locale="nl-NL"):
             browser.close()
 
 
+def haal_tekst_klik(pagina, linktekst, locale="nl-NL"):
+    """Zoals haal_tekst, maar klikt na het laden eerst op een menu-onderdeel (de pagina wisselt dan van inhoud zonder ander adres)."""
+    from playwright.sync_api import sync_playwright
+
+    with sync_playwright() as p:
+        browser = p.chromium.launch()
+        try:
+            page = browser.new_page(locale=locale)
+            page.goto(pagina, wait_until="domcontentloaded", timeout=45000)
+            try:
+                page.wait_for_load_state("networkidle", timeout=15000)
+            except Exception:  # noqa: BLE001
+                pass
+            try:
+                page.get_by_text(linktekst, exact=True).first.click(timeout=10000)
+                page.wait_for_timeout(2500)
+                try:
+                    page.wait_for_load_state("networkidle", timeout=15000)
+                except Exception:  # noqa: BLE001
+                    pass
+            except Exception:  # noqa: BLE001
+                pass
+            for _ in range(3):
+                page.evaluate("window.scrollTo(0, document.body.scrollHeight)")
+                page.wait_for_timeout(1200)
+            tekst = page.inner_text("body")
+            LAATSTE["tekst"] = "ADRES: " + pagina + " (na klik op " + linktekst + ")\n\n" + tekst
+            return tekst
+        finally:
+            browser.close()
+
+
 def mooie_naam(tekst):
     """'BAYER 04 VS. VFB STUTTGART' -> 'VfB Stuttgart'-achtige schrijfwijze."""
     uit = []
