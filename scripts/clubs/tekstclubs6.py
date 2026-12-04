@@ -191,8 +191,58 @@ def parse_parma(tekst, club="parma", bron=""):
     return uit
 
 
+# Parma: een bericht per thuiswedstrijd ("serie-a-enilive-parma-torino-info-prevendita-biglietti") met de start van de verkoop
+PA_ART_WED = re.compile(r"partita Parma\s*[-–]\s*([A-Za-zÀ-ÿ .'’]+?),[^()]*\(\w+\s+(\d{1,2})\s+([a-zà]+),\s*ore\s+(\d{1,2}):(\d{2})\)", re.I)
+PA_ART_DATUM = re.compile(r"^Parma,\s+\d{1,2}\s+[a-zà]+\s+(\d{4})", re.I | re.M)
+PA_ART_START = re.compile(r"\bDa\s+(?:\w+\s+)?(\d{1,2})\s+([a-zà]+)(?:\s+(?:alle\s+)?ore\s+(\d{1,2})[:.](\d{2}))?,?\s+la vendita dei biglietti", re.I)
+PA_ART_START2 = re.compile(r"vendita dei biglietti[^.]{0,200}?(?:è cominciata|è iniziata|parte|partirà)\s+(?:\w+\s+)?(\d{1,2})\s+([a-zà]+)(?:\s+(?:alle\s+)?ore\s+(\d{1,2})[:.](\d{2}))?", re.I)
+PA_ART_ORA = re.compile(r"(?:dalle|alle)\s+ore\s+(\d{1,2})[:.](\d{2})", re.I)
+
+
+def parse_parma_artikel(tekst):
+    """(tegenstander, aftrap-datum, fases) uit een Italiaans bericht van Parma, of None. Italiaanse tijd = Nederlandse tijd."""
+    tekst = tekst.replace("\xa0", " ")
+    w, jr = PA_ART_WED.search(tekst), PA_ART_DATUM.search(tekst)
+    st = PA_ART_START.search(tekst) or PA_ART_START2.search(tekst)
+    if not w or not st:
+        return None
+    mw, ms = MAANDEN_IT.get(w.group(3).lower()), MAANDEN_IT.get(st.group(2).lower())
+    if not mw or not ms:
+        return None
+    jaar = int(jr.group(1)) if jr else datetime.now(t.NL).year
+    aftrap = datetime(jaar if mw >= ms else jaar + 1, mw, int(w.group(2)), int(w.group(4)), int(w.group(5)), tzinfo=t.NL)
+    jaar_s = aftrap.year if ms <= mw else aftrap.year - 1
+    uur, mi = (int(st.group(3)), int(st.group(4))) if st.group(3) else (None, None)
+    if uur is None:  # "Da lunedì 21 settembre": zonder tijd, dan alleen de datum
+        start = f"{jaar_s:04d}-{ms:02d}-{int(st.group(1)):02d}"
+    else:
+        start = f"{jaar_s:04d}-{ms:02d}-{int(st.group(1)):02d}T{uur:02d}:{mi:02d}"
+    return t.mooie_naam(w.group(1).strip()), aftrap.strftime("%Y-%m-%d"), [["vrij", start, "Vrije verkoop (Vivaticket)"]]
+
+
 def haal_parma(pagina, test, sleutel="parma"):
-    return parse_parma(t.haal_tekst(pagina, test), sleutel, pagina)
+    uit = parse_parma(t.haal_tekst(pagina, test), sleutel, pagina)
+    testmap = os.environ.get("PARMA_DETAIL_MAP", "")
+    if test and not testmap:
+        return uit
+    try:
+        paginas = t.haal_paginas("https://www.parmacalcio1913.com/news/", r"/news/serie-a-enilive-parma-[a-z0-9-]*info-prevendita[a-z0-9-]*/?$", 12, testmap)
+    except Exception as e:  # noqa: BLE001
+        print(f"    let op (parma): berichten overgeslagen: {str(e).splitlines()[0][:120]}")
+        return uit
+    gelezen = 0
+    for adres, tekst in paginas:
+        res = parse_parma_artikel(tekst)
+        if not res:
+            continue
+        _tegen, datum, fases = res
+        for w in uit:
+            if str(w["aftrap"])[:10] == datum and not w["fases"]:
+                w["fases"], w["info"], w["noot"], w["bron"] = fases, False, "", adres
+                gelezen += 1
+    if paginas and not gelezen:
+        print(f"    let op (parma): {len(paginas)} bericht(en) gelezen, geen verkoopstart bij een wedstrijd gezet")
+    return uit
 
 
 # ---------------------------------------------------------------- aansluiting
