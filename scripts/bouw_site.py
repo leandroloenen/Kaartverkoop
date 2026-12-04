@@ -320,10 +320,25 @@ form.meld label{flex:1 1 100%;font-size:.85rem;color:var(--mute)}form.meld .hp{p
 
 KLEUR_PAD = Path(__file__).resolve().parent / "clubkleuren.txt"
 KL_CSS = (".kl{display:inline-block;width:.9em;height:.9em;border-radius:50%;margin-right:.4em;vertical-align:-.03em;"
-          "box-shadow:inset 0 0 0 1px rgba(0,0,0,.3);flex:none}")
+          "box-shadow:inset 0 0 0 1px rgba(0,0,0,.3);flex:none}"
+          ".kband{height:7px;border-radius:7px;margin:2px 0 14px;box-shadow:inset 0 0 0 1px rgba(0,0,0,.18)}"
+          ".ticket>.kband{border-radius:0;margin:0;box-shadow:none}"
+          ".label.nu,.st-nu{background:#1b7f4b;color:#fff;border-color:#1b7f4b}.st-nu::before{color:#fff}"
+          ".label.info,.st-volgt{background:#fff1cf;color:#6b4700;border-color:#e8a500}.st-volgt::before{color:#e8a500}"
+          ".badge{background:#1b7f4b;color:#fff;border-radius:99px;padding:1px 9px}")
 
 
-def laad_kleuren():
+def _verloop(cols, hoek):
+    totaal = sum(w for _, w in cols)
+    pos, stops = 0.0, []
+    for c, w in cols:
+        nxt = pos + 100 * w / totaal
+        stops.append(f"{c} {pos:.1f}% {nxt:.1f}%")
+        pos = nxt
+    return f"linear-gradient({hoek},{','.join(stops)})"
+
+
+def laad_kleuren(band=False):
     """Lees scripts/clubkleuren.txt en maak er per club een CSS-achtergrond van (alleen kleurverloop, geen plaatjes: kost niets aan laadtijd)."""
     uit = {}
     if not KLEUR_PAD.exists():
@@ -337,20 +352,21 @@ def laad_kleuren():
         if soort == "vlak":
             uit[sleutel] = cols[0][0]
             continue
-        hoek = "180deg" if soort == "hoepel" else "90deg"
+        hoek = "180deg" if (soort == "hoepel" and not band) else "90deg"
         if soort in ("streep", "hoepel") and len(cols) == 2:
-            cols = [cols[0], cols[1], cols[0], cols[1]]
-        totaal = sum(w for _, w in cols)
-        pos, stops = 0.0, []
-        for c, w in cols:
-            nxt = pos + 100 * w / totaal
-            stops.append(f"{c} {pos:.1f}% {nxt:.1f}%")
-            pos = nxt
-        uit[sleutel] = f"linear-gradient({hoek},{','.join(stops)})"
+            cols = [cols[0], cols[1]] * (8 if band else 2)  # in de smalle band meer, dunnere strepen
+        uit[sleutel] = _verloop(cols, hoek)
     return uit
 
 
 KLEUR = laad_kleuren()
+KLEUR_BAND = laad_kleuren(band=True)
+
+
+def kband(k):
+    """Dunne kleurband in de clubkleuren, bovenaan club- en wedstrijdpagina's."""
+    css = KLEUR_BAND.get(k)
+    return f'<div class="kband" aria-hidden="true" style="background:{css}"></div>' if css else ""
 
 
 def bol(k):
@@ -503,7 +519,7 @@ def kaartje(w, club_naam, club_url, vandaag, href=None, meld_club=None, club_pag
     if w.get("nu"):
         labels += f'<span class="label nu">{tr("nu")}</span>'
     if w.get("info"):
-        labels += f'<span class="label">{tr("info")}</span>'
+        labels += f'<span class="label info">{tr("info")}</span>'
     fases = ""
     for f in sorted(w.get("fases", []), key=lambda x: x[1]):
         voorbij = aware(f[1]) < vandaag
@@ -627,6 +643,26 @@ def patch_index_kleur(s):
     s = s.replace(oud, '<div class="match">${kl(r.w.club)}', 1)
     s = s.replace("function toon(){", lijst + "\n" + INDEX_KLEUR_FUNCTIE + "function toon(){", 1)
     return s.replace("</style>", KL_CSS + "</style>", 1)
+
+
+INDEX_BAND_FUNCTIE = """function kb(k){return KB[k]?'<div class="kband" aria-hidden="true" style="background:'+KB[k]+'"></div>':""}
+"""
+
+
+def patch_index_band_status(s):
+    """Hoofdpagina: kleurband boven elke wedstrijdkaart en opvallender statuslabels. Mag vaker draaien."""
+    lijst = "const KB=" + json.dumps(KLEUR_BAND, ensure_ascii=False, separators=(",", ":")) + ";/*KB*/"
+    if "/*KB*/" in s:
+        return re.sub(r"const KB=.*?;/\*KB\*/", lambda m: lijst, s, flags=re.S)
+    oud = '<div class="ticket"><div class="head">'
+    if oud not in s or "function kl(" not in s:
+        print("LET OP: kleurband niet op de hoofdpagina gezet (onderdeel niet gevonden)")
+        return s
+    s = s.replace(oud, '<div class="ticket">${kb(r.w.club)}<div class="head">', 1)
+    s = s.replace('class="band often-available" style="margin-left:6px">', 'class="band st-nu" style="margin-left:6px">', 1)
+    s = s.replace('class="band variable" style="margin-left:6px">', 'class="band st-volgt" style="margin-left:6px">', 1)
+    s = s.replace("function kl(", lijst + "\n" + INDEX_BAND_FUNCTIE + "function kl(", 1)
+    return s.replace("</style>", KL_CSS[KL_CSS.index(".kband"):] + "</style>", 1)
 
 
 def patch_index_meld(s):
@@ -1353,7 +1389,7 @@ def bouw_taal(taal, data, tips, index_bron, vandaag, bijgewerkt):
         sc = schatting.get(k)
         if sc and sc["n"] >= 2:
             antwoord += tr("ant_schatting", naam=naam, mediaan=sc["mediaan"], n=sc["n"])
-        inhoud = f"<h1>{bol(k)}{e(tr('club_h1', naam=naam))}</h1><p><strong>{e(antwoord)}</strong></p><p>{e(tr('club_intro', naam=naam, datum=datum(vandaag.date().isoformat(), False)))}</p>{melding_formulier(k, naam)}{MELD_JS if CFG.get("meldingen_url") else ""}"
+        inhoud = f"{kband(k)}<h1>{bol(k)}{e(tr('club_h1', naam=naam))}</h1><p><strong>{e(antwoord)}</strong></p><p>{e(tr('club_intro', naam=naam, datum=datum(vandaag.date().isoformat(), False)))}</p>{melding_formulier(k, naam)}{MELD_JS if CFG.get("meldingen_url") else ""}"
         zo_html, zo_faq = zo_werkt_html(k, naam)
         inhoud += f"<h2>{tr('club_h2_wedstrijden')}</h2>" + "".join(kaartje(w, naam, club.get("url", ""), vandaag, href=(f"../../wedstrijd/{WED_SLUG[(k, w['aftrap'][:10])]}/" if (k, w["aftrap"][:10]) in WED_SLUG else None), meld_club=k) for w in wedstrijden)
         if club.get("url"):
@@ -1422,7 +1458,7 @@ def bouw_taal(taal, data, tips, index_bron, vandaag, bijgewerkt):
             else:
                 antwoord = tr("wed_volgt", club=naam, tegen=w["tegen"])
                 beschrijving = tr("wed_beschr_volgt", club=naam, tegen=w["tegen"])
-            inhoud = f"<h1>{bol(k)}{e(tr('wed_h1', club=naam, tegen=w['tegen']))}</h1>"
+            inhoud = f"{kband(k)}<h1>{bol(k)}{e(tr('wed_h1', club=naam, tegen=w['tegen']))}</h1>"
             inhoud += f"<p>{e(tr('wed_intro', comp=w['comp'], datum=datum(w['aftrap']), bij=datum(vandaag.date().isoformat(), False)))}</p>"
             inhoud += f"<p><strong>{e(antwoord)}</strong></p>"
             inhoud += kaartje(w, naam, club.get("url", ""), vandaag, meld_club=k) + (MELD_JS if CFG.get("meldingen_url") else "")
@@ -1564,6 +1600,7 @@ def bouw_taal(taal, data, tips, index_bron, vandaag, bijgewerkt):
         s = patch_index_wedstrijd(s)
         s = patch_index_clubpagina(s, set(slugs.values()))
         s = patch_index_kleur(s)
+        s = patch_index_band_status(s)
         if CFG.get("meldingen_url"):
             s = patch_index_meld(s)
         nblok = f"<!--NIEUWS-->{nieuws_home}<!--/NIEUWS-->"
