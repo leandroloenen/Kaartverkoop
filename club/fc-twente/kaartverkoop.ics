@@ -1,0 +1,45 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Football Ticket Scout//NL
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Kaartverkoop FC Twente
+X-WR-TIMEZONE:Europe/Amsterdam
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:twente-2027-01-23-clubkaart-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20261208T080000Z
+DTEND:20261208T081500Z
+SUMMARY:Kaartverkoop FC Twente – SC Heerenveen: (Seizoen)clubkaarthouders
+DESCRIPTION:(Seizoen)clubkaarthouders. FC Twente – SC Heerenveen (Eredivi
+ sie\, zaterdag 23 januari 2027 om 20:00). https://footballticketscout.com/
+ club/fc-twente/
+URL:https://footballticketscout.com/club/fc-twente/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop FC Twente – SC Heerenveen: (Seizoen)clubkaarthou
+ ders
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:twente-2027-01-31-vrij-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20261215T080000Z
+DTEND:20261215T081500Z
+SUMMARY:Kaartverkoop FC Twente – SC Cambuur: Start verkoop (doelgroep nie
+ t vermeld)
+DESCRIPTION:Start verkoop (doelgroep niet vermeld). FC Twente – SC Cambuu
+ r (Eredivisie\, zondag 31 januari 2027 om 14:30). https://footballticketsc
+ out.com/club/fc-twente/
+URL:https://footballticketscout.com/club/fc-twente/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop FC Twente – SC Cambuur: Start verkoop (doelgroep
+  niet vermeld)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

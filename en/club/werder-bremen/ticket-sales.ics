@@ -1,0 +1,280 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Football Ticket Scout//NL
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Ticket sales Werder Bremen
+X-WR-TIMEZONE:Europe/Amsterdam
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:werder-bremen-2027-01-22-lid-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20261207T093000Z
+DTEND:20261207T094500Z
+SUMMARY:Ticket sale Werder Bremen – SC Freiburg: Members' ordering period
+  closes
+DESCRIPTION:Members' ordering period closes. Werder Bremen – SC Freiburg 
+ (Bundesliga\, Friday 22 January 2027 at 20:30). https://footballticketscou
+ t.com/en/club/werder-bremen/
+URL:https://footballticketscout.com/en/club/werder-bremen/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ticket sale Werder Bremen – SC Freiburg: Members' ordering pe
+ riod closes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:werder-bremen-2027-02-05-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20261214T093000Z
+DTEND:20261214T094500Z
+SUMMARY:Ticket sale Werder Bremen – FC Köln: Members' ordering period op
+ ens
+DESCRIPTION:Members' ordering period opens. Werder Bremen – FC Köln (Bun
+ desliga\, Friday 5 February 2027). https://footballticketscout.com/en/club
+ /werder-bremen/
+URL:https://footballticketscout.com/en/club/werder-bremen/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ticket sale Werder Bremen – FC Köln: Members' ordering perio
+ d opens
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:werder-bremen-2027-02-05-lid-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20261221T093000Z
+DTEND:20261221T094500Z
+SUMMARY:Ticket sale Werder Bremen – FC Köln: Members' ordering period cl
+ oses
+DESCRIPTION:Members' ordering period closes. Werder Bremen – FC Köln (Bu
+ ndesliga\, Friday 5 February 2027). https://footballticketscout.com/en/clu
+ b/werder-bremen/
+URL:https://footballticketscout.com/en/club/werder-bremen/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ticket sale Werder Bremen – FC Köln: Members' ordering perio
+ d closes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:werder-bremen-2027-02-19-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270111T093000Z
+DTEND:20270111T094500Z
+SUMMARY:Ticket sale Werder Bremen – Borussia Dortmund: Members' ordering 
+ period opens
+DESCRIPTION:Members' ordering period opens. Werder Bremen – Borussia Dort
+ mund (Bundesliga\, Friday 19 February 2027). https://footballticketscout.c
+ om/en/club/werder-bremen/
+URL:https://footballticketscout.com/en/club/werder-bremen/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ticket sale Werder Bremen – Borussia Dortmund: Members' order
+ ing period opens
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:werder-bremen-2027-02-19-lid-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270118T093000Z
+DTEND:20270118T094500Z
+SUMMARY:Ticket sale Werder Bremen – Borussia Dortmund: Members' ordering 
+ period closes
+DESCRIPTION:Members' ordering period closes. Werder Bremen – Borussia Dor
+ tmund (Bundesliga\, Friday 19 February 2027). https://footballticketscout.
+ com/en/club/werder-bremen/
+URL:https://footballticketscout.com/en/club/werder-bremen/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ticket sale Werder Bremen – Borussia Dortmund: Members' order
+ ing period closes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:werder-bremen-2027-03-02-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270118T093000Z
+DTEND:20270118T094500Z
+SUMMARY:Ticket sale Werder Bremen – 1. FSV Mainz 05: Members' ordering pe
+ riod opens
+DESCRIPTION:Members' ordering period opens. Werder Bremen – 1. FSV Mainz 
+ 05 (Bundesliga\, Tuesday 2 March 2027). https://footballticketscout.com/en
+ /club/werder-bremen/
+URL:https://footballticketscout.com/en/club/werder-bremen/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ticket sale Werder Bremen – 1. FSV Mainz 05: Members' orderin
+ g period opens
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:werder-bremen-2027-03-02-lid-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270125T093000Z
+DTEND:20270125T094500Z
+SUMMARY:Ticket sale Werder Bremen – 1. FSV Mainz 05: Members' ordering pe
+ riod closes
+DESCRIPTION:Members' ordering period closes. Werder Bremen – 1. FSV Mainz
+  05 (Bundesliga\, Tuesday 2 March 2027). https://footballticketscout.com/e
+ n/club/werder-bremen/
+URL:https://footballticketscout.com/en/club/werder-bremen/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ticket sale Werder Bremen – 1. FSV Mainz 05: Members' orderin
+ g period closes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:werder-bremen-2027-03-12-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270125T093000Z
+DTEND:20270125T094500Z
+SUMMARY:Ticket sale Werder Bremen – VfB Stuttgart: Members' ordering peri
+ od opens
+DESCRIPTION:Members' ordering period opens. Werder Bremen – VfB Stuttgart
+  (Bundesliga\, Friday 12 March 2027). https://footballticketscout.com/en/c
+ lub/werder-bremen/
+URL:https://footballticketscout.com/en/club/werder-bremen/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ticket sale Werder Bremen – VfB Stuttgart: Members' ordering 
+ period opens
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:werder-bremen-2027-03-12-lid-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270201T093000Z
+DTEND:20270201T094500Z
+SUMMARY:Ticket sale Werder Bremen – VfB Stuttgart: Members' ordering peri
+ od closes
+DESCRIPTION:Members' ordering period closes. Werder Bremen – VfB Stuttgar
+ t (Bundesliga\, Friday 12 March 2027). https://footballticketscout.com/en/
+ club/werder-bremen/
+URL:https://footballticketscout.com/en/club/werder-bremen/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ticket sale Werder Bremen – VfB Stuttgart: Members' ordering 
+ period closes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:werder-bremen-2027-04-09-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270208T093000Z
+DTEND:20270208T094500Z
+SUMMARY:Ticket sale Werder Bremen – Eintracht Frankfurt: Members' orderin
+ g period opens
+DESCRIPTION:Members' ordering period opens. Werder Bremen – Eintracht Fra
+ nkfurt (Bundesliga\, Friday 9 April 2027). https://footballticketscout.com
+ /en/club/werder-bremen/
+URL:https://footballticketscout.com/en/club/werder-bremen/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ticket sale Werder Bremen – Eintracht Frankfurt: Members' ord
+ ering period opens
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:werder-bremen-2027-04-09-lid-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270215T093000Z
+DTEND:20270215T094500Z
+SUMMARY:Ticket sale Werder Bremen – Eintracht Frankfurt: Members' orderin
+ g period closes
+DESCRIPTION:Members' ordering period closes. Werder Bremen – Eintracht Fr
+ ankfurt (Bundesliga\, Friday 9 April 2027). https://footballticketscout.co
+ m/en/club/werder-bremen/
+URL:https://footballticketscout.com/en/club/werder-bremen/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ticket sale Werder Bremen – Eintracht Frankfurt: Members' ord
+ ering period closes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:werder-bremen-2027-04-23-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270222T093000Z
+DTEND:20270222T094500Z
+SUMMARY:Ticket sale Werder Bremen – FC Bayern München: Members' ordering
+  period opens
+DESCRIPTION:Members' ordering period opens. Werder Bremen – FC Bayern Mü
+ nchen (Bundesliga\, Friday 23 April 2027). https://footballticketscout.com
+ /en/club/werder-bremen/
+URL:https://footballticketscout.com/en/club/werder-bremen/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ticket sale Werder Bremen – FC Bayern München: Members' orde
+ ring period opens
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:werder-bremen-2027-04-23-lid-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270301T093000Z
+DTEND:20270301T094500Z
+SUMMARY:Ticket sale Werder Bremen – FC Bayern München: Members' ordering
+  period closes
+DESCRIPTION:Members' ordering period closes. Werder Bremen – FC Bayern M
+ ünchen (Bundesliga\, Friday 23 April 2027). https://footballticketscout.c
+ om/en/club/werder-bremen/
+URL:https://footballticketscout.com/en/club/werder-bremen/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ticket sale Werder Bremen – FC Bayern München: Members' orde
+ ring period closes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:werder-bremen-2027-05-14-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270308T093000Z
+DTEND:20270308T094500Z
+SUMMARY:Ticket sale Werder Bremen – FC Schalke 04: Members' ordering peri
+ od opens
+DESCRIPTION:Members' ordering period opens. Werder Bremen – FC Schalke 04
+  (Bundesliga\, Friday 14 May 2027). https://footballticketscout.com/en/clu
+ b/werder-bremen/
+URL:https://footballticketscout.com/en/club/werder-bremen/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ticket sale Werder Bremen – FC Schalke 04: Members' ordering 
+ period opens
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:werder-bremen-2027-05-14-lid-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270315T093000Z
+DTEND:20270315T094500Z
+SUMMARY:Ticket sale Werder Bremen – FC Schalke 04: Members' ordering peri
+ od closes
+DESCRIPTION:Members' ordering period closes. Werder Bremen – FC Schalke 0
+ 4 (Bundesliga\, Friday 14 May 2027). https://footballticketscout.com/en/cl
+ ub/werder-bremen/
+URL:https://footballticketscout.com/en/club/werder-bremen/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ticket sale Werder Bremen – FC Schalke 04: Members' ordering 
+ period closes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

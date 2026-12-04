@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Football Ticket Scout//NL
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Kaartverkoop 1. FSV Mainz 05
+X-WR-TIMEZONE:Europe/Amsterdam
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:mainz-2027-01-12-vrij-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20261214T090000Z
+DTEND:20261214T091500Z
+SUMMARY:Kaartverkoop 1. FSV Mainz 05 – TSG 1899 Hoffenheim: Freier Verkau
+ f (max. 10 tickets)
+DESCRIPTION:Freier Verkauf (max. 10 tickets). 1. FSV Mainz 05 – TSG 1899 
+ Hoffenheim (Bundesliga\, dinsdag 12 januari 2027 om 20:30). https://footba
+ llticketscout.com/club/1-fsv-mainz-05/
+URL:https://footballticketscout.com/club/1-fsv-mainz-05/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop 1. FSV Mainz 05 – TSG 1899 Hoffenheim: Freier Ve
+ rkauf (max. 10 tickets)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,226 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Football Ticket Scout//NL
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Kaartverkoop Tottenham Hotspur
+X-WR-TIMEZONE:Europe/Amsterdam
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:tottenham-2027-02-27-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270118T100000Z
+DTEND:20270118T101500Z
+SUMMARY:Kaartverkoop Tottenham Hotspur – Liverpool: One Hotspur+ (leden) 
+ - 10.00 uur UK-tijd
+DESCRIPTION:One Hotspur+ (leden) - 10.00 uur UK-tijd. Tottenham Hotspur –
+  Liverpool (Premier League\, zaterdag 27 februari 2027 om 16:00). https://
+ footballticketscout.com/club/tottenham-hotspur/
+URL:https://footballticketscout.com/club/tottenham-hotspur/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop Tottenham Hotspur – Liverpool: One Hotspur+ (led
+ en) - 10.00 uur UK-tijd
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tottenham-2027-02-27-lid-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270119T100000Z
+DTEND:20270119T101500Z
+SUMMARY:Kaartverkoop Tottenham Hotspur – Liverpool: One Hotspur (leden) -
+  10.00 uur UK-tijd
+DESCRIPTION:One Hotspur (leden) - 10.00 uur UK-tijd. Tottenham Hotspur – 
+ Liverpool (Premier League\, zaterdag 27 februari 2027 om 16:00). https://f
+ ootballticketscout.com/club/tottenham-hotspur/
+URL:https://footballticketscout.com/club/tottenham-hotspur/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop Tottenham Hotspur – Liverpool: One Hotspur (lede
+ n) - 10.00 uur UK-tijd
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tottenham-2027-03-13-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270118T100000Z
+DTEND:20270118T101500Z
+SUMMARY:Kaartverkoop Tottenham Hotspur – Nottingham Forest: One Hotspur+ 
+ (leden) - 10.00 uur UK-tijd
+DESCRIPTION:One Hotspur+ (leden) - 10.00 uur UK-tijd. Tottenham Hotspur –
+  Nottingham Forest (Premier League\, zaterdag 13 maart 2027 om 16:00). htt
+ ps://footballticketscout.com/club/tottenham-hotspur/
+URL:https://footballticketscout.com/club/tottenham-hotspur/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop Tottenham Hotspur – Nottingham Forest: One Hotsp
+ ur+ (leden) - 10.00 uur UK-tijd
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tottenham-2027-03-13-lid-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270119T100000Z
+DTEND:20270119T101500Z
+SUMMARY:Kaartverkoop Tottenham Hotspur – Nottingham Forest: One Hotspur (
+ leden) - 10.00 uur UK-tijd
+DESCRIPTION:One Hotspur (leden) - 10.00 uur UK-tijd. Tottenham Hotspur – 
+ Nottingham Forest (Premier League\, zaterdag 13 maart 2027 om 16:00). http
+ s://footballticketscout.com/club/tottenham-hotspur/
+URL:https://footballticketscout.com/club/tottenham-hotspur/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop Tottenham Hotspur – Nottingham Forest: One Hotsp
+ ur (leden) - 10.00 uur UK-tijd
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tottenham-2027-04-10-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270118T100000Z
+DTEND:20270118T101500Z
+SUMMARY:Kaartverkoop Tottenham Hotspur – Brentford: One Hotspur+ (leden) 
+ - 10.00 uur UK-tijd
+DESCRIPTION:One Hotspur+ (leden) - 10.00 uur UK-tijd. Tottenham Hotspur –
+  Brentford (Premier League\, zaterdag 10 april 2027 om 15:00). https://foo
+ tballticketscout.com/club/tottenham-hotspur/
+URL:https://footballticketscout.com/club/tottenham-hotspur/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop Tottenham Hotspur – Brentford: One Hotspur+ (led
+ en) - 10.00 uur UK-tijd
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tottenham-2027-04-10-lid-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270119T100000Z
+DTEND:20270119T101500Z
+SUMMARY:Kaartverkoop Tottenham Hotspur – Brentford: One Hotspur (leden) -
+  10.00 uur UK-tijd
+DESCRIPTION:One Hotspur (leden) - 10.00 uur UK-tijd. Tottenham Hotspur – 
+ Brentford (Premier League\, zaterdag 10 april 2027 om 15:00). https://foot
+ ballticketscout.com/club/tottenham-hotspur/
+URL:https://footballticketscout.com/club/tottenham-hotspur/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop Tottenham Hotspur – Brentford: One Hotspur (lede
+ n) - 10.00 uur UK-tijd
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tottenham-2027-04-24-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270308T100000Z
+DTEND:20270308T101500Z
+SUMMARY:Kaartverkoop Tottenham Hotspur – Hull City: One Hotspur+ (leden) 
+ - 10.00 uur UK-tijd
+DESCRIPTION:One Hotspur+ (leden) - 10.00 uur UK-tijd. Tottenham Hotspur –
+  Hull City (Premier League\, zaterdag 24 april 2027 om 15:00). https://foo
+ tballticketscout.com/club/tottenham-hotspur/
+URL:https://footballticketscout.com/club/tottenham-hotspur/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop Tottenham Hotspur – Hull City: One Hotspur+ (led
+ en) - 10.00 uur UK-tijd
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tottenham-2027-04-24-lid-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270309T100000Z
+DTEND:20270309T101500Z
+SUMMARY:Kaartverkoop Tottenham Hotspur – Hull City: One Hotspur (leden) -
+  10.00 uur UK-tijd
+DESCRIPTION:One Hotspur (leden) - 10.00 uur UK-tijd. Tottenham Hotspur – 
+ Hull City (Premier League\, zaterdag 24 april 2027 om 15:00). https://foot
+ ballticketscout.com/club/tottenham-hotspur/
+URL:https://footballticketscout.com/club/tottenham-hotspur/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop Tottenham Hotspur – Hull City: One Hotspur (lede
+ n) - 10.00 uur UK-tijd
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tottenham-2027-05-08-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270308T100000Z
+DTEND:20270308T101500Z
+SUMMARY:Kaartverkoop Tottenham Hotspur – Chelsea: One Hotspur+ (leden) - 
+ 10.00 uur UK-tijd
+DESCRIPTION:One Hotspur+ (leden) - 10.00 uur UK-tijd. Tottenham Hotspur –
+  Chelsea (Premier League\, zaterdag 8 mei 2027 om 15:00). https://football
+ ticketscout.com/club/tottenham-hotspur/
+URL:https://footballticketscout.com/club/tottenham-hotspur/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop Tottenham Hotspur – Chelsea: One Hotspur+ (leden
+ ) - 10.00 uur UK-tijd
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tottenham-2027-05-08-lid-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270309T100000Z
+DTEND:20270309T101500Z
+SUMMARY:Kaartverkoop Tottenham Hotspur – Chelsea: One Hotspur (leden) - 1
+ 0.00 uur UK-tijd
+DESCRIPTION:One Hotspur (leden) - 10.00 uur UK-tijd. Tottenham Hotspur – 
+ Chelsea (Premier League\, zaterdag 8 mei 2027 om 15:00). https://footballt
+ icketscout.com/club/tottenham-hotspur/
+URL:https://footballticketscout.com/club/tottenham-hotspur/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop Tottenham Hotspur – Chelsea: One Hotspur (leden)
+  - 10.00 uur UK-tijd
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tottenham-2027-05-23-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270308T100000Z
+DTEND:20270308T101500Z
+SUMMARY:Kaartverkoop Tottenham Hotspur – Manchester United: One Hotspur+ 
+ (leden) - 10.00 uur UK-tijd
+DESCRIPTION:One Hotspur+ (leden) - 10.00 uur UK-tijd. Tottenham Hotspur –
+  Manchester United (Premier League\, zondag 23 mei 2027 om 15:00). https:/
+ /footballticketscout.com/club/tottenham-hotspur/
+URL:https://footballticketscout.com/club/tottenham-hotspur/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop Tottenham Hotspur – Manchester United: One Hotsp
+ ur+ (leden) - 10.00 uur UK-tijd
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tottenham-2027-05-23-lid-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270309T100000Z
+DTEND:20270309T101500Z
+SUMMARY:Kaartverkoop Tottenham Hotspur – Manchester United: One Hotspur (
+ leden) - 10.00 uur UK-tijd
+DESCRIPTION:One Hotspur (leden) - 10.00 uur UK-tijd. Tottenham Hotspur – 
+ Manchester United (Premier League\, zondag 23 mei 2027 om 15:00). https://
+ footballticketscout.com/club/tottenham-hotspur/
+URL:https://footballticketscout.com/club/tottenham-hotspur/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop Tottenham Hotspur – Manchester United: One Hotsp
+ ur (leden) - 10.00 uur UK-tijd
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

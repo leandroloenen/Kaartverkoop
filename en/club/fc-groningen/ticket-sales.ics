@@ -1,0 +1,77 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Football Ticket Scout//NL
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Ticket sales FC Groningen
+X-WR-TIMEZONE:Europe/Amsterdam
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:groningen-2027-01-10-clubkaart-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20261209T090000Z
+DTEND:20261209T091500Z
+SUMMARY:Ticket sale FC Groningen – Go Ahead Eagles: (Season) club card ho
+ lders\, 2 per holder
+DESCRIPTION:(Season) club card holders\, 2 per holder. FC Groningen – Go 
+ Ahead Eagles (Eredivisie\, Sunday 10 January 2027 at 16:45). https://footb
+ allticketscout.com/en/club/fc-groningen/
+URL:https://footballticketscout.com/en/club/fc-groningen/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ticket sale FC Groningen – Go Ahead Eagles: (Season) club car
+ d holders\, 2 per holder
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:groningen-2027-01-10-vrij-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20261216T090000Z
+DTEND:20261216T091500Z
+SUMMARY:Ticket sale FC Groningen – Go Ahead Eagles: General sale
+DESCRIPTION:General sale. FC Groningen – Go Ahead Eagles (Eredivisie\, Su
+ nday 10 January 2027 at 16:45). https://footballticketscout.com/en/club/fc
+ -groningen/
+URL:https://footballticketscout.com/en/club/fc-groningen/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ticket sale FC Groningen – Go Ahead Eagles: General sale
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:groningen-2027-01-31-clubkaart-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20261230T090000Z
+DTEND:20261230T091500Z
+SUMMARY:Ticket sale FC Groningen – N.E.C.: (Season) club card holders\, 2
+  per holder
+DESCRIPTION:(Season) club card holders\, 2 per holder. FC Groningen – N.E
+ .C. (Eredivisie\, Sunday 31 January 2027). https://footballticketscout.com
+ /en/club/fc-groningen/
+URL:https://footballticketscout.com/en/club/fc-groningen/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ticket sale FC Groningen – N.E.C.: (Season) club card holders
+ \, 2 per holder
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:groningen-2027-01-31-vrij-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270106T090000Z
+DTEND:20270106T091500Z
+SUMMARY:Ticket sale FC Groningen – N.E.C.: General sale
+DESCRIPTION:General sale. FC Groningen – N.E.C. (Eredivisie\, Sunday 31 J
+ anuary 2027). https://footballticketscout.com/en/club/fc-groningen/
+URL:https://footballticketscout.com/en/club/fc-groningen/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ticket sale FC Groningen – N.E.C.: General sale
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

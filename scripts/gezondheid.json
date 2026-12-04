@@ -1,0 +1,730 @@
+{
+ "acf-fiorentina": {
+  "fouten_op_rij": 0,
+  "laatste_fout": "",
+  "laatste_ok": "",
+  "leeg_op_rij": 1,
+  "max_n": 0,
+  "n": 0
+ },
+ "ado": {
+  "fouten_op_rij": 0,
+  "laatste_fout": "",
+  "laatste_ok": "2026-12-04",
+  "leeg_op_rij": 0,
+  "max_n": 3,
+  "n": 3
+ },
+ "ajax": {
+  "fouten_op_rij": 0,
+  "laatste_fout": "",
+  "laatste_ok": "2026-12-04",
+  "leeg_op_rij": 0,
+  "max_n": 4,
+  "n": 4
+ },
+ "anderlecht": {
+  "fouten_op_rij": 0,
+  "laatste_fout": "",
+  "laatste_ok": "2026-12-04",
+  "leeg_op_rij": 0,
+  "max_n": 13,
+  "n": 13
+ },
+ "aston-villa": {
+  "fouten_op_rij": 0,
+  "laatste_fout": "",
+  "laatste_ok": "2026-12-04",
+  "leeg_op_rij": 0,
+  "max_n": 5,
+  "n": 5
+ },
+ "atalanta": {
+  "fouten_op_rij": 0,
+  "laatste_fout": "",
+  "laatste_ok": "2026-12-04",
+  "leeg_op_rij": 0,
+  "max_n": 4,
+  "n": 4
+ },
+ "az": {
+  "fouten_op_rij": 0,
+  "laatste_fout": "",
+  "laatste_ok": "2026-12-04",
+  "leeg_op_rij": 0,
+  "max_n": 4,
+  "n": 4
+ },
+ "barcelona": {
+  "fouten_op_rij": 0,
+  "laatste_fout": "",
+  "laatste_ok": "2026-12-04",
+  "leeg_op_rij": 0,
+  "max_n": 13,
+  "n": 13
+ },
+ "benfica": {
+  "fouten_op_rij": 0,
+  "laatste_fout": "",
+  "laatste_ok": "2026-12-04",
+  "leeg_op_rij": 0,
+  "max_n": 2,
+  "n": 2
+ },
+ "betis": {
+  "fouten_op_rij": 0,
+  "laatste_fout": "",
+  "laatste_ok": "2026-12-04",
+  "leeg_op_rij": 0,
+  "max_n": 14,
+  "n": 14
+ },
+ "bournemouth": {
+  "fouten_op_rij": 0,
+  "laatste_fout": "",
+  "laatste_ok": "2026-12-04",
+  "leeg_op_rij": 0,
+  "max_n": 2,
+  "n": 2
+ },
+ "braga": {
+  "fouten_op_rij": 0,
+  "laatste_fout": "",
+  "laatste_ok": "2026-12-04",
+  "leeg_op_rij": 0,
+  "max_n": 6,
+  "n": 6
+ },
+ "brentford": {
+  "fouten_op_rij": 0,
+  "laatste_fout": "",
+  "laatste_ok": "2026-12-04",
+  "leeg_op_rij": 0,
+  "max_n": 3,
+  "n": 3
+ },
+ "brighton": {
+  "fouten_op_rij": 0,
+  "laatste_fout": "",
+  "laatste_ok": "2026-12-04",
+  "leeg_op_rij": 0,
+  "max_n": 14,
+  "n": 14
+ },
+ "bvb": {
+  "fouten_op_rij": 0,
+  "laatste_fout": "",
+  "laatste_ok": "2026-12-04",
+  "leeg_op_rij": 0,
+  "max_n": 5,
+  "n": 5
+ },
+ "cagliari": {
+  "fouten_op_rij": 0,
+  "laatste_fout": "",
+  "laatste_ok": "2026-12-04",
+  "leeg_op_rij": 0,
+  "max_n": 2,
+  "n": 2
+ },
+ "cambuur": {
+  "fouten_op_rij": 0,
+  "laatste_fout": "",
+  "laatste_ok": "2026-12-04",
+  "leeg_op_rij": 0,
+  "max_n": 1,
+  "n": 1
+ },
+ "celta": {
+  "fouten_op_rij": 0,
+  "laatste_fout": "",
+  "laatste_ok": "2026-12-04",
+  "leeg_op_rij": 0,
+  "max_n": 2,
+  "n": 2
+ },
+ "chelsea": {
+  "fouten_op_rij": 0,
+  "laatste_fout": "",
+  "laatste_ok": "2026-12-04",
+  "leeg_op_rij": 0,
+  "max_n": 4,
+  "n": 4
+ },
+ "como": {
+  "fouten_op_rij": 0,
+  "laatste_fout": "",
+  "laatste_ok": "2026-12-04",
+  "leeg_op_rij": 0,
+  "max_n": 14,
+  "n": 14
+ },
+ "coventry": {
+  "fouten_op_rij": 0,
+  "laatste_fout": "",
+  "laatste_ok": "",
+  "leeg_op_rij": 1,
+  "max_n": 0,
+  "n": 0
+ },
+ "crystal-palace": {
+  "fouten_op_rij": 0,
+  "laatste_fout": "",
+  "laatste_ok": "2026-12-04",
+  "leeg_op_rij": 0,
+  "max_n": 13,
+  "n": 13
+ },
+ "deportivo": {
+  "fouten_op_rij": 0,
+  "laatste_fout": "",
+  "laatste_ok": "2026-12-04",
+  "leeg_op_rij": 0,
+  "max_n": 3,
+  "n": 3
+ },
+ "elche": {
+  "fouten_op_rij": 0,
+  "laatste_fout": "",
+  "laatste_ok": "2026-12-04",
+  "leeg_op_rij": 0,
+  "max_n": 1,
+  "n": 1
+ },
+ "everton": {
+  "fouten_op_rij": 0,
+  "laatste_fout": "",
+  "laatste_ok": "2026-12-04",
+  "leeg_op_rij": 0,
+  "max_n": 13,
+  "n": 13
+ },
+ "excelsior": {
+  "fouten_op_rij": 0,
+  "laatste_fout": "",
+  "laatste_ok": "2026-12-04",
+  "leeg_op_rij": 0,
+  "max_n": 1,
+  "n": 1
+ },
+ "feyenoord": {
+  "fouten_op_rij": 1,
+  "laatste_fout": "Response.json: Protocol error (Network.getResponseBody): No resource with given identifier found",
+  "laatste_ok": "",
+  "leeg_op_rij": 0,
+  "max_n": 0,
+  "n": 0
+ },
+ "forest": {
+  "fouten_op_rij": 0,
+  "laatste_fout": "",
+  "laatste_ok": "",
+  "leeg_op_rij": 1,
+  "max_n": 0,
+  "n": 0
+ },
+ "fortuna": {
+  "fouten_op_rij": 0,
+  "laatste_fout": "",
+  "laatste_ok": "2026-12-04",
+  "leeg_op_rij": 0,
+  "max_n": 2,
+  "n": 2
+ },
+ "frankfurt": {
+  "fouten_op_rij": 0,
+  "laatste_fout": "",
+  "laatste_ok": "2026-12-04",
+  "leeg_op_rij": 0,
+  "max_n": 12,
+  "n": 12
+ },
+ "freiburg": {
+  "fouten_op_rij": 0,
+  "laatste_fout": "",
+  "laatste_ok": "2026-12-04",
+  "leeg_op_rij": 0,
+  "max_n": 5,
+  "n": 5
+ },
+ "fulham": {
+  "fouten_op_rij": 0,
+  "laatste_fout": "",
+  "laatste_ok": "",
+  "leeg_op_rij": 1,
+  "max_n": 0,
+  "n": 0
+ },
+ "gae": {
+  "fouten_op_rij": 0,
+  "laatste_fout": "",
+  "laatste_ok": "",
+  "leeg_op_rij": 1,
+  "max_n": 0,
+  "n": 0
+ },
+ "genk": {
+  "fouten_op_rij": 0,
+  "laatste_fout": "",
+  "laatste_ok": "2026-12-04",
+  "leeg_op_rij": 0,
+  "max_n": 11,
+  "n": 11
+ },
+ "gladbach": {
+  "fouten_op_rij": 0,
+  "laatste_fout": "",
+  "laatste_ok": "",
+  "leeg_op_rij": 1,
+  "max_n": 0,
+  "n": 0
+ },
+ "groningen": {
+  "fouten_op_rij": 0,
+  "laatste_fout": "",
+  "laatste_ok": "2026-12-04",
+  "leeg_op_rij": 0,
+  "max_n": 11,
+  "n": 11
+ },
+ "heerenveen": {
+  "fouten_op_rij": 0,
+  "laatste_fout": "",
+  "laatste_ok": "2026-12-04",
+  "leeg_op_rij": 0,
+  "max_n": 3,
+  "n": 3
+ },
+ "hoffenheim": {
+  "fouten_op_rij": 0,
+  "laatste_fout": "",
+  "laatste_ok": "2026-12-04",
+  "leeg_op_rij": 0,
+  "max_n": 3,
+  "n": 3
+ },
+ "hsv": {
+  "fouten_op_rij": 0,
+  "laatste_fout": "",
+  "laatste_ok": "2026-12-04",
+  "leeg_op_rij": 0,
+  "max_n": 4,
+  "n": 4
+ },
+ "hull-city": {
+  "fouten_op_rij": 0,
+  "laatste_fout": "",
+  "laatste_ok": "2026-12-04",
+  "leeg_op_rij": 0,
+  "max_n": 1,
+  "n": 1
+ },
+ "inter": {
+  "fouten_op_rij": 0,
+  "laatste_fout": "",
+  "laatste_ok": "2026-12-04",
+  "leeg_op_rij": 0,
+  "max_n": 13,
+  "n": 13
+ },
+ "ipswich-town": {
+  "fouten_op_rij": 0,
+  "laatste_fout": "",
+  "laatste_ok": "2026-12-04",
+  "leeg_op_rij": 0,
+  "max_n": 2,
+  "n": 2
+ },
+ "juventus": {
+  "fouten_op_rij": 0,
+  "laatste_fout": "",
+  "laatste_ok": "2026-12-04",
+  "leeg_op_rij": 0,
+  "max_n": 14,
+  "n": 14
+ },
+ "koeln": {
+  "fouten_op_rij": 0,
+  "laatste_fout": "",
+  "laatste_ok": "2026-12-04",
+  "leeg_op_rij": 0,
+  "max_n": 11,
+  "n": 11
+ },
+ "lazio": {
+  "fouten_op_rij": 0,
+  "laatste_fout": "",
+  "laatste_ok": "2026-12-04",
+  "leeg_op_rij": 0,
+  "max_n": 3,
+  "n": 3
+ },
+ "leeds": {
+  "fouten_op_rij": 0,
+  "laatste_fout": "",
+  "laatste_ok": "2026-12-04",
+  "leeg_op_rij": 0,
+  "max_n": 3,
+  "n": 3
+ },
+ "leipzig": {
+  "fouten_op_rij": 0,
+  "laatste_fout": "",
+  "laatste_ok": "2026-12-04",
+  "leeg_op_rij": 0,
+  "max_n": 13,
+  "n": 13
+ },
+ "leverkusen": {
+  "fouten_op_rij": 0,
+  "laatste_fout": "",
+  "laatste_ok": "2026-12-04",
+  "leeg_op_rij": 0,
+  "max_n": 13,
+  "n": 13
+ },
+ "lille": {
+  "fouten_op_rij": 0,
+  "laatste_fout": "",
+  "laatste_ok": "2026-12-04",
+  "leeg_op_rij": 0,
+  "max_n": 12,
+  "n": 12
+ },
+ "liverpool": {
+  "fouten_op_rij": 0,
+  "laatste_fout": "",
+  "laatste_ok": "2026-12-04",
+  "leeg_op_rij": 0,
+  "max_n": 6,
+  "n": 6
+ },
+ "lyon": {
+  "fouten_op_rij": 0,
+  "laatste_fout": "",
+  "laatste_ok": "2026-12-04",
+  "leeg_op_rij": 0,
+  "max_n": 5,
+  "n": 5
+ },
+ "mainz": {
+  "fouten_op_rij": 0,
+  "laatste_fout": "",
+  "laatste_ok": "2026-12-04",
+  "leeg_op_rij": 0,
+  "max_n": 3,
+  "n": 3
+ },
+ "mancity": {
+  "fouten_op_rij": 0,
+  "laatste_fout": "",
+  "laatste_ok": "2026-12-04",
+  "leeg_op_rij": 0,
+  "max_n": 14,
+  "n": 14
+ },
+ "marseille": {
+  "fouten_op_rij": 0,
+  "laatste_fout": "",
+  "laatste_ok": "",
+  "leeg_op_rij": 1,
+  "max_n": 0,
+  "n": 0
+ },
+ "milan": {
+  "fouten_op_rij": 0,
+  "laatste_fout": "",
+  "laatste_ok": "2026-12-04",
+  "leeg_op_rij": 0,
+  "max_n": 3,
+  "n": 3
+ },
+ "monaco": {
+  "fouten_op_rij": 0,
+  "laatste_fout": "",
+  "laatste_ok": "2026-12-04",
+  "leeg_op_rij": 0,
+  "max_n": 13,
+  "n": 13
+ },
+ "monza": {
+  "fouten_op_rij": 0,
+  "laatste_fout": "",
+  "laatste_ok": "2026-12-04",
+  "leeg_op_rij": 0,
+  "max_n": 13,
+  "n": 13
+ },
+ "nec": {
+  "fouten_op_rij": 0,
+  "laatste_fout": "",
+  "laatste_ok": "2026-12-04",
+  "leeg_op_rij": 0,
+  "max_n": 4,
+  "n": 4
+ },
+ "newcastle": {
+  "fouten_op_rij": 0,
+  "laatste_fout": "",
+  "laatste_ok": "2026-12-04",
+  "leeg_op_rij": 0,
+  "max_n": 3,
+  "n": 3
+ },
+ "osasuna": {
+  "fouten_op_rij": 0,
+  "laatste_fout": "",
+  "laatste_ok": "2026-12-04",
+  "leeg_op_rij": 0,
+  "max_n": 1,
+  "n": 1
+ },
+ "parma": {
+  "fouten_op_rij": 0,
+  "laatste_fout": "",
+  "laatste_ok": "2026-12-04",
+  "leeg_op_rij": 0,
+  "max_n": 3,
+  "n": 3
+ },
+ "pec": {
+  "fouten_op_rij": 0,
+  "laatste_fout": "",
+  "laatste_ok": "2026-12-04",
+  "leeg_op_rij": 0,
+  "max_n": 4,
+  "n": 4
+ },
+ "porto": {
+  "fouten_op_rij": 0,
+  "laatste_fout": "",
+  "laatste_ok": "2026-12-04",
+  "leeg_op_rij": 0,
+  "max_n": 1,
+  "n": 1
+ },
+ "psg": {
+  "fouten_op_rij": 0,
+  "laatste_fout": "",
+  "laatste_ok": "2026-12-04",
+  "leeg_op_rij": 0,
+  "max_n": 13,
+  "n": 13
+ },
+ "psv": {
+  "fouten_op_rij": 0,
+  "laatste_fout": "",
+  "laatste_ok": "2026-12-04",
+  "leeg_op_rij": 0,
+  "max_n": 2,
+  "n": 2
+ },
+ "rcd-espanyol": {
+  "fouten_op_rij": 0,
+  "laatste_fout": "",
+  "laatste_ok": "2026-12-04",
+  "leeg_op_rij": 0,
+  "max_n": 12,
+  "n": 12
+ },
+ "real-madrid": {
+  "fouten_op_rij": 0,
+  "laatste_fout": "",
+  "laatste_ok": "2026-12-04",
+  "leeg_op_rij": 0,
+  "max_n": 1,
+  "n": 1
+ },
+ "roma": {
+  "fouten_op_rij": 0,
+  "laatste_fout": "",
+  "laatste_ok": "2026-12-04",
+  "leeg_op_rij": 0,
+  "max_n": 15,
+  "n": 15
+ },
+ "schalke": {
+  "fouten_op_rij": 0,
+  "laatste_fout": "",
+  "laatste_ok": "2026-12-04",
+  "leeg_op_rij": 0,
+  "max_n": 4,
+  "n": 4
+ },
+ "sevilla": {
+  "fouten_op_rij": 0,
+  "laatste_fout": "",
+  "laatste_ok": "2026-12-04",
+  "leeg_op_rij": 0,
+  "max_n": 12,
+  "n": 12
+ },
+ "sparta": {
+  "fouten_op_rij": 0,
+  "laatste_fout": "",
+  "laatste_ok": "2026-12-04",
+  "leeg_op_rij": 0,
+  "max_n": 3,
+  "n": 3
+ },
+ "sporting": {
+  "fouten_op_rij": 0,
+  "laatste_fout": "",
+  "laatste_ok": "2026-12-04",
+  "leeg_op_rij": 0,
+  "max_n": 3,
+  "n": 3
+ },
+ "ssc-napoli": {
+  "fouten_op_rij": 0,
+  "laatste_fout": "",
+  "laatste_ok": "",
+  "leeg_op_rij": 1,
+  "max_n": 0,
+  "n": 0
+ },
+ "stpauli": {
+  "fouten_op_rij": 0,
+  "laatste_fout": "",
+  "laatste_ok": "2026-12-04",
+  "leeg_op_rij": 0,
+  "max_n": 7,
+  "n": 7
+ },
+ "stuttgart": {
+  "fouten_op_rij": 0,
+  "laatste_fout": "",
+  "laatste_ok": "2026-12-04",
+  "leeg_op_rij": 0,
+  "max_n": 6,
+  "n": 6
+ },
+ "sunderland": {
+  "fouten_op_rij": 0,
+  "laatste_fout": "",
+  "laatste_ok": "2026-12-04",
+  "leeg_op_rij": 0,
+  "max_n": 3,
+  "n": 3
+ },
+ "telstar": {
+  "fouten_op_rij": 0,
+  "laatste_fout": "",
+  "laatste_ok": "2026-12-04",
+  "leeg_op_rij": 0,
+  "max_n": 2,
+  "n": 2
+ },
+ "torino": {
+  "fouten_op_rij": 0,
+  "laatste_fout": "",
+  "laatste_ok": "2026-12-04",
+  "leeg_op_rij": 0,
+  "max_n": 12,
+  "n": 12
+ },
+ "tottenham": {
+  "fouten_op_rij": 0,
+  "laatste_fout": "",
+  "laatste_ok": "2026-12-04",
+  "leeg_op_rij": 0,
+  "max_n": 12,
+  "n": 12
+ },
+ "twente": {
+  "fouten_op_rij": 0,
+  "laatste_fout": "",
+  "laatste_ok": "2026-12-04",
+  "leeg_op_rij": 0,
+  "max_n": 4,
+  "n": 4
+ },
+ "udinese-calcio": {
+  "fouten_op_rij": 0,
+  "laatste_fout": "",
+  "laatste_ok": "",
+  "leeg_op_rij": 1,
+  "max_n": 0,
+  "n": 0
+ },
+ "union": {
+  "fouten_op_rij": 0,
+  "laatste_fout": "",
+  "laatste_ok": "",
+  "leeg_op_rij": 1,
+  "max_n": 0,
+  "n": 0
+ },
+ "union-sg": {
+  "fouten_op_rij": 0,
+  "laatste_fout": "",
+  "laatste_ok": "2026-12-04",
+  "leeg_op_rij": 0,
+  "max_n": 12,
+  "n": 12
+ },
+ "us-sassuolo": {
+  "fouten_op_rij": 0,
+  "laatste_fout": "",
+  "laatste_ok": "",
+  "leeg_op_rij": 1,
+  "max_n": 0,
+  "n": 0
+ },
+ "utrecht": {
+  "fouten_op_rij": 0,
+  "laatste_fout": "",
+  "laatste_ok": "2026-12-04",
+  "leeg_op_rij": 0,
+  "max_n": 2,
+  "n": 2
+ },
+ "valencia": {
+  "fouten_op_rij": 0,
+  "laatste_fout": "",
+  "laatste_ok": "2026-12-04",
+  "leeg_op_rij": 0,
+  "max_n": 1,
+  "n": 1
+ },
+ "venezia": {
+  "fouten_op_rij": 0,
+  "laatste_fout": "",
+  "laatste_ok": "2026-12-04",
+  "leeg_op_rij": 0,
+  "max_n": 12,
+  "n": 12
+ },
+ "villarreal": {
+  "fouten_op_rij": 0,
+  "laatste_fout": "",
+  "laatste_ok": "2026-12-04",
+  "leeg_op_rij": 0,
+  "max_n": 4,
+  "n": 4
+ },
+ "werder-bremen": {
+  "fouten_op_rij": 0,
+  "laatste_fout": "",
+  "laatste_ok": "2026-12-04",
+  "leeg_op_rij": 0,
+  "max_n": 11,
+  "n": 11
+ },
+ "willem2": {
+  "fouten_op_rij": 0,
+  "laatste_fout": "",
+  "laatste_ok": "2026-12-04",
+  "leeg_op_rij": 0,
+  "max_n": 3,
+  "n": 3
+ },
+ "wolfsburg": {
+  "fouten_op_rij": 0,
+  "laatste_fout": "",
+  "laatste_ok": "2026-12-04",
+  "leeg_op_rij": 0,
+  "max_n": 2,
+  "n": 2
+ }
+}

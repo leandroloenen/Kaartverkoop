@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Football Ticket Scout//NL
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Ticket sales SC Heerenveen
+X-WR-TIMEZONE:Europe/Amsterdam
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:heerenveen-2027-01-15-vrij-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20261218T120000Z
+DTEND:20261218T121500Z
+SUMMARY:Ticket sale SC Heerenveen – Sparta Rotterdam: Sales start (audien
+ ce not stated)
+DESCRIPTION:Sales start (audience not stated). SC Heerenveen – Sparta Rot
+ terdam (Eredivisie\, Friday 15 January 2027 at 20:00). https://footballtic
+ ketscout.com/en/club/sc-heerenveen/
+URL:https://footballticketscout.com/en/club/sc-heerenveen/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ticket sale SC Heerenveen – Sparta Rotterdam: Sales start (au
+ dience not stated)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

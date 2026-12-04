@@ -1,0 +1,43 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Football Ticket Scout//NL
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Kaartverkoop SL Benfica
+X-WR-TIMEZONE:Europe/Amsterdam
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:benfica-2026-12-14-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20261203T150000Z
+DTEND:20261203T151500Z
+SUMMARY:Kaartverkoop SL Benfica – SC Braga: Leden
+DESCRIPTION:Leden. SL Benfica – SC Braga (Primeira Liga\, maandag 14 dece
+ mber 2026 om 21:15). https://footballticketscout.com/club/sl-benfica/
+URL:https://footballticketscout.com/club/sl-benfica/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop SL Benfica – SC Braga: Leden
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:benfica-2026-12-14-clubkaart-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20261204T150000Z
+DTEND:20261204T151500Z
+SUMMARY:Kaartverkoop SL Benfica – SC Braga: Geregistreerde supporters en 
+ Casa Benfica-leden
+DESCRIPTION:Geregistreerde supporters en Casa Benfica-leden. SL Benfica –
+  SC Braga (Primeira Liga\, maandag 14 december 2026 om 21:15). https://foo
+ tballticketscout.com/club/sl-benfica/
+URL:https://footballticketscout.com/club/sl-benfica/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop SL Benfica – SC Braga: Geregistreerde supporters
+  en Casa Benfica-leden
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,226 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Football Ticket Scout//NL
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Ticket sales Tottenham Hotspur
+X-WR-TIMEZONE:Europe/Amsterdam
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:tottenham-2027-02-27-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270118T100000Z
+DTEND:20270118T101500Z
+SUMMARY:Ticket sale Tottenham Hotspur – Liverpool: One Hotspur+ (members)
+  - 10.00 UK time
+DESCRIPTION:One Hotspur+ (members) - 10.00 UK time. Tottenham Hotspur – L
+ iverpool (Premier League\, Saturday 27 February 2027 at 16:00). https://fo
+ otballticketscout.com/en/club/tottenham-hotspur/
+URL:https://footballticketscout.com/en/club/tottenham-hotspur/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ticket sale Tottenham Hotspur – Liverpool: One Hotspur+ (memb
+ ers) - 10.00 UK time
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tottenham-2027-02-27-lid-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270119T100000Z
+DTEND:20270119T101500Z
+SUMMARY:Ticket sale Tottenham Hotspur – Liverpool: One Hotspur (members) 
+ - 10.00 UK time
+DESCRIPTION:One Hotspur (members) - 10.00 UK time. Tottenham Hotspur – Li
+ verpool (Premier League\, Saturday 27 February 2027 at 16:00). https://foo
+ tballticketscout.com/en/club/tottenham-hotspur/
+URL:https://footballticketscout.com/en/club/tottenham-hotspur/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ticket sale Tottenham Hotspur – Liverpool: One Hotspur (membe
+ rs) - 10.00 UK time
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tottenham-2027-03-13-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270118T100000Z
+DTEND:20270118T101500Z
+SUMMARY:Ticket sale Tottenham Hotspur – Nottingham Forest: One Hotspur+ (
+ members) - 10.00 UK time
+DESCRIPTION:One Hotspur+ (members) - 10.00 UK time. Tottenham Hotspur – N
+ ottingham Forest (Premier League\, Saturday 13 March 2027 at 16:00). https
+ ://footballticketscout.com/en/club/tottenham-hotspur/
+URL:https://footballticketscout.com/en/club/tottenham-hotspur/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ticket sale Tottenham Hotspur – Nottingham Forest: One Hotspu
+ r+ (members) - 10.00 UK time
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tottenham-2027-03-13-lid-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270119T100000Z
+DTEND:20270119T101500Z
+SUMMARY:Ticket sale Tottenham Hotspur – Nottingham Forest: One Hotspur (m
+ embers) - 10.00 UK time
+DESCRIPTION:One Hotspur (members) - 10.00 UK time. Tottenham Hotspur – No
+ ttingham Forest (Premier League\, Saturday 13 March 2027 at 16:00). https:
+ //footballticketscout.com/en/club/tottenham-hotspur/
+URL:https://footballticketscout.com/en/club/tottenham-hotspur/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ticket sale Tottenham Hotspur – Nottingham Forest: One Hotspu
+ r (members) - 10.00 UK time
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tottenham-2027-04-10-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270118T100000Z
+DTEND:20270118T101500Z
+SUMMARY:Ticket sale Tottenham Hotspur – Brentford: One Hotspur+ (members)
+  - 10.00 UK time
+DESCRIPTION:One Hotspur+ (members) - 10.00 UK time. Tottenham Hotspur – B
+ rentford (Premier League\, Saturday 10 April 2027 at 15:00). https://footb
+ allticketscout.com/en/club/tottenham-hotspur/
+URL:https://footballticketscout.com/en/club/tottenham-hotspur/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ticket sale Tottenham Hotspur – Brentford: One Hotspur+ (memb
+ ers) - 10.00 UK time
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tottenham-2027-04-10-lid-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270119T100000Z
+DTEND:20270119T101500Z
+SUMMARY:Ticket sale Tottenham Hotspur – Brentford: One Hotspur (members) 
+ - 10.00 UK time
+DESCRIPTION:One Hotspur (members) - 10.00 UK time. Tottenham Hotspur – Br
+ entford (Premier League\, Saturday 10 April 2027 at 15:00). https://footba
+ llticketscout.com/en/club/tottenham-hotspur/
+URL:https://footballticketscout.com/en/club/tottenham-hotspur/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ticket sale Tottenham Hotspur – Brentford: One Hotspur (membe
+ rs) - 10.00 UK time
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tottenham-2027-04-24-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270308T100000Z
+DTEND:20270308T101500Z
+SUMMARY:Ticket sale Tottenham Hotspur – Hull City: One Hotspur+ (members)
+  - 10.00 UK time
+DESCRIPTION:One Hotspur+ (members) - 10.00 UK time. Tottenham Hotspur – H
+ ull City (Premier League\, Saturday 24 April 2027 at 15:00). https://footb
+ allticketscout.com/en/club/tottenham-hotspur/
+URL:https://footballticketscout.com/en/club/tottenham-hotspur/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ticket sale Tottenham Hotspur – Hull City: One Hotspur+ (memb
+ ers) - 10.00 UK time
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tottenham-2027-04-24-lid-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270309T100000Z
+DTEND:20270309T101500Z
+SUMMARY:Ticket sale Tottenham Hotspur – Hull City: One Hotspur (members) 
+ - 10.00 UK time
+DESCRIPTION:One Hotspur (members) - 10.00 UK time. Tottenham Hotspur – Hu
+ ll City (Premier League\, Saturday 24 April 2027 at 15:00). https://footba
+ llticketscout.com/en/club/tottenham-hotspur/
+URL:https://footballticketscout.com/en/club/tottenham-hotspur/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ticket sale Tottenham Hotspur – Hull City: One Hotspur (membe
+ rs) - 10.00 UK time
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tottenham-2027-05-08-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270308T100000Z
+DTEND:20270308T101500Z
+SUMMARY:Ticket sale Tottenham Hotspur – Chelsea: One Hotspur+ (members) -
+  10.00 UK time
+DESCRIPTION:One Hotspur+ (members) - 10.00 UK time. Tottenham Hotspur – C
+ helsea (Premier League\, Saturday 8 May 2027 at 15:00). https://footballti
+ cketscout.com/en/club/tottenham-hotspur/
+URL:https://footballticketscout.com/en/club/tottenham-hotspur/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ticket sale Tottenham Hotspur – Chelsea: One Hotspur+ (member
+ s) - 10.00 UK time
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tottenham-2027-05-08-lid-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270309T100000Z
+DTEND:20270309T101500Z
+SUMMARY:Ticket sale Tottenham Hotspur – Chelsea: One Hotspur (members) - 
+ 10.00 UK time
+DESCRIPTION:One Hotspur (members) - 10.00 UK time. Tottenham Hotspur – Ch
+ elsea (Premier League\, Saturday 8 May 2027 at 15:00). https://footballtic
+ ketscout.com/en/club/tottenham-hotspur/
+URL:https://footballticketscout.com/en/club/tottenham-hotspur/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ticket sale Tottenham Hotspur – Chelsea: One Hotspur (members
+ ) - 10.00 UK time
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tottenham-2027-05-23-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270308T100000Z
+DTEND:20270308T101500Z
+SUMMARY:Ticket sale Tottenham Hotspur – Manchester United: One Hotspur+ (
+ members) - 10.00 UK time
+DESCRIPTION:One Hotspur+ (members) - 10.00 UK time. Tottenham Hotspur – M
+ anchester United (Premier League\, Sunday 23 May 2027 at 15:00). https://f
+ ootballticketscout.com/en/club/tottenham-hotspur/
+URL:https://footballticketscout.com/en/club/tottenham-hotspur/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ticket sale Tottenham Hotspur – Manchester United: One Hotspu
+ r+ (members) - 10.00 UK time
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tottenham-2027-05-23-lid-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270309T100000Z
+DTEND:20270309T101500Z
+SUMMARY:Ticket sale Tottenham Hotspur – Manchester United: One Hotspur (m
+ embers) - 10.00 UK time
+DESCRIPTION:One Hotspur (members) - 10.00 UK time. Tottenham Hotspur – Ma
+ nchester United (Premier League\, Sunday 23 May 2027 at 15:00). https://fo
+ otballticketscout.com/en/club/tottenham-hotspur/
+URL:https://footballticketscout.com/en/club/tottenham-hotspur/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ticket sale Tottenham Hotspur – Manchester United: One Hotspu
+ r (members) - 10.00 UK time
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

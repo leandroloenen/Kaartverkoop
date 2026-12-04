@@ -1,0 +1,346 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Football Ticket Scout//NL
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Ticket sales Crystal Palace
+X-WR-TIMEZONE:Europe/Amsterdam
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:crystal-palace-2027-01-06-lid-2@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Ticket sale Crystal Palace – Chelsea: Guest tickets for members a
+ nd season ticket holders
+DESCRIPTION:Guest tickets for members and season ticket holders. Crystal Pa
+ lace – Chelsea (Premier League\, Wednesday 6 January 2027). https://foot
+ ballticketscout.com/en/club/crystal-palace/
+URL:https://footballticketscout.com/en/club/crystal-palace/
+END:VEVENT
+BEGIN:VEVENT
+UID:crystal-palace-2027-01-23-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:Ticket sale Crystal Palace – Tottenham Hotspur: Gold Members and 
+ Season Ticket+ holders (priority)
+DESCRIPTION:Gold Members and Season Ticket+ holders (priority). Crystal Pal
+ ace – Tottenham Hotspur (Premier League\, Saturday 23 January 2027). htt
+ ps://footballticketscout.com/en/club/crystal-palace/
+URL:https://footballticketscout.com/en/club/crystal-palace/
+END:VEVENT
+BEGIN:VEVENT
+UID:crystal-palace-2027-01-23-lid-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:Ticket sale Crystal Palace – Tottenham Hotspur: Other members and
+  season ticket holders
+DESCRIPTION:Other members and season ticket holders. Crystal Palace – Tot
+ tenham Hotspur (Premier League\, Saturday 23 January 2027). https://footba
+ llticketscout.com/en/club/crystal-palace/
+URL:https://footballticketscout.com/en/club/crystal-palace/
+END:VEVENT
+BEGIN:VEVENT
+UID:crystal-palace-2027-01-23-lid-2@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:Ticket sale Crystal Palace – Tottenham Hotspur: Guest tickets for
+  members and season ticket holders
+DESCRIPTION:Guest tickets for members and season ticket holders. Crystal Pa
+ lace – Tottenham Hotspur (Premier League\, Saturday 23 January 2027). ht
+ tps://footballticketscout.com/en/club/crystal-palace/
+URL:https://footballticketscout.com/en/club/crystal-palace/
+END:VEVENT
+BEGIN:VEVENT
+UID:crystal-palace-2027-02-06-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Ticket sale Crystal Palace – Coventry City: Gold Members and Seas
+ on Ticket+ holders (priority)
+DESCRIPTION:Gold Members and Season Ticket+ holders (priority). Crystal Pal
+ ace – Coventry City (Premier League\, Saturday 6 February 2027). https:/
+ /footballticketscout.com/en/club/crystal-palace/
+URL:https://footballticketscout.com/en/club/crystal-palace/
+END:VEVENT
+BEGIN:VEVENT
+UID:crystal-palace-2027-02-06-lid-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:Ticket sale Crystal Palace – Coventry City: Other members and sea
+ son ticket holders
+DESCRIPTION:Other members and season ticket holders. Crystal Palace – Cov
+ entry City (Premier League\, Saturday 6 February 2027). https://footballti
+ cketscout.com/en/club/crystal-palace/
+URL:https://footballticketscout.com/en/club/crystal-palace/
+END:VEVENT
+BEGIN:VEVENT
+UID:crystal-palace-2027-02-06-lid-2@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:Ticket sale Crystal Palace – Coventry City: Guest tickets for mem
+ bers and season ticket holders
+DESCRIPTION:Guest tickets for members and season ticket holders. Crystal Pa
+ lace – Coventry City (Premier League\, Saturday 6 February 2027). https:
+ //footballticketscout.com/en/club/crystal-palace/
+URL:https://footballticketscout.com/en/club/crystal-palace/
+END:VEVENT
+BEGIN:VEVENT
+UID:crystal-palace-2027-02-10-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Ticket sale Crystal Palace – Brentford: Gold Members and Season T
+ icket+ holders (priority)
+DESCRIPTION:Gold Members and Season Ticket+ holders (priority). Crystal Pal
+ ace – Brentford (Premier League\, Wednesday 10 February 2027). https://f
+ ootballticketscout.com/en/club/crystal-palace/
+URL:https://footballticketscout.com/en/club/crystal-palace/
+END:VEVENT
+BEGIN:VEVENT
+UID:crystal-palace-2027-02-10-lid-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:Ticket sale Crystal Palace – Brentford: Other members and season 
+ ticket holders
+DESCRIPTION:Other members and season ticket holders. Crystal Palace – Bre
+ ntford (Premier League\, Wednesday 10 February 2027). https://footballtick
+ etscout.com/en/club/crystal-palace/
+URL:https://footballticketscout.com/en/club/crystal-palace/
+END:VEVENT
+BEGIN:VEVENT
+UID:crystal-palace-2027-02-10-lid-2@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:Ticket sale Crystal Palace – Brentford: Guest tickets for members
+  and season ticket holders
+DESCRIPTION:Guest tickets for members and season ticket holders. Crystal Pa
+ lace – Brentford (Premier League\, Wednesday 10 February 2027). https://
+ footballticketscout.com/en/club/crystal-palace/
+URL:https://footballticketscout.com/en/club/crystal-palace/
+END:VEVENT
+BEGIN:VEVENT
+UID:crystal-palace-2027-02-27-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Ticket sale Crystal Palace – Sunderland: Gold Members and Season 
+ Ticket+ holders (priority)
+DESCRIPTION:Gold Members and Season Ticket+ holders (priority). Crystal Pal
+ ace – Sunderland (Premier League\, Saturday 27 February 2027). https://f
+ ootballticketscout.com/en/club/crystal-palace/
+URL:https://footballticketscout.com/en/club/crystal-palace/
+END:VEVENT
+BEGIN:VEVENT
+UID:crystal-palace-2027-02-27-lid-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:Ticket sale Crystal Palace – Sunderland: Other members and season
+  ticket holders
+DESCRIPTION:Other members and season ticket holders. Crystal Palace – Sun
+ derland (Premier League\, Saturday 27 February 2027). https://footballtick
+ etscout.com/en/club/crystal-palace/
+URL:https://footballticketscout.com/en/club/crystal-palace/
+END:VEVENT
+BEGIN:VEVENT
+UID:crystal-palace-2027-02-27-lid-2@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:Ticket sale Crystal Palace – Sunderland: Guest tickets for member
+ s and season ticket holders
+DESCRIPTION:Guest tickets for members and season ticket holders. Crystal Pa
+ lace – Sunderland (Premier League\, Saturday 27 February 2027). https://
+ footballticketscout.com/en/club/crystal-palace/
+URL:https://footballticketscout.com/en/club/crystal-palace/
+END:VEVENT
+BEGIN:VEVENT
+UID:crystal-palace-2027-03-13-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Ticket sale Crystal Palace – Fulham: Gold Members and Season Tick
+ et+ holders (priority)
+DESCRIPTION:Gold Members and Season Ticket+ holders (priority). Crystal Pal
+ ace – Fulham (Premier League\, Saturday 13 March 2027). https://football
+ ticketscout.com/en/club/crystal-palace/
+URL:https://footballticketscout.com/en/club/crystal-palace/
+END:VEVENT
+BEGIN:VEVENT
+UID:crystal-palace-2027-03-13-lid-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270205
+SUMMARY:Ticket sale Crystal Palace – Fulham: Other members and season tic
+ ket holders
+DESCRIPTION:Other members and season ticket holders. Crystal Palace – Ful
+ ham (Premier League\, Saturday 13 March 2027). https://footballticketscout
+ .com/en/club/crystal-palace/
+URL:https://footballticketscout.com/en/club/crystal-palace/
+END:VEVENT
+BEGIN:VEVENT
+UID:crystal-palace-2027-03-13-lid-2@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270210
+SUMMARY:Ticket sale Crystal Palace – Fulham: Guest tickets for members an
+ d season ticket holders
+DESCRIPTION:Guest tickets for members and season ticket holders. Crystal Pa
+ lace – Fulham (Premier League\, Saturday 13 March 2027). https://footbal
+ lticketscout.com/en/club/crystal-palace/
+URL:https://footballticketscout.com/en/club/crystal-palace/
+END:VEVENT
+BEGIN:VEVENT
+UID:crystal-palace-2027-04-10-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:Ticket sale Crystal Palace – Everton: Gold Members and Season Tic
+ ket+ holders (priority)
+DESCRIPTION:Gold Members and Season Ticket+ holders (priority). Crystal Pal
+ ace – Everton (Premier League\, Saturday 10 April 2027). https://footbal
+ lticketscout.com/en/club/crystal-palace/
+URL:https://footballticketscout.com/en/club/crystal-palace/
+END:VEVENT
+BEGIN:VEVENT
+UID:crystal-palace-2027-04-10-lid-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270305
+SUMMARY:Ticket sale Crystal Palace – Everton: Other members and season ti
+ cket holders
+DESCRIPTION:Other members and season ticket holders. Crystal Palace – Eve
+ rton (Premier League\, Saturday 10 April 2027). https://footballticketscou
+ t.com/en/club/crystal-palace/
+URL:https://footballticketscout.com/en/club/crystal-palace/
+END:VEVENT
+BEGIN:VEVENT
+UID:crystal-palace-2027-04-10-lid-2@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270310
+SUMMARY:Ticket sale Crystal Palace – Everton: Guest tickets for members a
+ nd season ticket holders
+DESCRIPTION:Guest tickets for members and season ticket holders. Crystal Pa
+ lace – Everton (Premier League\, Saturday 10 April 2027). https://footba
+ llticketscout.com/en/club/crystal-palace/
+URL:https://footballticketscout.com/en/club/crystal-palace/
+END:VEVENT
+BEGIN:VEVENT
+UID:crystal-palace-2027-05-01-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270329
+DTEND;VALUE=DATE:20270330
+SUMMARY:Ticket sale Crystal Palace – Aston Villa: Gold Members and Season
+  Ticket+ holders (priority)
+DESCRIPTION:Gold Members and Season Ticket+ holders (priority). Crystal Pal
+ ace – Aston Villa (Premier League\, Saturday 1 May 2027). https://footba
+ llticketscout.com/en/club/crystal-palace/
+URL:https://footballticketscout.com/en/club/crystal-palace/
+END:VEVENT
+BEGIN:VEVENT
+UID:crystal-palace-2027-05-01-lid-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:Ticket sale Crystal Palace – Aston Villa: Other members and seaso
+ n ticket holders
+DESCRIPTION:Other members and season ticket holders. Crystal Palace – Ast
+ on Villa (Premier League\, Saturday 1 May 2027). https://footballticketsco
+ ut.com/en/club/crystal-palace/
+URL:https://footballticketscout.com/en/club/crystal-palace/
+END:VEVENT
+BEGIN:VEVENT
+UID:crystal-palace-2027-05-01-lid-2@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270406
+DTEND;VALUE=DATE:20270407
+SUMMARY:Ticket sale Crystal Palace – Aston Villa: Guest tickets for membe
+ rs and season ticket holders
+DESCRIPTION:Guest tickets for members and season ticket holders. Crystal Pa
+ lace – Aston Villa (Premier League\, Saturday 1 May 2027). https://footb
+ allticketscout.com/en/club/crystal-palace/
+URL:https://footballticketscout.com/en/club/crystal-palace/
+END:VEVENT
+BEGIN:VEVENT
+UID:crystal-palace-2027-05-15-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270412
+DTEND;VALUE=DATE:20270413
+SUMMARY:Ticket sale Crystal Palace – Brighton & Hove Albion: Gold Members
+  and Season Ticket+ holders (priority)
+DESCRIPTION:Gold Members and Season Ticket+ holders (priority). Crystal Pal
+ ace – Brighton & Hove Albion (Premier League\, Saturday 15 May 2027). ht
+ tps://footballticketscout.com/en/club/crystal-palace/
+URL:https://footballticketscout.com/en/club/crystal-palace/
+END:VEVENT
+BEGIN:VEVENT
+UID:crystal-palace-2027-05-15-lid-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270416
+SUMMARY:Ticket sale Crystal Palace – Brighton & Hove Albion: Other member
+ s and season ticket holders
+DESCRIPTION:Other members and season ticket holders. Crystal Palace – Bri
+ ghton & Hove Albion (Premier League\, Saturday 15 May 2027). https://footb
+ allticketscout.com/en/club/crystal-palace/
+URL:https://footballticketscout.com/en/club/crystal-palace/
+END:VEVENT
+BEGIN:VEVENT
+UID:crystal-palace-2027-05-15-lid-2@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270420
+DTEND;VALUE=DATE:20270421
+SUMMARY:Ticket sale Crystal Palace – Brighton & Hove Albion: Guest ticket
+ s for members and season ticket holders
+DESCRIPTION:Guest tickets for members and season ticket holders. Crystal Pa
+ lace – Brighton & Hove Albion (Premier League\, Saturday 15 May 2027). h
+ ttps://footballticketscout.com/en/club/crystal-palace/
+URL:https://footballticketscout.com/en/club/crystal-palace/
+END:VEVENT
+BEGIN:VEVENT
+UID:crystal-palace-2027-05-30-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270412
+DTEND;VALUE=DATE:20270413
+SUMMARY:Ticket sale Crystal Palace – Leeds United: Gold Members and Seaso
+ n Ticket+ holders (priority)
+DESCRIPTION:Gold Members and Season Ticket+ holders (priority). Crystal Pal
+ ace – Leeds United (Premier League\, Sunday 30 May 2027). https://footba
+ llticketscout.com/en/club/crystal-palace/
+URL:https://footballticketscout.com/en/club/crystal-palace/
+END:VEVENT
+BEGIN:VEVENT
+UID:crystal-palace-2027-05-30-lid-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270416
+SUMMARY:Ticket sale Crystal Palace – Leeds United: Other members and seas
+ on ticket holders
+DESCRIPTION:Other members and season ticket holders. Crystal Palace – Lee
+ ds United (Premier League\, Sunday 30 May 2027). https://footballticketsco
+ ut.com/en/club/crystal-palace/
+URL:https://footballticketscout.com/en/club/crystal-palace/
+END:VEVENT
+BEGIN:VEVENT
+UID:crystal-palace-2027-05-30-lid-2@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270420
+DTEND;VALUE=DATE:20270421
+SUMMARY:Ticket sale Crystal Palace – Leeds United: Guest tickets for memb
+ ers and season ticket holders
+DESCRIPTION:Guest tickets for members and season ticket holders. Crystal Pa
+ lace – Leeds United (Premier League\, Sunday 30 May 2027). https://footb
+ allticketscout.com/en/club/crystal-palace/
+URL:https://footballticketscout.com/en/club/crystal-palace/
+END:VEVENT
+END:VCALENDAR

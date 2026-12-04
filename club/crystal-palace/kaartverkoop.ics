@@ -1,0 +1,346 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Football Ticket Scout//NL
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Kaartverkoop Crystal Palace
+X-WR-TIMEZONE:Europe/Amsterdam
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:crystal-palace-2027-01-06-lid-2@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Kaartverkoop Crystal Palace – Chelsea: Gasttickets voor leden en 
+ seizoenkaarthouders
+DESCRIPTION:Gasttickets voor leden en seizoenkaarthouders. Crystal Palace 
+ – Chelsea (Premier League\, woensdag 6 januari 2027). https://footballti
+ cketscout.com/club/crystal-palace/
+URL:https://footballticketscout.com/club/crystal-palace/
+END:VEVENT
+BEGIN:VEVENT
+UID:crystal-palace-2027-01-23-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:Kaartverkoop Crystal Palace – Tottenham Hotspur: Gold-leden en Se
+ ason Ticket+-houders (voorrang)
+DESCRIPTION:Gold-leden en Season Ticket+-houders (voorrang). Crystal Palace
+  – Tottenham Hotspur (Premier League\, zaterdag 23 januari 2027). https:
+ //footballticketscout.com/club/crystal-palace/
+URL:https://footballticketscout.com/club/crystal-palace/
+END:VEVENT
+BEGIN:VEVENT
+UID:crystal-palace-2027-01-23-lid-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:Kaartverkoop Crystal Palace – Tottenham Hotspur: Overige leden en
+  seizoenkaarthouders
+DESCRIPTION:Overige leden en seizoenkaarthouders. Crystal Palace – Totten
+ ham Hotspur (Premier League\, zaterdag 23 januari 2027). https://footballt
+ icketscout.com/club/crystal-palace/
+URL:https://footballticketscout.com/club/crystal-palace/
+END:VEVENT
+BEGIN:VEVENT
+UID:crystal-palace-2027-01-23-lid-2@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:Kaartverkoop Crystal Palace – Tottenham Hotspur: Gasttickets voor
+  leden en seizoenkaarthouders
+DESCRIPTION:Gasttickets voor leden en seizoenkaarthouders. Crystal Palace 
+ – Tottenham Hotspur (Premier League\, zaterdag 23 januari 2027). https:/
+ /footballticketscout.com/club/crystal-palace/
+URL:https://footballticketscout.com/club/crystal-palace/
+END:VEVENT
+BEGIN:VEVENT
+UID:crystal-palace-2027-02-06-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Kaartverkoop Crystal Palace – Coventry City: Gold-leden en Season
+  Ticket+-houders (voorrang)
+DESCRIPTION:Gold-leden en Season Ticket+-houders (voorrang). Crystal Palace
+  – Coventry City (Premier League\, zaterdag 6 februari 2027). https://fo
+ otballticketscout.com/club/crystal-palace/
+URL:https://footballticketscout.com/club/crystal-palace/
+END:VEVENT
+BEGIN:VEVENT
+UID:crystal-palace-2027-02-06-lid-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:Kaartverkoop Crystal Palace – Coventry City: Overige leden en sei
+ zoenkaarthouders
+DESCRIPTION:Overige leden en seizoenkaarthouders. Crystal Palace – Covent
+ ry City (Premier League\, zaterdag 6 februari 2027). https://footballticke
+ tscout.com/club/crystal-palace/
+URL:https://footballticketscout.com/club/crystal-palace/
+END:VEVENT
+BEGIN:VEVENT
+UID:crystal-palace-2027-02-06-lid-2@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:Kaartverkoop Crystal Palace – Coventry City: Gasttickets voor led
+ en en seizoenkaarthouders
+DESCRIPTION:Gasttickets voor leden en seizoenkaarthouders. Crystal Palace 
+ – Coventry City (Premier League\, zaterdag 6 februari 2027). https://foo
+ tballticketscout.com/club/crystal-palace/
+URL:https://footballticketscout.com/club/crystal-palace/
+END:VEVENT
+BEGIN:VEVENT
+UID:crystal-palace-2027-02-10-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Kaartverkoop Crystal Palace – Brentford: Gold-leden en Season Tic
+ ket+-houders (voorrang)
+DESCRIPTION:Gold-leden en Season Ticket+-houders (voorrang). Crystal Palace
+  – Brentford (Premier League\, woensdag 10 februari 2027). https://footb
+ allticketscout.com/club/crystal-palace/
+URL:https://footballticketscout.com/club/crystal-palace/
+END:VEVENT
+BEGIN:VEVENT
+UID:crystal-palace-2027-02-10-lid-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:Kaartverkoop Crystal Palace – Brentford: Overige leden en seizoen
+ kaarthouders
+DESCRIPTION:Overige leden en seizoenkaarthouders. Crystal Palace – Brentf
+ ord (Premier League\, woensdag 10 februari 2027). https://footballticketsc
+ out.com/club/crystal-palace/
+URL:https://footballticketscout.com/club/crystal-palace/
+END:VEVENT
+BEGIN:VEVENT
+UID:crystal-palace-2027-02-10-lid-2@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:Kaartverkoop Crystal Palace – Brentford: Gasttickets voor leden e
+ n seizoenkaarthouders
+DESCRIPTION:Gasttickets voor leden en seizoenkaarthouders. Crystal Palace 
+ – Brentford (Premier League\, woensdag 10 februari 2027). https://footba
+ llticketscout.com/club/crystal-palace/
+URL:https://footballticketscout.com/club/crystal-palace/
+END:VEVENT
+BEGIN:VEVENT
+UID:crystal-palace-2027-02-27-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Kaartverkoop Crystal Palace – Sunderland: Gold-leden en Season Ti
+ cket+-houders (voorrang)
+DESCRIPTION:Gold-leden en Season Ticket+-houders (voorrang). Crystal Palace
+  – Sunderland (Premier League\, zaterdag 27 februari 2027). https://foot
+ ballticketscout.com/club/crystal-palace/
+URL:https://footballticketscout.com/club/crystal-palace/
+END:VEVENT
+BEGIN:VEVENT
+UID:crystal-palace-2027-02-27-lid-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:Kaartverkoop Crystal Palace – Sunderland: Overige leden en seizoe
+ nkaarthouders
+DESCRIPTION:Overige leden en seizoenkaarthouders. Crystal Palace – Sunder
+ land (Premier League\, zaterdag 27 februari 2027). https://footballtickets
+ cout.com/club/crystal-palace/
+URL:https://footballticketscout.com/club/crystal-palace/
+END:VEVENT
+BEGIN:VEVENT
+UID:crystal-palace-2027-02-27-lid-2@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:Kaartverkoop Crystal Palace – Sunderland: Gasttickets voor leden 
+ en seizoenkaarthouders
+DESCRIPTION:Gasttickets voor leden en seizoenkaarthouders. Crystal Palace 
+ – Sunderland (Premier League\, zaterdag 27 februari 2027). https://footb
+ allticketscout.com/club/crystal-palace/
+URL:https://footballticketscout.com/club/crystal-palace/
+END:VEVENT
+BEGIN:VEVENT
+UID:crystal-palace-2027-03-13-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Kaartverkoop Crystal Palace – Fulham: Gold-leden en Season Ticket
+ +-houders (voorrang)
+DESCRIPTION:Gold-leden en Season Ticket+-houders (voorrang). Crystal Palace
+  – Fulham (Premier League\, zaterdag 13 maart 2027). https://footballtic
+ ketscout.com/club/crystal-palace/
+URL:https://footballticketscout.com/club/crystal-palace/
+END:VEVENT
+BEGIN:VEVENT
+UID:crystal-palace-2027-03-13-lid-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270205
+SUMMARY:Kaartverkoop Crystal Palace – Fulham: Overige leden en seizoenkaa
+ rthouders
+DESCRIPTION:Overige leden en seizoenkaarthouders. Crystal Palace – Fulham
+  (Premier League\, zaterdag 13 maart 2027). https://footballticketscout.co
+ m/club/crystal-palace/
+URL:https://footballticketscout.com/club/crystal-palace/
+END:VEVENT
+BEGIN:VEVENT
+UID:crystal-palace-2027-03-13-lid-2@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270210
+SUMMARY:Kaartverkoop Crystal Palace – Fulham: Gasttickets voor leden en s
+ eizoenkaarthouders
+DESCRIPTION:Gasttickets voor leden en seizoenkaarthouders. Crystal Palace 
+ – Fulham (Premier League\, zaterdag 13 maart 2027). https://footballtick
+ etscout.com/club/crystal-palace/
+URL:https://footballticketscout.com/club/crystal-palace/
+END:VEVENT
+BEGIN:VEVENT
+UID:crystal-palace-2027-04-10-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:Kaartverkoop Crystal Palace – Everton: Gold-leden en Season Ticke
+ t+-houders (voorrang)
+DESCRIPTION:Gold-leden en Season Ticket+-houders (voorrang). Crystal Palace
+  – Everton (Premier League\, zaterdag 10 april 2027). https://footballti
+ cketscout.com/club/crystal-palace/
+URL:https://footballticketscout.com/club/crystal-palace/
+END:VEVENT
+BEGIN:VEVENT
+UID:crystal-palace-2027-04-10-lid-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270305
+SUMMARY:Kaartverkoop Crystal Palace – Everton: Overige leden en seizoenka
+ arthouders
+DESCRIPTION:Overige leden en seizoenkaarthouders. Crystal Palace – Everto
+ n (Premier League\, zaterdag 10 april 2027). https://footballticketscout.c
+ om/club/crystal-palace/
+URL:https://footballticketscout.com/club/crystal-palace/
+END:VEVENT
+BEGIN:VEVENT
+UID:crystal-palace-2027-04-10-lid-2@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270310
+SUMMARY:Kaartverkoop Crystal Palace – Everton: Gasttickets voor leden en 
+ seizoenkaarthouders
+DESCRIPTION:Gasttickets voor leden en seizoenkaarthouders. Crystal Palace 
+ – Everton (Premier League\, zaterdag 10 april 2027). https://footballtic
+ ketscout.com/club/crystal-palace/
+URL:https://footballticketscout.com/club/crystal-palace/
+END:VEVENT
+BEGIN:VEVENT
+UID:crystal-palace-2027-05-01-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270329
+DTEND;VALUE=DATE:20270330
+SUMMARY:Kaartverkoop Crystal Palace – Aston Villa: Gold-leden en Season T
+ icket+-houders (voorrang)
+DESCRIPTION:Gold-leden en Season Ticket+-houders (voorrang). Crystal Palace
+  – Aston Villa (Premier League\, zaterdag 1 mei 2027). https://footballt
+ icketscout.com/club/crystal-palace/
+URL:https://footballticketscout.com/club/crystal-palace/
+END:VEVENT
+BEGIN:VEVENT
+UID:crystal-palace-2027-05-01-lid-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:Kaartverkoop Crystal Palace – Aston Villa: Overige leden en seizo
+ enkaarthouders
+DESCRIPTION:Overige leden en seizoenkaarthouders. Crystal Palace – Aston 
+ Villa (Premier League\, zaterdag 1 mei 2027). https://footballticketscout.
+ com/club/crystal-palace/
+URL:https://footballticketscout.com/club/crystal-palace/
+END:VEVENT
+BEGIN:VEVENT
+UID:crystal-palace-2027-05-01-lid-2@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270406
+DTEND;VALUE=DATE:20270407
+SUMMARY:Kaartverkoop Crystal Palace – Aston Villa: Gasttickets voor leden
+  en seizoenkaarthouders
+DESCRIPTION:Gasttickets voor leden en seizoenkaarthouders. Crystal Palace 
+ – Aston Villa (Premier League\, zaterdag 1 mei 2027). https://footballti
+ cketscout.com/club/crystal-palace/
+URL:https://footballticketscout.com/club/crystal-palace/
+END:VEVENT
+BEGIN:VEVENT
+UID:crystal-palace-2027-05-15-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270412
+DTEND;VALUE=DATE:20270413
+SUMMARY:Kaartverkoop Crystal Palace – Brighton & Hove Albion: Gold-leden 
+ en Season Ticket+-houders (voorrang)
+DESCRIPTION:Gold-leden en Season Ticket+-houders (voorrang). Crystal Palace
+  – Brighton & Hove Albion (Premier League\, zaterdag 15 mei 2027). https
+ ://footballticketscout.com/club/crystal-palace/
+URL:https://footballticketscout.com/club/crystal-palace/
+END:VEVENT
+BEGIN:VEVENT
+UID:crystal-palace-2027-05-15-lid-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270416
+SUMMARY:Kaartverkoop Crystal Palace – Brighton & Hove Albion: Overige led
+ en en seizoenkaarthouders
+DESCRIPTION:Overige leden en seizoenkaarthouders. Crystal Palace – Bright
+ on & Hove Albion (Premier League\, zaterdag 15 mei 2027). https://football
+ ticketscout.com/club/crystal-palace/
+URL:https://footballticketscout.com/club/crystal-palace/
+END:VEVENT
+BEGIN:VEVENT
+UID:crystal-palace-2027-05-15-lid-2@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270420
+DTEND;VALUE=DATE:20270421
+SUMMARY:Kaartverkoop Crystal Palace – Brighton & Hove Albion: Gasttickets
+  voor leden en seizoenkaarthouders
+DESCRIPTION:Gasttickets voor leden en seizoenkaarthouders. Crystal Palace 
+ – Brighton & Hove Albion (Premier League\, zaterdag 15 mei 2027). https:
+ //footballticketscout.com/club/crystal-palace/
+URL:https://footballticketscout.com/club/crystal-palace/
+END:VEVENT
+BEGIN:VEVENT
+UID:crystal-palace-2027-05-30-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270412
+DTEND;VALUE=DATE:20270413
+SUMMARY:Kaartverkoop Crystal Palace – Leeds United: Gold-leden en Season 
+ Ticket+-houders (voorrang)
+DESCRIPTION:Gold-leden en Season Ticket+-houders (voorrang). Crystal Palace
+  – Leeds United (Premier League\, zondag 30 mei 2027). https://footballt
+ icketscout.com/club/crystal-palace/
+URL:https://footballticketscout.com/club/crystal-palace/
+END:VEVENT
+BEGIN:VEVENT
+UID:crystal-palace-2027-05-30-lid-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270416
+SUMMARY:Kaartverkoop Crystal Palace – Leeds United: Overige leden en seiz
+ oenkaarthouders
+DESCRIPTION:Overige leden en seizoenkaarthouders. Crystal Palace – Leeds 
+ United (Premier League\, zondag 30 mei 2027). https://footballticketscout.
+ com/club/crystal-palace/
+URL:https://footballticketscout.com/club/crystal-palace/
+END:VEVENT
+BEGIN:VEVENT
+UID:crystal-palace-2027-05-30-lid-2@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270420
+DTEND;VALUE=DATE:20270421
+SUMMARY:Kaartverkoop Crystal Palace – Leeds United: Gasttickets voor lede
+ n en seizoenkaarthouders
+DESCRIPTION:Gasttickets voor leden en seizoenkaarthouders. Crystal Palace 
+ – Leeds United (Premier League\, zondag 30 mei 2027). https://footballti
+ cketscout.com/club/crystal-palace/
+URL:https://footballticketscout.com/club/crystal-palace/
+END:VEVENT
+END:VCALENDAR

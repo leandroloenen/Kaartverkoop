@@ -1,0 +1,59 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Football Ticket Scout//NL
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Ticket sales Hamburger SV
+X-WR-TIMEZONE:Europe/Amsterdam
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:hsv-2027-01-10-vrij-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20261210T090000Z
+DTEND:20261210T091500Z
+SUMMARY:Ticket sale Hamburger SV – Bayer 04 Leverkusen: General sale
+DESCRIPTION:General sale. Hamburger SV – Bayer 04 Leverkusen (Bundesliga\
+ , Sunday 10 January 2027 at 17:30). https://footballticketscout.com/en/clu
+ b/hamburger-sv/
+URL:https://footballticketscout.com/en/club/hamburger-sv/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ticket sale Hamburger SV – Bayer 04 Leverkusen: General sale
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hsv-2027-01-16-vrij-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20261217T090000Z
+DTEND:20261217T091500Z
+SUMMARY:Ticket sale Hamburger SV – FC Augsburg: General sale
+DESCRIPTION:General sale. Hamburger SV – FC Augsburg (Bundesliga\, Saturd
+ ay 16 January 2027 at 15:30). https://footballticketscout.com/en/club/hamb
+ urger-sv/
+URL:https://footballticketscout.com/en/club/hamburger-sv/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ticket sale Hamburger SV – FC Augsburg: General sale
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hsv-2027-01-23-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270119T090000Z
+DTEND:20270119T091500Z
+SUMMARY:Ticket sale Hamburger SV – Borussia Dortmund: Members' presale
+DESCRIPTION:Members' presale. Hamburger SV – Borussia Dortmund (Bundeslig
+ a\, Saturday 23 January 2027 at 18:30). https://footballticketscout.com/en
+ /club/hamburger-sv/
+URL:https://footballticketscout.com/en/club/hamburger-sv/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ticket sale Hamburger SV – Borussia Dortmund: Members' presal
+ e
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

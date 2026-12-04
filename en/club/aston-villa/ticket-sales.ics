@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Football Ticket Scout//NL
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Ticket sales Aston Villa
+X-WR-TIMEZONE:Europe/Amsterdam
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:aston-villa-2026-12-30-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20261207T093000Z
+DTEND:20261207T094500Z
+SUMMARY:Ticket sale Aston Villa – Liverpool: Members (adults and juniors)
+DESCRIPTION:Members (adults and juniors). Aston Villa – Liverpool (Premie
+ r League\, Wednesday 30 December 2026 at 21:15). https://footballticketsco
+ ut.com/en/club/aston-villa/
+URL:https://footballticketscout.com/en/club/aston-villa/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ticket sale Aston Villa – Liverpool: Members (adults and juni
+ ors)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

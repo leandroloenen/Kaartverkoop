@@ -1,0 +1,87 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Football Ticket Scout//NL
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Ticket sales N.E.C.
+X-WR-TIMEZONE:Europe/Amsterdam
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:nec-2027-01-10-clubkaart-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20261221T110000Z
+DTEND:20261221T111500Z
+SUMMARY:Ticket sale N.E.C. – SC Cambuur: (Season) club card holders
+DESCRIPTION:(Season) club card holders. N.E.C. – SC Cambuur (Eredivisie\,
+  Sunday 10 January 2027 at 12:15). https://footballticketscout.com/en/club
+ /nec/
+URL:https://footballticketscout.com/en/club/nec/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ticket sale N.E.C. – SC Cambuur: (Season) club card holders
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:nec-2027-01-21-seizoen-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20261207T110000Z
+DTEND:20261207T111500Z
+SUMMARY:Ticket sale N.E.C. – SL Benfica: seizoen
+DESCRIPTION:seizoen. N.E.C. – SL Benfica (Europa League\, Thursday 21 Jan
+ uary 2027 at 18:45). https://footballticketscout.com/en/club/nec/
+URL:https://footballticketscout.com/en/club/nec/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ticket sale N.E.C. – SL Benfica: seizoen
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:nec-2027-01-21-clubkaart-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20261209T110000Z
+DTEND:20261209T111500Z
+SUMMARY:Ticket sale N.E.C. – SL Benfica: clubkaart
+DESCRIPTION:clubkaart. N.E.C. – SL Benfica (Europa League\, Thursday 21 J
+ anuary 2027 at 18:45). https://footballticketscout.com/en/club/nec/
+URL:https://footballticketscout.com/en/club/nec/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ticket sale N.E.C. – SL Benfica: clubkaart
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:nec-2027-01-21-kids-2@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20261209T110000Z
+DTEND:20261209T111500Z
+SUMMARY:Ticket sale N.E.C. – SL Benfica: kids
+DESCRIPTION:kids. N.E.C. – SL Benfica (Europa League\, Thursday 21 Januar
+ y 2027 at 18:45). https://footballticketscout.com/en/club/nec/
+URL:https://footballticketscout.com/en/club/nec/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ticket sale N.E.C. – SL Benfica: kids
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:nec-2027-01-24-clubkaart-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270104T110000Z
+DTEND:20270104T111500Z
+SUMMARY:Ticket sale N.E.C. – Willem II: (Season) club card holders
+DESCRIPTION:(Season) club card holders. N.E.C. – Willem II (Eredivisie\, 
+ Sunday 24 January 2027 at 14:30). https://footballticketscout.com/en/club/
+ nec/
+URL:https://footballticketscout.com/en/club/nec/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ticket sale N.E.C. – Willem II: (Season) club card holders
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

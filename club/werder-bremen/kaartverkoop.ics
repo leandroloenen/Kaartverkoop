@@ -1,0 +1,278 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Football Ticket Scout//NL
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Kaartverkoop Werder Bremen
+X-WR-TIMEZONE:Europe/Amsterdam
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:werder-bremen-2027-01-22-lid-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20261207T093000Z
+DTEND:20261207T094500Z
+SUMMARY:Kaartverkoop Werder Bremen – SC Freiburg: Bestelperiode leden slu
+ it
+DESCRIPTION:Bestelperiode leden sluit. Werder Bremen – SC Freiburg (Bunde
+ sliga\, vrijdag 22 januari 2027 om 20:30). https://footballticketscout.com
+ /club/werder-bremen/
+URL:https://footballticketscout.com/club/werder-bremen/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop Werder Bremen – SC Freiburg: Bestelperiode leden
+  sluit
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:werder-bremen-2027-02-05-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20261214T093000Z
+DTEND:20261214T094500Z
+SUMMARY:Kaartverkoop Werder Bremen – FC Köln: Bestelperiode leden opent
+DESCRIPTION:Bestelperiode leden opent. Werder Bremen – FC Köln (Bundesli
+ ga\, vrijdag 5 februari 2027). https://footballticketscout.com/club/werder
+ -bremen/
+URL:https://footballticketscout.com/club/werder-bremen/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop Werder Bremen – FC Köln: Bestelperiode leden op
+ ent
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:werder-bremen-2027-02-05-lid-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20261221T093000Z
+DTEND:20261221T094500Z
+SUMMARY:Kaartverkoop Werder Bremen – FC Köln: Bestelperiode leden sluit
+DESCRIPTION:Bestelperiode leden sluit. Werder Bremen – FC Köln (Bundesli
+ ga\, vrijdag 5 februari 2027). https://footballticketscout.com/club/werder
+ -bremen/
+URL:https://footballticketscout.com/club/werder-bremen/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop Werder Bremen – FC Köln: Bestelperiode leden sl
+ uit
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:werder-bremen-2027-02-19-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270111T093000Z
+DTEND:20270111T094500Z
+SUMMARY:Kaartverkoop Werder Bremen – Borussia Dortmund: Bestelperiode led
+ en opent
+DESCRIPTION:Bestelperiode leden opent. Werder Bremen – Borussia Dortmund 
+ (Bundesliga\, vrijdag 19 februari 2027). https://footballticketscout.com/c
+ lub/werder-bremen/
+URL:https://footballticketscout.com/club/werder-bremen/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop Werder Bremen – Borussia Dortmund: Bestelperiode
+  leden opent
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:werder-bremen-2027-02-19-lid-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270118T093000Z
+DTEND:20270118T094500Z
+SUMMARY:Kaartverkoop Werder Bremen – Borussia Dortmund: Bestelperiode led
+ en sluit
+DESCRIPTION:Bestelperiode leden sluit. Werder Bremen – Borussia Dortmund 
+ (Bundesliga\, vrijdag 19 februari 2027). https://footballticketscout.com/c
+ lub/werder-bremen/
+URL:https://footballticketscout.com/club/werder-bremen/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop Werder Bremen – Borussia Dortmund: Bestelperiode
+  leden sluit
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:werder-bremen-2027-03-02-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270118T093000Z
+DTEND:20270118T094500Z
+SUMMARY:Kaartverkoop Werder Bremen – 1. FSV Mainz 05: Bestelperiode leden
+  opent
+DESCRIPTION:Bestelperiode leden opent. Werder Bremen – 1. FSV Mainz 05 (B
+ undesliga\, dinsdag 2 maart 2027). https://footballticketscout.com/club/we
+ rder-bremen/
+URL:https://footballticketscout.com/club/werder-bremen/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop Werder Bremen – 1. FSV Mainz 05: Bestelperiode l
+ eden opent
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:werder-bremen-2027-03-02-lid-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270125T093000Z
+DTEND:20270125T094500Z
+SUMMARY:Kaartverkoop Werder Bremen – 1. FSV Mainz 05: Bestelperiode leden
+  sluit
+DESCRIPTION:Bestelperiode leden sluit. Werder Bremen – 1. FSV Mainz 05 (B
+ undesliga\, dinsdag 2 maart 2027). https://footballticketscout.com/club/we
+ rder-bremen/
+URL:https://footballticketscout.com/club/werder-bremen/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop Werder Bremen – 1. FSV Mainz 05: Bestelperiode l
+ eden sluit
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:werder-bremen-2027-03-12-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270125T093000Z
+DTEND:20270125T094500Z
+SUMMARY:Kaartverkoop Werder Bremen – VfB Stuttgart: Bestelperiode leden o
+ pent
+DESCRIPTION:Bestelperiode leden opent. Werder Bremen – VfB Stuttgart (Bun
+ desliga\, vrijdag 12 maart 2027). https://footballticketscout.com/club/wer
+ der-bremen/
+URL:https://footballticketscout.com/club/werder-bremen/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop Werder Bremen – VfB Stuttgart: Bestelperiode led
+ en opent
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:werder-bremen-2027-03-12-lid-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270201T093000Z
+DTEND:20270201T094500Z
+SUMMARY:Kaartverkoop Werder Bremen – VfB Stuttgart: Bestelperiode leden s
+ luit
+DESCRIPTION:Bestelperiode leden sluit. Werder Bremen – VfB Stuttgart (Bun
+ desliga\, vrijdag 12 maart 2027). https://footballticketscout.com/club/wer
+ der-bremen/
+URL:https://footballticketscout.com/club/werder-bremen/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop Werder Bremen – VfB Stuttgart: Bestelperiode led
+ en sluit
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:werder-bremen-2027-04-09-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270208T093000Z
+DTEND:20270208T094500Z
+SUMMARY:Kaartverkoop Werder Bremen – Eintracht Frankfurt: Bestelperiode l
+ eden opent
+DESCRIPTION:Bestelperiode leden opent. Werder Bremen – Eintracht Frankfur
+ t (Bundesliga\, vrijdag 9 april 2027). https://footballticketscout.com/clu
+ b/werder-bremen/
+URL:https://footballticketscout.com/club/werder-bremen/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop Werder Bremen – Eintracht Frankfurt: Bestelperio
+ de leden opent
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:werder-bremen-2027-04-09-lid-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270215T093000Z
+DTEND:20270215T094500Z
+SUMMARY:Kaartverkoop Werder Bremen – Eintracht Frankfurt: Bestelperiode l
+ eden sluit
+DESCRIPTION:Bestelperiode leden sluit. Werder Bremen – Eintracht Frankfur
+ t (Bundesliga\, vrijdag 9 april 2027). https://footballticketscout.com/clu
+ b/werder-bremen/
+URL:https://footballticketscout.com/club/werder-bremen/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop Werder Bremen – Eintracht Frankfurt: Bestelperio
+ de leden sluit
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:werder-bremen-2027-04-23-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270222T093000Z
+DTEND:20270222T094500Z
+SUMMARY:Kaartverkoop Werder Bremen – FC Bayern München: Bestelperiode le
+ den opent
+DESCRIPTION:Bestelperiode leden opent. Werder Bremen – FC Bayern München
+  (Bundesliga\, vrijdag 23 april 2027). https://footballticketscout.com/clu
+ b/werder-bremen/
+URL:https://footballticketscout.com/club/werder-bremen/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop Werder Bremen – FC Bayern München: Bestelperiod
+ e leden opent
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:werder-bremen-2027-04-23-lid-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270301T093000Z
+DTEND:20270301T094500Z
+SUMMARY:Kaartverkoop Werder Bremen – FC Bayern München: Bestelperiode le
+ den sluit
+DESCRIPTION:Bestelperiode leden sluit. Werder Bremen – FC Bayern München
+  (Bundesliga\, vrijdag 23 april 2027). https://footballticketscout.com/clu
+ b/werder-bremen/
+URL:https://footballticketscout.com/club/werder-bremen/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop Werder Bremen – FC Bayern München: Bestelperiod
+ e leden sluit
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:werder-bremen-2027-05-14-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270308T093000Z
+DTEND:20270308T094500Z
+SUMMARY:Kaartverkoop Werder Bremen – FC Schalke 04: Bestelperiode leden o
+ pent
+DESCRIPTION:Bestelperiode leden opent. Werder Bremen – FC Schalke 04 (Bun
+ desliga\, vrijdag 14 mei 2027). https://footballticketscout.com/club/werde
+ r-bremen/
+URL:https://footballticketscout.com/club/werder-bremen/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop Werder Bremen – FC Schalke 04: Bestelperiode led
+ en opent
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:werder-bremen-2027-05-14-lid-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270315T093000Z
+DTEND:20270315T094500Z
+SUMMARY:Kaartverkoop Werder Bremen – FC Schalke 04: Bestelperiode leden s
+ luit
+DESCRIPTION:Bestelperiode leden sluit. Werder Bremen – FC Schalke 04 (Bun
+ desliga\, vrijdag 14 mei 2027). https://footballticketscout.com/club/werde
+ r-bremen/
+URL:https://footballticketscout.com/club/werder-bremen/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop Werder Bremen – FC Schalke 04: Bestelperiode led
+ en sluit
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

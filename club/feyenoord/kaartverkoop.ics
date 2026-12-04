@@ -1,0 +1,58 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Football Ticket Scout//NL
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Kaartverkoop Feyenoord
+X-WR-TIMEZONE:Europe/Amsterdam
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:feyenoord-2027-01-10-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20261204T110000Z
+DTEND:20261204T111500Z
+SUMMARY:Kaartverkoop Feyenoord – PSV: Leden Het Legioen / Junior Kameraad
+ jes (max. 1 ticket)
+DESCRIPTION:Leden Het Legioen / Junior Kameraadjes (max. 1 ticket). Feyenoo
+ rd – PSV (Eredivisie\, zondag 10 januari 2027 om 14:30). https://footbal
+ lticketscout.com/club/feyenoord/
+URL:https://footballticketscout.com/club/feyenoord/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop Feyenoord – PSV: Leden Het Legioen / Junior Kame
+ raadjes (max. 1 ticket)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:feyenoord-2027-01-10-seizoen-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20261207T110000Z
+DTEND:20261207T111500Z
+SUMMARY:Kaartverkoop Feyenoord – PSV: Seizoenkaart-/aandeelhouders (max. 
+ 1 ticket)
+DESCRIPTION:Seizoenkaart-/aandeelhouders (max. 1 ticket). Feyenoord – PSV
+  (Eredivisie\, zondag 10 januari 2027 om 14:30). https://footballticketsco
+ ut.com/club/feyenoord/
+URL:https://footballticketscout.com/club/feyenoord/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop Feyenoord – PSV: Seizoenkaart-/aandeelhouders (m
+ ax. 1 ticket)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:feyenoord-2027-01-27-vrij-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:Kaartverkoop Feyenoord – RB Leipzig: Start verkoop (doelgroep nie
+ t vermeld)
+DESCRIPTION:Start verkoop (doelgroep niet vermeld). Feyenoord – RB Leipzi
+ g (Champions League\, woensdag 27 januari 2027 om 21:00). https://football
+ ticketscout.com/club/feyenoord/
+URL:https://footballticketscout.com/club/feyenoord/
+END:VEVENT
+END:VCALENDAR

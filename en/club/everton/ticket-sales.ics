@@ -1,0 +1,280 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Football Ticket Scout//NL
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Ticket sales Everton
+X-WR-TIMEZONE:Europe/Amsterdam
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:everton-2026-12-26-lid-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Ticket sale Everton – Sunderland: Forever Blue members: sale wind
+ ow
+DESCRIPTION:Forever Blue members: sale window. Everton – Sunderland (Prem
+ ier League\, Saturday 26 December 2026). https://footballticketscout.com/e
+ n/club/everton/
+URL:https://footballticketscout.com/en/club/everton/
+END:VEVENT
+BEGIN:VEVENT
+UID:everton-2026-12-30-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+SUMMARY:Ticket sale Everton – Manchester City: Forever Blue+ members: bal
+ lot
+DESCRIPTION:Forever Blue+ members: ballot. Everton – Manchester City (Pre
+ mier League\, Wednesday 30 December 2026). https://footballticketscout.com
+ /en/club/everton/
+URL:https://footballticketscout.com/en/club/everton/
+END:VEVENT
+BEGIN:VEVENT
+UID:everton-2026-12-30-lid-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Ticket sale Everton – Manchester City: Forever Blue members: sale
+  window
+DESCRIPTION:Forever Blue members: sale window. Everton – Manchester City 
+ (Premier League\, Wednesday 30 December 2026). https://footballticketscout
+ .com/en/club/everton/
+URL:https://footballticketscout.com/en/club/everton/
+END:VEVENT
+BEGIN:VEVENT
+UID:everton-2027-01-06-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:Ticket sale Everton – Aston Villa: Forever Blue+ members: ballot
+DESCRIPTION:Forever Blue+ members: ballot. Everton – Aston Villa (Premier
+  League\, Wednesday 6 January 2027). https://footballticketscout.com/en/cl
+ ub/everton/
+URL:https://footballticketscout.com/en/club/everton/
+END:VEVENT
+BEGIN:VEVENT
+UID:everton-2027-01-06-lid-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Ticket sale Everton – Aston Villa: Forever Blue members: sale win
+ dow
+DESCRIPTION:Forever Blue members: sale window. Everton – Aston Villa (Pre
+ mier League\, Wednesday 6 January 2027). https://footballticketscout.com/e
+ n/club/everton/
+URL:https://footballticketscout.com/en/club/everton/
+END:VEVENT
+BEGIN:VEVENT
+UID:everton-2027-01-23-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Ticket sale Everton – Brentford: Forever Blue+ members: ballot
+DESCRIPTION:Forever Blue+ members: ballot. Everton – Brentford (Premier L
+ eague\, Saturday 23 January 2027). https://footballticketscout.com/en/club
+ /everton/
+URL:https://footballticketscout.com/en/club/everton/
+END:VEVENT
+BEGIN:VEVENT
+UID:everton-2027-01-23-lid-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:Ticket sale Everton – Brentford: Forever Blue members: sale windo
+ w
+DESCRIPTION:Forever Blue members: sale window. Everton – Brentford (Premi
+ er League\, Saturday 23 January 2027). https://footballticketscout.com/en/
+ club/everton/
+URL:https://footballticketscout.com/en/club/everton/
+END:VEVENT
+BEGIN:VEVENT
+UID:everton-2027-02-06-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:Ticket sale Everton – Newcastle United: Forever Blue+ members: ba
+ llot
+DESCRIPTION:Forever Blue+ members: ballot. Everton – Newcastle United (Pr
+ emier League\, Saturday 6 February 2027). https://footballticketscout.com/
+ en/club/everton/
+URL:https://footballticketscout.com/en/club/everton/
+END:VEVENT
+BEGIN:VEVENT
+UID:everton-2027-02-06-lid-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Ticket sale Everton – Newcastle United: Forever Blue members: sal
+ e window
+DESCRIPTION:Forever Blue members: sale window. Everton – Newcastle United
+  (Premier League\, Saturday 6 February 2027). https://footballticketscout.
+ com/en/club/everton/
+URL:https://footballticketscout.com/en/club/everton/
+END:VEVENT
+BEGIN:VEVENT
+UID:everton-2027-02-10-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:Ticket sale Everton – Leeds United: Forever Blue+ members: ballot
+DESCRIPTION:Forever Blue+ members: ballot. Everton – Leeds United (Premie
+ r League\, Wednesday 10 February 2027). https://footballticketscout.com/en
+ /club/everton/
+URL:https://footballticketscout.com/en/club/everton/
+END:VEVENT
+BEGIN:VEVENT
+UID:everton-2027-02-10-lid-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:Ticket sale Everton – Leeds United: Forever Blue members: sale wi
+ ndow
+DESCRIPTION:Forever Blue members: sale window. Everton – Leeds United (Pr
+ emier League\, Wednesday 10 February 2027). https://footballticketscout.co
+ m/en/club/everton/
+URL:https://footballticketscout.com/en/club/everton/
+END:VEVENT
+BEGIN:VEVENT
+UID:everton-2027-02-27-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Ticket sale Everton – Nottingham Forest: Forever Blue+ members: b
+ allot
+DESCRIPTION:Forever Blue+ members: ballot. Everton – Nottingham Forest (P
+ remier League\, Saturday 27 February 2027). https://footballticketscout.co
+ m/en/club/everton/
+URL:https://footballticketscout.com/en/club/everton/
+END:VEVENT
+BEGIN:VEVENT
+UID:everton-2027-02-27-lid-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:Ticket sale Everton – Nottingham Forest: Forever Blue members: sa
+ le window
+DESCRIPTION:Forever Blue members: sale window. Everton – Nottingham Fores
+ t (Premier League\, Saturday 27 February 2027). https://footballticketscou
+ t.com/en/club/everton/
+URL:https://footballticketscout.com/en/club/everton/
+END:VEVENT
+BEGIN:VEVENT
+UID:everton-2027-03-20-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270222
+DTEND;VALUE=DATE:20270223
+SUMMARY:Ticket sale Everton – Tottenham Hotspur: Forever Blue+ members: b
+ allot
+DESCRIPTION:Forever Blue+ members: ballot. Everton – Tottenham Hotspur (P
+ remier League\, Saturday 20 March 2027). https://footballticketscout.com/e
+ n/club/everton/
+URL:https://footballticketscout.com/en/club/everton/
+END:VEVENT
+BEGIN:VEVENT
+UID:everton-2027-03-20-lid-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270227
+SUMMARY:Ticket sale Everton – Tottenham Hotspur: Forever Blue members: sa
+ le window
+DESCRIPTION:Forever Blue members: sale window. Everton – Tottenham Hotspu
+ r (Premier League\, Saturday 20 March 2027). https://footballticketscout.c
+ om/en/club/everton/
+URL:https://footballticketscout.com/en/club/everton/
+END:VEVENT
+BEGIN:VEVENT
+UID:everton-2027-04-17-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270322
+DTEND;VALUE=DATE:20270323
+SUMMARY:Ticket sale Everton – A.F.C. Bournemouth: Forever Blue+ members: 
+ ballot
+DESCRIPTION:Forever Blue+ members: ballot. Everton – A.F.C. Bournemouth (
+ Premier League\, Saturday 17 April 2027). https://footballticketscout.com/
+ en/club/everton/
+URL:https://footballticketscout.com/en/club/everton/
+END:VEVENT
+BEGIN:VEVENT
+UID:everton-2027-04-17-lid-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270327
+SUMMARY:Ticket sale Everton – A.F.C. Bournemouth: Forever Blue members: s
+ ale window
+DESCRIPTION:Forever Blue members: sale window. Everton – A.F.C. Bournemou
+ th (Premier League\, Saturday 17 April 2027). https://footballticketscout.
+ com/en/club/everton/
+URL:https://footballticketscout.com/en/club/everton/
+END:VEVENT
+BEGIN:VEVENT
+UID:everton-2027-04-24-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270329
+DTEND;VALUE=DATE:20270330
+SUMMARY:Ticket sale Everton – Brighton & Hove Albion: Forever Blue+ membe
+ rs: ballot
+DESCRIPTION:Forever Blue+ members: ballot. Everton – Brighton & Hove Albi
+ on (Premier League\, Saturday 24 April 2027). https://footballticketscout.
+ com/en/club/everton/
+URL:https://footballticketscout.com/en/club/everton/
+END:VEVENT
+BEGIN:VEVENT
+UID:everton-2027-04-24-lid-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270402
+DTEND;VALUE=DATE:20270403
+SUMMARY:Ticket sale Everton – Brighton & Hove Albion: Forever Blue member
+ s: sale window
+DESCRIPTION:Forever Blue members: sale window. Everton – Brighton & Hove 
+ Albion (Premier League\, Saturday 24 April 2027). https://footballticketsc
+ out.com/en/club/everton/
+URL:https://footballticketscout.com/en/club/everton/
+END:VEVENT
+BEGIN:VEVENT
+UID:everton-2027-05-08-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270412
+DTEND;VALUE=DATE:20270413
+SUMMARY:Ticket sale Everton – Hull City: Forever Blue+ members: ballot
+DESCRIPTION:Forever Blue+ members: ballot. Everton – Hull City (Premier L
+ eague\, Saturday 8 May 2027). https://footballticketscout.com/en/club/ever
+ ton/
+URL:https://footballticketscout.com/en/club/everton/
+END:VEVENT
+BEGIN:VEVENT
+UID:everton-2027-05-08-lid-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270416
+DTEND;VALUE=DATE:20270417
+SUMMARY:Ticket sale Everton – Hull City: Forever Blue members: sale windo
+ w
+DESCRIPTION:Forever Blue members: sale window. Everton – Hull City (Premi
+ er League\, Saturday 8 May 2027). https://footballticketscout.com/en/club/
+ everton/
+URL:https://footballticketscout.com/en/club/everton/
+END:VEVENT
+BEGIN:VEVENT
+UID:everton-2027-05-23-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270426
+DTEND;VALUE=DATE:20270427
+SUMMARY:Ticket sale Everton – Arsenal: Forever Blue+ members: ballot
+DESCRIPTION:Forever Blue+ members: ballot. Everton – Arsenal (Premier Lea
+ gue\, Sunday 23 May 2027). https://footballticketscout.com/en/club/everton
+ /
+URL:https://footballticketscout.com/en/club/everton/
+END:VEVENT
+BEGIN:VEVENT
+UID:everton-2027-05-23-lid-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+SUMMARY:Ticket sale Everton – Arsenal: Forever Blue members: sale window
+DESCRIPTION:Forever Blue members: sale window. Everton – Arsenal (Premier
+  League\, Sunday 23 May 2027). https://footballticketscout.com/en/club/eve
+ rton/
+URL:https://footballticketscout.com/en/club/everton/
+END:VEVENT
+END:VCALENDAR

@@ -1860,6 +1860,33 @@
 "fases": [],
 "tegen": "RB Leipzig"
 },
+"frankfurt|2027-03-02|Borussia Dortmund": {
+"aftrap": "2027-03-02",
+"club": "frankfurt",
+"comp": "Bundesliga",
+"eerst_gezien": "2026-12-04",
+"eerst_nu": "2026-12-04",
+"fases": [],
+"tegen": "Borussia Dortmund"
+},
+"frankfurt|2027-03-12|SC Paderborn 07": {
+"aftrap": "2027-03-12",
+"club": "frankfurt",
+"comp": "Bundesliga",
+"eerst_gezien": "2026-12-04",
+"eerst_nu": "2026-12-04",
+"fases": [],
+"tegen": "SC Paderborn 07"
+},
+"frankfurt|2027-04-02|VfB Stuttgart": {
+"aftrap": "2027-04-02",
+"club": "frankfurt",
+"comp": "Bundesliga",
+"eerst_gezien": "2026-12-04",
+"eerst_nu": "2026-12-04",
+"fases": [],
+"tegen": "VfB Stuttgart"
+},
 "freiburg|2026-12-05|TSG Hoffenheim": {
 "aftrap": "2026-12-05T14:30",
 "club": "freiburg",

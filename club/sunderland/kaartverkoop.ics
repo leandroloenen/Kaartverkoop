@@ -1,0 +1,148 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Football Ticket Scout//NL
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Kaartverkoop Sunderland
+X-WR-TIMEZONE:Europe/Amsterdam
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:sunderland-2027-01-24-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20261215T150000Z
+DTEND:20261215T151500Z
+SUMMARY:Kaartverkoop Sunderland – Coventry City: Loting voor leden: aanvr
+ agen openen
+DESCRIPTION:Loting voor leden: aanvragen openen. Sunderland – Coventry Ci
+ ty (Premier League\, zondag 24 januari 2027 om 15:00). https://footballtic
+ ketscout.com/club/sunderland/
+URL:https://footballticketscout.com/club/sunderland/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop Sunderland – Coventry City: Loting voor leden: a
+ anvragen openen
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sunderland-2027-01-24-lid-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20261218T120000Z
+DTEND:20261218T121500Z
+SUMMARY:Kaartverkoop Sunderland – Coventry City: Loting: uitslag en aanko
+ opvenster opent
+DESCRIPTION:Loting: uitslag en aankoopvenster opent. Sunderland – Coventr
+ y City (Premier League\, zondag 24 januari 2027 om 15:00). https://footbal
+ lticketscout.com/club/sunderland/
+URL:https://footballticketscout.com/club/sunderland/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop Sunderland – Coventry City: Loting: uitslag en a
+ ankoopvenster opent
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sunderland-2027-01-24-vrij-2@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20261222T150000Z
+DTEND:20261222T151500Z
+SUMMARY:Kaartverkoop Sunderland – Coventry City: Vrije verkoop
+DESCRIPTION:Vrije verkoop. Sunderland – Coventry City (Premier League\, z
+ ondag 24 januari 2027 om 15:00). https://footballticketscout.com/club/sund
+ erland/
+URL:https://footballticketscout.com/club/sunderland/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop Sunderland – Coventry City: Vrije verkoop
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sunderland-2027-01-28-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20261215T150000Z
+DTEND:20261215T151500Z
+SUMMARY:Kaartverkoop Sunderland – Levski Sofia: Loting voor leden: aanvra
+ gen openen
+DESCRIPTION:Loting voor leden: aanvragen openen. Sunderland – Levski Sofi
+ a (Europa League\, donderdag 28 januari 2027 om 21:00). https://footballti
+ cketscout.com/club/sunderland/
+URL:https://footballticketscout.com/club/sunderland/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop Sunderland – Levski Sofia: Loting voor leden: aa
+ nvragen openen
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sunderland-2027-01-28-vrij-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270108T150000Z
+DTEND:20270108T151500Z
+SUMMARY:Kaartverkoop Sunderland – Levski Sofia: Vrije verkoop
+DESCRIPTION:Vrije verkoop. Sunderland – Levski Sofia (Europa League\, don
+ derdag 28 januari 2027 om 21:00). https://footballticketscout.com/club/sun
+ derland/
+URL:https://footballticketscout.com/club/sunderland/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop Sunderland – Levski Sofia: Vrije verkoop
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sunderland-2027-02-06-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20261229T150000Z
+DTEND:20261229T151500Z
+SUMMARY:Kaartverkoop Sunderland – Aston Villa: Loting voor leden: aanvrag
+ en openen
+DESCRIPTION:Loting voor leden: aanvragen openen. Sunderland – Aston Villa
+  (Premier League\, zaterdag 6 februari 2027 om 16:00). https://footballtic
+ ketscout.com/club/sunderland/
+URL:https://footballticketscout.com/club/sunderland/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop Sunderland – Aston Villa: Loting voor leden: aan
+ vragen openen
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sunderland-2027-02-06-lid-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270104T120000Z
+DTEND:20270104T121500Z
+SUMMARY:Kaartverkoop Sunderland – Aston Villa: Loting: uitslag en aankoop
+ venster opent
+DESCRIPTION:Loting: uitslag en aankoopvenster opent. Sunderland – Aston V
+ illa (Premier League\, zaterdag 6 februari 2027 om 16:00). https://footbal
+ lticketscout.com/club/sunderland/
+URL:https://footballticketscout.com/club/sunderland/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop Sunderland – Aston Villa: Loting: uitslag en aan
+ koopvenster opent
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sunderland-2027-02-06-vrij-2@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270107T150000Z
+DTEND:20270107T151500Z
+SUMMARY:Kaartverkoop Sunderland – Aston Villa: Vrije verkoop
+DESCRIPTION:Vrije verkoop. Sunderland – Aston Villa (Premier League\, zat
+ erdag 6 februari 2027 om 16:00). https://footballticketscout.com/club/sund
+ erland/
+URL:https://footballticketscout.com/club/sunderland/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop Sunderland – Aston Villa: Vrije verkoop
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

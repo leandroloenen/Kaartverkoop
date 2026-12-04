@@ -1,0 +1,279 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Football Ticket Scout//NL
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Kaartverkoop Everton
+X-WR-TIMEZONE:Europe/Amsterdam
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:everton-2026-12-26-lid-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Kaartverkoop Everton – Sunderland: Forever Blue leden: verkoopven
+ ster
+DESCRIPTION:Forever Blue leden: verkoopvenster. Everton – Sunderland (Pre
+ mier League\, zaterdag 26 december 2026). https://footballticketscout.com/
+ club/everton/
+URL:https://footballticketscout.com/club/everton/
+END:VEVENT
+BEGIN:VEVENT
+UID:everton-2026-12-30-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+SUMMARY:Kaartverkoop Everton – Manchester City: Forever Blue+ leden: loti
+ ng
+DESCRIPTION:Forever Blue+ leden: loting. Everton – Manchester City (Premi
+ er League\, woensdag 30 december 2026). https://footballticketscout.com/cl
+ ub/everton/
+URL:https://footballticketscout.com/club/everton/
+END:VEVENT
+BEGIN:VEVENT
+UID:everton-2026-12-30-lid-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Kaartverkoop Everton – Manchester City: Forever Blue leden: verko
+ opvenster
+DESCRIPTION:Forever Blue leden: verkoopvenster. Everton – Manchester City
+  (Premier League\, woensdag 30 december 2026). https://footballticketscout
+ .com/club/everton/
+URL:https://footballticketscout.com/club/everton/
+END:VEVENT
+BEGIN:VEVENT
+UID:everton-2027-01-06-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:Kaartverkoop Everton – Aston Villa: Forever Blue+ leden: loting
+DESCRIPTION:Forever Blue+ leden: loting. Everton – Aston Villa (Premier L
+ eague\, woensdag 6 januari 2027). https://footballticketscout.com/club/eve
+ rton/
+URL:https://footballticketscout.com/club/everton/
+END:VEVENT
+BEGIN:VEVENT
+UID:everton-2027-01-06-lid-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Kaartverkoop Everton – Aston Villa: Forever Blue leden: verkoopve
+ nster
+DESCRIPTION:Forever Blue leden: verkoopvenster. Everton – Aston Villa (Pr
+ emier League\, woensdag 6 januari 2027). https://footballticketscout.com/c
+ lub/everton/
+URL:https://footballticketscout.com/club/everton/
+END:VEVENT
+BEGIN:VEVENT
+UID:everton-2027-01-23-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Kaartverkoop Everton – Brentford: Forever Blue+ leden: loting
+DESCRIPTION:Forever Blue+ leden: loting. Everton – Brentford (Premier Lea
+ gue\, zaterdag 23 januari 2027). https://footballticketscout.com/club/ever
+ ton/
+URL:https://footballticketscout.com/club/everton/
+END:VEVENT
+BEGIN:VEVENT
+UID:everton-2027-01-23-lid-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:Kaartverkoop Everton – Brentford: Forever Blue leden: verkoopvens
+ ter
+DESCRIPTION:Forever Blue leden: verkoopvenster. Everton – Brentford (Prem
+ ier League\, zaterdag 23 januari 2027). https://footballticketscout.com/cl
+ ub/everton/
+URL:https://footballticketscout.com/club/everton/
+END:VEVENT
+BEGIN:VEVENT
+UID:everton-2027-02-06-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:Kaartverkoop Everton – Newcastle United: Forever Blue+ leden: lot
+ ing
+DESCRIPTION:Forever Blue+ leden: loting. Everton – Newcastle United (Prem
+ ier League\, zaterdag 6 februari 2027). https://footballticketscout.com/cl
+ ub/everton/
+URL:https://footballticketscout.com/club/everton/
+END:VEVENT
+BEGIN:VEVENT
+UID:everton-2027-02-06-lid-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Kaartverkoop Everton – Newcastle United: Forever Blue leden: verk
+ oopvenster
+DESCRIPTION:Forever Blue leden: verkoopvenster. Everton – Newcastle Unite
+ d (Premier League\, zaterdag 6 februari 2027). https://footballticketscout
+ .com/club/everton/
+URL:https://footballticketscout.com/club/everton/
+END:VEVENT
+BEGIN:VEVENT
+UID:everton-2027-02-10-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:Kaartverkoop Everton – Leeds United: Forever Blue+ leden: loting
+DESCRIPTION:Forever Blue+ leden: loting. Everton – Leeds United (Premier 
+ League\, woensdag 10 februari 2027). https://footballticketscout.com/club/
+ everton/
+URL:https://footballticketscout.com/club/everton/
+END:VEVENT
+BEGIN:VEVENT
+UID:everton-2027-02-10-lid-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:Kaartverkoop Everton – Leeds United: Forever Blue leden: verkoopv
+ enster
+DESCRIPTION:Forever Blue leden: verkoopvenster. Everton – Leeds United (P
+ remier League\, woensdag 10 februari 2027). https://footballticketscout.co
+ m/club/everton/
+URL:https://footballticketscout.com/club/everton/
+END:VEVENT
+BEGIN:VEVENT
+UID:everton-2027-02-27-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Kaartverkoop Everton – Nottingham Forest: Forever Blue+ leden: lo
+ ting
+DESCRIPTION:Forever Blue+ leden: loting. Everton – Nottingham Forest (Pre
+ mier League\, zaterdag 27 februari 2027). https://footballticketscout.com/
+ club/everton/
+URL:https://footballticketscout.com/club/everton/
+END:VEVENT
+BEGIN:VEVENT
+UID:everton-2027-02-27-lid-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:Kaartverkoop Everton – Nottingham Forest: Forever Blue leden: ver
+ koopvenster
+DESCRIPTION:Forever Blue leden: verkoopvenster. Everton – Nottingham Fore
+ st (Premier League\, zaterdag 27 februari 2027). https://footballticketsco
+ ut.com/club/everton/
+URL:https://footballticketscout.com/club/everton/
+END:VEVENT
+BEGIN:VEVENT
+UID:everton-2027-03-20-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270222
+DTEND;VALUE=DATE:20270223
+SUMMARY:Kaartverkoop Everton – Tottenham Hotspur: Forever Blue+ leden: lo
+ ting
+DESCRIPTION:Forever Blue+ leden: loting. Everton – Tottenham Hotspur (Pre
+ mier League\, zaterdag 20 maart 2027). https://footballticketscout.com/clu
+ b/everton/
+URL:https://footballticketscout.com/club/everton/
+END:VEVENT
+BEGIN:VEVENT
+UID:everton-2027-03-20-lid-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270227
+SUMMARY:Kaartverkoop Everton – Tottenham Hotspur: Forever Blue leden: ver
+ koopvenster
+DESCRIPTION:Forever Blue leden: verkoopvenster. Everton – Tottenham Hotsp
+ ur (Premier League\, zaterdag 20 maart 2027). https://footballticketscout.
+ com/club/everton/
+URL:https://footballticketscout.com/club/everton/
+END:VEVENT
+BEGIN:VEVENT
+UID:everton-2027-04-17-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270322
+DTEND;VALUE=DATE:20270323
+SUMMARY:Kaartverkoop Everton – A.F.C. Bournemouth: Forever Blue+ leden: l
+ oting
+DESCRIPTION:Forever Blue+ leden: loting. Everton – A.F.C. Bournemouth (Pr
+ emier League\, zaterdag 17 april 2027). https://footballticketscout.com/cl
+ ub/everton/
+URL:https://footballticketscout.com/club/everton/
+END:VEVENT
+BEGIN:VEVENT
+UID:everton-2027-04-17-lid-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270327
+SUMMARY:Kaartverkoop Everton – A.F.C. Bournemouth: Forever Blue leden: ve
+ rkoopvenster
+DESCRIPTION:Forever Blue leden: verkoopvenster. Everton – A.F.C. Bournemo
+ uth (Premier League\, zaterdag 17 april 2027). https://footballticketscout
+ .com/club/everton/
+URL:https://footballticketscout.com/club/everton/
+END:VEVENT
+BEGIN:VEVENT
+UID:everton-2027-04-24-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270329
+DTEND;VALUE=DATE:20270330
+SUMMARY:Kaartverkoop Everton – Brighton & Hove Albion: Forever Blue+ lede
+ n: loting
+DESCRIPTION:Forever Blue+ leden: loting. Everton – Brighton & Hove Albion
+  (Premier League\, zaterdag 24 april 2027). https://footballticketscout.co
+ m/club/everton/
+URL:https://footballticketscout.com/club/everton/
+END:VEVENT
+BEGIN:VEVENT
+UID:everton-2027-04-24-lid-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270402
+DTEND;VALUE=DATE:20270403
+SUMMARY:Kaartverkoop Everton – Brighton & Hove Albion: Forever Blue leden
+ : verkoopvenster
+DESCRIPTION:Forever Blue leden: verkoopvenster. Everton – Brighton & Hove
+  Albion (Premier League\, zaterdag 24 april 2027). https://footballtickets
+ cout.com/club/everton/
+URL:https://footballticketscout.com/club/everton/
+END:VEVENT
+BEGIN:VEVENT
+UID:everton-2027-05-08-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270412
+DTEND;VALUE=DATE:20270413
+SUMMARY:Kaartverkoop Everton – Hull City: Forever Blue+ leden: loting
+DESCRIPTION:Forever Blue+ leden: loting. Everton – Hull City (Premier Lea
+ gue\, zaterdag 8 mei 2027). https://footballticketscout.com/club/everton/
+URL:https://footballticketscout.com/club/everton/
+END:VEVENT
+BEGIN:VEVENT
+UID:everton-2027-05-08-lid-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270416
+DTEND;VALUE=DATE:20270417
+SUMMARY:Kaartverkoop Everton – Hull City: Forever Blue leden: verkoopvens
+ ter
+DESCRIPTION:Forever Blue leden: verkoopvenster. Everton – Hull City (Prem
+ ier League\, zaterdag 8 mei 2027). https://footballticketscout.com/club/ev
+ erton/
+URL:https://footballticketscout.com/club/everton/
+END:VEVENT
+BEGIN:VEVENT
+UID:everton-2027-05-23-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270426
+DTEND;VALUE=DATE:20270427
+SUMMARY:Kaartverkoop Everton – Arsenal: Forever Blue+ leden: loting
+DESCRIPTION:Forever Blue+ leden: loting. Everton – Arsenal (Premier Leagu
+ e\, zondag 23 mei 2027). https://footballticketscout.com/club/everton/
+URL:https://footballticketscout.com/club/everton/
+END:VEVENT
+BEGIN:VEVENT
+UID:everton-2027-05-23-lid-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+SUMMARY:Kaartverkoop Everton – Arsenal: Forever Blue leden: verkoopvenste
+ r
+DESCRIPTION:Forever Blue leden: verkoopvenster. Everton – Arsenal (Premie
+ r League\, zondag 23 mei 2027). https://footballticketscout.com/club/evert
+ on/
+URL:https://footballticketscout.com/club/everton/
+END:VEVENT
+END:VCALENDAR
