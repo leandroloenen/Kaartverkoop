@@ -39,6 +39,18 @@ def haal_tekst(pagina, testbestand="", locale="nl-NL"):
             browser.close()
 
 
+def bewaar_detail(naam, tekst):
+    """Bewaar de tekst van een detailpagina of bericht in scripts/diagnose/<naam>.txt, zodat we kunnen zien waarom de uitlezing niets vond."""
+    try:
+        from pathlib import Path
+
+        map_ = Path(__file__).resolve().parent.parent / "diagnose"
+        map_.mkdir(exist_ok=True)
+        (map_ / f"{naam}.txt").write_text(tekst[:30000], encoding="utf-8")
+    except OSError:
+        pass
+
+
 def haal_tekst_klik(pagina, linktekst, locale="nl-NL"):
     """Zoals haal_tekst, maar klikt na het laden eerst op een menu-onderdeel (de pagina wisselt dan van inhoud zonder ander adres)."""
     from playwright.sync_api import sync_playwright
