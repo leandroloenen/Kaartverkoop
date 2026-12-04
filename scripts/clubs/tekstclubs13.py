@@ -112,8 +112,59 @@ def parse_psv_artikel(tekst, club="psv", bron=""):
     return wedstrijd(club, m.group(5).strip(), comp, aftrap, fases=fases, bron=bron)
 
 
+# ---- PSV: de ticketshop (alle thuiswedstrijden met knop Bestel / Binnenkort)
+PSV_SHOP = "https://ticketshop.psv.nl/nl-NL/categories/PSV-1"
+PSV_SHOP_BLOK = re.compile(
+    r"^PSV\s+-\s+([^\n]+?)\s*\n\s*Philips Stadion\s*\n\s*(\d{1,2})\s+([a-z]{3})\s*\n\s*[a-z]{2}\s*(\d{1,2}):(\d{2})\s*\n\s*(Bestel|Binnenkort|Niet beschikbaar)\s*\n(.*?)(?=^\S[^\n]*\s+-\s+\S[^\n]*\n\s*(?:Philips Stadion|Uitwedstrijd)|\Z)",
+    re.I | re.S | re.M)
+
+
+def parse_psv_shop(tekst, club="psv", bron=""):
+    """Thuiswedstrijden uit de ticketshop. Wedstrijden zonder datum ('To be confirmed') slaan we over."""
+    uit, gezien = [], set()
+    for m in PSV_SHOP_BLOK.finditer(tekst):
+        maand = t.MAANDEN_NL.get(m.group(3).lower())
+        if not maand:
+            continue
+        aftrap = t.jaar_voor_dag(int(m.group(2)), maand, int(m.group(4)), int(m.group(5)))
+        if not aftrap:
+            continue
+        tegen = m.group(1).strip()
+        if (aftrap, tegen) in gezien:
+            continue
+        gezien.add((aftrap, tegen))
+        knop = m.group(6).lower()
+        blok = m.group(7)
+        laag = blok.lower()
+        comp = "Champions League" if "champions-league" in laag or "champions league" in laag else "Eredivisie"
+        if "uitverkocht" in laag:
+            extra = ""
+            if "ticketalert" in laag:
+                extra = " Teruggegeven tickets kunnen later nog beschikbaar komen."
+            wed = wedstrijd(club, tegen, comp, aftrap, noot="Uitverkocht." + extra, bron=bron)
+        elif knop == "bestel":
+            if "vrije verkoop" in laag:
+                wed = wedstrijd(club, tegen, comp, aftrap, nu=True, noot="Vrije verkoop is open.", bron=bron)
+            else:
+                wed = wedstrijd(club, tegen, comp, aftrap, nu=True, noot="Kaarten zijn nu te koop voor leden en Club Card-houders.", bron=bron)
+        elif knop == "binnenkort":
+            ms = re.search(r"(Verkoop(?:informatie)? (?:start|volgt)[^\n]*)", blok)
+            wed = wedstrijd(club, tegen, comp, aftrap, info=True, noot=(ms.group(1).strip() if ms else "Verkoopinfo volgt."), bron=bron)
+        else:
+            continue
+        uit.append(wed)
+    return uit
+
+
 def haal_psv(pagina, test, sleutel="psv"):
-    uit = parse_psv(t.haal_tekst(pagina, test), sleutel, pagina)
+    uit = []
+    try:
+        uit = parse_psv_shop(t.haal_tekst(PSV_SHOP, test), sleutel, PSV_SHOP)
+    except Exception as e:  # noqa: BLE001
+        print(f"PSV ticketshop overgeslagen: {e}")
+    if not uit:
+        print("    let op (psv): ticketshop gaf geen wedstrijden, oude Champions League-pagina gebruikt")
+        uit = parse_psv(t.haal_tekst(pagina, test), sleutel, pagina)
     testmap = os.environ.get("PSV_DETAIL_MAP", "")
     if test and not testmap:
         return uit
