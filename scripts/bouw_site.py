@@ -325,7 +325,10 @@ KL_CSS = (".kl{display:inline-block;width:.9em;height:.9em;border-radius:50%;mar
           ".ticket>.kband{border-radius:0;margin:0;box-shadow:none}"
           ".label.nu,.st-nu{background:#1b7f4b;color:#fff;border-color:#1b7f4b}.st-nu::before{color:#fff}"
           ".label.info,.st-volgt{background:#fff1cf;color:#6b4700;border-color:#e8a500}.st-volgt::before{color:#e8a500}"
-          ".badge{background:#1b7f4b;color:#fff;border-radius:99px;padding:1px 9px}")
+          ".badge{background:#1b7f4b;color:#fff;border-radius:99px;padding:1px 9px}"
+          "@media (prefers-color-scheme:dark){.kl,.kband{box-shadow:inset 0 0 0 1px rgba(255,255,255,.45)}.ticket>.kband{box-shadow:none}"
+          ".label.info,.st-volgt{background:#3b2f0d;color:#f6d98a;border-color:#a87b0a}}")
+KL_CSS_INDEX = "/*DONKER*/@media (prefers-color-scheme:dark){a:not([class]){color:#9db8ff}}"
 
 
 def _verloop(cols, hoek):
@@ -663,6 +666,13 @@ def patch_index_band_status(s):
     s = s.replace('class="band variable" style="margin-left:6px">', 'class="band st-volgt" style="margin-left:6px">', 1)
     s = s.replace("function kl(", lijst + "\n" + INDEX_BAND_FUNCTIE + "function kl(", 1)
     return s.replace("</style>", KL_CSS[KL_CSS.index(".kband"):] + "</style>", 1)
+
+
+def patch_index_donker(s):
+    """Hoofdpagina in donkere modus: gewone links leesbaar maken (stonden standaard donkerblauw op donker). Mag vaker draaien."""
+    if "/*DONKER*/" in s or "</style>" not in s:
+        return s
+    return s.replace("</style>", KL_CSS_INDEX + "</style>", 1)
 
 
 def patch_index_meld(s):
@@ -1601,6 +1611,7 @@ def bouw_taal(taal, data, tips, index_bron, vandaag, bijgewerkt):
         s = patch_index_clubpagina(s, set(slugs.values()))
         s = patch_index_kleur(s)
         s = patch_index_band_status(s)
+        s = patch_index_donker(s)
         if CFG.get("meldingen_url"):
             s = patch_index_meld(s)
         nblok = f"<!--NIEUWS-->{nieuws_home}<!--/NIEUWS-->"
