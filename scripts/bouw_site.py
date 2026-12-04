@@ -1221,6 +1221,8 @@ def bouw_nieuws(taal, ander, data, toekomst, clubs, slugs, mijn_tips, schrijf, v
             return tr("st_start", datum=datum(fs[0]))
         if w.get("fases"):
             return tr("st_gestart")
+        if "uitverkocht" in (w.get("noot") or "").lower():
+            return tr("st_gestart")
         return tr("st_info")
 
     def maak_items(van, tot):
