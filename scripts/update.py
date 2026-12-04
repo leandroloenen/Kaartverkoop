@@ -118,6 +118,19 @@ def werk_historie_bij(wedstrijden):
 
 
 DIAGNOSE = Path(__file__).resolve().parent / "diagnose"
+GEZOND = Path(__file__).resolve().parent / "gezondheid.json"
+
+
+def noteer_gezondheid(gez, club, uitkomst, aantal=0, fout=""):
+    """Houd per club bij of het ophalen lukt; scripts/weekrapport.py maakt daar elke week een overzicht van."""
+    g = gez.setdefault(club, {"laatste_ok": "", "n": 0, "max_n": 0, "leeg_op_rij": 0, "fouten_op_rij": 0, "laatste_fout": ""})
+    if uitkomst == "ok":
+        g.update(laatste_ok=datetime.date.today().isoformat(), n=aantal, leeg_op_rij=0, fouten_op_rij=0, laatste_fout="")
+        g["max_n"] = max(g.get("max_n", 0), aantal)
+    elif uitkomst == "leeg":
+        g.update(n=0, leeg_op_rij=g.get("leeg_op_rij", 0) + 1)
+    else:
+        g.update(fouten_op_rij=g.get("fouten_op_rij", 0) + 1, laatste_fout=fout[:200])
 
 
 def bewaar_diagnose(club):
@@ -182,6 +195,10 @@ def main():
     data = json.loads(DATA.read_text(encoding="utf-8"))
     origineel = json.dumps(data, sort_keys=True)
     wedstrijden = [w for w in data["WEDSTRIJDEN"] if not w.get("fx")]  # wedstrijdlijst-rijen worden elke run opnieuw gemaakt
+    try:
+        gez = json.loads(GEZOND.read_text(encoding="utf-8")) if GEZOND.exists() else {}
+    except (OSError, ValueError):
+        gez = {}
 
     for module in clubs.ALLE:
         club = module.CLUB
@@ -193,13 +210,16 @@ def main():
             nieuw = module.haal_op()
         except Exception as fout:  # noqa: BLE001
             bewaar_diagnose(club)
+            noteer_gezondheid(gez, club, "fout", fout=str(fout).splitlines()[0] if str(fout) else type(fout).__name__)
             print(f"[{club}] WAARSCHUWING: ophalen mislukt ({str(fout).splitlines()[0][:150]}); oude gegevens blijven staan")
             continue
         if not nieuw:
+            noteer_gezondheid(gez, club, "leeg")
             bewaar_diagnose(club)
             print(f"[{club}] WAARSCHUWING: geen wedstrijden gevonden; oude gegevens blijven staan")
             continue
 
+        noteer_gezondheid(gez, club, "ok", len(nieuw))
         if any(str(w.get("noot", "")).startswith("Uitverkocht") for w in nieuw):
             bewaar_diagnose(club)  # ter controle: klopt het 'uitverkocht' dat we van de pagina lazen?
         handm = {dag(w): w for w in rest if w["club"] == club}
@@ -274,6 +294,10 @@ def main():
         print(f"[football-data] WAARSCHUWING: wedstrijdlijst mislukt ({str(fout).splitlines()[0][:150]}); oude lijst blijft staan")
         wedstrijden += [w for w in json.loads(origineel)["WEDSTRIJDEN"] if w.get("fx")]
     data["WEDSTRIJDEN"] = wedstrijden
+    try:
+        GEZOND.write_text(json.dumps(gez, ensure_ascii=False, indent=1, sort_keys=True), encoding="utf-8")
+    except OSError:
+        pass
     pad_uit = os.environ.get("MELDINGEN_UIT")
     if pad_uit:
         meldingen = zoek_meldingen(json.loads(origineel)["WEDSTRIJDEN"], wedstrijden, data["CLUBS"])
