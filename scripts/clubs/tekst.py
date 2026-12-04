@@ -173,6 +173,8 @@ def haal_paginas(startpagina, link_patroon, maximum=20, testmap=""):
                 page.wait_for_timeout(1200)
             hrefs = page.evaluate("() => Array.from(document.querySelectorAll('a[href]')).map(a => a.href)")
             doelen = list(dict.fromkeys(h.split("#")[0] for h in hrefs if _re.search(link_patroon, h)))[:maximum]
+            if _re.search(link_patroon, startpagina) and startpagina.split("#")[0] not in doelen:
+                doelen.insert(0, startpagina.split("#")[0])  # de startpagina is zelf een artikel
             for doel in doelen:
                 try:
                     page.goto(doel, wait_until="domcontentloaded", timeout=45000)
