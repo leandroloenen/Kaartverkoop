@@ -101,8 +101,46 @@ def parse_monza(tekst, club="monza", bron=""):
     return uit
 
 
+# Monza: een bericht per thuiswedstrijd ("monza-como-2627-tickets") zegt dat de verkoop open is
+MO_AFTRAP = re.compile(r"played on\s+\w+day\s+(\d{1,2})(?:st|nd|rd|th)?\s+([A-Za-z]+)\s+at\s+(\d{1,2})(?:[.:](\d{2}))?\s*(AM|PM)", re.I)
+MO_SLUG = re.compile(r"/monza-([a-z0-9-]+?)-\d{4}-tickets", re.I)
+MO_OPEN = re.compile(r"now possible to purchase", re.I)
+
+
+def parse_monza_artikel(tekst, adres=""):
+    sl = MO_SLUG.search(adres or "")
+    af = MO_AFTRAP.search(tekst)
+    if not sl or not af or not MO_OPEN.search(tekst):
+        return None
+    mnd = maand_en(af.group(2))
+    if not mnd:
+        return None
+    uur = int(af.group(3)) % 12 + (12 if af.group(5).lower() == "pm" else 0)
+    d = t.jaar_voor_dag(int(af.group(1)), mnd, uur, int(af.group(4) or 0), t.NL, terug=20)
+    if not d:
+        return None
+    return naam(sl.group(1).replace("-", " ").title()), t.tekst_fmt(d), "sold out" in tekst.lower()
+
+
 def haal_monza(pagina, test, sleutel="monza"):
-    return parse_monza(t.haal_tekst(pagina, test), sleutel, pagina)
+    uit = parse_monza(t.haal_tekst(pagina, test), sleutel, pagina)
+    testmap = os.environ.get("MONZA_DETAIL_MAP", "")
+    if test and not testmap:
+        return uit
+    try:
+        paginas = t.haal_paginas("https://www.acmonza.com/en/news/", r"/en/news/monza-[a-z0-9-]+-\d{4}-tickets/?$", 10, testmap)
+    except Exception:  # noqa: BLE001
+        paginas = []
+    for adres, tekst in paginas:
+        res = parse_monza_artikel(tekst, adres)
+        if not res:
+            continue
+        tegen, aftrap, deel_uitverkocht = res
+        for w in uit:
+            if w["tegen"].lower() == tegen.lower() and str(w["aftrap"])[:10] == aftrap[:10]:
+                w["aftrap"], w["nu"], w["info"], w["bron"] = aftrap, True, False, adres
+                w["noot"] = "Kaartverkoop is open (startmoment niet vermeld)." + (" Een vak is uitverkocht." if deel_uitverkocht else "")
+    return uit
 
 
 CLUBS = [
