@@ -130,8 +130,54 @@ def parse_valencia(tekst, club="valencia", bron=""):
     return uit
 
 
+# Barcelona: op de wedstrijdpagina staan VIP Premium en Basic naast elkaar. "Nu te koop" op de lijst kan alleen VIP betekenen.
+BARCA_SLUG = re.compile(r"/football/regular/[a-z0-9-]+/fcbarcelona-([a-z0-9-]+)/?$", re.I)
+
+
+def basic_status(tekst):
+    """'open', 'dicht' of None (niet te lezen) voor het blok 'Basic' op een wedstrijdpagina."""
+    regels = [r.strip() for r in tekst.splitlines() if r.strip()]
+    for i, r in enumerate(regels):
+        if r.lower() == "basic":
+            blok = " ".join(regels[i + 1:i + 4]).lower()
+            if "unavailable" in blok or "sold out" in blok:
+                return "dicht"
+            if any(w in blok for w in ("secure", "buy", "select", "get tickets", "see tickets")):
+                return "open"
+            return None
+    return None
+
+
+def haal_barcelona(pagina, test, sleutel="barcelona"):
+    uit = parse_barcelona(t.haal_tekst(pagina, test), sleutel, pagina)
+    testmap = os.environ.get("BARCELONA_DETAIL_MAP", "")
+    if (test and not testmap) or not any(w["nu"] for w in uit):
+        return uit
+    try:
+        paginas = t.haal_paginas(pagina, r"/football/regular/[a-z0-9-]+/fcbarcelona-[a-z0-9-]+/?$", 14, testmap)
+    except Exception as e:  # noqa: BLE001
+        print(f"    let op (barcelona): wedstrijdpagina's overgeslagen: {str(e).splitlines()[0][:120]}")
+        return uit
+    for adres, tekst in paginas:
+        sl = BARCA_SLUG.search(adres)
+        status = basic_status(tekst)
+        if not sl or status is None:
+            continue
+        woorden = [x for x in sl.group(1).split("-") if x]
+        kand = [w for w in uit if w["nu"] and all(x in w["tegen"].lower().replace(" ", "-").replace("'", "") or x in w["tegen"].lower() for x in woorden[:1])]
+        if len(kand) != 1:
+            continue  # tegenstander komt vaker voor (of niet gevonden): liever niets aanpassen dan de verkeerde wedstrijd
+        w = kand[0]
+        if status == "dicht":
+            w["nu"], w["info"], w["bron"] = False, True, adres
+            w["noot"] = "Alleen VIP Premium is te koop; gewone (Basic) tickets zijn nog niet beschikbaar."
+        else:
+            w["bron"] = adres
+    return uit
+
+
 CLUBS = [
-    ("barcelona", "FC Barcelona", "ES", "FC Barcelona", "https://www.fcbarcelona.com/en/tickets/football", parse_barcelona),
+    ("barcelona", "FC Barcelona", "ES", "FC Barcelona", "https://www.fcbarcelona.com/en/tickets/football", None),
     ("betis", "Real Betis", "ES", "Real Betis", "https://en.realbetisbalompie.es/tickets/", parse_betis),
     ("valencia", "Valencia CF", "ES", "Valencia", "https://www.valenciacf.com/tickets", parse_valencia),
 ]
@@ -142,6 +188,8 @@ def _maak(sleutel, naam, land, lijstnaam, standaard, parser):
     pagina = t.adres_uit_lijst(lijstnaam, standaard)
 
     def haal_op():
+        if sleutel == "barcelona":
+            return haal_barcelona(pagina, test, sleutel)
         return parser(t.haal_tekst(pagina, test), sleutel, pagina)
 
     return SimpleNamespace(CLUB=sleutel, NAAM=naam, PAGINA=pagina, LAND=land, haal_op=haal_op)
