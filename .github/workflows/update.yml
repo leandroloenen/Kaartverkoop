@@ -34,6 +34,11 @@ jobs:
           git config user.email "update-bot@users.noreply.github.com"
           git add -A
           git diff --staged --quiet || (git commit -m "Dagelijkse update" && git push)
+      - name: Zoekmachines laten weten wat er nieuw is (IndexNow)
+        continue-on-error: true   # lukt dit niet, dan blijft alles gewoon werken
+        run: |
+          sleep 120   # even wachten tot GitHub Pages de nieuwe pagina's heeft gepubliceerd
+          python scripts/indexnow.py
       - name: E-mailmeldingen versturen
         continue-on-error: true   # lukt dit niet, dan blijft de site gewoon staan
         env:
