@@ -305,10 +305,24 @@ def _hoffenheim_blokken():
                 page.evaluate("window.scrollTo(0, document.body.scrollHeight)")
                 page.wait_for_timeout(1000)
             uit, gezien = [], set()
-            for b in page.evaluate(HOF_JS):
-                if b["text"] not in gezien:
-                    gezien.add(b["text"])
-                    uit.append(b)
+
+            def lees():
+                for b in page.evaluate(HOF_JS):
+                    if b["text"] not in gezien:
+                        gezien.add(b["text"])
+                        uit.append(b)
+
+            lees()  # sommige panelen staan al in de pagina
+            knoppen = page.locator("text=/vorverkauf\\s*&\\s*infos/i")
+            for i in range(min(knoppen.count(), 20)):  # de tekst verschijnt pas na een klik op 'Vorverkauf & Infos'
+                try:
+                    knoppen.nth(i).click(timeout=3000, force=True)
+                    page.wait_for_timeout(500)
+                    lees()
+                except Exception:  # noqa: BLE001
+                    continue
+            if not uit:
+                t.bewaar_detail("hoffenheim-center", "ADRES: " + HOF_CENTER + "\n\n" + page.inner_text("body"))
             return uit
         finally:
             browser.close()
