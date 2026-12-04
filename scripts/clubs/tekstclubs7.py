@@ -372,8 +372,11 @@ def haal_como(pagina, test, sleutel="como"):
                     w["noot"] = "Alleen premium en hospitality zijn te koop; losse tickets nog niet (aanmelden kan)."
                 else:
                     w["nu"], w["info"], w["noot"] = True, False, "Losse tickets zijn te koop (startmoment niet getoond)."
-    if paginas and not gelezen:
-        print("    let op (como): wedstrijdpagina's gelezen, maar geen status voor losse tickets gevonden")
+    if not paginas:
+        print("    let op (como): geen wedstrijdpagina's gevonden op de kalender")
+    elif not gelezen:
+        print("    let op (como): wedstrijdpagina's gelezen, maar geen status voor losse tickets gevonden (zie scripts/diagnose/como-detail.txt)")
+        t.bewaar_detail("como-detail", "\n\n=====\n\n".join(f"ADRES: {a}\n\n{x}" for a, x in paginas[:3]))
     return uit
 
 
