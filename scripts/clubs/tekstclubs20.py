@@ -214,7 +214,8 @@ LYON = re.compile(r"^([^\n•]+) • [^\n]*\n(\d{1,2}) ([A-Za-zéèûôîÉ]+)(?
 
 def parse_lyon(tekst, club="lyon", bron=""):
     uit = []
-    for m in LYON.finditer(tekst):
+    koppen = list(LYON.finditer(tekst))
+    for i, m in enumerate(koppen):
         if m.group(7).strip().upper() != "LYON":
             continue
         maand = maand_any(m.group(3))
@@ -223,7 +224,11 @@ def parse_lyon(tekst, club="lyon", bron=""):
         aftrap = _aftrap(int(m.group(2)), maand, int(m.group(5)), int(m.group(6)), False, jaar=int(m.group(4)) if m.group(4) else None)
         if not aftrap or not _toekomst(aftrap):
             continue
-        status = "open" if "réserver" in m.group(9).lower() else "nog_niet"
+        # alle knoppen van dit kaartje (tot het volgende): 'Plus d'infos' staat soms vóór 'Réserver'
+        einde = koppen[i + 1].start() if i + 1 < len(koppen) else len(tekst)
+        blok = tekst[m.end(8):einde].lower()
+        blok = blok.split("voir le calendrier")[0].split("rencontres à venir")[0]
+        status = "open" if "réserver" in blok else "nog_niet"
         uit.append(wedstrijd(club, schoon(m.group(8)), comp(m.group(1)), aftrap, status, bron=bron))
     return uit
 
