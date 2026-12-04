@@ -200,6 +200,8 @@ def main():
             print(f"[{club}] WAARSCHUWING: geen wedstrijden gevonden; oude gegevens blijven staan")
             continue
 
+        if any(str(w.get("noot", "")).startswith("Uitverkocht") for w in nieuw):
+            bewaar_diagnose(club)  # ter controle: klopt het 'uitverkocht' dat we van de pagina lazen?
         handm = {dag(w): w for w in rest if w["club"] == club}
         toe, weg = [], []
         for w in nieuw:
