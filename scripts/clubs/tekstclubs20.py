@@ -825,8 +825,11 @@ def _met_artikelen(uit, start, patroon, lezer, naam_club, testmap_naam):
                 if any(f[0] == "vrij" and f[1] <= datetime.now(t.NL).strftime("%Y-%m-%dT%H:%M") for f in fases):
                     w["nu"] = True
                 gelezen += 1
-    if paginas and not gelezen:
-        print(f"    let op ({naam_club}): {len(paginas)} bericht(en) gelezen, geen verkoopfases bij een wedstrijd gezet")
+    if not paginas:
+        print(f"    let op ({naam_club}): geen berichten gevonden op {start}")
+    elif not gelezen:
+        print(f"    let op ({naam_club}): {len(paginas)} bericht(en) gelezen, geen verkoopfases bij een wedstrijd gezet (zie scripts/diagnose/{naam_club}-bericht.txt)")
+        t.bewaar_detail(f"{naam_club}-bericht", "\n\n=====\n\n".join(f"ADRES: {a}\n\n{x}" for a, x in paginas[:3]) + "\n\nWEDSTRIJDEN: " + ", ".join(f"{w['tegen']} {str(w['aftrap'])[:10]}" for w in uit[:12]))
     return uit
 
 
