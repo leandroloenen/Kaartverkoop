@@ -239,6 +239,94 @@ def parse_mainz(tekst, club="mainz", bron=""):
     return uit
 
 
+# ---------------------------------------------------------------- Hoffenheim: verkoopmomenten uit 'Vorverkauf & Infos' op de ticketcenter-pagina
+HOF_CENTER = "https://www.tsg-hoffenheim.de/tickets/ticketcenter"
+HOF_LID = re.compile(r"Vorverkauf.{0,250}?startet am\s+\w+,?\s+den\s+(\d{1,2})\.\s*([A-Za-zäöüÄÖÜ]+)\s+um\s+(\d{1,2})(?::(\d{2}))?\s*Uhr", re.S)
+HOF_VRIJ = re.compile(r"freie[rn]?\s+(?:Vorverkauf|Verkauf)\s+startet am\s+\w+,?\s+den\s+(\d{1,2})\.\s*([A-Za-zäöüÄÖÜ]+)\s+um\s+(\d{1,2})(?::(\d{2}))?\s*Uhr", re.S)
+HOF_JS = r"""() => {
+  const uit = [];
+  const els = [...document.querySelectorAll('*')].filter(e => e.children.length <= 3 && (e.textContent || '').length < 1500 &&
+      /Vorverkauf für TSG-Mitglieder|Informationen zum Vorverkaufsstart/.test(e.textContent || ''));
+  for (const e of els) {
+    let n = e, hints = '';
+    for (let k = 0; k < 8 && n; k++) {
+      const imgs = n.querySelectorAll('img');
+      if (imgs.length >= 2) { hints = [...imgs].map(i => [i.alt, i.title, i.getAttribute('src') || '', i.getAttribute('data-src') || ''].join(' ')).join(' '); break; }
+      n = n.parentElement;
+    }
+    uit.push({text: (e.textContent || '').replace(/\s+/g, ' ').trim(), hints: hints});
+  }
+  return uit;
+}"""
+
+
+def parse_hoffenheim_info(blokken, wedstrijden):
+    """blokken: [{'text', 'hints'}]. Zet de verkoopfases bij de wedstrijd waarvan de tegenstander in de plaatjes-gegevens staat."""
+    from .tekstclubs12 import _jaar_voor_fase
+
+    gelezen = 0
+    for b in blokken:
+        tekst, hints = b["text"], b["hints"].lower()
+        lid, vrij = HOF_LID.search(tekst), HOF_VRIJ.search(tekst)
+        if not (lid or vrij):
+            continue
+        kand = [w for w in wedstrijden if any(x in hints for x in re.split(r"[^\wäöüß]+", w["tegen"].lower()) if len(x) >= 4)]
+        if len(kand) != 1:
+            print(f"    let op (hoffenheim): verkoopinfo gevonden maar niet aan één wedstrijd te koppelen ({len(kand)} kandidaten)")
+            continue
+        w, fases = kand[0], []
+        for m, groep, label in ((lid, "lid", "Leden en officiële fanclubs"), (vrij, "vrij", "Vrije verkoop")):
+            if not m:
+                continue
+            mnd = t.MAANDEN_DE_LANG.get(m.group(2).lower())
+            if not mnd:
+                continue
+            j = _jaar_voor_fase(int(m.group(1)), mnd, w["aftrap"])
+            fases.append([groep, f"{j:04d}-{mnd:02d}-{int(m.group(1)):02d}T{int(m.group(3)):02d}:{m.group(4) or '00'}", label])
+        if fases and not w["fases"]:
+            w["fases"], w["info"] = fases, False
+            gelezen += 1
+    return gelezen
+
+
+def _hoffenheim_blokken():
+    from playwright.sync_api import sync_playwright
+
+    with sync_playwright() as p:
+        browser = p.chromium.launch()
+        try:
+            page = browser.new_page(locale="de-DE")
+            page.goto(HOF_CENTER, wait_until="domcontentloaded", timeout=45000)
+            try:
+                page.wait_for_load_state("networkidle", timeout=15000)
+            except Exception:  # noqa: BLE001
+                pass
+            for _ in range(3):
+                page.evaluate("window.scrollTo(0, document.body.scrollHeight)")
+                page.wait_for_timeout(1000)
+            uit, gezien = [], set()
+            for b in page.evaluate(HOF_JS):
+                if b["text"] not in gezien:
+                    gezien.add(b["text"])
+                    uit.append(b)
+            return uit
+        finally:
+            browser.close()
+
+
+def haal_hoffenheim(pagina, test, sleutel="hoffenheim"):
+    uit = parse_hoffenheim(t.haal_tekst(pagina, test), sleutel, pagina)
+    if test or not uit:
+        return uit
+    try:
+        blokken = _hoffenheim_blokken()
+        if not parse_hoffenheim_info(blokken, uit):
+            print(f"    let op (hoffenheim): {len(blokken)} infoblok(ken) op de ticketcenter-pagina, geen verkoopmoment gekoppeld")
+    except Exception as e:  # noqa: BLE001
+        print(f"    let op (hoffenheim): ticketcenter overgeslagen: {str(e).splitlines()[0][:120]}")
+    return uit
+
+
 # ---------------------------------------------------------------- aanmelden
 CLUBS = [
     ("az", "AZ", "NL", "AZ", "https://www.az.nl/wedstrijden/tickets", parse_az),
@@ -256,6 +344,8 @@ def _maak(sleutel, naam, land, lijstnaam, standaard, parser):
     pagina = t.adres_uit_lijst(lijstnaam, standaard)
 
     def haal_op():
+        if sleutel == "hoffenheim":
+            return haal_hoffenheim(pagina, test, sleutel)
         if sleutel == "union" and not test:  # de wedstrijden staan pas na een klik op "PROFIS MÄNNER" in beeld
             return parser(t.haal_tekst_klik(pagina, "PROFIS MÄNNER"), sleutel, pagina)
         return parser(t.haal_tekst(pagina, test), sleutel, pagina)
