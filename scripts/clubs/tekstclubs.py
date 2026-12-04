@@ -256,6 +256,8 @@ def _maak(sleutel, naam, land, lijstnaam, standaard, parser):
     pagina = t.adres_uit_lijst(lijstnaam, standaard)
 
     def haal_op():
+        if sleutel == "union" and not test:  # de wedstrijden staan pas na een klik op "PROFIS MÄNNER" in beeld
+            return parser(t.haal_tekst_klik(pagina, "PROFIS MÄNNER"), sleutel, pagina)
         return parser(t.haal_tekst(pagina, test), sleutel, pagina)
 
     return SimpleNamespace(CLUB=sleutel, NAAM=naam, PAGINA=pagina, LAND=land, haal_op=haal_op)
