@@ -214,14 +214,62 @@ def parse_gae_artikel(tekst, club="gae", bron=""):
     return wedstrijd(club, m.group(6).strip(), comp, aftrap, fases=fases, info=not fases, noot=noot, bron=bron)
 
 
+# ---- Go Ahead Eagles: de ticketshop (overzicht aankomende wedstrijden)
+GAE_SHOP = "https://gaeagles.tmtickets.nl/"
+GAE_SHOP_BLOK = re.compile(
+    r"^([a-z]{3})\s*(\d{1,2})\s*\n\s*Go Ahead Eagles\s+-\s+([^\n]+?)\s*\n\s*[a-z]{2}\s*·\s*(\d{1,2}):(\d{2})\s*·[^\n]*\n(.*?)(?=^[a-z]{3}\s*\d{1,2}\s*\n|^CLUBCARD\s*$|\Z)",
+    re.I | re.S | re.M)
+
+
+def parse_gae_shop(tekst, club="gae", bron=""):
+    """Thuiswedstrijden uit de ticketshop. 'Uitverkocht' telt alleen als het direct onder de wedstrijd staat,
+    niet bij een los product (zoals een kinderfeestje) lager in het blok."""
+    uit, gezien = [], set()
+    for m in GAE_SHOP_BLOK.finditer(tekst):
+        maand = t.MAANDEN_NL.get(m.group(1).lower())
+        if not maand:
+            continue
+        aftrap = t.jaar_voor_dag(int(m.group(2)), maand, int(m.group(4)), int(m.group(5)))
+        if not aftrap:
+            continue
+        tegen = m.group(3).strip()
+        if (aftrap, tegen) in gezien:
+            continue
+        gezien.add((aftrap, tegen))
+        blok = m.group(6)
+        kop = re.split(r"^\W*Tickets\s*$", blok, maxsplit=1, flags=re.M | re.I)[0]
+        laag = blok.lower()
+        if "uitverkocht" in kop.lower():
+            wed = wedstrijd(club, tegen, "Eredivisie", aftrap, noot="Uitverkocht.", bron=bron)
+        elif "verkoop voor" in laag and "clubcard" in laag.split("verkoop voor", 1)[1][:60]:
+            wed = wedstrijd(club, tegen, "Eredivisie", aftrap, nu=True, noot="Alleen voor seizoenkaart- en clubcardhouders.", bron=bron)
+        else:
+            wed = wedstrijd(club, tegen, "Eredivisie", aftrap, info=True, noot="Nog geen verkoopinfo in de ticketshop.", bron=bron)
+        uit.append(wed)
+    return uit
+
+
 def haal_gae(pagina, test, sleutel="gae"):
     testmap = os.environ.get("GAE_DETAIL_MAP", "")
-    uit = []
+    artikelen = []
     for adres, tekst in t.haal_paginas(pagina, r"kaartverkoopinformatie-go-ahead-eagles-", 6, testmap):
         w = parse_gae_artikel(tekst, sleutel, adres)
-        if w and not any(x["tegen"] == w["tegen"] and x["aftrap"][:10] == w["aftrap"][:10] for x in uit):
-            uit.append(w)
-    return uit
+        if w and not any(x["tegen"] == w["tegen"] and x["aftrap"][:10] == w["aftrap"][:10] for x in artikelen):
+            artikelen.append(w)
+    shop = []
+    try:
+        shop = parse_gae_shop(t.haal_tekst(GAE_SHOP, os.environ.get("GAE_SHOP_TEKST_BESTAND", "")), sleutel, GAE_SHOP)
+    except Exception as e:  # noqa: BLE001
+        print(f"GAE ticketshop overgeslagen: {e}")
+    if not shop:
+        return artikelen
+    # fases uit een nieuwsbericht (als dat er is) bij de wedstrijd uit de ticketshop zetten
+    for w in shop:
+        a = next((x for x in artikelen if x["aftrap"][:10] == w["aftrap"][:10] and x["fases"]), None)
+        if a and not w["noot"].startswith("Uitverkocht"):
+            w["fases"], w["info"], w["bron"] = a["fases"], False, a["bron"]
+    datums = {w["aftrap"][:10] for w in shop}
+    return shop + [x for x in artikelen if x["aftrap"][:10] not in datums]
 
 
 # ---------------------------------------------------------------- 1. FC Köln
