@@ -57,6 +57,29 @@ VE_LABELS = {"1": ("seizoen", "Seizoenkaarthouders (voorrang)"), "2": ("clubkaar
              "3": ("vrij", "Vrije verkoop")}
 
 
+VE_KAL = re.compile(r"MATCHDAY \d+\s*\n\s*\w{3},\s*(\d{1,2})\s+([A-Za-z]+)\.?\s*\n\s*(?:(\d{1,2}):(\d{2})|TBD)\s*\n\s*Home team: Venezia\.\s*Away team: ([^.\n]+)\.\s*Upcoming match")
+
+
+def parse_venezia_kalender(tekst, club="venezia", bron=""):
+    """Nieuwe opmaak van de pagina: een kalender met 'Home team: Venezia. Away team: X. Upcoming match.'"""
+    uit, gezien = [], set()
+    for m in VE_KAL.finditer(tekst):
+        mnd = t.MAANDEN_EN.get(m.group(2).lower()[:3])
+        if not mnd:
+            continue
+        h, mi = (int(m.group(3)), int(m.group(4))) if m.group(3) else (0, 0)
+        d = t.jaar_voor_dag(int(m.group(1)), mnd, h, mi, t.NL, terug=20)
+        if not d:
+            continue
+        aftrap = t.tekst_fmt(d) if m.group(3) else t.tekst_fmt(d, alleen_datum=True)
+        tegen = t.mooie_naam(m.group(5))
+        if (tegen, aftrap) in gezien or not toekomst(aftrap):
+            continue
+        gezien.add((tegen, aftrap))
+        uit.append(wedstrijd(club, tegen, "Serie A", aftrap, nu=False, info=True, noot=NOOT_INFO, bron=bron))
+    return uit
+
+
 def comp_it(naam):
     return "Coppa Italia" if "COPPA" in naam.upper() else "Serie A"
 
@@ -109,7 +132,8 @@ def parse_venezia_artikel(tekst):
 
 def haal_venezia(pagina, test, sleutel="venezia"):
     testmap = os.environ.get("VENEZIA_DETAIL_MAP", "")
-    uit = parse_venezia_lijst(t.haal_tekst(pagina, test), sleutel, pagina)
+    tekst_pagina = t.haal_tekst(pagina, test)
+    uit = parse_venezia_lijst(tekst_pagina, sleutel, pagina) or parse_venezia_kalender(tekst_pagina, sleutel, pagina)
     try:
         paginas = t.haal_paginas("https://en.veneziafc.it/", r"/news/serie-a-enilive-[a-z0-9-]*ticket-sales-for-venezia-", 8, testmap)
     except Exception:  # noqa: BLE001
