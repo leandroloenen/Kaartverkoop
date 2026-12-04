@@ -318,6 +318,47 @@ form.meld button{padding:9px 14px;border:0;border-radius:8px;background:var(--ac
 form.meld label{flex:1 1 100%;font-size:.85rem;color:var(--mute)}form.meld .hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}.meld-status{flex:1 1 100%;font-size:.9rem}"""
 
 
+KLEUR_PAD = Path(__file__).resolve().parent / "clubkleuren.txt"
+KL_CSS = (".kl{display:inline-block;width:.9em;height:.9em;border-radius:50%;margin-right:.4em;vertical-align:-.03em;"
+          "box-shadow:inset 0 0 0 1px rgba(0,0,0,.3);flex:none}")
+
+
+def laad_kleuren():
+    """Lees scripts/clubkleuren.txt en maak er per club een CSS-achtergrond van (alleen kleurverloop, geen plaatjes: kost niets aan laadtijd)."""
+    uit = {}
+    if not KLEUR_PAD.exists():
+        return uit
+    for regel in KLEUR_PAD.read_text(encoding="utf-8").splitlines():
+        if not regel.strip() or regel.strip().startswith("#") or regel.count("|") < 2:
+            continue
+        sleutel, soort, kleuren = (x.strip() for x in regel.split("|", 2))
+        delen = [x.split(":") for x in kleuren.split()]
+        cols = [("#" + d[0].lstrip("#"), float(d[1]) if len(d) > 1 else 1.0) for d in delen]
+        if soort == "vlak":
+            uit[sleutel] = cols[0][0]
+            continue
+        hoek = "180deg" if soort == "hoepel" else "90deg"
+        if soort in ("streep", "hoepel") and len(cols) == 2:
+            cols = [cols[0], cols[1], cols[0], cols[1]]
+        totaal = sum(w for _, w in cols)
+        pos, stops = 0.0, []
+        for c, w in cols:
+            nxt = pos + 100 * w / totaal
+            stops.append(f"{c} {pos:.1f}% {nxt:.1f}%")
+            pos = nxt
+        uit[sleutel] = f"linear-gradient({hoek},{','.join(stops)})"
+    return uit
+
+
+KLEUR = laad_kleuren()
+
+
+def bol(k):
+    """Bolletje met de clubkleuren (leeg als de club niet in clubkleuren.txt staat)."""
+    css = KLEUR.get(k)
+    return f'<i class="kl" aria-hidden="true" style="background:{css}"></i>' if css else ""
+
+
 MENU_CSS = """.topmenu{position:relative;display:flex;align-items:center;justify-content:space-between;gap:10px;max-width:820px;margin:0 auto;padding:12px 16px 0;font-family:system-ui,-apple-system,"Segoe UI",sans-serif}
 .topmenu .merk{font-weight:700;color:var(--ink);text-decoration:none;min-width:0}
 .topmenu .mbtn{flex:none;display:flex;align-items:center;justify-content:center;width:42px;height:40px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
@@ -476,7 +517,7 @@ def kaartje(w, club_naam, club_url, vandaag, href=None, meld_club=None, club_pag
         noot += f'<div class="mute" style="font-size:.85rem"><a href="{e(club_pag)}">{e(tr("club_pagina", naam=club_naam))}</a></div>'
     if meld_club and w.get("info") and not w.get("fases") and not w.get("nu"):
         noot += melding_formulier(meld_club, club_naam, w["tegen"], w["aftrap"][:10])
-    titel = f'{e(club_naam)} – {e(w["tegen"])}'
+    titel = f'{bol(w.get("club", ""))}{e(club_naam)} – {e(w["tegen"])}'
     if href:
         titel = f'<a href="{e(href)}">{titel}</a>'
     return (f'<div class="kaart"><b>{titel}</b>{labels}<div class="mute">{e(w["comp"])} · {e(aftrap)}</div>{fases}{noot}</div>')
@@ -570,6 +611,24 @@ def patch_index_clubpagina(s, clubslugs):
     return s.replace("function toon(){", lijst + "\n" + INDEX_CLUB_FUNCTIE + "function toon(){", 1)
 
 
+INDEX_KLEUR_FUNCTIE = """function kl(k){return KL[k]?'<i class="kl" aria-hidden="true" style="background:'+KL[k]+'"></i>':""}
+"""
+
+
+def patch_index_kleur(s):
+    """Zet een bolletje met de clubkleuren voor de wedstrijdtitel op de hoofdpagina. De kleurenlijst wordt elke run ververst."""
+    lijst = "const KL=" + json.dumps(KLEUR, ensure_ascii=False, separators=(",", ":")) + ";/*KLEUR*/"
+    if "/*KLEUR*/" in s:
+        return re.sub(r"const KL=.*?;/\*KLEUR\*/", lambda m: lijst, s, flags=re.S)
+    oud = '<div class="match">'
+    if oud not in s or "function toon(){" not in s or "</style>" not in s:
+        print("LET OP: clubkleuren niet op de hoofdpagina gezet (onderdeel niet gevonden)")
+        return s
+    s = s.replace(oud, '<div class="match">${kl(r.w.club)}', 1)
+    s = s.replace("function toon(){", lijst + "\n" + INDEX_KLEUR_FUNCTIE + "function toon(){", 1)
+    return s.replace("</style>", KL_CSS + "</style>", 1)
+
+
 def patch_index_meld(s):
     """Zet op de hoofdpagina bij 'Verkoopinfo volgt' een knop die naar het meldingenformulier op de clubpagina springt."""
     if "function meldKnop" in s:
@@ -609,7 +668,7 @@ def pagina(titel, beschrijving, pad, inhoud, jsonld="", nav="", actief="", alt_p
 <html lang="{TAAL}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{e(titel)}</title><meta name="description" content="{e(beschrijving)}"><link rel="canonical" href="{e(canonical)}">{hreflang_tags(pad, alt)}
 <meta property="og:title" content="{e(titel)}"><meta property="og:description" content="{e(beschrijving)}"><meta property="og:type" content="website"><meta property="og:url" content="{e(canonical)}">
-<style>{CSS}\n{MENU_CSS}</style>{jsonld}{analytics_tag(prefix)}</head><body>{menu(prefix, actief, pad, alt)}<main>
+<style>{CSS}\n{MENU_CSS}{KL_CSS}</style>{jsonld}{analytics_tag(prefix)}</head><body>{menu(prefix, actief, pad, alt)}<main>
 {terugregel}{inhoud}
 {nav}
 <footer class="mute">{voet(prefix)}{tr("disclaimer")}{tijdnoot}</footer>
@@ -964,8 +1023,8 @@ def bouw_nieuws(taal, ander, data, toekomst, clubs, slugs, mijn_tips, schrijf, v
 
     def link_club(it, prefix):
         if it["k"] in slugs:
-            return f'<a href="{prefix}club/{slugs[it["k"]]}/">{e(it["naam"])}</a>'
-        return e(it["naam"])
+            return f'{bol(it["k"])}<a href="{prefix}club/{slugs[it["k"]]}/">{e(it["naam"])}</a>'
+        return bol(it["k"]) + e(it["naam"])
 
     def waarom_html(lijst):
         if not lijst:
@@ -1265,7 +1324,7 @@ def bouw_taal(taal, data, tips, index_bron, vandaag, bijgewerkt):
             if tellers.get(comp, 0) >= 3:
                 kop = f'<a href="{prefix}competitie/{slug(comp)}/">{kop}</a>'
             chips = "".join(
-                f'<a class="chip" href="{prefix}club/{slugs[k]}/"><b>{e(clubs[k]["naam"])}</b>'
+                f'<a class="chip" href="{prefix}club/{slugs[k]}/"><b>{bol(k)}{e(clubs[k]["naam"])}</b>'
                 f'<span>{len(toekomst[k])} {tr("wedstrijd_1") if len(toekomst[k]) == 1 else tr("wedstrijd_n")}</span></a>'
                 for k in sorted(per_comp_clubs[comp], key=lambda x: clubs[x]["naam"]))
             uit += f'<section class="compvak"><h3>{kop}</h3><div class="chips">{chips}</div></section>'
@@ -1294,7 +1353,7 @@ def bouw_taal(taal, data, tips, index_bron, vandaag, bijgewerkt):
         sc = schatting.get(k)
         if sc and sc["n"] >= 2:
             antwoord += tr("ant_schatting", naam=naam, mediaan=sc["mediaan"], n=sc["n"])
-        inhoud = f"<h1>{e(tr('club_h1', naam=naam))}</h1><p><strong>{e(antwoord)}</strong></p><p>{e(tr('club_intro', naam=naam, datum=datum(vandaag.date().isoformat(), False)))}</p>{melding_formulier(k, naam)}{MELD_JS if CFG.get("meldingen_url") else ""}"
+        inhoud = f"<h1>{bol(k)}{e(tr('club_h1', naam=naam))}</h1><p><strong>{e(antwoord)}</strong></p><p>{e(tr('club_intro', naam=naam, datum=datum(vandaag.date().isoformat(), False)))}</p>{melding_formulier(k, naam)}{MELD_JS if CFG.get("meldingen_url") else ""}"
         zo_html, zo_faq = zo_werkt_html(k, naam)
         inhoud += f"<h2>{tr('club_h2_wedstrijden')}</h2>" + "".join(kaartje(w, naam, club.get("url", ""), vandaag, href=(f"../../wedstrijd/{WED_SLUG[(k, w['aftrap'][:10])]}/" if (k, w["aftrap"][:10]) in WED_SLUG else None), meld_club=k) for w in wedstrijden)
         if club.get("url"):
@@ -1363,7 +1422,7 @@ def bouw_taal(taal, data, tips, index_bron, vandaag, bijgewerkt):
             else:
                 antwoord = tr("wed_volgt", club=naam, tegen=w["tegen"])
                 beschrijving = tr("wed_beschr_volgt", club=naam, tegen=w["tegen"])
-            inhoud = f"<h1>{e(tr('wed_h1', club=naam, tegen=w['tegen']))}</h1>"
+            inhoud = f"<h1>{bol(k)}{e(tr('wed_h1', club=naam, tegen=w['tegen']))}</h1>"
             inhoud += f"<p>{e(tr('wed_intro', comp=w['comp'], datum=datum(w['aftrap']), bij=datum(vandaag.date().isoformat(), False)))}</p>"
             inhoud += f"<p><strong>{e(antwoord)}</strong></p>"
             inhoud += kaartje(w, naam, club.get("url", ""), vandaag, meld_club=k) + (MELD_JS if CFG.get("meldingen_url") else "")
@@ -1504,6 +1563,7 @@ def bouw_taal(taal, data, tips, index_bron, vandaag, bijgewerkt):
         s = re.sub(r"<!--CLUBS-->.*?<!--/CLUBS-->", lambda m: blok, s, flags=re.S) if "<!--CLUBS-->" in s else s.replace("</main>", blok + "</main>", 1)
         s = patch_index_wedstrijd(s)
         s = patch_index_clubpagina(s, set(slugs.values()))
+        s = patch_index_kleur(s)
         if CFG.get("meldingen_url"):
             s = patch_index_meld(s)
         nblok = f"<!--NIEUWS-->{nieuws_home}<!--/NIEUWS-->"
