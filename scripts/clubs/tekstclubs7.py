@@ -323,8 +323,58 @@ def parse_como(tekst, club="como", bron=""):
     return uit
 
 
+COMO_SLUG = re.compile(r"/match-detail/como-vs-[a-z0-9-]+?-([a-z]{3})-(\d{1,2})-(\d{4})/?$", re.I)
+
+
+def como_losse_status(tekst):
+    """'open' (Book now), 'dicht' (Notify me) of None voor het blok 'Single Tickets' op een wedstrijdpagina."""
+    regels = regels_van(tekst)
+    start = [i for i, r in enumerate(regels) if r.lower() == "single tickets"]
+    if not start:
+        return None
+    blok = []
+    for r in regels[start[-1] + 1:start[-1] + 20]:
+        if r.lower() == "group tickets":
+            break
+        blok.append(r.lower())
+    knop = " ".join(blok)
+    if "notify me" in knop:
+        return "dicht"
+    if "book now" in knop or "buy" in knop:
+        return "open"
+    return None
+
+
 def haal_como(pagina, test, sleutel="como"):
-    return parse_como(t.haal_tekst(pagina, test), sleutel, pagina)
+    uit = parse_como(t.haal_tekst(pagina, test), sleutel, pagina)
+    testmap = os.environ.get("COMO_DETAIL_MAP", "")
+    if (test and not testmap) or not uit:
+        return uit
+    try:
+        paginas = t.haal_paginas("https://comofootball.com/en/fixtures-and-results/", r"/match-detail/como-vs-[a-z0-9-]+/?$", 14, testmap)
+    except Exception as e:  # noqa: BLE001
+        print(f"    let op (como): wedstrijdpagina's overgeslagen: {str(e).splitlines()[0][:120]}")
+        return uit
+    gelezen = 0
+    for adres, tekst in paginas:
+        sl = COMO_SLUG.search(adres)
+        status = como_losse_status(tekst)
+        mnd = maand_en(sl.group(1)) if sl else None
+        if not sl or not mnd or status is None:
+            continue
+        datum = f"{int(sl.group(3)):04d}-{mnd:02d}-{int(sl.group(2)):02d}"
+        for w in uit:
+            if str(w["aftrap"])[:10] == datum:
+                gelezen += 1
+                w["bron"] = adres
+                if status == "dicht":
+                    w["nu"], w["info"] = False, True
+                    w["noot"] = "Alleen premium en hospitality zijn te koop; losse tickets nog niet (aanmelden kan)."
+                else:
+                    w["nu"], w["info"], w["noot"] = True, False, "Losse tickets zijn te koop (startmoment niet getoond)."
+    if paginas and not gelezen:
+        print("    let op (como): wedstrijdpagina's gelezen, maar geen status voor losse tickets gevonden")
+    return uit
 
 
 # ---------------------------------------------------------------- aansluiting
