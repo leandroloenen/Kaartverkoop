@@ -222,7 +222,7 @@ def haal_bournemouth(pagina, test, sleutel="bournemouth"):
 
 
 # ---------------------------------------------------------------- Coventry City
-CO_WEDSTRIJD = re.compile(r"(?:^|\band\s)(.+?)\s+on\s+" + DAGEN + r"\s+(\d{1,2})" + ORD + r"\s+([A-Za-z]+)\s*\((\d{1,2})(?:[.:](\d{2}))?\s*(am|pm)\s*KO\)", re.I)
+CO_WEDSTRIJD = re.compile(r"(?:^|\band\s|,\s)(.+?)\s+on\s+" + DAGEN + r"\s+(\d{1,2})" + ORD + r"\s+([A-Za-z]+)\s*\((\d{1,2})(?:[.:](\d{2}))?\s*(am|pm)\s*KO\)", re.I)
 CO_RIJ = re.compile(r"^(.+?)\t+" + DAGEN + r"\s+(\d{1,2})\s+([A-Za-z]+),\s*(\d{1,2})(?:[.:](\d{2}))?\s*(am|pm)$", re.I)
 CO_LABELS = (("sky blue members", "Sky Blues Members"), ("previous purchase history able", "Kopers van eerdere wedstrijden: tickets doorgeven aan nieuwe supporters"),
              ("previous purchase history", "Leden met eerdere aankoopgeschiedenis"))
@@ -259,8 +259,15 @@ def parse_coventry_artikel(tekst, club="coventry", bron=""):
 def haal_coventry(pagina, test, sleutel="coventry"):
     testmap = os.environ.get("COVENTRY_DETAIL_MAP", "")
     uit = []
-    for adres, tekst in t.haal_paginas(pagina, r"/news/2026/[a-z]+/\d+/ticket-news", 6, testmap):
-        uit += parse_coventry_artikel(tekst, sleutel, adres)
+    gezien = set()
+    for start in (pagina, "https://www.ccfc.co.uk/news/2026/november/17/aston-villa--chelsea---brentford--h--fixtures--ticket-details-revealed/"):
+        for adres, tekst in t.haal_paginas(start, r"/news/2026/[a-z]+/\d+/(?:ticket-news|[a-z0-9-]*ticket-details)", 6, testmap):
+            if adres in gezien:
+                continue
+            gezien.add(adres)
+            uit += parse_coventry_artikel(tekst, sleutel, adres)
+        if testmap:
+            break
     return uit
 
 
