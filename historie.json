@@ -481,6 +481,15 @@
 "fases": [],
 "tegen": "Como"
 },
+"betis|2026-12-12|Racing Santander": {
+"aftrap": "2026-12-12T21:00",
+"club": "betis",
+"comp": "La Liga",
+"eerst_gezien": "2026-12-04",
+"eerst_nu": "2026-12-04",
+"fases": [],
+"tegen": "Racing Santander"
+},
 "bournemouth|2026-12-19|Coventry City": {
 "aftrap": "2026-12-19T16:00",
 "club": "bournemouth",
@@ -1910,6 +1919,46 @@
 ]
 ],
 "tegen": "VfB Stuttgart"
+},
+"freiburg|2027-01-13|Hamburger SV": {
+"aftrap": "2027-01-13T19:30",
+"club": "freiburg",
+"comp": "Bundesliga",
+"eerst_gezien": "2026-12-04",
+"eerst_nu": null,
+"fases": [
+[
+"lid",
+"2026-11-08T09:30",
+"Mitglieder-Vorverkauf: Joker-Phase (90 Min.)"
+],
+[
+"lid",
+"2026-11-08T12:00",
+"Mitglieder-Vorverkauf (regulär)"
+]
+],
+"tegen": "Hamburger SV"
+},
+"freiburg|2027-01-29|SC Paderborn": {
+"aftrap": "2027-01-29T19:30",
+"club": "freiburg",
+"comp": "Bundesliga",
+"eerst_gezien": "2026-12-04",
+"eerst_nu": null,
+"fases": [
+[
+"lid",
+"2026-11-08T09:30",
+"Mitglieder-Vorverkauf: Joker-Phase (90 Min.)"
+],
+[
+"lid",
+"2026-11-08T12:00",
+"Mitglieder-Vorverkauf (regulär)"
+]
+],
+"tegen": "SC Paderborn"
 },
 "fulham|2026-12-26|Brighton & Hove Albion": {
 "aftrap": "2026-12-26T16:00",
@@ -4738,7 +4787,7 @@
 "tegen": "Bologna"
 },
 "venezia|2026-12-07|Sassuolo": {
-"aftrap": "2026-12-07T18:30",
+"aftrap": "2026-12-07T17:30",
 "club": "venezia",
 "comp": "Serie A",
 "eerst_gezien": "2026-12-03",

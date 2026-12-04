@@ -1,0 +1,499 @@
+ADRES: https://www.fcstpauli.com/fu%C3%9Fball/tickets/heimspiele
+
+Toestemming voor cookies en gegevens
+Op deze website gebruiken we cookies en vergelijkbare functies om eindapparaatinformatie en persoonlijke gegevens (zoals IP-adressen of browserinformatie) te verwerken. De verwerking wordt gebruikt voor doeleinden zoals het integreren van inhoud, externe diensten en elementen van derden, statistische analyse/meting, gepersonaliseerde reclame en de integratie van sociale media. Afhankelijk van de functie worden gegevens doorgegeven aan maximaal 19 derden en door hen verwerkt. Deze toestemming is vrijwillig, niet vereist voor het gebruik van onze website en kan op elk moment worden ingetrokken via het pictogram linksonder.
+Significant
+Analysen und Statistiken
+Reclame
+ Weiger alles Accepteer alles
+Pas uw keuze aan | Cookies | Kom meer te weten | T&C | Juridische kennisgeving
+dataLayer = []; (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start': new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0], j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src= 'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f); })(window,document,'script','dataLayer','GTM-TT9LX4C');
+Zu Hauptinhalten springen
+STARTSEITE ICON
+|
+FUSSBALL
+VEREIN
+MILLERNTOR
+RABAUKEN
+Ticket Logo
+TICKETINFOS
+Angle rechts
+Shop Icon
+FANSHOP
+Benutzer
+MEIN ST. PAULI
+Einfache Sprache Logo
+DE
+|
+EN
+Aktuelles
+Teams
+Fans
+Tickets
+Puma Marken Logo
+Congstar Marken Logo
+Aktuelles
+Forwärts
+AFM Radio
+FC St. Pauli TV
+VIVA St. Pauli
+
+24 Millerntore
+
+Klick!
+
+Teams
+Forwärts
+Profis
+Team
+Tabelle
+Spielplan
+2. Bundesliga
+DFB-Pokal
+Trainingszeiten
+U23
+Team
+Spielplan
+Livestream
+Nachwuchs
+Alle Teams
+Unsere Spieler
+Tickets für Heimspiele
+Spiel- & Trainingsstätten
+Ausbildung
+Fußball - und Talententwicklung
+eFootball
+Team
+Instagram
+VBL Club Championship
+
+24 Millerntore
+
+Klick!
+
+Fans
+Forwärts
+Fanladen
+Fanräume
+Fanclubs
+
+24 Millerntore
+
+Klick!
+
+Tickets
+Forwärts
+Ticket-Onlineshop
+Digitale Tickets
+Zugangsdaten und Vorverkaufsrecht
+ATGB und Stadionordnung
+Heimspiele
+Zweitmarkt Kauf und Verkauf
+Schwarzmarkt & Tickethandel
+Auswärtsspiele
+Auswärtsdauerkarten
+VIP-Karten
+VIP-Dauerkarten
+VIP-Tageskarten
+Saisonkarten
+Dauerkarten
+Saisonpakete
+Fankurventicket Süd
+Ticket-Angebote
+Inklusionstickets
+Familienkarten
+Schoßkarten
+
+24 Millerntore
+
+Klick!
+
+Fußball
+Forwärts
+Tickets
+Forwärts
+Heimspiele
+Heimspiele
+ÜBERSICHT
+TAGESKARTEN
+SPIELTAGSINFOS
+MITGLIEDERVORVERKAUF
+ANREISE
+Heimspiele
+
+Hier findet Ihr eine Übersicht, welche Spiele sich aktuell oder in Kürze im Verkauf befinden und gelangt auf direktem Wege zu den Bestellmöglichkeiten. Außerdem haben wir für Euch eine Übersicht zu den Themen Mitgliedervorverkauf und freier Verkauf sowie eine Preisübersicht zusammengestellt. Durch einen Klick auf den entsprechenden Reiter landet ihr bei den gewünschten Informationen.
+
+Hier kommt ihr direkt zu unserem Ticket-Onlineshop & Ticket-Zweitmarkt
+
+Nächste Begegnungen
+Bundesliga Marken Logo
+
+14. Spieltag
+
+So, 06.12.2026 | 13:30
+
+Millerntor-Stadion, Hamburg
+
+ST. PAULI
+
+\
+
+HEIDENHEIM
+
+Spielbericht
+
+Tickets
+
+Ausverkauft! Der Ticket-Zweitmarkt ist geöffnet.
+
+Bundesliga Marken Logo
+
+16. Spieltag
+
+Sa, 19.12.2026 | 13:00
+
+Millerntor-Stadion, Hamburg
+
+ST. PAULI
+
+\
+
+HERTHA BSC
+
+Spieltagsinfos
+
+Ausverkauft
+
+Ausverkauft! Der Ticket-Zweitmarkt öffnet am Montag (7.12.).
+
+Testspiel
+
+Sa, 09.01.2027 | 15:30
+
+Millerntor-Stadion, Hamburg
+
+ST. PAULI
+
+\
+
+FC LUZERN
+
+Spieltagsinfos
+
+Tickets
+
+Aktuell gibt es Tickets im freien Verkauf.
+
+Bundesliga Marken Logo
+
+19. Spieltag
+
+Noch nicht fix terminiert (30.01.2027)
+
+ST. PAULI
+
+\
+
+HOLSTEIN KIEL
+
+Bundesliga Marken Logo
+
+21. Spieltag
+
+Noch nicht fix terminiert (13.02.2027)
+
+ST. PAULI
+
+\
+
+ARMINIA BIELEFELD
+
+Bundesliga Marken Logo
+
+23. Spieltag
+
+Noch nicht fix terminiert (27.02.2027)
+
+ST. PAULI
+
+\
+
+ENERGIE COTTBUS
+
+Bundesliga Marken Logo
+
+25. Spieltag
+
+Noch nicht fix terminiert (06.03.2027)
+
+ST. PAULI
+
+\
+
+HANNOVER 96
+
+Bundesliga Marken Logo
+
+26. Spieltag
+
+Noch nicht fix terminiert (13.03.2027)
+
+ST. PAULI
+
+\
+
+DARMSTADT 98
+
+Zum Spielplan
+Tickethotline
+
+01806 - 99 77 19
+
+Gilt nur für Heimspielkarten (0,20 €/Anruf aus allen Netzen)  
+
+Erreichbar:
+Montag bis Sonnabend: 8 bis 20 Uhr 
+Sonntag: 10 bis 20 Uhr
+
+Kartencenter
+
+040 - 31 78 74 510
+kartencenter@fcstpauli.com
+
+Harald-Stender-Platz 1, 20359 Hamburg
+
+Telefonisch erreichbar:
+Montag & Dienstag: 10-13 Uhr 
+Mittwoch: keine Telefonzeiten! 
+Donnerstag & Freitag: 10-13 Uhr 
+Keine Ticketbestellungen!
+
+Öffnungszeiten Kassenschalter: 
+Donnerstag & Freitag: 10-18 Uhr 
+An Heimspieltagen: ab 3 Stunden vor Anpfiff
+
+Besser gemeinsam!
+Mit der Kiezkutsche zum Spiel fahren
+Finde Deine Fahrgemeinschaft zu Heim- oder Auswärtsspielen: Zur Kiezkutsche
+Aktuelles
+Zu allen Ticket-News
+
+TICKETS
+
+2. Dezember 2026
+
+Ticket-Infos zum Spiel bei Eintracht Braunschweig
+
+TICKETS
+
+25. November 2026
+
+Ticket-Infos zum Testspiel gegen den FC Luzern
+
+TICKETS
+
+5. November 2026
+
+Ticket-Infos zum Heimspiel gegen Heidenheim
+
+TICKETS
+
+30. Oktober 2026
+
+Ticket-Infos zum Spiel bei Dynamo Dresden
+
+TICKETS
+
+29. Oktober 2026
+
+Infos zu Ticket-Zweitmarkt, Ticketweitergabe und Tickethandel
+
+TICKETS
+
+8. Oktober 2026
+
+Ticket-Infos zum Heimspiel gegen den VfL Bochum
+
+TICKETS
+
+30. September 2026
+
+Ticket-Infos zum Spiel beim 1. FC Magdeburg
+
+TICKETS
+
+24. September 2026
+
+Ticket-Infos zum Heimspiel gegen den 1. FC Nürnberg
+
+TICKETS
+
+16. September 2026
+
+Ticket-Infos zum Testspiel gegen Borussia Mönchengladbach
+
+TICKETS
+
+16. September 2026
+
+Ticket-Infos zum Spiel bei Darmstadt 98
+Pfeil links
+Pfeil rechts
+Themen aus der Gemeinschaft
+
+VEREIN
+
+VEREIN
+
+4. Dezember 2026
+
+Das geht am Wochenende
+
+FUSSBALL
+
+U23
+
+3. Dezember 2026
+
+Zum neuen Jahr: U23 verpflichtet Aaron Morris
+
+FUSSBALL
+
+PROFIS
+
+3. Dezember 2026
+
+Gegnercheck 1. FC Heidenheim: Viel Vereinstreue und starke Standards
+
+FUSSBALL
+
+TICKETS
+
+2. Dezember 2026
+
+Ticket-Infos zum Spiel bei Eintracht Braunschweig
+
+RABAUKEN
+
+RABAUKEN CLUB
+
+1. Dezember 2026
+
+Der November mit den Rabauken: Stimmung an. Laternen an. Mikro an.
+
+VEREIN
+
+1. FRAUEN
+
+30. November 2026
+
+Widerständen getrotzt, Heimsieg eingefahren: 1. Frauen mit erfolgreichem Hinrundenabschluss
+
+VEREIN
+
+ABTEILUNGEN
+
+30. November 2026
+
+St. Pauli X-Mass-Run 2026: Deutschlands größter Weihnachtslauf
+
+RABAUKEN
+
+RABAUKEN
+
+25. November 2026
+
+Türchen öffnen, Überraschungen entdecken und Gutes tun
+
+RABAUKEN
+
+SOZIALES
+
+17. November 2026
+
+Freiwilliges Soziales Jahr (FSJ) oder Bundesfreiwilligendienst (BFD) beim FC St. Pauli
+
+MILLERNTOR
+
+VERANSTALTUNGEN
+
+16. September 2026
+
+STANDS 2026 – Fußball, Kultur und Kreativität am Millerntor
+
+MILLERNTOR
+
+MUSIK
+
+15. September 2026
+
+St. Pauli Song Contest startet am 22. September
+
+MILLERNTOR
+
+STADION
+
+10. August 2026
+
+Neuer Ballsaal in der Haupttribüne feiert beim Ligastart gegen Fürth Premiere
+Pfeil links
+Pfeil rechts
+Search Icon
+Ticket Logo
+Shop Icon
+Newsletter abonnieren
+E-Mail-Adresse *
+Pfeil rechts
+
+*Ja, ich bin damit einverstanden, dass die FC St. Pauli Vermarktungs GmbH & Co. KG meine E-Mail-Adresse verwenden darf, um mir E-Mail-Newsletter zuzusenden. Mir ist bewusst, dass der Newsletter-Versand entsprechend der Datenschutzbestimmungen erfolgt.
+
+Tickets
+Ticket-Infos
+Spielplan Profis
+Dauerkarten
+VIP Karten
+Fans
+Fanladen
+Fanräume
+Fanclubs
+Media
+News
+Pressespiegel
+FC St. Pauli TV
+FCSP-TV FAQs
+Blog
+Verein
+Gremien
+Kontakt
+Jobs
+Leitlinien
+FCSP-Meldeportal
+Barrierefreiheitserklärung
+Business
+Partner*innen
+Unterstützer*innen-Club
+Eventräume
+Séparées
+Ehrenwerte Gesellschaft
+Millerntor
+Anreise
+Stadionführung
+Stadionordnung
+Werde Teil der Genossenschaft!
+
+zur Warteliste
+
+Facebook logo
+Instagram Logo
+Youtube Logo
+Twitch Logo
+TikTok Logo
+LinkedIn Logo
+BlueSky Icon
+Instagram Logo
+Disclaimer
+Impressum
+Datenschutz
+FCSP-TV AGB
+FCSP-TV Datenschutz
+Cookie Einstellungen
