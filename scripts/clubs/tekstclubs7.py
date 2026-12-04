@@ -59,6 +59,8 @@ def regels_van(tekst):
 AT_BLOK = re.compile(r"^(.+)\n(.+)\n((?:SERIE A|UEFA|COPPA)[^\n]*)\n\w+day (\d{1,2}), ([A-Za-z]+)\n(TICKET INFO|COMING SOON)\s*$", re.M)
 AT_TITEL = re.compile(r"ATALANTA V\s+([A-Z][A-Z .'’-]+?):\s*TICKET INFO", re.I)
 AT_AFTRAP = re.compile(r"scheduled for\s+\w+day\s+(\d{1,2})\s+([A-Za-z]+)\s+at\s+(\d{1,2}):(\d{2})", re.I)
+AT_KICKOFF = re.compile(r"[Kk]ick-?off is\s+(\d{1,2}):(\d{2})\s*CET\s+on\s+\w+day\s+(\d{1,2})\s+([A-Za-z]+)")
+AT_SLUG = re.compile(r"atalanta-v-([a-z0-9-]+?)-ticket-info", re.I)
 AT_VERKOOP = re.compile(r"go on sale at\s+(\d{1,2}):(\d{2})\s*CET\s+on\s+\w+day\s+(\d{1,2})\s+([A-Za-z]+)", re.I)
 
 
@@ -83,20 +85,31 @@ def parse_atalanta_lijst(tekst, club="atalanta", bron=""):
     return uit
 
 
-def parse_atalanta_artikel(tekst):
+def parse_atalanta_artikel(tekst, adres=""):
     kop, af, vk = AT_TITEL.search(tekst), AT_AFTRAP.search(tekst), AT_VERKOOP.search(tekst)
-    if not (kop and af and vk):
+    if af:
+        dag_a, mnd_a, uur_a, min_a = af.group(1), af.group(2), af.group(3), af.group(4)
+    else:  # nieuwere opbouw: "Kickoff is 18:30 CET on Monday 14 December"
+        ko = AT_KICKOFF.search(tekst)
+        if not ko:
+            return None
+        dag_a, mnd_a, uur_a, min_a = ko.group(3), ko.group(4), ko.group(1), ko.group(2)
+    tegen_ruw = kop.group(1) if kop else None
+    if not tegen_ruw:  # titel niet gevonden: de tegenstander staat ook in het adres
+        sl = AT_SLUG.search(adres or "")
+        tegen_ruw = sl.group(1).replace("-", " ").upper() if sl else None
+    if not (tegen_ruw and vk):
         return None
-    ma, mv = maand_en(af.group(2)), maand_en(vk.group(4))
+    ma, mv = maand_en(mnd_a), maand_en(vk.group(4))
     if not ma or not mv:
         return None
-    d = t.jaar_voor_dag(int(af.group(1)), ma, int(af.group(3)), int(af.group(4)), t.NL, terug=20)
+    d = t.jaar_voor_dag(int(dag_a), ma, int(uur_a), int(min_a), t.NL, terug=20)
     if not d:
         return None
     verkoop = t.jaar_voor(int(vk.group(3)), mv, int(vk.group(1)), int(vk.group(2)), d, t.NL)
     if not verkoop:
         return None
-    return naam(kop.group(1)), t.tekst_fmt(d), t.tekst_fmt(d, alleen_datum=True), [["vrij", t.tekst_fmt(verkoop), "Vrije verkoop"]]
+    return naam(tegen_ruw), t.tekst_fmt(d), t.tekst_fmt(d, alleen_datum=True), [["vrij", t.tekst_fmt(verkoop), "Vrije verkoop"]]
 
 
 def haal_atalanta(pagina, test, sleutel="atalanta"):
@@ -107,7 +120,7 @@ def haal_atalanta(pagina, test, sleutel="atalanta"):
     except Exception:  # noqa: BLE001
         paginas = []
     for adres, tekst in paginas:
-        res = parse_atalanta_artikel(tekst)
+        res = parse_atalanta_artikel(tekst, adres)
         if not res:
             continue
         tegen, aftrap, datum, fases = res
