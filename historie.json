@@ -268,6 +268,21 @@
 ],
 "tegen": "Leeds United"
 },
+"aston-villa|2026-12-30|Liverpool": {
+"aftrap": "2026-12-30T21:15",
+"club": "aston-villa",
+"comp": "Premier League",
+"eerst_gezien": "2026-12-04",
+"eerst_nu": null,
+"fases": [
+[
+"lid",
+"2026-12-07T10:30",
+"Leden (volwassenen en junioren)"
+]
+],
+"tegen": "Liverpool"
+},
 "az|2026-12-05|PSV": {
 "aftrap": "2026-12-05T20:00",
 "club": "az",
@@ -542,6 +557,16 @@
 "lid",
 "2026-11-05T15:00",
 "All my bees members with 30+ taps"
+],
+[
+"lid",
+"2026-12-03T13:00",
+"All my bees members"
+],
+[
+"seizoen",
+"2026-12-03T13:00",
+"All season ticket holders (+1 extra)"
 ]
 ],
 "tegen": "Manchester City"
@@ -1560,7 +1585,7 @@
 "club": "feyenoord",
 "comp": "Eredivisie",
 "eerst_gezien": "2026-12-03",
-"eerst_nu": null,
+"eerst_nu": "2026-12-04",
 "fases": [
 [
 "lid",
@@ -2198,6 +2223,15 @@
 ]
 ],
 "tegen": "Sparta Rotterdam"
+},
+"hoffenheim|2026-12-13|FC Bayern München": {
+"aftrap": "2026-12-13T17:30",
+"club": "hoffenheim",
+"comp": "Bundesliga",
+"eerst_gezien": "2026-12-04",
+"eerst_nu": "2026-12-04",
+"fases": [],
+"tegen": "FC Bayern München"
 },
 "hoffenheim|2027-01-09|SV Elversberg": {
 "aftrap": "2027-01-09T15:30",
@@ -2973,6 +3007,15 @@
 "fases": [],
 "tegen": "Lorient"
 },
+"lille|2027-03-06|Marseille": {
+"aftrap": "2027-03-06",
+"club": "lille",
+"comp": "Ligue 1",
+"eerst_gezien": "2026-12-04",
+"eerst_nu": "2026-12-04",
+"fases": [],
+"tegen": "Marseille"
+},
 "lille|2027-04-03|Rennes": {
 "aftrap": "2027-04-03",
 "club": "lille",
@@ -3115,6 +3158,26 @@
 ]
 ],
 "tegen": "1. FC Köln"
+},
+"mainz|2027-01-12|Fastnachtsspieltag TSG 1899 Hoffenheim": {
+"aftrap": "2027-01-12T20:30",
+"club": "mainz",
+"comp": "Bundesliga",
+"eerst_gezien": "2026-12-04",
+"eerst_nu": null,
+"fases": [
+[
+"lid",
+"2026-12-03T10:00",
+"Mitglieder en Dauerkarteninhaber"
+],
+[
+"vrij",
+"2026-12-14T10:00",
+"Freier Verkauf (max. 10 tickets)"
+]
+],
+"tegen": "Fastnachtsspieltag TSG 1899 Hoffenheim"
 },
 "mainz|2027-01-12|TSG 1899 Hoffenheim": {
 "aftrap": "2027-01-12T20:30",
@@ -3334,6 +3397,15 @@
 "eerst_nu": null,
 "fases": [],
 "tegen": "Angers"
+},
+"monaco|2026-12-17|Lincoln Red Imps": {
+"aftrap": "2026-12-17T21:00",
+"club": "monaco",
+"comp": "Conference League",
+"eerst_gezien": "2026-12-04",
+"eerst_nu": "2026-12-04",
+"fases": [],
+"tegen": "Lincoln Red Imps"
 },
 "monaco|2027-01-02|Nice": {
 "aftrap": "2027-01-02T21:00",

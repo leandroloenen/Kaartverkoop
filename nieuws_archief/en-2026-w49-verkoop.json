@@ -458,6 +458,21 @@
   ]
  },
  {
+  "k": "mainz",
+  "naam": "1. FSV Mainz 05",
+  "tegen": "Fastnachtsspieltag TSG 1899 Hoffenheim",
+  "comp": "Bundesliga",
+  "aftrap": "2027-01-12T20:30",
+  "stadion": "Mewa Arena",
+  "stad": "Mainz",
+  "moment": "2026-12-03T10:00",
+  "label": "Mitglieder en Dauerkarteninhaber",
+  "waarom": [
+   "Available without a membership (general sale).",
+   "Played at Mewa Arena (Mainz)."
+  ]
+ },
+ {
   "k": "real-madrid",
   "naam": "Real Madrid",
   "tegen": "Osasuna",
@@ -470,6 +485,36 @@
   "waarom": [
    "Available without a membership (general sale).",
    "Played at Santiago Bernabéu (Madrid)."
+  ]
+ },
+ {
+  "k": "brentford",
+  "naam": "Brentford",
+  "tegen": "Manchester City",
+  "comp": "Premier League",
+  "aftrap": "2026-12-05T21:00",
+  "stadion": "Gtech Community Stadium",
+  "stad": "Londen",
+  "moment": "2026-12-03T13:00",
+  "label": "All my bees members",
+  "waarom": [
+   "Can be combined with Tottenham Hotspur - Arsenal in Londen on Sunday 6 December.",
+   "Played at Gtech Community Stadium (Londen)."
+  ]
+ },
+ {
+  "k": "brentford",
+  "naam": "Brentford",
+  "tegen": "Manchester City",
+  "comp": "Premier League",
+  "aftrap": "2026-12-05T21:00",
+  "stadion": "Gtech Community Stadium",
+  "stad": "Londen",
+  "moment": "2026-12-03T13:00",
+  "label": "All season ticket holders (+1 extra)",
+  "waarom": [
+   "Can be combined with Tottenham Hotspur - Arsenal in Londen on Sunday 6 December.",
+   "Played at Gtech Community Stadium (Londen)."
   ]
  },
  {
