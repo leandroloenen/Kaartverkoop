@@ -1,4 +1,13 @@
 (function () {
+  // Meting van eigen gebeurtenissen (alleen als Analytics is geladen, dus na toestemming): elementen met data-ev="naam" en uitgaande links.
+  window.ftsEvent = function (naam, extra) { try { if (window.gtag) window.gtag("event", naam, extra || {}); } catch (e) {} };
+  document.addEventListener("click", function (ev) {
+    var a = ev.target && ev.target.closest ? ev.target.closest("a,button") : null;
+    if (!a) return;
+    var naam = a.getAttribute("data-ev");
+    if (naam) { window.ftsEvent(naam, { club: a.getAttribute("data-club") || "", pagina: location.pathname }); return; }
+    if (a.tagName === "A" && a.host && a.host !== location.host && /^https?:/.test(a.href)) window.ftsEvent("uitgaande_klik", { link_domein: a.host, pagina: location.pathname });
+  });
   var script = document.currentScript;
   var GA = script && script.getAttribute("data-ga");
   var PRIVACY = (script && script.getAttribute("data-privacy")) || "privacy/";
