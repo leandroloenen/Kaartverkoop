@@ -161,15 +161,64 @@ def parse_brighton_artikel(tekst, club="brighton", bron=""):
     return uit
 
 
+# Nieuwe opbouw van Brighton-berichten ("Match: ... / Date/Time: ... / On sale dates: / Naam: 9am, Tue 8 Dec")
+BR2_MATCH = re.compile(r"^Match:\s*(.+?)\s*$", re.M | re.I)
+BR2_TIJD = re.compile(r"^Date/Time:\s*" + DAGEN + r"\s+(\d{1,2})" + ORD + r"\s+([A-Za-z]+)\s*[–-]\s*kick-off\s*(\d{1,2})(?:[.:](\d{2}))?\s*(am|pm)", re.M | re.I)
+BR2_RIJ = re.compile(r"^(.+?)\s*:\s*(\d{1,2})(?:[.:](\d{2}))?\s*(am|pm),\s*[A-Za-z]{3,9}\.?\s+(\d{1,2})" + ORD + r"\s+([A-Za-z]+)\s*$", re.M | re.I)
+
+
+def _br_groep(wie):
+    wie = wie.lower()
+    if "sth" in wie or "season" in wie:
+        return "seizoen", "Seizoenkaarthouders, 1901 Club-leden en gasten van MyAlbion+-leden"
+    if "baller" in wie or "little albion" in wie:
+        return "kids", "MyAlbion Baller en Little Albion"
+    if "myalbion+" in wie:
+        return "lid", "MyAlbion+-leden"
+    if "general" in wie:
+        return "vrij", "Vrije verkoop"
+    return None
+
+
+def parse_brighton_artikel2(tekst, club="brighton", bron=""):
+    m = BR2_MATCH.search(tekst)
+    k = BR2_TIJD.search(tekst)
+    if not m or not k:
+        return []
+    h, mi = uur(k.group(3), k.group(4), k.group(5))
+    aftrap = moment(k.group(1), k.group(2), h, mi, terug=20)
+    if not aftrap or not toekomst(aftrap):
+        return []
+    deel = tekst[k.end():]
+    fases = []
+    for r in BR2_RIJ.finditer(deel):
+        g = _br_groep(r.group(1))
+        if not g:
+            continue
+        h2, m2 = uur(r.group(2), r.group(3), r.group(4))
+        d = moment(r.group(5), r.group(6), h2, m2)
+        if d:
+            fases.append([g[0], d, g[1]])
+    if not fases:
+        return []
+    tg = m.group(1).strip()
+    return [wedstrijd(club, BR_NAMEN.get(tg, tg), "Premier League", aftrap, fases=sorted(fases, key=lambda f: f[1]), nu=False, info=False,
+                      noot="Tijden in Nederlandse tijd (omgerekend uit Brits).", bron=bron)]
+
+
 def haal_brighton_artikelen():
     testmap = os.environ.get("BRIGHTON_DETAIL_MAP", "")
     uit, gezien = [], set()
-    for start in ("https://www.brightonandhovealbion.com/latest-news-men", "https://www.brightonandhovealbion.com/media-article/tickets-on-sale-for-brentford-and-newcastle-at-the-amex"):
-        for adres, tekst in t.haal_paginas(start, r"/media-article/tickets-on-sale-[a-z0-9-]+$", 8, testmap):
+    for start in ("https://www.brightonandhovealbion.com/latest-news-men", "https://www.brightonandhovealbion.com/media-article/tickets-on-sale-for-brentford-and-newcastle-at-the-amex",
+                  "https://www.brightonandhovealbion.com/media-article/manchester-city-ticket-information"):
+        for adres, tekst in t.haal_paginas(start, r"/media-article/(?:tickets-on-sale-[a-z0-9-]+|[a-z0-9-]*ticket-information)$", 12, testmap):
             if adres in gezien:
                 continue
             gezien.add(adres)
-            uit.extend(parse_brighton_artikel(tekst, "brighton", adres))
+            gevonden = parse_brighton_artikel(tekst, "brighton", adres) or parse_brighton_artikel2(tekst, "brighton", adres)
+            if not gevonden:
+                print(f"    let op (brighton): geen verkoopfases gelezen uit {adres}")
+            uit.extend(gevonden)
         if testmap:
             break
     return uit
