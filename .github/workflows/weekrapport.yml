@@ -1,0 +1,32 @@
+name: Weekrapport
+
+on:
+  schedule:
+    - cron: "30 6 * * 1"   # elke maandag rond 06:30 UTC
+  workflow_dispatch:       # maakt de knop "Run workflow" mogelijk om hem handmatig te starten
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  rapport:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Rapport maken
+        run: python scripts/weekrapport.py > rapport.md
+      - name: Rapport op GitHub zetten (daar komt een mail van)
+        env:
+          GH_TOKEN: ${{ github.token }}
+          EIGENAAR: ${{ github.repository_owner }}
+        run: |
+          nieuw=$(gh issue create --title "Weekrapport $(date +%F)" --body-file rapport.md --assignee "$EIGENAAR")
+          echo "Aangemaakt: $nieuw"
+          nummer=${nieuw##*/}
+          for oud in $(gh issue list --state open --search "Weekrapport in:title" --json number --jq '.[].number'); do
+            if [ "$oud" != "$nummer" ]; then gh issue close "$oud" --comment "Vervangen door het nieuwe weekrapport."; fi
+          done
