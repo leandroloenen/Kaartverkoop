@@ -697,6 +697,154 @@ def haal_psg(adres, test, sleutel="psg"):
     return uit
 
 
+# ---------------------------------------------------------------- Portugese clubs: verkoopfases uit nieuwsberichten
+def _aftrap_dt(w):
+    return datetime.fromisoformat(str(w["aftrap"])[:16]).replace(tzinfo=t.NL)
+
+
+def _pt_moment(jaar, maand, dag, uur, minuut):
+    return t.tekst_fmt(datetime(jaar, maand, dag, uur, minuut, tzinfo=LISSABON).astimezone(t.NL))
+
+
+# Sporting: "Phase 1 | Early Lion | ..." / "Starting at 11:00 AM on November 11" (Engelse tekst van het bericht)
+SPO_AFTRAP = re.compile(r"scheduled for\s+([A-Za-z]+)\s+(\d{1,2}),\s+(\d{4}),?\s+at\s+(\d{1,2}):(\d{2})\s*(AM|PM)", re.I)
+SPO_FASE = re.compile(r"(Phase|Step)\s*(\d)\s*\|\s*([^|\n]+?)\s*\|\s*([^\n]+)\n(.*?)(?=\n\s*(?:Phase|Step)\s*\d\s*\||\n\s*Tickets are available|\Z)", re.S | re.I)
+SPO_START = re.compile(r"Starting at\s+(\d{1,2}):(\d{2})\s*(AM|PM)\s+on\s+([A-Za-z]+)\s+(\d{1,2})", re.I)
+SPO_EERSTE = re.compile(r"Partners with GB National\s*\n\s*([A-Za-z]+)\s+(\d{1,2})\s*\|[^|\n]*\|\s*(\d{1,2}):(\d{2})\s*(AM|PM)", re.I)
+
+
+def _u12(u, ap):
+    return int(u) % 12 + (12 if ap.lower() == "pm" else 0)
+
+
+def parse_sporting_artikel(tekst):
+    """(aftrap-datum 'JJJJ-MM-DD', fases) uit een bericht van Sporting, of None. Tijden: Portugese tijd."""
+    tekst = tekst.replace("\xa0", " ")
+    af = SPO_AFTRAP.search(tekst)
+    ma = maand_en(af.group(1)) if af else None
+    if not af or not ma:
+        return None
+    aftrap = datetime(int(af.group(3)), ma, int(af.group(2)), _u12(af.group(4), af.group(6)), int(af.group(5)), tzinfo=LISSABON).astimezone(t.NL)
+    alleen_leden = "exclusive to members" in tekst.lower()
+    fases = []
+    for f in SPO_FASE.finditer(tekst):
+        naam_f = f.group(3).strip()
+        body = f.group(5)
+        st = SPO_START.search(body)
+        if st:
+            mm = maand_en(st.group(4))
+            if not mm:
+                continue
+            moment = t.jaar_voor(int(st.group(5)), mm, _u12(st.group(1), st.group(3)), int(st.group(2)), aftrap, LISSABON)
+        else:
+            e = SPO_EERSTE.search(tekst)  # fase 1: het begin staat in de tabel met voorwaarden
+            mm = maand_en(e.group(1)) if e else None
+            moment = t.jaar_voor(int(e.group(2)), mm, _u12(e.group(3), e.group(5)), int(e.group(4)), aftrap, LISSABON) if mm else None
+        if not moment:
+            continue
+        n_l, w_l = naam_f.lower(), f.group(4).lower()
+        soort = "Reguliere prijs" if "regular" in n_l else "Early Lion-korting" if "early lion" in n_l else naam_f
+        wie = "Gamebox National-leden" if "gamebox" in w_l else "alle leden" if "partners" in w_l else f.group(4).strip()
+        kort = f"{soort}: {wie}"
+        fases.append(["lid" if alleen_leden else "vrij", t.tekst_fmt(moment), kort])
+    if not fases:
+        return None
+    fases.sort(key=lambda f: f[1])
+    return t.tekst_fmt(aftrap)[:10], fases
+
+
+# Porto: "agendado para as 20h00 do dia 19 de janeiro" / "reservada até às 15h00 do próximo domingo, dia 29 de novembro" / "Segunda fase da venda arranca às 16h00"
+POR_AFTRAP = re.compile(r"agendado para as\s+(\d{1,2})h(\d{2})?\s+do dia\s+(\d{1,2})\s+de\s+([a-zçã]+)", re.I)
+POR_DATUM = re.compile(r"(\d{1,2}) de ([A-Za-zçÇ]+) de (\d{4}) (\d{1,2}):(\d{2})")
+POR_RES = re.compile(r"reservada at[ée] [àa]s\s+(\d{1,2})h(\d{2})?\s+do pr[óo]ximo\s+[a-zç-]+,\s+dia\s+(\d{1,2})\s+de\s+([a-zç]+)", re.I)
+POR_SEG = re.compile(r"Segunda fase da venda arranca [àa]s\s+(\d{1,2})h(\d{2})?", re.I)
+
+
+def parse_porto_artikel(tekst):
+    tekst = tekst.replace("\xa0", " ")
+    af, pub = POR_AFTRAP.search(tekst), POR_DATUM.search(tekst)
+    ma = PT_MAAND.get(af.group(4).lower()) if af else None
+    mp = PT_MAAND.get(pub.group(2).lower()) if pub else None
+    if not af or not ma or not pub or not mp:
+        return None
+    jaar = int(pub.group(3))
+    jr_aftrap = jaar if (ma, int(af.group(3))) >= (mp, int(pub.group(1))) else jaar + 1
+    aftrap = datetime(jr_aftrap, ma, int(af.group(3)), int(af.group(1)), int(af.group(2) or 0), tzinfo=LISSABON).astimezone(t.NL)
+    fases = [["seizoen", _pt_moment(jaar, mp, int(pub.group(1)), int(pub.group(4)), int(pub.group(5))), "Jaarkaarthouders (hun plek is gereserveerd)"]]
+    res, seg = POR_RES.search(tekst), POR_SEG.search(tekst)
+    if res and seg:
+        mr = PT_MAAND.get(res.group(4).lower())
+        if mr:
+            fases.append(["vrij", _pt_moment(jaar, mr, int(res.group(3)), int(seg.group(1)), int(seg.group(2) or 0)), "Tweede fase: vrije verkoop"])
+    fases.sort(key=lambda f: f[1])
+    return t.tekst_fmt(aftrap)[:10], fases
+
+
+# Braga: "Bilhetes | SC Braga vs FC Arouca" met "dia 5 de dezembro, sábado às 20h30" en een publicatiedatum
+BRA_AFTRAP = re.compile(r"dia\s+(\d{1,2})\s+de\s+([a-zçã]+),\s*[a-zçáé-]+\s+[àa]s\s+(\d{1,2})h(\d{2})?", re.I)
+BRA_PUB = re.compile(r"^(\d{1,2}) ([A-Za-z]+) (\d{4})\s*$", re.M)
+
+
+def parse_braga_artikel(tekst):
+    tekst = tekst.replace("\xa0", " ")
+    af, pub = BRA_AFTRAP.search(tekst), BRA_PUB.search(tekst)
+    ma = PT_MAAND.get(af.group(2).lower()) if af else None
+    mp = maand_en(pub.group(2)) if pub else None
+    if not af or not ma or not pub or not mp:
+        return None
+    jaar = int(pub.group(3))
+    jr_aftrap = jaar if (ma, int(af.group(1))) >= (mp, int(pub.group(1))) else jaar + 1
+    aftrap = datetime(jr_aftrap, ma, int(af.group(1)), int(af.group(3)), int(af.group(4) or 0), tzinfo=LISSABON).astimezone(t.NL)
+    publiek = re.search(r"P[úu]blico Geral\s*[–-]\s*(\d+)\s*€", tekst)
+    fases = [["lid", f"{jaar:04d}-{mp:02d}-{int(pub.group(1)):02d}", "Leden (en begeleider)"]]
+    if publiek:
+        fases.append(["vrij", f"{jaar:04d}-{mp:02d}-{int(pub.group(1)):02d}", f"Algemeen publiek (€{publiek.group(1)})"])
+    return t.tekst_fmt(aftrap)[:10], fases
+
+
+def _met_artikelen(uit, start, patroon, lezer, naam_club, testmap_naam):
+    """Zet de fases uit nieuwsberichten bij de wedstrijd met dezelfde datum."""
+    if not uit:
+        return uit
+    testmap = os.environ.get(testmap_naam, "")
+    try:
+        paginas = t.haal_paginas(start, patroon, 14, testmap)
+    except Exception as e:  # noqa: BLE001
+        print(f"    let op ({naam_club}): berichten overgeslagen: {str(e).splitlines()[0][:120]}")
+        return uit
+    gelezen = 0
+    for adres, tekst in paginas:
+        res = lezer(tekst)
+        if not res:
+            continue
+        datum, fases = res
+        for w in uit:
+            if str(w["aftrap"])[:10] == datum and not w["fases"]:
+                w["fases"], w["bron"] = fases, adres
+                w["info"] = False
+                if any(f[0] == "vrij" and f[1] <= datetime.now(t.NL).strftime("%Y-%m-%dT%H:%M") for f in fases):
+                    w["nu"] = True
+                gelezen += 1
+    if paginas and not gelezen:
+        print(f"    let op ({naam_club}): {len(paginas)} bericht(en) gelezen, geen verkoopfases bij een wedstrijd gezet")
+    return uit
+
+
+def sporting_met_berichten(uit):
+    return _met_artikelen(uit, "https://sporting.pt/noticias", r"/noticias/bilhetes-para-[a-z0-9-]+", lambda x: parse_sporting_artikel(x), "sporting", "SPORTING_DETAIL_MAP")
+
+
+def porto_met_berichten(uit):
+    return _met_artikelen(uit, "https://www.fcporto.pt/pt/noticias", r"/pt/noticias/\d{8}-pt-bilhetes-a-venda-[a-z0-9-]+", parse_porto_artikel, "porto", "PORTO_DETAIL_MAP")
+
+
+def braga_met_berichten(uit):
+    return _met_artikelen(uit, "https://scbraga.pt/en/news", r"/en/news/bilhetes-or-sc-braga-vs-[a-z0-9-]+$", parse_braga_artikel, "braga", "BRAGA_DETAIL_MAP")
+
+
+BERICHTEN = {"sporting": sporting_met_berichten, "porto": porto_met_berichten, "braga": braga_met_berichten}
+
+
 # ---------------------------------------------------------------- registratie
 ENGELS = {"porto"}  # sites die in de taal van de browser antwoorden: daar vragen we Engels (de teksten die we kennen)
 
@@ -706,7 +854,10 @@ def _maak(sleutel, naam, land, adres, parser):
 
     def haal_op():
         tekst = t.haal_tekst(adres, test, "en-GB" if sleutel in ENGELS else "nl-NL").replace("\xa0", " ").replace("\u202f", " ")  # harde spaties op de sites
-        return parser(tekst, sleutel, adres)
+        uit = parser(tekst, sleutel, adres)
+        if sleutel in BERICHTEN and not test:
+            uit = BERICHTEN[sleutel](uit)
+        return uit
 
     if sleutel == "bayern":
         haal_op = lambda: haal_bayern(adres, test, sleutel)  # noqa: E731
