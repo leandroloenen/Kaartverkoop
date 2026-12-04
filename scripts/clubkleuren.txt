@@ -1,0 +1,98 @@
+# Clubkleuren voor het bolletje naast de clubnaam.
+# Elke regel:  clubsleutel | soort | kleuren
+# Soorten:
+#   vlak     = één kleur                       (vlak | e2001a)
+#   helften  = twee kleuren, links en rechts   (helften | fff e2001a)
+#   streep   = verticale strepen, om en om     (streep | e2001a fff)
+#   hoepel   = horizontale strepen, om en om   (hoepel | 00843d fff)
+#   banen    = banen naast elkaar; achter de kleur mag :dikte staan (banen | fff:1 d2122e:2 fff:1)
+# Kleuren zijn hexcodes zonder #. Regels die met # beginnen worden genegeerd.
+# Staat een club niet in deze lijst, dan komt er geen bolletje.
+ajax | banen | fff:1 d2122e:2 fff:1
+nec | banen | d71920 111111 1b9e3e
+willem2 | banen | d0021b ffffff 1d3f8f
+sparta | helften | d6121c ffffff
+gae | streep | e30613 ffd400
+heerenveen | streep | 1e5aa8 ffffff
+cambuur | helften | ffd400 1b4aa0
+groningen | helften | 00a650 ffffff
+twente | vlak | e2001a
+psv | streep | e2001a ffffff
+feyenoord | helften | e2001a ffffff
+utrecht | helften | d71920 ffffff
+fortuna | helften | ffd400 00a550
+excelsior | streep | e2001a 111111
+az | helften | e2001a ffffff
+pec | helften | 1f55a4 ffffff
+ado | helften | 00a550 ffd400
+telstar | helften | ffffff 111111
+anderlecht | helften | 5a2d82 ffffff
+genk | vlak | 0b4aa0
+bvb | helften | fde100 111111
+gladbach | helften | ffffff 00a651
+schalke | vlak | 004d9d
+leverkusen | helften | e32221 111111
+frankfurt | streep | e1000f 111111
+koeln | helften | ffffff e2001a
+stuttgart | helften | ffffff e2001a
+hoffenheim | vlak | 1961b5
+union | vlak | e2001a
+mainz | vlak | c3141e
+leipzig | helften | ffffff dd0741
+freiburg | vlak | d7001f
+wolfsburg | helften | 65b32e ffffff
+stpauli | helften | 6a3e25 ffffff
+hsv | helften | ffffff 0a4c9c
+werder-bremen | vlak | 1d9053
+sevilla | helften | ffffff e2001a
+elche | helften | ffffff 00a651
+osasuna | helften | d2102c 0a2d6b
+deportivo | streep | 1a4fa3 ffffff
+barcelona | streep | 004d98 a50044
+betis | streep | 0bb363 ffffff
+valencia | helften | ffffff 111111
+villarreal | vlak | ffd400
+celta | vlak | 8ac3ee
+rcd-espanyol | streep | 1e63b3 ffffff
+real-madrid | vlak | ffffff
+brentford | streep | e30613 ffffff
+tottenham | helften | ffffff 132257
+mancity | vlak | 6cabdd
+liverpool | vlak | c8102e
+chelsea | vlak | 034694
+everton | vlak | 003399
+forest | vlak | dd0000
+bournemouth | streep | da291c 111111
+coventry | vlak | 5cb8e6
+leeds | helften | ffffff 1d428a
+newcastle | streep | 111111 ffffff
+brighton | streep | 0057b8 ffffff
+fulham | helften | ffffff 111111
+aston-villa | helften | 7b003c 95bfe5
+hull-city | streep | f5a200 111111
+sunderland | streep | eb172b ffffff
+ipswich-town | vlak | 0a4a9c
+crystal-palace | streep | 1b458f c4122e
+juventus | streep | 111111 ffffff
+venezia | banen | ff6a00 111111 0a7d3b
+parma | helften | ffd400 0a3d91
+atalanta | streep | 111111 1e71b8
+torino | vlak | 8a1538
+roma | helften | 8e1f2f f0bc42
+como | vlak | 1a6dc0
+lazio | vlak | 8cc8ee
+inter | streep | 111111 0068a8
+cagliari | streep | a50034 0a2d6b
+monza | helften | d2102c ffffff
+milan | streep | fb090b 111111
+us-sassuolo | streep | 00a650 111111
+acf-fiorentina | vlak | 5b2c83
+marseille | helften | ffffff 2faee0
+lille | vlak | d3151d
+monaco | helften | e2001a ffffff
+lyon | banen | ffffff 1e3a8a d71920
+psg | banen | 0b2a5c:2 e30613:1 0b2a5c:2
+benfica | vlak | e2001a
+sporting | hoepel | 00843d ffffff
+braga | helften | d71920 ffffff
+porto | streep | 0a4a9c ffffff
