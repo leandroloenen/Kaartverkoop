@@ -3,7 +3,7 @@
   "fouten_op_rij": 0,
   "laatste_fout": "",
   "laatste_ok": "",
-  "leeg_op_rij": 1,
+  "leeg_op_rij": 2,
   "max_n": 0,
   "n": 0
  },
@@ -51,9 +51,9 @@
   "fouten_op_rij": 0,
   "laatste_fout": "",
   "laatste_ok": "2026-12-04",
-  "leeg_op_rij": 0,
+  "leeg_op_rij": 1,
   "max_n": 4,
-  "n": 4
+  "n": 0
  },
  "barcelona": {
   "fouten_op_rij": 0,
@@ -68,8 +68,8 @@
   "laatste_fout": "",
   "laatste_ok": "2026-12-04",
   "leeg_op_rij": 0,
-  "max_n": 2,
-  "n": 2
+  "max_n": 3,
+  "n": 3
  },
  "betis": {
   "fouten_op_rij": 0,
@@ -162,10 +162,10 @@
  "coventry": {
   "fouten_op_rij": 0,
   "laatste_fout": "",
-  "laatste_ok": "",
-  "leeg_op_rij": 1,
-  "max_n": 0,
-  "n": 0
+  "laatste_ok": "2026-12-04",
+  "leeg_op_rij": 0,
+  "max_n": 3,
+  "n": 3
  },
  "crystal-palace": {
   "fouten_op_rij": 0,
@@ -208,18 +208,18 @@
   "n": 1
  },
  "feyenoord": {
-  "fouten_op_rij": 1,
-  "laatste_fout": "Response.json: Protocol error (Network.getResponseBody): No resource with given identifier found",
-  "laatste_ok": "",
+  "fouten_op_rij": 0,
+  "laatste_fout": "",
+  "laatste_ok": "2026-12-04",
   "leeg_op_rij": 0,
-  "max_n": 0,
-  "n": 0
+  "max_n": 4,
+  "n": 4
  },
  "forest": {
   "fouten_op_rij": 0,
   "laatste_fout": "",
   "laatste_ok": "",
-  "leeg_op_rij": 1,
+  "leeg_op_rij": 2,
   "max_n": 0,
   "n": 0
  },
@@ -250,16 +250,16 @@
  "fulham": {
   "fouten_op_rij": 0,
   "laatste_fout": "",
-  "laatste_ok": "",
-  "leeg_op_rij": 1,
-  "max_n": 0,
-  "n": 0
+  "laatste_ok": "2026-12-04",
+  "leeg_op_rij": 0,
+  "max_n": 1,
+  "n": 1
  },
  "gae": {
   "fouten_op_rij": 0,
   "laatste_fout": "",
   "laatste_ok": "",
-  "leeg_op_rij": 1,
+  "leeg_op_rij": 2,
   "max_n": 0,
   "n": 0
  },
@@ -275,7 +275,7 @@
   "fouten_op_rij": 0,
   "laatste_fout": "",
   "laatste_ok": "",
-  "leeg_op_rij": 1,
+  "leeg_op_rij": 2,
   "max_n": 0,
   "n": 0
  },
@@ -316,8 +316,8 @@
   "laatste_fout": "",
   "laatste_ok": "2026-12-04",
   "leeg_op_rij": 0,
-  "max_n": 1,
-  "n": 1
+  "max_n": 2,
+  "n": 2
  },
  "inter": {
   "fouten_op_rij": 0,
@@ -332,8 +332,8 @@
   "laatste_fout": "",
   "laatste_ok": "2026-12-04",
   "leeg_op_rij": 0,
-  "max_n": 2,
-  "n": 2
+  "max_n": 3,
+  "n": 3
  },
  "juventus": {
   "fouten_op_rij": 0,
@@ -419,17 +419,17 @@
   "fouten_op_rij": 0,
   "laatste_fout": "",
   "laatste_ok": "2026-12-04",
-  "leeg_op_rij": 0,
+  "leeg_op_rij": 1,
   "max_n": 14,
-  "n": 14
+  "n": 0
  },
  "marseille": {
   "fouten_op_rij": 0,
   "laatste_fout": "",
-  "laatste_ok": "",
-  "leeg_op_rij": 1,
-  "max_n": 0,
-  "n": 0
+  "laatste_ok": "2026-12-04",
+  "leeg_op_rij": 0,
+  "max_n": 12,
+  "n": 12
  },
  "milan": {
   "fouten_op_rij": 0,
@@ -508,8 +508,8 @@
   "laatste_fout": "",
   "laatste_ok": "2026-12-04",
   "leeg_op_rij": 0,
-  "max_n": 13,
-  "n": 13
+  "max_n": 14,
+  "n": 14
  },
  "psv": {
   "fouten_op_rij": 0,
@@ -579,7 +579,7 @@
   "fouten_op_rij": 0,
   "laatste_fout": "",
   "laatste_ok": "",
-  "leeg_op_rij": 1,
+  "leeg_op_rij": 2,
   "max_n": 0,
   "n": 0
  },
@@ -604,8 +604,8 @@
   "laatste_fout": "",
   "laatste_ok": "2026-12-04",
   "leeg_op_rij": 0,
-  "max_n": 3,
-  "n": 3
+  "max_n": 7,
+  "n": 7
  },
  "telstar": {
   "fouten_op_rij": 0,
@@ -643,7 +643,7 @@
   "fouten_op_rij": 0,
   "laatste_fout": "",
   "laatste_ok": "",
-  "leeg_op_rij": 1,
+  "leeg_op_rij": 2,
   "max_n": 0,
   "n": 0
  },
@@ -651,7 +651,7 @@
   "fouten_op_rij": 0,
   "laatste_fout": "",
   "laatste_ok": "",
-  "leeg_op_rij": 1,
+  "leeg_op_rij": 2,
   "max_n": 0,
   "n": 0
  },
@@ -667,7 +667,7 @@
   "fouten_op_rij": 0,
   "laatste_fout": "",
   "laatste_ok": "",
-  "leeg_op_rij": 1,
+  "leeg_op_rij": 2,
   "max_n": 0,
   "n": 0
  },
@@ -700,8 +700,8 @@
   "laatste_fout": "",
   "laatste_ok": "2026-12-04",
   "leeg_op_rij": 0,
-  "max_n": 4,
-  "n": 4
+  "max_n": 6,
+  "n": 6
  },
  "werder-bremen": {
   "fouten_op_rij": 0,

@@ -260,6 +260,20 @@
   ]
  },
  {
+  "k": "ipswich-town",
+  "naam": "Ipswich Town",
+  "tegen": "Coventry City",
+  "comp": "Premier League",
+  "aftrap": "2027-01-06T20:30",
+  "stadion": "Portman Road",
+  "stad": "Ipswich",
+  "moment": "2026-12-01T13:00",
+  "label": "Loting voor leden: aanvragen openen",
+  "waarom": [
+   "Gespeeld in Portman Road (Ipswich)."
+  ]
+ },
+ {
   "k": "cambuur",
   "naam": "SC Cambuur",
   "tegen": "FC Groningen",
@@ -543,6 +557,20 @@
   "label": "Forever Blue leden: verkoopvenster",
   "waarom": [
    "Gespeeld in Hill Dickinson Stadium (Liverpool)."
+  ]
+ },
+ {
+  "k": "ipswich-town",
+  "naam": "Ipswich Town",
+  "tegen": "Coventry City",
+  "comp": "Premier League",
+  "aftrap": "2027-01-06T20:30",
+  "stadion": "Portman Road",
+  "stad": "Ipswich",
+  "moment": "2026-12-04",
+  "label": "Loting: uitslag en aankoopvenster opent",
+  "waarom": [
+   "Gespeeld in Portman Road (Ipswich)."
   ]
  },
  {

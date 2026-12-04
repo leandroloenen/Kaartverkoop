@@ -7,38 +7,4 @@ X-WR-CALNAME:Kaartverkoop Brentford
 X-WR-TIMEZONE:Europe/Amsterdam
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
-BEGIN:VEVENT
-UID:brentford-2026-12-05-lid-2@footballticketscout.com
-DTSTAMP:20260101T000000Z
-DTSTART:20261203T120000Z
-DTEND:20261203T121500Z
-SUMMARY:Kaartverkoop Brentford – Manchester City: All my bees members
-DESCRIPTION:All my bees members. Brentford – Manchester City (Premier Lea
- gue\, zaterdag 5 december 2026 om 21:00). https://footballticketscout.com/
- club/brentford/
-URL:https://footballticketscout.com/club/brentford/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Kaartverkoop Brentford – Manchester City: All my bees members
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:brentford-2026-12-05-seizoen-3@footballticketscout.com
-DTSTAMP:20260101T000000Z
-DTSTART:20261203T120000Z
-DTEND:20261203T121500Z
-SUMMARY:Kaartverkoop Brentford – Manchester City: All season ticket holde
- rs (+1 extra)
-DESCRIPTION:All season ticket holders (+1 extra). Brentford – Manchester 
- City (Premier League\, zaterdag 5 december 2026 om 21:00). https://footbal
- lticketscout.com/club/brentford/
-URL:https://footballticketscout.com/club/brentford/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Kaartverkoop Brentford – Manchester City: All season ticket h
- olders (+1 extra)
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
 END:VCALENDAR

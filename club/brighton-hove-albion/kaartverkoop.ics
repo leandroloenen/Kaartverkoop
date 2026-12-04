@@ -7,4 +7,59 @@ X-WR-CALNAME:Kaartverkoop Brighton & Hove Albion
 X-WR-TIMEZONE:Europe/Amsterdam
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:brighton-2027-01-23-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20261208T090000Z
+DTEND:20261208T091500Z
+SUMMARY:Kaartverkoop Brighton & Hove Albion – Manchester City: MyAlbion+-
+ leden
+DESCRIPTION:MyAlbion+-leden. Brighton & Hove Albion – Manchester City (Pr
+ emier League\, zaterdag 23 januari 2027 om 21:00). https://footballtickets
+ cout.com/club/brighton-hove-albion/
+URL:https://footballticketscout.com/club/brighton-hove-albion/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop Brighton & Hove Albion – Manchester City: MyAlbi
+ on+-leden
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:brighton-2027-01-23-kids-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20261210T090000Z
+DTEND:20261210T091500Z
+SUMMARY:Kaartverkoop Brighton & Hove Albion – Manchester City: MyAlbion B
+ aller en Little Albion
+DESCRIPTION:MyAlbion Baller en Little Albion. Brighton & Hove Albion – Ma
+ nchester City (Premier League\, zaterdag 23 januari 2027 om 21:00). https:
+ //footballticketscout.com/club/brighton-hove-albion/
+URL:https://footballticketscout.com/club/brighton-hove-albion/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop Brighton & Hove Albion – Manchester City: MyAlbi
+ on Baller en Little Albion
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:brighton-2027-01-23-seizoen-2@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20261210T090000Z
+DTEND:20261210T091500Z
+SUMMARY:Kaartverkoop Brighton & Hove Albion – Manchester City: Seizoenkaa
+ rthouders\, 1901 Club-leden en gasten van MyAlbion+-leden
+DESCRIPTION:Seizoenkaarthouders\, 1901 Club-leden en gasten van MyAlbion+-l
+ eden. Brighton & Hove Albion – Manchester City (Premier League\, zaterda
+ g 23 januari 2027 om 21:00). https://footballticketscout.com/club/brighton
+ -hove-albion/
+URL:https://footballticketscout.com/club/brighton-hove-albion/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop Brighton & Hove Albion – Manchester City: Seizoe
+ nkaarthouders\, 1901 Club-leden en gasten van MyAlbion+-leden
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
 END:VCALENDAR
