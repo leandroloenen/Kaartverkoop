@@ -9,7 +9,7 @@
 # Kleuren zijn hexcodes zonder #. Regels die met # beginnen worden genegeerd.
 # Staat een club niet in deze lijst, dan komt er geen bolletje.
 ajax | banen | fff:1 d2122e:2 fff:1
-nec | banen | d71920 111111 1b9e3e
+nec | banen | d71920 1b9e3e 111111
 willem2 | banen | d0021b ffffff 1d3f8f
 sparta | helften | d6121c ffffff
 gae | streep | e30613 ffd400
@@ -25,7 +25,7 @@ excelsior | streep | e2001a 111111
 az | helften | e2001a ffffff
 pec | helften | 1f55a4 ffffff
 ado | helften | 00a550 ffd400
-telstar | helften | ffffff 111111
+telstar | vlak | ffffff
 anderlecht | helften | 5a2d82 ffffff
 genk | vlak | 0b4aa0
 bvb | helften | fde100 111111
@@ -96,3 +96,9 @@ benfica | vlak | e2001a
 sporting | hoepel | 00843d ffffff
 braga | helften | d71920 ffffff
 porto | streep | 0a4a9c ffffff
+arsenal | vlak | ef0107
+bayern | vlak | dc052d
+manutd | vlak | da291c
+union-sg | vlak | ffd400
+ssc-napoli | vlak | 12a0d7
+udinese-calcio | streep | 111111 ffffff
