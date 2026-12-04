@@ -180,13 +180,106 @@ def parse_roma(tekst, club="roma", bron=""):
             uit.append(wedstrijd(club, tegen, comp, aftrap, nu=False, info=True, noot=NOOT_AANMELDEN, bron=bron))
         elif len(regels) > 1 and regels[0] == "MATCH DETAILS" and regels[1] == "BUY TICKETS":
             uit.append(wedstrijd(club, tegen, comp, aftrap, nu=True, noot=NOOT_NU, bron=bron))
+        elif "SOLD OUT" in blok.upper() and "BUY TICKETS" not in blok.upper():
+            uit.append(wedstrijd(club, tegen, comp, aftrap, nu=False, info=False, noot="Uitverkocht.", bron=bron))
         else:
             uit.append(wedstrijd(club, tegen, comp, aftrap, nu=False, info=True, noot="Kaarten zijn niet vrij beschikbaar (alleen hospitality).", bron=bron))
     return uit
 
 
+# Roma: de knop 'Match details' toont de verkoopvoorwaarden met het startmoment van de verkoop
+RO_START = re.compile(r"starting at\s+(\d{1,2})(?:[.:](\d{2}))?\s*(a\.?m\.?|p\.?m\.?)\s+on\s+([A-Za-z]+)\s+(\d{1,2})", re.I)
+RO_WEDSTRIJD = re.compile(r"match\s+(.+?)\s+vs\.?\s+(.+?)\s+[–-]\s+.+?scheduled for\s+([A-Za-z]+)\s+(\d{1,2}),?\s+(\d{4})\s+at\s+(\d{1,2})(?:[.:](\d{2}))?\s*(a\.?m\.?|p\.?m\.?)", re.I | re.S)
+
+
+def parse_roma_voorwaarden(tekst):
+    """(tegenstander, aftrap 'JJJJ-MM-DDTUU:MM', startmoment) uit de verkoopvoorwaarden van een wedstrijd, of None."""
+    tekst = tekst.replace("\xa0", " ")
+    st, w = RO_START.search(tekst), RO_WEDSTRIJD.search(tekst)
+    if not st or not w:
+        return None
+    ms, mw = maand_en(st.group(4)), maand_en(w.group(3))
+    if not ms or not mw:
+        return None
+    thuis, tegen = w.group(1).strip(), w.group(2).strip()
+    if thuis.upper() != "ROMA":
+        return None
+    def uur(h, ap):
+        return int(h) % 12 + (12 if ap.lower().startswith("p") else 0)
+    aftrap = f"{int(w.group(5)):04d}-{mw:02d}-{int(w.group(4)):02d}T{uur(w.group(6), w.group(8)):02d}:{int(w.group(7) or 0):02d}"
+    d = t.jaar_voor(int(st.group(5)), ms, uur(st.group(1), st.group(3)), int(st.group(2) or 0), datetime.fromisoformat(aftrap).replace(tzinfo=t.NL), t.NL)
+    if not d:
+        return None
+    return naam(tegen), aftrap, t.tekst_fmt(d)
+
+
+def _roma_details(pagina):
+    """Klik op elke 'MATCH DETAILS'-knop en geef de tekst die dan zichtbaar is (nieuwe pagina of venster)."""
+    from playwright.sync_api import sync_playwright
+
+    teksten = []
+    with sync_playwright() as p:
+        browser = p.chromium.launch()
+        try:
+            page = browser.new_page(locale="en-GB")
+            page.goto(pagina, wait_until="domcontentloaded", timeout=45000)
+            try:
+                page.wait_for_load_state("networkidle", timeout=15000)
+            except Exception:  # noqa: BLE001
+                pass
+            for _ in range(3):
+                page.evaluate("window.scrollTo(0, document.body.scrollHeight)")
+                page.wait_for_timeout(1200)
+            n = min(page.get_by_text("MATCH DETAILS", exact=True).count(), 14)
+            for i in range(n):
+                try:
+                    voor = page.url
+                    page.get_by_text("MATCH DETAILS", exact=True).nth(i).click(timeout=8000)
+                    page.wait_for_timeout(1500)
+                    teksten.append(page.inner_text("body"))
+                    if page.url != voor:
+                        page.go_back(wait_until="domcontentloaded")
+                        page.wait_for_timeout(1500)
+                        for _ in range(3):
+                            page.evaluate("window.scrollTo(0, document.body.scrollHeight)")
+                            page.wait_for_timeout(600)
+                    else:
+                        page.keyboard.press("Escape")
+                        page.wait_for_timeout(500)
+                except Exception:  # noqa: BLE001
+                    continue
+        finally:
+            browser.close()
+    return teksten
+
+
 def haal_roma(pagina, test, sleutel="roma"):
-    return parse_roma(t.haal_tekst(pagina, test), sleutel, pagina)
+    uit = parse_roma(t.haal_tekst(pagina, test), sleutel, pagina)
+    if test and not os.environ.get("ROMA_DETAIL_MAP"):
+        return uit
+    try:
+        map_ = os.environ.get("ROMA_DETAIL_MAP", "")
+        if map_:
+            import glob
+            teksten = [open(b, encoding="utf-8").read() for b in sorted(glob.glob(os.path.join(map_, "*.txt")))]
+        else:
+            teksten = _roma_details(pagina)
+    except Exception as e:  # noqa: BLE001
+        print(f"    let op (roma): match details overgeslagen: {str(e).splitlines()[0][:120]}")
+        return uit
+    gevonden = 0
+    for tekst in teksten:
+        res = parse_roma_voorwaarden(tekst)
+        if not res:
+            continue
+        tegen, aftrap, start = res
+        for w in uit:
+            if str(w["aftrap"])[:10] == aftrap[:10] and not w["noot"].startswith("Uitverkocht"):
+                w["fases"], w["info"], w["noot"] = [["vrij", start, "Vrije verkoop"]], False, "Uitgebreide verkoopvoorwaarden staan op de clubsite."
+                gevonden += 1
+    if teksten and not gevonden:
+        print("    let op (roma): match details gelezen, maar geen verkoopmoment gevonden")
+    return uit
 
 
 # ---------------------------------------------------------------- Como
