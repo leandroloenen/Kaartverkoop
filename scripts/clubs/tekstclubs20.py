@@ -260,8 +260,18 @@ def parse_benfica(tekst, club="benfica", bron=""):
         if not aftrap or not _toekomst(aftrap):
             continue
         fases = []
-        for regel in blok.splitlines():
-            r = BF_REGEL.match(regel.strip())
+        regels = [x.strip() for x in blok.splitlines()]
+        laatste_fase, uit_fase, losse_sold = None, set(), False
+        for i_r, regel in enumerate(regels):
+            if re.fullmatch(r"Sold out", regel, re.I):
+                # staat 'Sold out' tussen twee verkoopregels, dan hoort het bij de fase erboven; anders bij de hele wedstrijd
+                volgende = next((x for x in regels[i_r + 1:] if x), "")
+                if laatste_fase is not None and BF_REGEL.match(volgende):
+                    uit_fase.add(laatste_fase)
+                else:
+                    losse_sold = True
+                continue
+            r = BF_REGEL.match(regel)
             if not r:
                 continue
             maand_s = BF_MAANDEN.get(r.group(2).lower()[:3])
@@ -271,9 +281,15 @@ def parse_benfica(tekst, club="benfica", bron=""):
             moment = t.jaar_voor(int(r.group(1)), maand_s, _uur24(r.group(3), r.group(5)), int(r.group(4)), aftrap, LISSABON)
             if moment:
                 fases.append([groep, t.tekst_fmt(moment), label])
-        uitverkocht = bool(re.search(r"^Sold out$", blok, re.I | re.M))
-        w = wedstrijd(club, schoon(m.group(2)), comp(m.group(3)), aftrap, "uitverkocht" if uitverkocht else None, fases, bron)
+                laatste_fase = len(fases) - 1
+        for n_f in uit_fase:
+            fases[n_f][2] += " (uitverkocht)"
         nu_tijd = datetime.now(t.NL)
+        # Is de algemene verkoop nog niet begonnen, dan kan de wedstrijd niet 'uitverkocht' zijn: hooguit de voorverkoop (leden / geregistreerde supporters)
+        vrij_komt = any(f[0] == "vrij" and datetime.fromisoformat(f[1]).replace(tzinfo=t.NL) > nu_tijd for f in fases)
+        uitverkocht = losse_sold and not vrij_komt
+        fases.sort(key=lambda f: f[1])
+        w = wedstrijd(club, schoon(m.group(2)), comp(m.group(3)), aftrap, "uitverkocht" if uitverkocht else None, fases, bron)
         if not uitverkocht and any(f[0] == "vrij" and datetime.fromisoformat(f[1]).replace(tzinfo=t.NL) <= nu_tijd for f in fases):
             w["nu"] = True
         if not fases and not uitverkocht:
