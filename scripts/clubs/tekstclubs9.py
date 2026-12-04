@@ -74,8 +74,62 @@ def parse_cagliari(tekst, club="cagliari", bron=""):
     return uit
 
 
+# Cagliari: een bericht per thuiswedstrijd ("cagliari-venezia-tickets-two-sales-phases") met de verkoopfases
+CA_AFTRAP = re.compile(r"scheduled for\s+\w+day\s+(\d{1,2})(?:st|nd|rd|th)?\s+([A-Za-z]+)\s+at\s+(\d{1,2})(?:[.:](\d{2}))?\s*(am|pm)", re.I)
+CA_FASE1 = re.compile(r"From\s+(\d{1,2})(?:[.:](\d{2}))?\s*(AM|PM)\s+on\s+\w+day,?\s+([A-Za-z]+)\s+(\d{1,2}).{0,160}?Islanders", re.I | re.S)
+CA_FASE2 = re.compile(r"General sale (?:begins|starts|opens)\s+(?:at\s+)?(\d{1,2})(?:[.:](\d{2}))?\s*(AM|PM)\s+on\s+(?:\w+day,?\s+)?([A-Za-z]+)\s+(\d{1,2})", re.I)
+CA_SLUG = re.compile(r"/news/cagliari-([a-z0-9-]+?)-tickets", re.I)
+
+
+def parse_cagliari_artikel(tekst, adres=""):
+    """(tegenstander, aftrap-datum 'JJJJ-MM-DD', fases) of None. Tijden zijn Italiaanse tijd = Nederlandse tijd."""
+    tekst = tekst.replace("\xa0", " ")
+    sl, af = CA_SLUG.search(adres or ""), CA_AFTRAP.search(tekst)
+    f1, f2 = CA_FASE1.search(tekst), CA_FASE2.search(tekst)
+    if not sl or not af or not (f1 or f2):
+        return None
+    ma = maand_en(af.group(2))
+    if not ma:
+        return None
+    uur_a = int(af.group(3)) % 12 + (12 if af.group(5).lower() == "pm" else 0)
+    d = t.jaar_voor_dag(int(af.group(1)), ma, uur_a, int(af.group(4) or 0), t.NL, terug=20)
+    if not d:
+        return None
+    fases = []
+    for m, groep, label in ((f1, "lid", "Islanders-leden (voorrang)"), (f2, "vrij", "Vrije verkoop")):
+        if not m:
+            continue
+        mm = maand_en(m.group(4))
+        if not mm:
+            continue
+        u = int(m.group(1)) % 12 + (12 if m.group(3).lower() == "pm" else 0)
+        v = t.jaar_voor(int(m.group(5)), mm, u, int(m.group(2) or 0), d, t.NL)
+        if v:
+            fases.append([groep, t.tekst_fmt(v), label])
+    if not fases:
+        return None
+    return naam(sl.group(1).replace("-", " ").title()), t.tekst_fmt(d), fases
+
+
 def haal_cagliari(pagina, test, sleutel="cagliari"):
-    return parse_cagliari(t.haal_tekst(pagina, test), sleutel, pagina)
+    uit = parse_cagliari(t.haal_tekst(pagina, test), sleutel, pagina)
+    testmap = os.environ.get("CAGLIARI_DETAIL_MAP", "")
+    if test and not testmap:
+        return uit
+    try:
+        paginas = t.haal_paginas("https://cagliaricalcio.com/en/news/", r"/en/news/cagliari-[a-z0-9-]*-tickets[a-z0-9-]*/?$", 10, testmap)
+    except Exception as e:  # noqa: BLE001
+        print(f"    let op (cagliari): artikelen overgeslagen: {str(e).splitlines()[0][:120]}")
+        return uit
+    for adres, tekst in paginas:
+        res = parse_cagliari_artikel(tekst, adres)
+        if not res:
+            continue
+        tegen, aftrap, fases = res
+        for w in uit:
+            if str(w["aftrap"])[:10] == aftrap[:10]:
+                w["fases"], w["info"], w["noot"], w["bron"] = fases, False, "", adres
+    return uit
 
 
 # ---------------------------------------------------------------- Monza
