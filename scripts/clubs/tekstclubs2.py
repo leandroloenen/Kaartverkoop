@@ -11,7 +11,8 @@ from types import SimpleNamespace
 from . import tekst as t
 from .tekstclubs import wedstrijd
 
-MAANDEN_ES = {"ene": 1, "feb": 2, "mar": 3, "abr": 4, "may": 5, "jun": 6, "jul": 7, "ago": 8, "sep": 9, "oct": 10, "nov": 11, "dic": 12}
+MAANDEN_ES = {"jan": 1, "apr": 4, "aug": 8, "dec": 12,  # de Engelse versie van de pagina schrijft DEC, JAN, APR, AUG
+              "ene": 1, "feb": 2, "mar": 3, "abr": 4, "may": 5, "jun": 6, "jul": 7, "ago": 8, "sep": 9, "oct": 10, "nov": 11, "dic": 12}
 COMP_ES = {"primera división": "La Liga", "laliga": "La Liga", "la liga": "La Liga", "champions league": "Champions League",
            "uefa champions league": "Champions League", "copa del rey": "Copa del Rey", "europa league": "Europa League"}
 TEGEN_ES = {"atlético de madrid": "Atlético Madrid", "rc deportivo": "Deportivo La Coruña", "celta": "Celta de Vigo", "racing": "Racing Santander"}
