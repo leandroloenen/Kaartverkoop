@@ -99,7 +99,8 @@ def parse_hull_artikel(tekst, club="hull-city", bron=""):
 
 
 def haal_hull(pagina, test, sleutel="hull-city"):
-    return _uit_artikelen(sleutel, parse_hull_artikel, "HULL", [pagina, "https://www.wearehullcity.co.uk/news/2026/november/02/ticket-details-totthenham-hotspur-h-26-27/"],
+    return _uit_artikelen(sleutel, parse_hull_artikel, "HULL", [pagina, "https://www.wearehullcity.co.uk/news/2026/november/02/ticket-details-totthenham-hotspur-h-26-27/",
+                                   "https://www.wearehullcity.co.uk/news/2026/november/24/ticket-details-leeds-united-h-26-27/"],
                           r"/news/\d{4}/[a-z]+/\d+/ticket-(?:details|update)-[a-z0-9-]*-h(?:-[a-z0-9-]*)?/?$")
 
 
@@ -166,7 +167,7 @@ def haal_sunderland(pagina, test, sleutel="sunderland"):
 
 # ---------------------------------------------------------------- Ipswich Town
 IP_KOP = re.compile(r"^TICKET DETAILS\s*\|\s*(.+?)\s*\(H\)\s*$", re.I | re.M)
-IP_AFTRAP = re.compile(r"\bH\s+(\d{1,2}):(\d{2})\s+" + DAG3 + r"\s+(\d{1,2})\s+([A-Za-z]{3})", re.S)
+IP_AFTRAP = re.compile(r"\bH\s+(\d{1,2}):(\d{2})\s*" + DAG3 + r"\s+(\d{1,2})\s+([A-Za-z]{3})", re.S)
 IP_BALLOT = re.compile(r"ballot[^.]{0,120}?open from\s+(\d{1,2})(?:[.:](\d{2}))?\s*(am|pm)\s+on\s+" + DAGEN + r",?\s+" + MD, re.I)
 IP_SUCCES = re.compile(r"ballot[^.]{0,200}?commence from\s+" + DAGEN + r",?\s+" + MD, re.I | re.S)
 IP_ALGEMEEN = re.compile(r"from\s+" + DAGEN + r",?\s+" + MD + r",?\s+at\s+(\d{1,2})(?:[.:](\d{2}))?\s*(am|pm)", re.I)
@@ -177,7 +178,11 @@ def parse_ipswich_artikel(tekst, club="ipswich-town", bron=""):
     a = IP_AFTRAP.search(tekst)
     if not k or not a:
         return None
-    aftrap = moment(a.group(3), a.group(4), int(a.group(1)), int(a.group(2)), terug=20)
+    uur_a, min_a = int(a.group(1)), int(a.group(2))
+    ko = re.search(r"kick(?:ing)?[- ]off(?: at)?\s+(?:is\s+)?(\d{1,2})(?:[.:](\d{2}))?\s*(am|pm)", tekst, re.I) or re.search(r"kicking off at\s+(\d{1,2})(?:[.:](\d{2}))?\s*(am|pm)", tekst, re.I)
+    if ko:  # de kop toont de tijd in de tijdzone van wie de pagina opent; de lopende tekst is altijd Engelse tijd
+        uur_a, min_a = uur(ko.group(1), ko.group(2), ko.group(3))
+    aftrap = moment(a.group(3), a.group(4), uur_a, min_a, terug=20)
     if not aftrap or not toekomst(aftrap):
         return None
     fases = []
@@ -205,8 +210,8 @@ def parse_ipswich_artikel(tekst, club="ipswich-town", bron=""):
 
 
 def haal_ipswich(pagina, test, sleutel="ipswich-town"):
-    return _uit_artikelen(sleutel, parse_ipswich_artikel, "IPSWICH", [pagina],
-                          r"/news/\d{4}/[a-z]+/\d+/[a-z0-9-]*ticket-details[a-z0-9-]*/?$")
+    return _uit_artikelen(sleutel, parse_ipswich_artikel, "IPSWICH", [pagina, "https://www.itfc.co.uk/news/2026/november/30/ballot-info---coventry-city--h-/"],
+                          r"/news/\d{4}/[a-z]+/\d+/[a-z0-9-]*(?:ticket-details|ballot-info)[a-z0-9-]*/?$")
 
 
 # ---------------------------------------------------------------- Crystal Palace
