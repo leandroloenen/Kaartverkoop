@@ -116,7 +116,7 @@ def parse_ajax(tekst, club="ajax", comp="Eredivisie", bron=""):
         status = los.group(2).strip().lower() if los else ""
         club_card = "club card-verplichting" in blok.lower()
         if "uitverkocht" in status:
-            noot, nu, info = NOOT_UITVERKOCHT, False, True
+            noot, nu, info = NOOT_UITVERKOCHT, False, False
         elif status.startswith(("open", "beschikbaar")):
             noot, nu, info = "Losse kaarten zijn nu te koop.", True, False
         else:
