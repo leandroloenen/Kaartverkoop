@@ -6,12 +6,14 @@ Teksten per club staan in clubs_info/<sleutel>.md (Nederlands) en clubs_info_en/
 tips_info en pagina_info. Een Engelse pagina zonder vertaalde tekst laat die tekst weg; er komt nooit Nederlands op een Engelse pagina.
 """
 import datetime
+import hashlib
 import html
 import json
 import os
 import re
 import sys
 import unicodedata
+from urllib.parse import quote
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
@@ -76,7 +78,7 @@ TXT = {
         "club_officieel": 'Officiële tickets koop je op <a href="{url}" rel="noopener">de ticketsite van {naam}</a>.',
         "bron_lbl": "Bron", "meld_club": "\U0001F514 Mail mij zodra er een nieuw verkoopmoment van {naam} bekend is", "meld_wed": "\U0001F514 Mail mij als het verkoopmoment bekend is",
         "meld_email": "Je e-mailadres", "meld_knop": "Meld mij aan", "meld_akkoord": 'Ik ga akkoord met de <a href="{privacy}">privacyverklaring</a>. Je krijgt direct een korte e-mail ter bevestiging van je aanmelding.',
-        "meld_ok": "Gelukt! Je bent aangemeld. Je krijgt direct een korte bevestiging per e-mail (kijk eventueel ook in je spam). Je hoeft niets aan te klikken.", "meld_fout": "Aanmelden is niet gelukt. Controleer je e-mailadres en probeer het later opnieuw.", "meld_druk": "Je hebt vandaag al vaak geprobeerd. Probeer het morgen opnieuw.", "faq": "Veelgestelde vragen", "faq_q": "Wanneer gaat de kaartverkoop van {naam} open?",
+        "meld_ok": "Gelukt! Je bent aangemeld. Je krijgt direct een korte bevestiging per e-mail (kijk eventueel ook in je spam). Je hoeft niets aan te klikken.", "meld_fout": "Aanmelden is niet gelukt. Controleer je e-mailadres en probeer het later opnieuw.", "meld_druk": "Je hebt vandaag al vaak geprobeerd. Probeer het morgen opnieuw.", "faq": "Veelgestelde vragen", "ics_knop": "Zet de verkoopmomenten van {naam} in je agenda", "ics_uitleg": "Je agenda vult zichzelf aan zodra er nieuwe verkoopmomenten bekend zijn.", "ics_naam": "Kaartverkoop {naam}", "ics_titel": "Kaartverkoop {naam} – {tegen}: {fase}", "klopt_niet": "Klopt dit niet?", "fb_subj": "Klopt niet: {club} – {tegen} ({datum})", "fb_body": "Wat klopt er niet?\n\n\n(Wedstrijd: {club} – {tegen}, {datum})", "fav_label": "Alleen mijn clubs", "faq_q": "Wanneer gaat de kaartverkoop van {naam} open?",
         "ant_volgende": "De eerstvolgende bekende verkoopstart is {datum}: {label} voor {naam} – {tegen}.",
         "ant_open": "Voor een of meer thuiswedstrijden van {naam} is de verkoop al open. Zie de lijst hierboven.",
         "ant_geen": "Er is op dit moment geen verkoopstart voor {naam} bekend. Wij werken dit overzicht dagelijks bij.",
@@ -206,7 +208,7 @@ TXT = {
         "club_officieel": 'You can buy official tickets on <a href="{url}" rel="noopener">the {naam} ticket site</a>.',
         "bron_lbl": "Source", "meld_club": "\U0001F514 E-mail me when a new ticket sale moment for {naam} is known", "meld_wed": "\U0001F514 E-mail me when the sale moment is known",
         "meld_email": "Your e-mail address", "meld_knop": "Sign me up", "meld_akkoord": 'I agree to the <a href="{privacy}">privacy policy</a>. You will get a short confirmation e-mail right away.',
-        "meld_ok": "Done! You're signed up. You'll get a short confirmation e-mail right away (check your spam folder too). You don't need to click anything.", "meld_fout": "Signing up failed. Check your e-mail address and try again later.", "meld_druk": "You have already tried many times today. Please try again tomorrow.", "faq": "Frequently asked questions", "faq_q": "When do {naam} ticket sales open?",
+        "meld_ok": "Done! You're signed up. You'll get a short confirmation e-mail right away (check your spam folder too). You don't need to click anything.", "meld_fout": "Signing up failed. Check your e-mail address and try again later.", "meld_druk": "You have already tried many times today. Please try again tomorrow.", "faq": "Frequently asked questions", "ics_knop": "Add the {naam} ticket sale moments to your calendar", "ics_uitleg": "Your calendar fills itself as new sale moments become known.", "ics_naam": "Ticket sales {naam}", "ics_titel": "Ticket sale {naam} – {tegen}: {fase}", "klopt_niet": "Something wrong?", "fb_subj": "Something wrong: {club} – {tegen} ({datum})", "fb_body": "What is wrong?\n\n\n(Match: {club} – {tegen}, {datum})", "fav_label": "Only my clubs", "faq_q": "When do {naam} ticket sales open?",
         "ant_volgende": "The next known sale start is {datum}: {label} for {naam} – {tegen}.",
         "ant_open": "For one or more home matches of {naam}, sales are already open. See the list above.",
         "ant_geen": "No sale start is known for {naam} at the moment. We update this overview daily.",
@@ -325,7 +327,7 @@ KL_CSS = (".kl{display:inline-block;width:.9em;height:.9em;border-radius:50%;mar
           ".ticket>.kband{border-radius:0;margin:0;box-shadow:none}"
           ".label.nu,.st-nu{background:#1b7f4b;color:#fff;border-color:#1b7f4b}.st-nu::before{color:#fff}"
           ".label.info,.st-volgt{background:#fff1cf;color:#6b4700;border-color:#e8a500}.st-volgt::before{color:#e8a500}"
-          ".badge{background:#1b7f4b;color:#fff;border-radius:99px;padding:1px 9px}"
+          ".badge,.ph .badge{background:#1b7f4b;color:#fff;border-radius:99px;padding:1px 9px}"
           "@media (prefers-color-scheme:dark){.kl,.kband{box-shadow:inset 0 0 0 1px rgba(255,255,255,.45)}.ticket>.kband{box-shadow:none}"
           ".label.info,.st-volgt{background:#3b2f0d;color:#f6d98a;border-color:#a87b0a}}")
 KL_CSS_INDEX = "/*DONKER*/@media (prefers-color-scheme:dark){a:not([class]){color:#9db8ff}}"
@@ -534,6 +536,12 @@ def kaartje(w, club_naam, club_url, vandaag, href=None, meld_club=None, club_pag
         noot += f'<div class="mute" style="font-size:.85rem">{tr("bron_lbl")}: <a href="{e(w["bron"])}" rel="noopener nofollow">{e(bron_dom)}</a></div>'
     if club_pag:
         noot += f'<div class="mute" style="font-size:.85rem"><a href="{e(club_pag)}">{e(tr("club_pagina", naam=club_naam))}</a></div>'
+    if CFG.get("email"):
+        _d = w["aftrap"][:10]
+        _mail = (f'mailto:{CFG["email"]}?subject=' + quote(tr("fb_subj", club=club_naam, tegen=w["tegen"], datum=_d))
+                 + "&body=" + quote(tr("fb_body", club=club_naam, tegen=w["tegen"], datum=_d)))
+        noot += (f'<div class="mute" style="font-size:.85rem"><a data-ev="klopt_niet_klik" data-club="{e(w.get("club", ""))}" '
+                 f'href="{e(_mail)}">{e(tr("klopt_niet"))}</a></div>')
     if meld_club and w.get("info") and not w.get("fases") and not w.get("nu"):
         noot += melding_formulier(meld_club, club_naam, w["tegen"], w["aftrap"][:10])
     titel = f'{bol(w.get("club", ""))}{e(club_naam)} – {e(w["tegen"])}'
@@ -569,8 +577,72 @@ def hreflang_tags(pad, alt_pad):
 MELD_JS = """<script>(function(){var h=location.hash;if(h.indexOf("#meld")===0){var d=document.getElementById(h.slice(1));if(d){d.open=true;d.scrollIntoView()}}})();document.addEventListener("submit",function(ev){var f=ev.target;if(!f.classList||!f.classList.contains("meld"))return;ev.preventDefault();
 var s=f.querySelector(".meld-status"),b=f.querySelector("button");b.disabled=true;
 fetch(f.dataset.url+"/aanmelden",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({email:f.querySelector("input[type=email]").value,club:f.dataset.club,naam:f.dataset.naam,tegen:f.dataset.tegen,datum:f.dataset.datum,taal:f.dataset.taal,website:f.querySelector(".hp").value})})
-.then(function(r){if(r.ok){s.textContent=f.dataset.ok;f.querySelector("input[type=email]").value=""}else{s.textContent=r.status==429?f.dataset.druk:f.dataset.fout;b.disabled=false}})
+.then(function(r){if(r.ok){if(window.ftsEvent)ftsEvent("aanmelding_gelukt",{club:f.dataset.club});s.textContent=f.dataset.ok;f.querySelector("input[type=email]").value=""}else{s.textContent=r.status==429?f.dataset.druk:f.dataset.fout;b.disabled=false}})
 .catch(function(){s.textContent=f.dataset.fout;b.disabled=false})});</script>"""
+
+
+ICS_STAMP = "20260101T000000Z"
+
+
+def _ics_tekst(t):
+    return str(t).replace("\\", "\\\\").replace(";", "\\;").replace(",", "\\,").replace("\n", "\\n")
+
+
+def _ics_vouw(regel):
+    """Regels in een agendabestand mogen maximaal 75 bytes lang zijn; langere regels worden gevouwen."""
+    b = regel.encode("utf-8")
+    if len(b) <= 75:
+        return regel
+    delen, eerste = [], True
+    while b:
+        n = 75 if eerste else 74
+        stuk = b[:n]
+        while True:
+            try:
+                tekst = stuk.decode("utf-8")
+                break
+            except UnicodeDecodeError:
+                stuk = stuk[:-1]
+        delen.append(tekst if eerste else " " + tekst)
+        b = b[len(stuk):]
+        eerste = False
+    return "\r\n".join(delen)
+
+
+def maak_ics(k, naam, wedstrijden, pagina_url):
+    """Agendabestand (.ics) met alle bekende verkoopmomenten van een club; bezoekers kunnen zich erop abonneren."""
+    grens = vandaag_ics() - datetime.timedelta(days=1)
+    regels = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//Football Ticket Scout//NL", "CALSCALE:GREGORIAN", "METHOD:PUBLISH",
+              "X-WR-CALNAME:" + _ics_tekst(tr("ics_naam", naam=naam)), "X-WR-TIMEZONE:Europe/Amsterdam",
+              "REFRESH-INTERVAL;VALUE=DURATION:P1D", "X-PUBLISHED-TTL:P1D"]
+    n = 0
+    for w in sorted(wedstrijden, key=lambda x: x["aftrap"]):
+        for i, f in enumerate(sorted(w.get("fases", []), key=lambda x: x[1])):
+            start = aware(f[1])
+            if start < grens:
+                continue
+            label = f[2] if len(f) > 2 and f[2] else f[0]
+            titel = tr("ics_titel", naam=naam, tegen=w["tegen"], fase=label)
+            uid = f"{k}-{w['aftrap'][:10]}-{f[0]}-{i}@footballticketscout.com"
+            beschr = f"{label}. {naam} – {w['tegen']} ({w['comp']}, {datum(w['aftrap'])}). {pagina_url}"
+            regels += ["BEGIN:VEVENT", "UID:" + uid, "DTSTAMP:" + ICS_STAMP]
+            if len(f[1]) <= 10:
+                dag_ = start.date()
+                regels += [f"DTSTART;VALUE=DATE:{dag_:%Y%m%d}", f"DTEND;VALUE=DATE:{dag_ + datetime.timedelta(days=1):%Y%m%d}"]
+            else:
+                u = start.astimezone(datetime.timezone.utc)
+                regels += [f"DTSTART:{u:%Y%m%dT%H%M%SZ}", f"DTEND:{u + datetime.timedelta(minutes=15):%Y%m%dT%H%M%SZ}"]
+            regels += ["SUMMARY:" + _ics_tekst(titel), "DESCRIPTION:" + _ics_tekst(beschr), "URL:" + pagina_url]
+            if len(f[1]) > 10:
+                regels += ["BEGIN:VALARM", "ACTION:DISPLAY", "DESCRIPTION:" + _ics_tekst(titel), "TRIGGER:-PT30M", "END:VALARM"]
+            regels.append("END:VEVENT")
+            n += 1
+    regels.append("END:VCALENDAR")
+    return "\r\n".join(_ics_vouw(r) for r in regels) + "\r\n", n
+
+
+def vandaag_ics():
+    return datetime.datetime.now(NL)
 
 
 def melding_formulier(club, naam, tegen="", datum="", privacy="../../privacy/", titel=""):
@@ -675,6 +747,51 @@ def patch_index_donker(s):
     return s.replace("</style>", KL_CSS_INDEX + "</style>", 1)
 
 
+INDEX_EXTRA_JS = r"""function favs(){try{return JSON.parse(localStorage.getItem("fts_fav")||"[]")}catch(e){return []}}
+function favSet(a){try{localStorage.setItem("fts_fav",JSON.stringify(a))}catch(e){}}
+function favOk(k){const c=document.getElementById("fFav");return !(c&&c.checked)||favs().indexOf(k)>=0}
+function favKnop(k){const a=favs().indexOf(k)>=0;return `<button type="button" class="fav${a?" aan":""}" data-fav="${k}" data-ev="favoriet_klik" data-club="${k}" aria-pressed="${a}" title="${LANG==="en"?"Follow this club":"Volg deze club"}">${a?"\u2605":"\u2606"}</button>`}
+const FB_MAIL="__MAIL__";
+function fbLink(c,w){if(!FB_MAIL)return "";const t=c.naam+" \u2013 "+w.tegen+" ("+w.aftrap.slice(0,10)+")";const en=LANG==="en";
+  const sub=(en?"Something wrong: ":"Klopt niet: ")+t, body=(en?"What is wrong?\n\n\n(Match: ":"Wat klopt er niet?\n\n\n(Wedstrijd: ")+t+")";
+  return `<a class="fb" data-ev="klopt_niet_klik" data-club="${w.club}" href="mailto:${FB_MAIL}?subject=${encodeURIComponent(sub)}&body=${encodeURIComponent(body)}">${en?"Something wrong?":"Klopt dit niet?"}</a>`}
+const LIMIET=30;/*EXTRA*/
+"""
+INDEX_EXTRA_CSS = ".fav{background:none;border:0;font-size:1.15rem;line-height:1;cursor:pointer;color:var(--mute);margin-left:8px;padding:0 2px;vertical-align:middle}.fav.aan{color:var(--accent)}.fav:hover{color:var(--accent)}.meer{text-align:center;margin:18px 0}.meer button{font:inherit;font-weight:600;padding:10px 22px;border-radius:10px;border:2px solid var(--ink);background:var(--card);color:var(--ink);cursor:pointer}.foot a.fb{color:var(--mute);font-size:.85rem}"
+
+
+def patch_index_extra(s, taal, mail):
+    """Hoofdpagina: eerst 30 kaarten met 'toon meer', ster voor 'Mijn clubs' (alleen in de browser van de bezoeker) en 'Klopt dit niet?'-link. Mag vaker draaien."""
+    if "/*EXTRA*/" in s:
+        return s
+    vervangingen = [
+        ("${wedKop(c,r.w,af)}</div>", "${wedKop(c,r.w,af)}${favKnop(r.w.club)}</div>"),
+        ("${clubLink(c)}</div></div>", "${clubLink(c)}${fbLink(c,r.w)}</div></div>"),
+        ("  rijen.forEach(r=>{\n    const c=CLUBS[r.w.club]", "  (window.fts_alles?rijen:rijen.slice(0,LIMIET)).forEach(r=>{\n    const c=CLUBS[r.w.club]"),
+        ("  if(!html) html=", "  const fc0=document.getElementById(\"fFav\");\n  if(rijen.length>LIMIET&&!window.fts_alles) html+=`<p class=\"meer\"><button type=\"button\" id=\"meer\">${LANG===\"en\"?\"Show more\":\"Toon meer\"} (${rijen.length-LIMIET})</button></p>`;\n"
+         "  if(!html&&fc0&&fc0.checked&&!favs().length) html=`<p class=\"empty\">${LANG===\"en\"?\"You have not picked any clubs yet. Tap the star next to a match to follow a club.\":\"Je hebt nog geen clubs gekozen. Klik op de ster bij een wedstrijd om een club te volgen.\"}</p>`;\n  if(!html) html="),
+        ("  $(\"list\").innerHTML=html;", "  $(\"list\").innerHTML=html;\n  const mb=$(\"meer\");if(mb)mb.onclick=()=>{window.fts_alles=true;toon()};\n"
+         "  document.querySelectorAll(\".fav\").forEach(b=>b.onclick=()=>{const k=b.dataset.fav,a=favs(),i=a.indexOf(k);if(i>=0)a.splice(i,1);else a.push(k);favSet(a);toon()});"),
+        ("WEDSTRIJDEN.filter(w=>CLUBS[w.club]&&", "WEDSTRIJDEN.filter(w=>CLUBS[w.club]&&favOk(w.club)&&"),
+        ("[\"fComp\",\"fClub\",\"fPast\",\"fVan\",\"fTot\"].forEach(i=>$(i).addEventListener(\"change\",toon));",
+         "[\"fComp\",\"fClub\",\"fPast\",\"fVan\",\"fTot\",\"fFav\"].forEach(i=>$(i).addEventListener(\"change\",()=>{window.fts_alles=false;if(i===\"fFav\"){try{localStorage.setItem(\"fts_favaan\",$(i).checked?\"1\":\"0\")}catch(e){}}toon()}));\n"
+         "try{if(localStorage.getItem(\"fts_favaan\")===\"1\"&&favs().length)$(\"fFav\").checked=true}catch(e){}"),
+    ]
+    for oud, nieuw in vervangingen:
+        if oud not in s:
+            print("LET OP: onderdeel voor Mijn clubs/toon meer niet gevonden op de hoofdpagina:", oud[:50])
+            return s
+    for oud, nieuw in vervangingen:
+        s = s.replace(oud, nieuw, 1)
+    anker = re.search(r'id="fPast">[^<]*</label>', s)
+    if not anker or "function toon(){" not in s:
+        print("LET OP: filter 'Alleen mijn clubs' niet op de hoofdpagina gezet")
+        return s
+    s = s[:anker.end()] + f'<label class="chk"><input type="checkbox" id="fFav"> {e(TXT["nl"]["fav_label"])}</label>' + s[anker.end():]
+    s = s.replace("function toon(){", INDEX_EXTRA_JS.replace("__MAIL__", e(mail or "")) + "function toon(){", 1)
+    return s.replace("</style>", INDEX_EXTRA_CSS + "</style>", 1)
+
+
 def patch_index_meld(s):
     """Zet op de hoofdpagina bij 'Verkoopinfo volgt' een knop die naar het meldingenformulier op de clubpagina springt."""
     if "function meldKnop" in s:
@@ -702,7 +819,90 @@ def faq_html(faq):
     return f"<h2>{tr('faq')}</h2>" + "".join(f"<h3>{e(v)}</h3><p>{e(a)}</p>" for v, a in faq)
 
 
-def pagina(titel, beschrijving, pad, inhoud, jsonld="", nav="", actief="", alt_pad="=", terug=True):
+PAGINA_HASH = {}   # (taal, pad) -> vingerafdruk van de inhoud, voor de lastmod in de sitemap
+
+
+def hash_voor_sitemap(html_):
+    """Vingerafdruk van een pagina zonder de datum van vandaag, zodat alleen echte wijzigingen een nieuwe lastmod geven."""
+    nu = datetime.datetime.now(NL)
+    iso = nu.date().isoformat()
+    tekst = html_.replace(iso, "").replace(datum(iso, False), "")
+    return hashlib.md5(tekst.encode("utf-8")).hexdigest()
+
+
+OG_MAP = ROOT / "og"
+OG_VERSIE = "1"
+OG_HTML = """<!DOCTYPE html><html><body style="margin:0;width:1200px;height:630px;background:#f3f1ec;font-family:Inter,'Segoe UI','Helvetica Neue',Arial,'DejaVu Sans',sans-serif;color:#14213d;position:relative;overflow:hidden">
+<div style="height:36px;background:__BAND__"></div>
+<div style="padding:70px 80px 0">
+<div style="display:flex;align-items:center;gap:40px"><div style="width:160px;height:160px;border-radius:50%;background:__CSS__;box-shadow:inset 0 0 0 5px rgba(0,0,0,.25);flex:none"></div>
+<div style="font-size:__GROOT__px;font-weight:800;line-height:1.05">__NAAM__</div></div>
+<div style="margin-top:60px;font-size:48px;font-weight:700;color:#5b6378">Kaartverkoop &middot; Ticket sales</div>
+<div style="margin-top:14px;font-size:34px;color:#5b6378">Wanneer gaat de verkoop open? &middot; When do tickets go on sale?</div></div>
+<div style="position:absolute;left:80px;bottom:62px;font-size:36px;font-weight:800">__SITE__</div>
+<div style="position:absolute;right:80px;bottom:64px;font-size:30px;color:#5b6378">footballticketscout.com</div>
+<div style="position:absolute;left:0;right:0;bottom:0;height:36px;background:__BAND__"></div></body></html>"""
+
+
+def maak_og_afbeeldingen(namen, sitenaam):
+    """Maak per club een plaatje (1200x630) voor als een pagina wordt gedeeld. Alleen nieuwe of gewijzigde plaatjes worden gemaakt."""
+    OG_MAP.mkdir(exist_ok=True)
+    try:
+        stempels = json.loads((OG_MAP / "_stempel.json").read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        stempels = {}
+    alle = {"site": (sitenaam, None)}
+    alle.update(namen)
+    te_maken = []
+    for sl, (naam, k) in alle.items():
+        css = KLEUR.get(k, "#e8a500" if k is None else "#14213d")
+        band = KLEUR_BAND.get(k, css)
+        stempel = hashlib.md5(f"{OG_VERSIE}|{naam}|{css}|{band}".encode("utf-8")).hexdigest()
+        if stempels.get(sl) != stempel or not (OG_MAP / f"{sl}.png").exists():
+            te_maken.append((sl, naam, css, band, stempel))
+        else:
+            OG_BESCHIKBAAR.add(sl)
+    if not te_maken:
+        return 0
+    try:
+        from playwright.sync_api import sync_playwright
+    except ImportError:
+        print("LET OP: deelplaatjes niet gemaakt (Playwright ontbreekt)")
+        return 0
+    gemaakt = 0
+    with sync_playwright() as pw:
+        browser = pw.chromium.launch()
+        try:
+            pagina_ = browser.new_page(viewport={"width": 1200, "height": 630})
+            for sl, naam, css, band, stempel in te_maken:
+                groot = 100 if len(naam) <= 16 else 84 if len(naam) <= 22 else 68
+                inhoud_ = (OG_HTML.replace("__BAND__", band).replace("__CSS__", css).replace("__GROOT__", str(groot))
+                           .replace("__NAAM__", e(naam)).replace("__SITE__", e(sitenaam)))
+                pagina_.set_content(inhoud_)
+                pagina_.screenshot(path=str(OG_MAP / f"{sl}.png"), type="png")
+                stempels[sl] = stempel
+                OG_BESCHIKBAAR.add(sl)
+                gemaakt += 1
+        finally:
+            browser.close()
+    (OG_MAP / "_stempel.json").write_text(json.dumps(stempels, ensure_ascii=False, indent=0, sort_keys=True), encoding="utf-8")
+    return gemaakt
+
+
+def og_tags(club_slug):
+    """Plaatje en kaarttype voor als de pagina wordt gedeeld (WhatsApp, Facebook, LinkedIn, X)."""
+    naam_bestand = club_slug if club_slug and club_slug in OG_BESCHIKBAAR else "site"
+    if naam_bestand not in OG_BESCHIKBAAR:
+        return ""
+    url = f"{CFG['basis']}/og/{naam_bestand}.png"
+    return (f'<meta property="og:image" content="{e(url)}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">'
+            f'<meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="{e(url)}">')
+
+
+OG_BESCHIKBAAR = set()
+
+
+def pagina(titel, beschrijving, pad, inhoud, jsonld="", nav="", actief="", alt_pad="=", terug=True, og_club=None):
     """Een volledige pagina. 'pad' is het adres binnen de taalmap (bijvoorbeeld club/ajax/); alt_pad hetzelfde in de andere taal."""
     alt = pad if alt_pad == "=" else alt_pad
     prefix = prefix_van(pad)
@@ -710,15 +910,17 @@ def pagina(titel, beschrijving, pad, inhoud, jsonld="", nav="", actief="", alt_p
     PAGINAS.append((TAAL, pad, alt))
     terugregel = f'<a class="terug" href="{prefix or "./"}">{tr("terug")}</a>\n' if terug else ""
     tijdnoot = f'<p class="mute" style="margin-top:1.4em">{tr("tijdnoot")}</p>' if tr("tijdnoot") else ""
-    return f"""<!DOCTYPE html>
+    uit = f"""<!DOCTYPE html>
 <html lang="{TAAL}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{e(titel)}</title><meta name="description" content="{e(beschrijving)}"><link rel="canonical" href="{e(canonical)}">{hreflang_tags(pad, alt)}
-<meta property="og:title" content="{e(titel)}"><meta property="og:description" content="{e(beschrijving)}"><meta property="og:type" content="website"><meta property="og:url" content="{e(canonical)}">
+<meta property="og:title" content="{e(titel)}"><meta property="og:description" content="{e(beschrijving)}"><meta property="og:type" content="website"><meta property="og:url" content="{e(canonical)}">{og_tags(og_club)}
 <style>{CSS}\n{MENU_CSS}{KL_CSS}</style>{jsonld}{analytics_tag(prefix)}</head><body>{menu(prefix, actief, pad, alt)}<main>
 {terugregel}{inhoud}
 {nav}
 <footer class="mute">{voet(prefix)}{tr("disclaimer")}{tijdnoot}</footer>
 </main></body></html>"""
+    PAGINA_HASH[(TAAL, pad)] = hash_voor_sitemap(uit)
+    return uit
 
 
 def contact_html():
@@ -774,7 +976,7 @@ def _privacy_basis(bijgewerkt):
 <h2>Welke gegevens verwerken wij?</h2>
 <p>Op deze site kun je geen account aanmaken en geen formulieren invullen. Wij vragen je dus niet om persoonsgegevens.</p>
 <ul>
-<li><strong>Instellingen op je eigen apparaat.</strong> Je keuze over cookies bewaart je browser op je eigen apparaat. Dat wordt niet naar ons gestuurd.</li>
+<li><strong>Instellingen op je eigen apparaat.</strong> Je keuze over cookies en, als je die gebruikt, je favoriete clubs ("Mijn clubs") bewaart je browser op je eigen apparaat. Dat wordt niet naar ons gestuurd.</li>
 <li><strong>Bezoekersstatistieken (alleen met toestemming).</strong> Als je op "Accepteren" klikt, gebruiken wij Google Analytics om te zien welke pagina's worden bezocht. Google plaatst daarvoor cookies (<code>_ga</code> en <code>_ga_…</code>) en verwerkt gegevens zoals je IP-adres, apparaat- en browsergegevens, een globale locatie en de pagina's die je bekijkt. In onze rapporten zien wij alleen samengevatte cijfers en geen IP-adressen. Klik je op "Weigeren", dan wordt Google Analytics niet geladen en meten wij niets.</li>
 <li><strong>Hosting.</strong> Deze site wordt aangeboden via GitHub Pages. Om de site te kunnen tonen verwerkt GitHub technische gegevens, zoals je IP-adres, in zijn serverlogboeken. Ons domein wordt beheerd bij Cloudflare.</li>
 </ul>
@@ -797,7 +999,7 @@ def _privacy_basis(bijgewerkt):
 <h2>Which data do we process?</h2>
 <p>On this site you cannot create an account or fill in forms. We therefore do not ask you for personal data.</p>
 <ul>
-<li><strong>Settings on your own device.</strong> Your browser stores your choice about cookies on your own device. This is not sent to us.</li>
+<li><strong>Settings on your own device.</strong> Your browser stores your choice about cookies and, if you use it, your favourite clubs ("My clubs") on your own device. This is not sent to us.</li>
 <li><strong>Visitor statistics (only with consent).</strong> If you click "Accept", we use Google Analytics to see which pages are visited. Google places cookies for this (<code>_ga</code> and <code>_ga_…</code>) and processes data such as your IP address, device and browser data, an approximate location and the pages you view. In our reports we only see summarised figures and no IP addresses. If you click "Decline", Google Analytics is not loaded and we do not measure anything.</li>
 <li><strong>Hosting.</strong> This site is served through GitHub Pages. To show the site, GitHub processes technical data, such as your IP address, in its server logs. Our domain is managed at Cloudflare.</li>
 </ul>
@@ -906,6 +1108,7 @@ INDEX_EN = [
     ('aria-label="Competitie"><option value="">Alle competities</option>', 'aria-label="Competition"><option value="">All competitions</option>'),
     ('aria-label="Club"><option value="">Alle clubs</option>', 'aria-label="Club"><option value="">All clubs</option>'),
     (" Toon al gestarte verkoop", " Show sales that already started"),
+    (" Alleen mijn clubs</label>", " Only my clubs</label>"),
     ('Wedstrijd tussen <input type="date" id="fVan" aria-label="Vanaf datum"> en <input type="date" id="fTot" aria-label="Tot en met datum">',
      'Match between <input type="date" id="fVan" aria-label="From date"> and <input type="date" id="fTot" aria-label="Until date">'),
 ]
@@ -1399,7 +1602,16 @@ def bouw_taal(taal, data, tips, index_bron, vandaag, bijgewerkt):
         sc = schatting.get(k)
         if sc and sc["n"] >= 2:
             antwoord += tr("ant_schatting", naam=naam, mediaan=sc["mediaan"], n=sc["n"])
-        inhoud = f"{kband(k)}<h1>{bol(k)}{e(tr('club_h1', naam=naam))}</h1><p><strong>{e(antwoord)}</strong></p><p>{e(tr('club_intro', naam=naam, datum=datum(vandaag.date().isoformat(), False)))}</p>{melding_formulier(k, naam)}{MELD_JS if CFG.get("meldingen_url") else ""}"
+        ics_naam = "kaartverkoop.ics" if taal == "nl" else "ticket-sales.ics"
+        ics_pad = f"club/{slugs[k]}/"
+        ics_url = f"{basis_taal()}/{ics_pad}"
+        ics_tekst, ics_n = maak_ics(k, naam, toekomst[k], ics_url)
+        (UIT / ics_pad).mkdir(parents=True, exist_ok=True)
+        with open(UIT / ics_pad / ics_naam, "w", encoding="utf-8", newline="") as _f:
+            _f.write(ics_tekst)
+        ics_blok = (f'<p class="ics"><a data-ev="agenda_abonnement" data-club="{e(k)}" href="webcal://{ics_url.split("://", 1)[1]}{ics_naam}">\U0001F4C5 '
+                    f'{e(tr("ics_knop", naam=naam))}</a> <span class="mute">(<a data-ev="agenda_download" data-club="{e(k)}" href="{ics_naam}" download>download</a>) {e(tr("ics_uitleg"))}</span></p>')
+        inhoud = f"{kband(k)}<h1>{bol(k)}{e(tr('club_h1', naam=naam))}</h1><p><strong>{e(antwoord)}</strong></p><p>{e(tr('club_intro', naam=naam, datum=datum(vandaag.date().isoformat(), False)))}</p>{melding_formulier(k, naam)}{ics_blok}{MELD_JS if CFG.get("meldingen_url") else ""}"
         zo_html, zo_faq = zo_werkt_html(k, naam)
         inhoud += f"<h2>{tr('club_h2_wedstrijden')}</h2>" + "".join(kaartje(w, naam, club.get("url", ""), vandaag, href=(f"../../wedstrijd/{WED_SLUG[(k, w['aftrap'][:10])]}/" if (k, w["aftrap"][:10]) in WED_SLUG else None), meld_club=k) for w in wedstrijden)
         if club.get("url"):
@@ -1435,7 +1647,7 @@ def bouw_taal(taal, data, tips, index_bron, vandaag, bijgewerkt):
             beschrijving = tr("club_beschr_volgende", naam=naam, datum=datum(volgende[1][1]), label=volgende[1][2])
             if len(beschrijving) > 160:
                 beschrijving = beschrijving[:157].rsplit(" ", 1)[0] + "..."
-        schrijf(pad, pagina(tr("club_titel", naam=naam, site=sitenaam), beschrijving, pad, inhoud, jsonld, nav_html("../../"), "clubs"))
+        schrijf(pad, pagina(tr("club_titel", naam=naam, site=sitenaam), beschrijving, pad, inhoud, jsonld, nav_html("../../"), "clubs", og_club=slugs[k]))
 
     # ---------- wedstrijdpagina's (alle komende thuiswedstrijden, ook als het verkoopmoment nog niet bekend is)
     wmap = UIT / "wedstrijd"
@@ -1493,7 +1705,7 @@ def bouw_taal(taal, data, tips, index_bron, vandaag, bijgewerkt):
                    (tr("faq_q_wed_koop", club=naam, tegen=w["tegen"]), tr("faq_a_koop", naam=naam))]
             inhoud += faq_html(faq)
             jsonld += seo_ld(f"{basis_taal()}/{pad}", tr("wed_titel", club=naam, tegen=w["tegen"], site=sitenaam), vandaag.date().isoformat(), faq)
-            schrijf(pad, pagina(tr("wed_titel", club=naam, tegen=w["tegen"], site=sitenaam), beschrijving, pad, inhoud, jsonld, nav_html("../../"), "clubs"))
+            schrijf(pad, pagina(tr("wed_titel", club=naam, tegen=w["tegen"], site=sitenaam), beschrijving, pad, inhoud, jsonld, nav_html("../../"), "clubs", og_club=slugs[k]))
     # Pagina's van wedstrijden die niet meer in de lijst staan (gespeeld of verwijderd): stuur door naar de clubpagina
     if wmap.exists():
         for oud in sorted(p for p in wmap.iterdir() if p.is_dir() and p.name not in gebouwd):
@@ -1598,7 +1810,7 @@ def bouw_taal(taal, data, tips, index_bron, vandaag, bijgewerkt):
         PAGINAS.append((taal, "", ""))
         basis_t = basis_taal()
         titel_hoofd = tr("home_titel", site=sitenaam)
-        seo = (f'<!--SEO--><meta name="description" content="{e(tr("home_beschr"))}"><link rel="canonical" href="{e(basis_t)}/">{hreflang_tags("", "")}<!--/SEO-->')
+        seo = (f'<!--SEO--><meta name="description" content="{e(tr("home_beschr"))}"><link rel="canonical" href="{e(basis_t)}/">{hreflang_tags("", "")}<meta property="og:title" content="{e(titel_hoofd)}"><meta property="og:description" content="{e(tr("home_beschr"))}"><meta property="og:type" content="website"><meta property="og:url" content="{e(basis_t)}/">{og_tags(None)}<!--/SEO-->')
         s = re.sub(r"<!--SEO-->.*?<!--/SEO-->", lambda m: seo, s, flags=re.S) if "<!--SEO-->" in s else s.replace("</title>", "</title>" + seo, 1)
         s = re.sub(r"<title>.*?</title>", lambda m: f"<title>{e(titel_hoofd)}</title>", s, count=1, flags=re.S)
         blok = f'<!--CLUBS--><section class="rules">{nav_html("")}<footer class="mute" style="margin-top:2em">{voet("")}</footer></section><!--/CLUBS-->'
@@ -1612,6 +1824,7 @@ def bouw_taal(taal, data, tips, index_bron, vandaag, bijgewerkt):
         s = patch_index_kleur(s)
         s = patch_index_band_status(s)
         s = patch_index_donker(s)
+        s = patch_index_extra(s, taal, CFG.get("email", ""))
         if CFG.get("meldingen_url"):
             s = patch_index_meld(s)
         nblok = f"<!--NIEUWS-->{nieuws_home}<!--/NIEUWS-->"
@@ -1626,24 +1839,35 @@ def bouw_taal(taal, data, tips, index_bron, vandaag, bijgewerkt):
                 s = s.replace(nl_tekst, en_tekst, 1)
         UIT.mkdir(parents=True, exist_ok=True)
         (UIT / "index.html").write_text(s, encoding="utf-8")
+        PAGINA_HASH[(taal, "")] = hash_voor_sitemap(s)
     return len(clubs), len(per_comp)
 
 
 def schrijf_sitemap(lms):
     basis = CFG["basis"]
     regels, gezien = [], set()
+    try:
+        state = json.loads((ROOT / "sitemap_state.json").read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        state = {}
+    nieuw_state = {}
     for taal, pad, alt in PAGINAS:
         url = basis + ("/en/" if taal == "en" else "/") + pad
         if url in gezien:
             continue
         gezien.add(url)
+        h = PAGINA_HASH.get((taal, pad))
+        oud = state.get(url)
+        lm = oud["lm"] if (oud and h and oud.get("h") == h) else lms  # alleen een nieuwe lastmod als de pagina echt veranderd is
+        nieuw_state[url] = {"h": h, "lm": lm}
         extra = ""
         if alt is not None:
             nl = f"{basis}/{pad if taal == 'nl' else alt}"
             en = f"{basis}/en/{alt if taal == 'nl' else pad}"
             extra = (f'<xhtml:link rel="alternate" hreflang="nl" href="{e(nl)}"/><xhtml:link rel="alternate" hreflang="en" href="{e(en)}"/>'
                      f'<xhtml:link rel="alternate" hreflang="x-default" href="{e(nl)}"/>')
-        regels.append(f"<url><loc>{e(url)}</loc><lastmod>{lms}</lastmod>{extra}</url>\n")
+        regels.append(f"<url><loc>{e(url)}</loc><lastmod>{lm}</lastmod>{extra}</url>\n")
+    (ROOT / "sitemap_state.json").write_text(json.dumps(nieuw_state, separators=(",", ":"), sort_keys=True), encoding="utf-8")
     (ROOT / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" '
                                       'xmlns:xhtml="http://www.w3.org/1999/xhtml">\n' + "".join(regels) + "</urlset>\n", encoding="utf-8")
     ai_bots = ["OAI-SearchBot", "ChatGPT-User", "GPTBot", "PerplexityBot", "Perplexity-User", "ClaudeBot", "Claude-SearchBot", "Claude-User",
@@ -1713,6 +1937,12 @@ def main():
         hist = {}
     STAT.clear()
     STAT.update(bereken_stat(data, hist))
+    try:
+        nieuw_og = maak_og_afbeeldingen({slug(v["naam"]): (v["naam"], k) for k, v in data["CLUBS"].items()}, CFG["sitenaam"])
+        if nieuw_og:
+            print(f"{nieuw_og} deelplaatjes gemaakt in de map og/")
+    except Exception as fout:  # noqa: BLE001
+        print(f"LET OP: deelplaatjes niet gemaakt ({str(fout).splitlines()[0][:120]})")
     data_en = vertaal.vertaal_data(data)
     (ROOT / "data_en.json").write_text(json.dumps(data_en, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     tips = {"nl": laad_tips("nl"), "en": laad_tips("en")}
