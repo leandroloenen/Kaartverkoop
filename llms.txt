@@ -5,7 +5,7 @@
 Gegevens komen van de officiële clubsites en worden dagelijks automatisch gecontroleerd; elke pagina toont de controledatum en een bronlink. We verkopen zelf geen tickets: koop altijd bij de officiële ticketsite van de club.
 Data comes from official club sites and is checked automatically every day; each page shows the check date and a source link. We do not sell tickets ourselves: always buy from the club's official ticket site.
 
-Laatste gegevenswijziging / last data change: 2026-12-04
+Laatste gegevenswijziging / last data change: 2026-12-05
 
 ## Pagina's / Pages
 - [Alle clubs (NL)](https://footballticketscout.com/club/) · [All clubs (EN)](https://footballticketscout.com/en/club/)

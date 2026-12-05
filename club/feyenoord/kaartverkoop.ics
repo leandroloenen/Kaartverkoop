@@ -8,24 +8,6 @@ X-WR-TIMEZONE:Europe/Amsterdam
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:feyenoord-2027-01-10-lid-0@footballticketscout.com
-DTSTAMP:20260101T000000Z
-DTSTART:20261204T110000Z
-DTEND:20261204T111500Z
-SUMMARY:Kaartverkoop Feyenoord – PSV: Leden Het Legioen / Junior Kameraad
- jes (max. 1 ticket)
-DESCRIPTION:Leden Het Legioen / Junior Kameraadjes (max. 1 ticket). Feyenoo
- rd – PSV (Eredivisie\, zondag 10 januari 2027 om 14:30). https://footbal
- lticketscout.com/club/feyenoord/
-URL:https://footballticketscout.com/club/feyenoord/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Kaartverkoop Feyenoord – PSV: Leden Het Legioen / Junior Kame
- raadjes (max. 1 ticket)
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:feyenoord-2027-01-10-seizoen-1@footballticketscout.com
 DTSTAMP:20260101T000000Z
 DTSTART:20261207T110000Z

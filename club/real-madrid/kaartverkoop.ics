@@ -7,19 +7,4 @@ X-WR-CALNAME:Kaartverkoop Real Madrid
 X-WR-TIMEZONE:Europe/Amsterdam
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
-BEGIN:VEVENT
-UID:real-madrid-2026-12-13-vrij-2@footballticketscout.com
-DTSTAMP:20260101T000000Z
-DTSTART:20261204T080000Z
-DTEND:20261204T081500Z
-SUMMARY:Kaartverkoop Real Madrid – Osasuna: Vrije verkoop
-DESCRIPTION:Vrije verkoop. Real Madrid – Osasuna (La Liga\, zondag 13 dec
- ember 2026 om 21:00). https://footballticketscout.com/club/real-madrid/
-URL:https://footballticketscout.com/club/real-madrid/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Kaartverkoop Real Madrid – Osasuna: Vrije verkoop
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
 END:VCALENDAR

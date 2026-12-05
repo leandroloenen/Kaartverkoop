@@ -8,18 +8,6 @@ X-WR-TIMEZONE:Europe/Amsterdam
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:ipswich-town-2027-01-06-lid-1@footballticketscout.com
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
-SUMMARY:Kaartverkoop Ipswich Town – Coventry City: Loting: uitslag en aan
- koopvenster opent
-DESCRIPTION:Loting: uitslag en aankoopvenster opent. Ipswich Town – Coven
- try City (Premier League\, woensdag 6 januari 2027 om 20:30). https://foot
- ballticketscout.com/club/ipswich-town/
-URL:https://footballticketscout.com/club/ipswich-town/
-END:VEVENT
-BEGIN:VEVENT
 UID:ipswich-town-2027-01-06-lid-2@footballticketscout.com
 DTSTAMP:20260101T000000Z
 DTSTART:20261207T100000Z

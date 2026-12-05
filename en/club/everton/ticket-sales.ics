@@ -8,18 +8,6 @@ X-WR-TIMEZONE:Europe/Amsterdam
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:everton-2026-12-26-lid-1@footballticketscout.com
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
-SUMMARY:Ticket sale Everton – Sunderland: Forever Blue members: sale wind
- ow
-DESCRIPTION:Forever Blue members: sale window. Everton – Sunderland (Prem
- ier League\, Saturday 26 December 2026). https://footballticketscout.com/e
- n/club/everton/
-URL:https://footballticketscout.com/en/club/everton/
-END:VEVENT
-BEGIN:VEVENT
 UID:everton-2026-12-30-lid-0@footballticketscout.com
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20261207

@@ -22,19 +22,4 @@ DESCRIPTION:Kaartverkoop Juventus – Torino: Vrije verkoop
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
-BEGIN:VEVENT
-UID:juventus-2027-01-17-vrij-1@footballticketscout.com
-DTSTAMP:20260101T000000Z
-DTSTART:20261204T140000Z
-DTEND:20261204T141500Z
-SUMMARY:Kaartverkoop Juventus – Genoa: Vrije verkoop
-DESCRIPTION:Vrije verkoop. Juventus – Genoa (Serie A\, zondag 17 januari 
- 2027). https://footballticketscout.com/club/juventus/
-URL:https://footballticketscout.com/club/juventus/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Kaartverkoop Juventus – Genoa: Vrije verkoop
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
 END:VCALENDAR

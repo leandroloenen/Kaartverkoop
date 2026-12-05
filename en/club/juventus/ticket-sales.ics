@@ -22,19 +22,4 @@ DESCRIPTION:Ticket sale Juventus – Torino: General sale
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
-BEGIN:VEVENT
-UID:juventus-2027-01-17-vrij-1@footballticketscout.com
-DTSTAMP:20260101T000000Z
-DTSTART:20261204T140000Z
-DTEND:20261204T141500Z
-SUMMARY:Ticket sale Juventus – Genoa: General sale
-DESCRIPTION:General sale. Juventus – Genoa (Serie A\, Sunday 17 January 2
- 027). https://footballticketscout.com/en/club/juventus/
-URL:https://footballticketscout.com/en/club/juventus/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Ticket sale Juventus – Genoa: General sale
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
 END:VCALENDAR

@@ -7,4 +7,71 @@ X-WR-CALNAME:Kaartverkoop Fulham
 X-WR-TIMEZONE:Europe/Amsterdam
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:fulham-2027-01-06-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20261208T093000Z
+DTEND:20261208T094500Z
+SUMMARY:Kaartverkoop Fulham – Tottenham Hotspur: Leden
+DESCRIPTION:Leden. Fulham – Tottenham Hotspur (Premier League\, woensdag 
+ 6 januari 2027 om 20:30). https://footballticketscout.com/club/fulham/
+URL:https://footballticketscout.com/club/fulham/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop Fulham – Tottenham Hotspur: Leden
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fulham-2027-01-06-seizoen-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20261210T093000Z
+DTEND:20261210T094500Z
+SUMMARY:Kaartverkoop Fulham – Tottenham Hotspur: Seizoenkaarthouders (ext
+ ra kaarten)
+DESCRIPTION:Seizoenkaarthouders (extra kaarten). Fulham – Tottenham Hotsp
+ ur (Premier League\, woensdag 6 januari 2027 om 20:30). https://footballti
+ cketscout.com/club/fulham/
+URL:https://footballticketscout.com/club/fulham/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop Fulham – Tottenham Hotspur: Seizoenkaarthouders 
+ (extra kaarten)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fulham-2027-01-06-vrij-2@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20261214T093000Z
+DTEND:20261214T094500Z
+SUMMARY:Kaartverkoop Fulham – Tottenham Hotspur: Supporters met boekingsg
+ eschiedenis
+DESCRIPTION:Supporters met boekingsgeschiedenis. Fulham – Tottenham Hotsp
+ ur (Premier League\, woensdag 6 januari 2027 om 20:30). https://footballti
+ cketscout.com/club/fulham/
+URL:https://footballticketscout.com/club/fulham/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop Fulham – Tottenham Hotspur: Supporters met boeki
+ ngsgeschiedenis
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fulham-2027-01-06-vrij-3@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20261215T093000Z
+DTEND:20261215T094500Z
+SUMMARY:Kaartverkoop Fulham – Tottenham Hotspur: Vrije verkoop
+DESCRIPTION:Vrije verkoop. Fulham – Tottenham Hotspur (Premier League\, w
+ oensdag 6 januari 2027 om 20:30). https://footballticketscout.com/club/ful
+ ham/
+URL:https://footballticketscout.com/club/fulham/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop Fulham – Tottenham Hotspur: Vrije verkoop
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
 END:VCALENDAR

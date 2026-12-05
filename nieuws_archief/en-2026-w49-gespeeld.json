@@ -526,6 +526,20 @@
   ]
  },
  {
+  "k": "aston-villa",
+  "naam": "Aston Villa",
+  "tegen": "More Info Crystal Palace",
+  "comp": "Premier League",
+  "aftrap": "2026-12-05T16:00",
+  "stadion": "Villa Park",
+  "stad": "Birmingham",
+  "status": "Sale has started",
+  "waarom": [
+   "Available without a membership (general sale).",
+   "Played at Villa Park (Birmingham)."
+  ]
+ },
+ {
   "k": "leeds",
   "naam": "Leeds United",
   "tegen": "Ipswich Town",
@@ -862,7 +876,7 @@
   "aftrap": "2026-12-06T17:30",
   "stadion": "Tottenham Hotspur Stadium",
   "stad": "Londen",
-  "status": "Tickets on sale",
+  "status": "Sale info to follow",
   "waarom": [
    "City derby: both clubs are from Londen.",
    "Can be combined with Brentford - Manchester City in Londen on Saturday 5 December.",

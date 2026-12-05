@@ -233,6 +233,26 @@
 ],
 "tegen": "Crystal Palace"
 },
+"aston-villa|2026-12-05|More Info Crystal Palace": {
+"aftrap": "2026-12-05T16:00",
+"club": "aston-villa",
+"comp": "Premier League",
+"eerst_gezien": "2026-12-05",
+"eerst_nu": null,
+"fases": [
+[
+"lid",
+"2026-11-09T10:30",
+"Leden (volwassenen en junioren)"
+],
+[
+"vrij",
+"2026-11-23T10:30",
+"Vrije verkoop"
+]
+],
+"tegen": "More Info Crystal Palace"
+},
 "aston-villa|2026-12-08|Paris Saint-Germain": {
 "aftrap": "2026-12-08T21:00",
 "club": "aston-villa",
@@ -2161,6 +2181,36 @@
 ]
 ],
 "tegen": "Arsenal"
+},
+"fulham|2027-01-06|Tottenham Hotspur": {
+"aftrap": "2027-01-06T20:30",
+"club": "fulham",
+"comp": "Premier League",
+"eerst_gezien": "2026-12-05",
+"eerst_nu": null,
+"fases": [
+[
+"lid",
+"2026-12-08T10:30",
+"Leden"
+],
+[
+"seizoen",
+"2026-12-10T10:30",
+"Seizoenkaarthouders (extra kaarten)"
+],
+[
+"vrij",
+"2026-12-14T10:30",
+"Supporters met boekingsgeschiedenis"
+],
+[
+"vrij",
+"2026-12-15T10:30",
+"Vrije verkoop"
+]
+],
+"tegen": "Tottenham Hotspur"
 },
 "gae|2026-12-01|TOP Oss": {
 "aftrap": "2026-12-01T21:00",
@@ -5043,7 +5093,7 @@
 "tegen": "Rayo Vallecano"
 },
 "villarreal|2027-01-03|Sevilla": {
-"aftrap": "2027-01-03",
+"aftrap": "2027-01-03T14:00",
 "club": "villarreal",
 "comp": "La Liga",
 "eerst_gezien": "2026-12-04",

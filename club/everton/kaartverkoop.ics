@@ -8,18 +8,6 @@ X-WR-TIMEZONE:Europe/Amsterdam
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:everton-2026-12-26-lid-1@footballticketscout.com
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
-SUMMARY:Kaartverkoop Everton – Sunderland: Forever Blue leden: verkoopven
- ster
-DESCRIPTION:Forever Blue leden: verkoopvenster. Everton – Sunderland (Pre
- mier League\, zaterdag 26 december 2026). https://footballticketscout.com/
- club/everton/
-URL:https://footballticketscout.com/club/everton/
-END:VEVENT
-BEGIN:VEVENT
 UID:everton-2026-12-30-lid-0@footballticketscout.com
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20261207
