@@ -1,0 +1,508 @@
+[
+ {
+  "k": "everton",
+  "naam": "Everton",
+  "tegen": "Manchester City",
+  "comp": "Premier League",
+  "aftrap": "2026-12-30",
+  "stadion": "Hill Dickinson Stadium",
+  "stad": "Liverpool",
+  "moment": "2026-12-07",
+  "label": "Forever Blue+ members: ballot",
+  "waarom": [
+   "Played at Hill Dickinson Stadium (Liverpool)."
+  ]
+ },
+ {
+  "k": "leipzig",
+  "naam": "RB Leipzig",
+  "tegen": "VfB Stuttgart 1893",
+  "comp": "Bundesliga",
+  "aftrap": "2027-01-12T18:30",
+  "stadion": "Red Bull Arena",
+  "stad": "Leipzig",
+  "moment": "2026-12-07",
+  "label": "Presale (audience not stated)",
+  "waarom": [
+   "Played at Red Bull Arena (Leipzig)."
+  ]
+ },
+ {
+  "k": "leipzig",
+  "naam": "RB Leipzig",
+  "tegen": "FC Shakhtar Donetsk",
+  "comp": "Champions League",
+  "aftrap": "2027-01-20T21:00",
+  "stadion": "Red Bull Arena",
+  "stad": "Leipzig",
+  "moment": "2026-12-07",
+  "label": "Presale (audience not stated)",
+  "waarom": [
+   "European night at Red Bull Arena.",
+   "Played at Red Bull Arena (Leipzig)."
+  ]
+ },
+ {
+  "k": "telstar",
+  "naam": "SC Telstar",
+  "tegen": "Willem II",
+  "comp": "Eredivisie",
+  "aftrap": "2026-12-18T20:00",
+  "stadion": "BUKO Stadion",
+  "stad": "Velsen-Zuid",
+  "moment": "2026-12-07",
+  "label": "Sales start (audience not stated)",
+  "waarom": [
+   "Available without a membership (general sale).",
+   "Played at BUKO Stadion (Velsen-Zuid)."
+  ]
+ },
+ {
+  "k": "acf-fiorentina",
+  "naam": "ACF Fiorentina",
+  "tegen": "Cagliari",
+  "comp": "Serie A",
+  "aftrap": "2026-12-07T20:45",
+  "stadion": "Stadio Artemio Franchi",
+  "stad": "Florence",
+  "moment": "2026-12-07T09:00",
+  "label": "Matchday (matchday price)",
+  "waarom": [
+   "Available without a membership (general sale).",
+   "Played at Stadio Artemio Franchi (Florence)."
+  ]
+ },
+ {
+  "k": "aston-villa",
+  "naam": "Aston Villa",
+  "tegen": "Liverpool",
+  "comp": "Premier League",
+  "aftrap": "2026-12-30T21:15",
+  "stadion": "Villa Park",
+  "stad": "Birmingham",
+  "moment": "2026-12-07T10:30",
+  "label": "Members (adults and juniors)",
+  "waarom": [
+   "Played at Villa Park (Birmingham)."
+  ]
+ },
+ {
+  "k": "werder-bremen",
+  "naam": "Werder Bremen",
+  "tegen": "SC Freiburg",
+  "comp": "Bundesliga",
+  "aftrap": "2027-01-22T20:30",
+  "stadion": "Weserstadion",
+  "stad": "Bremen",
+  "moment": "2026-12-07T10:30",
+  "label": "Members' ordering period closes",
+  "waarom": [
+   "Played at Weserstadion (Bremen)."
+  ]
+ },
+ {
+  "k": "ipswich-town",
+  "naam": "Ipswich Town",
+  "tegen": "Coventry City",
+  "comp": "Premier League",
+  "aftrap": "2027-01-06T20:30",
+  "stadion": "Portman Road",
+  "stad": "Ipswich",
+  "moment": "2026-12-07T11:00",
+  "label": "Second sale (members)",
+  "waarom": [
+   "Played at Portman Road (Ipswich)."
+  ]
+ },
+ {
+  "k": "newcastle",
+  "naam": "Newcastle United",
+  "tegen": "Nottingham Forest",
+  "comp": "Premier League",
+  "aftrap": "2026-12-30T20:30",
+  "stadion": "St James' Park",
+  "stad": "Newcastle upon Tyne",
+  "moment": "2026-12-07T11:00",
+  "label": "Mags Member sale",
+  "waarom": [
+   "Played at St James' Park (Newcastle upon Tyne)."
+  ]
+ },
+ {
+  "k": "feyenoord",
+  "naam": "Feyenoord",
+  "tegen": "PSV",
+  "comp": "Eredivisie",
+  "aftrap": "2027-01-10T14:30",
+  "stadion": "Kuip",
+  "stad": "Rotterdam",
+  "moment": "2026-12-07T12:00",
+  "label": "Seizoenkaart-/aandeelhouders (max. 1 ticket)",
+  "waarom": [
+   "Can be combined with Sparta Rotterdam - Excelsior in Rotterdam on Saturday 9 January.",
+   "Played at Kuip (Rotterdam)."
+  ]
+ },
+ {
+  "k": "nec",
+  "naam": "N.E.C.",
+  "tegen": "SL Benfica",
+  "comp": "Europa League",
+  "aftrap": "2027-01-21T18:45",
+  "stadion": "Stadion De Goffert",
+  "stad": "Nijmegen",
+  "moment": "2026-12-07T12:00",
+  "label": "Season ticket holders",
+  "waarom": [
+   "European night at Stadion De Goffert.",
+   "Played at Stadion De Goffert (Nijmegen)."
+  ]
+ },
+ {
+  "k": "leeds",
+  "naam": "Leeds United",
+  "tegen": "Everton",
+  "comp": "Premier League",
+  "aftrap": "2027-01-01T21:00",
+  "stadion": "Elland Road",
+  "stad": "Leeds",
+  "moment": "2026-12-07T14:00",
+  "label": "Phase 1: My Leeds Priority members (first come, first served)",
+  "waarom": [
+   "Played at Elland Road (Leeds)."
+  ]
+ },
+ {
+  "k": "benfica",
+  "naam": "SL Benfica",
+  "tegen": "CD Tondela",
+  "comp": "PORTUGUESE CUP",
+  "aftrap": "2026-12-17T21:45",
+  "stadion": "Estádio da Luz",
+  "stad": "Lissabon",
+  "moment": "2026-12-07T16:00",
+  "label": "Members",
+  "waarom": [
+   "Can be combined with Sporting CP - Atlético Cp in Lissabon on Wednesday 16 December.",
+   "Available without a membership (general sale).",
+   "Played at Estádio da Luz (Lissabon)."
+  ]
+ },
+ {
+  "k": "crystal-palace",
+  "naam": "Crystal Palace",
+  "tegen": "Chelsea",
+  "comp": "Premier League",
+  "aftrap": "2027-01-06",
+  "stadion": "Selhurst Park",
+  "stad": "Londen",
+  "moment": "2026-12-08",
+  "label": "Guest tickets for members and season ticket holders",
+  "waarom": [
+   "City derby: both clubs are from Londen.",
+   "Can be combined with Arsenal - Brentford in Londen on Tuesday 5 January.",
+   "Played at Selhurst Park (Londen)."
+  ]
+ },
+ {
+  "k": "twente",
+  "naam": "FC Twente",
+  "tegen": "SC Heerenveen",
+  "comp": "Eredivisie",
+  "aftrap": "2027-01-23T20:00",
+  "stadion": "Grolsch Veste",
+  "stad": "Enschede",
+  "moment": "2026-12-08T09:00",
+  "label": "(Season) club card holders",
+  "waarom": [
+   "Played at Grolsch Veste (Enschede)."
+  ]
+ },
+ {
+  "k": "brighton",
+  "naam": "Brighton & Hove Albion",
+  "tegen": "Manchester City",
+  "comp": "Premier League",
+  "aftrap": "2027-01-23T21:00",
+  "stadion": "Amex Stadium",
+  "stad": "Brighton",
+  "moment": "2026-12-08T10:00",
+  "label": "MyAlbion+ members",
+  "waarom": [
+   "Played at Amex Stadium (Brighton)."
+  ]
+ },
+ {
+  "k": "fulham",
+  "naam": "Fulham",
+  "tegen": "Tottenham Hotspur",
+  "comp": "Premier League",
+  "aftrap": "2027-01-06T20:30",
+  "stadion": "Craven Cottage",
+  "stad": "Londen",
+  "moment": "2026-12-08T10:30",
+  "label": "Members",
+  "waarom": [
+   "City derby: both clubs are from Londen.",
+   "Can be combined with Arsenal - Brentford in Londen on Tuesday 5 January.",
+   "Available without a membership (general sale).",
+   "Played at Craven Cottage (Londen)."
+  ]
+ },
+ {
+  "k": "leeds",
+  "naam": "Leeds United",
+  "tegen": "Everton",
+  "comp": "Premier League",
+  "aftrap": "2027-01-01T21:00",
+  "stadion": "Elland Road",
+  "stad": "Leeds",
+  "moment": "2026-12-08T11:00",
+  "label": "Phase 2: ballot opens for members who bought 11+ home games last season",
+  "waarom": [
+   "Played at Elland Road (Leeds)."
+  ]
+ },
+ {
+  "k": "benfica",
+  "naam": "SL Benfica",
+  "tegen": "CD Tondela",
+  "comp": "PORTUGUESE CUP",
+  "aftrap": "2026-12-17T21:45",
+  "stadion": "Estádio da Luz",
+  "stad": "Lissabon",
+  "moment": "2026-12-08T16:00",
+  "label": "General sale",
+  "waarom": [
+   "Can be combined with Sporting CP - Atlético Cp in Lissabon on Wednesday 16 December.",
+   "Available without a membership (general sale).",
+   "Played at Estádio da Luz (Lissabon)."
+  ]
+ },
+ {
+  "k": "ado",
+  "naam": "ADO Den Haag",
+  "tegen": "Telstar",
+  "comp": "Eredivisie",
+  "aftrap": "2027-01-10T14:30",
+  "stadion": "Bingoal Stadion",
+  "stad": "Den Haag",
+  "moment": "2026-12-09T10:00",
+  "label": "Regular ticket sale",
+  "waarom": [
+   "Available without a membership (general sale).",
+   "Played at Bingoal Stadion (Den Haag)."
+  ]
+ },
+ {
+  "k": "ado",
+  "naam": "ADO Den Haag",
+  "tegen": "PEC Zwolle",
+  "comp": "Eredivisie",
+  "aftrap": "2027-01-16T20:00",
+  "stadion": "Bingoal Stadion",
+  "stad": "Den Haag",
+  "moment": "2026-12-09T10:00",
+  "label": "Regular ticket sale",
+  "waarom": [
+   "Available without a membership (general sale).",
+   "Played at Bingoal Stadion (Den Haag)."
+  ]
+ },
+ {
+  "k": "ado",
+  "naam": "ADO Den Haag",
+  "tegen": "Go Ahead Eagles",
+  "comp": "Eredivisie",
+  "aftrap": "2027-01-30T18:45",
+  "stadion": "Bingoal Stadion",
+  "stad": "Den Haag",
+  "moment": "2026-12-09T10:00",
+  "label": "Regular ticket sale",
+  "waarom": [
+   "Available without a membership (general sale).",
+   "Played at Bingoal Stadion (Den Haag)."
+  ]
+ },
+ {
+  "k": "groningen",
+  "naam": "FC Groningen",
+  "tegen": "Go Ahead Eagles",
+  "comp": "Eredivisie",
+  "aftrap": "2027-01-10T16:45",
+  "stadion": "Euroborg",
+  "stad": "Groningen",
+  "moment": "2026-12-09T10:00",
+  "label": "(Season) club card holders, 2 per holder",
+  "waarom": [
+   "Available without a membership (general sale).",
+   "Played at Euroborg (Groningen)."
+  ]
+ },
+ {
+  "k": "sparta",
+  "naam": "Sparta Rotterdam",
+  "tegen": "FC Groningen",
+  "comp": "Eredivisie",
+  "aftrap": "2027-01-24T14:30",
+  "stadion": "Sparta Stadion Het Kasteel",
+  "stad": "Rotterdam",
+  "moment": "2026-12-09T11:00",
+  "label": "Sales start (audience not stated)",
+  "waarom": [
+   "Can be combined with Feyenoord - PEC Zwolle in Rotterdam on Saturday 23 January.",
+   "Available without a membership (general sale).",
+   "Played at Sparta Stadion Het Kasteel (Rotterdam)."
+  ]
+ },
+ {
+  "k": "juventus",
+  "naam": "Juventus",
+  "tegen": "Torino",
+  "comp": "Serie A",
+  "aftrap": "2027-01-06T11:30",
+  "stadion": "Allianz Stadium",
+  "stad": "Turijn",
+  "moment": "2026-12-09T12:00",
+  "label": "General sale",
+  "waarom": [
+   "City derby: both clubs are from Turijn.",
+   "Available without a membership (general sale).",
+   "Played at Allianz Stadium (Turijn)."
+  ]
+ },
+ {
+  "k": "nec",
+  "naam": "N.E.C.",
+  "tegen": "SL Benfica",
+  "comp": "Europa League",
+  "aftrap": "2027-01-21T18:45",
+  "stadion": "Stadion De Goffert",
+  "stad": "Nijmegen",
+  "moment": "2026-12-09T12:00",
+  "label": "Club card holders",
+  "waarom": [
+   "European night at Stadion De Goffert.",
+   "Played at Stadion De Goffert (Nijmegen)."
+  ]
+ },
+ {
+  "k": "nec",
+  "naam": "N.E.C.",
+  "tegen": "SL Benfica",
+  "comp": "Europa League",
+  "aftrap": "2027-01-21T18:45",
+  "stadion": "Stadion De Goffert",
+  "stad": "Nijmegen",
+  "moment": "2026-12-09T12:00",
+  "label": "Kids club members",
+  "waarom": [
+   "European night at Stadion De Goffert.",
+   "Played at Stadion De Goffert (Nijmegen)."
+  ]
+ },
+ {
+  "k": "excelsior",
+  "naam": "Excelsior",
+  "tegen": "Feyenoord",
+  "comp": "Eredivisie",
+  "aftrap": "2027-01-16T18:45",
+  "stadion": "Van Donge & De Roo Stadion",
+  "stad": "Rotterdam",
+  "moment": "2026-12-09T12:59",
+  "label": "Sales start (audience not stated)",
+  "waarom": [
+   "City derby: both clubs are from Rotterdam.",
+   "Available without a membership (general sale).",
+   "Played at Van Donge & De Roo Stadion (Rotterdam)."
+  ]
+ },
+ {
+  "k": "brighton",
+  "naam": "Brighton & Hove Albion",
+  "tegen": "Manchester City",
+  "comp": "Premier League",
+  "aftrap": "2027-01-23T21:00",
+  "stadion": "Amex Stadium",
+  "stad": "Brighton",
+  "moment": "2026-12-10T10:00",
+  "label": "MyAlbion Baller and Little Albion",
+  "waarom": [
+   "Played at Amex Stadium (Brighton)."
+  ]
+ },
+ {
+  "k": "brighton",
+  "naam": "Brighton & Hove Albion",
+  "tegen": "Manchester City",
+  "comp": "Premier League",
+  "aftrap": "2027-01-23T21:00",
+  "stadion": "Amex Stadium",
+  "stad": "Brighton",
+  "moment": "2026-12-10T10:00",
+  "label": "Season ticket holders, 1901 Club members and guests of MyAlbion+ members",
+  "waarom": [
+   "Played at Amex Stadium (Brighton)."
+  ]
+ },
+ {
+  "k": "hsv",
+  "naam": "Hamburger SV",
+  "tegen": "Bayer 04 Leverkusen",
+  "comp": "Bundesliga",
+  "aftrap": "2027-01-10T17:30",
+  "stadion": "Volksparkstadion",
+  "stad": "Hamburg",
+  "moment": "2026-12-10T10:00",
+  "label": "General sale",
+  "waarom": [
+   "Available without a membership (general sale).",
+   "Played at Volksparkstadion (Hamburg)."
+  ]
+ },
+ {
+  "k": "fulham",
+  "naam": "Fulham",
+  "tegen": "Tottenham Hotspur",
+  "comp": "Premier League",
+  "aftrap": "2027-01-06T20:30",
+  "stadion": "Craven Cottage",
+  "stad": "Londen",
+  "moment": "2026-12-10T10:30",
+  "label": "Season ticket holders (extra tickets)",
+  "waarom": [
+   "City derby: both clubs are from Londen.",
+   "Can be combined with Arsenal - Brentford in Londen on Tuesday 5 January.",
+   "Available without a membership (general sale).",
+   "Played at Craven Cottage (Londen)."
+  ]
+ },
+ {
+  "k": "leeds",
+  "naam": "Leeds United",
+  "tegen": "Everton",
+  "comp": "Premier League",
+  "aftrap": "2027-01-01T21:00",
+  "stadion": "Elland Road",
+  "stad": "Leeds",
+  "moment": "2026-12-10T11:00",
+  "label": "Phase 3: ballot opens for all members",
+  "waarom": [
+   "Played at Elland Road (Leeds)."
+  ]
+ },
+ {
+  "k": "everton",
+  "naam": "Everton",
+  "tegen": "Manchester City",
+  "comp": "Premier League",
+  "aftrap": "2026-12-30",
+  "stadion": "Hill Dickinson Stadium",
+  "stad": "Liverpool",
+  "moment": "2026-12-11",
+  "label": "Forever Blue members: sale window",
+  "waarom": [
+   "Played at Hill Dickinson Stadium (Liverpool)."
+  ]
+ }
+]

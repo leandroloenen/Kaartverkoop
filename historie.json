@@ -1694,6 +1694,21 @@
 "fases": [],
 "tegen": "AZ"
 },
+"excelsior|2027-01-16|Feyenoord": {
+"aftrap": "2027-01-16T18:45",
+"club": "excelsior",
+"comp": "Eredivisie",
+"eerst_gezien": "2026-12-07",
+"eerst_nu": null,
+"fases": [
+[
+"vrij",
+"2026-12-09T12:59",
+"Start verkoop (doelgroep niet vermeld)"
+]
+],
+"tegen": "Feyenoord"
+},
 "feyenoord|2026-12-20|FC Twente": {
 "aftrap": "2026-12-20T14:30",
 "club": "feyenoord",
@@ -3142,6 +3157,24 @@
 "fases": [],
 "tegen": "Bayer 04 Leverkusen"
 },
+"leipzig|2027-03-06|FC Schalke 04": {
+"aftrap": "2027-03-06",
+"club": "leipzig",
+"comp": "Bundesliga",
+"eerst_gezien": "2026-12-07",
+"eerst_nu": "2026-12-07",
+"fases": [],
+"tegen": "FC Schalke 04"
+},
+"leipzig|2027-03-20|1. FC Union Berlin": {
+"aftrap": "2027-03-20",
+"club": "leipzig",
+"comp": "Bundesliga",
+"eerst_gezien": "2026-12-07",
+"eerst_nu": "2026-12-07",
+"fases": [],
+"tegen": "1. FC Union Berlin"
+},
 "leverkusen|2026-12-05|Borussia Mönchengladbach": {
 "aftrap": "2026-12-05T15:30",
 "club": "leverkusen",
@@ -4589,7 +4622,7 @@
 "club": "telstar",
 "comp": "Eredivisie",
 "eerst_gezien": "2026-12-03",
-"eerst_nu": null,
+"eerst_nu": "2026-12-07",
 "fases": [
 [
 "vrij",
@@ -4598,6 +4631,21 @@
 ]
 ],
 "tegen": "Willem II"
+},
+"telstar|2027-01-16|N.E.C Nijmegen": {
+"aftrap": "2027-01-16T16:30",
+"club": "telstar",
+"comp": "Eredivisie",
+"eerst_gezien": "2026-12-07",
+"eerst_nu": null,
+"fases": [
+[
+"vrij",
+"2027-01-04",
+"Start verkoop (doelgroep niet vermeld)"
+]
+],
+"tegen": "N.E.C Nijmegen"
 },
 "torino|2026-12-20|Cagliari": {
 "aftrap": "2026-12-20T15:00",
@@ -5110,6 +5158,15 @@
 "fases": [],
 "tegen": "Deportivo Alavés"
 },
+"villarreal|2027-01-31|Racing": {
+"aftrap": "2027-01-31",
+"club": "villarreal",
+"comp": "La Liga",
+"eerst_gezien": "2026-12-07",
+"eerst_nu": "2026-12-07",
+"fases": [],
+"tegen": "Racing"
+},
 "werder-bremen|2026-12-13|Bayer 04 Leverkusen": {
 "aftrap": "2026-12-13T19:30",
 "club": "werder-bremen",
@@ -5347,6 +5404,24 @@
 "eerst_nu": "2026-10-31",
 "fases": [],
 "tegen": "ADO Den Haag"
+},
+"willem2|2027-01-09|Ajax": {
+"aftrap": "2027-01-09T20:00",
+"club": "willem2",
+"comp": "Eredivisie",
+"eerst_gezien": "2026-12-07",
+"eerst_nu": "2026-12-07",
+"fases": [],
+"tegen": "Ajax"
+},
+"willem2|2027-01-30|PSV": {
+"aftrap": "2027-01-30T20:00",
+"club": "willem2",
+"comp": "Eredivisie",
+"eerst_gezien": "2026-12-07",
+"eerst_nu": "2026-12-07",
+"fases": [],
+"tegen": "PSV"
 },
 "wolfsburg|2026-12-06|1. FC Magdeburg": {
 "aftrap": "2026-12-06T13:30",
