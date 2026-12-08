@@ -24,21 +24,6 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:nec-2027-01-21-seizoen-0@footballticketscout.com
-DTSTAMP:20260101T000000Z
-DTSTART:20261207T110000Z
-DTEND:20261207T111500Z
-SUMMARY:Kaartverkoop N.E.C. – SL Benfica: seizoen
-DESCRIPTION:seizoen. N.E.C. – SL Benfica (Europa League\, donderdag 21 ja
- nuari 2027 om 18:45). https://footballticketscout.com/club/nec/
-URL:https://footballticketscout.com/club/nec/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Kaartverkoop N.E.C. – SL Benfica: seizoen
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:nec-2027-01-21-clubkaart-1@footballticketscout.com
 DTSTAMP:20260101T000000Z
 DTSTART:20261209T110000Z

@@ -8,22 +8,6 @@ X-WR-TIMEZONE:Europe/Amsterdam
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:benfica-2026-12-17-lid-0@footballticketscout.com
-DTSTAMP:20260101T000000Z
-DTSTART:20261207T150000Z
-DTEND:20261207T151500Z
-SUMMARY:Ticket sale SL Benfica – CD Tondela: Members
-DESCRIPTION:Members. SL Benfica – CD Tondela (PORTUGUESE CUP\, Thursday 1
- 7 December 2026 at 21:45). https://footballticketscout.com/en/club/sl-benf
- ica/
-URL:https://footballticketscout.com/en/club/sl-benfica/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Ticket sale SL Benfica – CD Tondela: Members
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:benfica-2026-12-17-vrij-1@footballticketscout.com
 DTSTAMP:20260101T000000Z
 DTSTART:20261208T150000Z

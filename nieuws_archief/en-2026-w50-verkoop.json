@@ -219,6 +219,20 @@
   ]
  },
  {
+  "k": "freiburg",
+  "naam": "SC Freiburg",
+  "tegen": "Hamburger SV",
+  "comp": "Bundesliga",
+  "aftrap": "2027-01-13T19:30",
+  "stadion": "Europa-Park Stadion",
+  "stad": "Freiburg",
+  "moment": "2026-12-08T09:30",
+  "label": "Mitglieder-Vorverkauf: Joker-Phase (90 Min.)",
+  "waarom": [
+   "Played at Europa-Park Stadion (Freiburg)."
+  ]
+ },
+ {
   "k": "brighton",
   "naam": "Brighton & Hove Albion",
   "tegen": "Manchester City",
@@ -261,6 +275,20 @@
   "label": "Phase 2: ballot opens for members who bought 11+ home games last season",
   "waarom": [
    "Played at Elland Road (Leeds)."
+  ]
+ },
+ {
+  "k": "freiburg",
+  "naam": "SC Freiburg",
+  "tegen": "Hamburger SV",
+  "comp": "Bundesliga",
+  "aftrap": "2027-01-13T19:30",
+  "stadion": "Europa-Park Stadion",
+  "stad": "Freiburg",
+  "moment": "2026-12-08T12:00",
+  "label": "Mitglieder-Vorverkauf (regulär)",
+  "waarom": [
+   "Played at Europa-Park Stadion (Freiburg)."
   ]
  },
  {
@@ -349,6 +377,22 @@
   "stad": "Rotterdam",
   "moment": "2026-12-09T11:00",
   "label": "Sales start (audience not stated)",
+  "waarom": [
+   "Can be combined with Feyenoord - PEC Zwolle in Rotterdam on Saturday 23 January.",
+   "Available without a membership (general sale).",
+   "Played at Sparta Stadion Het Kasteel (Rotterdam)."
+  ]
+ },
+ {
+  "k": "sparta",
+  "naam": "Sparta Rotterdam",
+  "tegen": "FC Groningen",
+  "comp": "Eredivisie",
+  "aftrap": "2027-01-24T14:30",
+  "stadion": "Sparta Stadion Het Kasteel",
+  "stad": "Rotterdam",
+  "moment": "2026-12-09T11:00",
+  "label": "Season club card holders (SCC)",
   "waarom": [
    "Can be combined with Feyenoord - PEC Zwolle in Rotterdam on Saturday 23 January.",
    "Available without a membership (general sale).",
@@ -489,6 +533,22 @@
   "label": "Phase 3: ballot opens for all members",
   "waarom": [
    "Played at Elland Road (Leeds)."
+  ]
+ },
+ {
+  "k": "sparta",
+  "naam": "Sparta Rotterdam",
+  "tegen": "FC Groningen",
+  "comp": "Eredivisie",
+  "aftrap": "2027-01-24T14:30",
+  "stadion": "Sparta Stadion Het Kasteel",
+  "stad": "Rotterdam",
+  "moment": "2026-12-10T11:00",
+  "label": "Club card holders (CC)",
+  "waarom": [
+   "Can be combined with Feyenoord - PEC Zwolle in Rotterdam on Saturday 23 January.",
+   "Available without a membership (general sale).",
+   "Played at Sparta Stadion Het Kasteel (Rotterdam)."
   ]
  },
  {

@@ -7,22 +7,4 @@ X-WR-CALNAME:Ticket sales Excelsior
 X-WR-TIMEZONE:Europe/Amsterdam
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
-BEGIN:VEVENT
-UID:excelsior-2027-01-16-vrij-0@footballticketscout.com
-DTSTAMP:20260101T000000Z
-DTSTART:20261209T115900Z
-DTEND:20261209T121400Z
-SUMMARY:Ticket sale Excelsior – Feyenoord: Sales start (audience not stat
- ed)
-DESCRIPTION:Sales start (audience not stated). Excelsior – Feyenoord (Ere
- divisie\, Saturday 16 January 2027 at 18:45). https://footballticketscout.
- com/en/club/excelsior/
-URL:https://footballticketscout.com/en/club/excelsior/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Ticket sale Excelsior – Feyenoord: Sales start (audience not 
- stated)
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
 END:VCALENDAR

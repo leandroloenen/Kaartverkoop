@@ -7,22 +7,4 @@ X-WR-CALNAME:Kaartverkoop ACF Fiorentina
 X-WR-TIMEZONE:Europe/Amsterdam
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
-BEGIN:VEVENT
-UID:acf-fiorentina-2026-12-07-vrij-2@footballticketscout.com
-DTSTAMP:20260101T000000Z
-DTSTART:20261207T080000Z
-DTEND:20261207T081500Z
-SUMMARY:Kaartverkoop ACF Fiorentina – Cagliari: Wedstrijddag (tarief op d
- e dag zelf)
-DESCRIPTION:Wedstrijddag (tarief op de dag zelf). ACF Fiorentina – Caglia
- ri (Serie A\, maandag 7 december 2026 om 20:45). https://footballticketsco
- ut.com/club/acf-fiorentina/
-URL:https://footballticketscout.com/club/acf-fiorentina/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Kaartverkoop ACF Fiorentina – Cagliari: Wedstrijddag (tarief 
- op de dag zelf)
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
 END:VCALENDAR

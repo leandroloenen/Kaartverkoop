@@ -8,18 +8,6 @@ X-WR-TIMEZONE:Europe/Amsterdam
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:telstar-2026-12-18-vrij-0@footballticketscout.com
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261207
-DTEND;VALUE=DATE:20261208
-SUMMARY:Kaartverkoop SC Telstar – Willem II: Start verkoop (doelgroep nie
- t vermeld)
-DESCRIPTION:Start verkoop (doelgroep niet vermeld). SC Telstar – Willem I
- I (Eredivisie\, vrijdag 18 december 2026 om 20:00). https://footballticket
- scout.com/club/sc-telstar/
-URL:https://footballticketscout.com/club/sc-telstar/
-END:VEVENT
-BEGIN:VEVENT
 UID:telstar-2027-01-16-vrij-0@footballticketscout.com
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20270104

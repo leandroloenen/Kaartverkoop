@@ -8,18 +8,6 @@ X-WR-TIMEZONE:Europe/Amsterdam
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:telstar-2026-12-18-vrij-0@footballticketscout.com
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261207
-DTEND;VALUE=DATE:20261208
-SUMMARY:Ticket sale SC Telstar – Willem II: Sales start (audience not sta
- ted)
-DESCRIPTION:Sales start (audience not stated). SC Telstar – Willem II (Er
- edivisie\, Friday 18 December 2026 at 20:00). https://footballticketscout.
- com/en/club/sc-telstar/
-URL:https://footballticketscout.com/en/club/sc-telstar/
-END:VEVENT
-BEGIN:VEVENT
 UID:telstar-2027-01-16-vrij-0@footballticketscout.com
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20270104

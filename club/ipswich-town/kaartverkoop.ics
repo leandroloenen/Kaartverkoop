@@ -7,21 +7,4 @@ X-WR-CALNAME:Kaartverkoop Ipswich Town
 X-WR-TIMEZONE:Europe/Amsterdam
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
-BEGIN:VEVENT
-UID:ipswich-town-2027-01-06-lid-2@footballticketscout.com
-DTSTAMP:20260101T000000Z
-DTSTART:20261207T100000Z
-DTEND:20261207T101500Z
-SUMMARY:Kaartverkoop Ipswich Town – Coventry City: Tweede verkoop (leden)
-DESCRIPTION:Tweede verkoop (leden). Ipswich Town – Coventry City (Premier
-  League\, woensdag 6 januari 2027 om 20:30). https://footballticketscout.c
- om/club/ipswich-town/
-URL:https://footballticketscout.com/club/ipswich-town/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Kaartverkoop Ipswich Town – Coventry City: Tweede verkoop (le
- den)
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
 END:VCALENDAR

@@ -142,7 +142,7 @@ HERTHA BSC
 
 Spieltagsinfos
 
-Ausverkauft
+Tickets
 
 Ausverkauft! Der Ticket-Zweitmarkt ist geöffnet.
 
@@ -333,6 +333,38 @@ Pfeil links
 Pfeil rechts
 Themen aus der Gemeinschaft
 
+VEREIN
+
+KURZ & KNACKIG
+
+8. Dezember 2026
+
+Gästeblock in Braunschweig ausverkauft
+
+VEREIN
+
+VERANSTALTUNGEN
+
+8. Dezember 2026
+
+Abseits vom Spiel: Einladung zum BarCamp Men@Work am Millerntor
+
+FUSSBALL
+
+U23
+
+8. Dezember 2026
+
+U23-Kapitän Luca Günther erfolgreich operiert
+
+VEREIN
+
+VEREIN
+
+8. Dezember 2026
+
+Gemeinschaft kennt kein Alter: Angebote für ältere Menschen beim FC St. Pauli
+
 FUSSBALL
 
 NACHWUCHS
@@ -341,30 +373,6 @@ NACHWUCHS
 
 Auch U19 macht Qualifikation für DFB-Meisterrunde perfekt!
 
-VEREIN
-
-1. FRAUEN
-
-7. Dezember 2026
-
-Achter Streich in Aurich: 1. Frauen nehmen Siegesserie mit ins neue Jahr
-
-VEREIN
-
-NACHHALTIGKEIT
-
-7. Dezember 2026
-
-Der FC St. Pauli dankt allen Ehrenamtler*innen
-
-VEREIN
-
-KURZ & KNACKIG
-
-7. Dezember 2026
-
-Nemeth bester Zweikämpfer - Pyrka mit Torpremiere
-
 FUSSBALL
 
 U23
@@ -372,14 +380,6 @@ U23
 6. Dezember 2026
 
 Nach starker erster Halbzeit: U23 nur Remis gegen Norderstedt
-
-FUSSBALL
-
-PROFIS
-
-6. Dezember 2026
-
-„Dann ist es für jeden Gegner schwer, am Millerntor gegen uns zu spielen“
 
 RABAUKEN
 

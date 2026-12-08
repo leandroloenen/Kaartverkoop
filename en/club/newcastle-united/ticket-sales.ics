@@ -7,22 +7,4 @@ X-WR-CALNAME:Ticket sales Newcastle United
 X-WR-TIMEZONE:Europe/Amsterdam
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
-BEGIN:VEVENT
-UID:newcastle-2026-12-30-lid-1@footballticketscout.com
-DTSTAMP:20260101T000000Z
-DTSTART:20261207T100000Z
-DTEND:20261207T101500Z
-SUMMARY:Ticket sale Newcastle United – Nottingham Forest: Mags Member sal
- e
-DESCRIPTION:Mags Member sale. Newcastle United – Nottingham Forest (Premi
- er League\, Wednesday 30 December 2026 at 20:30). https://footballticketsc
- out.com/en/club/newcastle-united/
-URL:https://footballticketscout.com/en/club/newcastle-united/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Ticket sale Newcastle United – Nottingham Forest: Mags Member
-  sale
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
 END:VCALENDAR

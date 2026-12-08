@@ -7,21 +7,4 @@ X-WR-CALNAME:Ticket sales ACF Fiorentina
 X-WR-TIMEZONE:Europe/Amsterdam
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
-BEGIN:VEVENT
-UID:acf-fiorentina-2026-12-07-vrij-2@footballticketscout.com
-DTSTAMP:20260101T000000Z
-DTSTART:20261207T080000Z
-DTEND:20261207T081500Z
-SUMMARY:Ticket sale ACF Fiorentina – Cagliari: Matchday (matchday price)
-DESCRIPTION:Matchday (matchday price). ACF Fiorentina – Cagliari (Serie A
- \, Monday 7 December 2026 at 20:45). https://footballticketscout.com/en/cl
- ub/acf-fiorentina/
-URL:https://footballticketscout.com/en/club/acf-fiorentina/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Ticket sale ACF Fiorentina – Cagliari: Matchday (matchday pri
- ce)
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
 END:VCALENDAR

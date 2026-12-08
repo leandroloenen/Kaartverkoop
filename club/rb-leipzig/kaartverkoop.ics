@@ -7,28 +7,4 @@ X-WR-CALNAME:Kaartverkoop RB Leipzig
 X-WR-TIMEZONE:Europe/Amsterdam
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
-BEGIN:VEVENT
-UID:leipzig-2027-01-12-lid-0@footballticketscout.com
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261207
-DTEND;VALUE=DATE:20261208
-SUMMARY:Kaartverkoop RB Leipzig – VfB Stuttgart 1893: Voorverkoop (doelgr
- oep niet vermeld)
-DESCRIPTION:Voorverkoop (doelgroep niet vermeld). RB Leipzig – VfB Stuttg
- art 1893 (Bundesliga\, dinsdag 12 januari 2027 om 18:30). https://football
- ticketscout.com/club/rb-leipzig/
-URL:https://footballticketscout.com/club/rb-leipzig/
-END:VEVENT
-BEGIN:VEVENT
-UID:leipzig-2027-01-20-lid-0@footballticketscout.com
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261207
-DTEND;VALUE=DATE:20261208
-SUMMARY:Kaartverkoop RB Leipzig – FC Shakhtar Donetsk: Voorverkoop (doelg
- roep niet vermeld)
-DESCRIPTION:Voorverkoop (doelgroep niet vermeld). RB Leipzig – FC Shakhta
- r Donetsk (Champions League\, woensdag 20 januari 2027 om 21:00). https://
- footballticketscout.com/club/rb-leipzig/
-URL:https://footballticketscout.com/club/rb-leipzig/
-END:VEVENT
 END:VCALENDAR

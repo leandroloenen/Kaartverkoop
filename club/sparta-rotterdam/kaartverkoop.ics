@@ -25,4 +25,40 @@ DESCRIPTION:Kaartverkoop Sparta Rotterdam – FC Groningen: Start verkoop (
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
+BEGIN:VEVENT
+UID:sparta-2027-01-24-seizoen-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20261209T100000Z
+DTEND:20261209T101500Z
+SUMMARY:Kaartverkoop Sparta Rotterdam – FC Groningen: Seizoenclubkaarthou
+ ders (SCC)
+DESCRIPTION:Seizoenclubkaarthouders (SCC). Sparta Rotterdam – FC Groninge
+ n (Eredivisie\, zondag 24 januari 2027 om 14:30). https://footballticketsc
+ out.com/club/sparta-rotterdam/
+URL:https://footballticketscout.com/club/sparta-rotterdam/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop Sparta Rotterdam – FC Groningen: Seizoenclubkaar
+ thouders (SCC)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sparta-2027-01-24-clubkaart-2@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20261210T100000Z
+DTEND:20261210T101500Z
+SUMMARY:Kaartverkoop Sparta Rotterdam – FC Groningen: Clubkaarthouders (C
+ C)
+DESCRIPTION:Clubkaarthouders (CC). Sparta Rotterdam – FC Groningen (Eredi
+ visie\, zondag 24 januari 2027 om 14:30). https://footballticketscout.com/
+ club/sparta-rotterdam/
+URL:https://footballticketscout.com/club/sparta-rotterdam/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop Sparta Rotterdam – FC Groningen: Clubkaarthouder
+ s (CC)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
 END:VCALENDAR

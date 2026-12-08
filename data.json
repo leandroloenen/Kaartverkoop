@@ -1775,12 +1775,22 @@
      "vrij",
      "2026-12-09T11:00",
      "Start verkoop (doelgroep niet vermeld)"
+    ],
+    [
+     "seizoen",
+     "2026-12-09T11:00",
+     "Seizoenclubkaarthouders (SCC)"
+    ],
+    [
+     "clubkaart",
+     "2026-12-10T11:00",
+     "Clubkaarthouders (CC)"
     ]
    ],
    "nu": false,
    "info": false,
    "noot": "",
-   "bron": "",
+   "bron": "https://www.sparta-rotterdam.nl/ticketinformatie-26-27-sparta-rotterdam-fc-groningen/",
    "auto": true
   },
   {
@@ -1835,7 +1845,7 @@
    "nu": true,
    "info": false,
    "noot": "Nu in de verkoop; startmoment onbekend.",
-   "bron": "",
+   "bron": "https://tickets.cambuur.nl/verkoop/SC-Cambuur---FC-Groningen-Eredivisie",
    "auto": true,
    "eerst_nu": "2026-12-01"
   },
@@ -1863,24 +1873,6 @@
    "bron": "",
    "auto": true,
    "eerst_nu": "2026-11-18"
-  },
-  {
-   "club": "excelsior",
-   "tegen": "Feyenoord",
-   "comp": "Eredivisie",
-   "aftrap": "2027-01-16T18:45",
-   "fases": [
-    [
-     "vrij",
-     "2026-12-09T12:59",
-     "Start verkoop (doelgroep niet vermeld)"
-    ]
-   ],
-   "nu": false,
-   "info": false,
-   "noot": "",
-   "bron": "",
-   "auto": true
   },
   {
    "club": "willem2",
@@ -1964,11 +1956,12 @@
      "(Seizoen)clubkaarthouders"
     ]
    ],
-   "nu": false,
+   "nu": true,
    "info": false,
-   "noot": "",
-   "bron": "",
-   "auto": true
+   "noot": "Nu in de verkoop; startmoment onbekend.",
+   "bron": "https://kaartverkoop.fctwente.nl/verkoop/FC-Twente---sc-Heerenveen-VriendenLoterij-Eredivisie",
+   "auto": true,
+   "eerst_nu": "2026-12-08"
   },
   {
    "club": "twente",
@@ -2418,19 +2411,6 @@
   },
   {
    "club": "sevilla",
-   "tegen": "Málaga CF",
-   "comp": "La Liga",
-   "aftrap": "2026-12-07T21:00",
-   "fases": [],
-   "nu": true,
-   "info": false,
-   "noot": "Het seizoen wordt in de zomer in één keer in de verkoop gebracht.",
-   "bron": "",
-   "auto": true,
-   "eerst_nu": "2026-11-17"
-  },
-  {
-   "club": "sevilla",
    "tegen": "Real Racing Club",
    "comp": "La Liga",
    "aftrap": "2026-12-19T14:00",
@@ -2644,9 +2624,9 @@
    "comp": "Eredivisie",
    "aftrap": "2026-12-13T16:45",
    "fases": [],
-   "nu": true,
-   "info": false,
-   "noot": "",
+   "nu": false,
+   "info": true,
+   "noot": "Nog niet in de verkoop.",
    "bron": "https://www.az.nl/wedstrijden/tickets",
    "auto": true,
    "eerst_nu": "2026-11-09"
@@ -2790,8 +2770,8 @@
    "aftrap": "2026-12-09T21:00",
    "fases": [],
    "nu": false,
-   "info": false,
-   "noot": "Mitgliederverkauf (ledenverkoop) loopt nu.",
+   "info": true,
+   "noot": "",
    "bron": "https://tickets.vfb.de/shop?wes=empty_session_103&language=1&shopid=103&nextstate=2&lpShortcutId=5",
    "auto": true
   },
@@ -2897,6 +2877,32 @@
    "noot": "",
    "bron": "https://tickets.tsg-hoffenheim.de/shop?wes=empty_session_104&language=1&shopid=104&nextstate=2&lpShortcutId=46",
    "auto": true
+  },
+  {
+   "club": "hoffenheim",
+   "tegen": "RB Leipzig",
+   "comp": "Bundesliga",
+   "aftrap": "2027-01-16T15:30",
+   "fases": [],
+   "nu": true,
+   "info": false,
+   "noot": "",
+   "bron": "https://tickets.tsg-hoffenheim.de/shop?wes=empty_session_104&language=1&shopid=104&nextstate=2&lpShortcutId=46",
+   "auto": true,
+   "eerst_nu": "2026-12-08"
+  },
+  {
+   "club": "hoffenheim",
+   "tegen": "1. FC Köln",
+   "comp": "Bundesliga",
+   "aftrap": "2027-01-24T19:30",
+   "fases": [],
+   "nu": true,
+   "info": false,
+   "noot": "",
+   "bron": "https://tickets.tsg-hoffenheim.de/shop?wes=empty_session_104&language=1&shopid=104&nextstate=2&lpShortcutId=46",
+   "auto": true,
+   "eerst_nu": "2026-12-08"
   },
   {
    "club": "hoffenheim",
@@ -3858,9 +3864,9 @@
      "Voorverkoop (doelgroep niet vermeld)"
     ]
    ],
-   "nu": false,
-   "info": true,
-   "noot": "Nog niet in de verkoop.",
+   "nu": true,
+   "info": false,
+   "noot": "Verkoop is open (startmoment niet getoond). Beschikbaarheid: goed.",
    "bron": "https://rbleipzig.com/en/matches-tickets",
    "auto": true,
    "eerst_nu": "2026-11-06"
@@ -3877,9 +3883,9 @@
      "Voorverkoop (doelgroep niet vermeld)"
     ]
    ],
-   "nu": false,
-   "info": true,
-   "noot": "Nog niet in de verkoop.",
+   "nu": true,
+   "info": false,
+   "noot": "Verkoop is open (startmoment niet getoond). Beschikbaarheid: goed.",
    "bron": "https://rbleipzig.com/en/matches-tickets",
    "auto": true,
    "eerst_nu": "2026-11-09"
@@ -4364,12 +4370,12 @@
    "fases": [
     [
      "lid",
-     "2026-11-08T09:30",
+     "2026-12-08T09:30",
      "Mitglieder-Vorverkauf: Joker-Phase (90 Min.)"
     ],
     [
      "lid",
-     "2026-11-08T12:00",
+     "2026-12-08T12:00",
      "Mitglieder-Vorverkauf (regulär)"
     ]
    ],
@@ -4396,11 +4402,12 @@
      "Mitglieder-Vorverkauf (regulär)"
     ]
    ],
-   "nu": false,
+   "nu": true,
    "info": false,
-   "noot": "Daarna volgt vrije verkoop zolang er kaarten zijn.",
+   "noot": "Vrije voorverkoop is gestart.",
    "bron": "https://www.scfreiburg.com/heimtickets/",
-   "auto": true
+   "auto": true,
+   "eerst_nu": "2026-12-08"
   },
   {
    "club": "everton",
@@ -4882,34 +4889,6 @@
    "info": false,
    "noot": "Kaarten zijn er alleen voor leden (My Leeds). Seizoenkaarthouders hebben hun eigen plek.",
    "bron": "https://www.leedsunited.com/en/news/ticket-information-for-fulham-home-fixture",
-   "auto": true
-  },
-  {
-   "club": "venezia",
-   "tegen": "Sassuolo",
-   "comp": "Serie A",
-   "aftrap": "2026-12-07T17:30",
-   "fases": [
-    [
-     "seizoen",
-     "2026-11-17T10:00",
-     "Seizoenkaarthouders (voorrang)"
-    ],
-    [
-     "clubkaart",
-     "2026-11-20T10:00",
-     "Supporter Card-houders (met korting)"
-    ],
-    [
-     "vrij",
-     "2026-11-23T10:00",
-     "Vrije verkoop"
-    ]
-   ],
-   "nu": false,
-   "info": false,
-   "noot": "Kaarten uit de voorverkoop zijn inclusief de waterbus naar Sant'Elena.",
-   "bron": "https://en.veneziafc.it/news/serie-a-enilive-26-27-ticket-sales-for-venezia-sassuolo",
    "auto": true
   },
   {
@@ -7045,6 +7024,57 @@
   },
   {
    "club": "aston-villa",
+   "tegen": "Home Bodymoor Heath Aston Villa U21 2 Paris Saint-Germain 2 Match Report Aston Villa Can Confirm Ticket Details For Our Uefa Youth League Visit Of Paris Saint-Germain. Jimmy Shan’S Under-19S Side Will Take On The French Outfit Needing Three Points To Stand Any Chance Of Progressing To The Knockout Stages. The Matchday Six Clash Will Be Their Final Outing Of The League Phase. The Young Lions Face Psg At Bodymoor Heath On Tuesday, December 8, With Action Getting Underway At 2Pm, In The Lead Up To Villa'S Clash With The Same Opponent At Villa Park Later That Day (Ko 8Pm). Tickets Are On Sale Now, With Prices And Full Information Available Below... Buy Tickets Ticket Prices Category Standard Price All Tickets £5 On-Sale Dates Online And Phone From 9.30Am: On Sale To: Thursday, November 26 General Sale Buy Tickets Ticket Information All Tickets Must Be Purchased In Advance. Tickets Will Not Be Available On Matchday. Please Note, Season Ticket Holder Complimentary Admission Benefit Does Not Apply To Uefa Youth League Fixtures. Tickets Can Be Purchased Online By Clicking Here Or By Calling 0333 323 1874. Tickets Will Be Delivered As Print-At-Home Pdf Attachments With Your Ticket Confirmation Email. To Avoid Any Potential Connectivity Issues On Matchday, We Recommend Either Printing Out Your Tickets Or Saving Them To Your Phone In A Format That Can Be Accessed Without An Internet Connection. Please Have Your Ticket Ready To Present For Entry. Ticket Collections Are Not Available. Stadium Information No Smoking Or Vaping. No Alcohol. Dress For The Weather (Warm/Waterproof, Etc.) Umbrellas Will Be Permitted. Turnstiles Will Open One Hour Before Kick-Off. Bodymoor Heath Is A Cashless Venue. Heart Of Our Club: Round Up Your Ticket Purchase When Purchasing Tickets Online, Supporters Have The Option To Either Donate Or Round Up Their Purchase To The Nearest Pound, With 100% Of Proceeds Donated To The Aston Villa Foundation. Funds Raised Have Had Significant Impact On Our Disability Programmes, Providing Essential Equipment, Kits And Coaching Staff, Ensuring More Young People With Additional Needs Can Access Inclusive Football Opportunities. Recently, Villa Fan Jude Aston Was Invited To Bodymoor Heath To See The Impact Of The Foundation’S Ability Counts Programme First Hand, During A 'Play On The Pitch’ Experience. With Thanks To Those Who Have Supported The Initiative Since Its Inception In 2021, Over £100,000 Has Been Raised. Related News Afc Bournemouth Ticket Details Tickets | 4 Days Ago Liverpool Ticket Details Tickets | 5 Days Ago U21S: Birmingham City Women Ticket Details Tickets | 5 Days Ago Buy Your Villa Women Half-Season Ticket Tickets | 30 November 26 Leeds Ticket Details Tickets | 27 November 26 Chelsea Ticket Details Tickets | 19 November 26 West Ham United Women Ticket Details Tickets | 16 November 26 Paris Saint-Germain Ticket Details Tickets | 13 November 26 Coventry City Ticket Details Tickets | 13 November 26 Galatasaray Ticket Details Tickets | 10 November 26 Crystal Palace Ticket Details Tickets | 6 November 26 Principal Partners Official Partners Empty Heading Empty Heading Charity Partners Terms Of Use Privacy Policy Accessibility Cookie Policy Diversity And Inclusion © 2026 Aston Villa Fc Tue 08 Dec 20:00 More Info",
+   "comp": "Premier League",
+   "aftrap": "2026-12-08T15:00",
+   "fases": [
+    [
+     "vrij",
+     "2026-11-26T10:30",
+     "Vrije verkoop"
+    ]
+   ],
+   "nu": false,
+   "info": false,
+   "noot": "Eerst alleen voor leden; de club verwacht dat de kaarten voor leden snel uitverkocht zijn.",
+   "bron": "https://www.avfc.co.uk/news/2026/november/26/ticketing-paris-saint-germain-uefa-youth-league-ticket-details/",
+   "auto": true
+  },
+  {
+   "club": "aston-villa",
+   "tegen": "More Info Paris Saint-Germain",
+   "comp": "Champions League",
+   "aftrap": "2026-12-08T21:00",
+   "fases": [
+    [
+     "seizoen",
+     "2026-11-16T10:30",
+     "Seizoenkaarthouders"
+    ],
+    [
+     "lid",
+     "2026-11-19T10:30",
+     "Leden (volwassenen en junioren)"
+    ],
+    [
+     "lid",
+     "2026-11-20T10:30",
+     "Leden (volwassenen en junioren)"
+    ],
+    [
+     "lid",
+     "2026-11-20T10:30",
+     "Leden (volwassenen en junioren)"
+    ]
+   ],
+   "nu": false,
+   "info": false,
+   "noot": "Eerst alleen voor leden; de club verwacht dat de kaarten voor leden snel uitverkocht zijn.",
+   "bron": "https://www.avfc.co.uk/news/2026/november/13/ticketing-psg-ticket-details-2627-ucl/",
+   "auto": true
+  },
+  {
+   "club": "aston-villa",
    "tegen": "Paris Saint-Germain",
    "comp": "Premier League",
    "aftrap": "2026-12-08T15:00",
@@ -7904,11 +7934,12 @@
      "Algemene verkoop"
     ]
    ],
-   "nu": false,
+   "nu": true,
    "info": false,
    "noot": "",
    "bron": "https://www.slbenfica.pt/en-us/loja/bilhetes/futebol-modalidades",
-   "auto": true
+   "auto": true,
+   "eerst_nu": "2026-12-08"
   },
   {
    "club": "psg",
@@ -9740,18 +9771,6 @@
    "fx": true
   },
   {
-   "club": "hoffenheim",
-   "tegen": "RB Leipzig",
-   "comp": "Bundesliga",
-   "aftrap": "2027-01-16T15:30",
-   "fases": [],
-   "nu": false,
-   "info": true,
-   "noot": "Verkoopinfo volgt: de club heeft de kaartverkoop voor deze wedstrijd nog niet bekendgemaakt.",
-   "bron": "",
-   "fx": true
-  },
-  {
    "club": "gladbach",
    "tegen": "1. FC Union Berlin",
    "comp": "Bundesliga",
@@ -9768,18 +9787,6 @@
    "tegen": "RB Leipzig",
    "comp": "Bundesliga",
    "aftrap": "2027-01-23T15:30",
-   "fases": [],
-   "nu": false,
-   "info": true,
-   "noot": "Verkoopinfo volgt: de club heeft de kaartverkoop voor deze wedstrijd nog niet bekendgemaakt.",
-   "bron": "",
-   "fx": true
-  },
-  {
-   "club": "hoffenheim",
-   "tegen": "1. FC Köln",
-   "comp": "Bundesliga",
-   "aftrap": "2027-01-24T19:30",
    "fases": [],
    "nu": false,
    "info": true,
@@ -10304,6 +10311,66 @@
    "fx": true
   },
   {
+   "club": "atalanta",
+   "tegen": "AC Monza",
+   "comp": "Serie A",
+   "aftrap": "2027-02-21",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Verkoopinfo volgt: de club heeft de kaartverkoop voor deze wedstrijd nog niet bekendgemaakt. Aanvangstijd nog niet bevestigd.",
+   "bron": "",
+   "fx": true
+  },
+  {
+   "club": "acf-fiorentina",
+   "tegen": "Inter",
+   "comp": "Serie A",
+   "aftrap": "2027-02-21",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Verkoopinfo volgt: de club heeft de kaartverkoop voor deze wedstrijd nog niet bekendgemaakt. Aanvangstijd nog niet bevestigd.",
+   "bron": "",
+   "fx": true
+  },
+  {
+   "club": "us-sassuolo",
+   "tegen": "AS Roma",
+   "comp": "Serie A",
+   "aftrap": "2027-02-21",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Verkoopinfo volgt: de club heeft de kaartverkoop voor deze wedstrijd nog niet bekendgemaakt. Aanvangstijd nog niet bevestigd.",
+   "bron": "",
+   "fx": true
+  },
+  {
+   "club": "milan",
+   "tegen": "Genoa",
+   "comp": "Serie A",
+   "aftrap": "2027-02-21",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Verkoopinfo volgt: de club heeft de kaartverkoop voor deze wedstrijd nog niet bekendgemaakt. Aanvangstijd nog niet bevestigd.",
+   "bron": "",
+   "fx": true
+  },
+  {
+   "club": "lazio",
+   "tegen": "Napoli",
+   "comp": "Serie A",
+   "aftrap": "2027-02-21",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Verkoopinfo volgt: de club heeft de kaartverkoop voor deze wedstrijd nog niet bekendgemaakt. Aanvangstijd nog niet bevestigd.",
+   "bron": "",
+   "fx": true
+  },
+  {
    "club": "rcd-espanyol",
    "tegen": "Celta de Vigo",
    "comp": "La Liga",
@@ -10604,6 +10671,30 @@
    "fx": true
   },
   {
+   "club": "villarreal",
+   "tegen": "Valencia CF",
+   "comp": "La Liga",
+   "aftrap": "2027-02-21",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Verkoopinfo volgt: de club heeft de kaartverkoop voor deze wedstrijd nog niet bekendgemaakt. Aanvangstijd nog niet bevestigd.",
+   "bron": "",
+   "fx": true
+  },
+  {
+   "club": "deportivo",
+   "tegen": "Real Sociedad",
+   "comp": "La Liga",
+   "aftrap": "2027-02-21",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Verkoopinfo volgt: de club heeft de kaartverkoop voor deze wedstrijd nog niet bekendgemaakt. Aanvangstijd nog niet bevestigd.",
+   "bron": "",
+   "fx": true
+  },
+  {
    "club": "marseille",
    "tegen": "Angers SCO",
    "comp": "Ligue 1",
@@ -10656,6 +10747,18 @@
    "tegen": "PEC Zwolle",
    "comp": "Eredivisie",
    "aftrap": "2026-12-20T20:00",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Verkoopinfo volgt: de club heeft de kaartverkoop voor deze wedstrijd nog niet bekendgemaakt.",
+   "bron": "",
+   "fx": true
+  },
+  {
+   "club": "excelsior",
+   "tegen": "Feyenoord",
+   "comp": "Eredivisie",
+   "aftrap": "2027-01-16T18:45",
    "fases": [],
    "nu": false,
    "info": true,
@@ -11172,6 +11275,30 @@
    "tegen": "Marítimo",
    "comp": "Primeira Liga",
    "aftrap": "2027-02-14",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Verkoopinfo volgt: de club heeft de kaartverkoop voor deze wedstrijd nog niet bekendgemaakt. Aanvangstijd nog niet bevestigd.",
+   "bron": "",
+   "fx": true
+  },
+  {
+   "club": "porto",
+   "tegen": "Casa Pia",
+   "comp": "Primeira Liga",
+   "aftrap": "2027-02-21",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Verkoopinfo volgt: de club heeft de kaartverkoop voor deze wedstrijd nog niet bekendgemaakt. Aanvangstijd nog niet bevestigd.",
+   "bron": "",
+   "fx": true
+  },
+  {
+   "club": "sporting",
+   "tegen": "Famalicão",
+   "comp": "Primeira Liga",
+   "aftrap": "2027-02-21",
    "fases": [],
    "nu": false,
    "info": true,
@@ -11828,7 +11955,7 @@
    ]
   ]
  },
- "bijgewerkt": "2026-12-07",
+ "bijgewerkt": "2026-12-08",
  "SCHATTING": {
   "union": {
    "n": 1,
@@ -11897,10 +12024,10 @@
    "max": 54
   },
   "twente": {
-   "n": 1,
-   "mediaan": 38,
+   "n": 2,
+   "mediaan": 46,
    "min": 38,
-   "max": 38
+   "max": 46
   },
   "telstar": {
    "n": 1,
@@ -11921,10 +12048,10 @@
    "max": 33
   },
   "sevilla": {
-   "n": 2,
-   "mediaan": 20,
+   "n": 1,
+   "mediaan": 19,
    "min": 19,
-   "max": 20
+   "max": 19
   },
   "elche": {
    "n": 1,
@@ -11951,10 +12078,10 @@
    "max": 58
   },
   "hoffenheim": {
-   "n": 1,
-   "mediaan": 9,
+   "n": 3,
+   "mediaan": 39,
    "min": 9,
-   "max": 9
+   "max": 47
   },
   "barcelona": {
    "n": 8,
@@ -12010,6 +12137,12 @@
    "min": 9,
    "max": 18
   },
+  "freiburg": {
+   "n": 1,
+   "mediaan": 52,
+   "min": 52,
+   "max": 52
+  },
   "roma": {
    "n": 4,
    "mediaan": 36,
@@ -12029,10 +12162,10 @@
    "max": 75
   },
   "benfica": {
-   "n": 1,
-   "mediaan": 7,
+   "n": 2,
+   "mediaan": 9,
    "min": 7,
-   "max": 7
+   "max": 9
   },
   "lille": {
    "n": 1,

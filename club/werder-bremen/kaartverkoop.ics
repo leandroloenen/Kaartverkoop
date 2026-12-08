@@ -8,24 +8,6 @@ X-WR-TIMEZONE:Europe/Amsterdam
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:werder-bremen-2027-01-22-lid-1@footballticketscout.com
-DTSTAMP:20260101T000000Z
-DTSTART:20261207T093000Z
-DTEND:20261207T094500Z
-SUMMARY:Kaartverkoop Werder Bremen – SC Freiburg: Bestelperiode leden slu
- it
-DESCRIPTION:Bestelperiode leden sluit. Werder Bremen – SC Freiburg (Bunde
- sliga\, vrijdag 22 januari 2027 om 20:30). https://footballticketscout.com
- /club/werder-bremen/
-URL:https://footballticketscout.com/club/werder-bremen/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Kaartverkoop Werder Bremen – SC Freiburg: Bestelperiode leden
-  sluit
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:werder-bremen-2027-02-05-lid-0@footballticketscout.com
 DTSTAMP:20260101T000000Z
 DTSTART:20261214T093000Z
