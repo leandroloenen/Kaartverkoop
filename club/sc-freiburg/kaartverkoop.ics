@@ -7,40 +7,4 @@ X-WR-CALNAME:Kaartverkoop SC Freiburg
 X-WR-TIMEZONE:Europe/Amsterdam
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
-BEGIN:VEVENT
-UID:freiburg-2027-01-13-lid-0@footballticketscout.com
-DTSTAMP:20260101T000000Z
-DTSTART:20261208T083000Z
-DTEND:20261208T084500Z
-SUMMARY:Kaartverkoop SC Freiburg – Hamburger SV: Mitglieder-Vorverkauf: J
- oker-Phase (90 Min.)
-DESCRIPTION:Mitglieder-Vorverkauf: Joker-Phase (90 Min.). SC Freiburg – H
- amburger SV (Bundesliga\, woensdag 13 januari 2027 om 19:30). https://foot
- ballticketscout.com/club/sc-freiburg/
-URL:https://footballticketscout.com/club/sc-freiburg/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Kaartverkoop SC Freiburg – Hamburger SV: Mitglieder-Vorverkau
- f: Joker-Phase (90 Min.)
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:freiburg-2027-01-13-lid-1@footballticketscout.com
-DTSTAMP:20260101T000000Z
-DTSTART:20261208T110000Z
-DTEND:20261208T111500Z
-SUMMARY:Kaartverkoop SC Freiburg – Hamburger SV: Mitglieder-Vorverkauf (r
- egulär)
-DESCRIPTION:Mitglieder-Vorverkauf (regulär). SC Freiburg – Hamburger SV 
- (Bundesliga\, woensdag 13 januari 2027 om 19:30). https://footballticketsc
- out.com/club/sc-freiburg/
-URL:https://footballticketscout.com/club/sc-freiburg/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Kaartverkoop SC Freiburg – Hamburger SV: Mitglieder-Vorverkau
- f (regulär)
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
 END:VCALENDAR

@@ -676,6 +676,11 @@
 "lid",
 "2026-11-19T15:00",
 "All members with 30+ taps"
+],
+[
+"lid",
+"2026-12-09T15:00",
+"All members"
 ]
 ],
 "tegen": "Newcastle United"
@@ -2559,7 +2564,18 @@
 "comp": "Bundesliga",
 "eerst_gezien": "2026-12-08",
 "eerst_nu": "2026-12-08",
-"fases": [],
+"fases": [
+[
+"lid",
+"2026-12-03T14:00",
+"Leden en officiële fanclubs"
+],
+[
+"vrij",
+"2026-12-08T14:00",
+"Vrije verkoop"
+]
+],
 "tegen": "RB Leipzig"
 },
 "hoffenheim|2027-01-24|1. FC Köln": {
@@ -2640,7 +2656,7 @@
 "club": "hsv",
 "comp": "Bundesliga",
 "eerst_gezien": "2026-12-03",
-"eerst_nu": null,
+"eerst_nu": "2026-12-09",
 "fases": [
 [
 "lid",
@@ -3153,6 +3169,31 @@
 ],
 "tegen": "Everton"
 },
+"leeds|2027-01-06|Manchester City": {
+"aftrap": "2027-01-06T21:15",
+"club": "leeds",
+"comp": "Premier League",
+"eerst_gezien": "2026-12-09",
+"eerst_nu": null,
+"fases": [
+[
+"lid",
+"2026-12-14T14:00",
+"Fase 1: My Leeds Priority-leden (wie het eerst komt, het eerst)"
+],
+[
+"lid",
+"2026-12-15T11:00",
+"Fase 2: loting opent voor leden die vorig seizoen 11+ thuiswedstrijden kochten"
+],
+[
+"lid",
+"2026-12-17T11:00",
+"Fase 3: loting opent voor alle leden"
+]
+],
+"tegen": "Manchester City"
+},
 "leipzig|2026-12-05|1. FSV Mainz 05": {
 "aftrap": "2026-12-05T15:30",
 "club": "leipzig",
@@ -3474,6 +3515,16 @@
 "lid",
 "2026-11-20T16:00",
 "Leden met tegoed 3 (afhankelijk van beschikbaarheid)"
+],
+[
+"seizoen",
+"2027-11-18T12:00",
+"Priority Right Holders (gegarandeerd)"
+],
+[
+"lid",
+"2027-11-18T15:00",
+"Leden met tegoed 6 (niet gegarandeerd)"
 ]
 ],
 "tegen": "FC Porto"
@@ -3638,6 +3689,15 @@
 "eerst_nu": null,
 "fases": [],
 "tegen": "Nottingham Forest"
+},
+"mancity|2027-01-27|Sporting CP": {
+"aftrap": "2027-01-27T21:00",
+"club": "mancity",
+"comp": "Champions League",
+"eerst_gezien": "2026-12-09",
+"eerst_nu": "2026-12-09",
+"fases": [],
+"tegen": "Sporting CP"
 },
 "mancity|2027-01-31|Arsenal": {
 "aftrap": "2027-01-31T17:30",
@@ -4232,6 +4292,15 @@
 "fases": [],
 "tegen": "Frosinone"
 },
+"roma|2027-01-09|AC Milan": {
+"aftrap": "2027-01-09T18:00",
+"club": "roma",
+"comp": "UEFA",
+"eerst_gezien": "2026-12-09",
+"eerst_nu": "2026-12-09",
+"fases": [],
+"tegen": "AC Milan"
+},
 "roma|2027-01-09|Milan": {
 "aftrap": "2027-01-09T18:00",
 "club": "roma",
@@ -4403,7 +4472,7 @@
 "club": "sparta",
 "comp": "Eredivisie",
 "eerst_gezien": "2026-12-03",
-"eerst_nu": null,
+"eerst_nu": "2026-12-09",
 "fases": [
 [
 "vrij",

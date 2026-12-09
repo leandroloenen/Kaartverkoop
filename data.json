@@ -1285,177 +1285,6 @@
    "eerst_nu": "2026-11-30"
   },
   {
-   "club": "mancity",
-   "tegen": "Chelsea",
-   "comp": "Premier League",
-   "aftrap": "2026-12-12T18:30",
-   "fases": [],
-   "nu": true,
-   "info": false,
-   "noot": "Alle leden (Premium, Matchday, Junior); 1 ticket per lid. Verkoop is open (startmoment niet getoond).",
-   "bron": "https://www.mancity.com/tickets/mens",
-   "auto": true,
-   "eerst_nu": "2026-11-23"
-  },
-  {
-   "club": "mancity",
-   "tegen": "Bradford City",
-   "comp": "Premier League",
-   "aftrap": "2026-12-15T21:00",
-   "fases": [],
-   "nu": true,
-   "info": false,
-   "noot": "Verkoop is open (startmoment niet getoond).",
-   "bron": "https://www.mancity.com/tickets/mens",
-   "auto": true,
-   "eerst_nu": "2026-11-12"
-  },
-  {
-   "club": "mancity",
-   "tegen": "Hull City",
-   "comp": "Premier League",
-   "aftrap": "2026-12-19T16:00",
-   "fases": [],
-   "nu": true,
-   "info": false,
-   "noot": "Leden en seizoenkaarthouders; max. 4 tickets (seizoenkaarthouders +3). Verkoop is open (startmoment niet getoond).",
-   "bron": "https://www.mancity.com/tickets/mens",
-   "auto": true
-  },
-  {
-   "club": "mancity",
-   "tegen": "Tottenham Hotspur",
-   "comp": "Premier League",
-   "aftrap": "2027-01-03T17:30",
-   "fases": [],
-   "nu": true,
-   "info": false,
-   "noot": "Alle leden (Premium, Matchday, Junior); 1 ticket per lid. Verkoop is open (startmoment niet getoond).",
-   "bron": "https://www.mancity.com/tickets/mens",
-   "auto": true
-  },
-  {
-   "club": "mancity",
-   "tegen": "Nottingham Forest",
-   "comp": "Premier League",
-   "aftrap": "2027-01-16T16:00",
-   "fases": [],
-   "nu": true,
-   "info": false,
-   "noot": "Leden en seizoenkaarthouders; max. 4 tickets (seizoenkaarthouders +3). Verkoop is open (startmoment niet getoond).",
-   "bron": "https://www.mancity.com/tickets/mens",
-   "auto": true
-  },
-  {
-   "club": "mancity",
-   "tegen": "Sporting CP",
-   "comp": "Champions League",
-   "aftrap": "2027-01-27T21:00",
-   "fases": [],
-   "nu": false,
-   "info": true,
-   "noot": "Alleen hospitality in de verkoop; gewone kaarten nog niet.",
-   "bron": "https://www.mancity.com/tickets/mens",
-   "auto": true
-  },
-  {
-   "club": "mancity",
-   "tegen": "Arsenal",
-   "comp": "Premier League",
-   "aftrap": "2027-01-31T17:30",
-   "fases": [],
-   "nu": true,
-   "info": false,
-   "noot": "Alleen voor leden die de afgelopen 2 seizoenen 3+ Premier League-wedstrijden in het Etihad kochten; 1 ticket per lid. Verkoop is open (startmoment niet getoond).",
-   "bron": "https://www.mancity.com/tickets/mens",
-   "auto": true,
-   "eerst_nu": "2026-11-19"
-  },
-  {
-   "club": "mancity",
-   "tegen": "Newcastle United",
-   "comp": "Premier League",
-   "aftrap": "2027-02-20T16:00",
-   "fases": [],
-   "nu": true,
-   "info": false,
-   "noot": "Alle leden (Premium, Matchday, Junior); 1 ticket per lid. Verkoop is open (startmoment niet getoond).",
-   "bron": "https://www.mancity.com/tickets/mens",
-   "auto": true
-  },
-  {
-   "club": "mancity",
-   "tegen": "Everton",
-   "comp": "Premier League",
-   "aftrap": "2027-03-03T21:00",
-   "fases": [],
-   "nu": true,
-   "info": false,
-   "noot": "Leden en seizoenkaarthouders; max. 4 tickets (seizoenkaarthouders +3). Verkoop is open (startmoment niet getoond).",
-   "bron": "https://www.mancity.com/tickets/mens",
-   "auto": true
-  },
-  {
-   "club": "mancity",
-   "tegen": "Manchester United",
-   "comp": "Premier League",
-   "aftrap": "2027-03-20T16:00",
-   "fases": [],
-   "nu": false,
-   "info": true,
-   "noot": "Alleen voor leden die de afgelopen 2 seizoenen 3+ Premier League-wedstrijden in het Etihad kochten; 1 ticket per lid. Alleen hospitality in de verkoop; gewone kaarten nog niet.",
-   "bron": "https://www.mancity.com/tickets/mens",
-   "auto": true
-  },
-  {
-   "club": "mancity",
-   "tegen": "Crystal Palace",
-   "comp": "Premier League",
-   "aftrap": "2027-04-17T16:00",
-   "fases": [],
-   "nu": false,
-   "info": true,
-   "noot": "Leden en seizoenkaarthouders; max. 4 tickets (seizoenkaarthouders +3). Alleen hospitality in de verkoop; gewone kaarten nog niet.",
-   "bron": "https://www.mancity.com/tickets/mens",
-   "auto": true
-  },
-  {
-   "club": "mancity",
-   "tegen": "Brentford",
-   "comp": "Premier League",
-   "aftrap": "2027-05-01T16:00",
-   "fases": [],
-   "nu": false,
-   "info": true,
-   "noot": "Leden en seizoenkaarthouders; max. 4 tickets (seizoenkaarthouders +3). Alleen hospitality in de verkoop; gewone kaarten nog niet.",
-   "bron": "https://www.mancity.com/tickets/mens",
-   "auto": true
-  },
-  {
-   "club": "mancity",
-   "tegen": "Liverpool",
-   "comp": "Premier League",
-   "aftrap": "2027-05-08T16:00",
-   "fases": [],
-   "nu": false,
-   "info": true,
-   "noot": "Alleen voor leden die de afgelopen 2 seizoenen 3+ Premier League-wedstrijden in het Etihad kochten; 1 ticket per lid. Alleen hospitality in de verkoop; gewone kaarten nog niet.",
-   "bron": "https://www.mancity.com/tickets/mens",
-   "auto": true
-  },
-  {
-   "club": "mancity",
-   "tegen": "Aston Villa",
-   "comp": "Premier League",
-   "aftrap": "2027-05-23T16:00",
-   "fases": [],
-   "nu": false,
-   "info": true,
-   "noot": "Alle leden (Premium, Matchday, Junior); 1 ticket per lid. Alleen hospitality in de verkoop; gewone kaarten nog niet.",
-   "bron": "https://www.mancity.com/tickets/mens",
-   "auto": true
-  },
-  {
    "club": "ipswich-town",
    "tegen": "Coventry City",
    "comp": "Premier League",
@@ -1532,6 +1361,321 @@
    "info": false,
    "noot": "Kaarten zijn er alleen voor leden. Eerst is er een loting.",
    "bron": "https://www.itfc.co.uk/news/2026/november/11/ipswich-town-v-brentford-ticket-details/",
+   "auto": true
+  },
+  {
+   "club": "leverkusen",
+   "tegen": "Besiktas Istanbul",
+   "comp": "Europees",
+   "aftrap": "2026-12-10T21:00",
+   "fases": [],
+   "nu": false,
+   "info": false,
+   "noot": "Uitverkocht.",
+   "bron": "https://www.bayer04.de/en-us/shop/tickets/home-matches",
+   "auto": true
+  },
+  {
+   "club": "leverkusen",
+   "tegen": "Eintracht Frankfurt",
+   "comp": "Bundesliga",
+   "aftrap": "2026-12-19T15:30",
+   "fases": [],
+   "nu": true,
+   "info": false,
+   "noot": "Voorverkoop voor leden is bezig; de vrije verkoop volgt.",
+   "bron": "https://www.bayer04.de/en-us/shop/tickets/home-matches",
+   "auto": true,
+   "eerst_nu": "2026-12-04"
+  },
+  {
+   "club": "leverkusen",
+   "tegen": "FC Schalke 04",
+   "comp": "Bundesliga",
+   "aftrap": "2027-01-17T17:30",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Verkoop start binnenkort; datum nog niet bekend.",
+   "bron": "https://www.bayer04.de/en-us/shop/tickets/home-matches",
+   "auto": true
+  },
+  {
+   "club": "leverkusen",
+   "tegen": "FC Salzburg",
+   "comp": "Bundesliga",
+   "aftrap": "2027-01-21T21:00",
+   "fases": [],
+   "nu": true,
+   "info": false,
+   "noot": "Algemene verkoop is gestart (startmoment niet getoond).",
+   "bron": "https://www.bayer04.de/en-us/shop/tickets/home-matches",
+   "auto": true,
+   "eerst_nu": "2026-11-27"
+  },
+  {
+   "club": "leverkusen",
+   "tegen": "SV 07 Elversberg",
+   "comp": "Bundesliga",
+   "aftrap": "2027-01-24T17:30",
+   "fases": [
+    [
+     "lid",
+     "2026-11-19T08:00",
+     "Seizoenkaarthouders en clubleden"
+    ],
+    [
+     "vrij",
+     "2026-11-27T08:00",
+     "Vrije verkoop (niet-leden)"
+    ]
+   ],
+   "nu": true,
+   "info": false,
+   "noot": "",
+   "bron": "https://www.bayer04.de/en-us/shop/tickets/home-matches",
+   "auto": true,
+   "eerst_nu": "2026-11-27"
+  },
+  {
+   "club": "leverkusen",
+   "tegen": "FC Augsburg",
+   "comp": "Bundesliga",
+   "aftrap": "2027-02-06T15:30",
+   "fases": [
+    [
+     "lid",
+     "2026-11-19T08:00",
+     "Seizoenkaarthouders en clubleden"
+    ],
+    [
+     "vrij",
+     "2026-11-27T08:00",
+     "Vrije verkoop (niet-leden)"
+    ]
+   ],
+   "nu": true,
+   "info": false,
+   "noot": "Algemene verkoop is gestart (startmoment niet getoond).",
+   "bron": "https://www.bayer04.de/en-us/shop/tickets/home-matches",
+   "auto": true,
+   "eerst_nu": "2026-11-27"
+  },
+  {
+   "club": "leverkusen",
+   "tegen": "1. FSV Mainz 05",
+   "comp": "Bundesliga",
+   "aftrap": "2027-02-20T15:30",
+   "fases": [
+    [
+     "lid",
+     "2026-11-19T08:00",
+     "Seizoenkaarthouders en clubleden"
+    ],
+    [
+     "vrij",
+     "2026-11-27T08:00",
+     "Vrije verkoop (niet-leden)"
+    ]
+   ],
+   "nu": true,
+   "info": false,
+   "noot": "Algemene verkoop is gestart (startmoment niet getoond).",
+   "bron": "https://www.bayer04.de/en-us/shop/tickets/home-matches",
+   "auto": true,
+   "eerst_nu": "2026-11-27"
+  },
+  {
+   "club": "leverkusen",
+   "tegen": "TSG 1899 Hoffenheim",
+   "comp": "Bundesliga",
+   "aftrap": "2027-03-03T19:30",
+   "fases": [],
+   "nu": true,
+   "info": false,
+   "noot": "Algemene verkoop is gestart (startmoment niet getoond).",
+   "bron": "https://www.bayer04.de/en-us/shop/tickets/home-matches",
+   "auto": true,
+   "eerst_nu": "2026-11-27"
+  },
+  {
+   "club": "leverkusen",
+   "tegen": "Borussia Dortmund",
+   "comp": "Bundesliga",
+   "aftrap": "2027-04-03T15:30",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Verkoop start binnenkort; datum nog niet bekend.",
+   "bron": "https://www.bayer04.de/en-us/shop/tickets/home-matches",
+   "auto": true
+  },
+  {
+   "club": "leverkusen",
+   "tegen": "SV Werder Bremen",
+   "comp": "Bundesliga",
+   "aftrap": "2027-04-17T15:30",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Verkoop start binnenkort; datum nog niet bekend.",
+   "bron": "https://www.bayer04.de/en-us/shop/tickets/home-matches",
+   "auto": true
+  },
+  {
+   "club": "leverkusen",
+   "tegen": "Hamburger SV",
+   "comp": "Bundesliga",
+   "aftrap": "2027-05-08T15:30",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Verkoop start binnenkort; datum nog niet bekend.",
+   "bron": "https://www.bayer04.de/en-us/shop/tickets/home-matches",
+   "auto": true
+  },
+  {
+   "club": "leverkusen",
+   "tegen": "FC Bayern München",
+   "comp": "Bundesliga",
+   "aftrap": "2027-05-15T15:30",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Verkoop start binnenkort; datum nog niet bekend.",
+   "bron": "https://www.bayer04.de/en-us/shop/tickets/home-matches",
+   "auto": true
+  },
+  {
+   "club": "marseille",
+   "tegen": "Lille",
+   "comp": "Ligue 1",
+   "aftrap": "2027-01-15T20:45",
+   "fases": [],
+   "nu": true,
+   "info": false,
+   "noot": "Verkoop is open (startmoment niet getoond).",
+   "bron": "https://billetterie.om.fr/fr/calendrier-equipe-premiere",
+   "auto": true
+  },
+  {
+   "club": "marseille",
+   "tegen": "Anderlecht",
+   "comp": "Europa League",
+   "aftrap": "2027-01-28T21:00",
+   "fases": [],
+   "nu": true,
+   "info": false,
+   "noot": "Verkoop is open (startmoment niet getoond).",
+   "bron": "https://billetterie.om.fr/fr/calendrier-equipe-premiere",
+   "auto": true
+  },
+  {
+   "club": "marseille",
+   "tegen": "Troyes",
+   "comp": "Ligue 1",
+   "aftrap": "2027-01-31T17:15",
+   "fases": [],
+   "nu": true,
+   "info": false,
+   "noot": "Verkoop is open (startmoment niet getoond).",
+   "bron": "https://billetterie.om.fr/fr/calendrier-equipe-premiere",
+   "auto": true
+  },
+  {
+   "club": "marseille",
+   "tegen": "Angers",
+   "comp": "Ligue 1",
+   "aftrap": "2027-02-12",
+   "fases": [],
+   "nu": true,
+   "info": false,
+   "noot": "Verkoop is open (startmoment niet getoond). Aanvangstijd nog niet bevestigd.",
+   "bron": "https://billetterie.om.fr/fr/calendrier-equipe-premiere",
+   "auto": true
+  },
+  {
+   "club": "marseille",
+   "tegen": "Rennes",
+   "comp": "Ligue 1",
+   "aftrap": "2027-02-25",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Nog niet in de verkoop; je kunt je aanmelden voor een bericht. Aanvangstijd nog niet bevestigd.",
+   "bron": "https://billetterie.om.fr/fr/calendrier-equipe-premiere",
+   "auto": true
+  },
+  {
+   "club": "marseille",
+   "tegen": "Monaco",
+   "comp": "Ligue 1",
+   "aftrap": "2027-03-12",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Nog niet in de verkoop; je kunt je aanmelden voor een bericht. Aanvangstijd nog niet bevestigd.",
+   "bron": "https://billetterie.om.fr/fr/calendrier-equipe-premiere",
+   "auto": true
+  },
+  {
+   "club": "marseille",
+   "tegen": "Lyon",
+   "comp": "Ligue 1",
+   "aftrap": "2027-03-21T20:45",
+   "fases": [],
+   "nu": true,
+   "info": false,
+   "noot": "Verkoop is open (startmoment niet getoond).",
+   "bron": "https://billetterie.om.fr/fr/calendrier-equipe-premiere",
+   "auto": true
+  },
+  {
+   "club": "marseille",
+   "tegen": "Brest",
+   "comp": "Ligue 1",
+   "aftrap": "2027-04-09",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Nog niet in de verkoop; je kunt je aanmelden voor een bericht. Aanvangstijd nog niet bevestigd.",
+   "bron": "https://billetterie.om.fr/fr/calendrier-equipe-premiere",
+   "auto": true
+  },
+  {
+   "club": "marseille",
+   "tegen": "Auxerre",
+   "comp": "Ligue 1",
+   "aftrap": "2027-04-23",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Nog niet in de verkoop; je kunt je aanmelden voor een bericht. Aanvangstijd nog niet bevestigd.",
+   "bron": "https://billetterie.om.fr/fr/calendrier-equipe-premiere",
+   "auto": true
+  },
+  {
+   "club": "marseille",
+   "tegen": "Lens",
+   "comp": "Ligue 1",
+   "aftrap": "2027-05-14",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Nog niet in de verkoop; je kunt je aanmelden voor een bericht. Aanvangstijd nog niet bevestigd.",
+   "bron": "https://billetterie.om.fr/fr/calendrier-equipe-premiere",
+   "auto": true
+  },
+  {
+   "club": "marseille",
+   "tegen": "Lorient",
+   "comp": "Ligue 1",
+   "aftrap": "2027-05-29",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Nog niet in de verkoop; je kunt je aanmelden voor een bericht. Aanvangstijd nog niet bevestigd.",
+   "bron": "https://billetterie.om.fr/fr/calendrier-equipe-premiere",
    "auto": true
   },
   {
@@ -1772,11 +1916,6 @@
    "aftrap": "2027-01-24T14:30",
    "fases": [
     [
-     "vrij",
-     "2026-12-09T11:00",
-     "Start verkoop (doelgroep niet vermeld)"
-    ],
-    [
      "seizoen",
      "2026-12-09T11:00",
      "Seizoenclubkaarthouders (SCC)"
@@ -1787,11 +1926,12 @@
      "Clubkaarthouders (CC)"
     ]
    ],
-   "nu": false,
+   "nu": true,
    "info": false,
    "noot": "",
    "bron": "https://www.sparta-rotterdam.nl/ticketinformatie-26-27-sparta-rotterdam-fc-groningen/",
-   "auto": true
+   "auto": true,
+   "eerst_nu": "2026-12-09"
   },
   {
    "club": "heerenveen",
@@ -2184,189 +2324,6 @@
    "auto": true
   },
   {
-   "club": "leverkusen",
-   "tegen": "Besiktas Istanbul",
-   "comp": "Europees",
-   "aftrap": "2026-12-10T21:00",
-   "fases": [],
-   "nu": false,
-   "info": false,
-   "noot": "Uitverkocht.",
-   "bron": "https://www.bayer04.de/en-us/shop/tickets/home-matches",
-   "auto": true
-  },
-  {
-   "club": "leverkusen",
-   "tegen": "Eintracht Frankfurt",
-   "comp": "Bundesliga",
-   "aftrap": "2026-12-19T15:30",
-   "fases": [],
-   "nu": true,
-   "info": false,
-   "noot": "Voorverkoop voor leden is bezig; de vrije verkoop volgt.",
-   "bron": "https://www.bayer04.de/en-us/shop/tickets/home-matches",
-   "auto": true,
-   "eerst_nu": "2026-12-04"
-  },
-  {
-   "club": "leverkusen",
-   "tegen": "FC Schalke 04",
-   "comp": "Bundesliga",
-   "aftrap": "2027-01-17T17:30",
-   "fases": [],
-   "nu": false,
-   "info": true,
-   "noot": "Verkoop start binnenkort; datum nog niet bekend.",
-   "bron": "https://www.bayer04.de/en-us/shop/tickets/home-matches",
-   "auto": true
-  },
-  {
-   "club": "leverkusen",
-   "tegen": "FC Salzburg",
-   "comp": "Bundesliga",
-   "aftrap": "2027-01-21T21:00",
-   "fases": [],
-   "nu": true,
-   "info": false,
-   "noot": "Algemene verkoop is gestart (startmoment niet getoond).",
-   "bron": "https://www.bayer04.de/en-us/shop/tickets/home-matches",
-   "auto": true,
-   "eerst_nu": "2026-11-27"
-  },
-  {
-   "club": "leverkusen",
-   "tegen": "SV 07 Elversberg",
-   "comp": "Bundesliga",
-   "aftrap": "2027-01-24T17:30",
-   "fases": [
-    [
-     "lid",
-     "2026-11-19T08:00",
-     "Seizoenkaarthouders en clubleden"
-    ],
-    [
-     "vrij",
-     "2026-11-27T08:00",
-     "Vrije verkoop (niet-leden)"
-    ]
-   ],
-   "nu": true,
-   "info": false,
-   "noot": "",
-   "bron": "https://www.bayer04.de/en-us/shop/tickets/home-matches",
-   "auto": true,
-   "eerst_nu": "2026-11-27"
-  },
-  {
-   "club": "leverkusen",
-   "tegen": "FC Augsburg",
-   "comp": "Bundesliga",
-   "aftrap": "2027-02-06T15:30",
-   "fases": [
-    [
-     "lid",
-     "2026-11-19T08:00",
-     "Seizoenkaarthouders en clubleden"
-    ],
-    [
-     "vrij",
-     "2026-11-27T08:00",
-     "Vrije verkoop (niet-leden)"
-    ]
-   ],
-   "nu": true,
-   "info": false,
-   "noot": "Algemene verkoop is gestart (startmoment niet getoond).",
-   "bron": "https://www.bayer04.de/en-us/shop/tickets/home-matches",
-   "auto": true,
-   "eerst_nu": "2026-11-27"
-  },
-  {
-   "club": "leverkusen",
-   "tegen": "1. FSV Mainz 05",
-   "comp": "Bundesliga",
-   "aftrap": "2027-02-20T15:30",
-   "fases": [
-    [
-     "lid",
-     "2026-11-19T08:00",
-     "Seizoenkaarthouders en clubleden"
-    ],
-    [
-     "vrij",
-     "2026-11-27T08:00",
-     "Vrije verkoop (niet-leden)"
-    ]
-   ],
-   "nu": true,
-   "info": false,
-   "noot": "Algemene verkoop is gestart (startmoment niet getoond).",
-   "bron": "https://www.bayer04.de/en-us/shop/tickets/home-matches",
-   "auto": true,
-   "eerst_nu": "2026-11-27"
-  },
-  {
-   "club": "leverkusen",
-   "tegen": "TSG 1899 Hoffenheim",
-   "comp": "Bundesliga",
-   "aftrap": "2027-03-03T19:30",
-   "fases": [],
-   "nu": true,
-   "info": false,
-   "noot": "Algemene verkoop is gestart (startmoment niet getoond).",
-   "bron": "https://www.bayer04.de/en-us/shop/tickets/home-matches",
-   "auto": true,
-   "eerst_nu": "2026-11-27"
-  },
-  {
-   "club": "leverkusen",
-   "tegen": "Borussia Dortmund",
-   "comp": "Bundesliga",
-   "aftrap": "2027-04-03T15:30",
-   "fases": [],
-   "nu": false,
-   "info": true,
-   "noot": "Verkoop start binnenkort; datum nog niet bekend.",
-   "bron": "https://www.bayer04.de/en-us/shop/tickets/home-matches",
-   "auto": true
-  },
-  {
-   "club": "leverkusen",
-   "tegen": "SV Werder Bremen",
-   "comp": "Bundesliga",
-   "aftrap": "2027-04-17T15:30",
-   "fases": [],
-   "nu": false,
-   "info": true,
-   "noot": "Verkoop start binnenkort; datum nog niet bekend.",
-   "bron": "https://www.bayer04.de/en-us/shop/tickets/home-matches",
-   "auto": true
-  },
-  {
-   "club": "leverkusen",
-   "tegen": "Hamburger SV",
-   "comp": "Bundesliga",
-   "aftrap": "2027-05-08T15:30",
-   "fases": [],
-   "nu": false,
-   "info": true,
-   "noot": "Verkoop start binnenkort; datum nog niet bekend.",
-   "bron": "https://www.bayer04.de/en-us/shop/tickets/home-matches",
-   "auto": true
-  },
-  {
-   "club": "leverkusen",
-   "tegen": "FC Bayern München",
-   "comp": "Bundesliga",
-   "aftrap": "2027-05-15T15:30",
-   "fases": [],
-   "nu": false,
-   "info": true,
-   "noot": "Verkoop start binnenkort; datum nog niet bekend.",
-   "bron": "https://www.bayer04.de/en-us/shop/tickets/home-matches",
-   "auto": true
-  },
-  {
    "club": "brentford",
    "tegen": "Newcastle United",
    "comp": "Premier League",
@@ -2381,6 +2338,11 @@
      "lid",
      "2026-11-19T15:00",
      "All members with 30+ taps"
+    ],
+    [
+     "lid",
+     "2026-12-09T15:00",
+     "All members"
     ]
    ],
    "nu": true,
@@ -2566,19 +2528,6 @@
    "noot": "Staat in de shop, maar de verkoop is nog niet open.",
    "bron": "",
    "auto": true
-  },
-  {
-   "club": "deportivo",
-   "tegen": "CELEBRACIÓN 120 ANIVERSARIO",
-   "comp": "EVENTO",
-   "aftrap": "2026-12-08T16:30",
-   "fases": [],
-   "nu": true,
-   "info": false,
-   "noot": "Nu in de verkoop (de shop toont geen startdatum).",
-   "bron": "",
-   "auto": true,
-   "eerst_nu": "2026-11-27"
   },
   {
    "club": "deportivo",
@@ -2770,8 +2719,8 @@
    "aftrap": "2026-12-09T21:00",
    "fases": [],
    "nu": false,
-   "info": true,
-   "noot": "",
+   "info": false,
+   "noot": "Uitverkocht of bijna uitverkocht.",
    "bron": "https://tickets.vfb.de/shop?wes=empty_session_103&language=1&shopid=103&nextstate=2&lpShortcutId=5",
    "auto": true
   },
@@ -2883,7 +2832,18 @@
    "tegen": "RB Leipzig",
    "comp": "Bundesliga",
    "aftrap": "2027-01-16T15:30",
-   "fases": [],
+   "fases": [
+    [
+     "lid",
+     "2026-12-03T14:00",
+     "Leden en officiële fanclubs"
+    ],
+    [
+     "vrij",
+     "2026-12-08T14:00",
+     "Vrije verkoop"
+    ]
+   ],
    "nu": true,
    "info": false,
    "noot": "",
@@ -2983,18 +2943,6 @@
    "info": false,
    "noot": "",
    "bron": "https://www.mainz05.de/tickets/heimspiele",
-   "auto": true
-  },
-  {
-   "club": "barcelona",
-   "tegen": "Manchester City",
-   "comp": "Champions League",
-   "aftrap": "2026-12-08T21:00",
-   "fases": [],
-   "nu": true,
-   "info": false,
-   "noot": "Verkoop is open (startmoment niet getoond).",
-   "bron": "https://www.fcbarcelona.com/en/tickets/football",
    "auto": true
   },
   {
@@ -3522,21 +3470,183 @@
    "auto": true
   },
   {
+   "club": "mancity",
+   "tegen": "Chelsea",
+   "comp": "Premier League",
+   "aftrap": "2026-12-12T18:30",
+   "fases": [],
+   "nu": true,
+   "info": false,
+   "noot": "Alle leden (Premium, Matchday, Junior); 1 ticket per lid. Verkoop is open (startmoment niet getoond).",
+   "bron": "https://www.mancity.com/tickets/mens",
+   "auto": true,
+   "eerst_nu": "2026-11-23"
+  },
+  {
+   "club": "mancity",
+   "tegen": "Bradford City",
+   "comp": "Premier League",
+   "aftrap": "2026-12-15T21:00",
+   "fases": [],
+   "nu": true,
+   "info": false,
+   "noot": "Verkoop is open (startmoment niet getoond).",
+   "bron": "https://www.mancity.com/tickets/mens",
+   "auto": true,
+   "eerst_nu": "2026-11-12"
+  },
+  {
+   "club": "mancity",
+   "tegen": "Hull City",
+   "comp": "Premier League",
+   "aftrap": "2026-12-19T16:00",
+   "fases": [],
+   "nu": true,
+   "info": false,
+   "noot": "Leden en seizoenkaarthouders; max. 4 tickets (seizoenkaarthouders +3). Verkoop is open (startmoment niet getoond).",
+   "bron": "https://www.mancity.com/tickets/mens",
+   "auto": true
+  },
+  {
+   "club": "mancity",
+   "tegen": "Tottenham Hotspur",
+   "comp": "Premier League",
+   "aftrap": "2027-01-03T17:30",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Alle leden (Premium, Matchday, Junior); 1 ticket per lid. Alleen hospitality in de verkoop; gewone kaarten nog niet.",
+   "bron": "https://www.mancity.com/tickets/mens",
+   "auto": true
+  },
+  {
+   "club": "mancity",
+   "tegen": "Nottingham Forest",
+   "comp": "Premier League",
+   "aftrap": "2027-01-16T16:00",
+   "fases": [],
+   "nu": true,
+   "info": false,
+   "noot": "Leden en seizoenkaarthouders; max. 4 tickets (seizoenkaarthouders +3). Verkoop is open (startmoment niet getoond).",
+   "bron": "https://www.mancity.com/tickets/mens",
+   "auto": true
+  },
+  {
+   "club": "mancity",
+   "tegen": "Sporting CP",
+   "comp": "Champions League",
+   "aftrap": "2027-01-27T21:00",
+   "fases": [],
+   "nu": true,
+   "info": false,
+   "noot": "Verkoop is open (startmoment niet getoond).",
+   "bron": "https://www.mancity.com/tickets/mens",
+   "auto": true,
+   "eerst_nu": "2026-12-09"
+  },
+  {
+   "club": "mancity",
+   "tegen": "Arsenal",
+   "comp": "Premier League",
+   "aftrap": "2027-01-31T17:30",
+   "fases": [],
+   "nu": true,
+   "info": false,
+   "noot": "Alleen voor leden die de afgelopen 2 seizoenen 3+ Premier League-wedstrijden in het Etihad kochten; 1 ticket per lid. Verkoop is open (startmoment niet getoond).",
+   "bron": "https://www.mancity.com/tickets/mens",
+   "auto": true,
+   "eerst_nu": "2026-11-19"
+  },
+  {
+   "club": "mancity",
+   "tegen": "Newcastle United",
+   "comp": "Premier League",
+   "aftrap": "2027-02-20T16:00",
+   "fases": [],
+   "nu": true,
+   "info": false,
+   "noot": "Alle leden (Premium, Matchday, Junior); 1 ticket per lid. Verkoop is open (startmoment niet getoond).",
+   "bron": "https://www.mancity.com/tickets/mens",
+   "auto": true
+  },
+  {
+   "club": "mancity",
+   "tegen": "Everton",
+   "comp": "Premier League",
+   "aftrap": "2027-03-03T21:00",
+   "fases": [],
+   "nu": true,
+   "info": false,
+   "noot": "Leden en seizoenkaarthouders; max. 4 tickets (seizoenkaarthouders +3). Verkoop is open (startmoment niet getoond).",
+   "bron": "https://www.mancity.com/tickets/mens",
+   "auto": true
+  },
+  {
+   "club": "mancity",
+   "tegen": "Manchester United",
+   "comp": "Premier League",
+   "aftrap": "2027-03-20T16:00",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Alleen voor leden die de afgelopen 2 seizoenen 3+ Premier League-wedstrijden in het Etihad kochten; 1 ticket per lid. Alleen hospitality in de verkoop; gewone kaarten nog niet.",
+   "bron": "https://www.mancity.com/tickets/mens",
+   "auto": true
+  },
+  {
+   "club": "mancity",
+   "tegen": "Crystal Palace",
+   "comp": "Premier League",
+   "aftrap": "2027-04-17T16:00",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Leden en seizoenkaarthouders; max. 4 tickets (seizoenkaarthouders +3). Alleen hospitality in de verkoop; gewone kaarten nog niet.",
+   "bron": "https://www.mancity.com/tickets/mens",
+   "auto": true
+  },
+  {
+   "club": "mancity",
+   "tegen": "Brentford",
+   "comp": "Premier League",
+   "aftrap": "2027-05-01T16:00",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Leden en seizoenkaarthouders; max. 4 tickets (seizoenkaarthouders +3). Alleen hospitality in de verkoop; gewone kaarten nog niet.",
+   "bron": "https://www.mancity.com/tickets/mens",
+   "auto": true
+  },
+  {
+   "club": "mancity",
+   "tegen": "Liverpool",
+   "comp": "Premier League",
+   "aftrap": "2027-05-08T16:00",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Alleen voor leden die de afgelopen 2 seizoenen 3+ Premier League-wedstrijden in het Etihad kochten; 1 ticket per lid. Alleen hospitality in de verkoop; gewone kaarten nog niet.",
+   "bron": "https://www.mancity.com/tickets/mens",
+   "auto": true
+  },
+  {
+   "club": "mancity",
+   "tegen": "Aston Villa",
+   "comp": "Premier League",
+   "aftrap": "2027-05-23T16:00",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Alle leden (Premium, Matchday, Junior); 1 ticket per lid. Alleen hospitality in de verkoop; gewone kaarten nog niet.",
+   "bron": "https://www.mancity.com/tickets/mens",
+   "auto": true
+  },
+  {
    "club": "liverpool",
    "tegen": "FC Porto",
    "comp": "Champions League",
    "aftrap": "2026-12-09T21:00",
    "fases": [
-    [
-     "seizoen",
-     "2026-11-18T12:00",
-     "Priority Right Holders (gegarandeerd)"
-    ],
-    [
-     "lid",
-     "2026-11-18T15:00",
-     "Leden met tegoed 6 (niet gegarandeerd)"
-    ],
     [
      "lid",
      "2026-11-19T09:15",
@@ -3556,6 +3666,16 @@
      "lid",
      "2026-11-20T16:00",
      "Leden met tegoed 3 (afhankelijk van beschikbaarheid)"
+    ],
+    [
+     "seizoen",
+     "2027-11-18T12:00",
+     "Priority Right Holders (gegarandeerd)"
+    ],
+    [
+     "lid",
+     "2027-11-18T15:00",
+     "Leden met tegoed 6 (niet gegarandeerd)"
     ]
    ],
    "nu": false,
@@ -4004,19 +4124,6 @@
   },
   {
    "club": "villarreal",
-   "tegen": "Sabah",
-   "comp": "Champions League",
-   "aftrap": "2026-12-08T18:45",
-   "fases": [],
-   "nu": true,
-   "info": false,
-   "noot": "Verkoop is open (startmoment niet getoond).",
-   "bron": "https://villarrealcf.es/es/venta-de-entradas/",
-   "auto": true,
-   "eerst_nu": "2026-11-17"
-  },
-  {
-   "club": "villarreal",
    "tegen": "Rayo Vallecano",
    "comp": "La Liga",
    "aftrap": "2026-12-12T16:15",
@@ -4053,6 +4160,18 @@
    "bron": "https://villarrealcf.es/es/venta-de-entradas/",
    "auto": true,
    "eerst_nu": "2026-12-04"
+  },
+  {
+   "club": "villarreal",
+   "tegen": "Manchester United",
+   "comp": "Champions League",
+   "aftrap": "2027-01-27T21:00",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Nog niet in de verkoop (\"próximamente\").",
+   "bron": "https://villarrealcf.es/es/venta-de-entradas/",
+   "auto": true
   },
   {
    "club": "villarreal",
@@ -4096,6 +4215,18 @@
    "tegen": "Atlético De Madrid",
    "comp": "La Liga",
    "aftrap": "2026-12-20T16:15",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Nog niet in de verkoop; je kunt je aanmelden voor een bericht.",
+   "bron": "https://rccelta.es/en/rccelta-tickets/",
+   "auto": true
+  },
+  {
+   "club": "celta",
+   "tegen": "Rc Deportivo",
+   "comp": "La Liga",
+   "aftrap": "2027-01-03T21:00",
    "fases": [],
    "nu": false,
    "info": true,
@@ -4837,6 +4968,34 @@
   },
   {
    "club": "leeds",
+   "tegen": "Manchester City",
+   "comp": "Premier League",
+   "aftrap": "2027-01-06T21:15",
+   "fases": [
+    [
+     "lid",
+     "2026-12-14T14:00",
+     "Fase 1: My Leeds Priority-leden (wie het eerst komt, het eerst)"
+    ],
+    [
+     "lid",
+     "2026-12-15T11:00",
+     "Fase 2: loting opent voor leden die vorig seizoen 11+ thuiswedstrijden kochten"
+    ],
+    [
+     "lid",
+     "2026-12-17T11:00",
+     "Fase 3: loting opent voor alle leden"
+    ]
+   ],
+   "nu": false,
+   "info": false,
+   "noot": "Kaarten zijn er alleen voor leden (My Leeds). Seizoenkaarthouders hebben hun eigen plek.",
+   "bron": "https://www.leedsunited.com/en/news/ticket-information-for-manchester-city-fixture",
+   "auto": true
+  },
+  {
+   "club": "leeds",
    "tegen": "Everton",
    "comp": "Premier League",
    "aftrap": "2027-01-01T21:00",
@@ -5253,18 +5412,6 @@
   },
   {
    "club": "roma",
-   "tegen": "Sporting Clube De Portugal",
-   "comp": "UEFA",
-   "aftrap": "2026-12-08T21:00",
-   "fases": [],
-   "nu": true,
-   "info": false,
-   "noot": "Nu in de verkoop; startmoment onbekend.",
-   "bron": "https://www.asroma.com/en/tickets/men",
-   "auto": true
-  },
-  {
-   "club": "roma",
    "tegen": "Juventus",
    "comp": "Serie A",
    "aftrap": "2026-12-19T20:45",
@@ -5291,8 +5438,8 @@
   },
   {
    "club": "roma",
-   "tegen": "Milan",
-   "comp": "Serie A",
+   "tegen": "AC Milan",
+   "comp": "UEFA",
    "aftrap": "2027-01-09T18:00",
    "fases": [],
    "nu": true,
@@ -5300,7 +5447,7 @@
    "noot": "Nu in de verkoop; startmoment onbekend.",
    "bron": "https://www.asroma.com/en/tickets/men",
    "auto": true,
-   "eerst_nu": "2026-12-04"
+   "eerst_nu": "2026-12-09"
   },
   {
    "club": "roma",
@@ -6439,11 +6586,12 @@
      "Ledenvoorverkoop"
     ]
    ],
-   "nu": false,
+   "nu": true,
    "info": false,
-   "noot": "",
+   "noot": "De ledenvoorverkoop is nu open.",
    "bron": "https://www.hsv.de/en/tickets/infos",
-   "auto": true
+   "auto": true,
+   "eerst_nu": "2026-12-09"
   },
   {
    "club": "schalke",
@@ -7020,98 +7168,6 @@
    "info": false,
    "noot": "Eerst alleen voor leden; de club verwacht dat de kaarten voor leden snel uitverkocht zijn.",
    "bron": "https://www.avfc.co.uk/news/2026/november/27/ticketing-leeds-home-ticket-details-26-27/",
-   "auto": true
-  },
-  {
-   "club": "aston-villa",
-   "tegen": "Home Bodymoor Heath Aston Villa U21 2 Paris Saint-Germain 2 Match Report Aston Villa Can Confirm Ticket Details For Our Uefa Youth League Visit Of Paris Saint-Germain. Jimmy Shan’S Under-19S Side Will Take On The French Outfit Needing Three Points To Stand Any Chance Of Progressing To The Knockout Stages. The Matchday Six Clash Will Be Their Final Outing Of The League Phase. The Young Lions Face Psg At Bodymoor Heath On Tuesday, December 8, With Action Getting Underway At 2Pm, In The Lead Up To Villa'S Clash With The Same Opponent At Villa Park Later That Day (Ko 8Pm). Tickets Are On Sale Now, With Prices And Full Information Available Below... Buy Tickets Ticket Prices Category Standard Price All Tickets £5 On-Sale Dates Online And Phone From 9.30Am: On Sale To: Thursday, November 26 General Sale Buy Tickets Ticket Information All Tickets Must Be Purchased In Advance. Tickets Will Not Be Available On Matchday. Please Note, Season Ticket Holder Complimentary Admission Benefit Does Not Apply To Uefa Youth League Fixtures. Tickets Can Be Purchased Online By Clicking Here Or By Calling 0333 323 1874. Tickets Will Be Delivered As Print-At-Home Pdf Attachments With Your Ticket Confirmation Email. To Avoid Any Potential Connectivity Issues On Matchday, We Recommend Either Printing Out Your Tickets Or Saving Them To Your Phone In A Format That Can Be Accessed Without An Internet Connection. Please Have Your Ticket Ready To Present For Entry. Ticket Collections Are Not Available. Stadium Information No Smoking Or Vaping. No Alcohol. Dress For The Weather (Warm/Waterproof, Etc.) Umbrellas Will Be Permitted. Turnstiles Will Open One Hour Before Kick-Off. Bodymoor Heath Is A Cashless Venue. Heart Of Our Club: Round Up Your Ticket Purchase When Purchasing Tickets Online, Supporters Have The Option To Either Donate Or Round Up Their Purchase To The Nearest Pound, With 100% Of Proceeds Donated To The Aston Villa Foundation. Funds Raised Have Had Significant Impact On Our Disability Programmes, Providing Essential Equipment, Kits And Coaching Staff, Ensuring More Young People With Additional Needs Can Access Inclusive Football Opportunities. Recently, Villa Fan Jude Aston Was Invited To Bodymoor Heath To See The Impact Of The Foundation’S Ability Counts Programme First Hand, During A 'Play On The Pitch’ Experience. With Thanks To Those Who Have Supported The Initiative Since Its Inception In 2021, Over £100,000 Has Been Raised. Related News Afc Bournemouth Ticket Details Tickets | 4 Days Ago Liverpool Ticket Details Tickets | 5 Days Ago U21S: Birmingham City Women Ticket Details Tickets | 5 Days Ago Buy Your Villa Women Half-Season Ticket Tickets | 30 November 26 Leeds Ticket Details Tickets | 27 November 26 Chelsea Ticket Details Tickets | 19 November 26 West Ham United Women Ticket Details Tickets | 16 November 26 Paris Saint-Germain Ticket Details Tickets | 13 November 26 Coventry City Ticket Details Tickets | 13 November 26 Galatasaray Ticket Details Tickets | 10 November 26 Crystal Palace Ticket Details Tickets | 6 November 26 Principal Partners Official Partners Empty Heading Empty Heading Charity Partners Terms Of Use Privacy Policy Accessibility Cookie Policy Diversity And Inclusion © 2026 Aston Villa Fc Tue 08 Dec 20:00 More Info",
-   "comp": "Premier League",
-   "aftrap": "2026-12-08T15:00",
-   "fases": [
-    [
-     "vrij",
-     "2026-11-26T10:30",
-     "Vrije verkoop"
-    ]
-   ],
-   "nu": false,
-   "info": false,
-   "noot": "Eerst alleen voor leden; de club verwacht dat de kaarten voor leden snel uitverkocht zijn.",
-   "bron": "https://www.avfc.co.uk/news/2026/november/26/ticketing-paris-saint-germain-uefa-youth-league-ticket-details/",
-   "auto": true
-  },
-  {
-   "club": "aston-villa",
-   "tegen": "More Info Paris Saint-Germain",
-   "comp": "Champions League",
-   "aftrap": "2026-12-08T21:00",
-   "fases": [
-    [
-     "seizoen",
-     "2026-11-16T10:30",
-     "Seizoenkaarthouders"
-    ],
-    [
-     "lid",
-     "2026-11-19T10:30",
-     "Leden (volwassenen en junioren)"
-    ],
-    [
-     "lid",
-     "2026-11-20T10:30",
-     "Leden (volwassenen en junioren)"
-    ],
-    [
-     "lid",
-     "2026-11-20T10:30",
-     "Leden (volwassenen en junioren)"
-    ]
-   ],
-   "nu": false,
-   "info": false,
-   "noot": "Eerst alleen voor leden; de club verwacht dat de kaarten voor leden snel uitverkocht zijn.",
-   "bron": "https://www.avfc.co.uk/news/2026/november/13/ticketing-psg-ticket-details-2627-ucl/",
-   "auto": true
-  },
-  {
-   "club": "aston-villa",
-   "tegen": "Paris Saint-Germain",
-   "comp": "Premier League",
-   "aftrap": "2026-12-08T15:00",
-   "fases": [
-    [
-     "vrij",
-     "2026-11-26T10:30",
-     "Vrije verkoop"
-    ]
-   ],
-   "nu": false,
-   "info": false,
-   "noot": "Eerst alleen voor leden; de club verwacht dat de kaarten voor leden snel uitverkocht zijn.",
-   "bron": "https://www.avfc.co.uk/news/2026/november/26/ticketing-paris-saint-germain-uefa-youth-league-ticket-details/",
-   "auto": true
-  },
-  {
-   "club": "aston-villa",
-   "tegen": "Paris Saint-Germain",
-   "comp": "Champions League",
-   "aftrap": "2026-12-08T21:00",
-   "fases": [
-    [
-     "seizoen",
-     "2026-11-16T10:30",
-     "Seizoenkaarthouders"
-    ],
-    [
-     "lid",
-     "2026-11-20T10:30",
-     "Leden (volwassenen en junioren)"
-    ]
-   ],
-   "nu": false,
-   "info": false,
-   "noot": "Eerst alleen voor leden; de club verwacht dat de kaarten voor leden snel uitverkocht zijn.",
-   "bron": "https://www.avfc.co.uk/news/2026/november/13/ticketing-psg-ticket-details-2627-ucl/",
    "auto": true
   },
   {
@@ -8242,138 +8298,6 @@
    "auto": true
   },
   {
-   "club": "marseille",
-   "tegen": "Lille",
-   "comp": "Ligue 1",
-   "aftrap": "2027-01-15T20:45",
-   "fases": [],
-   "nu": true,
-   "info": false,
-   "noot": "Verkoop is open (startmoment niet getoond).",
-   "bron": "https://billetterie.om.fr/fr/calendrier-equipe-premiere",
-   "auto": true
-  },
-  {
-   "club": "marseille",
-   "tegen": "Anderlecht",
-   "comp": "Europa League",
-   "aftrap": "2027-01-28T21:00",
-   "fases": [],
-   "nu": true,
-   "info": false,
-   "noot": "Verkoop is open (startmoment niet getoond).",
-   "bron": "https://billetterie.om.fr/fr/calendrier-equipe-premiere",
-   "auto": true
-  },
-  {
-   "club": "marseille",
-   "tegen": "Troyes",
-   "comp": "Ligue 1",
-   "aftrap": "2027-01-31T17:15",
-   "fases": [],
-   "nu": true,
-   "info": false,
-   "noot": "Verkoop is open (startmoment niet getoond).",
-   "bron": "https://billetterie.om.fr/fr/calendrier-equipe-premiere",
-   "auto": true
-  },
-  {
-   "club": "marseille",
-   "tegen": "Angers",
-   "comp": "Ligue 1",
-   "aftrap": "2027-02-12",
-   "fases": [],
-   "nu": true,
-   "info": false,
-   "noot": "Verkoop is open (startmoment niet getoond). Aanvangstijd nog niet bevestigd.",
-   "bron": "https://billetterie.om.fr/fr/calendrier-equipe-premiere",
-   "auto": true
-  },
-  {
-   "club": "marseille",
-   "tegen": "Rennes",
-   "comp": "Ligue 1",
-   "aftrap": "2027-02-25",
-   "fases": [],
-   "nu": false,
-   "info": true,
-   "noot": "Nog niet in de verkoop; je kunt je aanmelden voor een bericht. Aanvangstijd nog niet bevestigd.",
-   "bron": "https://billetterie.om.fr/fr/calendrier-equipe-premiere",
-   "auto": true
-  },
-  {
-   "club": "marseille",
-   "tegen": "Monaco",
-   "comp": "Ligue 1",
-   "aftrap": "2027-03-12",
-   "fases": [],
-   "nu": false,
-   "info": true,
-   "noot": "Nog niet in de verkoop; je kunt je aanmelden voor een bericht. Aanvangstijd nog niet bevestigd.",
-   "bron": "https://billetterie.om.fr/fr/calendrier-equipe-premiere",
-   "auto": true
-  },
-  {
-   "club": "marseille",
-   "tegen": "Lyon",
-   "comp": "Ligue 1",
-   "aftrap": "2027-03-21T20:45",
-   "fases": [],
-   "nu": true,
-   "info": false,
-   "noot": "Verkoop is open (startmoment niet getoond).",
-   "bron": "https://billetterie.om.fr/fr/calendrier-equipe-premiere",
-   "auto": true
-  },
-  {
-   "club": "marseille",
-   "tegen": "Brest",
-   "comp": "Ligue 1",
-   "aftrap": "2027-04-09",
-   "fases": [],
-   "nu": false,
-   "info": true,
-   "noot": "Nog niet in de verkoop; je kunt je aanmelden voor een bericht. Aanvangstijd nog niet bevestigd.",
-   "bron": "https://billetterie.om.fr/fr/calendrier-equipe-premiere",
-   "auto": true
-  },
-  {
-   "club": "marseille",
-   "tegen": "Auxerre",
-   "comp": "Ligue 1",
-   "aftrap": "2027-04-23",
-   "fases": [],
-   "nu": false,
-   "info": true,
-   "noot": "Nog niet in de verkoop; je kunt je aanmelden voor een bericht. Aanvangstijd nog niet bevestigd.",
-   "bron": "https://billetterie.om.fr/fr/calendrier-equipe-premiere",
-   "auto": true
-  },
-  {
-   "club": "marseille",
-   "tegen": "Lens",
-   "comp": "Ligue 1",
-   "aftrap": "2027-05-14",
-   "fases": [],
-   "nu": false,
-   "info": true,
-   "noot": "Nog niet in de verkoop; je kunt je aanmelden voor een bericht. Aanvangstijd nog niet bevestigd.",
-   "bron": "https://billetterie.om.fr/fr/calendrier-equipe-premiere",
-   "auto": true
-  },
-  {
-   "club": "marseille",
-   "tegen": "Lorient",
-   "comp": "Ligue 1",
-   "aftrap": "2027-05-29",
-   "fases": [],
-   "nu": false,
-   "info": true,
-   "noot": "Nog niet in de verkoop; je kunt je aanmelden voor een bericht. Aanvangstijd nog niet bevestigd.",
-   "bron": "https://billetterie.om.fr/fr/calendrier-equipe-premiere",
-   "auto": true
-  },
-  {
    "club": "lille",
    "tegen": "Strasbourg",
    "comp": "Ligue 1",
@@ -9163,18 +9087,6 @@
    "tegen": "Hull City",
    "comp": "Premier League",
    "aftrap": "2027-01-05T20:30",
-   "fases": [],
-   "nu": false,
-   "info": true,
-   "noot": "Verkoopinfo volgt: de club heeft de kaartverkoop voor deze wedstrijd nog niet bekendgemaakt.",
-   "bron": "",
-   "fx": true
-  },
-  {
-   "club": "leeds",
-   "tegen": "Manchester City",
-   "comp": "Premier League",
-   "aftrap": "2027-01-06T21:15",
    "fases": [],
    "nu": false,
    "info": true,
@@ -10395,18 +10307,6 @@
    "fx": true
   },
   {
-   "club": "celta",
-   "tegen": "RC Deportivo",
-   "comp": "La Liga",
-   "aftrap": "2027-01-03T21:00",
-   "fases": [],
-   "nu": false,
-   "info": true,
-   "noot": "Verkoopinfo volgt: de club heeft de kaartverkoop voor deze wedstrijd nog niet bekendgemaakt.",
-   "bron": "",
-   "fx": true
-  },
-  {
    "club": "elche",
    "tegen": "Getafe",
    "comp": "La Liga",
@@ -11307,30 +11207,6 @@
    "fx": true
   },
   {
-   "club": "bayern",
-   "tegen": "Slavia Praha",
-   "comp": "Champions League",
-   "aftrap": "2026-12-08T21:00",
-   "fases": [],
-   "nu": false,
-   "info": true,
-   "noot": "Verkoopinfo volgt: de club heeft de kaartverkoop voor deze wedstrijd nog niet bekendgemaakt.",
-   "bron": "",
-   "fx": true
-  },
-  {
-   "club": "manutd",
-   "tegen": "RB Leipzig",
-   "comp": "Champions League",
-   "aftrap": "2026-12-08T21:00",
-   "fases": [],
-   "nu": false,
-   "info": true,
-   "noot": "Verkoopinfo volgt: de club heeft de kaartverkoop voor deze wedstrijd nog niet bekendgemaakt.",
-   "bron": "",
-   "fx": true
-  },
-  {
    "club": "arsenal",
    "tegen": "Real Madrid",
    "comp": "Champions League",
@@ -11417,18 +11293,6 @@
   {
    "club": "bayern",
    "tegen": "Real Betis",
-   "comp": "Champions League",
-   "aftrap": "2027-01-27T21:00",
-   "fases": [],
-   "nu": false,
-   "info": true,
-   "noot": "Verkoopinfo volgt: de club heeft de kaartverkoop voor deze wedstrijd nog niet bekendgemaakt.",
-   "bron": "",
-   "fx": true
-  },
-  {
-   "club": "villarreal",
-   "tegen": "Manchester United",
    "comp": "Champions League",
    "aftrap": "2027-01-27T21:00",
    "fases": [],
@@ -11955,7 +11819,7 @@
    ]
   ]
  },
- "bijgewerkt": "2026-12-08",
+ "bijgewerkt": "2026-12-09",
  "SCHATTING": {
   "union": {
    "n": 1,
@@ -11969,11 +11833,11 @@
    "min": 6,
    "max": 62
   },
-  "mancity": {
-   "n": 3,
-   "mediaan": 33,
-   "min": 19,
-   "max": 73
+  "leverkusen": {
+   "n": 6,
+   "mediaan": 71,
+   "min": 15,
+   "max": 96
   },
   "nec": {
    "n": 1,
@@ -11994,10 +11858,10 @@
    "max": 31
   },
   "sparta": {
-   "n": 1,
-   "mediaan": 45,
+   "n": 2,
+   "mediaan": 46,
    "min": 45,
-   "max": 45
+   "max": 46
   },
   "heerenveen": {
    "n": 1,
@@ -12035,12 +11899,6 @@
    "min": 11,
    "max": 11
   },
-  "leverkusen": {
-   "n": 6,
-   "mediaan": 71,
-   "min": 15,
-   "max": 96
-  },
   "brentford": {
    "n": 2,
    "mediaan": 33,
@@ -12060,10 +11918,10 @@
    "max": 18
   },
   "deportivo": {
-   "n": 2,
-   "mediaan": 11,
+   "n": 1,
+   "mediaan": 10,
    "min": 10,
-   "max": 11
+   "max": 10
   },
   "az": {
    "n": 2,
@@ -12107,6 +11965,12 @@
    "min": 59,
    "max": 85
   },
+  "mancity": {
+   "n": 4,
+   "mediaan": 49,
+   "min": 19,
+   "max": 73
+  },
   "juventus": {
    "n": 3,
    "mediaan": 55,
@@ -12120,8 +11984,8 @@
    "max": 103
   },
   "villarreal": {
-   "n": 5,
-   "mediaan": 30,
+   "n": 4,
+   "mediaan": 44,
    "min": 19,
    "max": 55
   },
@@ -12145,12 +12009,12 @@
   },
   "roma": {
    "n": 4,
-   "mediaan": 36,
-   "min": 32,
+   "mediaan": 32,
+   "min": 31,
    "max": 42
   },
   "hsv": {
-   "n": 3,
+   "n": 4,
    "mediaan": 46,
    "min": 24,
    "max": 46

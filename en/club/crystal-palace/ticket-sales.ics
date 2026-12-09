@@ -8,18 +8,6 @@ X-WR-TIMEZONE:Europe/Amsterdam
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:crystal-palace-2027-01-06-lid-2@footballticketscout.com
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261208
-DTEND;VALUE=DATE:20261209
-SUMMARY:Ticket sale Crystal Palace – Chelsea: Guest tickets for members a
- nd season ticket holders
-DESCRIPTION:Guest tickets for members and season ticket holders. Crystal Pa
- lace – Chelsea (Premier League\, Wednesday 6 January 2027). https://foot
- ballticketscout.com/en/club/crystal-palace/
-URL:https://footballticketscout.com/en/club/crystal-palace/
-END:VEVENT
-BEGIN:VEVENT
 UID:crystal-palace-2027-01-23-lid-0@footballticketscout.com
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20261214

@@ -7,4 +7,20 @@ X-WR-CALNAME:Ticket sales Brentford
 X-WR-TIMEZONE:Europe/Amsterdam
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:brentford-2026-12-19-lid-2@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20261209T140000Z
+DTEND:20261209T141500Z
+SUMMARY:Ticket sale Brentford – Newcastle United: All members
+DESCRIPTION:All members. Brentford – Newcastle United (Premier League\, S
+ aturday 19 December 2026 at 13:30). https://footballticketscout.com/en/clu
+ b/brentford/
+URL:https://footballticketscout.com/en/club/brentford/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ticket sale Brentford – Newcastle United: All members
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
 END:VCALENDAR

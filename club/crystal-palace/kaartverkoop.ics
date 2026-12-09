@@ -8,18 +8,6 @@ X-WR-TIMEZONE:Europe/Amsterdam
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:crystal-palace-2027-01-06-lid-2@footballticketscout.com
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261208
-DTEND;VALUE=DATE:20261209
-SUMMARY:Kaartverkoop Crystal Palace – Chelsea: Gasttickets voor leden en 
- seizoenkaarthouders
-DESCRIPTION:Gasttickets voor leden en seizoenkaarthouders. Crystal Palace 
- – Chelsea (Premier League\, woensdag 6 januari 2027). https://footballti
- cketscout.com/club/crystal-palace/
-URL:https://footballticketscout.com/club/crystal-palace/
-END:VEVENT
-BEGIN:VEVENT
 UID:crystal-palace-2027-01-23-lid-0@footballticketscout.com
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20261214

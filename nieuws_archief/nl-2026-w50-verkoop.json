@@ -292,6 +292,21 @@
   ]
  },
  {
+  "k": "hoffenheim",
+  "naam": "TSG Hoffenheim",
+  "tegen": "RB Leipzig",
+  "comp": "Bundesliga",
+  "aftrap": "2027-01-16T15:30",
+  "stadion": "PreZero Arena",
+  "stad": "Sinsheim",
+  "moment": "2026-12-08T14:00",
+  "label": "Vrije verkoop",
+  "waarom": [
+   "Ook zonder lidmaatschap te koop (vrije verkoop).",
+   "Gespeeld in PreZero Arena (Sinsheim)."
+  ]
+ },
+ {
   "k": "benfica",
   "naam": "SL Benfica",
   "tegen": "CD Tondela",
@@ -395,7 +410,6 @@
   "label": "Seizoenclubkaarthouders (SCC)",
   "waarom": [
    "Te combineren met Feyenoord - PEC Zwolle in Rotterdam op zaterdag 23 januari.",
-   "Ook zonder lidmaatschap te koop (vrije verkoop).",
    "Gespeeld in Sparta Stadion Het Kasteel (Rotterdam)."
   ]
  },
@@ -459,6 +473,21 @@
    "Stadsderby: beide clubs komen uit Rotterdam.",
    "Ook zonder lidmaatschap te koop (vrije verkoop).",
    "Gespeeld in Van Donge & De Roo Stadion (Rotterdam)."
+  ]
+ },
+ {
+  "k": "brentford",
+  "naam": "Brentford",
+  "tegen": "Newcastle United",
+  "comp": "Premier League",
+  "aftrap": "2026-12-19T13:30",
+  "stadion": "Gtech Community Stadium",
+  "stad": "Londen",
+  "moment": "2026-12-09T15:00",
+  "label": "All members",
+  "waarom": [
+   "Te combineren met Arsenal - Manchester United in Londen op zondag 20 december.",
+   "Gespeeld in Gtech Community Stadium (Londen)."
   ]
  },
  {
@@ -547,7 +576,6 @@
   "label": "Clubkaarthouders (CC)",
   "waarom": [
    "Te combineren met Feyenoord - PEC Zwolle in Rotterdam op zaterdag 23 januari.",
-   "Ook zonder lidmaatschap te koop (vrije verkoop).",
    "Gespeeld in Sparta Stadion Het Kasteel (Rotterdam)."
   ]
  },

@@ -7,4 +7,40 @@ X-WR-CALNAME:Ticket sales Liverpool
 X-WR-TIMEZONE:Europe/Amsterdam
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:liverpool-2026-12-09-seizoen-4@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271118T110000Z
+DTEND:20271118T111500Z
+SUMMARY:Ticket sale Liverpool – FC Porto: Priority Right Holders (guarant
+ eed)
+DESCRIPTION:Priority Right Holders (guaranteed). Liverpool – FC Porto (Ch
+ ampions League\, Wednesday 9 December 2026 at 21:00). https://footballtick
+ etscout.com/en/club/liverpool/
+URL:https://footballticketscout.com/en/club/liverpool/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ticket sale Liverpool – FC Porto: Priority Right Holders (gua
+ ranteed)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:liverpool-2026-12-09-lid-5@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271118T140000Z
+DTEND:20271118T141500Z
+SUMMARY:Ticket sale Liverpool – FC Porto: Members with credit balance 6 (
+ not guaranteed)
+DESCRIPTION:Members with credit balance 6 (not guaranteed). Liverpool – F
+ C Porto (Champions League\, Wednesday 9 December 2026 at 21:00). https://f
+ ootballticketscout.com/en/club/liverpool/
+URL:https://footballticketscout.com/en/club/liverpool/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ticket sale Liverpool – FC Porto: Members with credit balance
+  6 (not guaranteed)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
 END:VCALENDAR

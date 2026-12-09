@@ -8,24 +8,6 @@ X-WR-TIMEZONE:Europe/Amsterdam
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:leeds-2027-01-01-lid-1@footballticketscout.com
-DTSTAMP:20260101T000000Z
-DTSTART:20261208T100000Z
-DTEND:20261208T101500Z
-SUMMARY:Kaartverkoop Leeds United – Everton: Fase 2: loting opent voor le
- den die vorig seizoen 11+ thuiswedstrijden kochten
-DESCRIPTION:Fase 2: loting opent voor leden die vorig seizoen 11+ thuisweds
- trijden kochten. Leeds United – Everton (Premier League\, vrijdag 1 janu
- ari 2027 om 21:00). https://footballticketscout.com/club/leeds-united/
-URL:https://footballticketscout.com/club/leeds-united/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Kaartverkoop Leeds United – Everton: Fase 2: loting opent voo
- r leden die vorig seizoen 11+ thuiswedstrijden kochten
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:leeds-2027-01-01-lid-2@footballticketscout.com
 DTSTAMP:20260101T000000Z
 DTSTART:20261210T100000Z
@@ -40,6 +22,61 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Kaartverkoop Leeds United – Everton: Fase 3: loting opent voo
  r alle leden
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:leeds-2027-01-06-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20261214T130000Z
+DTEND:20261214T131500Z
+SUMMARY:Kaartverkoop Leeds United – Manchester City: Fase 1: My Leeds Pri
+ ority-leden (wie het eerst komt\, het eerst)
+DESCRIPTION:Fase 1: My Leeds Priority-leden (wie het eerst komt\, het eerst
+ ). Leeds United – Manchester City (Premier League\, woensdag 6 januari 2
+ 027 om 21:15). https://footballticketscout.com/club/leeds-united/
+URL:https://footballticketscout.com/club/leeds-united/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop Leeds United – Manchester City: Fase 1: My Leeds
+  Priority-leden (wie het eerst komt\, het eerst)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:leeds-2027-01-06-lid-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20261215T100000Z
+DTEND:20261215T101500Z
+SUMMARY:Kaartverkoop Leeds United – Manchester City: Fase 2: loting opent
+  voor leden die vorig seizoen 11+ thuiswedstrijden kochten
+DESCRIPTION:Fase 2: loting opent voor leden die vorig seizoen 11+ thuisweds
+ trijden kochten. Leeds United – Manchester City (Premier League\, woensd
+ ag 6 januari 2027 om 21:15). https://footballticketscout.com/club/leeds-un
+ ited/
+URL:https://footballticketscout.com/club/leeds-united/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop Leeds United – Manchester City: Fase 2: loting o
+ pent voor leden die vorig seizoen 11+ thuiswedstrijden kochten
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:leeds-2027-01-06-lid-2@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20261217T100000Z
+DTEND:20261217T101500Z
+SUMMARY:Kaartverkoop Leeds United – Manchester City: Fase 3: loting opent
+  voor alle leden
+DESCRIPTION:Fase 3: loting opent voor alle leden. Leeds United – Manchest
+ er City (Premier League\, woensdag 6 januari 2027 om 21:15). https://footb
+ allticketscout.com/club/leeds-united/
+URL:https://footballticketscout.com/club/leeds-united/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop Leeds United – Manchester City: Fase 3: loting o
+ pent voor alle leden
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT

@@ -8,22 +8,6 @@ X-WR-TIMEZONE:Europe/Amsterdam
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:fulham-2027-01-06-lid-0@footballticketscout.com
-DTSTAMP:20260101T000000Z
-DTSTART:20261208T093000Z
-DTEND:20261208T094500Z
-SUMMARY:Ticket sale Fulham – Tottenham Hotspur: Members
-DESCRIPTION:Members. Fulham – Tottenham Hotspur (Premier League\, Wednesd
- ay 6 January 2027 at 20:30). https://footballticketscout.com/en/club/fulha
- m/
-URL:https://footballticketscout.com/en/club/fulham/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Ticket sale Fulham – Tottenham Hotspur: Members
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:fulham-2027-01-06-seizoen-1@footballticketscout.com
 DTSTAMP:20260101T000000Z
 DTSTART:20261210T093000Z
