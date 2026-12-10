@@ -7,19 +7,4 @@ X-WR-CALNAME:Ticket sales Juventus
 X-WR-TIMEZONE:Europe/Amsterdam
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
-BEGIN:VEVENT
-UID:juventus-2027-01-06-vrij-1@footballticketscout.com
-DTSTAMP:20260101T000000Z
-DTSTART:20261209T110000Z
-DTEND:20261209T111500Z
-SUMMARY:Ticket sale Juventus – Torino: General sale
-DESCRIPTION:General sale. Juventus – Torino (Serie A\, Wednesday 6 Januar
- y 2027 at 11:30). https://footballticketscout.com/en/club/juventus/
-URL:https://footballticketscout.com/en/club/juventus/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Ticket sale Juventus – Torino: General sale
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
 END:VCALENDAR

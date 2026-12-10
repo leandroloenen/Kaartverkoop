@@ -3547,6 +3547,15 @@
 "fases": [],
 "tegen": "Marseille"
 },
+"lyon|2026-12-20|AS Nancy Lorraine": {
+"aftrap": "2026-12-20T14:45",
+"club": "lyon",
+"comp": "Coupe de France",
+"eerst_gezien": "2026-12-10",
+"eerst_nu": "2026-12-10",
+"fases": [],
+"tegen": "AS Nancy Lorraine"
+},
 "lyon|2027-01-17|Lorient": {
 "aftrap": "2027-01-17T20:45",
 "club": "lyon",
@@ -4123,6 +4132,15 @@
 "fases": [],
 "tegen": "Estrela da Amadora"
 },
+"porto|2026-12-28|National CD": {
+"aftrap": "2026-12-28T21:45",
+"club": "porto",
+"comp": "Primeira Liga",
+"eerst_gezien": "2026-12-10",
+"eerst_nu": "2026-12-10",
+"fases": [],
+"tegen": "National CD"
+},
 "psg|2026-12-12|Paris FC": {
 "aftrap": "2026-12-12T17:15",
 "club": "psg",
@@ -4319,6 +4337,15 @@
 "fases": [],
 "tegen": "Hellas Verona"
 },
+"roma|2027-01-27|Losc Lille": {
+"aftrap": "2027-01-27T21:00",
+"club": "roma",
+"comp": "UEFA",
+"eerst_gezien": "2026-12-10",
+"eerst_nu": "2026-12-10",
+"fases": [],
+"tegen": "Losc Lille"
+},
 "sevilla|2026-12-07|Málaga CF": {
 "aftrap": "2026-12-07T21:00",
 "club": "sevilla",
@@ -4509,6 +4536,15 @@
 "eerst_nu": "2026-12-03",
 "fases": [],
 "tegen": "Atlético Cp"
+},
+"sporting|2026-12-22|Gd Estoril Praia": {
+"aftrap": "2026-12-22T21:45",
+"club": "sporting",
+"comp": "Primeira Liga",
+"eerst_gezien": "2026-12-10",
+"eerst_nu": "2026-12-10",
+"fases": [],
+"tegen": "Gd Estoril Praia"
 },
 "sporting|2027-01-20|FC Barcelona": {
 "aftrap": "2027-01-20T21:00",

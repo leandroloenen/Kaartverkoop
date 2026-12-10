@@ -7,40 +7,4 @@ X-WR-CALNAME:Kaartverkoop Liverpool
 X-WR-TIMEZONE:Europe/Amsterdam
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
-BEGIN:VEVENT
-UID:liverpool-2026-12-09-seizoen-4@footballticketscout.com
-DTSTAMP:20260101T000000Z
-DTSTART:20271118T110000Z
-DTEND:20271118T111500Z
-SUMMARY:Kaartverkoop Liverpool – FC Porto: Priority Right Holders (gegara
- ndeerd)
-DESCRIPTION:Priority Right Holders (gegarandeerd). Liverpool – FC Porto (
- Champions League\, woensdag 9 december 2026 om 21:00). https://footballtic
- ketscout.com/club/liverpool/
-URL:https://footballticketscout.com/club/liverpool/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Kaartverkoop Liverpool – FC Porto: Priority Right Holders (ge
- garandeerd)
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:liverpool-2026-12-09-lid-5@footballticketscout.com
-DTSTAMP:20260101T000000Z
-DTSTART:20271118T140000Z
-DTEND:20271118T141500Z
-SUMMARY:Kaartverkoop Liverpool – FC Porto: Leden met tegoed 6 (niet gegar
- andeerd)
-DESCRIPTION:Leden met tegoed 6 (niet gegarandeerd). Liverpool – FC Porto 
- (Champions League\, woensdag 9 december 2026 om 21:00). https://footballti
- cketscout.com/club/liverpool/
-URL:https://footballticketscout.com/club/liverpool/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Kaartverkoop Liverpool – FC Porto: Leden met tegoed 6 (niet g
- egarandeerd)
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
 END:VCALENDAR

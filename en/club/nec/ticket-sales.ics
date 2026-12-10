@@ -24,36 +24,6 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:nec-2027-01-21-clubkaart-1@footballticketscout.com
-DTSTAMP:20260101T000000Z
-DTSTART:20261209T110000Z
-DTEND:20261209T111500Z
-SUMMARY:Ticket sale N.E.C. – SL Benfica: clubkaart
-DESCRIPTION:clubkaart. N.E.C. – SL Benfica (Europa League\, Thursday 21 J
- anuary 2027 at 18:45). https://footballticketscout.com/en/club/nec/
-URL:https://footballticketscout.com/en/club/nec/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Ticket sale N.E.C. – SL Benfica: clubkaart
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:nec-2027-01-21-kids-2@footballticketscout.com
-DTSTAMP:20260101T000000Z
-DTSTART:20261209T110000Z
-DTEND:20261209T111500Z
-SUMMARY:Ticket sale N.E.C. – SL Benfica: kids
-DESCRIPTION:kids. N.E.C. – SL Benfica (Europa League\, Thursday 21 Januar
- y 2027 at 18:45). https://footballticketscout.com/en/club/nec/
-URL:https://footballticketscout.com/en/club/nec/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Ticket sale N.E.C. – SL Benfica: kids
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:nec-2027-01-24-clubkaart-0@footballticketscout.com
 DTSTAMP:20260101T000000Z
 DTSTART:20270104T110000Z
