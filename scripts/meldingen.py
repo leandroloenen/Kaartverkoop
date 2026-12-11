@@ -49,7 +49,8 @@ def bouw_event(m, basis, groepen):
 
 def post(url, sleutel, events):
     req = urllib.request.Request(url.rstrip("/") + "/melden", data=json.dumps({"events": events}).encode("utf-8"),
-                                 headers={"Authorization": "Bearer " + sleutel, "Content-Type": "application/json"}, method="POST")
+                                 headers={"Authorization": "Bearer " + sleutel, "Content-Type": "application/json",
+                                          "User-Agent": "FootballTicketScout-update/1.0 (+https://footballticketscout.com)"}, method="POST")
     with urllib.request.urlopen(req, timeout=60) as r:
         return json.loads(r.read().decode("utf-8"))
 
