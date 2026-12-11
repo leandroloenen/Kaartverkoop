@@ -8,7 +8,7 @@ Alle thuiswedstrijden komen erin; uitwedstrijden slaan we over.
 import os
 import re
 import unicodedata
-from datetime import datetime
+from datetime import datetime, timedelta
 from types import SimpleNamespace
 from zoneinfo import ZoneInfo
 
@@ -749,6 +749,37 @@ def _u12(u, ap):
     return int(u) % 12 + (12 if ap.lower() == "pm" else 0)
 
 
+SPO_PT_AFTRAP = re.compile(r"agendado para\s+(\d{1,2})\s+de\s+([A-Za-zçÇãÃ]+),?\s+[àa]s\s+(\d{1,2})h(\d{2})?", re.I)
+SPO_PT_EARLY = re.compile(r"(?:esta|nesta)\s+[a-zç-]+,?\s+(\d{1,2})\s+de\s+([A-Za-zçÇãÃ]+),?\s+[àa]s\s+(\d{1,2})h(\d{2})?,?\s+ser[ãa]o disponibilizados", re.I)
+SPO_PT_ADEPTOS = re.compile(r"Adeptos\s*\n\s*(\d{1,2})\s+de\s+([A-Za-zçÇãÃ]+)\s*\|[^|\n]*\|\s*a partir das\s+(\d{1,2})h(\d{2})?", re.I)
+
+
+def parse_sporting_artikel_pt(tekst):
+    """Portugees bericht 'Bilhetes para a recepção ao X': (aftrap-datum, fases) of None. Tijden: Portugese tijd, omgezet naar Nederlandse tijd."""
+    tekst = tekst.replace("\xa0", " ")
+    af = SPO_PT_AFTRAP.search(tekst)
+    ma = PT_MAAND.get(af.group(2).lower()) if af else None
+    if not af or not ma:
+        return None
+    jaar = datetime.now(t.NL).year
+    aftrap = datetime(jaar, ma, int(af.group(1)), int(af.group(3)), int(af.group(4) or 0), tzinfo=LISSABON)
+    if aftrap < datetime.now(t.NL) - timedelta(days=30):
+        aftrap = aftrap.replace(year=jaar + 1)
+    fases = []
+    for rx, groep, label in ((SPO_PT_EARLY, "lid", "Early Lion: leden met korting (op volgorde van lidmaatschapsduur)"),
+                             (SPO_PT_ADEPTOS, "vrij", "Vrije verkoop (reguliere prijs)")):
+        m = rx.search(tekst)
+        mm = PT_MAAND.get(m.group(2).lower()) if m else None
+        if m and mm:
+            v = t.jaar_voor(int(m.group(1)), mm, int(m.group(3)), int(m.group(4) or 0), aftrap.astimezone(t.NL), LISSABON)
+            if v:
+                fases.append([groep, t.tekst_fmt(v), label])
+    if not fases:
+        return None
+    fases.sort(key=lambda f: f[1])
+    return t.tekst_fmt(aftrap.astimezone(t.NL))[:10], fases
+
+
 def parse_sporting_artikel(tekst):
     """(aftrap-datum 'JJJJ-MM-DD', fases) uit een bericht van Sporting, of None. Tijden: Portugese tijd."""
     tekst = tekst.replace("\xa0", " ")
@@ -788,13 +819,30 @@ def parse_sporting_artikel(tekst):
 # Porto: "agendado para as 20h00 do dia 19 de janeiro" / "reservada até às 15h00 do próximo domingo, dia 29 de novembro" / "Segunda fase da venda arranca às 16h00"
 POR_AFTRAP = re.compile(r"agendado para as\s+(\d{1,2})h(\d{2})?\s+do dia\s+(\d{1,2})\s+de\s+([a-zçã]+)", re.I)
 POR_DATUM = re.compile(r"(\d{1,2}) de ([A-Za-zçÇ]+) de (\d{4}) (\d{1,2}):(\d{2})")
-POR_RES = re.compile(r"reservada at[ée] [àa]s\s+(\d{1,2})h(\d{2})?\s+do pr[óo]ximo\s+[a-zç-]+,\s+dia\s+(\d{1,2})\s+de\s+([a-zç]+)", re.I)
+POR_RES = re.compile(r"reservad[ao]s?\s+at[ée]\s+(?:[àa]s\s+)?(\d{1,2})h(\d{2})?\s+(?:do pr[óo]ximo|deste)\s+[a-zç-]+,\s+dia\s+(\d{1,2})\s+de\s+([a-zç]+)", re.I)
 POR_SEG = re.compile(r"Segunda fase da venda arranca [àa]s\s+(\d{1,2})h(\d{2})?", re.I)
+
+
+POR_AFTRAP2 = re.compile(r"\((\d{1,2}) de ([a-zçã]+),\s*(\d{1,2})h(\d{2})?\)", re.I)
+
+
+class _PorAftrap:
+    """Laat een aftrap uit POR_AFTRAP2 eruitzien als een treffer van POR_AFTRAP (uur, minuut, dag, maand)."""
+    def __init__(self, uur_, min_, dag, maand_):
+        self._g = {1: uur_, 2: min_, 3: dag, 4: maand_}
+
+    def group(self, n):
+        return self._g[n]
 
 
 def parse_porto_artikel(tekst):
     tekst = tekst.replace("\xa0", " ")
     af, pub = POR_AFTRAP.search(tekst), POR_DATUM.search(tekst)
+    tweede_fase_bericht = not af
+    if not af:  # tweede-fase-bericht: "... (19 de janeiro, 20h00)"
+        b = POR_AFTRAP2.search(tekst)
+        if b:
+            af = _PorAftrap(b.group(3), b.group(4), b.group(1), b.group(2))
     ma = PT_MAAND.get(af.group(4).lower()) if af else None
     mp = PT_MAAND.get(pub.group(2).lower()) if pub else None
     if not af or not ma or not pub or not mp:
@@ -802,7 +850,7 @@ def parse_porto_artikel(tekst):
     jaar = int(pub.group(3))
     jr_aftrap = jaar if (ma, int(af.group(3))) >= (mp, int(pub.group(1))) else jaar + 1
     aftrap = datetime(jr_aftrap, ma, int(af.group(3)), int(af.group(1)), int(af.group(2) or 0), tzinfo=LISSABON).astimezone(t.NL)
-    fases = [["seizoen", _pt_moment(jaar, mp, int(pub.group(1)), int(pub.group(4)), int(pub.group(5))), "Jaarkaarthouders (hun plek is gereserveerd)"]]
+    fases = [] if tweede_fase_bericht else [["seizoen", _pt_moment(jaar, mp, int(pub.group(1)), int(pub.group(4)), int(pub.group(5))), "Jaarkaarthouders (hun plek is gereserveerd)"]]
     res, seg = POR_RES.search(tekst), POR_SEG.search(tekst)
     if res and seg:
         mr = PT_MAAND.get(res.group(4).lower())
@@ -873,11 +921,11 @@ def _met_artikelen(uit, start, patroon, lezer, naam_club, testmap_naam):
 
 
 def sporting_met_berichten(uit):
-    return _met_artikelen(uit, "https://sporting.pt/noticias", r"/noticias/bilhetes-para-[a-z0-9-]+", lambda x: parse_sporting_artikel(x), "sporting", "SPORTING_DETAIL_MAP")
+    return _met_artikelen(uit, "https://sporting.pt/noticias", r"/noticias/bilhetes-para-[a-z0-9-]+", lambda x: parse_sporting_artikel(x) or parse_sporting_artikel_pt(x), "sporting", "SPORTING_DETAIL_MAP")
 
 
 def porto_met_berichten(uit):
-    return _met_artikelen(uit, "https://www.fcporto.pt/pt/noticias", r"/pt/noticias/\d{8}-pt-bilhetes-a-venda-[a-z0-9-]+", parse_porto_artikel, "porto", "PORTO_DETAIL_MAP")
+    return _met_artikelen(uit, "https://www.fcporto.pt/pt/noticias", r"/pt/noticias/\d{8}-pt-(?:bilhetes-a-venda-|[a-z0-9-]*novos-bilhetes)[a-z0-9-]*", parse_porto_artikel, "porto", "PORTO_DETAIL_MAP")
 
 
 def braga_met_berichten(uit):
