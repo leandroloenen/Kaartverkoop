@@ -122,7 +122,8 @@ def haal_cagliari(pagina, test, sleutel="cagliari"):
         print(f"    let op (cagliari): artikelen overgeslagen: {str(e).splitlines()[0][:120]}")
         return uit
     if not paginas:
-        print("    let op (cagliari): geen berichten gevonden op de nieuwspagina")
+        print("    let op (cagliari): geen berichten gevonden op de nieuwspagina (zie scripts/diagnose/cagliari-overzicht.txt)")
+        t.bewaar_overzicht("cagliari")
     for adres, tekst in paginas:
         res = parse_cagliari_artikel(tekst, adres)
         if not res:
@@ -188,7 +189,8 @@ def haal_monza(pagina, test, sleutel="monza"):
     except Exception:  # noqa: BLE001
         paginas = []
     if not paginas:
-        print("    let op (monza): geen berichten gevonden op de nieuwspagina")
+        print("    let op (monza): geen berichten gevonden op de nieuwspagina (zie scripts/diagnose/monza-overzicht.txt)")
+        t.bewaar_overzicht("monza")
     for adres, tekst in paginas:
         res = parse_monza_artikel(tekst, adres)
         if not res:
