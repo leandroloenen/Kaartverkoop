@@ -1,0 +1,102 @@
+ADRES: https://www.parmacalcio1913.com/news/
+patroon: /news/serie-a-enilive-parma-[a-z0-9-]*info-prevendita[a-z0-9-]*/?$
+aantal links op de pagina: 159
+
+https://www.parmacalcio1913.com/
+https://www.parmacalcio1913.com/area-riservata
+https://www.parmacalcio1913.com/news/
+https://www.parmacalcio1913.com/news/#
+https://www.parmacalcio1913.com/prima-squadra-maschile/
+https://www.parmacalcio1913.com/prima-squadra-femminile/
+https://www.parmacalcio1913.com/giovanili/
+https://www.parmacalcio1913.com/giovanili-femminili/
+https://www.parmacalcio1913.com/e-sports/
+https://www.parmacalcio1913.com/parma-special/
+https://www.parmacalcio1913.com/calendario/
+https://www.parmacalcio1913.com/calendario-femminile/
+https://www.parmacalcio1913.com/tickets/
+https://www.parmacalcio1913.com/museum-club-experience/
+https://www.parmacalcio1913.com/biglietteria/tardini-card
+https://www.parmacalcio1913.com/biglietteria/accrediti
+https://www.parmacalcio1913.com/biglietteria/calendario-trasferte/
+https://www.parmacalcio1913.com/ticketgiftcard/
+https://shop.parmacalcio1913.com/
+https://www.parmacalcio1913.com/hospitality/
+https://www.parmacalcio1913.com/organigramma/
+https://www.parmacalcio1913.com/la-storia-del-club-crociato/
+https://www.parmacalcio1913.com/mutti-training-center/
+https://www.parmacalcio1913.com/store/
+https://www.parmacalcio1913.com/museo/
+https://www.parmacalcio1913.com/supporters-liaison-officer-slo/
+https://www.parmacalcio1913.com/lavora-con-noi/
+https://www.parmacalcio1913.com/informativa-finanziaria-parma-calcio-1913/
+https://www.parmacalcio1913.com/flash-news/
+https://www.parmacalcio1913.com/stadio-tardini/
+https://www.parmacalcio1913.com/play-green-parma-calcio-per-lambiente/
+https://www.parmacalcio1913.com/corporate-social-responsability/
+https://www.parmacalcio1913.com/academy/
+https://www.parmacalcio1913.com/legends/
+https://www.parmacalcio1913.com/sponsor/
+https://www.parmacalcio1913.com/business-lab-member/
+https://www.parmacalcio1913.com/media/
+https://www.parmacalcio1913.com/en/main-news/
+https://www.prometeon.com/
+https://www.puma.com/
+https://shop.parmacalcio1913.com/?utm_source=sito_ParmaCalcio1913&utm_medium=menu_ITA&utm_campaign=sitoistituzionale&utm_id=6688
+https://shop.parmacalcio1913.com/it/
+https://www.parmacalcio1913.com/tardini-card-2/
+https://www.parmacalcio1913.com/biglietteria/accrediti/
+https://www.parmacalcio1913.com/news/il-parma-calcio-in-visita-allospedale-dei-bambini-pietro-barilla-per-portare-i-doni-ai-piccoli-pazienti
+https://www.parmacalcio1913.com/news/una-visione-per-il-futuro-dello-stadio-ennio-tardini
+https://www.parmacalcio1913.com/news/parma-special-un-pranzo-di-natale-allinsegna-della-condivisione-da-doppio-malto
+https://www.parmacalcio1913.com/news/parma-special-un-weekend-di-vittorie-ed-emozioni
+https://www.parmacalcio1913.com/news/serie-a-enilive-milan-parma-1-0
+https://www.parmacalcio1913.com/news/primavera-1-lallenatore-nicola-corrent-i-ragazzi-stanno-facendo-un-grande-campionato
+https://www.parmacalcio1913.com/news/primavera-1-monza-parma-0-1
+https://www.parmacalcio1913.com/news/serie-a-enilive-i-convocati-per-milan-parma
+https://www.parmacalcio1913.com/news/parma-calcio-women-il-test-match-con-il-lumezzane-termina-0-2
+https://www.credit-agricole.it/
+https://www.admiralbet.news/
+https://www.moby.it/
+https://www.parmacalcio1913.com/news/#prima-squadra-femminile
+https://www.parmacalcio1913.com/news/#prima-squadra-maschile
+https://www.parmacalcio1913.com/news/#giovanili
+https://www.parmacalcio1913.com/news/#club
+https://www.parmacalcio1913.com/tickets/accrediti/
+https://www.parmacalcio1913.com/biglietteria/tardini-card/
+https://www.parmacalcio1913.com/autorizzazioni-tifo/
+https://www.parmacalcio1913.com/wp-content/uploads/2026/11/EXE-Rep-Sost-2026-11-23-1.pdf
+https://www.parmacalcio1913.com/organismo-di-vigilanza/
+https://www.parmacalcio1913.com/safeguarding/
+https://parmacalcio1913.integrityline.com/
+https://www.parmacalcio1913.com/wp-content/uploads/2025/10/Regolamento-2025-26.pdf
+https://www.parmacalcio1913.com/wp-content/uploads/2026/07/Sistema-Gradimento.pdf
+https://www.parmacalcio1913.com/wp-content/uploads/2026/05/Informativa-Privacy-PC1913-INFORMATIVA-UNICA-SSO_20260528.pdf
+https://www.parmacalcio1913.com/wp-content/uploads/2026/05/Politica-ambientale_aggiornata.pdf
+https://www.parmacalcio1913.com/wp-content/uploads/2025/10/Politica-aziendale-iso-45001.pdf
+https://www.parmacalcio1913.com/condizioni-generali-acquisto/
+https://www.parmacalcio1913.com/wp-content/uploads/2025/06/CERTIFICATO_14_IT_022f2daf-51f_it.pdf
+https://www.parmacalcio1913.com/wp-content/uploads/2025/12/CERTIFICATO_45_IT_46ce0120-85e_it.pdf
+https://www.parmacalcio1913.com/cookie-policy/
+https://wpml.org/?utm_source=wpml-plugin&utm_medium=notice&utm_campaign=account&utm_content=footer-notice&wpv=5.4.2
+https://wpml.org/troubleshooting/site-keys/?utm_source=wpml-plugin&utm_medium=notice&utm_campaign=account&utm_content=footer-notice&wpv=5.4.2
+
+----- NETWERKDIAGNOSE -----
+hoofdpagina: 200 https://www.parmacalcio1913.com/news/ server=nginx cf-ray=nee inhoud=text/html; charset=UTF-8
+eindadres: https://www.parmacalcio1913.com/news/
+titel: News | Parma Calcio 1913
+lengte html: 1898079 tekens; frames: 4
+xhr/fetch: 200 GET https://www.parmacalcio1913.com/wp-content/uploads/2023/04/parma_logo.svg (image/svg+xml)
+xhr/fetch: 200 GET https://www.parmacalcio1913.com/assets/img/icons/ico_user.svg (image/svg+xml)
+xhr/fetch: 200 GET https://www.parmacalcio1913.com/assets/img/icons/ico_search.svg (image/svg+xml)
+xhr/fetch: 200 GET https://www.parmacalcio1913.com/assets/img/icons/ico_user.svg (image/svg+xml)
+xhr/fetch: 200 GET https://www.parmacalcio1913.com/assets/img/icons/ico_search.svg (image/svg+xml)
+xhr/fetch: 200 GET https://www.parmacalcio1913.com/wp-content/uploads/2023/04/parma_logo.svg (image/svg+xml)
+xhr/fetch: 200 GET https://www.parmacalcio1913.com/wp-content/uploads/2023/04/parma_logo.svg (image/svg+xml)
+xhr/fetch: 200 GET https://www.parmacalcio1913.com/wp-content/plugins/sitepress-multilingual-cms/res/flags/en.svg (image/svg+xml)
+xhr/fetch: 200 GET https://www.parmacalcio1913.com/wp-content/plugins/sitepress-multilingual-cms/res/flags/it.svg (image/svg+xml)
+xhr/fetch: 204 POST https://analytics.google.com/g/collect?v=2&tid=G-T1TJG4ELHC&gtm=45je6c91v9134465659za20ozb9166172581zd9166172581xf1&_p=1796984965865&_gaz=1& (text/plain)
+xhr/fetch: 204 POST https://analytics.google.com/g/collect?v=2&tid=G-SQSL7KQTXN&gtm=45je6c91v9134495335za20ozb9166172581zd9166172581xf1&_p=1796984965865&_gaz=1& (text/plain)
+xhr/fetch: 204 POST https://analytics.google.com/g/collect?v=2&tid=G-8Q27NB5ZWT&gtm=45je6c91v9170965413za20ozb9166172581zd9166172581xf1&_p=1796984965865&_gaz=1& (text/plain)
+console-fout: requestStorageAccess: Permission denied.
+begin html: <!DOCTYPE html><html lang="it"><head><meta http-equiv="origin-trial" content="A7vZI3v+Gz7JfuRolKNM4Aff6zaGuT7X0mf3wtoZTnKv6497cVMnhy03KDqX7kBz/q/iidW7srW31oQbBt4VhgoAAACUeyJvcmlnaW4iOiJodHRwczovL3d3dy5nb29nbGUuY29tOjQ0MyIsImZlYXR1cmUiOiJEaXNhYmxlVGhpcmRQYXJ0eVN0b3JhZ2VQYXJ0aXRpb25pbmczIiwiZXhwaXJ5IjoxNzU3OTgwODAwLCJpc1N1YmRvbWFpbiI6dHJ1ZSwiaXNUaGlyZFBhcnR5Ijp0cnVlfQ==">			<script type="text/javascript" async="" src="https://analytics.tiktok.com/i18n/pixel/static/identify_f7846436.js"></script><s

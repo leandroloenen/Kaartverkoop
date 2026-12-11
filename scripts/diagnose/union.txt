@@ -84,3 +84,26 @@ Impressum
 FOLGE UNS AUF SOCIAL MEDIA
 ZAHLWEISEN
 © 2026 SAP SE
+----- NETWERKDIAGNOSE -----
+hoofdpagina: 200 https://www.tickets.union-zeughaus.de/shop?wes=58b1aa2a1&shopid=1&nextstate=2&lpShortcutId=13 server=- cf-ray=nee inhoud=text/html; charset=utf-8
+eindadres: https://www.tickets.union-zeughaus.de/shop/1?wes=58b1aa2a1
+titel: 1. FC Union Berlin - Ticketshop
+lengte html: 74774 tekens; frames: 1
+xhr/fetch: 200 GET https://v1.api.service.cmp.usercentrics.eu/latest/core/dgZy1HEJChEfKk (application/json; charset=utf-)
+xhr/fetch: 200 GET https://v1.api.service.cmp.usercentrics.eu/latest/1/cmp/de/GDPR/dgZy1HEJChEfKk/10.1.28/10.1.28?isOutsideRegion=true (application/json; charset=utf-)
+xhr/fetch: 200 GET https://pixels.spotify.com/v1/config/15437d1543c64f49bbfc4aceecd27507 (application/json)
+xhr/fetch: 200 POST https://pixels.spotify.com/v1/ingest (application/json)
+xhr/fetch: 200 GET https://fast.a.klaviyo.com/custom-fonts/api/v1/company-fonts/onsite?company_id=Yz6CXU (application/json; charset=utf-)
+xhr/fetch: 201 POST https://consent-api.service.consent.usercentrics.eu/consent/uw/3 (text/html)
+xhr/fetch: 200 GET https://static-forms.klaviyo.com/forms/api/v7/Yz6CXU/full-forms (application/json)
+xhr/fetch: 200 POST https://www.google.com/ccm/collect?rcb=9&frm=0&apvc=1&auid=1136822197.1796984431&dt=1.%20FC%20Union%20Berlin%20-%20Ticketshop&tid=AW-8781176 (-)
+xhr/fetch: 200 POST https://www.google.com/rmkt/collect/878117674/?random=1796984430780&cv=11&fst=1796984430780&fmt=8&bg=ffffff&guid=ON&async=1&en=gtag.config&g (-)
+xhr/fetch: 204 POST https://ad.doubleclick.net/ccm/s/collect?auid=1136822197.1796984431&gtm=45be6c91h1v9181630563za20ozb889779205zd889779205xecxf1&fmt=8 (-)
+mislukt: https://a.klaviyo.com/onsite/track-analytics?company_id=Yz6CXU -> net::ERR_FAILED
+mislukt: https://a.klaviyo.com/onsite/track-analytics?company_id=Yz6CXU -> net::ERR_FAILED
+console-fout: Klaviyo Back in Stock: Unsupported platform: undefined {component: back-in-stock, operation: initialize, requestedPlatform: undefined, detectedPlatfor
+console-fout: Access to XMLHttpRequest at 'https://a.klaviyo.com/onsite/track-analytics?company_id=Yz6CXU' from origin 'https://www.tickets.union-zeughaus.de' has b
+console-fout: Failed to load resource: net::ERR_FAILED
+console-fout: Access to XMLHttpRequest at 'https://a.klaviyo.com/onsite/track-analytics?company_id=Yz6CXU' from origin 'https://www.tickets.union-zeughaus.de' has b
+console-fout: Failed to load resource: net::ERR_FAILED
+begin html: <!DOCTYPE html><html data-version-major="2607" data-version-full="2607 rev. 18" lang="de" data-lang-full="de-DE" data-momentjs-locale="de" data-shop-type="facelift" data-bs-theme="light" class="font-size-16"><head style=""><meta name="ui5-shared-resources" content="">   <meta charset="utf-8">   <meta http-equiv="X-UA-Compatible" content="IE=edge">   <meta name="viewport" content="width=device-width, initial-scale=1">   <link rel="icon" href="/ticket-logos/images/6a22d5a5df041.png" type="image/x-

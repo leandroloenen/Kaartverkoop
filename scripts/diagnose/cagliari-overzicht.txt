@@ -1,0 +1,89 @@
+ADRES: https://cagliaricalcio.com/en/news/
+patroon: /en/news/cagliari-[a-z0-9-]*-tickets[a-z0-9-]*/?$
+aantal links op de pagina: 163
+
+https://cagliaricalcio.com/en/news/
+https://cagliaricalcio.com/en/media/
+https://cagliaricalcio.com/en/teams/
+https://cagliaricalcio.com/en
+https://cagliaricalcio.com/en/tickets/
+https://store.cagliaricalcio.com//en
+https://www.cagliari1920.com/en/
+https://cagliaricalcio.com/notizie/
+https://cagliaricalcio.com/en/news_cat/latest-news/
+https://cagliaricalcio.com/en/news_cat/first-team/
+https://cagliaricalcio.com/en/news_cat/cagliari-women/
+https://cagliaricalcio.com/en/news_cat/youth-sector/
+https://cagliaricalcio.com/en/news_cat/rossoblu-world/
+https://www.youtube.com/@CagliariCalcioTv
+https://app.cagliaricalcio.com/contents/see-all?types=document
+https://cagliaricalcio.com/en/news_cat/podcast-en/
+https://cagliaricalcio.com/en/?post_type=squadra&p=3316
+https://cagliaricalcio.com/en/teams/#cagliari-women
+https://cagliaricalcio.com/en/teams/#giovanili
+https://cagliaricalcio.com/en/teams/academy/
+https://cagliaricalcio.com/en/casteddu/rossoblu-history/
+https://cagliaricalcio.com/en/casteddu/beasone/
+https://cagliaricalcio.com/en/casteddu/partner/
+https://cagliaricalcio.com/en/casteddu/organisational-chart/
+https://cagliaricalcio.com/en/casteddu/corporate-documents/
+https://cagliaricalcio.com/en/casteddu/xplay/
+https://cagliaricalcio.com/en/casteddu/summer-camp/
+https://cagliaricalcio.com/en/casteddu/contacts/
+https://cagliaricalcio.com/en/tickets/passione-casteddu/
+https://cagliaricalcio.com/en/tickets/ticketag/
+https://cagliaricalcio.com/en/tickets/stadium/
+https://cagliaricalcio.com/en/tickets/supporter-liaison-officer/
+https://store.cagliaricalcio.com/en
+https://www.cagliari1920.com/en
+https://cagliaricalcio.com/en/news/new-years-eve-2027-in-sardinia-a-whole-different-rhythm/
+https://cagliaricalcio.com/en/news/possession-and-positional-games-2/
+https://cagliaricalcio.com/en/news/torino-cagliari-information-on-the-away-section-2/
+https://cagliaricalcio.com/en/news/the-work-continues-2/
+https://cagliaricalcio.com/en/news/training-resumption-3/
+https://cagliaricalcio.com/en/news/press-room-deiolas-words-3/
+https://cagliaricalcio.com/en/news_cat/interviews/
+https://cagliaricalcio.com/en/news_cat/news-archive/
+https://www.pontedilegnotonale.com/it/
+https://www.cuoredellasardegna.it/autunnoinbarbagia
+https://www.sardegnaturismo.it/
+https://www.doppiomalto.com/it/
+https://www.bancosardegna.it/
+https://www.bet365scores.it/
+https://www.aeroitalia.com/
+https://radiolina.it/
+https://www.crai-supermercati.it/
+https://www.eyesportshop.com/it/
+https://monteprama.it/la-fondazione/
+https://www.facebook.com/cagliaricalcio/
+https://www.instagram.com/cagliaricalcio/
+https://twitter.com/CagliariCalcio
+https://www.youtube.com/user/CagliariOfficial1920
+https://www.twitch.tv/cagliaricalcio
+https://www.linkedin.com/company/cagliari-calcio
+https://www.tiktok.com/@cagliaricalcio
+https://weibo.com/cagliariofficial
+https://open.spotify.com/user/cagliaricalcio
+https://apps.apple.com/it/app/cagliari-calcio/id441230439
+https://play.google.com/store/apps/details?id=com.cagliaricalcioapp.net
+https://app.cagliaricalcio.com/
+https://www.iubenda.com/privacy-policy/83996303
+https://www.iubenda.com/privacy-policy/83996303/cookie-policy
+https://cagliaricalcio.com/en/news/#
+https://www.awdagency.com/
+https://www.iubenda.com/privacy-policy/83079530/cookie-policy?an=no&s_ck=false&newmarkup=yes
+
+----- NETWERKDIAGNOSE -----
+hoofdpagina: 200 https://cagliaricalcio.com/en/news/ server=- cf-ray=nee inhoud=text/html; charset=UTF-8
+eindadres: https://cagliaricalcio.com/en/news/
+titel: News - Cagliari
+lengte html: 312778 tekens; frames: 1
+xhr/fetch: 200 GET https://run.tncid.app/3605693a-4f2b-4fd7-8ffa-49311953e7b1/config.js (application/javascript; charse)
+xhr/fetch: 204 POST https://idb.iubenda.com/csdata?db=hits1 (-)
+xhr/fetch: 200 POST https://run.tncid.app/bd/pv (application/json)
+xhr/fetch: 200 POST https://cagliaricalcio.com/wp-content/themes/cagliari-theme/AJAX/ajax-geoip.php (text/html; charset=UTF-8)
+xhr/fetch: 200 POST https://cagliaricalcio.com/wp-content/themes/cagliari-theme/AJAX/ajax-geoip.php (text/html; charset=UTF-8)
+xhr/fetch: 200 POST https://cagliaricalcio.com/wp-content/themes/cagliari-theme/AJAX/ajax-geoip.php (text/html; charset=UTF-8)
+xhr/fetch: 204 POST https://www.google-analytics.com/g/collect?v=2&tid=G-Z8XTSX8NMY&gtm=45je6c91v9175544156za20ozb9301157266zd9301157266xf1&_p=1796985156734&gcs (text/plain)
+mislukt: https://itabul.com/js/itabul-loader.js -> net::ERR_BLOCKED_BY_ORB
+begin html: <!DOCTYPE html><html lang="en-US" class="lenis lenis-smooth"><head>  <script async="" src="https://cs.iubenda.com/cookie-solution/confs/js/83079530.js"></script><script src="https://cdn.iubenda.com/cookie_solution/iubenda_cs/1.111.1/core-en.js" charset="UTF-8"></script><script type="text/javascript" async="" src="https://run.tncid.app/tnc.min.js?providerId=3605693a-4f2b-4fd7-8ffa-49311953e7b1&amp;global=__tnc&amp;autostart=false&amp;id_name=tncid"></script><script type="text/javascript" async=""

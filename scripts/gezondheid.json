@@ -3,7 +3,7 @@
   "fouten_op_rij": 0,
   "laatste_fout": "",
   "laatste_ok": "",
-  "leeg_op_rij": 8,
+  "leeg_op_rij": 9,
   "max_n": 0,
   "n": 0
  },
@@ -208,8 +208,8 @@
   "n": 1
  },
  "feyenoord": {
-  "fouten_op_rij": 0,
-  "laatste_fout": "",
+  "fouten_op_rij": 1,
+  "laatste_fout": "Response.json: Protocol error (Network.getResponseBody): No resource with given identifier found",
   "laatste_ok": "2026-12-11",
   "leeg_op_rij": 0,
   "max_n": 4,
@@ -219,7 +219,7 @@
   "fouten_op_rij": 0,
   "laatste_fout": "",
   "laatste_ok": "",
-  "leeg_op_rij": 8,
+  "leeg_op_rij": 9,
   "max_n": 0,
   "n": 0
  },
@@ -259,7 +259,7 @@
   "fouten_op_rij": 0,
   "laatste_fout": "",
   "laatste_ok": "",
-  "leeg_op_rij": 8,
+  "leeg_op_rij": 9,
   "max_n": 0,
   "n": 0
  },
@@ -267,15 +267,15 @@
   "fouten_op_rij": 0,
   "laatste_fout": "",
   "laatste_ok": "2026-12-11",
-  "leeg_op_rij": 0,
+  "leeg_op_rij": 1,
   "max_n": 11,
-  "n": 11
+  "n": 0
  },
  "gladbach": {
   "fouten_op_rij": 0,
   "laatste_fout": "",
   "laatste_ok": "",
-  "leeg_op_rij": 8,
+  "leeg_op_rij": 9,
   "max_n": 0,
   "n": 0
  },
@@ -331,7 +331,7 @@
   "fouten_op_rij": 0,
   "laatste_fout": "",
   "laatste_ok": "2026-12-05",
-  "leeg_op_rij": 5,
+  "leeg_op_rij": 6,
   "max_n": 3,
   "n": 0
  },
@@ -405,7 +405,7 @@
   "laatste_ok": "2026-12-11",
   "leeg_op_rij": 0,
   "max_n": 5,
-  "n": 5
+  "n": 4
  },
  "mainz": {
   "fouten_op_rij": 0,
@@ -579,7 +579,7 @@
   "fouten_op_rij": 0,
   "laatste_fout": "",
   "laatste_ok": "",
-  "leeg_op_rij": 8,
+  "leeg_op_rij": 9,
   "max_n": 0,
   "n": 0
  },
@@ -643,7 +643,7 @@
   "fouten_op_rij": 0,
   "laatste_fout": "",
   "laatste_ok": "",
-  "leeg_op_rij": 8,
+  "leeg_op_rij": 9,
   "max_n": 0,
   "n": 0
  },
@@ -651,7 +651,7 @@
   "fouten_op_rij": 0,
   "laatste_fout": "",
   "laatste_ok": "",
-  "leeg_op_rij": 8,
+  "leeg_op_rij": 9,
   "max_n": 0,
   "n": 0
  },
@@ -667,7 +667,7 @@
   "fouten_op_rij": 0,
   "laatste_fout": "",
   "laatste_ok": "",
-  "leeg_op_rij": 8,
+  "leeg_op_rij": 9,
   "max_n": 0,
   "n": 0
  },

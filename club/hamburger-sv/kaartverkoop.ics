@@ -8,23 +8,6 @@ X-WR-TIMEZONE:Europe/Amsterdam
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:hsv-2027-01-10-vrij-1@footballticketscout.com
-DTSTAMP:20260101T000000Z
-DTSTART:20261210T090000Z
-DTEND:20261210T091500Z
-SUMMARY:Kaartverkoop Hamburger SV – Bayer 04 Leverkusen: Vrije verkoop
-DESCRIPTION:Vrije verkoop. Hamburger SV – Bayer 04 Leverkusen (Bundesliga
- \, zondag 10 januari 2027 om 17:30). https://footballticketscout.com/club/
- hamburger-sv/
-URL:https://footballticketscout.com/club/hamburger-sv/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Kaartverkoop Hamburger SV – Bayer 04 Leverkusen: Vrije verkoo
- p
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:hsv-2027-01-16-vrij-1@footballticketscout.com
 DTSTAMP:20260101T000000Z
 DTSTART:20261217T090000Z

@@ -1,0 +1,82 @@
+ADRES: https://sporting.pt/noticias
+patroon: /noticias/bilhetes-para-[a-z0-9-]+
+aantal links op de pagina: 152
+
+https://sporting.pt/noticias#main
+https://sporting.pt/
+https://sporting.pt/socios
+https://sporting.pt/bilhetes
+https://lojaverde.sporting.pt/?utm_source=sporting.pt&utm_medium=referral&utm_campaign=menuhamburguer
+https://sportingexperience.pt/pt
+https://sporting.pt/#home-eventos
+https://sporting.pt/modalidades
+https://sporting.pt/noticias
+https://sporting.pt/clube
+https://lojaverde.sporting.pt/collections/casacos-inverno?utm_source=sporting.pt&utm_medium=referral&utm_campaign=hp_casacosinverno
+https://sportingnumminuto.pt/
+https://tickets.sporting.pt/pt
+https://lojaverde.sporting.pt/?utm_source=sporting.pt&utm_medium=referral&utm_campaign=bannersecundario
+https://sportingexperience.pt/pt/visita-museu-estadio-sporting
+https://tickets.sporting.pt/pt/evento/UWM26FSQB03B
+https://tickets.sporting.pt/pt/evento/AS62KVPX887M
+https://tickets.sporting.pt/pt/evento/T0R1TTA8SU5S
+https://tickets.sporting.pt/pt/evento/8M2TA4AFWKYO
+https://gamebox.sporting.pt/estadio
+https://seating.sporting.pt/
+https://seating.sporting.pt/deluxe
+https://familyandkids.sporting.pt/formulario.php?f=244
+https://familyandkids.sporting.pt/formulario.php?f=248
+https://familyandkids.sporting.pt//formulario.php?f=249
+https://www.google.com/maps/dir/?api=1&destination=Est%C3%A1dio%20Jos%C3%A9%20Alvalade%2C%20Lisboa
+https://www.google.com/maps/dir/?api=1&destination=Pavilh%C3%A3o%20Jo%C3%A3o%20Rocha%2C%20Lisboa
+https://www.google.com/maps/dir/?api=1&destination=Academia%20Cristiano%20Ronaldo%2C%20Estrada%20da%20Malhada%20de%20Meias%2C%202890-529%20Alcochete
+https://sporting.pt/#home-jogos
+https://lojaverde.sporting.pt/
+https://sportingexperience.pt/pt/visita-museu-sporting
+https://seating.sporting.pt/lionseats
+https://www.google.com/maps/search/?api=1&query=Est%C3%A1dio+Jos%C3%A9+Alvalade
+https://sporting.pt/noticias#
+https://athletes.sporting.pt/prof//portal/formulario.php?f=209
+https://sporting.pt/__l5e/assets-v1/a6d9ef2b-06be-4abf-a03d-4814e93485e7/horarios_modalidades_scp_2627.pdf
+https://sporting.pt/__l5e/assets-v1/14069a48-05ab-4957-a23d-6258ef134ffe/condicoes_de_adesao_-_modalidades.pdf
+https://sporting.pt/__l5e/assets-v1/bd4fc3c7-87a0-46c8-bf30-8d33e6d1d1b5/regulamento_geral_do_multidesportivo.pdf
+https://sporting.pt/__l5e/assets-v1/7a3d2d5e-4de4-471f-9f76-8e241f29245f/condicoes_acesso_piscina_informacao.pdf
+https://www.google.com/maps/dir/?api=1&destination=Loja%20Verde%20Est%C3%A1dio%20Jos%C3%A9%20Alvalade%2C%20Rua%20Professor%20Fernando%20da%20Fonseca%2C%201501-806%20Lisboa
+https://www.google.com/maps/dir/?api=1&destination=Loja%20Verde%20Colombo%2C%20Avenida%20Lus%C3%ADada%2C%201500-392%20Lisboa
+https://www.google.com/maps/dir/?api=1&destination=Loja%20Verde%20Almada%20F%C3%B3rum%2C%20Rua%20S%C3%A9rgio%20Malpique%2C%20n.%C2%BA%202%2C%202810-500%20Almada
+https://lojaverde.sporting.pt/pages/contactos-lojaverde
+https://c--98ecee14-6bb3-4c4b-8503-b341b8b3212d-prod.lovable.cloud/storage/v1/object/public/documents/2026-10/98732d50-estatuto-scp.pdf?download=Estatuto%20SCP.pdf
+https://c--98ecee14-6bb3-4c4b-8503-b341b8b3212d-prod.lovable.cloud/storage/v1/object/public/documents/2026-10/715e5493-future-is-coming-24-34.pdf?download=Future%20is%20Coming%20%2024-34.pdf
+https://sporting.pt/investidores
+https://sporting.pt/noticias#ir-archive
+tel:707204444
+tel:+351309917906
+mailto:Atendimento@sporting.pt
+mailto:Ticketservice@sporting.pt
+mailto:dpo@sporting.pt
+https://sporting.pt/cookies
+https://www.sporting.pt/
+https://sporting.pt/privacidade
+https://policies.google.com/privacy?hl=pt-PT&gl=pt
+https://www.instagram.com/sportingcp/
+https://www.facebook.com/SportingCP
+https://x.com/SportingCP
+https://www.youtube.com/@sportingcp
+https://www.tiktok.com/@sporting_cp
+https://www.linkedin.com/company/sporting-clube-de-portugal/
+https://sporting.pt/termos
+https://www.livroreclamacoes.pt/
+https://sporting.pt/informacoes
+https://www.betano.pt/
+https://www.nike.com/pt/
+https://www.superbock.pt/
+
+----- NETWERKDIAGNOSE -----
+hoofdpagina: 200 https://sporting.pt/noticias server=cloudflare cf-ray=ja inhoud=text/html; charset=utf-8
+eindadres: https://sporting.pt/noticias
+titel: Notícias - Sporting CP
+lengte html: 259106 tekens; frames: 2
+xhr/fetch: 200 POST https://sporting.pt/cdn-cgi/challenge-platform/h/b/jsd/oneshot/9bc446e81c12/0.7828702618278498:1796981426:Q4CCG-Lcj07UWm7Gh89eUGZph1Mhw4UVeR (text/plain; charset=UTF-8)
+xhr/fetch: 202 POST https://sporting.pt/__l5e/trackevents (application/json)
+xhr/fetch: 200 GET https://sporting.pt/_serverFn/9d02a7a7194323d5842681d68f41736421747505d409fc598f4070439b49f9d9 (application/json)
+begin html: <!DOCTYPE html><html lang="pt-PT" class="js has-cursor"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400..900&amp;display=swap" data-precedence="default"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@24,400,0,0&amp;display=block" data-precedence="default"><link rel="stylesheet" href="/a

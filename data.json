@@ -1299,61 +1299,6 @@
    "auto": true
   },
   {
-   "club": "nec",
-   "tegen": "ADO Den Haag",
-   "comp": "Eredivisie",
-   "aftrap": "2026-12-20T12:15",
-   "fases": [
-    [
-     "clubkaart",
-     "2026-11-30T12:00",
-     "(Seizoen)clubkaarthouders"
-    ]
-   ],
-   "nu": false,
-   "info": false,
-   "noot": "",
-   "bron": "",
-   "auto": true,
-   "eerst_nu": "2026-11-30"
-  },
-  {
-   "club": "nec",
-   "tegen": "SC Cambuur",
-   "comp": "Eredivisie",
-   "aftrap": "2027-01-10T12:15",
-   "fases": [
-    [
-     "clubkaart",
-     "2026-12-21T12:00",
-     "(Seizoen)clubkaarthouders"
-    ]
-   ],
-   "nu": false,
-   "info": false,
-   "noot": "",
-   "bron": "",
-   "auto": true
-  },
-  {
-   "club": "nec",
-   "tegen": "Willem II",
-   "comp": "Eredivisie",
-   "aftrap": "2027-01-24T14:30",
-   "fases": [
-    [
-     "clubkaart",
-     "2027-01-04T12:00",
-     "(Seizoen)clubkaarthouders"
-    ]
-   ],
-   "nu": false,
-   "info": false,
-   "noot": "",
-   "bron": "",
-   "auto": true
-  },
-  {
    "club": "feyenoord",
    "tegen": "FC Twente",
    "comp": "Eredivisie",
@@ -1465,6 +1410,193 @@
      "vrij",
      "2027-01-14",
      "Start verkoop (doelgroep niet vermeld)"
+    ]
+   ],
+   "nu": false,
+   "info": false,
+   "noot": "",
+   "bron": "",
+   "auto": true
+  },
+  {
+   "club": "genk",
+   "tegen": "OH Leuven",
+   "comp": "Jupiler Pro League",
+   "aftrap": "2026-12-11T20:45",
+   "fases": [],
+   "nu": true,
+   "info": false,
+   "noot": "Verkoop is open (startmoment niet getoond).",
+   "bron": "https://www.krcgenk.be/nl/kalender/wedstrijdkalender",
+   "auto": true
+  },
+  {
+   "club": "genk",
+   "tegen": "Lommel SK",
+   "comp": "Jupiler Pro League",
+   "aftrap": "2026-12-27T16:00",
+   "fases": [],
+   "nu": true,
+   "info": false,
+   "noot": "Verkoop is open (startmoment niet getoond).",
+   "bron": "https://www.krcgenk.be/nl/kalender/wedstrijdkalender",
+   "auto": true
+  },
+  {
+   "club": "genk",
+   "tegen": "Zulte Waregem",
+   "comp": "Jupiler Pro League",
+   "aftrap": "2027-01-23",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Nog niet in de verkoop. Aanvangstijd nog niet bevestigd.",
+   "bron": "https://www.krcgenk.be/nl/kalender/wedstrijdkalender",
+   "auto": true
+  },
+  {
+   "club": "genk",
+   "tegen": "Antwerp",
+   "comp": "Jupiler Pro League",
+   "aftrap": "2027-02-06",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Nog niet in de verkoop. Aanvangstijd nog niet bevestigd.",
+   "bron": "https://www.krcgenk.be/nl/kalender/wedstrijdkalender",
+   "auto": true
+  },
+  {
+   "club": "genk",
+   "tegen": "Union SG",
+   "comp": "Jupiler Pro League",
+   "aftrap": "2027-02-27",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Nog niet in de verkoop. Aanvangstijd nog niet bevestigd.",
+   "bron": "https://www.krcgenk.be/nl/kalender/wedstrijdkalender",
+   "auto": true
+  },
+  {
+   "club": "genk",
+   "tegen": "Sint-Truiden",
+   "comp": "Jupiler Pro League",
+   "aftrap": "2027-03-13",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Nog niet in de verkoop. Aanvangstijd nog niet bevestigd.",
+   "bron": "https://www.krcgenk.be/nl/kalender/wedstrijdkalender",
+   "auto": true
+  },
+  {
+   "club": "genk",
+   "tegen": "Anderlecht",
+   "comp": "Jupiler Pro League",
+   "aftrap": "2027-04-03",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Nog niet in de verkoop. Aanvangstijd nog niet bevestigd.",
+   "bron": "https://www.krcgenk.be/nl/kalender/wedstrijdkalender",
+   "auto": true
+  },
+  {
+   "club": "genk",
+   "tegen": "Club Brugge",
+   "comp": "Jupiler Pro League",
+   "aftrap": "2027-04-17",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Nog niet in de verkoop. Aanvangstijd nog niet bevestigd.",
+   "bron": "https://www.krcgenk.be/nl/kalender/wedstrijdkalender",
+   "auto": true
+  },
+  {
+   "club": "genk",
+   "tegen": "Charleroi",
+   "comp": "Jupiler Pro League",
+   "aftrap": "2027-04-24",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Nog niet in de verkoop. Aanvangstijd nog niet bevestigd.",
+   "bron": "https://www.krcgenk.be/nl/kalender/wedstrijdkalender",
+   "auto": true
+  },
+  {
+   "club": "genk",
+   "tegen": "Cercle Brugge",
+   "comp": "Jupiler Pro League",
+   "aftrap": "2027-05-08",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Nog niet in de verkoop. Aanvangstijd nog niet bevestigd.",
+   "bron": "https://www.krcgenk.be/nl/kalender/wedstrijdkalender",
+   "auto": true
+  },
+  {
+   "club": "genk",
+   "tegen": "Mechelen",
+   "comp": "Jupiler Pro League",
+   "aftrap": "2027-05-22",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Nog niet in de verkoop. Aanvangstijd nog niet bevestigd.",
+   "bron": "https://www.krcgenk.be/nl/kalender/wedstrijdkalender",
+   "auto": true
+  },
+  {
+   "club": "nec",
+   "tegen": "ADO Den Haag",
+   "comp": "Eredivisie",
+   "aftrap": "2026-12-20T12:15",
+   "fases": [
+    [
+     "clubkaart",
+     "2026-11-30T12:00",
+     "(Seizoen)clubkaarthouders"
+    ]
+   ],
+   "nu": false,
+   "info": false,
+   "noot": "",
+   "bron": "",
+   "auto": true,
+   "eerst_nu": "2026-11-30"
+  },
+  {
+   "club": "nec",
+   "tegen": "SC Cambuur",
+   "comp": "Eredivisie",
+   "aftrap": "2027-01-10T12:15",
+   "fases": [
+    [
+     "clubkaart",
+     "2026-12-21T12:00",
+     "(Seizoen)clubkaarthouders"
+    ]
+   ],
+   "nu": false,
+   "info": false,
+   "noot": "",
+   "bron": "",
+   "auto": true
+  },
+  {
+   "club": "nec",
+   "tegen": "Willem II",
+   "comp": "Eredivisie",
+   "aftrap": "2027-01-24T14:30",
+   "fases": [
+    [
+     "clubkaart",
+     "2027-01-04T12:00",
+     "(Seizoen)clubkaarthouders"
     ]
    ],
    "nu": false,
@@ -2333,11 +2465,12 @@
    "comp": "La Liga",
    "aftrap": "2026-12-19T18:30",
    "fases": [],
-   "nu": false,
-   "info": true,
-   "noot": "Staat in de shop, maar de verkoop is nog niet open.",
+   "nu": true,
+   "info": false,
+   "noot": "Nu in de verkoop (de shop toont geen startdatum).",
    "bron": "",
-   "auto": true
+   "auto": true,
+   "eerst_nu": "2026-12-11"
   },
   {
    "club": "deportivo",
@@ -3733,7 +3866,7 @@
    ],
    "nu": true,
    "info": false,
-   "noot": "Verkoop is open (startmoment niet getoond).",
+   "noot": "Verkoop is open (startmoment niet getoond). Beschikbaarheid: beperkt.",
    "bron": "https://rbleipzig.com/en/matches-tickets",
    "auto": true,
    "eerst_nu": "2026-12-01"
@@ -3782,9 +3915,9 @@
    "comp": "Bundesliga",
    "aftrap": "2027-01-30",
    "fases": [],
-   "nu": true,
-   "info": false,
-   "noot": "Verkoop is open (startmoment niet getoond). Beschikbaarheid: beperkt.",
+   "nu": false,
+   "info": true,
+   "noot": "Nog niet in de verkoop.",
    "bron": "https://rbleipzig.com/en/matches-tickets",
    "auto": true,
    "eerst_nu": "2026-11-06"
@@ -3846,11 +3979,12 @@
    "comp": "Bundesliga",
    "aftrap": "2027-04-03",
    "fases": [],
-   "nu": false,
-   "info": true,
-   "noot": "Nog niet in de verkoop.",
+   "nu": true,
+   "info": false,
+   "noot": "Verkoop is open (startmoment niet getoond). Beschikbaarheid: goed.",
    "bron": "https://rbleipzig.com/en/matches-tickets",
-   "auto": true
+   "auto": true,
+   "eerst_nu": "2026-12-11"
   },
   {
    "club": "leipzig",
@@ -8368,7 +8502,7 @@
    "club": "lyon",
    "tegen": "Marseille",
    "comp": "Ligue 1",
-   "aftrap": "2026-12-13T20:45",
+   "aftrap": "2026-12-13T19:45",
    "fases": [],
    "nu": true,
    "info": false,
@@ -8381,7 +8515,7 @@
    "club": "lyon",
    "tegen": "AS Nancy Lorraine",
    "comp": "Coupe de France",
-   "aftrap": "2026-12-20T14:45",
+   "aftrap": "2026-12-20T13:45",
    "fases": [],
    "nu": true,
    "info": false,
@@ -8394,7 +8528,7 @@
    "club": "lyon",
    "tegen": "Lorient",
    "comp": "Ligue 1",
-   "aftrap": "2027-01-17T20:45",
+   "aftrap": "2027-01-17T19:45",
    "fases": [],
    "nu": true,
    "info": false,
@@ -8407,7 +8541,7 @@
    "club": "lyon",
    "tegen": "Bayer Leverkusen",
    "comp": "Europa League",
-   "aftrap": "2027-01-28T21:00",
+   "aftrap": "2027-01-28T20:00",
    "fases": [],
    "nu": true,
    "info": false,
@@ -8415,18 +8549,6 @@
    "bron": "https://billetterie.ol.fr/",
    "auto": true,
    "eerst_nu": "2026-11-30"
-  },
-  {
-   "club": "lyon",
-   "tegen": "Lille",
-   "comp": "Ligue 1",
-   "aftrap": "2027-01-31T20:45",
-   "fases": [],
-   "nu": false,
-   "info": true,
-   "noot": "Nog niet in de verkoop.",
-   "bron": "https://billetterie.ol.fr/",
-   "auto": true
   },
   {
    "club": "sporting",
@@ -8694,138 +8816,6 @@
    "info": true,
    "noot": "Nog niet in de verkoop. Aanvangstijd nog niet bevestigd.",
    "bron": "https://www.rsca.be/en/fixture/list/20",
-   "auto": true
-  },
-  {
-   "club": "genk",
-   "tegen": "OH Leuven",
-   "comp": "Jupiler Pro League",
-   "aftrap": "2026-12-11T20:45",
-   "fases": [],
-   "nu": true,
-   "info": false,
-   "noot": "Verkoop is open (startmoment niet getoond).",
-   "bron": "https://www.krcgenk.be/nl/kalender/wedstrijdkalender",
-   "auto": true
-  },
-  {
-   "club": "genk",
-   "tegen": "Lommel SK",
-   "comp": "Jupiler Pro League",
-   "aftrap": "2026-12-27T16:00",
-   "fases": [],
-   "nu": true,
-   "info": false,
-   "noot": "Verkoop is open (startmoment niet getoond).",
-   "bron": "https://www.krcgenk.be/nl/kalender/wedstrijdkalender",
-   "auto": true
-  },
-  {
-   "club": "genk",
-   "tegen": "Zulte Waregem",
-   "comp": "Jupiler Pro League",
-   "aftrap": "2027-01-23",
-   "fases": [],
-   "nu": false,
-   "info": true,
-   "noot": "Nog niet in de verkoop. Aanvangstijd nog niet bevestigd.",
-   "bron": "https://www.krcgenk.be/nl/kalender/wedstrijdkalender",
-   "auto": true
-  },
-  {
-   "club": "genk",
-   "tegen": "Antwerp",
-   "comp": "Jupiler Pro League",
-   "aftrap": "2027-02-06",
-   "fases": [],
-   "nu": false,
-   "info": true,
-   "noot": "Nog niet in de verkoop. Aanvangstijd nog niet bevestigd.",
-   "bron": "https://www.krcgenk.be/nl/kalender/wedstrijdkalender",
-   "auto": true
-  },
-  {
-   "club": "genk",
-   "tegen": "Union SG",
-   "comp": "Jupiler Pro League",
-   "aftrap": "2027-02-27",
-   "fases": [],
-   "nu": false,
-   "info": true,
-   "noot": "Nog niet in de verkoop. Aanvangstijd nog niet bevestigd.",
-   "bron": "https://www.krcgenk.be/nl/kalender/wedstrijdkalender",
-   "auto": true
-  },
-  {
-   "club": "genk",
-   "tegen": "Sint-Truiden",
-   "comp": "Jupiler Pro League",
-   "aftrap": "2027-03-13",
-   "fases": [],
-   "nu": false,
-   "info": true,
-   "noot": "Nog niet in de verkoop. Aanvangstijd nog niet bevestigd.",
-   "bron": "https://www.krcgenk.be/nl/kalender/wedstrijdkalender",
-   "auto": true
-  },
-  {
-   "club": "genk",
-   "tegen": "Anderlecht",
-   "comp": "Jupiler Pro League",
-   "aftrap": "2027-04-03",
-   "fases": [],
-   "nu": false,
-   "info": true,
-   "noot": "Nog niet in de verkoop. Aanvangstijd nog niet bevestigd.",
-   "bron": "https://www.krcgenk.be/nl/kalender/wedstrijdkalender",
-   "auto": true
-  },
-  {
-   "club": "genk",
-   "tegen": "Club Brugge",
-   "comp": "Jupiler Pro League",
-   "aftrap": "2027-04-17",
-   "fases": [],
-   "nu": false,
-   "info": true,
-   "noot": "Nog niet in de verkoop. Aanvangstijd nog niet bevestigd.",
-   "bron": "https://www.krcgenk.be/nl/kalender/wedstrijdkalender",
-   "auto": true
-  },
-  {
-   "club": "genk",
-   "tegen": "Charleroi",
-   "comp": "Jupiler Pro League",
-   "aftrap": "2027-04-24",
-   "fases": [],
-   "nu": false,
-   "info": true,
-   "noot": "Nog niet in de verkoop. Aanvangstijd nog niet bevestigd.",
-   "bron": "https://www.krcgenk.be/nl/kalender/wedstrijdkalender",
-   "auto": true
-  },
-  {
-   "club": "genk",
-   "tegen": "Cercle Brugge",
-   "comp": "Jupiler Pro League",
-   "aftrap": "2027-05-08",
-   "fases": [],
-   "nu": false,
-   "info": true,
-   "noot": "Nog niet in de verkoop. Aanvangstijd nog niet bevestigd.",
-   "bron": "https://www.krcgenk.be/nl/kalender/wedstrijdkalender",
-   "auto": true
-  },
-  {
-   "club": "genk",
-   "tegen": "Mechelen",
-   "comp": "Jupiler Pro League",
-   "aftrap": "2027-05-22",
-   "fases": [],
-   "nu": false,
-   "info": true,
-   "noot": "Nog niet in de verkoop. Aanvangstijd nog niet bevestigd.",
-   "bron": "https://www.krcgenk.be/nl/kalender/wedstrijdkalender",
    "auto": true
   },
   {
@@ -10437,6 +10427,18 @@
    "fx": true
   },
   {
+   "club": "lyon",
+   "tegen": "Lille OSC",
+   "comp": "Ligue 1",
+   "aftrap": "2027-01-31T20:45",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Verkoopinfo volgt: de club heeft de kaartverkoop voor deze wedstrijd nog niet bekendgemaakt.",
+   "bron": "",
+   "fx": true
+  },
+  {
    "club": "marseille",
    "tegen": "Angers SCO",
    "comp": "Ligue 1",
@@ -11621,17 +11623,17 @@
    "min": 9,
    "max": 9
   },
-  "nec": {
-   "n": 1,
-   "mediaan": 20,
-   "min": 20,
-   "max": 20
-  },
   "feyenoord": {
    "n": 3,
    "mediaan": 37,
    "min": 37,
    "max": 60
+  },
+  "nec": {
+   "n": 1,
+   "mediaan": 20,
+   "min": 20,
+   "max": 20
   },
   "utrecht": {
    "n": 2,
@@ -11705,6 +11707,12 @@
    "min": 18,
    "max": 18
   },
+  "osasuna": {
+   "n": 1,
+   "mediaan": 8,
+   "min": 8,
+   "max": 8
+  },
   "deportivo": {
    "n": 1,
    "mediaan": 10,
@@ -11766,10 +11774,10 @@
    "max": 55
   },
   "leipzig": {
-   "n": 7,
-   "mediaan": 85,
+   "n": 8,
+   "mediaan": 89,
    "min": 18,
-   "max": 103
+   "max": 113
   },
   "villarreal": {
    "n": 4,

@@ -1,0 +1,96 @@
+ADRES: https://www.krcgenk.be/nl/kalender/wedstrijdkalender
+
+Nieuws
+Memberships
+KRC Genk Play
+Sportief
+Ticketing
+Fanshop
+Business
+Foundation
+Young Genkies
+Club
+Business
+Contact
+ INLOGGEN
+ 
+Taal
+NL
+Wedstrijdkalender
+Download Print
+Toon	
+A-kern
+Jong Genk
+	
+Alle
+Jupiler Pro League
+Challenger Pro League
+Croky Cup
+	
+Thuis + uit
+Thuis
+Uit
+	
+Alle
+Te spelen
+Gespeeld
+Wedstrijden ophalen...
+Download de KRC Genk official app
+
+Mis geen enkele belangrijke update over jouw ploeg
+
+ 
+Schrijf je in op de nieuwsbrief
+
+En ontvang updates per mail over je favoriete ploeg
+
+ Schrijf je in
+Volg ons:
+ONZE NIEUWSBRIEF
+ 
+FACEBOOK
+ 
+INSTAGRAM
+ 
+THREADS
+ 
+X (TWITTER)
+ 
+TIKTOK
+ 
+YOUTUBE
+ 
+LINKEDIN
+Cegeka Arena, Stadionplein 4, 3600 Genk
+Tel. +32 89 21 22 00
+RISE ABOVE
+Persoonsgegevens  Algemene Voorwaarden  Cookiebeleid
+webdesign © Sanmax Projects
+
+We gebruiken cookies om je een goed werkende website aan te bieden, o.a. door het gebruik van de website te analyseren. Aanvaard alle cookies voor de beste surfervaring, anders zal je mogelijk bepaalde inhoud niet zien.
+Je kan op elk moment je voorkeuren aanpassen in onze cookieverklaring.
+
+Alle cookies aanvaarden
+Enkel minimale cookies aanvaarden Cookies instellen
+----- NETWERKDIAGNOSE -----
+hoofdpagina: 200 https://www.krcgenk.be/nl/kalender/wedstrijdkalender server=- cf-ray=nee inhoud=text/html; charset=UTF-8
+eindadres: https://www.krcgenk.be/nl/kalender/wedstrijdkalender
+titel: Wedstrijdkalender | KRC Genk
+lengte html: 165727 tekens; frames: 1
+xhr/fetch: 429 POST https://www.krcgenk.be/nl/kalender/wedstrijdkalender/ajax (text/html)
+xhr/fetch: 200 POST https://bam.eu01.nr-data.net/browser/connect/2/NRJS-7d86b935a202adcf06c?a=372958705&v=1.324.1&s=8476d168859b129d (application/json)
+xhr/fetch: 200 POST https://bam.eu01.nr-data.net/rum/2/NRJS-7d86b935a202adcf06c?a=372958705&v=1.324.1&to=MhBSZQoZVkdUVEBcWgtacVIMEVdaGkRVW1gEDW9XChdWQGpQVVhQOhJ (image/gif)
+xhr/fetch: 200 POST https://bam.eu01.nr-data.net/jserrors/1/NRJS-7d86b935a202adcf06c?a=372958705&v=1.324.1&to=MhBSZQoZVkdUVEBcWgtacVIMEVdaGkRVW1gEDW9XChdWQGpQVV (image/gif)
+xhr/fetch: 200 POST https://bam.eu01.nr-data.net/events/1/NRJS-7d86b935a202adcf06c?a=372958705&v=1.324.1&to=MhBSZQoZVkdUVEBcWgtacVIMEVdaGkRVW1gEDW9XChdWQGpQVVhQ (image/gif)
+xhr/fetch: 200 POST https://bam.eu01.nr-data.net/events/1/NRJS-7d86b935a202adcf06c?a=372958705&v=1.324.1&to=MhBSZQoZVkdUVEBcWgtacVIMEVdaGkRVW1gEDW9XChdWQGpQVVhQ (image/gif)
+xhr/fetch: 200 POST https://bam.eu01.nr-data.net/browser/blobs?browser_monitoring_key=NRJS-7d86b935a202adcf06c&type=BrowserSessionChunk&app_id=372958705&protoco (image/gif)
+mislukt: https://www.krcgenk.be/front/2026/css/print.css?1788180762 -> net::ERR_ABORTED
+mislukt: https://www.krcgenk.be/front/2026/fonts/roboto/roboto-v51-latin_latin-ext-700.woff2 -> net::ERR_ABORTED
+mislukt: https://www.krcgenk.be/front/2026/fonts/arizona-flare/ABCArizonaFlare-Regular.woff2 -> net::ERR_ABORTED
+mislukt: https://www.krcgenk.be/front/2026/fonts/roboto/roboto-v51-latin-500.woff2 -> net::ERR_ABORTED
+console-fout: Failed to load resource: the server responded with a status of 429 (Too Many Requests)
+console-fout: Failed to load resource: the server responded with a status of 429 (Too Many Requests)
+console-fout: Failed to load resource: the server responded with a status of 429 (Too Many Requests)
+console-fout: Refused to apply style from 'https://www.krcgenk.be/front/2026/css/print.css?1788180762' because its MIME type ('text/html') is not a supported styles
+console-fout: Failed to load resource: the server responded with a status of 429 (Too Many Requests)
+begin html: <!DOCTYPE html><html lang="nl" class=" js flexbox canvas canvastext webgl no-touch geolocation postmessage no-websqldatabase indexeddb hashchange history draganddrop websockets rgba hsla multiplebgs backgroundsize borderimage borderradius boxshadow textshadow opacity cssanimations csscolumns cssgradients cssreflections csstransforms csstransforms3d csstransitions fontface generatedcontent video audio localstorage sessionstorage webworkers no-applicationcache svg inlinesvg smil svgclippaths"><hea

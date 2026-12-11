@@ -1,2 +1,14 @@
 ADRES: https://gaeagles.tmtickets.nl/
 
+
+----- NETWERKDIAGNOSE -----
+hoofdpagina: 403 https://gaeagles.tmtickets.nl/ server=- cf-ray=nee inhoud=text/html; charset=UTF-8
+eindadres: https://gaeagles.tmtickets.nl/
+titel: 
+lengte html: 27207 tekens; frames: 1
+xhr/fetch: 200 GET https://gaeagles.tmtickets.nl/epsf/2a0706b8/asset/abuse-component.css (text/css)
+xhr/fetch: 200 GET https://gaeagles.tmtickets.nl/epsf/2a0706b8/asset/block.json (application/json)
+mislukt: https://gaeagles.tmtickets.nl/epsf/asset/.css -> net::ERR_ABORTED
+console-fout: Failed to load resource: the server responded with a status of 403 ()
+console-fout: Failed to load resource: the server responded with a status of 404 ()
+begin html: <!DOCTYPE html><html><head>         <noscript>             <link                 rel="stylesheet"                 type="text/css"                 charset="utf-8"                 href="/epsf/asset/.css"             />             <title>Let's Get Your Identity Verified</title>             <div class="container">                 <div class="box">                     <div class="c1">Let's Get Your Identity Verified</div>                     <div class="c2">                         Your browser hit 

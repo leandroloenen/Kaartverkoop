@@ -333,6 +333,22 @@ Pfeil links
 Pfeil rechts
 Themen aus der Gemeinschaft
 
+VEREIN
+
+ABTEILUNGEN
+
+11. Dezember 2026
+
+WM-Reise unserer Teqballerinnen endet erst im Halbfinale
+
+VEREIN
+
+VEREIN
+
+11. Dezember 2026
+
+Das geht am Wochenende
+
 FUSSBALL
 
 PROFIS
@@ -372,22 +388,6 @@ NACHHALTIGKEIT
 9. Dezember 2026
 
 20359-Auktion: der FC St. Pauli sammelt für Menschen im Stadtteil
-
-VEREIN
-
-KURZ & KNACKIG
-
-9. Dezember 2026
-
-Gästeblock in Braunschweig ausverkauft - letzte Fanshopkultur des Jahres
-
-VEREIN
-
-VERANSTALTUNGEN
-
-8. Dezember 2026
-
-Abseits vom Spiel: Einladung zum BarCamp Men@Work am Millerntor
 
 RABAUKEN
 
@@ -489,3 +489,11 @@ Datenschutz
 FCSP-TV AGB
 FCSP-TV Datenschutz
 Cookie Einstellungen
+----- NETWERKDIAGNOSE -----
+hoofdpagina: 200 https://www.fcstpauli.com/fu%C3%9Fball/tickets/heimspiele server=- cf-ray=nee inhoud=text/html; charset=utf-8
+eindadres: https://www.fcstpauli.com/fu%C3%9Fball/tickets/heimspiele
+titel: FC St. Pauli | Heimspiele
+lengte html: 816538 tekens; frames: 11
+xhr/fetch: 204 POST https://www.google-analytics.com/g/collect?v=2&tid=G-16HMMTLJSC&gtm=45je6c91v868623197z8810652099za20gzb810652099zd810652099xf1&_p=179698525 (text/plain)
+xhr/fetch: 204 POST https://www.google-analytics.com/g/collect?v=2&tid=G-16HMMTLJSC&gtm=45je6c91v868623197z8810652099za20gzb810652099zd810652099xf1&_p=179698525 (text/plain)
+begin html: <!DOCTYPE html><html lang="de" class=" customelements eventlistener queryselector svg mutationobserver svgfilters classlist rgba cssanimations boxshadow csstransitions"><head><meta charset="utf-8"><style data-styles="">unidy-login{visibility:hidden}.hydrated{visibility:inherit}</style><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="preload" as="image" href="https://api.fcstpauli.com/uploads/images/_150xAUTO_crop_center-center_80_none/fcsp-logo.svg?v=1796214343"><li

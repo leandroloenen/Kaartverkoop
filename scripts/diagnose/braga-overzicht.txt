@@ -1,0 +1,89 @@
+ADRES: https://scbraga.pt/en/news
+patroon: /en/news/bilhetes-or-sc-braga-vs-[a-z0-9-]+$
+aantal links op de pagina: 72
+
+https://scbraga.pt/
+https://scbraga.pt/stadium
+https://scbraga.pt/en/search
+https://scbraga.pt/en/login?redirect=/en/news
+https://scbraga.myshopify.com/en
+https://scbraga.pt/memberships
+https://scbraga.pt/en/login
+https://www.facebook.com/SCBragaOficial
+https://www.instagram.com/sportingclubedebraga/
+https://www.threads.com/@sportingclubedebraga
+https://www.tiktok.com/@scbraga_oficial
+https://www.youtube.com/user/1921scbraga
+https://scbraga.pt/en/ticketing
+https://scbraga.pt/en/matches
+https://scbraga.pt/en/news
+https://scbraga.pt/en/news/sc-braga-perde-na-noruega-
+https://scbraga.pt/en/news/natal-a-moda-de-braga:-sc-braga-e-aeb-voltam-a-unir-se-em-prol-do-comercio-local
+https://scbraga.pt/en/news/agenda-das-modalidades-or-10-a-13-de-dezembro
+https://scbraga.pt/en/news/franclim-carvalho:-%22queremos-impor-o-nosso-estilo-de-jogo%22
+https://scbraga.pt/en/news/tiago-brito-ajuda-portugal-a-vencer-a-dinamarca-na-qualificacao-para-o-mundial-2028
+https://scbraga.pt/en/news/sc-braga-conhece-adversario-nos-16-avos-de-final-da-taca-de-portugal
+https://scbraga.pt/en/news/sc-braga:-informacoes-uteis-para-a-deslocacao-a-bergen
+https://scbraga.pt/en/news/eduardo-ribeiro-e-joao-goncalves-convocados-por-portugal-sub-16
+https://scbraga.pt/en/news/gverreiros-pela-europa:-raio-x-ao-sk-brann-um-clube-habituado-a-renascer-das-cinzas
+https://scbraga.pt/en/news/convocados-or-sk-brann-vs-sc-braga
+https://scbraga.pt/en/news/bilhetes-or-sc-braga-b-vs-cd-celoricense
+https://scbraga.pt/en/news/gverreiras-travadas-na-negra
+https://www.solverde.pt/casino
+https://eu.puma.com/
+https://amco.pt/
+https://www.lusiadas.pt/
+https://mundodigital.sabseg.com/
+https://www.rppiscinas.com/pt/
+https://www.tek4life.pt/
+http://www.2045.pt/
+https://webook.com/en
+https://wacbrand.com/
+https://www.superbock.pt/
+https://www.repsol.pt/
+http://agere.pt/
+https://scbraga.pt/en/sponsors
+https://apps.apple.com/us/app/sc-braga-official-app/id6762286166
+https://play.google.com/store/apps/details?id=com.webook.scbraga
+https://scbraga.pt/terms-and-conditions
+https://scbraga.pt/privacy
+https://www.livroreclamacoes.pt/Inicio/
+https://scbraga.pt/cookies-settings
+
+----- NETWERKDIAGNOSE -----
+hoofdpagina: 200 https://scbraga.pt/en/news server=cloudflare cf-ray=ja inhoud=text/html; charset=utf-8
+eindadres: https://scbraga.pt/en/news
+titel: Latest news | SC Braga
+lengte html: 121371 tekens; frames: 5
+xhr/fetch: 200 POST https://scbraga.pt/cdn-cgi/challenge-platform/h/b/precursor/9bc446e81c12/0.9316908321951466:1796981426:N6DUfP-6QDNlvXp_9dlQpOgwFaNbZnyrlCetK (application/json; charset=UTF-)
+xhr/fetch: 404 GET https://assets.scbraga.pt/8.7/locales/en-GB/ui_common.json (text/html)
+xhr/fetch: 404 GET https://assets.scbraga.pt/8.7/locales/en-GB/auth_common.json (text/html)
+xhr/fetch: 404 GET https://assets.scbraga.pt/8.7/locales/en-GB/profile.json (text/html)
+xhr/fetch: 404 GET https://assets.scbraga.pt/8.7/locales/en-GB/auth.json (text/html)
+xhr/fetch: 404 GET https://assets.scbraga.pt/8.7/locales/en-GB/ticketing_event.json (text/html)
+xhr/fetch: 404 GET https://assets.scbraga.pt/8.7/locales/en-GB/ticketing_accessibility.json (text/html)
+xhr/fetch: 404 GET https://assets.scbraga.pt/8.7/locales/en-GB/subscriptions.json (text/html)
+xhr/fetch: 404 GET https://assets.scbraga.pt/8.7/locales/en-GB/common.json (text/html)
+xhr/fetch: 404 GET https://assets.scbraga.pt/8.7/locales/en-GB/ticketing_common.json (text/html)
+xhr/fetch: 404 GET https://assets.scbraga.pt/8.7/locales/en-GB/events.json (text/html)
+xhr/fetch: 204 POST https://www.google-analytics.com/g/collect?v=2&tid=G-XZ5MVNRTZE&gtm=45He6c91v9257857408za208zd9257857408xf1&_p=1796985840745&gcs=G100&gcd=13 (text/plain)
+xhr/fetch: 204 POST https://www.google-analytics.com/g/collect?v=2&tid=G-XZ5MVNRTZE&gtm=45He6c91v9257857408za208zd9257857408xf1&_p=1796985840745&gcs=G100&gcd=13 (text/plain)
+xhr/fetch: 404 GET https://assets.scbraga.pt/8.7/locales/en-GB/subscription_common.json (text/html)
+xhr/fetch: 404 GET https://assets.scbraga.pt/8.7/locales/en-GB/payment_common.json (text/html)
+xhr/fetch: 404 GET https://assets.scbraga.pt/8.7/locales/en-GB/ticketing_booking.json (text/html)
+xhr/fetch: 404 GET https://assets.scbraga.pt/8.7/locales/en-GB/currency_common.json (text/html)
+xhr/fetch: 200 GET https://assets.scbraga.pt/8.7/locales/en/auth.json (application/json)
+xhr/fetch: 200 GET https://assets.scbraga.pt/8.7/locales/en/profile.json (application/json)
+xhr/fetch: 200 GET https://assets.scbraga.pt/8.7/locales/en/common.json (application/json)
+xhr/fetch: 200 GET https://assets.scbraga.pt/8.7/locales/en/subscriptions.json (application/json)
+xhr/fetch: 200 GET https://assets.scbraga.pt/8.7/locales/en/events.json (application/json)
+xhr/fetch: 200 GET https://assets.scbraga.pt/8.7/locales/en/ui_common.json (application/json)
+xhr/fetch: 200 GET https://bragaprd.api.useinsider.com/api/info/116.24?pa=shopping-trigger& (application/javascript; charse)
+xhr/fetch: 200 GET https://ep1.adtrafficquality.google/getconfig/sodar?sv=200&tid=gda&tv=r20261210&st=env&sjk=2135556258927229 (application/json; charset=UTF-)
+mislukt: https://log.api.useinsider.com/v2/collect?p=eyJyZWYiOiJodHRwczovL3NjYnJhZ2EucHQvZW4vbmV3cyIsInJlZmVyZXIiOiJodHRwczovL3Nj -> net::ERR_BLOCKED_BY_ORB
+console-fout: Failed to load resource: the server responded with a status of 404 ()
+console-fout: Failed to load resource: the server responded with a status of 404 ()
+console-fout: Failed to load resource: the server responded with a status of 404 ()
+console-fout: Failed to load resource: the server responded with a status of 404 ()
+console-fout: Failed to load resource: the server responded with a status of 404 ()
+begin html: <!DOCTYPE html><html lang="en" dir="ltr" translate="no"><head><script src="https://pagead2.googlesyndication.com/pagead/managed/js/adsense/m202612080101/show_ads_impl.js" fetchpriority="high"></script><script async="" src="https://www.googletagmanager.com/gtm.js?id=GTM-TK7RK7T3"></script><script type="text/javascript" id="GTM-TK7RK7T3">(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':                     new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],          

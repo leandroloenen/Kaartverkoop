@@ -1,0 +1,106 @@
+ADRES: https://www.itfc.co.uk/news/2026/november/30/ballot-info---coventry-city--h-/
+patroon: /news/\d{4}/[a-z]+/\d+/[a-z0-9-]*(?:ticket-details|ballot-info)[a-z0-9-]*/?$
+aantal links op de pagina: 83
+
+https://www.cookieyes.com/product/cookie-consent/?ref=cypbcyb&utm_source=cookie-banner&utm_medium=fl-branding
+https://www.cookieyes.com/product/cookie-consent/?ref=cypbcyb&utm_source=cookie-banner&utm_medium=sl-branding
+https://www.itfc.co.uk/
+https://www.itfc.co.uk/news
+https://www.itfc.co.uk/matches
+https://www.itfc.co.uk/teams
+https://www.itfc.co.uk/tickets
+https://www.itfc.co.uk/videos
+https://www.usehalo.com/
+https://shop.itfc.co.uk/
+https://tickets.itfc.co.uk/
+https://tickets.itfc.co.uk/hospitality
+https://www.itfcfoundation.co.uk/
+https://facebook.com/sharer.php?display=popup&u=https%3A%2F%2Fwww.itfc.co.uk%2Fnews%2F2026%2Fnovember%2F30%2Fballot-info---coventry-city--h-%2F
+https://twitter.com/intent/tweet?text=TICKET%20DETAILS%20%7C%20COVENTRY%20CITY%20(H)&url=https%3A%2F%2Fwww.itfc.co.uk%2Fnews%2F2026%2Fnovember%2F30%2Fballot-info---coventry-city--h-%2F
+mailto:?body=%0D%0A%0D%0A%0D%0AIpswich%20Town%20FC%20%20-%20%20TICKET%20DETAILS%20|%20COVENTRY%20CITY%20(H)%0D%0A%0D%0Ahttps%3A%2F%2Fwww.itfc.co.uk%2Fnews%2F2026%2Fnovember%2F30%2Fballot-info---coventry-city--h-%2F
+https://www.itfc.co.uk/matches/men/2026/g2645390
+https://www.itfc.co.uk/news/2024/july/16/2024-25-memberships-launched/
+https://www.itfc.co.uk/supporters/sso-info
+https://s3.eu-west-1.amazonaws.com/gc-media-assets.gc.ipswichtownfcservices.co.uk/c202c870-eca4-11f1-9132-393a851338be.pdf
+https://s3.eu-west-1.amazonaws.com/gc-media-assets.gc.ipswichtownfcservices.co.uk/c8238a00-eca4-11f1-9132-393a851338be.pdf
+https://s3.eu-west-1.amazonaws.com/gc-media-assets.gc.ipswichtownfcservices.co.uk/d1361450-eca4-11f1-9132-393a851338be.pdf
+https://www.itfc.co.uk/news/2023/september/28/ticket-touting-policy/
+https://www.itfc.co.uk/news/2024/july/23/ticket-resale-platform-details-2024-25/
+https://www.itfc.co.uk/supporters/disabledsupporters
+mailto:accessibility@itfc.co.uk
+https://www.itfc.co.uk/supporters/sso-info/
+https://www.itfc.co.uk/news/2026/december/09/ticket-details---hull-city--h-/
+https://www.itfc.co.uk/news/2026/december/09/ballot-info---bournemouth--a-/
+https://www.itfc.co.uk/news/2026/december/08/ballot-info---arsenal--a-/
+https://www.itfc.co.uk/news/2026/december/04/ticket-details---afc-bournemouth--a-/
+https://www.itfc.co.uk/news/2026/december/01/women-s-ticket-details---southampton--h---fa-cup-/
+https://www.itfc.co.uk/news/2026/november/27/u21-ticket-details---psg--h-/
+https://www.itfc.co.uk/news/2026/november/27/ticket-details---arsenal--a-/
+https://www.itfc.co.uk/news/2026/november/20/ballot-info---brighton--a-/
+https://www.itfc.co.uk/news/2026/november/18/ticket-details---chelsea--h-/
+https://www.itfc.co.uk/news/2026/november/16/ticket-details---brighton--a-/
+https://www.itfc.co.uk/news/2026/november/11/ipswich-town-v-brentford-ticket-details/
+https://haloservicesolutions.com/
+https://www.edsheeran.com/
+https://www.msc.com/
+https://www.umbro.co.uk/?gad_source=1&gad_campaignid=6448892622&gbraid=0AAAAACraHQW-X5TMLnoHkUfaYvIiqPf6B&gclid=CjwKCAjw7p_UBhBlEiwAhpIs7_GTH-A5k06uwkyhkcEko1ko7Ny2cLyEX0fXD1KUC0-7bbATmkYmgRoCRHYQAvD_BwE
+https://fleximize.com/
+https://ebury.com/en-gb
+https://www.harman.com/
+https://www.unilumin.com/?traffic=google_ads&gad_source=1&gad_campaignid=23051534145&gbraid=0AAAABBOncxyGWXJsTKHzNH_b_5RNK4Fny&gclid=CjwKCAiAncvMBhBEEiwA9GU_fvTaTL7KmyRHUFXUgAc3QbvKPu4xMnROIuptjBc_IT19gDgG1VmLTxoCm-sQAvD_BwE
+https://mws.com/category/ipswich-town?utm_source=link-in-bio&utm_medium=long-term&utm_campaign=club-ipswich-town&utm_content=clubcomms
+https://www.tourism.gov.my/
+https://lucozade.com/
+https://www.greeneking.co.uk/
+https://www.uos.ac.uk/
+https://achilleus-security.co.uk/
+https://www.birketts.co.uk/
+https://www.edisonhousegroup.com/
+https://www.nuffieldhealth.com/
+https://sp-uk.mailchimpsites.com/about_us
+https://www.azets.com/en-uk?utm_term=azets&utm_campaign=AZ-UK-Brand-June-26&utm_source=adwords&utm_medium=ppc&utm_content=811330047799&hsa_acc=7612939676&hsa_cam=23893101333&hsa_grp=196569816706&hsa_ad=811330047799&hsa_src=g&hsa_tgt=kwd-300658604071&hsa_kw=azets&hsa_mt=p&hsa_net=adwords&hsa_ver=3&gclsrc=aw.ds&gad_source=1&gad_campaignid=23893101333&gbraid=0AAAAACJH0yMHmyZuUItDf-PfPdKGhFtYK&gclid=Cj0KCQiAw8TYBhCLARIsAORGCx6wajQB7nWVsAInNQO5f5U31eLOI51rdMS7pJeASrlQz2h0mEpwAm8aApsKEALw_wcB
+https://sevengroup.co.uk/
+https://www.jacobsen.com/
+https://www.facebook.com/officialitfc/
+https://twitter.com/IpswichTown
+https://www.instagram.com/ipswichtown/
+https://www.youtube.com/user/officialitfc
+https://www.tiktok.com/@ipswichtown?lang=en
+https://www.linkedin.com/company/ipswich-town-fc/
+https://www.whatsapp.com/channel/0029VaxcgbcCMY0Ao2DCE400
+https://tickets.itfc.co.uk/en-GB/categories/ITFC%20Women?utm_source=website&utm_medium=promo&utm_campaign=11-12-26-Women-overlay-web&utm_content=Text
+
+----- NETWERKDIAGNOSE -----
+hoofdpagina: 200 https://www.itfc.co.uk/news/2026/november/30/ballot-info---coventry-city--h-/ server=AmazonS3 cf-ray=nee inhoud=text/html
+eindadres: https://www.itfc.co.uk/news/2026/november/30/ballot-info---coventry-city--h-/
+titel: TICKET DETAILS | COVENTRY CITY (H)
+lengte html: 307958 tekens; frames: 6
+xhr/fetch: 200 GET https://cdn-cookieyes.com/client_data/5d5093ddd19e9d83791dbe35b310a215/JXOHcekg.json (application/json)
+xhr/fetch: 200 GET https://cdn-cookieyes.com/client_data/5d5093ddd19e9d83791dbe35b310a215/config/ewuNJFL0.json (application/json)
+xhr/fetch: 200 GET https://cdn-cookieyes.com/client_data/5d5093ddd19e9d83791dbe35b310a215/translations/QOGG-4CP.json (application/json)
+xhr/fetch: 200 GET https://cdn-cookieyes.com/client_data/5d5093ddd19e9d83791dbe35b310a215/audit-table/iGbnqAr6.json (application/json)
+xhr/fetch: 200 POST https://api.userway.org/api/v1/tunings/Jy4B8i01xh (application/json; charset=utf-)
+xhr/fetch: 200 GET https://cdn.userway.org/widgetapp/2026-11-24-13-11-54/locales/en-US.json (application/json)
+xhr/fetch: 204 POST https://e.clarity.ms/collect (-)
+xhr/fetch: 200 GET https://web.gc.ipswichtownfcservices.co.uk/v2/location (application/json)
+xhr/fetch: 200 POST https://m.stripe.com/6 (application/json;charset=utf-8)
+xhr/fetch: 204 POST https://e.clarity.ms/collect (-)
+xhr/fetch: 200 GET https://news.cms.web.gc.ipswichtownfcservices.co.uk/v1/byslug?postSlug=/news/2026/november/30/ballot-info---coventry-city--h-/ (application/json)
+xhr/fetch: 200 GET https://page-templates.cms.web.gc.ipswichtownfcservices.co.uk/v2/news-single (application/json)
+xhr/fetch: 200 GET https://news.cms.web.gc.ipswichtownfcservices.co.uk/v2/search?page.size=12&sort=publishedDateTime%3Adesc&q=postCategory%3A%22%2Ftickets%22 (application/json)
+xhr/fetch: 200 GET https://matches.football.web.gc.ipswichtownfcservices.co.uk/v2/matches/2026/t40/g2645390?countryCode=US (application/json)
+xhr/fetch: 200 GET https://syndication.twitter.com/settings?session_id=4aec4db8b42db953b95cd636c23c29becc35b1d6 (application/json; charset=utf-)
+xhr/fetch: 200 GET https://pages.cms.web.gc.ipswichtownfcservices.co.uk/v2/?page.size=200 (application/json)
+xhr/fetch: 200 GET https://www.itfc.co.uk/_nuxt/builds/meta/52f6006d-956c-40bd-a453-2daf22d5994a.json (application/json)
+xhr/fetch: 200 GET https://advertising.cms.web.gc.ipswichtownfcservices.co.uk/v2/slots/news_article_slot?includeAllAdverts=true (application/json)
+xhr/fetch: 200 GET https://www.itfc.co.uk/teams/_payload.json?_b=52f6006d-956c-40bd-a453-2daf22d5994a (application/json)
+xhr/fetch: 200 GET https://www.itfc.co.uk/_payload.json?_b=52f6006d-956c-40bd-a453-2daf22d5994a (application/json)
+xhr/fetch: 200 GET https://promo-overlays.cms.web.gc.ipswichtownfcservices.co.uk/v1/promo-overlays/?channel=Web (application/json)
+xhr/fetch: 200 GET https://sponsors.cms.web.gc.ipswichtownfcservices.co.uk/v1/footersponsors?pageSize=10 (application/json)
+xhr/fetch: 200 GET https://www.itfc.co.uk/matches/_payload.json?_b=52f6006d-956c-40bd-a453-2daf22d5994a (text/html)
+xhr/fetch: 200 GET https://www.itfc.co.uk/news/_payload.json?_b=52f6006d-956c-40bd-a453-2daf22d5994a (application/json)
+xhr/fetch: 204 POST https://e.clarity.ms/collect (-)
+console-fout: Failed to initialize parser
+console-fout: [NUXT_E7002]
+console-fout: Failed to load resource: the server responded with a status of 404 ()
+begin html: <!DOCTYPE html><html data-uw-w-loader="" style="--header-offset: 0px;"><head><link rel="canonical" href="/news/2026/november/30/ballot-info---coventry-city--h-/"><script id="SEOSchema" type="application/ld+json">[{"@context":"https://schema.org","@type":"WebPage","name":"","author":"Ipswich Town FC","url":"https://www.itfc.co.uk/news/2026/november/30/ballot-info---coventry-city--h-/","mainEntityOfPage":"https://www.itfc.co.uk/news/2026/november/30/ballot-info---coventry-city--h-/","description":

@@ -854,6 +854,19 @@
   ]
  },
  {
+  "k": "lyon",
+  "naam": "Olympique Lyon",
+  "tegen": "Marseille",
+  "comp": "Ligue 1",
+  "aftrap": "2026-12-13T19:45",
+  "stadion": "Groupama Stadium",
+  "stad": "Lyon",
+  "status": "Kaartverkoop is open",
+  "waarom": [
+   "Gespeeld in Groupama Stadium (Lyon)."
+  ]
+ },
+ {
   "k": "ajax",
   "naam": "Ajax",
   "tegen": "SC Cambuur",

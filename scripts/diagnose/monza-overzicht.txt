@@ -1,0 +1,90 @@
+ADRES: https://www.acmonza.com/en/news/
+patroon: /en/news/monza-[a-z0-9-]+-\d{4}-tickets/?$
+aantal links op de pagina: 108
+
+javascript:EyeAbleAPI.toggleToolbar()
+https://www.acmonza.com/it/
+https://www.nike.com/it/calcio
+https://www.daznbet.club/it-it
+https://zeroplayer.it/pages/ac-monza-shop-home-page
+https://whatsapp.com/channel/0029Va9bpUOFCCoReh0uyX1M
+https://twitter.com/ACMonza
+https://www.facebook.com/ACMonza/
+https://www.youtube.com/channel/UCgFNZmFK4tLKPpXpvJGS9dQ
+https://www.instagram.com/acmonza/
+https://it.linkedin.com/company/monza-1911-official
+https://www.threads.net/@acmonza
+https://vm.tiktok.com/JFVf7qS/
+javascript:void(0)
+https://sso.acmonza.com/realms/ac-monza/account
+https://www.acmonza.com/it/notizie/
+javascript:void(0);
+https://www.acmonza.com/it/valori-mission/
+https://www.acmonza.com/it/storia/
+https://www.acmonza.com/it/organigramma/
+https://www.acmonza.com/it/contatti/
+https://www.acmonza.com/it/informazioni-finanziarie/
+https://www.acmonza.com/it/partite/
+https://www.acmonza.com/it/classifica/
+https://www.acmonza.com/it/squadra/
+https://www.acmonza.com/it/maschile/
+https://www.acmonza.com/it/esports/
+https://www.acmonza.com/it/pagina/stadio-brianteo/
+https://www.acmonza.com/it/pagina/accesso-parcheggi/
+https://www.acmonza.com/it/pagina/eventi-meeting-feste-aziendali/
+https://corporate.acmonza.com/
+https://www.acmonza.com/it/ticketing/
+https://www.acmonza.com/it/pagina/gift-voucher-stadium-experience/
+https://www.acmonza.com/it/pagina/ac-monza-card/
+https://www.acmonza.com/it/pagina/cambio-nominativo/
+https://www.acmonza.com/it/pagina/accrediti-gare-prima-squadra/
+https://www.acmonza.com/it/pagina/accrediti-gare-settore-giovanile/
+https://www.acmonza.com/it/pagina/centro-sportivo-silvio-luigi-berlusconi-monzello/
+https://www.acmonza.com/it/insieme-al-monza/
+https://www.acmonza.com/it/photogallery/
+https://www.acmonza.com/it/videogallery/
+https://www.acmonza.com/it/browsable/
+https://www.acmonza.com/it/partners/
+https://shop.acmonza.com/
+https://acmonza.charitystars.com/
+https://www.wonderbox-connect.com/it_IT/partenaires/matchs/matchs-foot/ac_monza.html
+https://www.monzacalcio.com/
+https://www.malegoriservizi.it/
+https://www.worldcapital.it/
+https://www.sestopolimedica.it/
+https://www.pugliainfood.com/
+https://www.granapadano.it/it-it/
+https://www.lombardamotori.it/volkswagen/
+https://www.bccbarlassina.it/privati/
+https://www.risto-service.it/
+https://myjeteurope.it/
+https://www.opiquad.it/
+https://www.planetel.it/
+https://eu.laticrete.com/
+https://www.santero.it/
+https://www.genialsystem.it/
+https://www.spiztrasporti.com/
+https://www.enilive.it/
+https://1attimoinforma.com/
+https://www.manuelritz.com/
+tel:+39039836664
+fax:+390392060159
+mailto:info@acmonza.com
+https://www.acmonza.com/pdf/ACMonza_MyMonza_InfoPrivacy_SitoWeb_App_2novembre2026.pdf
+https://www.acmonza.com/pdf/cookie-policy.pdf
+https://www.acmonza.com/pdf/accesssibilita-digitale.pdf
+https://www.ewebsolution.it/
+https://www.acmonza.com/
+https://www.acmonza.com/cookie-policy.php
+https://www.acmonza.com/en/news/
+
+----- NETWERKDIAGNOSE -----
+hoofdpagina: 404 https://www.acmonza.com/en/news/ server=cloudflare cf-ray=ja inhoud=text/html; charset=UTF-8
+eindadres: https://www.acmonza.com/en/news/
+titel: Contenuto non trovato - ERROR 404 | Associazione Calcio Monza S.p.A.
+lengte html: 152753 tekens; frames: 1
+xhr/fetch: 204 POST https://www.google-analytics.com/g/collect?v=2&tid=G-8165SXSQXB&gtm=45je6c91v896811546za208zd896811546xf1&_p=1796985172052&gcd=13l3l3l3l1l1& (text/plain)
+xhr/fetch: 204 POST https://www.google-analytics.com/g/collect?v=2&tid=G-K2ECMCJBFQ&gtm=45je6c91v894627690za208zb896811546zd896811546xf1&_p=1796985172052&gcd=13 (text/plain)
+mislukt: https://secure.widget.cloud.opta.net/subscriptions/v3_0e96e680d09c002c3eba7c706f6a7b4a.json -> net::ERR_BLOCKED_BY_ORB
+console-fout: Failed to load resource: the server responded with a status of 404 ()
+begin html: <html lang="it"><head><meta http-equiv="origin-trial" content="A7vZI3v+Gz7JfuRolKNM4Aff6zaGuT7X0mf3wtoZTnKv6497cVMnhy03KDqX7kBz/q/iidW7srW31oQbBt4VhgoAAACUeyJvcmlnaW4iOiJodHRwczovL3d3dy5nb29nbGUuY29tOjQ0MyIsImZlYXR1cmUiOiJEaXNhYmxlVGhpcmRQYXJ0eVN0b3JhZ2VQYXJ0aXRpb25pbmczIiwiZXhwaXJ5IjoxNzU3OTgwODAwLCJpc1N1YmRvbWFpbiI6dHJ1ZSwiaXNUaGlyZFBhcnR5Ijp0cnVlfQ==">     <title>Contenuto non trovato - ERROR 404 | Associazione Calcio Monza S.p.A.</title>     <meta name="robots" content="noindex, nofollow">  
