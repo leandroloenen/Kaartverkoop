@@ -241,7 +241,8 @@ def haal_parma(pagina, test, sleutel="parma"):
                 w["fases"], w["info"], w["noot"], w["bron"] = fases, False, "", adres
                 gelezen += 1
     if not paginas:
-        print("    let op (parma): geen berichten gevonden op de nieuwspagina")
+        print("    let op (parma): geen berichten gevonden op de nieuwspagina (zie scripts/diagnose/parma-overzicht.txt)")
+        t.bewaar_overzicht("parma")
     elif not gelezen:
         print(f"    let op (parma): {len(paginas)} bericht(en) gelezen, geen verkoopstart bij een wedstrijd gezet (zie scripts/diagnose/parma-bericht.txt)")
         t.bewaar_detail("parma-bericht", "\n\n=====\n\n".join(f"ADRES: {a}\n\n{x}" for a, x in paginas[:3]) + "\n\nWEDSTRIJDEN: " + ", ".join(f"{w['tegen']} {str(w['aftrap'])[:10]}" for w in uit[:12]))
