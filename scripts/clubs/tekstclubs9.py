@@ -52,17 +52,21 @@ def haal_inter(pagina, test, sleutel="inter"):
 
 
 # ---------------------------------------------------------------- Cagliari
-CA_MILAN = re.compile(r"\n(\d{1,2})\s*\n\s*NOV\s*\n\s*Cagliari\s*\n\s*vs\s*\n\s*([^\n]+?)\s*\n\s*(Serie A|Coppa Italia)[^\n]*\n(?:[^\n]*\n){0,6}?\s*(\d{1,2}):(\d{2})\s*\n", re.I)
+CA_MILAN = re.compile(r"\n(\d{1,2})\s*\n\s*([A-Za-z]{3})\s*\n\s*Cagliari\s*\n\s*vs\s*\n\s*([^\n]+?)\s*\n\s*(Serie A|Coppa Italia)[^\n]*\n(?:[^\n]*\n){0,6}?\s*(\d{1,2}):(\d{2})\s*\n", re.I)
+CA_MAAND3 = {"jan": 1, "gen": 1, "feb": 2, "mar": 3, "apr": 4, "may": 5, "mag": 5, "jun": 6, "giu": 6, "jul": 7, "lug": 7, "aug": 8, "ago": 8,
+             "sep": 9, "set": 9, "oct": 10, "ott": 10, "nov": 11, "dec": 12, "dic": 12}
 CA_RIJ = re.compile(r"(\d{1,2}) ([A-Za-z]+) \(\w{3}\)\s*\n\s*[^\n]+\n\s*(\d{1,2}):(\d{2})\s*\n\s*(Serie A|Coppa Italia)[^\n]*\n(?:[^\n]*\n){0,8}?\s*Cagliari\s*\n\s*([^\n]+?)\s*\n\s*(Tickets not available|Info|Buy[^\n]*)", re.I)
 
 
 def parse_cagliari(tekst, club="cagliari", bron=""):
     uit = []
     m = CA_MILAN.search(tekst)
-    if m:
-        d = t.jaar_voor_dag(int(m.group(1)), 11, int(m.group(4)), int(m.group(5)), t.NL, terug=20)
+    if m and CA_MAAND3.get(m.group(2).lower()):
+        d = t.jaar_voor_dag(int(m.group(1)), CA_MAAND3[m.group(2).lower()], int(m.group(5)), int(m.group(6)), t.NL, terug=20)
         if d:
-            uit.append(wedstrijd(club, naam(m.group(2)), m.group(3).title(), t.tekst_fmt(d), nu=False, info=True, noot=NOOT_BINNENKORT, bron=bron))
+            open_nu = "buy ticket" in tekst[m.end(): m.end() + 300].lower()  # de eerstvolgende wedstrijd heeft een koopknop: de verkoop is open
+            uit.append(wedstrijd(club, naam(m.group(3)), m.group(4).title(), t.tekst_fmt(d), nu=open_nu, info=not open_nu,
+                                 noot="Kaartverkoop is open (startmoment niet vermeld)." if open_nu else NOOT_BINNENKORT, bron=bron))
     for m in CA_RIJ.finditer(tekst):
         mnd = maand_en(m.group(2))
         if not mnd:
@@ -179,19 +183,62 @@ def parse_monza_artikel(tekst, adres=""):
     return naam(sl.group(1).replace("-", " ").title()), t.tekst_fmt(d), "sold out" in tekst.lower()
 
 
+MO_IT_AFTRAP = re.compile(r"(?:si giocher[àa]|giocata)[^.]{0,120}?\b(\d{1,2})\s+([a-zà]+)\s+alle\s+ore\s+(\d{1,2})[:.](\d{2})", re.I)
+MO_IT_TITEL = re.compile(r"^\s*MONZA\s*[-–]\s*([^:\n]+?)\s*:\s*INFO BIGLIETTI", re.I | re.M)
+MO_IT_CARD = re.compile(r"VENDITA RISERVATA AI TITOLARI DI AC MONZA CARD:\s*dalle ore\s+(\d{1,2})[:.](\d{2})\s+di\s+\w+\s+(\d{1,2})/(\d{1,2})", re.I)
+MO_IT_VRIJ = re.compile(r"VENDITA NON TITOLARI AC MONZA CARD:\s*dalle ore\s+(\d{1,2})[:.](\d{2})\s+di\s+\w+\s+(\d{1,2})/(\d{1,2})", re.I)
+
+
+def parse_monza_it_artikel(tekst, adres=""):
+    """(tegenstander, aftrap-datum, fases, vrije verkoop nog onbekend) uit 'MONZA - X: INFO BIGLIETTI', of None. Italiaanse tijd = Nederlandse tijd."""
+    tekst = tekst.replace("\xa0", " ")
+    ti, af = MO_IT_TITEL.search(tekst), MO_IT_AFTRAP.search(tekst)
+    if not ti or not af:
+        return None
+    mnd = MAANDEN_IT.get(af.group(2).lower())
+    if not mnd:
+        return None
+    d = t.jaar_voor_dag(int(af.group(1)), mnd, int(af.group(3)), int(af.group(4)), t.NL, terug=20)
+    if not d:
+        return None
+    fases = []
+    for rx, groep, label in ((MO_IT_CARD, "clubkaart", "Houders AC Monza Card"), (MO_IT_VRIJ, "vrij", "Vrije verkoop")):
+        m = rx.search(tekst)
+        if m:
+            v = t.jaar_voor(int(m.group(3)), int(m.group(4)), int(m.group(1)), int(m.group(2)), d, t.NL)
+            if v:
+                fases.append([groep, t.tekst_fmt(v), label])
+    if not fases:
+        return None
+    return naam(ti.group(1).title()), t.tekst_fmt(d), fases, not any(f[0] == "vrij" for f in fases)
+
+
 def haal_monza(pagina, test, sleutel="monza"):
     uit = parse_monza(t.haal_tekst(pagina, test), sleutel, pagina)
     testmap = os.environ.get("MONZA_DETAIL_MAP", "")
     if test and not testmap:
         return uit
-    try:
-        paginas = t.haal_paginas("https://www.acmonza.com/en/news/", r"/en/news/monza-[a-z0-9-]+-\d{4}-tickets/?$", 10, testmap)
-    except Exception:  # noqa: BLE001
-        paginas = []
+    paginas = []
+    for start, patroon in (("https://www.acmonza.com/it/notizie/", r"/it/notizie/[a-z0-9-]*biglietti[a-z0-9-]*/?$"),
+                           ("https://www.acmonza.com/en/news/", r"/en/news/monza-[a-z0-9-]+-\d{4}-tickets/?$")):
+        try:
+            paginas += t.haal_paginas(start, patroon, 10, testmap)
+        except Exception:  # noqa: BLE001
+            pass
+        if paginas:
+            break
     if not paginas:
         print("    let op (monza): geen berichten gevonden op de nieuwspagina (zie scripts/diagnose/monza-overzicht.txt)")
         t.bewaar_overzicht("monza")
     for adres, tekst in paginas:
+        it = parse_monza_it_artikel(tekst, adres)
+        if it:
+            tegen, aftrap, fases, vrij_onbekend = it
+            for w in uit:
+                if str(w["aftrap"])[:10] == aftrap[:10]:
+                    w["fases"], w["info"], w["bron"] = fases, False, adres
+                    w["noot"] = "Vrije verkoop volgt zodra de autoriteiten het vrijgeven." if vrij_onbekend else ""
+            continue
         res = parse_monza_artikel(tekst, adres)
         if not res:
             continue
