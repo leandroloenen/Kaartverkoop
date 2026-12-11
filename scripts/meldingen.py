@@ -13,7 +13,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import vertaal  # noqa: E402
-from bouw_site import DAGEN, MAANDEN, PILOT_COMPS, slug  # noqa: E402
+from bouw_site import DAGEN, MAANDEN, slug  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 
@@ -39,9 +39,10 @@ def bouw_event(m, basis, groepen):
     if not fases and m.get("nu"):
         fases.append({"nl": "Kaartverkoop", "en": "Ticket sale", "datum_nl": "nu open", "datum_en": "open now"})
     wed_slug = f"{slug(m['naam'])}-{slug(m['tegen'])}-{dag}"
-    heeft_pagina = m.get("comp") in PILOT_COMPS and m.get("fases")
-    pad = f"wedstrijd/{wed_slug}/" if heeft_pagina else f"club/{slug(m['naam'])}/"
+    pad = f"wedstrijd/{wed_slug}/"  # elke komende thuiswedstrijd heeft een eigen pagina
+    noot = (m.get("noot") or "").strip()
     return {"club": m["club"], "naam": m["naam"], "tegen": m["tegen"], "aftrap": m["aftrap"],
+            "soort": m.get("soort", "bekend"), "noot_nl": noot, "noot_en": vertaal.vertaal(noot) if noot else "",
             "aftrap_nl": fmt(m["aftrap"], "nl"), "aftrap_en": fmt(m["aftrap"], "en"),
             "url": f"{basis}/{pad}", "url_en": f"{basis}/en/{pad}", "fases": fases}
 
@@ -72,12 +73,15 @@ def main():
     basis = site["basis_url"].rstrip("/")
     events = [bouw_event(m, basis, data.get("GROEPEN", {})) for m in lijst]
     for i in range(0, len(events), 6):  # de Worker verwerkt er per keer maximaal een paar
-        try:
-            uit = post(url, sleutel, events[i:i + 6])
-            for r in uit.get("uit", []):
-                print(f"[meldingen] {r['club']} {r['dag']}: " + (f"{r['verzonden']} mail(s) verstuurd" if "verzonden" in r else r["overgeslagen"]))
-        except Exception as fout:  # noqa: BLE001
-            print(f"[meldingen] WAARSCHUWING: versturen mislukt ({str(fout)[:150]})")
+        for poging in (1, 2):
+            try:
+                uit = post(url, sleutel, events[i:i + 6])
+                for r in uit.get("uit", []):
+                    print(f"[meldingen] {r['club']} {r['dag']} ({r.get('soort', 'bekend')}): "
+                          + (f"{r['verzonden']} mail(s) verstuurd" if "verzonden" in r else r.get("overgeslagen") or ("MISLUKT: " + str(r.get("fout")))))
+                break
+            except Exception as fout:  # noqa: BLE001
+                print(f"[meldingen] WAARSCHUWING: versturen mislukt, poging {poging} ({str(fout)[:150]})")
 
 
 if __name__ == "__main__":
