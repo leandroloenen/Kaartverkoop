@@ -278,6 +278,8 @@ def _uit_artikelen(sleutel, parser, naam, starts, patroon):
         w = parser(tekst, sleutel, adres)
         if w and not any(x["tegen"] == w["tegen"] and x["aftrap"] == w["aftrap"] for x in uit):
             uit.append(w)
+    if not uit:  # niets gevonden: bewaar de links van de overzichtspagina, zodat we zien waarom
+        t.bewaar_overzicht(sleutel)
     return uit
 
 
