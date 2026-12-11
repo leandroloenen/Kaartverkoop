@@ -219,7 +219,7 @@ def haal_monza(pagina, test, sleutel="monza"):
     if test and not testmap:
         return uit
     paginas = []
-    for start, patroon in (("https://www.acmonza.com/it/notizie/", r"/it/notizie/[a-z0-9-]*biglietti[a-z0-9-]*/?$"),
+    for start, patroon in (("https://www.acmonza.com/it/news/", r"/it/(?:news|notizie)/monza-[a-z0-9-]+-\d{4}-biglietti/?$"),
                            ("https://www.acmonza.com/en/news/", r"/en/news/monza-[a-z0-9-]+-\d{4}-tickets/?$")):
         try:
             paginas += t.haal_paginas(start, patroon, 10, testmap)
