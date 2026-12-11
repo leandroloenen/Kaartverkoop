@@ -230,6 +230,38 @@ def parse_lyon(tekst, club="lyon", bron=""):
         blok = blok.split("voir le calendrier")[0].split("rencontres à venir")[0]
         status = "open" if "réserver" in blok else "nog_niet"
         uit.append(wedstrijd(club, schoon(m.group(8)), comp(m.group(1)), aftrap, status, bron=bron))
+    return uit or parse_lyon_accueil(tekst, club, bron)
+
+
+# Startpagina van de billetterie: 'JEU. 10 DÉC. / OL – Union Saint-Gilloise / Europa League · J6 · 20h00 / Réserver'
+LYON_ACC = re.compile(
+    r"^(?:LUN|MAR|MER|JEU|VEN|SAM|DIM)\.?\s+(\d{1,2})\s+([A-Za-zéèûôîÉÛ]+)\.?\s*\n"
+    r"OL\s*[–-]\s*([^\n]+)\n([^\n]*?)\s*(\d{1,2})h(\d{2})\s*\n", re.M)
+
+
+def parse_lyon_accueil(tekst, club="lyon", bron=""):
+    uit = []
+    koppen = list(LYON_ACC.finditer(tekst))
+    for i, m in enumerate(koppen):
+        maand = maand_any(m.group(2))
+        if not maand:
+            continue
+        aftrap = _aftrap(int(m.group(1)), maand, int(m.group(5)), int(m.group(6)), False)
+        if not aftrap or not _toekomst(aftrap):
+            continue
+        einde = koppen[i + 1].start() if i + 1 < len(koppen) else len(tekst)
+        blok = tekst[m.end():einde].lower()
+        blok = blok.split("tout le calendrier")[0].split("à offrir")[0].split("e-carte")[0]
+        # kort blok: alleen de knop(pen) direct onder het kaartje
+        blok = "\n".join(blok.strip().split("\n")[:3])
+        if "réserver" in blok:
+            status = "open"
+        elif "alert" in blok:
+            status = "nog_niet"
+        else:
+            continue
+        comp_naam = re.split(r"\s*·\s*", m.group(4).strip())[0]
+        uit.append(wedstrijd(club, schoon(m.group(3)), comp(comp_naam), aftrap, status, bron=bron))
     return uit
 
 
@@ -785,8 +817,14 @@ BRA_AFTRAP = re.compile(r"dia\s+(\d{1,2})\s+de\s+([a-zçã]+),\s*[a-zçáé-]+\s
 BRA_PUB = re.compile(r"^(\d{1,2}) ([A-Za-z]+) (\d{4})\s*$", re.M)
 
 
+BRA_ANDERE_SPORT = re.compile(r"^\s*(?:Voleibol|Basquetebol|Futsal|Andebol|H[óo]quei|Atletismo|Nata[çc][ãa]o|Ciclismo|T[ée]nis|Hóquei)[^\n]*$", re.I | re.M)
+
+
 def parse_braga_artikel(tekst):
     tekst = tekst.replace("\xa0", " ")
+    kop = tekst.split("BILHETES")[0]
+    if BRA_ANDERE_SPORT.search(kop[-400:]):  # bericht over volleybal, basketbal enz., geen voetbal
+        return None
     af, pub = BRA_AFTRAP.search(tekst), BRA_PUB.search(tekst)
     ma = PT_MAAND.get(af.group(2).lower()) if af else None
     mp = maand_en(pub.group(2)) if pub else None
