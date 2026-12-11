@@ -56,7 +56,9 @@ def post(url, sleutel, events):
 
 def main():
     pad = os.environ.get("MELDINGEN_UIT")
-    url = os.environ.get("MELDINGEN_URL", "").strip()
+    url = os.environ.get("MELDINGEN_URL", "").strip().strip("\"'").strip()
+    if url and not url.startswith(("http://", "https://")):
+        url = "https://" + url  # het geheim in GitHub mag ook zonder https:// zijn ingevuld
     sleutel = os.environ.get("MELDINGEN_SLEUTEL", "").strip()
     if not (pad and url and sleutel):
         print("[meldingen] niet ingesteld; overgeslagen")
