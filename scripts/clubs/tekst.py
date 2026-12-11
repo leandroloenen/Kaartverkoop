@@ -13,6 +13,49 @@ SPECIAAL = {"vfb": "VfB", "vfl": "VfL", "m'gladbach": "M'gladbach"}
 
 LAATSTE = {"tekst": ""}  # de laatst gelezen paginatekst; update.py bewaart die als een club niets (bruikbaars) oplevert
 
+NET = {}  # adres -> netwerkdiagnose van de laatste keer dat we die pagina openden (voor de diagnosebestanden)
+
+
+def _volg(page):
+    """Luister mee met wat de pagina doet; geeft een lijst waar de gebeurtenissen in komen."""
+    log = {"hoofd": None, "calls": [], "fout": [], "console": []}
+
+    def antwoord(r):
+        try:
+            kop = r.headers
+            if r.request.resource_type == "document" and r.request.frame == page.main_frame and log["hoofd"] is None:
+                log["hoofd"] = f"{r.status} {r.url[:120]} server={kop.get('server', '-')} cf-ray={'ja' if 'cf-ray' in kop else 'nee'} " \
+                               f"inhoud={kop.get('content-type', '-')}"
+            elif r.request.resource_type in ("xhr", "fetch") and len(log["calls"]) < 25:
+                log["calls"].append(f"{r.status} {r.request.method} {r.url[:140]} ({kop.get('content-type', '-')[:30]})")
+        except Exception:  # noqa: BLE001
+            pass
+
+    page.on("response", antwoord)
+    page.on("requestfailed", lambda r: log["fout"].append(f"{r.url[:120]} -> {r.failure}") if len(log["fout"]) < 10 else None)
+    page.on("console", lambda m: log["console"].append(m.text[:150]) if m.type == "error" and len(log["console"]) < 5 else None)
+    return log
+
+
+def _net_tekst(page, log, adres):
+    try:
+        titel = page.title()
+    except Exception:  # noqa: BLE001
+        titel = "?"
+    try:
+        html = page.content()
+    except Exception:  # noqa: BLE001
+        html = ""
+    regels = ["", "----- NETWERKDIAGNOSE -----", f"hoofdpagina: {log['hoofd']}", f"eindadres: {page.url[:160]}", f"titel: {titel[:120]}",
+              f"lengte html: {len(html)} tekens; frames: {len(page.frames)}"]
+    regels += ["xhr/fetch: " + c for c in log["calls"]] or ["xhr/fetch: geen"]
+    regels += ["mislukt: " + f for f in log["fout"]]
+    regels += ["console-fout: " + c for c in log["console"]]
+    regels.append("begin html: " + html[:500].replace("\n", " "))
+    NET[adres] = "\n".join(regels)
+    return NET[adres]
+
+
 
 def haal_tekst(pagina, testbestand="", locale="nl-NL"):
     """Geef de zichtbare tekst van een pagina. Met testbestand lezen we dat in plaats van de site."""
@@ -24,6 +67,7 @@ def haal_tekst(pagina, testbestand="", locale="nl-NL"):
         browser = p.chromium.launch()
         try:
             page = browser.new_page(locale=locale)
+            log = _volg(page)
             page.goto(pagina, wait_until="domcontentloaded", timeout=45000)
             try:
                 page.wait_for_load_state("networkidle", timeout=15000)
@@ -33,10 +77,21 @@ def haal_tekst(pagina, testbestand="", locale="nl-NL"):
                 page.evaluate("window.scrollTo(0, document.body.scrollHeight)")
                 page.wait_for_timeout(1200)
             tekst = page.inner_text("body")
-            LAATSTE["tekst"] = "ADRES: " + pagina + "\n\n" + tekst
+            LAATSTE["tekst"] = "ADRES: " + pagina + "\n\n" + tekst + _net_tekst(page, log, pagina)
             return tekst
         finally:
             browser.close()
+
+
+def bewaar_overzicht(naam):
+    """Bewaar de links van de laatste overzichtspagina (nieuws/kalender) die haal_paginas las, voor als er geen berichten gevonden werden."""
+    d = LAATSTE.get("links")
+    if not d:
+        bewaar_detail(naam + "-overzicht", "(haal_paginas heeft geen overzichtspagina gelezen)")
+        return
+    tekst = (f"ADRES: {d['start']}\npatroon: {d['patroon']}\naantal links op de pagina: {d['aantal']}\n\n"
+             + "\n".join(d["alle"]) + "\n" + d["net"])
+    bewaar_detail(naam + "-overzicht", tekst)
 
 
 def bewaar_detail(naam, tekst):
@@ -46,7 +101,9 @@ def bewaar_detail(naam, tekst):
 
         map_ = Path(__file__).resolve().parent.parent / "diagnose"
         map_.mkdir(exist_ok=True)
-        (map_ / f"{naam}.txt").write_text(tekst[:30000], encoding="utf-8")
+        eerste = tekst.split("\n", 1)[0]
+        extra = NET.get(eerste[len("ADRES: "):].strip(), "") if eerste.startswith("ADRES: ") and "NETWERKDIAGNOSE" not in tekst else ""
+        (map_ / f"{naam}.txt").write_text(tekst[:30000] + extra, encoding="utf-8")
     except OSError:
         pass
 
@@ -59,6 +116,7 @@ def haal_tekst_klik(pagina, linktekst, locale="nl-NL"):
         browser = p.chromium.launch()
         try:
             page = browser.new_page(locale=locale)
+            log = _volg(page)
             page.goto(pagina, wait_until="domcontentloaded", timeout=45000)
             try:
                 page.wait_for_load_state("networkidle", timeout=15000)
@@ -77,7 +135,7 @@ def haal_tekst_klik(pagina, linktekst, locale="nl-NL"):
                 page.evaluate("window.scrollTo(0, document.body.scrollHeight)")
                 page.wait_for_timeout(1200)
             tekst = page.inner_text("body")
-            LAATSTE["tekst"] = "ADRES: " + pagina + " (na klik op " + linktekst + ")\n\n" + tekst
+            LAATSTE["tekst"] = "ADRES: " + pagina + " (na klik op " + linktekst + ")\n\n" + tekst + _net_tekst(page, log, pagina)
             return tekst
         finally:
             browser.close()
@@ -175,6 +233,7 @@ def haal_paginas(startpagina, link_patroon, maximum=20, testmap=""):
         browser = p.chromium.launch()
         try:
             page = browser.new_page(locale="en-GB")
+            log = _volg(page)
             page.goto(startpagina, wait_until="domcontentloaded", timeout=45000)
             try:
                 page.wait_for_load_state("networkidle", timeout=15000)
@@ -185,6 +244,8 @@ def haal_paginas(startpagina, link_patroon, maximum=20, testmap=""):
                 page.wait_for_timeout(1200)
             hrefs = page.evaluate("() => Array.from(document.querySelectorAll('a[href]')).map(a => a.href)")
             doelen = list(dict.fromkeys(h.split("#")[0] for h in hrefs if _re.search(link_patroon, h)))[:maximum]
+            LAATSTE["links"] = {"start": startpagina, "patroon": link_patroon, "aantal": len(hrefs), "alle": list(dict.fromkeys(hrefs))[:120],
+                                "net": _net_tekst(page, log, startpagina)}
             if _re.search(link_patroon, startpagina) and startpagina.split("#")[0] not in doelen:
                 doelen.insert(0, startpagina.split("#")[0])  # de startpagina is zelf een artikel
             for doel in doelen:
