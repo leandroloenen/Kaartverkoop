@@ -53,7 +53,18 @@ def haal_json(url):
 
 
 def haal_json_via_browser(pagina):
-    """Open de shop in een onzichtbare browser en lees het antwoord van het Event-verzoek."""
+    """Open de shop in een onzichtbare browser en lees het antwoord van het Event-verzoek. De browser verliest het antwoord soms
+    ('No resource with given identifier found'); dan proberen we het nog twee keer."""
+    fout = None
+    for _ in range(3):
+        try:
+            return _haal_json_via_browser_een_keer(pagina)
+        except Exception as e:  # noqa: BLE001
+            fout = e
+    raise fout
+
+
+def _haal_json_via_browser_een_keer(pagina):
     from playwright.sync_api import sync_playwright
 
     with sync_playwright() as p:
