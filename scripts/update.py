@@ -149,17 +149,55 @@ def heeft_verkoop(w):
     return bool(w.get("fases")) or bool(w.get("nu"))
 
 
+def _verkoopstatus(w, nu_iso):
+    """None (geen verkoopinfo), 'bekend' (verkoopmoment in de toekomst) of 'open' (nu te koop of een fase is gestart)."""
+    if w.get("nu") or any(f[1] <= nu_iso for f in w.get("fases", [])):
+        return "open"
+    return "bekend" if w.get("fases") else None
+
+
+def _vroeger_zoeken(oud, w):
+    """Dezelfde wedstrijd in de vorige data: eerst op club + dag, anders zelfde tegenstander binnen 1 dag (de datum schuift soms)."""
+    exact = next((x for x in oud if x["club"] == w["club"] and x["aftrap"][:10] == w["aftrap"][:10]), None)
+    if exact:
+        return exact
+    d = datetime.date.fromisoformat(w["aftrap"][:10])
+    for x in oud:
+        if x["club"] == w["club"] and zonder_accenten(x["tegen"]) == zonder_accenten(w["tegen"]) \
+                and abs((datetime.date.fromisoformat(x["aftrap"][:10]) - d).days) <= 1:
+            return x
+    return None
+
+
 def zoek_meldingen(oud, nieuw, clubs):
-    """Wedstrijden die gisteren nog 'verkoopinfo volgt' waren en nu een verkoopmoment hebben."""
-    vroeger = {dag(w): w for w in oud}
-    vandaag = datetime.date.today().isoformat()
+    """Wedstrijden waarvoor een mail moet:
+    - soort 'bekend': er is nu een verkoopmoment in de toekomst, en gisteren was er nog niets;
+    - soort 'open': de kaartverkoop is net begonnen (ook als er nooit een datum bekend was), of een fase is de afgelopen 2 dagen gestart.
+    De Worker onthoudt per wedstrijd en soort wat al gemeld is, dus dubbel versturen kan niet."""
+    nu = datetime.datetime.now(_tekst.NL)
+    nu_iso = nu.strftime("%Y-%m-%dT%H:%M")
+    grens_iso = (nu - datetime.timedelta(days=2)).strftime("%Y-%m-%dT%H:%M")
+    vandaag = nu.date().isoformat()
     uit = []
     for w in nieuw:
-        o = vroeger.get(dag(w))
-        if o is None or heeft_verkoop(o) or not heeft_verkoop(w) or w["aftrap"][:10] < vandaag or w["club"] not in clubs:
+        if w["aftrap"][:10] < vandaag or w["club"] not in clubs:
             continue
-        uit.append({"club": w["club"], "naam": clubs[w["club"]]["naam"], "tegen": w["tegen"], "comp": w.get("comp", ""),
-                    "aftrap": w["aftrap"], "nu": bool(w.get("nu")), "fases": w.get("fases", [])})
+        status = _verkoopstatus(w, nu_iso)
+        if status is None:
+            continue
+        o = _vroeger_zoeken(oud, w)
+        vroeger = _verkoopstatus(o, nu_iso) if o else None
+        soort = None
+        if status == "bekend" and vroeger is None:
+            soort = "bekend"
+        elif status == "open":
+            net_gestart = any(grens_iso <= f[1] <= nu_iso for f in w.get("fases", []))
+            if vroeger is None or (not (o or {}).get("nu") and w.get("nu")) or net_gestart:
+                soort = "open"
+        if soort:
+            uit.append({"club": w["club"], "naam": clubs[w["club"]]["naam"], "tegen": w["tegen"], "comp": w.get("comp", ""),
+                        "aftrap": w["aftrap"], "nu": bool(w.get("nu")), "fases": w.get("fases", []), "soort": soort,
+                        "noot": w.get("noot", "")})
     return uit
 
 
@@ -303,7 +341,7 @@ def main():
         meldingen = zoek_meldingen(json.loads(origineel)["WEDSTRIJDEN"], wedstrijden, data["CLUBS"])
         Path(pad_uit).write_text(json.dumps(meldingen, ensure_ascii=False), encoding="utf-8")
         for m in meldingen:
-            print(f"[meldingen] verkoopmoment nu bekend: {m['naam']} - {m['tegen']} op {m['aftrap'][:10]}")
+            print(f"[meldingen] {'kaartverkoop is begonnen' if m['soort'] == 'open' else 'verkoopmoment nu bekend'}: {m['naam']} - {m['tegen']} op {m['aftrap'][:10]}")
     data["SCHATTING"] = bereken_schatting(wedstrijden)
     try:
         werk_historie_bij(wedstrijden)
