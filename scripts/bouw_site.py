@@ -577,7 +577,7 @@ def hreflang_tags(pad, alt_pad):
 MELD_JS = """<script>(function(){var h=location.hash;if(h.indexOf("#meld")===0){var d=document.getElementById(h.slice(1));if(d){d.open=true;d.scrollIntoView()}}})();document.addEventListener("submit",function(ev){var f=ev.target;if(!f.classList||!f.classList.contains("meld"))return;ev.preventDefault();
 var s=f.querySelector(".meld-status"),b=f.querySelector("button");b.disabled=true;
 fetch(f.dataset.url+"/aanmelden",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({email:f.querySelector("input[type=email]").value,club:f.dataset.club,naam:f.dataset.naam,tegen:f.dataset.tegen,datum:f.dataset.datum,taal:f.dataset.taal,website:f.querySelector(".hp").value})})
-.then(function(r){if(r.ok){if(window.ftsEvent)ftsEvent("aanmelding_gelukt",{club:f.dataset.club});s.textContent=f.dataset.ok;f.querySelector("input[type=email]").value=""}else{s.textContent=r.status==429?f.dataset.druk:f.dataset.fout;b.disabled=false}})
+.then(function(r){if(r.ok){if(window.ftsEvent)ftsEvent("aanmelding_gelukt",{club:f.dataset.club});s.textContent=f.dataset.ok;f.querySelector("input[type=email]").value=""}else{r.json().catch(function(){return {}}).then(function(j){s.textContent=r.status==429?f.dataset.druk:f.dataset.fout+" ("+(j.fout||r.status)+")";b.disabled=false})}})
 .catch(function(){s.textContent=f.dataset.fout;b.disabled=false})});</script>"""
 
 
