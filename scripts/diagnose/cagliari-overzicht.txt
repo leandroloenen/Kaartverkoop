@@ -1,6 +1,6 @@
 ADRES: https://cagliaricalcio.com/en/news/
 patroon: /en/news/cagliari-[a-z0-9-]*-tickets[a-z0-9-]*/?$
-aantal links op de pagina: 163
+aantal links op de pagina: 169
 
 https://cagliaricalcio.com/en/news/
 https://cagliaricalcio.com/en/media/
@@ -36,12 +36,12 @@ https://cagliaricalcio.com/en/tickets/stadium/
 https://cagliaricalcio.com/en/tickets/supporter-liaison-officer/
 https://store.cagliaricalcio.com/en
 https://www.cagliari1920.com/en
+https://cagliaricalcio.com/en/news/nicola-grandu-novembers-islanders-player-of-the-month/
+https://cagliaricalcio.com/en/news/cagliari-venezia-pisacanes-squad-list/
+https://cagliaricalcio.com/en/news/press-room-mister-pisacane-ahead-of-venezia/
+https://cagliaricalcio.com/en/news/primavera-1-cagliari-atalanta-2-0/
 https://cagliaricalcio.com/en/news/new-years-eve-2027-in-sardinia-a-whole-different-rhythm/
 https://cagliaricalcio.com/en/news/possession-and-positional-games-2/
-https://cagliaricalcio.com/en/news/torino-cagliari-information-on-the-away-section-2/
-https://cagliaricalcio.com/en/news/the-work-continues-2/
-https://cagliaricalcio.com/en/news/training-resumption-3/
-https://cagliaricalcio.com/en/news/press-room-deiolas-words-3/
 https://cagliaricalcio.com/en/news_cat/interviews/
 https://cagliaricalcio.com/en/news_cat/news-archive/
 https://www.pontedilegnotonale.com/it/
@@ -72,18 +72,25 @@ https://www.iubenda.com/privacy-policy/83996303/cookie-policy
 https://cagliaricalcio.com/en/news/#
 https://www.awdagency.com/
 https://www.iubenda.com/privacy-policy/83079530/cookie-policy?an=no&s_ck=false&newmarkup=yes
+https://itabul.com/
+https://cagliaricalcio.com/certificato
+mailto:accessibilita@cagliaricalcio.com
+mailto:info@cagliaricalcio.com
 
 ----- NETWERKDIAGNOSE -----
 hoofdpagina: 200 https://cagliaricalcio.com/en/news/ server=- cf-ray=nee inhoud=text/html; charset=UTF-8
 eindadres: https://cagliaricalcio.com/en/news/
 titel: News - Cagliari
-lengte html: 312778 tekens; frames: 1
+lengte html: 362037 tekens; frames: 1
 xhr/fetch: 200 GET https://run.tncid.app/3605693a-4f2b-4fd7-8ffa-49311953e7b1/config.js (application/javascript; charse)
-xhr/fetch: 204 POST https://idb.iubenda.com/csdata?db=hits1 (-)
 xhr/fetch: 200 POST https://run.tncid.app/bd/pv (application/json)
+xhr/fetch: 204 POST https://idb.iubenda.com/csdata?db=hits1 (-)
 xhr/fetch: 200 POST https://cagliaricalcio.com/wp-content/themes/cagliari-theme/AJAX/ajax-geoip.php (text/html; charset=UTF-8)
 xhr/fetch: 200 POST https://cagliaricalcio.com/wp-content/themes/cagliari-theme/AJAX/ajax-geoip.php (text/html; charset=UTF-8)
 xhr/fetch: 200 POST https://cagliaricalcio.com/wp-content/themes/cagliari-theme/AJAX/ajax-geoip.php (text/html; charset=UTF-8)
-xhr/fetch: 204 POST https://www.google-analytics.com/g/collect?v=2&tid=G-Z8XTSX8NMY&gtm=45je6c91v9175544156za20ozb9301157266zd9301157266xf1&_p=1796985156734&gcs (text/plain)
-mislukt: https://itabul.com/js/itabul-loader.js -> net::ERR_BLOCKED_BY_ORB
+xhr/fetch: 200 GET https://itabul.com/list/itabul-sites.php (text/plain; charset=UTF-8)
+xhr/fetch: 200 GET https://itabul.com/list/itabul-license-data.php?domain=cagliaricalcio.com (application/json)
+xhr/fetch: 200 GET https://itabul.com/list/itabul-license-data.php?domain=cagliaricalcio.com (application/json)
+xhr/fetch: 204 POST https://www.google-analytics.com/g/collect?v=2&tid=G-Z8XTSX8NMY&gtm=45je6c91v9175544156za20ozb9301157266zd9301157266xf1&_p=1797026721504&gcs (text/plain)
+xhr/fetch: 200 POST https://itabul.com/api/widget-live-score.php (application/json; charset=utf-)
 begin html: <!DOCTYPE html><html lang="en-US" class="lenis lenis-smooth"><head>  <script async="" src="https://cs.iubenda.com/cookie-solution/confs/js/83079530.js"></script><script src="https://cdn.iubenda.com/cookie_solution/iubenda_cs/1.111.1/core-en.js" charset="UTF-8"></script><script type="text/javascript" async="" src="https://run.tncid.app/tnc.min.js?providerId=3605693a-4f2b-4fd7-8ffa-49311953e7b1&amp;global=__tnc&amp;autostart=false&amp;id_name=tncid"></script><script type="text/javascript" async=""

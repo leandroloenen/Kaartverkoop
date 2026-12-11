@@ -1,6 +1,6 @@
 ADRES: https://sporting.pt/noticias
 patroon: /noticias/bilhetes-para-[a-z0-9-]+
-aantal links op de pagina: 152
+aantal links op de pagina: 151
 
 https://sporting.pt/noticias#main
 https://sporting.pt/
@@ -17,7 +17,6 @@ https://sportingnumminuto.pt/
 https://tickets.sporting.pt/pt
 https://lojaverde.sporting.pt/?utm_source=sporting.pt&utm_medium=referral&utm_campaign=bannersecundario
 https://sportingexperience.pt/pt/visita-museu-estadio-sporting
-https://tickets.sporting.pt/pt/evento/UWM26FSQB03B
 https://tickets.sporting.pt/pt/evento/AS62KVPX887M
 https://tickets.sporting.pt/pt/evento/T0R1TTA8SU5S
 https://tickets.sporting.pt/pt/evento/8M2TA4AFWKYO
@@ -75,8 +74,8 @@ https://www.superbock.pt/
 hoofdpagina: 200 https://sporting.pt/noticias server=cloudflare cf-ray=ja inhoud=text/html; charset=utf-8
 eindadres: https://sporting.pt/noticias
 titel: Notícias - Sporting CP
-lengte html: 259106 tekens; frames: 2
-xhr/fetch: 200 POST https://sporting.pt/cdn-cgi/challenge-platform/h/b/jsd/oneshot/9bc446e81c12/0.7828702618278498:1796981426:Q4CCG-Lcj07UWm7Gh89eUGZph1Mhw4UVeR (text/plain; charset=UTF-8)
+lengte html: 258583 tekens; frames: 2
+xhr/fetch: 200 POST https://sporting.pt/cdn-cgi/challenge-platform/h/b/jsd/oneshot/9bc446e81c12/0.5819067494794317:1797024738:yXRQ6wXhwLu6A24_FvxlkK9rc3Q7NIpK6N (text/plain; charset=UTF-8)
 xhr/fetch: 202 POST https://sporting.pt/__l5e/trackevents (application/json)
 xhr/fetch: 200 GET https://sporting.pt/_serverFn/9d02a7a7194323d5842681d68f41736421747505d409fc598f4070439b49f9d9 (application/json)
 begin html: <!DOCTYPE html><html lang="pt-PT" class="js has-cursor"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400..900&amp;display=swap" data-precedence="default"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@24,400,0,0&amp;display=block" data-precedence="default"><link rel="stylesheet" href="/a

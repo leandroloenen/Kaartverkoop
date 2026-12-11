@@ -3,7 +3,7 @@
   "fouten_op_rij": 0,
   "laatste_fout": "",
   "laatste_ok": "",
-  "leeg_op_rij": 9,
+  "leeg_op_rij": 10,
   "max_n": 0,
   "n": 0
  },
@@ -117,15 +117,15 @@
   "laatste_ok": "2026-12-11",
   "leeg_op_rij": 0,
   "max_n": 5,
-  "n": 5
+  "n": 4
  },
  "cagliari": {
   "fouten_op_rij": 0,
   "laatste_fout": "",
   "laatste_ok": "2026-12-11",
   "leeg_op_rij": 0,
-  "max_n": 2,
-  "n": 2
+  "max_n": 3,
+  "n": 3
  },
  "cambuur": {
   "fouten_op_rij": 0,
@@ -208,8 +208,8 @@
   "n": 1
  },
  "feyenoord": {
-  "fouten_op_rij": 1,
-  "laatste_fout": "Response.json: Protocol error (Network.getResponseBody): No resource with given identifier found",
+  "fouten_op_rij": 0,
+  "laatste_fout": "",
   "laatste_ok": "2026-12-11",
   "leeg_op_rij": 0,
   "max_n": 4,
@@ -219,7 +219,7 @@
   "fouten_op_rij": 0,
   "laatste_fout": "",
   "laatste_ok": "",
-  "leeg_op_rij": 9,
+  "leeg_op_rij": 10,
   "max_n": 0,
   "n": 0
  },
@@ -259,7 +259,7 @@
   "fouten_op_rij": 0,
   "laatste_fout": "",
   "laatste_ok": "",
-  "leeg_op_rij": 9,
+  "leeg_op_rij": 10,
   "max_n": 0,
   "n": 0
  },
@@ -267,7 +267,7 @@
   "fouten_op_rij": 0,
   "laatste_fout": "",
   "laatste_ok": "2026-12-11",
-  "leeg_op_rij": 1,
+  "leeg_op_rij": 2,
   "max_n": 11,
   "n": 0
  },
@@ -275,7 +275,7 @@
   "fouten_op_rij": 0,
   "laatste_fout": "",
   "laatste_ok": "",
-  "leeg_op_rij": 9,
+  "leeg_op_rij": 10,
   "max_n": 0,
   "n": 0
  },
@@ -330,10 +330,10 @@
  "ipswich-town": {
   "fouten_op_rij": 0,
   "laatste_fout": "",
-  "laatste_ok": "2026-12-05",
-  "leeg_op_rij": 6,
+  "laatste_ok": "2026-12-11",
+  "leeg_op_rij": 0,
   "max_n": 3,
-  "n": 0
+  "n": 1
  },
  "juventus": {
   "fouten_op_rij": 0,
@@ -579,7 +579,7 @@
   "fouten_op_rij": 0,
   "laatste_fout": "",
   "laatste_ok": "",
-  "leeg_op_rij": 9,
+  "leeg_op_rij": 10,
   "max_n": 0,
   "n": 0
  },
@@ -643,7 +643,7 @@
   "fouten_op_rij": 0,
   "laatste_fout": "",
   "laatste_ok": "",
-  "leeg_op_rij": 9,
+  "leeg_op_rij": 10,
   "max_n": 0,
   "n": 0
  },
@@ -651,7 +651,7 @@
   "fouten_op_rij": 0,
   "laatste_fout": "",
   "laatste_ok": "",
-  "leeg_op_rij": 9,
+  "leeg_op_rij": 10,
   "max_n": 0,
   "n": 0
  },
@@ -667,7 +667,7 @@
   "fouten_op_rij": 0,
   "laatste_fout": "",
   "laatste_ok": "",
-  "leeg_op_rij": 9,
+  "leeg_op_rij": 10,
   "max_n": 0,
   "n": 0
  },

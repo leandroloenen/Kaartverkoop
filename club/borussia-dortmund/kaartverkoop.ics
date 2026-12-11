@@ -7,4 +7,22 @@ X-WR-CALNAME:Kaartverkoop Borussia Dortmund
 X-WR-TIMEZONE:Europe/Amsterdam
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:bvb-2027-01-27-vrij-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20261216T110000Z
+DTEND:20261216T111500Z
+SUMMARY:Kaartverkoop Borussia Dortmund – AEK Athens: Vrije voorverkoop (B
+ VB-Fan) (max. 6 tickets)
+DESCRIPTION:Vrije voorverkoop (BVB-Fan) (max. 6 tickets). Borussia Dortmund
+  – AEK Athens (Champions League\, woensdag 27 januari 2027 om 21:00). ht
+ tps://footballticketscout.com/club/borussia-dortmund/
+URL:https://footballticketscout.com/club/borussia-dortmund/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop Borussia Dortmund – AEK Athens: Vrije voorverkoo
+ p (BVB-Fan) (max. 6 tickets)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
 END:VCALENDAR

@@ -7,4 +7,50 @@ X-WR-CALNAME:Ticket sales Ipswich Town
 X-WR-TIMEZONE:Europe/Amsterdam
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:ipswich-town-2027-01-23-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20261215T120000Z
+DTEND:20261215T121500Z
+SUMMARY:Ticket sale Ipswich Town – Hull City: Members' ballot: applicatio
+ ns open
+DESCRIPTION:Members' ballot: applications open. Ipswich Town – Hull City 
+ (Premier League\, Saturday 23 January 2027 at 16:00). https://footballtick
+ etscout.com/en/club/ipswich-town/
+URL:https://footballticketscout.com/en/club/ipswich-town/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ticket sale Ipswich Town – Hull City: Members' ballot: applic
+ ations open
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ipswich-town-2027-01-23-lid-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Ticket sale Ipswich Town – Hull City: Ballot: results and purchas
+ e window open
+DESCRIPTION:Ballot: results and purchase window open. Ipswich Town – Hull
+  City (Premier League\, Saturday 23 January 2027 at 16:00). https://footba
+ llticketscout.com/en/club/ipswich-town/
+URL:https://footballticketscout.com/en/club/ipswich-town/
+END:VEVENT
+BEGIN:VEVENT
+UID:ipswich-town-2027-01-23-lid-2@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20261221T100000Z
+DTEND:20261221T101500Z
+SUMMARY:Ticket sale Ipswich Town – Hull City: Second sale (members)
+DESCRIPTION:Second sale (members). Ipswich Town – Hull City (Premier Leag
+ ue\, Saturday 23 January 2027 at 16:00). https://footballticketscout.com/e
+ n/club/ipswich-town/
+URL:https://footballticketscout.com/en/club/ipswich-town/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ticket sale Ipswich Town – Hull City: Second sale (members)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
 END:VCALENDAR

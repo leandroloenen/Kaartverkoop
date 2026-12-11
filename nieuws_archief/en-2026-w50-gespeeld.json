@@ -442,6 +442,19 @@
   ]
  },
  {
+  "k": "cagliari",
+  "naam": "Cagliari Calcio",
+  "tegen": "Venezia",
+  "comp": "Serie A",
+  "aftrap": "2026-12-12T15:00",
+  "stadion": "Unipol Domus",
+  "stad": "Cagliari",
+  "status": "Tickets on sale",
+  "waarom": [
+   "Played at Unipol Domus (Cagliari)."
+  ]
+ },
+ {
   "k": "koeln",
   "naam": "1. FC Köln",
   "tegen": "RB Leipzig",
@@ -582,7 +595,7 @@
   "aftrap": "2026-12-12T18:30",
   "stadion": "Etihad Stadium",
   "stad": "Manchester",
-  "status": "Tickets on sale",
+  "status": "Sale info to follow",
   "waarom": [
    "Played at Etihad Stadium (Manchester)."
   ]

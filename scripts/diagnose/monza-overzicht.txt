@@ -82,9 +82,9 @@ https://www.acmonza.com/en/news/
 hoofdpagina: 404 https://www.acmonza.com/en/news/ server=cloudflare cf-ray=ja inhoud=text/html; charset=UTF-8
 eindadres: https://www.acmonza.com/en/news/
 titel: Contenuto non trovato - ERROR 404 | Associazione Calcio Monza S.p.A.
-lengte html: 152753 tekens; frames: 1
-xhr/fetch: 204 POST https://www.google-analytics.com/g/collect?v=2&tid=G-8165SXSQXB&gtm=45je6c91v896811546za208zd896811546xf1&_p=1796985172052&gcd=13l3l3l3l1l1& (text/plain)
-xhr/fetch: 204 POST https://www.google-analytics.com/g/collect?v=2&tid=G-K2ECMCJBFQ&gtm=45je6c91v894627690za208zb896811546zd896811546xf1&_p=1796985172052&gcd=13 (text/plain)
+lengte html: 152844 tekens; frames: 1
+xhr/fetch: 204 POST https://www.google-analytics.com/g/collect?v=2&tid=G-8165SXSQXB&gtm=45je6c91v896811546za208zd896811546xf1&_p=1797026743511&gcd=13l3l3l3l1l1& (text/plain)
+xhr/fetch: 204 POST https://www.google-analytics.com/g/collect?v=2&tid=G-K2ECMCJBFQ&gtm=45je6c91v894627690za208zb896811546zd896811546xf1&_p=1797026743511&gcd=13 (text/plain)
 mislukt: https://secure.widget.cloud.opta.net/subscriptions/v3_0e96e680d09c002c3eba7c706f6a7b4a.json -> net::ERR_BLOCKED_BY_ORB
 console-fout: Failed to load resource: the server responded with a status of 404 ()
 begin html: <html lang="it"><head><meta http-equiv="origin-trial" content="A7vZI3v+Gz7JfuRolKNM4Aff6zaGuT7X0mf3wtoZTnKv6497cVMnhy03KDqX7kBz/q/iidW7srW31oQbBt4VhgoAAACUeyJvcmlnaW4iOiJodHRwczovL3d3dy5nb29nbGUuY29tOjQ0MyIsImZlYXR1cmUiOiJEaXNhYmxlVGhpcmRQYXJ0eVN0b3JhZ2VQYXJ0aXRpb25pbmczIiwiZXhwaXJ5IjoxNzU3OTgwODAwLCJpc1N1YmRvbWFpbiI6dHJ1ZSwiaXNUaGlyZFBhcnR5Ijp0cnVlfQ==">     <title>Contenuto non trovato - ERROR 404 | Associazione Calcio Monza S.p.A.</title>     <meta name="robots" content="noindex, nofollow">  

@@ -370,6 +370,15 @@
 "fases": [],
 "tegen": "N.E.C."
 },
+"az|2027-01-09|SC Heerenveen": {
+"aftrap": "2027-01-09T21:00",
+"club": "az",
+"comp": "Eredivisie",
+"eerst_gezien": "2026-12-11",
+"eerst_nu": "2026-12-11",
+"fases": [],
+"tegen": "SC Heerenveen"
+},
 "az|2027-01-21|Gnk Dinamo Zagreb": {
 "aftrap": "2027-01-21T21:00",
 "club": "az",
@@ -578,6 +587,15 @@
 "eerst_nu": "2026-12-04",
 "fases": [],
 "tegen": "Racing Santander"
+},
+"betis|2027-01-04|Deportivo Alavés": {
+"aftrap": "2027-01-04T21:00",
+"club": "betis",
+"comp": "La Liga",
+"eerst_gezien": "2026-12-11",
+"eerst_nu": "2026-12-11",
+"fases": [],
+"tegen": "Deportivo Alavés"
 },
 "bournemouth|2026-12-19|Coventry City": {
 "aftrap": "2026-12-19T16:00",
@@ -867,9 +885,23 @@
 "lid",
 "2026-11-30T12:00",
 "Leden (BVB-Mitglieder) (max. 6 tickets)"
+],
+[
+"vrij",
+"2026-12-16T12:00",
+"Vrije voorverkoop (BVB-Fan) (max. 6 tickets)"
 ]
 ],
 "tegen": "AEK Athens"
+},
+"cagliari|2026-12-12|Venezia": {
+"aftrap": "2026-12-12T15:00",
+"club": "cagliari",
+"comp": "Serie A",
+"eerst_gezien": "2026-12-11",
+"eerst_nu": "2026-12-11",
+"fases": [],
+"tegen": "Venezia"
 },
 "cambuur|2026-12-20|FC Groningen": {
 "aftrap": "2026-12-20T14:30",
@@ -2937,6 +2969,31 @@
 ]
 ],
 "tegen": "Coventry City"
+},
+"ipswich-town|2027-01-23|Hull City": {
+"aftrap": "2027-01-23T16:00",
+"club": "ipswich-town",
+"comp": "Premier League",
+"eerst_gezien": "2026-12-11",
+"eerst_nu": null,
+"fases": [
+[
+"lid",
+"2026-12-15T13:00",
+"Loting voor leden: aanvragen openen"
+],
+[
+"lid",
+"2026-12-18",
+"Loting: uitslag en aankoopvenster opent"
+],
+[
+"lid",
+"2026-12-21T11:00",
+"Tweede verkoop (leden)"
+]
+],
+"tegen": "Hull City"
 },
 "juventus|2026-12-03|Sassuolo": {
 "aftrap": "2026-12-03T20:00",

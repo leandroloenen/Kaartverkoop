@@ -1220,205 +1220,6 @@
    "auto": true
   },
   {
-   "club": "ipswich-town",
-   "tegen": "Coventry City",
-   "comp": "Premier League",
-   "aftrap": "2027-01-06T20:30",
-   "fases": [
-    [
-     "lid",
-     "2026-12-01T13:00",
-     "Loting voor leden: aanvragen openen"
-    ],
-    [
-     "lid",
-     "2026-12-04",
-     "Loting: uitslag en aankoopvenster opent"
-    ],
-    [
-     "lid",
-     "2026-12-07T11:00",
-     "Tweede verkoop (leden)"
-    ]
-   ],
-   "nu": false,
-   "info": false,
-   "noot": "Kaarten zijn er alleen voor leden. Eerst is er een loting.",
-   "bron": "https://www.itfc.co.uk/news/2026/november/30/ballot-info---coventry-city--h-/",
-   "auto": true
-  },
-  {
-   "club": "ipswich-town",
-   "tegen": "Chelsea",
-   "comp": "Premier League",
-   "aftrap": "2026-12-30T21:15",
-   "fases": [
-    [
-     "lid",
-     "2026-11-24T13:00",
-     "Loting voor leden: aanvragen openen"
-    ],
-    [
-     "lid",
-     "2026-11-30T11:00",
-     "Tweede verkoop (leden)"
-    ]
-   ],
-   "nu": false,
-   "info": false,
-   "noot": "Kaarten zijn er alleen voor leden. Eerst is er een loting.",
-   "bron": "https://www.itfc.co.uk/news/2026/november/18/ticket-details---chelsea--h-/",
-   "auto": true
-  },
-  {
-   "club": "ipswich-town",
-   "tegen": "Brentford",
-   "comp": "Premier League",
-   "aftrap": "2026-12-26T16:00",
-   "fases": [
-    [
-     "lid",
-     "2026-11-17T13:00",
-     "Loting voor leden: aanvragen openen"
-    ],
-    [
-     "lid",
-     "2026-11-20",
-     "Loting: uitslag en aankoopvenster opent"
-    ],
-    [
-     "lid",
-     "2026-11-23T11:00",
-     "Tweede verkoop (leden)"
-    ]
-   ],
-   "nu": false,
-   "info": false,
-   "noot": "Kaarten zijn er alleen voor leden. Eerst is er een loting.",
-   "bron": "https://www.itfc.co.uk/news/2026/november/11/ipswich-town-v-brentford-ticket-details/",
-   "auto": true
-  },
-  {
-   "club": "feyenoord",
-   "tegen": "FC Twente",
-   "comp": "Eredivisie",
-   "aftrap": "2026-12-20T14:30",
-   "fases": [
-    [
-     "seizoen",
-     "2026-10-01T10:00",
-     "Seizoenkaart-/aandeelhouders (max. 1 ticket)"
-    ],
-    [
-     "lid",
-     "2026-10-02T10:00",
-     "Leden Het Legioen / Junior Kameraadjes (max. 1 ticket)"
-    ],
-    [
-     "seizoen",
-     "2026-10-02T13:00",
-     "Seizoenkaart-/aandeelhouders (max. 3 tickets)"
-    ],
-    [
-     "lid",
-     "2026-10-02T13:00",
-     "Leden Het Legioen / Junior Kameraadjes (max. 4 tickets)"
-    ],
-    [
-     "vrij",
-     "2026-10-05T13:00",
-     "Vrije verkoop (max. 4 tickets)"
-    ]
-   ],
-   "nu": true,
-   "info": false,
-   "noot": "",
-   "bron": "https://tickets.feyenoord.com/verkoop/Feyenoord-FC-Twente-VriendenLoterij-Eredivisie",
-   "auto": true,
-   "eerst_nu": "2026-11-13"
-  },
-  {
-   "club": "feyenoord",
-   "tegen": "PSV",
-   "comp": "Eredivisie",
-   "aftrap": "2027-01-10T14:30",
-   "fases": [
-    [
-     "lid",
-     "2026-12-04T12:00",
-     "Leden Het Legioen / Junior Kameraadjes (max. 1 ticket)"
-    ],
-    [
-     "seizoen",
-     "2026-12-07T12:00",
-     "Seizoenkaart-/aandeelhouders (max. 1 ticket)"
-    ]
-   ],
-   "nu": false,
-   "info": false,
-   "noot": "",
-   "bron": "https://tickets.feyenoord.com/verkoop/Feyenoord-PSV-VriendenLoterij-Eredivisie",
-   "auto": true,
-   "eerst_nu": "2026-12-04"
-  },
-  {
-   "club": "feyenoord",
-   "tegen": "PEC Zwolle",
-   "comp": "Eredivisie",
-   "aftrap": "2027-01-23T18:45",
-   "fases": [
-    [
-     "seizoen",
-     "2026-10-01T10:00",
-     "Seizoenkaart-/aandeelhouders (max. 1 ticket)"
-    ],
-    [
-     "lid",
-     "2026-10-02T10:00",
-     "Leden Het Legioen / Junior Kameraadjes (max. 1 ticket)"
-    ],
-    [
-     "seizoen",
-     "2026-10-02T13:00",
-     "Seizoenkaart-/aandeelhouders (max. 3 tickets)"
-    ],
-    [
-     "lid",
-     "2026-10-02T13:00",
-     "Leden Het Legioen / Junior Kameraadjes (max. 4 tickets)"
-    ],
-    [
-     "vrij",
-     "2026-10-05T13:00",
-     "Vrije verkoop (max. 4 tickets)"
-    ]
-   ],
-   "nu": true,
-   "info": false,
-   "noot": "",
-   "bron": "https://tickets.feyenoord.com/verkoop/Feyenoord-PEC-Zwolle-VriendenLoterij-Eredivisie",
-   "auto": true,
-   "eerst_nu": "2026-11-24"
-  },
-  {
-   "club": "feyenoord",
-   "tegen": "RB Leipzig",
-   "comp": "Champions League",
-   "aftrap": "2027-01-27T21:00",
-   "fases": [
-    [
-     "vrij",
-     "2027-01-14",
-     "Start verkoop (doelgroep niet vermeld)"
-    ]
-   ],
-   "nu": false,
-   "info": false,
-   "noot": "",
-   "bron": "",
-   "auto": true
-  },
-  {
    "club": "genk",
    "tegen": "OH Leuven",
    "comp": "Jupiler Pro League",
@@ -1597,6 +1398,126 @@
      "clubkaart",
      "2027-01-04T12:00",
      "(Seizoen)clubkaarthouders"
+    ]
+   ],
+   "nu": false,
+   "info": false,
+   "noot": "",
+   "bron": "",
+   "auto": true
+  },
+  {
+   "club": "feyenoord",
+   "tegen": "FC Twente",
+   "comp": "Eredivisie",
+   "aftrap": "2026-12-20T14:30",
+   "fases": [
+    [
+     "seizoen",
+     "2026-10-01T10:00",
+     "Seizoenkaart-/aandeelhouders (max. 1 ticket)"
+    ],
+    [
+     "lid",
+     "2026-10-02T10:00",
+     "Leden Het Legioen / Junior Kameraadjes (max. 1 ticket)"
+    ],
+    [
+     "seizoen",
+     "2026-10-02T13:00",
+     "Seizoenkaart-/aandeelhouders (max. 3 tickets)"
+    ],
+    [
+     "lid",
+     "2026-10-02T13:00",
+     "Leden Het Legioen / Junior Kameraadjes (max. 4 tickets)"
+    ],
+    [
+     "vrij",
+     "2026-10-05T13:00",
+     "Vrije verkoop (max. 4 tickets)"
+    ]
+   ],
+   "nu": true,
+   "info": false,
+   "noot": "",
+   "bron": "https://tickets.feyenoord.com/verkoop/Feyenoord-FC-Twente-VriendenLoterij-Eredivisie",
+   "auto": true,
+   "eerst_nu": "2026-11-13"
+  },
+  {
+   "club": "feyenoord",
+   "tegen": "PSV",
+   "comp": "Eredivisie",
+   "aftrap": "2027-01-10T14:30",
+   "fases": [
+    [
+     "lid",
+     "2026-12-04T12:00",
+     "Leden Het Legioen / Junior Kameraadjes (max. 1 ticket)"
+    ],
+    [
+     "seizoen",
+     "2026-12-07T12:00",
+     "Seizoenkaart-/aandeelhouders (max. 1 ticket)"
+    ]
+   ],
+   "nu": false,
+   "info": false,
+   "noot": "",
+   "bron": "https://tickets.feyenoord.com/verkoop/Feyenoord-PSV-VriendenLoterij-Eredivisie",
+   "auto": true,
+   "eerst_nu": "2026-12-04"
+  },
+  {
+   "club": "feyenoord",
+   "tegen": "PEC Zwolle",
+   "comp": "Eredivisie",
+   "aftrap": "2027-01-23T18:45",
+   "fases": [
+    [
+     "seizoen",
+     "2026-10-01T10:00",
+     "Seizoenkaart-/aandeelhouders (max. 1 ticket)"
+    ],
+    [
+     "lid",
+     "2026-10-02T10:00",
+     "Leden Het Legioen / Junior Kameraadjes (max. 1 ticket)"
+    ],
+    [
+     "seizoen",
+     "2026-10-02T13:00",
+     "Seizoenkaart-/aandeelhouders (max. 3 tickets)"
+    ],
+    [
+     "lid",
+     "2026-10-02T13:00",
+     "Leden Het Legioen / Junior Kameraadjes (max. 4 tickets)"
+    ],
+    [
+     "vrij",
+     "2026-10-05T13:00",
+     "Vrije verkoop (max. 4 tickets)"
+    ]
+   ],
+   "nu": true,
+   "info": false,
+   "noot": "",
+   "bron": "https://tickets.feyenoord.com/verkoop/Feyenoord-PEC-Zwolle-VriendenLoterij-Eredivisie",
+   "auto": true,
+   "eerst_nu": "2026-11-24"
+  },
+  {
+   "club": "feyenoord",
+   "tegen": "RB Leipzig",
+   "comp": "Champions League",
+   "aftrap": "2027-01-27T21:00",
+   "fases": [
+    [
+     "vrij",
+     "2027-01-14",
+     "Start verkoop (doelgroep niet vermeld)"
     ]
    ],
    "nu": false,
@@ -1930,24 +1851,6 @@
   },
   {
    "club": "bvb",
-   "tegen": "Inter Mailand",
-   "comp": "Champions League",
-   "aftrap": "2026-12-09T21:00",
-   "fases": [
-    [
-     "lid",
-     "2026-10-30T12:00",
-     "Leden (BVB-Mitglieder) (max. 4 tickets)"
-    ]
-   ],
-   "nu": false,
-   "info": false,
-   "noot": "",
-   "bron": "https://www.bvb.de/de/en/tickets/ticket-information/presale-schedule.html",
-   "auto": true
-  },
-  {
-   "club": "bvb",
    "tegen": "FC Augsburg",
    "comp": "Bundesliga",
    "aftrap": "2026-12-12T15:30",
@@ -2015,6 +1918,11 @@
      "lid",
      "2026-11-30T12:00",
      "Leden (BVB-Mitglieder) (max. 6 tickets)"
+    ],
+    [
+     "vrij",
+     "2026-12-16T12:00",
+     "Vrije voorverkoop (BVB-Fan) (max. 6 tickets)"
     ]
    ],
    "nu": false,
@@ -2540,11 +2448,12 @@
    "comp": "Eredivisie",
    "aftrap": "2027-01-09T21:00",
    "fases": [],
-   "nu": false,
-   "info": true,
-   "noot": "Nog niet in de verkoop.",
+   "nu": true,
+   "info": false,
+   "noot": "",
    "bron": "https://www.az.nl/wedstrijden/tickets",
-   "auto": true
+   "auto": true,
+   "eerst_nu": "2026-12-11"
   },
   {
    "club": "az",
@@ -3059,11 +2968,12 @@
    "comp": "La Liga",
    "aftrap": "2027-01-04T21:00",
    "fases": [],
-   "nu": false,
-   "info": true,
-   "noot": "Nog niet in de verkoop; je kunt je aanmelden voor een bericht.",
+   "nu": true,
+   "info": false,
+   "noot": "Verkoop is open (startmoment niet getoond).",
    "bron": "https://en.realbetisbalompie.es/tickets/",
-   "auto": true
+   "auto": true,
+   "eerst_nu": "2026-12-11"
   },
   {
    "club": "betis",
@@ -3417,9 +3327,9 @@
    "comp": "Premier League",
    "aftrap": "2026-12-12T18:30",
    "fases": [],
-   "nu": true,
-   "info": false,
-   "noot": "Alle leden (Premium, Matchday, Junior); 1 ticket per lid. Verkoop is open (startmoment niet getoond).",
+   "nu": false,
+   "info": true,
+   "noot": "Alle leden (Premium, Matchday, Junior); 1 ticket per lid.",
    "bron": "https://www.mancity.com/tickets/mens",
    "auto": true,
    "eerst_nu": "2026-11-23"
@@ -5818,6 +5728,19 @@
   },
   {
    "club": "cagliari",
+   "tegen": "Venezia",
+   "comp": "Serie A",
+   "aftrap": "2026-12-12T15:00",
+   "fases": [],
+   "nu": true,
+   "info": false,
+   "noot": "Kaartverkoop is open (startmoment niet vermeld).",
+   "bron": "https://cagliaricalcio.com/en/tickets/",
+   "auto": true,
+   "eerst_nu": "2026-12-11"
+  },
+  {
+   "club": "cagliari",
    "tegen": "Genoa",
    "comp": "Serie A",
    "aftrap": "2027-01-02T12:30",
@@ -7214,6 +7137,113 @@
    "info": false,
    "noot": "Kaarten zijn er eerst alleen voor leden (loting).",
    "bron": "https://www.safc.com/news/2026/november/30/ticketing-in-december-the-key-dates/",
+   "auto": true
+  },
+  {
+   "club": "ipswich-town",
+   "tegen": "Hull City",
+   "comp": "Premier League",
+   "aftrap": "2027-01-23T16:00",
+   "fases": [
+    [
+     "lid",
+     "2026-12-15T13:00",
+     "Loting voor leden: aanvragen openen"
+    ],
+    [
+     "lid",
+     "2026-12-18",
+     "Loting: uitslag en aankoopvenster opent"
+    ],
+    [
+     "lid",
+     "2026-12-21T11:00",
+     "Tweede verkoop (leden)"
+    ]
+   ],
+   "nu": false,
+   "info": false,
+   "noot": "Kaarten zijn er alleen voor leden. Eerst is er een loting.",
+   "bron": "https://www.itfc.co.uk/news/2026/december/09/ticket-details---hull-city--h-/",
+   "auto": true
+  },
+  {
+   "club": "ipswich-town",
+   "tegen": "Coventry City",
+   "comp": "Premier League",
+   "aftrap": "2027-01-06T20:30",
+   "fases": [
+    [
+     "lid",
+     "2026-12-01T13:00",
+     "Loting voor leden: aanvragen openen"
+    ],
+    [
+     "lid",
+     "2026-12-04",
+     "Loting: uitslag en aankoopvenster opent"
+    ],
+    [
+     "lid",
+     "2026-12-07T11:00",
+     "Tweede verkoop (leden)"
+    ]
+   ],
+   "nu": false,
+   "info": false,
+   "noot": "Kaarten zijn er alleen voor leden. Eerst is er een loting.",
+   "bron": "https://www.itfc.co.uk/news/2026/november/30/ballot-info---coventry-city--h-/",
+   "auto": true
+  },
+  {
+   "club": "ipswich-town",
+   "tegen": "Chelsea",
+   "comp": "Premier League",
+   "aftrap": "2026-12-30T21:15",
+   "fases": [
+    [
+     "lid",
+     "2026-11-24T13:00",
+     "Loting voor leden: aanvragen openen"
+    ],
+    [
+     "lid",
+     "2026-11-30T11:00",
+     "Tweede verkoop (leden)"
+    ]
+   ],
+   "nu": false,
+   "info": false,
+   "noot": "Kaarten zijn er alleen voor leden. Eerst is er een loting.",
+   "bron": "https://www.itfc.co.uk/news/2026/november/18/ticket-details---chelsea--h-/",
+   "auto": true
+  },
+  {
+   "club": "ipswich-town",
+   "tegen": "Brentford",
+   "comp": "Premier League",
+   "aftrap": "2026-12-26T16:00",
+   "fases": [
+    [
+     "lid",
+     "2026-11-17T13:00",
+     "Loting voor leden: aanvragen openen"
+    ],
+    [
+     "lid",
+     "2026-11-20",
+     "Loting: uitslag en aankoopvenster opent"
+    ],
+    [
+     "lid",
+     "2026-11-23T11:00",
+     "Tweede verkoop (leden)"
+    ]
+   ],
+   "nu": false,
+   "info": false,
+   "noot": "Kaarten zijn er alleen voor leden. Eerst is er een loting.",
+   "bron": "https://www.itfc.co.uk/news/2026/november/11/ipswich-town-v-brentford-ticket-details/",
    "auto": true
   },
   {
@@ -8714,11 +8744,11 @@
    "club": "anderlecht",
    "tegen": "Gent",
    "comp": "Jupiler Pro League",
-   "aftrap": "2027-01-30",
+   "aftrap": "2027-01-31T18:30",
    "fases": [],
    "nu": false,
    "info": true,
-   "noot": "Nog niet in de verkoop. Aanvangstijd nog niet bevestigd.",
+   "noot": "Nog niet in de verkoop.",
    "bron": "https://www.rsca.be/en/fixture/list/20",
    "auto": true
   },
@@ -8726,11 +8756,11 @@
    "club": "anderlecht",
    "tegen": "Mechelen",
    "comp": "Jupiler Pro League",
-   "aftrap": "2027-02-13",
+   "aftrap": "2027-02-14T18:30",
    "fases": [],
    "nu": false,
    "info": true,
-   "noot": "Nog niet in de verkoop. Aanvangstijd nog niet bevestigd.",
+   "noot": "Nog niet in de verkoop.",
    "bron": "https://www.rsca.be/en/fixture/list/20",
    "auto": true
   },
@@ -8738,11 +8768,11 @@
    "club": "anderlecht",
    "tegen": "Club Brugge",
    "comp": "Jupiler Pro League",
-   "aftrap": "2027-02-27",
+   "aftrap": "2027-02-28T18:30",
    "fases": [],
    "nu": false,
    "info": true,
-   "noot": "Nog niet in de verkoop. Aanvangstijd nog niet bevestigd.",
+   "noot": "Nog niet in de verkoop.",
    "bron": "https://www.rsca.be/en/fixture/list/20",
    "auto": true
   },
@@ -8750,11 +8780,11 @@
    "club": "anderlecht",
    "tegen": "Lommel SK",
    "comp": "Jupiler Pro League",
-   "aftrap": "2027-03-13",
+   "aftrap": "2027-03-14T18:30",
    "fases": [],
    "nu": false,
    "info": true,
-   "noot": "Nog niet in de verkoop. Aanvangstijd nog niet bevestigd.",
+   "noot": "Nog niet in de verkoop.",
    "bron": "https://www.rsca.be/en/fixture/list/20",
    "auto": true
   },
@@ -8762,11 +8792,11 @@
    "club": "anderlecht",
    "tegen": "Standard Luik",
    "comp": "Jupiler Pro League",
-   "aftrap": "2027-03-20",
+   "aftrap": "2027-03-21T18:30",
    "fases": [],
    "nu": false,
    "info": true,
-   "noot": "Nog niet in de verkoop. Aanvangstijd nog niet bevestigd.",
+   "noot": "Nog niet in de verkoop.",
    "bron": "https://www.rsca.be/en/fixture/list/20",
    "auto": true
   },
@@ -9039,18 +9069,6 @@
    "tegen": "Brighton & Hove Albion",
    "comp": "Premier League",
    "aftrap": "2027-01-18T21:00",
-   "fases": [],
-   "nu": false,
-   "info": true,
-   "noot": "Verkoopinfo volgt: de club heeft de kaartverkoop voor deze wedstrijd nog niet bekendgemaakt.",
-   "bron": "",
-   "fx": true
-  },
-  {
-   "club": "ipswich-town",
-   "tegen": "Hull City",
-   "comp": "Premier League",
-   "aftrap": "2027-01-23T16:00",
    "fases": [],
    "nu": false,
    "info": true,
@@ -9799,18 +9817,6 @@
    "nu": false,
    "info": true,
    "noot": "Verkoopinfo volgt: de club heeft de kaartverkoop voor deze wedstrijd nog niet bekendgemaakt. Aanvangstijd nog niet bevestigd.",
-   "bron": "",
-   "fx": true
-  },
-  {
-   "club": "cagliari",
-   "tegen": "Venezia FC",
-   "comp": "Serie A",
-   "aftrap": "2026-12-12T15:00",
-   "fases": [],
-   "nu": false,
-   "info": true,
-   "noot": "Verkoopinfo volgt: de club heeft de kaartverkoop voor deze wedstrijd nog niet bekendgemaakt.",
    "bron": "",
    "fx": true
   },
@@ -11623,17 +11629,17 @@
    "min": 9,
    "max": 9
   },
-  "feyenoord": {
-   "n": 3,
-   "mediaan": 37,
-   "min": 37,
-   "max": 60
-  },
   "nec": {
    "n": 1,
    "mediaan": 20,
    "min": 20,
    "max": 20
+  },
+  "feyenoord": {
+   "n": 3,
+   "mediaan": 37,
+   "min": 37,
+   "max": 60
   },
   "utrecht": {
    "n": 2,
@@ -11720,9 +11726,9 @@
    "max": 10
   },
   "az": {
-   "n": 2,
-   "mediaan": 41,
-   "min": 34,
+   "n": 3,
+   "mediaan": 34,
+   "min": 29,
    "max": 41
   },
   "ado": {
@@ -11744,10 +11750,10 @@
    "max": 172
   },
   "betis": {
-   "n": 1,
-   "mediaan": 8,
+   "n": 2,
+   "mediaan": 24,
    "min": 8,
-   "max": 8
+   "max": 24
   },
   "valencia": {
    "n": 1,
@@ -11808,6 +11814,12 @@
    "mediaan": 32,
    "min": 31,
    "max": 48
+  },
+  "cagliari": {
+   "n": 1,
+   "mediaan": 1,
+   "min": 1,
+   "max": 1
   },
   "hsv": {
    "n": 4,

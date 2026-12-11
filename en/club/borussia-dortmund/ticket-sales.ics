@@ -7,4 +7,22 @@ X-WR-CALNAME:Ticket sales Borussia Dortmund
 X-WR-TIMEZONE:Europe/Amsterdam
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:bvb-2027-01-27-vrij-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20261216T110000Z
+DTEND:20261216T111500Z
+SUMMARY:Ticket sale Borussia Dortmund – AEK Athens: Vrije presale (BVB-Fa
+ n) (max. 6 tickets)
+DESCRIPTION:Vrije presale (BVB-Fan) (max. 6 tickets). Borussia Dortmund –
+  AEK Athens (Champions League\, Wednesday 27 January 2027 at 21:00). https
+ ://footballticketscout.com/en/club/borussia-dortmund/
+URL:https://footballticketscout.com/en/club/borussia-dortmund/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ticket sale Borussia Dortmund – AEK Athens: Vrije presale (BV
+ B-Fan) (max. 6 tickets)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
 END:VCALENDAR

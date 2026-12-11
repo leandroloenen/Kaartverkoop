@@ -1,6 +1,6 @@
 ADRES: https://www.fcporto.pt/pt/noticias
-patroon: /pt/noticias/\d{8}-pt-bilhetes-a-venda-[a-z0-9-]+
-aantal links op de pagina: 61
+patroon: /pt/noticias/\d{8}-pt-(?:bilhetes-a-venda-|[a-z0-9-]*novos-bilhetes)[a-z0-9-]*
+aantal links op de pagina: 63
 
 https://www.fcporto.pt/pt
 https://www.fcporto.pt/pt/pesquisa
@@ -15,17 +15,18 @@ https://www.fcporto.pt/pt/revista
 https://www.fcporto.pt/pt/multimedia
 https://casas.fcporto.pt/
 https://www.fcporto.pt/pt/feedback
-https://www.fcporto.pt/pt/noticias/20261210-pt-gabri-veiga-eleito-jogador-do-mes
+https://www.fcporto.pt/pt/noticias/20261211-pt-fc-porto-lanca-primeira-camisola-retro-de-guarda-redes
 https://www.fcporto.pt/pt/pesquisa?n=1
-https://www.fcporto.pt/pt/noticias/20261210-pt-pepe-na-equipa-da-semana-da-liga-dos-campeoes
-https://www.fcporto.pt/pt/noticias/20261210-pt-de-volta-ao-olival-com-o-foco-no-estrela-da-amadora
-https://www.fcporto.pt/pt/noticias/20261211-pt-queremos-ir-o-mais-longe-possivel-na-taca-de-portugal
-https://www.fcporto.pt/pt/noticias/20261210-pt-desaire-em-italia-na-champions-de-hoquei
-https://www.fcporto.pt/pt/noticias/20261210-pt-programa-m12-reforca-os-valores-do-fc-porto-na-formacao
-https://www.fcporto.pt/pt/noticias/20261210-pt-equipa-b-de-regresso-ao-ctfd-jorge-costa
-https://www.fcporto.pt/pt/noticias/20261210-pt-campanha-fome-zero-no-fc-porto-estrela-amadora
-https://www.fcporto.pt/pt/noticias/20261210-pt-rota-do-dragao-de-dezembro-cancelada
-https://www.fcporto.pt/pt/noticias/20261210-pt-informacao-sobre-os-bilhetes-para-o-fc-porto-ad-carvalhos
+https://www.fcporto.pt/pt/noticias/20261211-pt-o-fc-porto-ja-significa-muito-para-a-polonia
+https://www.fcporto.pt/pt/noticias/20261211-pt-o-natal-comeca-na-friendzone-esperamos-por-si-este-domingo
+https://www.fcporto.pt/pt/noticias/20261211-pt-a-equipa-aceitou-bem-este-desafio
+https://www.fcporto.pt/pt/noticias/20261211-pt-lideres-autoritarias-no-arranque-da-segunda-volta
+https://www.fcporto.pt/pt/noticias/20261211-pt-informacao-sobre-os-bilhetes-para-o-fc-porto-bnei-herzliya
+https://www.fcporto.pt/pt/noticias/20261211-pt-voleibol-ce-levada-ou-cs-madeira-pela-frente-nos-oitavos-da-taca-de-portugal
+https://www.fcporto.pt/pt/noticias/20261211-pt-estas-criancas-colocam-os-olhos-em-nos-e-temos-de-ser-um-exemplo-para-elas
+https://www.fcporto.pt/pt/noticias/20261211-pt-preparacao-concluida-para-os-oitavos-de-final-da-taca-de-portugal-feminina
+https://www.fcporto.pt/pt/noticias/20261211-pt-queremos-continuar-a-caminhar-na-direcao-certa
+https://www.fcporto.pt/pt/noticias/20261211-pt-nao-podemos-perder-o-foco-desde-o-apito-inicial
 https://www.facebook.com/FCPorto
 https://www.instagram.com/fcporto/
 https://twitter.com/FCPorto
@@ -44,16 +45,16 @@ https://www.fcporto.pt/pt/acreditacoes
 hoofdpagina: 200 https://www.fcporto.pt/pt/noticias server=cloudflare cf-ray=ja inhoud=text/html; charset=utf-8
 eindadres: https://www.fcporto.pt/pt/noticias
 titel: FC Porto - Notícias
-lengte html: 330596 tekens; frames: 4
-xhr/fetch: 200 POST https://www.google-analytics.com/j/collect?v=1&_v=j102&a=1566349485&t=pageview&_s=1&dl=https%3A%2F%2Fwww.fcporto.pt%2Fpt%2Fnoticias&ul=en-gb (text/plain)
-xhr/fetch: 204 POST https://analytics.google.com/g/collect?v=2&tid=G-T5DCM09DCZ&gtm=45je6c91v9125817282za20gxf1&_p=1796985871848&_gaz=1&gcd=13l3l3l3l2l1&npa=0&d (text/plain)
-xhr/fetch: 200 POST https://www.fcporto.pt/cdn-cgi/challenge-platform/h/b/precursor/9bc446e81c12/0.9316908321951466:1796981426:N6DUfP-6QDNlvXp_9dlQpOgwFaNbZnyrl (application/json; charset=UTF-)
+lengte html: 386540 tekens; frames: 4
+xhr/fetch: 200 POST https://www.google-analytics.com/j/collect?v=1&_v=j102&a=416050608&t=pageview&_s=1&dl=https%3A%2F%2Fwww.fcporto.pt%2Fpt%2Fnoticias&ul=en-gb& (text/plain)
+xhr/fetch: 204 POST https://analytics.google.com/g/collect?v=2&tid=G-T5DCM09DCZ&gtm=45je6c91v9125817282za20gxf1&_p=1797027443445&_gaz=1&gcd=13l3l3l3l2l1&npa=0&d (text/plain)
+xhr/fetch: 200 POST https://www.fcporto.pt/cdn-cgi/challenge-platform/h/b/precursor/9bc446e81c12/0.04260262361893985:1797024738:-o6vIPXREPfuL6ilPWFxQlDY3Ae4fWkz (application/json; charset=UTF-)
 xhr/fetch: 200 GET https://connect.facebook.net/app_config/json/510215085792813/ (application/json; charset=utf-)
 xhr/fetch: 200 POST https://www.googleapis.com/identitytoolkit/v3/relyingparty/signupNewUser?key=AIzaSyDYEGs1z3GMow626bIZuqfxHwA-aj21Asg (application/json; charset=UTF-)
 xhr/fetch: 200 POST https://www.googleapis.com/identitytoolkit/v3/relyingparty/getAccountInfo?key=AIzaSyDYEGs1z3GMow626bIZuqfxHwA-aj21Asg (application/json; charset=UTF-)
+xhr/fetch: 200 GET https://api.app.fcporto.pt/v2/seasons?locale=pt&bundle=pt.thingpink.web.fcporto&platform=5 (application/json; charset=UTF-)
 xhr/fetch: 200 GET https://api.app.fcporto.pt/v2/news?visibility[website]=1&locale=pt&fields=slug,message,category&category=&season=&bundle=pt.thingpink.web.fc (application/json; charset=UTF-)
 xhr/fetch: 200 GET https://api.app.fcporto.pt/v2/containerSections/2?fields=slug,media,category,target,blocks&locale=pt&bundle=pt.thingpink.web.fcporto&platfor (application/json; charset=UTF-)
-xhr/fetch: 200 GET https://api.app.fcporto.pt/v2/seasons?locale=pt&bundle=pt.thingpink.web.fcporto&platform=5 (application/json; charset=UTF-)
 xhr/fetch: 200 GET https://api.app.fcporto.pt/v2/content-categories?locale=pt&bundle=pt.thingpink.web.fcporto&platform=5 (application/json; charset=UTF-)
 console-fout: requestStorageAccess: Permission denied.
 begin html: <!DOCTYPE html><html lang="pt" amp="" data-react-helmet="lang,amp"><head><meta http-equiv="origin-trial" content="A7vZI3v+Gz7JfuRolKNM4Aff6zaGuT7X0mf3wtoZTnKv6497cVMnhy03KDqX7kBz/q/iidW7srW31oQbBt4VhgoAAACUeyJvcmlnaW4iOiJodHRwczovL3d3dy5nb29nbGUuY29tOjQ0MyIsImZlYXR1cmUiOiJEaXNhYmxlVGhpcmRQYXJ0eVN0b3JhZ2VQYXJ0aXRpb25pbmczIiwiZXhwaXJ5IjoxNzU3OTgwODAwLCJpc1N1YmRvbWFpbiI6dHJ1ZSwiaXNUaGlyZFBhcnR5Ijp0cnVlfQ==">     <meta charset="UTF-8">     <link async="" defer="" rel="stylesheet" type="text/css" hre
