@@ -364,7 +364,7 @@ def haal_como(pagina, test, sleutel="como"):
             continue
         datum = f"{int(sl.group(3)):04d}-{mnd:02d}-{int(sl.group(2)):02d}"
         for w in uit:
-            if str(w["aftrap"])[:10] == datum:
+            if abs((datetime.strptime(str(w["aftrap"])[:10], "%Y-%m-%d") - datetime.strptime(datum, "%Y-%m-%d")).days) <= 1:  # het adres noemt soms een dag later
                 gelezen += 1
                 w["bron"] = adres
                 if status == "dicht":
