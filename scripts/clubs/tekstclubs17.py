@@ -173,11 +173,30 @@ IP_SUCCES = re.compile(r"ballot[^.]{0,200}?commence from\s+" + DAGEN + r",?\s+" 
 IP_ALGEMEEN = re.compile(r"from\s+" + DAGEN + r",?\s+" + MD + r",?\s+at\s+(\d{1,2})(?:[.:](\d{2}))?\s*(am|pm)", re.I)
 
 
+IP_AFTRAP2 = re.compile(r"kick(?:ing)?[- ]off(?: at)?\s+(\d{1,2})(?:[.:](\d{2}))?\s*(am|pm)\s+on\s+" + DAGEN + r",?\s+" + MD, re.I)
+
+
+class _Aftrap:
+    """Kleine hulp: laat een aftrap uit de lopende tekst eruitzien als de treffer van IP_AFTRAP (uur, minuut, dag, maand)."""
+    def __init__(self, uur_, min_, dag, maand_):
+        self._g = {1: str(uur_), 2: str(min_), 3: dag, 4: maand_[:3]}
+
+    def group(self, n):
+        return self._g[n]
+
+
 def parse_ipswich_artikel(tekst, club="ipswich-town", bron=""):
     k = IP_KOP.search(tekst)
     a = IP_AFTRAP.search(tekst)
+    if not a:  # nieuwe opmaak: "Sat 23 Jan" en "16:00" staan los boven het bericht; dan lezen we de aftrap uit de lopende tekst
+        b = IP_AFTRAP2.search(tekst)
+        if b:
+            a = b
     if not k or not a:
         return None
+    if a.re is IP_AFTRAP2:
+        uur_a, min_a = uur(a.group(1), a.group(2), a.group(3))
+        a = _Aftrap(uur_a, min_a, a.group(4), a.group(5))
     uur_a, min_a = int(a.group(1)), int(a.group(2))
     ko = re.search(r"kick(?:ing)?[- ]off(?: at)?\s+(?:is\s+)?(\d{1,2})(?:[.:](\d{2}))?\s*(am|pm)", tekst, re.I) or re.search(r"kicking off at\s+(\d{1,2})(?:[.:](\d{2}))?\s*(am|pm)", tekst, re.I)
     if ko:  # de kop toont de tijd in de tijdzone van wie de pagina opent; de lopende tekst is altijd Engelse tijd
