@@ -25,4 +25,22 @@ DESCRIPTION:Kaartverkoop SC Heerenveen – Sparta Rotterdam: Start verkoop
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
+BEGIN:VEVENT
+UID:heerenveen-2027-01-31-vrij-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270108T120000Z
+DTEND:20270108T121500Z
+SUMMARY:Kaartverkoop SC Heerenveen – Ajax: Start verkoop (doelgroep niet 
+ vermeld)
+DESCRIPTION:Start verkoop (doelgroep niet vermeld). SC Heerenveen – Ajax 
+ (Eredivisie\, zondag 31 januari 2027 om 12:15). https://footballticketscou
+ t.com/club/sc-heerenveen/
+URL:https://footballticketscout.com/club/sc-heerenveen/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop SC Heerenveen – Ajax: Start verkoop (doelgroep n
+ iet vermeld)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
 END:VCALENDAR

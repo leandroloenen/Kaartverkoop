@@ -1409,7 +1409,7 @@
      "Seizoenkaart-/aandeelhouders (max. 1 ticket)"
     ]
    ],
-   "nu": true,
+   "nu": false,
    "info": false,
    "noot": "",
    "bron": "https://tickets.feyenoord.com/verkoop/Feyenoord-PSV-VriendenLoterij-Eredivisie",
@@ -1587,6 +1587,24 @@
    "nu": false,
    "info": true,
    "noot": "Verkoopmomenten nog niet bekendgemaakt.",
+   "bron": "",
+   "auto": true
+  },
+  {
+   "club": "heerenveen",
+   "tegen": "Ajax",
+   "comp": "Eredivisie",
+   "aftrap": "2027-01-31T12:15",
+   "fases": [
+    [
+     "vrij",
+     "2027-01-08T13:00",
+     "Start verkoop (doelgroep niet vermeld)"
+    ]
+   ],
+   "nu": false,
+   "info": false,
+   "noot": "",
    "bron": "",
    "auto": true
   },
@@ -1945,18 +1963,6 @@
   },
   {
    "club": "leverkusen",
-   "tegen": "Besiktas Istanbul",
-   "comp": "Europees",
-   "aftrap": "2026-12-10T21:00",
-   "fases": [],
-   "nu": false,
-   "info": false,
-   "noot": "Uitverkocht.",
-   "bron": "https://www.bayer04.de/en-us/shop/tickets/home-matches",
-   "auto": true
-  },
-  {
-   "club": "leverkusen",
    "tegen": "Eintracht Frankfurt",
    "comp": "Bundesliga",
    "aftrap": "2026-12-19T15:30",
@@ -1974,11 +1980,12 @@
    "comp": "Bundesliga",
    "aftrap": "2027-01-17T17:30",
    "fases": [],
-   "nu": false,
-   "info": true,
-   "noot": "Verkoop start binnenkort; datum nog niet bekend.",
+   "nu": true,
+   "info": false,
+   "noot": "Voorverkoop voor leden is bezig; de vrije verkoop volgt.",
    "bron": "https://www.bayer04.de/en-us/shop/tickets/home-matches",
-   "auto": true
+   "auto": true,
+   "eerst_nu": "2026-12-11"
   },
   {
    "club": "leverkusen",
@@ -2370,17 +2377,16 @@
    "auto": true
   },
   {
-   "club": "az",
-   "tegen": "Sturm Graz",
-   "comp": "Europa League",
-   "aftrap": "2026-12-10T18:45",
+   "club": "deportivo",
+   "tegen": "Atlético de Madrid",
+   "comp": "La Liga",
+   "aftrap": "2027-01-24",
    "fases": [],
-   "nu": true,
-   "info": false,
-   "noot": "",
-   "bron": "https://www.az.nl/wedstrijden/tickets",
-   "auto": true,
-   "eerst_nu": "2026-11-06"
+   "nu": false,
+   "info": true,
+   "noot": "Staat in de shop, maar de verkoop is nog niet open. Datum en tijd zijn nog niet definitief.",
+   "bron": "",
+   "auto": true
   },
   {
    "club": "az",
@@ -2406,6 +2412,19 @@
    "noot": "Nog niet in de verkoop.",
    "bron": "https://www.az.nl/wedstrijden/tickets",
    "auto": true
+  },
+  {
+   "club": "az",
+   "tegen": "Gnk Dinamo Zagreb",
+   "comp": "Europa League",
+   "aftrap": "2027-01-21T21:00",
+   "fases": [],
+   "nu": true,
+   "info": false,
+   "noot": "",
+   "bron": "https://www.az.nl/wedstrijden/tickets",
+   "auto": true,
+   "eerst_nu": "2026-12-11"
   },
   {
    "club": "pec",
@@ -3714,7 +3733,7 @@
    ],
    "nu": true,
    "info": false,
-   "noot": "Verkoop is open (startmoment niet getoond). Beschikbaarheid: beperkt.",
+   "noot": "Verkoop is open (startmoment niet getoond).",
    "bron": "https://rbleipzig.com/en/matches-tickets",
    "auto": true,
    "eerst_nu": "2026-12-01"
@@ -5281,8 +5300,8 @@
    "fases": [],
    "nu": true,
    "info": false,
-   "noot": "Verkoop is open (startmoment niet getoond).",
-   "bron": "https://tickets.comofootball.com/",
+   "noot": "Losse tickets zijn te koop (startmoment niet getoond).",
+   "bron": "https://comofootball.com/en/fixtures-and-results/match-detail/como-vs-bologna-dec-13-2026/",
    "auto": true
   },
   {
@@ -8398,6 +8417,18 @@
    "eerst_nu": "2026-11-30"
   },
   {
+   "club": "lyon",
+   "tegen": "Lille",
+   "comp": "Ligue 1",
+   "aftrap": "2027-01-31T20:45",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Nog niet in de verkoop.",
+   "bron": "https://billetterie.ol.fr/",
+   "auto": true
+  },
+  {
    "club": "sporting",
    "tegen": "Atlético Cp",
    "comp": "Taça de Portugal",
@@ -10250,18 +10281,6 @@
    "fx": true
   },
   {
-   "club": "deportivo",
-   "tegen": "Atleti",
-   "comp": "La Liga",
-   "aftrap": "2027-01-24",
-   "fases": [],
-   "nu": false,
-   "info": true,
-   "noot": "Verkoopinfo volgt: de club heeft de kaartverkoop voor deze wedstrijd nog niet bekendgemaakt. Aanvangstijd nog niet bevestigd.",
-   "bron": "",
-   "fx": true
-  },
-  {
    "club": "celta",
    "tegen": "Getafe",
    "comp": "La Liga",
@@ -10414,18 +10433,6 @@
    "nu": false,
    "info": true,
    "noot": "Verkoopinfo volgt: de club heeft de kaartverkoop voor deze wedstrijd nog niet bekendgemaakt. Aanvangstijd nog niet bevestigd.",
-   "bron": "",
-   "fx": true
-  },
-  {
-   "club": "lyon",
-   "tegen": "Lille OSC",
-   "comp": "Ligue 1",
-   "aftrap": "2027-01-31T20:45",
-   "fases": [],
-   "nu": false,
-   "info": true,
-   "noot": "Verkoopinfo volgt: de club heeft de kaartverkoop voor deze wedstrijd nog niet bekendgemaakt.",
    "bron": "",
    "fx": true
   },
@@ -10626,18 +10633,6 @@
    "tegen": "Telstar",
    "comp": "Eredivisie",
    "aftrap": "2027-01-30T16:30",
-   "fases": [],
-   "nu": false,
-   "info": true,
-   "noot": "Verkoopinfo volgt: de club heeft de kaartverkoop voor deze wedstrijd nog niet bekendgemaakt.",
-   "bron": "",
-   "fx": true
-  },
-  {
-   "club": "heerenveen",
-   "tegen": "Ajax",
-   "comp": "Eredivisie",
-   "aftrap": "2027-01-31T12:15",
    "fases": [],
    "nu": false,
    "info": true,
@@ -11618,7 +11613,7 @@
    ]
   ]
  },
- "bijgewerkt": "2026-12-10",
+ "bijgewerkt": "2026-12-11",
  "SCHATTING": {
   "union": {
    "n": 1,
@@ -11687,8 +11682,8 @@
    "max": 11
   },
   "leverkusen": {
-   "n": 6,
-   "mediaan": 71,
+   "n": 7,
+   "mediaan": 58,
    "min": 15,
    "max": 96
   },
@@ -11718,9 +11713,9 @@
   },
   "az": {
    "n": 2,
-   "mediaan": 34,
+   "mediaan": 41,
    "min": 34,
-   "max": 34
+   "max": 41
   },
   "ado": {
    "n": 3,

@@ -25,4 +25,22 @@ DESCRIPTION:Ticket sale SC Heerenveen – Sparta Rotterdam: Sales start (au
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
+BEGIN:VEVENT
+UID:heerenveen-2027-01-31-vrij-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270108T120000Z
+DTEND:20270108T121500Z
+SUMMARY:Ticket sale SC Heerenveen – Ajax: Sales start (audience not state
+ d)
+DESCRIPTION:Sales start (audience not stated). SC Heerenveen – Ajax (Ered
+ ivisie\, Sunday 31 January 2027 at 12:15). https://footballticketscout.com
+ /en/club/sc-heerenveen/
+URL:https://footballticketscout.com/en/club/sc-heerenveen/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ticket sale SC Heerenveen – Ajax: Sales start (audience not s
+ tated)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
 END:VCALENDAR
