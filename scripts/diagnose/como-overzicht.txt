@@ -1,0 +1,122 @@
+ADRES: https://comofootball.com/en/fixtures-and-results/
+patroon: /match-detail/como-vs-[a-z0-9-]+/?$
+aantal links op de pagina: 123
+
+https://www.cookiebot.com/en/what-is-behind-powered-by-cookiebot/?utm_source=banner_cb&utm_medium=referral&utm_content=v2
+https://comofootball.com/en/fixtures-and-results/#
+https://www.cookiebot.com/goto/privacy-policy/
+https://business.safety.google/privacy/
+https://stripe.com/privacy
+https://www.jotform.com/privacy/
+https://www.facebook.com/policy.php/
+https://www.cookiebot.com/
+https://comofootball.com/en/fixtures-and-results/#main-content
+https://comofootball.com/en/
+https://tickets.comofootball.com/
+https://shop.comofootball.com/en/
+https://summercamp.comofootball.com/
+https://tv.comofootball.com/
+https://events.comofootball.com/en
+https://comofootball.com/en/about-us/
+https://comofootball.com/en/fixtures-and-results/
+https://comofootball.com/en/latest-news/
+https://comofootball.com/en/community-projects/
+https://comofootball.com/en/hospitality/
+https://comofootball.com/en/matchday-experience/
+https://comofootball.com/en/season-tickets-2026-27/
+https://comofootball.com/en/accreditation/
+https://comofootball.com/en/disabled-fans/
+https://comofootball.com/en/tourism-experiences/
+https://comofootball.com/en/larian-matchday-enclosure/
+https://comofootball.com/en/player/jean-butez/
+https://comofootball.com/en/player/mauro-vigorito/
+https://comofootball.com/en/player/robert-sanchez/
+https://comofootball.com/en/player/willy-kambwala/
+https://comofootball.com/en/player/trevoh-chalobah/
+https://comofootball.com/en/player/yan-couto/
+https://comofootball.com/en/player/kaiki-bruno/
+https://comofootball.com/en/player/jacobo-ramon/
+https://comofootball.com/en/player/alex-valle/
+https://comofootball.com/en/player/ivan-smolcic/
+https://comofootball.com/en/player/marc-oliver-kempf/
+https://comofootball.com/en/player/edoardo-goldaniga/
+https://comofootball.com/en/player/alberto-dossena/
+https://comofootball.com/en/player/samuele-ricci/
+https://comofootball.com/en/player/mattia-liberali/
+https://comofootball.com/en/player/luis-milla/
+https://comofootball.com/en/player/martin-baturina/
+https://comofootball.com/en/player/lucas-da-cunha/
+https://comofootball.com/en/player/nico-paz/
+https://comofootball.com/en/player/maxence-caqueret/
+https://comofootball.com/en/player/maximo-perrone/
+https://comofootball.com/en/player/adrian-lahdo/
+https://comofootball.com/en/player/moise-kean/
+https://comofootball.com/en/player/jayden-addai/
+https://comofootball.com/en/player/jesus-rodriguez/
+https://comofootball.com/en/player/assane-diao/
+https://comofootball.com/en/player/tasos-douvikas/
+https://comofootball.com/en/matches-and-tickets/
+https://www.adidas.co.uk/football-shoes
+https://www.revolut.com/en-IT/como1907-homepage/
+https://comofootball.com/en/history/
+https://comofootball.com/en/teams/
+https://comofootball.com/en/partners/
+https://comofootball.com/en/our-insider-guide-to-como/
+https://comofootball.com/en/community-projects/childhood-leukemia/
+https://comofootball.com/en/privacy-policy/
+https://www.facebook.com/como1907srl/
+https://twitter.com/Como_1907
+https://www.instagram.com/comofootball/
+https://www.tiktok.com/@comofootball1907
+https://www.linkedin.com/company/como-1907/
+https://comofootball.com/en/privacy-and-cookie-policies/
+https://comofootball.com/en/safeguarding/
+https://comofootball.com/en/rules-and-regulations/
+https://comofootball.com/en/code-of-conduct/
+https://comofootball.com/en/organization-management-model-231/
+https://comofootball.com/en/whistleblowing/
+https://comofootball.com/en/linee-guida-anti-razzismo/
+https://comofootball.com/en/cumasch-3-0-la-strategia-csr-del-como-1907/
+https://comofootball.com/en/documenti-societari/
+
+----- NETWERKDIAGNOSE -----
+hoofdpagina: 200 https://comofootball.com/en/fixtures-and-results/ server=cloudflare cf-ray=ja inhoud=text/html;charset=utf-8
+eindadres: https://comofootball.com/en/fixtures-and-results/
+titel: Fixtures and Results | Como 1907 Official Site
+lengte html: 2482254 tekens; frames: 10
+xhr/fetch: 200 GET https://consentcdn.cookiebot.com/consentconfig/ac346c94-d304-4361-91e6-aaf7947e3940/settings.json (application/json)
+xhr/fetch: 200 POST https://pagead2.googlesyndication.com/ccm/collect?rcb=3&frm=0&apvc=1&ae=g&en=page_view&dl=https%3A%2F%2Fcomofootball.com%2Fen%2Ffixtures-and (-)
+xhr/fetch: 204 POST https://www.google-analytics.com/g/collect?v=2&tid=G-51DWY9YY54&gtm=45je6c91v9209098452za20ozb9173166893zd9173166893xf1&_p=1797108292936&gcs (text/plain)
+xhr/fetch: 204 POST https://www.google-analytics.com/g/collect?v=2&tid=G-8DDZDVHN2J&gtm=45je6c91v9209098452za20ozb9173166893zd9173166893xf1&_p=1797108292936&gcs (text/plain)
+xhr/fetch: 204 POST https://comofootball.com/cdn-cgi/rum? (text/plain)
+xhr/fetch: 200 GET https://comofootball.com/api/redirects (application/json)
+xhr/fetch: 200 GET https://comofootball.com/api/forms/df0b7551-6c71-48e8-88b0-46cc0577b198 (application/json)
+xhr/fetch: 200 GET https://comofootball.com/api/forms/df0b7551-6c71-48e8-88b0-46cc0577b198 (application/json)
+xhr/fetch: 200 GET https://comofootball.com/api/fixtures/reference (application/json)
+xhr/fetch: 200 GET https://comofootball.com/api/fixtures/reference (application/json)
+xhr/fetch: 200 GET https://comofootball.com/api/fixtures/reference (application/json)
+xhr/fetch: 200 GET https://comofootball.com/api/fixtures/reference (application/json)
+xhr/fetch: 200 GET https://comofootball.com/api/fixtures/reference (application/json)
+xhr/fetch: 200 GET https://comofootball.com/api/fixtures/reference (application/json)
+xhr/fetch: 200 GET https://comofootball.com/api/statsbomb-seasons?competitionId=12 (application/json)
+xhr/fetch: 200 GET https://comofootball.com/api/font-settings (application/json)
+xhr/fetch: 200 GET https://comofootball.com/api/fixtures?teamType=1 (application/json)
+xhr/fetch: 200 GET https://comofootball.com/api/statsbomb?seasonId=351&competitionId=16 (application/json)
+xhr/fetch: 200 GET https://comofootball.com/api/statsbomb?seasonId=351&competitionId=12 (application/json)
+xhr/fetch: 200 GET https://comofootball.com/api/statsbomb?seasonId=351&competitionId=16 (application/json)
+xhr/fetch: 204 POST https://www.google-analytics.com/g/collect?v=2&tid=G-K2ECMCJBFQ&gtm=45je6c91v894627690za208zb9173166893zd9173166893xf1&_p=1797108292936&gcs= (text/plain)
+xhr/fetch: 200 GET https://comofootball.com/api/statsbomb?seasonId=351&competitionId=12 (application/json)
+mislukt: https://www.googletagmanager.com/gtag/js?id=G-51DWY9YY54&cx=c&gtm=4e6c91 -> net::ERR_BLOCKED_BY_ORB
+mislukt: https://cdn.jsdelivr.net/npm/meta-capi-param-builder-clientjs/dist/clientParamBuilder.bundle.js -> csp
+mislukt: https://unpkg.com/meta-capi-param-builder-clientjs/dist/clientParamBuilder.bundle.js -> csp
+mislukt: https://comofootball.com/api/fixtures/reference -> net::ERR_ABORTED
+mislukt: https://comofootball.com/api/fixtures/reference -> net::ERR_ABORTED
+mislukt: https://comofootball.com/api/forms/df0b7551-6c71-48e8-88b0-46cc0577b198 -> net::ERR_ABORTED
+mislukt: https://comofootball.com/_nuxt/builds/meta/ede4d3c7-5760-467d-b36e-b1f1406569c8.json -> net::ERR_ABORTED
+mislukt: https://secure.widget.cloud.opta.net/subscriptions/v3_1c9d5fd7bf27fd0c67f00116cebc2ce2.json -> net::ERR_BLOCKED_BY_ORB
+console-fout: Loading the script 'https://cdn.jsdelivr.net/npm/meta-capi-param-builder-clientjs/dist/clientParamBuilder.bundle.js' violates the following Content Se
+console-fout: Loading the script 'https://unpkg.com/meta-capi-param-builder-clientjs/dist/clientParamBuilder.bundle.js' violates the following Content Security Poli
+console-fout: Hydration completed but contains mismatches.
+console-fout: requestStorageAccess: Permission denied.
+console-fout: requestStorageAccess: Permission denied.
+begin html: <!DOCTYPE html><html lang="en" class="partite-sticky-page" style="--title-font: Georgia, serif; --menu-font: Georgia, serif; --menu-font-color: #E04413;"><head><meta http-equiv="origin-trial" content="A7vZI3v+Gz7JfuRolKNM4Aff6zaGuT7X0mf3wtoZTnKv6497cVMnhy03KDqX7kBz/q/iidW7srW31oQbBt4VhgoAAACUeyJvcmlnaW4iOiJodHRwczovL3d3dy5nb29nbGUuY29tOjQ0MyIsImZlYXR1cmUiOiJEaXNhYmxlVGhpcmRQYXJ0eVN0b3JhZ2VQYXJ0aXRpb25pbmczIiwiZXhwaXJ5IjoxNzU3OTgwODAwLCJpc1N1YmRvbWFpbiI6dHJ1ZSwiaXNUaGlyZFBhcnR5Ijp0cnVlfQ=="><meta

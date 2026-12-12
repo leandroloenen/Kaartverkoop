@@ -8,18 +8,6 @@ X-WR-TIMEZONE:Europe/Amsterdam
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:everton-2026-12-30-lid-1@footballticketscout.com
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261211
-DTEND;VALUE=DATE:20261212
-SUMMARY:Kaartverkoop Everton – Manchester City: Forever Blue leden: verko
- opvenster
-DESCRIPTION:Forever Blue leden: verkoopvenster. Everton – Manchester City
-  (Premier League\, woensdag 30 december 2026). https://footballticketscout
- .com/club/everton/
-URL:https://footballticketscout.com/club/everton/
-END:VEVENT
-BEGIN:VEVENT
 UID:everton-2027-01-06-lid-0@footballticketscout.com
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20261214

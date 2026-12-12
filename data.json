@@ -1220,135 +1220,254 @@
    "auto": true
   },
   {
-   "club": "genk",
-   "tegen": "OH Leuven",
-   "comp": "Jupiler Pro League",
-   "aftrap": "2026-12-11T20:45",
+   "club": "elche",
+   "tegen": "Sevilla FC",
+   "comp": "La Liga",
+   "aftrap": "2026-12-11T21:00",
+   "fases": [],
+   "nu": true,
+   "info": false,
+   "noot": "Nu in de verkoop (de shop toont geen startdatum).",
+   "bron": "",
+   "auto": true,
+   "eerst_nu": "2026-11-23"
+  },
+  {
+   "club": "mancity",
+   "tegen": "Chelsea",
+   "comp": "Premier League",
+   "aftrap": "2026-12-12T18:30",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Alle leden (Premium, Matchday, Junior); 1 ticket per lid.",
+   "bron": "https://www.mancity.com/tickets/mens",
+   "auto": true,
+   "eerst_nu": "2026-11-23"
+  },
+  {
+   "club": "mancity",
+   "tegen": "Bradford City",
+   "comp": "Premier League",
+   "aftrap": "2026-12-15T21:00",
    "fases": [],
    "nu": true,
    "info": false,
    "noot": "Verkoop is open (startmoment niet getoond).",
-   "bron": "https://www.krcgenk.be/nl/kalender/wedstrijdkalender",
+   "bron": "https://www.mancity.com/tickets/mens",
+   "auto": true,
+   "eerst_nu": "2026-11-12"
+  },
+  {
+   "club": "mancity",
+   "tegen": "Hull City",
+   "comp": "Premier League",
+   "aftrap": "2026-12-19T16:00",
+   "fases": [],
+   "nu": true,
+   "info": false,
+   "noot": "Leden en seizoenkaarthouders; max. 4 tickets (seizoenkaarthouders +3). Verkoop is open (startmoment niet getoond).",
+   "bron": "https://www.mancity.com/tickets/mens",
    "auto": true
   },
   {
-   "club": "genk",
-   "tegen": "Lommel SK",
-   "comp": "Jupiler Pro League",
-   "aftrap": "2026-12-27T16:00",
+   "club": "mancity",
+   "tegen": "Tottenham Hotspur",
+   "comp": "Premier League",
+   "aftrap": "2027-01-03T17:30",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Alle leden (Premium, Matchday, Junior); 1 ticket per lid. Alleen hospitality in de verkoop; gewone kaarten nog niet.",
+   "bron": "https://www.mancity.com/tickets/mens",
+   "auto": true
+  },
+  {
+   "club": "mancity",
+   "tegen": "Nottingham Forest",
+   "comp": "Premier League",
+   "aftrap": "2027-01-16T16:00",
+   "fases": [],
+   "nu": true,
+   "info": false,
+   "noot": "Leden en seizoenkaarthouders; max. 4 tickets (seizoenkaarthouders +3). Verkoop is open (startmoment niet getoond).",
+   "bron": "https://www.mancity.com/tickets/mens",
+   "auto": true
+  },
+  {
+   "club": "mancity",
+   "tegen": "Sporting CP",
+   "comp": "Champions League",
+   "aftrap": "2027-01-27T21:00",
    "fases": [],
    "nu": true,
    "info": false,
    "noot": "Verkoop is open (startmoment niet getoond).",
-   "bron": "https://www.krcgenk.be/nl/kalender/wedstrijdkalender",
+   "bron": "https://www.mancity.com/tickets/mens",
+   "auto": true,
+   "eerst_nu": "2026-12-09"
+  },
+  {
+   "club": "mancity",
+   "tegen": "Arsenal",
+   "comp": "Premier League",
+   "aftrap": "2027-01-31T17:30",
+   "fases": [],
+   "nu": true,
+   "info": false,
+   "noot": "Alleen voor leden die de afgelopen 2 seizoenen 3+ Premier League-wedstrijden in het Etihad kochten; 1 ticket per lid. Verkoop is open (startmoment niet getoond).",
+   "bron": "https://www.mancity.com/tickets/mens",
+   "auto": true,
+   "eerst_nu": "2026-11-19"
+  },
+  {
+   "club": "mancity",
+   "tegen": "Newcastle United",
+   "comp": "Premier League",
+   "aftrap": "2027-02-20T16:00",
+   "fases": [],
+   "nu": true,
+   "info": false,
+   "noot": "Alle leden (Premium, Matchday, Junior); 1 ticket per lid. Verkoop is open (startmoment niet getoond).",
+   "bron": "https://www.mancity.com/tickets/mens",
    "auto": true
   },
   {
-   "club": "genk",
-   "tegen": "Zulte Waregem",
-   "comp": "Jupiler Pro League",
-   "aftrap": "2027-01-23",
+   "club": "mancity",
+   "tegen": "Everton",
+   "comp": "Premier League",
+   "aftrap": "2027-03-03T21:00",
    "fases": [],
-   "nu": false,
-   "info": true,
-   "noot": "Nog niet in de verkoop. Aanvangstijd nog niet bevestigd.",
-   "bron": "https://www.krcgenk.be/nl/kalender/wedstrijdkalender",
+   "nu": true,
+   "info": false,
+   "noot": "Leden en seizoenkaarthouders; max. 4 tickets (seizoenkaarthouders +3). Verkoop is open (startmoment niet getoond).",
+   "bron": "https://www.mancity.com/tickets/mens",
    "auto": true
   },
   {
-   "club": "genk",
-   "tegen": "Antwerp",
-   "comp": "Jupiler Pro League",
-   "aftrap": "2027-02-06",
+   "club": "mancity",
+   "tegen": "Manchester United",
+   "comp": "Premier League",
+   "aftrap": "2027-03-20T16:00",
    "fases": [],
    "nu": false,
    "info": true,
-   "noot": "Nog niet in de verkoop. Aanvangstijd nog niet bevestigd.",
-   "bron": "https://www.krcgenk.be/nl/kalender/wedstrijdkalender",
+   "noot": "Alleen voor leden die de afgelopen 2 seizoenen 3+ Premier League-wedstrijden in het Etihad kochten; 1 ticket per lid. Alleen hospitality in de verkoop; gewone kaarten nog niet.",
+   "bron": "https://www.mancity.com/tickets/mens",
    "auto": true
   },
   {
-   "club": "genk",
-   "tegen": "Union SG",
-   "comp": "Jupiler Pro League",
-   "aftrap": "2027-02-27",
+   "club": "mancity",
+   "tegen": "Crystal Palace",
+   "comp": "Premier League",
+   "aftrap": "2027-04-17T16:00",
    "fases": [],
    "nu": false,
    "info": true,
-   "noot": "Nog niet in de verkoop. Aanvangstijd nog niet bevestigd.",
-   "bron": "https://www.krcgenk.be/nl/kalender/wedstrijdkalender",
+   "noot": "Leden en seizoenkaarthouders; max. 4 tickets (seizoenkaarthouders +3). Alleen hospitality in de verkoop; gewone kaarten nog niet.",
+   "bron": "https://www.mancity.com/tickets/mens",
    "auto": true
   },
   {
-   "club": "genk",
-   "tegen": "Sint-Truiden",
-   "comp": "Jupiler Pro League",
-   "aftrap": "2027-03-13",
+   "club": "mancity",
+   "tegen": "Brentford",
+   "comp": "Premier League",
+   "aftrap": "2027-05-01T16:00",
    "fases": [],
    "nu": false,
    "info": true,
-   "noot": "Nog niet in de verkoop. Aanvangstijd nog niet bevestigd.",
-   "bron": "https://www.krcgenk.be/nl/kalender/wedstrijdkalender",
+   "noot": "Leden en seizoenkaarthouders; max. 4 tickets (seizoenkaarthouders +3). Alleen hospitality in de verkoop; gewone kaarten nog niet.",
+   "bron": "https://www.mancity.com/tickets/mens",
    "auto": true
   },
   {
-   "club": "genk",
-   "tegen": "Anderlecht",
-   "comp": "Jupiler Pro League",
-   "aftrap": "2027-04-03",
+   "club": "mancity",
+   "tegen": "Liverpool",
+   "comp": "Premier League",
+   "aftrap": "2027-05-08T16:00",
    "fases": [],
    "nu": false,
    "info": true,
-   "noot": "Nog niet in de verkoop. Aanvangstijd nog niet bevestigd.",
-   "bron": "https://www.krcgenk.be/nl/kalender/wedstrijdkalender",
+   "noot": "Alleen voor leden die de afgelopen 2 seizoenen 3+ Premier League-wedstrijden in het Etihad kochten; 1 ticket per lid. Alleen hospitality in de verkoop; gewone kaarten nog niet.",
+   "bron": "https://www.mancity.com/tickets/mens",
    "auto": true
   },
   {
-   "club": "genk",
-   "tegen": "Club Brugge",
-   "comp": "Jupiler Pro League",
-   "aftrap": "2027-04-17",
+   "club": "mancity",
+   "tegen": "Aston Villa",
+   "comp": "Premier League",
+   "aftrap": "2027-05-23T16:00",
    "fases": [],
    "nu": false,
    "info": true,
-   "noot": "Nog niet in de verkoop. Aanvangstijd nog niet bevestigd.",
-   "bron": "https://www.krcgenk.be/nl/kalender/wedstrijdkalender",
+   "noot": "Alle leden (Premium, Matchday, Junior); 1 ticket per lid. Alleen hospitality in de verkoop; gewone kaarten nog niet.",
+   "bron": "https://www.mancity.com/tickets/mens",
    "auto": true
   },
   {
-   "club": "genk",
-   "tegen": "Charleroi",
-   "comp": "Jupiler Pro League",
-   "aftrap": "2027-04-24",
-   "fases": [],
+   "club": "bournemouth",
+   "tegen": "Aston Villa",
+   "comp": "Premier League",
+   "aftrap": "2027-01-02T18:30",
+   "fases": [
+    [
+     "lid",
+     "2026-11-24T11:00",
+     "Leden met 28+ thuispunten"
+    ],
+    [
+     "lid",
+     "2026-11-26T11:00",
+     "Leden met 22+ thuispunten"
+    ],
+    [
+     "lid",
+     "2026-11-29T11:00",
+     "Leden met 16+ thuispunten"
+    ],
+    [
+     "lid",
+     "2026-12-01T11:00",
+     "Leden met Cherry Tuesday (1+ thuispunten)"
+    ]
+   ],
    "nu": false,
-   "info": true,
-   "noot": "Nog niet in de verkoop. Aanvangstijd nog niet bevestigd.",
-   "bron": "https://www.krcgenk.be/nl/kalender/wedstrijdkalender",
+   "info": false,
+   "noot": "De verkoop gaat per niveau van thuispunten (loyaliteitspunten).",
+   "bron": "https://www.afcb.co.uk/news/2026/november/23/ticket-points-drop-information-aston-villa-h/",
    "auto": true
   },
   {
-   "club": "genk",
-   "tegen": "Cercle Brugge",
-   "comp": "Jupiler Pro League",
-   "aftrap": "2027-05-08",
-   "fases": [],
+   "club": "bournemouth",
+   "tegen": "Coventry City",
+   "comp": "Premier League",
+   "aftrap": "2026-12-19T16:00",
+   "fases": [
+    [
+     "lid",
+     "2026-11-03T11:00",
+     "Leden met 27+ thuispunten"
+    ],
+    [
+     "lid",
+     "2026-11-05T11:00",
+     "Leden met 21+ thuispunten"
+    ],
+    [
+     "lid",
+     "2026-11-08T11:00",
+     "Leden met 15+ thuispunten"
+    ],
+    [
+     "lid",
+     "2026-11-10T11:00",
+     "Leden met Cherry Tuesday (1+ thuispunten)"
+    ]
+   ],
    "nu": false,
-   "info": true,
-   "noot": "Nog niet in de verkoop. Aanvangstijd nog niet bevestigd.",
-   "bron": "https://www.krcgenk.be/nl/kalender/wedstrijdkalender",
-   "auto": true
-  },
-  {
-   "club": "genk",
-   "tegen": "Mechelen",
-   "comp": "Jupiler Pro League",
-   "aftrap": "2027-05-22",
-   "fases": [],
-   "nu": false,
-   "info": true,
-   "noot": "Nog niet in de verkoop. Aanvangstijd nog niet bevestigd.",
-   "bron": "https://www.krcgenk.be/nl/kalender/wedstrijdkalender",
+   "info": false,
+   "noot": "De verkoop gaat per niveau van thuispunten (loyaliteitspunten).",
+   "bron": "https://www.afcb.co.uk/news/2026/november/02/ticket---points-drop-information--coventry-city--h-/",
    "auto": true
   },
   {
@@ -1528,19 +1647,6 @@
   },
   {
    "club": "utrecht",
-   "tegen": "Fortuna Sittard",
-   "comp": "Eredivisie",
-   "aftrap": "2026-12-12T16:30",
-   "fases": [],
-   "nu": true,
-   "info": false,
-   "noot": "Nu in de verkoop; startmoment onbekend.",
-   "bron": "https://ticketing.fcutrecht.nl/verkoop/FC-Utrecht---Fortuna-Sittard-VriendenLoterij-Eredivisie-2026-2027",
-   "auto": true,
-   "eerst_nu": "2026-11-12"
-  },
-  {
-   "club": "utrecht",
    "tegen": "SC Heerenveen",
    "comp": "Eredivisie",
    "aftrap": "2026-12-19T21:00",
@@ -1608,25 +1714,6 @@
   },
   {
    "club": "heerenveen",
-   "tegen": "Go Ahead Eagles",
-   "comp": "Eredivisie",
-   "aftrap": "2026-12-12T18:45",
-   "fases": [
-    [
-     "vrij",
-     "2026-11-20T09:00",
-     "Start verkoop (doelgroep niet vermeld)"
-    ]
-   ],
-   "nu": true,
-   "info": false,
-   "noot": "Nu in de verkoop; startmoment onbekend.",
-   "bron": "",
-   "auto": true,
-   "eerst_nu": "2026-11-20"
-  },
-  {
-   "club": "heerenveen",
    "tegen": "Sparta Rotterdam",
    "comp": "Eredivisie",
    "aftrap": "2027-01-15T20:00",
@@ -1676,7 +1763,7 @@
    "nu": true,
    "info": false,
    "noot": "Nu in de verkoop; startmoment onbekend.",
-   "bron": "https://tickets.cambuur.nl/verkoop/SC-Cambuur---FC-Groningen-Eredivisie",
+   "bron": "",
    "auto": true,
    "eerst_nu": "2026-12-01"
   },
@@ -2355,19 +2442,6 @@
    "auto": true
   },
   {
-   "club": "elche",
-   "tegen": "Sevilla FC",
-   "comp": "La Liga",
-   "aftrap": "2026-12-11T21:00",
-   "fases": [],
-   "nu": true,
-   "info": false,
-   "noot": "Nu in de verkoop (de shop toont geen startdatum).",
-   "bron": "",
-   "auto": true,
-   "eerst_nu": "2026-11-23"
-  },
-  {
    "club": "osasuna",
    "tegen": "Villarreal CF",
    "comp": "La Liga",
@@ -2467,18 +2541,6 @@
    "bron": "https://www.az.nl/wedstrijden/tickets",
    "auto": true,
    "eerst_nu": "2026-12-11"
-  },
-  {
-   "club": "pec",
-   "tegen": "Excelsior",
-   "comp": "Eredivisie",
-   "aftrap": "2026-12-12T21:00",
-   "fases": [],
-   "nu": true,
-   "info": false,
-   "noot": "",
-   "bron": "https://peczwolle.nl/teams/heren/peczwolle-26-27/programma",
-   "auto": true
   },
   {
    "club": "pec",
@@ -2587,24 +2649,6 @@
    "bron": "https://adodenhaag.nl/nl/tickets/kaartverkoop",
    "auto": true,
    "eerst_nu": "2026-12-03"
-  },
-  {
-   "club": "stuttgart",
-   "tegen": "1. FC Union Berlin",
-   "comp": "Bundesliga",
-   "aftrap": "2026-12-12T15:30",
-   "fases": [
-    [
-     "lid",
-     "2026-11-12T09:00",
-     "Leden (Mitglieder) (max. 2 tickets)"
-    ]
-   ],
-   "nu": false,
-   "info": true,
-   "noot": "",
-   "bron": "https://tickets.vfb.de/shop?wes=empty_session_103&language=1&shopid=103&nextstate=2&lpShortcutId=5",
-   "auto": true
   },
   {
    "club": "stuttgart",
@@ -3322,190 +3366,6 @@
    "auto": true
   },
   {
-   "club": "mancity",
-   "tegen": "Chelsea",
-   "comp": "Premier League",
-   "aftrap": "2026-12-12T18:30",
-   "fases": [],
-   "nu": false,
-   "info": true,
-   "noot": "Alle leden (Premium, Matchday, Junior); 1 ticket per lid.",
-   "bron": "https://www.mancity.com/tickets/mens",
-   "auto": true,
-   "eerst_nu": "2026-11-23"
-  },
-  {
-   "club": "mancity",
-   "tegen": "Bradford City",
-   "comp": "Premier League",
-   "aftrap": "2026-12-15T21:00",
-   "fases": [],
-   "nu": true,
-   "info": false,
-   "noot": "Verkoop is open (startmoment niet getoond).",
-   "bron": "https://www.mancity.com/tickets/mens",
-   "auto": true,
-   "eerst_nu": "2026-11-12"
-  },
-  {
-   "club": "mancity",
-   "tegen": "Hull City",
-   "comp": "Premier League",
-   "aftrap": "2026-12-19T16:00",
-   "fases": [],
-   "nu": true,
-   "info": false,
-   "noot": "Leden en seizoenkaarthouders; max. 4 tickets (seizoenkaarthouders +3). Verkoop is open (startmoment niet getoond).",
-   "bron": "https://www.mancity.com/tickets/mens",
-   "auto": true
-  },
-  {
-   "club": "mancity",
-   "tegen": "Tottenham Hotspur",
-   "comp": "Premier League",
-   "aftrap": "2027-01-03T17:30",
-   "fases": [],
-   "nu": false,
-   "info": true,
-   "noot": "Alle leden (Premium, Matchday, Junior); 1 ticket per lid. Alleen hospitality in de verkoop; gewone kaarten nog niet.",
-   "bron": "https://www.mancity.com/tickets/mens",
-   "auto": true
-  },
-  {
-   "club": "mancity",
-   "tegen": "Nottingham Forest",
-   "comp": "Premier League",
-   "aftrap": "2027-01-16T16:00",
-   "fases": [],
-   "nu": true,
-   "info": false,
-   "noot": "Leden en seizoenkaarthouders; max. 4 tickets (seizoenkaarthouders +3). Verkoop is open (startmoment niet getoond).",
-   "bron": "https://www.mancity.com/tickets/mens",
-   "auto": true
-  },
-  {
-   "club": "mancity",
-   "tegen": "Sporting CP",
-   "comp": "Champions League",
-   "aftrap": "2027-01-27T21:00",
-   "fases": [],
-   "nu": true,
-   "info": false,
-   "noot": "Verkoop is open (startmoment niet getoond).",
-   "bron": "https://www.mancity.com/tickets/mens",
-   "auto": true,
-   "eerst_nu": "2026-12-09"
-  },
-  {
-   "club": "mancity",
-   "tegen": "Arsenal",
-   "comp": "Premier League",
-   "aftrap": "2027-01-31T17:30",
-   "fases": [],
-   "nu": true,
-   "info": false,
-   "noot": "Alleen voor leden die de afgelopen 2 seizoenen 3+ Premier League-wedstrijden in het Etihad kochten; 1 ticket per lid. Verkoop is open (startmoment niet getoond).",
-   "bron": "https://www.mancity.com/tickets/mens",
-   "auto": true,
-   "eerst_nu": "2026-11-19"
-  },
-  {
-   "club": "mancity",
-   "tegen": "Newcastle United",
-   "comp": "Premier League",
-   "aftrap": "2027-02-20T16:00",
-   "fases": [],
-   "nu": true,
-   "info": false,
-   "noot": "Alle leden (Premium, Matchday, Junior); 1 ticket per lid. Verkoop is open (startmoment niet getoond).",
-   "bron": "https://www.mancity.com/tickets/mens",
-   "auto": true
-  },
-  {
-   "club": "mancity",
-   "tegen": "Everton",
-   "comp": "Premier League",
-   "aftrap": "2027-03-03T21:00",
-   "fases": [],
-   "nu": true,
-   "info": false,
-   "noot": "Leden en seizoenkaarthouders; max. 4 tickets (seizoenkaarthouders +3). Verkoop is open (startmoment niet getoond).",
-   "bron": "https://www.mancity.com/tickets/mens",
-   "auto": true
-  },
-  {
-   "club": "mancity",
-   "tegen": "Manchester United",
-   "comp": "Premier League",
-   "aftrap": "2027-03-20T16:00",
-   "fases": [],
-   "nu": false,
-   "info": true,
-   "noot": "Alleen voor leden die de afgelopen 2 seizoenen 3+ Premier League-wedstrijden in het Etihad kochten; 1 ticket per lid. Alleen hospitality in de verkoop; gewone kaarten nog niet.",
-   "bron": "https://www.mancity.com/tickets/mens",
-   "auto": true
-  },
-  {
-   "club": "mancity",
-   "tegen": "Crystal Palace",
-   "comp": "Premier League",
-   "aftrap": "2027-04-17T16:00",
-   "fases": [],
-   "nu": false,
-   "info": true,
-   "noot": "Leden en seizoenkaarthouders; max. 4 tickets (seizoenkaarthouders +3). Alleen hospitality in de verkoop; gewone kaarten nog niet.",
-   "bron": "https://www.mancity.com/tickets/mens",
-   "auto": true
-  },
-  {
-   "club": "mancity",
-   "tegen": "Brentford",
-   "comp": "Premier League",
-   "aftrap": "2027-05-01T16:00",
-   "fases": [],
-   "nu": false,
-   "info": true,
-   "noot": "Leden en seizoenkaarthouders; max. 4 tickets (seizoenkaarthouders +3). Alleen hospitality in de verkoop; gewone kaarten nog niet.",
-   "bron": "https://www.mancity.com/tickets/mens",
-   "auto": true
-  },
-  {
-   "club": "mancity",
-   "tegen": "Liverpool",
-   "comp": "Premier League",
-   "aftrap": "2027-05-08T16:00",
-   "fases": [],
-   "nu": false,
-   "info": true,
-   "noot": "Alleen voor leden die de afgelopen 2 seizoenen 3+ Premier League-wedstrijden in het Etihad kochten; 1 ticket per lid. Alleen hospitality in de verkoop; gewone kaarten nog niet.",
-   "bron": "https://www.mancity.com/tickets/mens",
-   "auto": true
-  },
-  {
-   "club": "mancity",
-   "tegen": "Aston Villa",
-   "comp": "Premier League",
-   "aftrap": "2027-05-23T16:00",
-   "fases": [],
-   "nu": false,
-   "info": true,
-   "noot": "Alle leden (Premium, Matchday, Junior); 1 ticket per lid. Alleen hospitality in de verkoop; gewone kaarten nog niet.",
-   "bron": "https://www.mancity.com/tickets/mens",
-   "auto": true
-  },
-  {
-   "club": "liverpool",
-   "tegen": "Leeds United",
-   "comp": "Premier League",
-   "aftrap": "2026-12-12T16:00",
-   "fases": [],
-   "nu": false,
-   "info": true,
-   "noot": "Verkoopstatus niet getoond; kaarten zijn alleen voor leden (All Red).",
-   "bron": "https://www.liverpoolfc.com/tickets",
-   "auto": true
-  },
-  {
    "club": "liverpool",
    "tegen": "Bournemouth",
    "comp": "League Cup",
@@ -3546,6 +3406,18 @@
    "tegen": "Crystal Palace",
    "comp": "Premier League",
    "aftrap": "2027-01-16T16:00",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Verkoopstatus niet getoond; kaarten zijn alleen voor leden (All Red).",
+   "bron": "https://www.liverpoolfc.com/tickets",
+   "auto": true
+  },
+  {
+   "club": "liverpool",
+   "tegen": "RC Lens",
+   "comp": "Champions League",
+   "aftrap": "2027-01-27T21:00",
    "fases": [],
    "nu": false,
    "info": true,
@@ -3934,19 +3806,6 @@
   },
   {
    "club": "villarreal",
-   "tegen": "Rayo Vallecano",
-   "comp": "La Liga",
-   "aftrap": "2026-12-12T16:15",
-   "fases": [],
-   "nu": true,
-   "info": false,
-   "noot": "Verkoop is open (startmoment niet getoond).",
-   "bron": "https://villarrealcf.es/es/venta-de-entradas/",
-   "auto": true,
-   "eerst_nu": "2026-11-23"
-  },
-  {
-   "club": "villarreal",
    "tegen": "Sevilla",
    "comp": "La Liga",
    "aftrap": "2027-01-03T14:00",
@@ -4013,6 +3872,18 @@
    "tegen": "Newcastle United",
    "comp": "Premier League",
    "aftrap": "2027-01-03T15:00",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Kaarten voor leden; zie de ticketsite van Chelsea voor het verkoopmoment.",
+   "bron": "https://www.chelseafc.com/en/tickets/mens-tickets",
+   "auto": true
+  },
+  {
+   "club": "chelsea",
+   "tegen": "Sunderland",
+   "comp": "Premier League",
+   "aftrap": "2027-01-16T16:00",
    "fases": [],
    "nu": false,
    "info": true,
@@ -4567,72 +4438,6 @@
    "info": false,
    "noot": "De club noemt alleen de dagen, geen uren. Kaarten zijn er alleen voor leden.",
    "bron": "https://www.evertonfc.com/tickets/on-sale-dates",
-   "auto": true
-  },
-  {
-   "club": "bournemouth",
-   "tegen": "Aston Villa",
-   "comp": "Premier League",
-   "aftrap": "2027-01-02T18:30",
-   "fases": [
-    [
-     "lid",
-     "2026-11-24T11:00",
-     "Leden met 28+ thuispunten"
-    ],
-    [
-     "lid",
-     "2026-11-26T11:00",
-     "Leden met 22+ thuispunten"
-    ],
-    [
-     "lid",
-     "2026-11-29T11:00",
-     "Leden met 16+ thuispunten"
-    ],
-    [
-     "lid",
-     "2026-12-01T11:00",
-     "Leden met Cherry Tuesday (1+ thuispunten)"
-    ]
-   ],
-   "nu": false,
-   "info": false,
-   "noot": "De verkoop gaat per niveau van thuispunten (loyaliteitspunten).",
-   "bron": "https://www.afcb.co.uk/news/2026/november/23/ticket-points-drop-information-aston-villa-h/",
-   "auto": true
-  },
-  {
-   "club": "bournemouth",
-   "tegen": "Coventry City",
-   "comp": "Premier League",
-   "aftrap": "2026-12-19T16:00",
-   "fases": [
-    [
-     "lid",
-     "2026-11-03T11:00",
-     "Leden met 27+ thuispunten"
-    ],
-    [
-     "lid",
-     "2026-11-05T11:00",
-     "Leden met 21+ thuispunten"
-    ],
-    [
-     "lid",
-     "2026-11-08T11:00",
-     "Leden met 15+ thuispunten"
-    ],
-    [
-     "lid",
-     "2026-11-10T11:00",
-     "Leden met Cherry Tuesday (1+ thuispunten)"
-    ]
-   ],
-   "nu": false,
-   "info": false,
-   "noot": "De verkoop gaat per niveau van thuispunten (loyaliteitspunten).",
-   "bron": "https://www.afcb.co.uk/news/2026/november/02/ticket---points-drop-information--coventry-city--h-/",
    "auto": true
   },
   {
@@ -5338,18 +5143,6 @@
   },
   {
    "club": "como",
-   "tegen": "Bologna FC 1909",
-   "comp": "Serie A",
-   "aftrap": "2026-12-12T20:45",
-   "fases": [],
-   "nu": true,
-   "info": false,
-   "noot": "Losse tickets zijn te koop (startmoment niet getoond).",
-   "bron": "https://comofootball.com/en/fixtures-and-results/match-detail/como-vs-bologna-dec-13-2026/",
-   "auto": true
-  },
-  {
-   "club": "como",
    "tegen": "US Lecce",
    "comp": "Serie A",
    "aftrap": "2027-01-03T15:00",
@@ -5728,22 +5521,21 @@
   },
   {
    "club": "cagliari",
-   "tegen": "Venezia",
-   "comp": "Serie A",
-   "aftrap": "2026-12-12T15:00",
-   "fases": [],
-   "nu": true,
-   "info": false,
-   "noot": "Kaartverkoop is open (startmoment niet vermeld).",
-   "bron": "https://cagliaricalcio.com/en/tickets/",
-   "auto": true,
-   "eerst_nu": "2026-12-11"
-  },
-  {
-   "club": "cagliari",
    "tegen": "Genoa",
    "comp": "Serie A",
    "aftrap": "2027-01-02T12:30",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Verkoop start binnenkort; datum nog niet bekend.",
+   "bron": "https://cagliaricalcio.com/en/tickets/",
+   "auto": true
+  },
+  {
+   "club": "cagliari",
+   "tegen": "Sassuolo",
+   "comp": "Serie A",
+   "aftrap": "2027-01-11T18:30",
    "fases": [],
    "nu": false,
    "info": true,
@@ -5753,9 +5545,9 @@
   },
   {
    "club": "cagliari",
-   "tegen": "Sassuolo",
+   "tegen": "Como",
    "comp": "Serie A",
-   "aftrap": "2027-01-11T18:30",
+   "aftrap": "2027-01-17T20:45",
    "fases": [],
    "nu": false,
    "info": true,
@@ -6264,25 +6056,6 @@
   },
   {
    "club": "hsv",
-   "tegen": "FC Schalke 04",
-   "comp": "Bundesliga",
-   "aftrap": "2026-12-11T20:30",
-   "fases": [
-    [
-     "lid",
-     "2026-11-10T10:00",
-     "Ledenvoorverkoop"
-    ]
-   ],
-   "nu": true,
-   "info": false,
-   "noot": "De ledenvoorverkoop is nu open.",
-   "bron": "https://www.hsv.de/en/tickets/infos",
-   "auto": true,
-   "eerst_nu": "2026-11-17"
-  },
-  {
-   "club": "hsv",
    "tegen": "Bayer 04 Leverkusen",
    "comp": "Bundesliga",
    "aftrap": "2027-01-10T17:30",
@@ -6396,18 +6169,6 @@
    "bron": "https://www.psv.nl/ticketinfo/veelgestelde-vragen/informatie-league-phase-uefa-champions-league-2026-2027",
    "auto": true,
    "eerst_nu": "2026-11-13"
-  },
-  {
-   "club": "koeln",
-   "tegen": "RB Leipzig",
-   "comp": "Bundesliga",
-   "aftrap": "2026-12-12T15:30",
-   "fases": [],
-   "nu": false,
-   "info": true,
-   "noot": "",
-   "bron": "https://fc.de/mannschaften/maenner/spielplan",
-   "auto": true
   },
   {
    "club": "koeln",
@@ -7819,18 +7580,6 @@
   },
   {
    "club": "psg",
-   "tegen": "Paris FC",
-   "comp": "Ligue 1",
-   "aftrap": "2026-12-12T17:15",
-   "fases": [],
-   "nu": true,
-   "info": false,
-   "noot": "Verkoop is open (startmoment niet getoond).",
-   "bron": "https://billetterie.psg.fr/en/schedule (handmatig)",
-   "auto": true
-  },
-  {
-   "club": "psg",
    "tegen": "Finaliste",
    "comp": "Coupe Intercontinentale de la FIFA",
    "aftrap": "2026-12-16T19:00",
@@ -8013,11 +7762,11 @@
    "club": "union-sg",
    "tegen": "Beveren",
    "comp": "Jupiler Pro League",
-   "aftrap": "2027-01-23",
+   "aftrap": "2027-01-24T16:00",
    "fases": [],
    "nu": false,
    "info": true,
-   "noot": "Nog niet in de verkoop. Aanvangstijd nog niet bevestigd.",
+   "noot": "Nog niet in de verkoop.",
    "bron": "https://rusg.brussels/nl/kalender?calendar-filter=869&ranking-filter=867",
    "auto": true
   },
@@ -8025,11 +7774,11 @@
    "club": "union-sg",
    "tegen": "Sint-Truiden",
    "comp": "Jupiler Pro League",
-   "aftrap": "2027-02-06",
+   "aftrap": "2027-02-07T16:00",
    "fases": [],
    "nu": false,
    "info": true,
-   "noot": "Nog niet in de verkoop. Aanvangstijd nog niet bevestigd.",
+   "noot": "Nog niet in de verkoop.",
    "bron": "https://rusg.brussels/nl/kalender?calendar-filter=869&ranking-filter=867",
    "auto": true
   },
@@ -8037,11 +7786,11 @@
    "club": "union-sg",
    "tegen": "Westerlo",
    "comp": "Jupiler Pro League",
-   "aftrap": "2027-02-20",
+   "aftrap": "2027-02-21T13:30",
    "fases": [],
    "nu": false,
    "info": true,
-   "noot": "Nog niet in de verkoop. Aanvangstijd nog niet bevestigd.",
+   "noot": "Nog niet in de verkoop.",
    "bron": "https://rusg.brussels/nl/kalender?calendar-filter=869&ranking-filter=867",
    "auto": true
   },
@@ -8049,11 +7798,11 @@
    "club": "union-sg",
    "tegen": "Standard Luik",
    "comp": "Jupiler Pro League",
-   "aftrap": "2027-03-06",
+   "aftrap": "2027-03-07T18:30",
    "fases": [],
    "nu": false,
    "info": true,
-   "noot": "Nog niet in de verkoop. Aanvangstijd nog niet bevestigd.",
+   "noot": "Nog niet in de verkoop.",
    "bron": "https://rusg.brussels/nl/kalender?calendar-filter=869&ranking-filter=867",
    "auto": true
   },
@@ -8849,28 +8598,124 @@
    "auto": true
   },
   {
-   "club": "ipswich-town",
-   "tegen": "Newcastle United",
-   "comp": "Premier League",
-   "aftrap": "2026-12-12T16:00",
+   "club": "genk",
+   "tegen": "Lommel SK",
+   "comp": "Jupiler Pro League",
+   "aftrap": "2026-12-27T16:00",
    "fases": [],
-   "nu": false,
-   "info": true,
-   "noot": "Verkoopinfo volgt: de club heeft de kaartverkoop voor deze wedstrijd nog niet bekendgemaakt.",
-   "bron": "",
-   "fx": true
+   "nu": true,
+   "info": false,
+   "noot": "Verkoop is open (startmoment niet getoond).",
+   "bron": "https://www.krcgenk.be/nl/kalender/wedstrijdkalender",
+   "auto": true
   },
   {
-   "club": "fulham",
-   "tegen": "Brentford",
-   "comp": "Premier League",
-   "aftrap": "2026-12-12T16:00",
+   "club": "genk",
+   "tegen": "Zulte Waregem",
+   "comp": "Jupiler Pro League",
+   "aftrap": "2027-01-24T19:15",
    "fases": [],
    "nu": false,
    "info": true,
-   "noot": "Verkoopinfo volgt: de club heeft de kaartverkoop voor deze wedstrijd nog niet bekendgemaakt.",
-   "bron": "",
-   "fx": true
+   "noot": "Nog niet in de verkoop.",
+   "bron": "https://www.krcgenk.be/nl/kalender/wedstrijdkalender",
+   "auto": true
+  },
+  {
+   "club": "genk",
+   "tegen": "Antwerp",
+   "comp": "Jupiler Pro League",
+   "aftrap": "2027-02-07T13:30",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Nog niet in de verkoop.",
+   "bron": "https://www.krcgenk.be/nl/kalender/wedstrijdkalender",
+   "auto": true
+  },
+  {
+   "club": "genk",
+   "tegen": "Union SG",
+   "comp": "Jupiler Pro League",
+   "aftrap": "2027-02-28T13:30",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Nog niet in de verkoop.",
+   "bron": "https://www.krcgenk.be/nl/kalender/wedstrijdkalender",
+   "auto": true
+  },
+  {
+   "club": "genk",
+   "tegen": "Sint-Truiden",
+   "comp": "Jupiler Pro League",
+   "aftrap": "2027-03-14T13:30",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Nog niet in de verkoop.",
+   "bron": "https://www.krcgenk.be/nl/kalender/wedstrijdkalender",
+   "auto": true
+  },
+  {
+   "club": "genk",
+   "tegen": "Anderlecht",
+   "comp": "Jupiler Pro League",
+   "aftrap": "2027-04-03",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Nog niet in de verkoop. Aanvangstijd nog niet bevestigd.",
+   "bron": "https://www.krcgenk.be/nl/kalender/wedstrijdkalender",
+   "auto": true
+  },
+  {
+   "club": "genk",
+   "tegen": "Club Brugge",
+   "comp": "Jupiler Pro League",
+   "aftrap": "2027-04-17",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Nog niet in de verkoop. Aanvangstijd nog niet bevestigd.",
+   "bron": "https://www.krcgenk.be/nl/kalender/wedstrijdkalender",
+   "auto": true
+  },
+  {
+   "club": "genk",
+   "tegen": "Charleroi",
+   "comp": "Jupiler Pro League",
+   "aftrap": "2027-04-24",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Nog niet in de verkoop. Aanvangstijd nog niet bevestigd.",
+   "bron": "https://www.krcgenk.be/nl/kalender/wedstrijdkalender",
+   "auto": true
+  },
+  {
+   "club": "genk",
+   "tegen": "Cercle Brugge",
+   "comp": "Jupiler Pro League",
+   "aftrap": "2027-05-08",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Nog niet in de verkoop. Aanvangstijd nog niet bevestigd.",
+   "bron": "https://www.krcgenk.be/nl/kalender/wedstrijdkalender",
+   "auto": true
+  },
+  {
+   "club": "genk",
+   "tegen": "Mechelen",
+   "comp": "Jupiler Pro League",
+   "aftrap": "2027-05-22",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Nog niet in de verkoop. Aanvangstijd nog niet bevestigd.",
+   "bron": "https://www.krcgenk.be/nl/kalender/wedstrijdkalender",
+   "auto": true
   },
   {
    "club": "arsenal",
@@ -8997,18 +8842,6 @@
    "tegen": "Everton",
    "comp": "Premier League",
    "aftrap": "2027-01-16T13:30",
-   "fases": [],
-   "nu": false,
-   "info": true,
-   "noot": "Verkoopinfo volgt: de club heeft de kaartverkoop voor deze wedstrijd nog niet bekendgemaakt.",
-   "bron": "",
-   "fx": true
-  },
-  {
-   "club": "chelsea",
-   "tegen": "Sunderland",
-   "comp": "Premier League",
-   "aftrap": "2027-01-16T16:00",
    "fases": [],
    "nu": false,
    "info": true,
@@ -9485,18 +9318,6 @@
    "fx": true
   },
   {
-   "club": "gladbach",
-   "tegen": "Eintracht Frankfurt",
-   "comp": "Bundesliga",
-   "aftrap": "2026-12-12T18:30",
-   "fases": [],
-   "nu": false,
-   "info": true,
-   "noot": "Verkoopinfo volgt: de club heeft de kaartverkoop voor deze wedstrijd nog niet bekendgemaakt.",
-   "bron": "",
-   "fx": true
-  },
-  {
    "club": "bayern",
    "tegen": "Werder Bremen",
    "comp": "Bundesliga",
@@ -9907,18 +9728,6 @@
   {
    "club": "parma",
    "tegen": "Inter",
-   "comp": "Serie A",
-   "aftrap": "2027-01-17",
-   "fases": [],
-   "nu": false,
-   "info": true,
-   "noot": "Verkoopinfo volgt: de club heeft de kaartverkoop voor deze wedstrijd nog niet bekendgemaakt. Aanvangstijd nog niet bevestigd.",
-   "bron": "",
-   "fx": true
-  },
-  {
-   "club": "cagliari",
-   "tegen": "Como 1907",
    "comp": "Serie A",
    "aftrap": "2027-01-17",
    "fases": [],
@@ -11069,18 +10878,6 @@
    "fx": true
   },
   {
-   "club": "liverpool",
-   "tegen": "RC Lens",
-   "comp": "Champions League",
-   "aftrap": "2027-01-27T21:00",
-   "fases": [],
-   "nu": false,
-   "info": true,
-   "noot": "Verkoopinfo volgt: de club heeft de kaartverkoop voor deze wedstrijd nog niet bekendgemaakt.",
-   "bron": "",
-   "fx": true
-  },
-  {
    "club": "arsenal",
    "tegen": "Sabah FK",
    "comp": "Champions League",
@@ -11621,13 +11418,25 @@
    ]
   ]
  },
- "bijgewerkt": "2026-12-11",
+ "bijgewerkt": "2026-12-12",
  "SCHATTING": {
   "union": {
    "n": 1,
    "mediaan": 9,
    "min": 9,
    "max": 9
+  },
+  "elche": {
+   "n": 1,
+   "mediaan": 18,
+   "min": 18,
+   "max": 18
+  },
+  "mancity": {
+   "n": 4,
+   "mediaan": 49,
+   "min": 19,
+   "max": 73
   },
   "nec": {
    "n": 1,
@@ -11642,9 +11451,9 @@
    "max": 60
   },
   "utrecht": {
-   "n": 2,
+   "n": 1,
    "mediaan": 31,
-   "min": 30,
+   "min": 31,
    "max": 31
   },
   "sparta": {
@@ -11652,12 +11461,6 @@
    "mediaan": 46,
    "min": 45,
    "max": 46
-  },
-  "heerenveen": {
-   "n": 1,
-   "mediaan": 22,
-   "min": 22,
-   "max": 22
   },
   "cambuur": {
    "n": 1,
@@ -11706,12 +11509,6 @@
    "mediaan": 19,
    "min": 19,
    "max": 19
-  },
-  "elche": {
-   "n": 1,
-   "mediaan": 18,
-   "min": 18,
-   "max": 18
   },
   "osasuna": {
    "n": 1,
@@ -11767,12 +11564,6 @@
    "min": 59,
    "max": 85
   },
-  "mancity": {
-   "n": 4,
-   "mediaan": 49,
-   "min": 19,
-   "max": 73
-  },
   "juventus": {
    "n": 3,
    "mediaan": 55,
@@ -11786,9 +11577,9 @@
    "max": 113
   },
   "villarreal": {
-   "n": 4,
+   "n": 3,
    "mediaan": 44,
-   "min": 19,
+   "min": 30,
    "max": 55
   },
   "frankfurt": {
@@ -11815,16 +11606,10 @@
    "min": 31,
    "max": 48
   },
-  "cagliari": {
-   "n": 1,
-   "mediaan": 1,
-   "min": 1,
-   "max": 1
-  },
   "hsv": {
-   "n": 4,
+   "n": 3,
    "mediaan": 46,
-   "min": 24,
+   "min": 45,
    "max": 46
   },
   "psv": {
