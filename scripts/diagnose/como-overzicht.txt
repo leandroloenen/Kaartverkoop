@@ -83,11 +83,11 @@ https://comofootball.com/en/documenti-societari/
 hoofdpagina: 200 https://comofootball.com/en/fixtures-and-results/ server=cloudflare cf-ray=ja inhoud=text/html;charset=utf-8
 eindadres: https://comofootball.com/en/fixtures-and-results/
 titel: Fixtures and Results | Como 1907 Official Site
-lengte html: 2482254 tekens; frames: 10
+lengte html: 2485353 tekens; frames: 11
 xhr/fetch: 200 GET https://consentcdn.cookiebot.com/consentconfig/ac346c94-d304-4361-91e6-aaf7947e3940/settings.json (application/json)
-xhr/fetch: 200 POST https://pagead2.googlesyndication.com/ccm/collect?rcb=3&frm=0&apvc=1&ae=g&en=page_view&dl=https%3A%2F%2Fcomofootball.com%2Fen%2Ffixtures-and (-)
-xhr/fetch: 204 POST https://www.google-analytics.com/g/collect?v=2&tid=G-51DWY9YY54&gtm=45je6c91v9209098452za20ozb9173166893zd9173166893xf1&_p=1797108292936&gcs (text/plain)
-xhr/fetch: 204 POST https://www.google-analytics.com/g/collect?v=2&tid=G-8DDZDVHN2J&gtm=45je6c91v9209098452za20ozb9173166893zd9173166893xf1&_p=1797108292936&gcs (text/plain)
+xhr/fetch: 200 POST https://pagead2.googlesyndication.com/ccm/collect?rcb=5&frm=0&apvc=1&ae=g&en=page_view&dl=https%3A%2F%2Fcomofootball.com%2Fen%2Ffixtures-and (-)
+xhr/fetch: 204 POST https://www.google-analytics.com/g/collect?v=2&tid=G-51DWY9YY54&gtm=45je6c91v9209098452za20ozb9173166893zd9173166893xf1&_p=1797192170958&gcs (text/plain)
+xhr/fetch: 204 POST https://www.google-analytics.com/g/collect?v=2&tid=G-8DDZDVHN2J&gtm=45je6c91v9209098452za20ozb9173166893zd9173166893xf1&_p=1797192170958&gcs (text/plain)
 xhr/fetch: 204 POST https://comofootball.com/cdn-cgi/rum? (text/plain)
 xhr/fetch: 200 GET https://comofootball.com/api/redirects (application/json)
 xhr/fetch: 200 GET https://comofootball.com/api/forms/df0b7551-6c71-48e8-88b0-46cc0577b198 (application/json)
@@ -98,20 +98,16 @@ xhr/fetch: 200 GET https://comofootball.com/api/fixtures/reference (application/
 xhr/fetch: 200 GET https://comofootball.com/api/fixtures/reference (application/json)
 xhr/fetch: 200 GET https://comofootball.com/api/fixtures/reference (application/json)
 xhr/fetch: 200 GET https://comofootball.com/api/fixtures/reference (application/json)
-xhr/fetch: 200 GET https://comofootball.com/api/statsbomb-seasons?competitionId=12 (application/json)
 xhr/fetch: 200 GET https://comofootball.com/api/font-settings (application/json)
+xhr/fetch: 200 GET https://comofootball.com/api/statsbomb-seasons?competitionId=12 (application/json)
 xhr/fetch: 200 GET https://comofootball.com/api/fixtures?teamType=1 (application/json)
 xhr/fetch: 200 GET https://comofootball.com/api/statsbomb?seasonId=351&competitionId=16 (application/json)
 xhr/fetch: 200 GET https://comofootball.com/api/statsbomb?seasonId=351&competitionId=12 (application/json)
+xhr/fetch: 204 POST https://www.google-analytics.com/g/collect?v=2&tid=G-K2ECMCJBFQ&gtm=45je6c91v894627690za208zb9173166893zd9173166893xf1&_p=1797192170958&gcs= (text/plain)
 xhr/fetch: 200 GET https://comofootball.com/api/statsbomb?seasonId=351&competitionId=16 (application/json)
-xhr/fetch: 204 POST https://www.google-analytics.com/g/collect?v=2&tid=G-K2ECMCJBFQ&gtm=45je6c91v894627690za208zb9173166893zd9173166893xf1&_p=1797108292936&gcs= (text/plain)
-xhr/fetch: 200 GET https://comofootball.com/api/statsbomb?seasonId=351&competitionId=12 (application/json)
 mislukt: https://www.googletagmanager.com/gtag/js?id=G-51DWY9YY54&cx=c&gtm=4e6c91 -> net::ERR_BLOCKED_BY_ORB
 mislukt: https://cdn.jsdelivr.net/npm/meta-capi-param-builder-clientjs/dist/clientParamBuilder.bundle.js -> csp
 mislukt: https://unpkg.com/meta-capi-param-builder-clientjs/dist/clientParamBuilder.bundle.js -> csp
-mislukt: https://comofootball.com/api/fixtures/reference -> net::ERR_ABORTED
-mislukt: https://comofootball.com/api/fixtures/reference -> net::ERR_ABORTED
-mislukt: https://comofootball.com/api/forms/df0b7551-6c71-48e8-88b0-46cc0577b198 -> net::ERR_ABORTED
 mislukt: https://comofootball.com/_nuxt/builds/meta/ede4d3c7-5760-467d-b36e-b1f1406569c8.json -> net::ERR_ABORTED
 mislukt: https://secure.widget.cloud.opta.net/subscriptions/v3_1c9d5fd7bf27fd0c67f00116cebc2ce2.json -> net::ERR_BLOCKED_BY_ORB
 console-fout: Loading the script 'https://cdn.jsdelivr.net/npm/meta-capi-param-builder-clientjs/dist/clientParamBuilder.bundle.js' violates the following Content Se

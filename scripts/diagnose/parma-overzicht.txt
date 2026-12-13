@@ -46,6 +46,7 @@ https://shop.parmacalcio1913.com/?utm_source=sito_ParmaCalcio1913&utm_medium=men
 https://shop.parmacalcio1913.com/it/
 https://www.parmacalcio1913.com/tardini-card-2/
 https://www.parmacalcio1913.com/biglietteria/accrediti/
+https://www.parmacalcio1913.com/news/serie-a-women-athora-como-1907-parma-1-1
 https://www.parmacalcio1913.com/news/serie-a-enilive-i-convocati-per-parma-fiorentina
 https://www.parmacalcio1913.com/news/serie-a-women-como-1907-parma-23-convocate
 https://www.parmacalcio1913.com/news/primavera-1-lallenatore-nicola-corrent-una-sconfitta-che-ci-lascia-amarezza
@@ -54,7 +55,6 @@ https://www.parmacalcio1913.com/news/le-parole-di-alberto-gilardino-alla-vigilia
 https://www.parmacalcio1913.com/news/como-1907-parma-women-sottili-il-nostro-obiettivo-e-continuare-a-migliorare
 https://www.parmacalcio1913.com/news/il-parma-calcio-in-visita-allospedale-dei-bambini-pietro-barilla-per-portare-i-doni-ai-piccoli-pazienti
 https://www.parmacalcio1913.com/news/una-visione-per-il-futuro-dello-stadio-ennio-tardini
-https://www.parmacalcio1913.com/news/parma-special-un-pranzo-di-natale-allinsegna-della-condivisione-da-doppio-malto
 https://www.credit-agricole.it/
 https://www.admiralbet.news/
 https://www.moby.it/
@@ -85,7 +85,7 @@ https://wpml.org/troubleshooting/site-keys/?utm_source=wpml-plugin&utm_medium=no
 hoofdpagina: 200 https://www.parmacalcio1913.com/news/ server=nginx cf-ray=nee inhoud=text/html; charset=UTF-8
 eindadres: https://www.parmacalcio1913.com/news/
 titel: News | Parma Calcio 1913
-lengte html: 1902062 tekens; frames: 4
+lengte html: 1902550 tekens; frames: 4
 xhr/fetch: 200 GET https://www.parmacalcio1913.com/wp-content/uploads/2023/04/parma_logo.svg (image/svg+xml)
 xhr/fetch: 200 GET https://www.parmacalcio1913.com/assets/img/icons/ico_user.svg (image/svg+xml)
 xhr/fetch: 200 GET https://www.parmacalcio1913.com/assets/img/icons/ico_search.svg (image/svg+xml)
@@ -93,10 +93,10 @@ xhr/fetch: 200 GET https://www.parmacalcio1913.com/assets/img/icons/ico_user.svg
 xhr/fetch: 200 GET https://www.parmacalcio1913.com/assets/img/icons/ico_search.svg (image/svg+xml)
 xhr/fetch: 200 GET https://www.parmacalcio1913.com/wp-content/uploads/2023/04/parma_logo.svg (image/svg+xml)
 xhr/fetch: 200 GET https://www.parmacalcio1913.com/wp-content/uploads/2023/04/parma_logo.svg (image/svg+xml)
-xhr/fetch: 200 GET https://www.parmacalcio1913.com/wp-content/plugins/sitepress-multilingual-cms/res/flags/en.svg (image/svg+xml)
-xhr/fetch: 204 POST https://analytics.google.com/g/collect?v=2&tid=G-8Q27NB5ZWT&gtm=45je6c91v9170965413za20ozb9166172581zd9166172581xf1&_p=1797108223184&_gaz=1& (text/plain)
 xhr/fetch: 200 GET https://www.parmacalcio1913.com/wp-content/plugins/sitepress-multilingual-cms/res/flags/it.svg (image/svg+xml)
-xhr/fetch: 204 POST https://analytics.google.com/g/collect?v=2&tid=G-T1TJG4ELHC&gtm=45je6c91v9134465659za20ozb9166172581zd9166172581xf1&_p=1797108223184&_gaz=1& (text/plain)
-xhr/fetch: 204 POST https://analytics.google.com/g/collect?v=2&tid=G-SQSL7KQTXN&gtm=45je6c91v9134495335za20ozb9166172581zd9166172581xf1&_p=1797108223184&_gaz=1& (text/plain)
+xhr/fetch: 200 GET https://www.parmacalcio1913.com/wp-content/plugins/sitepress-multilingual-cms/res/flags/en.svg (image/svg+xml)
+xhr/fetch: 204 POST https://analytics.google.com/g/collect?v=2&tid=G-8Q27NB5ZWT&gtm=45je6c91h1v9170965413za20ozb9166172581zd9166172581xf1&_p=1797192065177&_gaz= (text/plain)
+xhr/fetch: 204 POST https://analytics.google.com/g/collect?v=2&tid=G-SQSL7KQTXN&gtm=45je6c91h1v9134495335za20ozb9166172581zd9166172581xf1&_p=1797192065177&_gaz= (text/plain)
+xhr/fetch: 204 POST https://analytics.google.com/g/collect?v=2&tid=G-T1TJG4ELHC&gtm=45je6c91h1v9134465659za20ozb9166172581zd9166172581xf1&_p=1797192065177&_gaz= (text/plain)
 console-fout: requestStorageAccess: Permission denied.
 begin html: <!DOCTYPE html><html lang="it"><head><meta http-equiv="origin-trial" content="A7vZI3v+Gz7JfuRolKNM4Aff6zaGuT7X0mf3wtoZTnKv6497cVMnhy03KDqX7kBz/q/iidW7srW31oQbBt4VhgoAAACUeyJvcmlnaW4iOiJodHRwczovL3d3dy5nb29nbGUuY29tOjQ0MyIsImZlYXR1cmUiOiJEaXNhYmxlVGhpcmRQYXJ0eVN0b3JhZ2VQYXJ0aXRpb25pbmczIiwiZXhwaXJ5IjoxNzU3OTgwODAwLCJpc1N1YmRvbWFpbiI6dHJ1ZSwiaXNUaGlyZFBhcnR5Ijp0cnVlfQ==">			<script type="text/javascript" async="" src="https://analytics.tiktok.com/i18n/pixel/static/identify_f7846436.js"></script><s
