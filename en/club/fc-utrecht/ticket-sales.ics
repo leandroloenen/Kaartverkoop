@@ -7,4 +7,22 @@ X-WR-CALNAME:Ticket sales FC Utrecht
 X-WR-TIMEZONE:Europe/Amsterdam
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:utrecht-2027-01-17-vrij-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20261216T083000Z
+DTEND:20261216T084500Z
+SUMMARY:Ticket sale FC Utrecht – FC Twente: Sales start (audience not sta
+ ted)
+DESCRIPTION:Sales start (audience not stated). FC Utrecht – FC Twente (Er
+ edivisie\, Sunday 17 January 2027 at 12:15). https://footballticketscout.c
+ om/en/club/fc-utrecht/
+URL:https://footballticketscout.com/en/club/fc-utrecht/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ticket sale FC Utrecht – FC Twente: Sales start (audience not
+  stated)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
 END:VCALENDAR

@@ -7,4 +7,22 @@ X-WR-CALNAME:Kaartverkoop FC Utrecht
 X-WR-TIMEZONE:Europe/Amsterdam
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:utrecht-2027-01-17-vrij-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20261216T083000Z
+DTEND:20261216T084500Z
+SUMMARY:Kaartverkoop FC Utrecht – FC Twente: Start verkoop (doelgroep nie
+ t vermeld)
+DESCRIPTION:Start verkoop (doelgroep niet vermeld). FC Utrecht – FC Twent
+ e (Eredivisie\, zondag 17 januari 2027 om 12:15). https://footballticketsc
+ out.com/club/fc-utrecht/
+URL:https://footballticketscout.com/club/fc-utrecht/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop FC Utrecht – FC Twente: Start verkoop (doelgroep
+  niet vermeld)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
 END:VCALENDAR

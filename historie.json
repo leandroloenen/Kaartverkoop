@@ -496,6 +496,15 @@
 "fases": [],
 "tegen": "Osasuna"
 },
+"barcelona|2027-05-22|Málaga": {
+"aftrap": "2027-05-22",
+"club": "barcelona",
+"comp": "La Liga",
+"eerst_gezien": "2026-12-14",
+"eerst_nu": "2026-12-14",
+"fases": [],
+"tegen": "Málaga"
+},
 "benfica|2026-12-10|OFI Crete": {
 "aftrap": "2026-12-10T21:00",
 "club": "benfica",
@@ -726,6 +735,31 @@
 ]
 ],
 "tegen": "Crystal Palace"
+},
+"brentford|2027-01-10|Hull City": {
+"aftrap": "2027-01-10T15:30",
+"club": "brentford",
+"comp": "Fa Cup",
+"eerst_gezien": "2026-12-14",
+"eerst_nu": "2026-12-14",
+"fases": [
+[
+"seizoen",
+"2026-12-14T16:00",
+"Premium seat holders complimentary seat"
+],
+[
+"seizoen",
+"2026-12-15T15:00",
+"All members, season ticket holders & premium seat holders (up to six tickets per account)"
+],
+[
+"vrij",
+"2026-12-16T15:00",
+"General sale (up to six tickets per account)"
+]
+],
+"tegen": "Hull City"
 },
 "brighton|2027-01-23|Manchester City": {
 "aftrap": "2027-01-23T21:00",
@@ -1502,6 +1536,15 @@
 "fases": [],
 "tegen": "Athletic Club"
 },
+"deportivo|2026-12-20|Real Madrid CF": {
+"aftrap": "2026-12-20T21:00",
+"club": "deportivo",
+"comp": "La Liga",
+"eerst_gezien": "2026-12-14",
+"eerst_nu": "2026-12-14",
+"fases": [],
+"tegen": "Real Madrid CF"
+},
 "elche|2026-12-11|Sevilla FC": {
 "aftrap": "2026-12-11T21:00",
 "club": "elche",
@@ -1790,6 +1833,11 @@
 [
 "vrij",
 "2026-12-09T12:59",
+"Start verkoop (doelgroep niet vermeld)"
+],
+[
+"vrij",
+"2026-12-16T12:59",
 "Start verkoop (doelgroep niet vermeld)"
 ]
 ],
@@ -2722,6 +2770,21 @@
 ],
 "tegen": "Borussia Dortmund"
 },
+"hull-city|2026-12-14|Home Mkm Stadium Hull City 2 Tottenham Hotspur 0 Spurs Are Coming To The Mkm Stadium! The Tigers Are Set For Another Huge Premier League Occasion As Tottenham Hotspur Head To East Yorkshire On Monday 14 December, With Hull City Ready To Take On The North London Side Under The Lights At The Mkm Stadium. Tickets For The Fixture Will Go On Sale From Tuesday 3 November At 9:30Am, With The Match Designated As A Category A Fixture. Supporters Looking To Get Behind Sergej Jakirović'S Side Can Secure Their Seats, With Tickets Exclusively Available To Supporters Who Hold A 2026/27 Membership, Or Those Who Purchased Tickets For Any Hull City": {
+"aftrap": "2026-12-14T21:00",
+"club": "hull-city",
+"comp": "Premier League",
+"eerst_gezien": "2026-12-14",
+"eerst_nu": null,
+"fases": [
+[
+"lid",
+"2026-11-03T10:30",
+"Leden en supporters met aankoopgeschiedenis (max. 2 tickets)"
+]
+],
+"tegen": "Home Mkm Stadium Hull City 2 Tottenham Hotspur 0 Spurs Are Coming To The Mkm Stadium! The Tigers Are Set For Another Huge Premier League Occasion As Tottenham Hotspur Head To East Yorkshire On Monday 14 December, With Hull City Ready To Take On The North London Side Under The Lights At The Mkm Stadium. Tickets For The Fixture Will Go On Sale From Tuesday 3 November At 9:30Am, With The Match Designated As A Category A Fixture. Supporters Looking To Get Behind Sergej Jakirović'S Side Can Secure Their Seats, With Tickets Exclusively Available To Supporters Who Hold A 2026/27 Membership, Or Those Who Purchased Tickets For Any Hull City"
+},
 "hull-city|2026-12-14|Tottenham Hotspur": {
 "aftrap": "2026-12-14T21:00",
 "club": "hull-city",
@@ -2751,6 +2814,21 @@
 ]
 ],
 "tegen": "Leeds United"
+},
+"hull-city|2027-01-16|Arsenal": {
+"aftrap": "2027-01-16T16:00",
+"club": "hull-city",
+"comp": "Premier League",
+"eerst_gezien": "2026-12-14",
+"eerst_nu": null,
+"fases": [
+[
+"lid",
+"2026-12-15T10:30",
+"Leden en supporters met aankoopgeschiedenis (max. 2 tickets)"
+]
+],
+"tegen": "Arsenal"
 },
 "inter|2026-12-13|Torino": {
 "aftrap": "2026-12-13T14:00",
@@ -3344,7 +3422,13 @@
 "comp": "Bundesliga",
 "eerst_gezien": "2026-12-03",
 "eerst_nu": "2026-11-08",
-"fases": [],
+"fases": [
+[
+"lid",
+"2027-01-11",
+"Voorverkoop (doelgroep niet vermeld)"
+]
+],
 "tegen": "Bayer 04 Leverkusen"
 },
 "leipzig|2027-03-06|FC Schalke 04": {
@@ -3785,7 +3869,7 @@
 "club": "mancity",
 "comp": "Premier League",
 "eerst_gezien": "2026-12-03",
-"eerst_nu": null,
+"eerst_nu": "2026-12-14",
 "fases": [],
 "tegen": "Tottenham Hotspur"
 },
@@ -4627,6 +4711,21 @@
 ],
 "tegen": "FC Groningen"
 },
+"sparta|2027-01-30|Telstar": {
+"aftrap": "2027-01-30T16:30",
+"club": "sparta",
+"comp": "Eredivisie",
+"eerst_gezien": "2026-12-14",
+"eerst_nu": null,
+"fases": [
+[
+"vrij",
+"2026-12-23T11:00",
+"Start verkoop (doelgroep niet vermeld)"
+]
+],
+"tegen": "Telstar"
+},
 "sporting|2026-12-04|Marítimo": {
 "aftrap": "2026-12-04T21:15",
 "club": "sporting",
@@ -5353,6 +5452,21 @@
 ]
 ],
 "tegen": "SC Heerenveen"
+},
+"utrecht|2027-01-17|FC Twente": {
+"aftrap": "2027-01-17T12:15",
+"club": "utrecht",
+"comp": "Eredivisie",
+"eerst_gezien": "2026-12-14",
+"eerst_nu": null,
+"fases": [
+[
+"vrij",
+"2026-12-16T09:30",
+"Start verkoop (doelgroep niet vermeld)"
+]
+],
+"tegen": "FC Twente"
 },
 "valencia|2026-12-19|RCD Espanyol": {
 "aftrap": "2026-12-19T16:15",

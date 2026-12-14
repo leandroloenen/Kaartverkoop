@@ -7,4 +7,22 @@ X-WR-CALNAME:Ticket sales Sparta Rotterdam
 X-WR-TIMEZONE:Europe/Amsterdam
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:sparta-2027-01-30-vrij-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20261223T100000Z
+DTEND:20261223T101500Z
+SUMMARY:Ticket sale Sparta Rotterdam – Telstar: Sales start (audience not
+  stated)
+DESCRIPTION:Sales start (audience not stated). Sparta Rotterdam – Telstar
+  (Eredivisie\, Saturday 30 January 2027 at 16:30). https://footballtickets
+ cout.com/en/club/sparta-rotterdam/
+URL:https://footballticketscout.com/en/club/sparta-rotterdam/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ticket sale Sparta Rotterdam – Telstar: Sales start (audience
+  not stated)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
 END:VCALENDAR

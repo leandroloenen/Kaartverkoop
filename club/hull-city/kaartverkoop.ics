@@ -7,4 +7,22 @@ X-WR-CALNAME:Kaartverkoop Hull City
 X-WR-TIMEZONE:Europe/Amsterdam
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:hull-city-2027-01-16-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20261215T093000Z
+DTEND:20261215T094500Z
+SUMMARY:Kaartverkoop Hull City – Arsenal: Leden en supporters met aankoop
+ geschiedenis (max. 2 tickets)
+DESCRIPTION:Leden en supporters met aankoopgeschiedenis (max. 2 tickets). H
+ ull City – Arsenal (Premier League\, zaterdag 16 januari 2027 om 16:00).
+  https://footballticketscout.com/club/hull-city/
+URL:https://footballticketscout.com/club/hull-city/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop Hull City – Arsenal: Leden en supporters met aan
+ koopgeschiedenis (max. 2 tickets)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
 END:VCALENDAR

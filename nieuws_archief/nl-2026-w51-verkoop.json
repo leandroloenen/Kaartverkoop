@@ -1,0 +1,420 @@
+[
+ {
+  "k": "crystal-palace",
+  "naam": "Crystal Palace",
+  "tegen": "Tottenham Hotspur",
+  "comp": "Premier League",
+  "aftrap": "2027-01-23",
+  "stadion": "Selhurst Park",
+  "stad": "Londen",
+  "moment": "2026-12-14",
+  "label": "Gold-leden en Season Ticket+-houders (voorrang)",
+  "waarom": [
+   "Stadsderby: beide clubs komen uit Londen.",
+   "Gespeeld in Selhurst Park (Londen)."
+  ]
+ },
+ {
+  "k": "everton",
+  "naam": "Everton",
+  "tegen": "Aston Villa",
+  "comp": "Premier League",
+  "aftrap": "2027-01-06",
+  "stadion": "Hill Dickinson Stadium",
+  "stad": "Liverpool",
+  "moment": "2026-12-14",
+  "label": "Forever Blue+ leden: loting",
+  "waarom": [
+   "Gespeeld in Hill Dickinson Stadium (Liverpool)."
+  ]
+ },
+ {
+  "k": "mainz",
+  "naam": "1. FSV Mainz 05",
+  "tegen": "TSG 1899 Hoffenheim",
+  "comp": "Bundesliga",
+  "aftrap": "2027-01-12T20:30",
+  "stadion": "Mewa Arena",
+  "stad": "Mainz",
+  "moment": "2026-12-14T10:00",
+  "label": "Freier Verkauf (max. 10 tickets)",
+  "waarom": [
+   "Ook zonder lidmaatschap te koop (vrije verkoop).",
+   "Gespeeld in Mewa Arena (Mainz)."
+  ]
+ },
+ {
+  "k": "fulham",
+  "naam": "Fulham",
+  "tegen": "Tottenham Hotspur",
+  "comp": "Premier League",
+  "aftrap": "2027-01-06T20:30",
+  "stadion": "Craven Cottage",
+  "stad": "Londen",
+  "moment": "2026-12-14T10:30",
+  "label": "Supporters met boekingsgeschiedenis",
+  "waarom": [
+   "Stadsderby: beide clubs komen uit Londen.",
+   "Te combineren met Arsenal - Brentford in Londen op dinsdag 5 januari.",
+   "Ook zonder lidmaatschap te koop (vrije verkoop).",
+   "Gespeeld in Craven Cottage (Londen)."
+  ]
+ },
+ {
+  "k": "werder-bremen",
+  "naam": "Werder Bremen",
+  "tegen": "FC Köln",
+  "comp": "Bundesliga",
+  "aftrap": "2027-02-05",
+  "stadion": "Weserstadion",
+  "stad": "Bremen",
+  "moment": "2026-12-14T10:30",
+  "label": "Bestelperiode leden opent",
+  "waarom": [
+   "Gespeeld in Weserstadion (Bremen)."
+  ]
+ },
+ {
+  "k": "leeds",
+  "naam": "Leeds United",
+  "tegen": "Manchester City",
+  "comp": "Premier League",
+  "aftrap": "2027-01-06T21:15",
+  "stadion": "Elland Road",
+  "stad": "Leeds",
+  "moment": "2026-12-14T14:00",
+  "label": "Fase 1: My Leeds Priority-leden (wie het eerst komt, het eerst)",
+  "waarom": [
+   "Gespeeld in Elland Road (Leeds)."
+  ]
+ },
+ {
+  "k": "brentford",
+  "naam": "Brentford",
+  "tegen": "Hull City",
+  "comp": "Fa Cup",
+  "aftrap": "2027-01-10T15:30",
+  "stadion": "Gtech Community Stadium",
+  "stad": "Londen",
+  "moment": "2026-12-14T16:00",
+  "label": "Season ticket holders reserved seat",
+  "waarom": [
+   "Ook zonder lidmaatschap te koop (vrije verkoop).",
+   "Gespeeld in Gtech Community Stadium (Londen)."
+  ]
+ },
+ {
+  "k": "brentford",
+  "naam": "Brentford",
+  "tegen": "Hull City",
+  "comp": "Fa Cup",
+  "aftrap": "2027-01-10T15:30",
+  "stadion": "Gtech Community Stadium",
+  "stad": "Londen",
+  "moment": "2026-12-14T16:00",
+  "label": "Premium seat holders complimentary seat",
+  "waarom": [
+   "Ook zonder lidmaatschap te koop (vrije verkoop).",
+   "Gespeeld in Gtech Community Stadium (Londen)."
+  ]
+ },
+ {
+  "k": "twente",
+  "naam": "FC Twente",
+  "tegen": "SC Cambuur",
+  "comp": "Eredivisie",
+  "aftrap": "2027-01-31T14:30",
+  "stadion": "Grolsch Veste",
+  "stad": "Enschede",
+  "moment": "2026-12-15T09:00",
+  "label": "Start verkoop (doelgroep niet vermeld)",
+  "waarom": [
+   "Ook zonder lidmaatschap te koop (vrije verkoop).",
+   "Gespeeld in Grolsch Veste (Enschede)."
+  ]
+ },
+ {
+  "k": "fulham",
+  "naam": "Fulham",
+  "tegen": "Tottenham Hotspur",
+  "comp": "Premier League",
+  "aftrap": "2027-01-06T20:30",
+  "stadion": "Craven Cottage",
+  "stad": "Londen",
+  "moment": "2026-12-15T10:30",
+  "label": "Vrije verkoop",
+  "waarom": [
+   "Stadsderby: beide clubs komen uit Londen.",
+   "Te combineren met Arsenal - Brentford in Londen op dinsdag 5 januari.",
+   "Ook zonder lidmaatschap te koop (vrije verkoop).",
+   "Gespeeld in Craven Cottage (Londen)."
+  ]
+ },
+ {
+  "k": "hull-city",
+  "naam": "Hull City",
+  "tegen": "Arsenal",
+  "comp": "Premier League",
+  "aftrap": "2027-01-16T16:00",
+  "stadion": "MKM Stadium",
+  "stad": "Hull",
+  "moment": "2026-12-15T10:30",
+  "label": "Leden en supporters met aankoopgeschiedenis (max. 2 tickets)",
+  "waarom": [
+   "Gespeeld in MKM Stadium (Hull)."
+  ]
+ },
+ {
+  "k": "leeds",
+  "naam": "Leeds United",
+  "tegen": "Manchester City",
+  "comp": "Premier League",
+  "aftrap": "2027-01-06T21:15",
+  "stadion": "Elland Road",
+  "stad": "Leeds",
+  "moment": "2026-12-15T11:00",
+  "label": "Fase 2: loting opent voor leden die vorig seizoen 11+ thuiswedstrijden kochten",
+  "waarom": [
+   "Gespeeld in Elland Road (Leeds)."
+  ]
+ },
+ {
+  "k": "ipswich-town",
+  "naam": "Ipswich Town",
+  "tegen": "Hull City",
+  "comp": "Premier League",
+  "aftrap": "2027-01-23T16:00",
+  "stadion": "Portman Road",
+  "stad": "Ipswich",
+  "moment": "2026-12-15T13:00",
+  "label": "Loting voor leden: aanvragen openen",
+  "waarom": [
+   "Gespeeld in Portman Road (Ipswich)."
+  ]
+ },
+ {
+  "k": "brentford",
+  "naam": "Brentford",
+  "tegen": "Hull City",
+  "comp": "Fa Cup",
+  "aftrap": "2027-01-10T15:30",
+  "stadion": "Gtech Community Stadium",
+  "stad": "Londen",
+  "moment": "2026-12-15T15:00",
+  "label": "All members, season ticket holders & premium seat holders (up to six tickets per account)",
+  "waarom": [
+   "Ook zonder lidmaatschap te koop (vrije verkoop).",
+   "Gespeeld in Gtech Community Stadium (Londen)."
+  ]
+ },
+ {
+  "k": "sunderland",
+  "naam": "Sunderland",
+  "tegen": "Coventry City",
+  "comp": "Premier League",
+  "aftrap": "2027-01-24T15:00",
+  "stadion": "Stadium of Light",
+  "stad": "Sunderland",
+  "moment": "2026-12-15T16:00",
+  "label": "Loting voor leden: aanvragen openen",
+  "waarom": [
+   "Ook zonder lidmaatschap te koop (vrije verkoop).",
+   "Gespeeld in Stadium of Light (Sunderland)."
+  ]
+ },
+ {
+  "k": "sunderland",
+  "naam": "Sunderland",
+  "tegen": "Levski Sofia",
+  "comp": "Europa League",
+  "aftrap": "2027-01-28T21:00",
+  "stadion": "Stadium of Light",
+  "stad": "Sunderland",
+  "moment": "2026-12-15T16:00",
+  "label": "Loting voor leden: aanvragen openen",
+  "waarom": [
+   "Europese avond in Stadium of Light.",
+   "Ook zonder lidmaatschap te koop (vrije verkoop).",
+   "Gespeeld in Stadium of Light (Sunderland)."
+  ]
+ },
+ {
+  "k": "utrecht",
+  "naam": "FC Utrecht",
+  "tegen": "FC Twente",
+  "comp": "Eredivisie",
+  "aftrap": "2027-01-17T12:15",
+  "stadion": "Stadion Galgenwaard",
+  "stad": "Utrecht",
+  "moment": "2026-12-16T09:30",
+  "label": "Start verkoop (doelgroep niet vermeld)",
+  "waarom": [
+   "Ook zonder lidmaatschap te koop (vrije verkoop).",
+   "Gespeeld in Stadion Galgenwaard (Utrecht)."
+  ]
+ },
+ {
+  "k": "groningen",
+  "naam": "FC Groningen",
+  "tegen": "Go Ahead Eagles",
+  "comp": "Eredivisie",
+  "aftrap": "2027-01-10T16:45",
+  "stadion": "Euroborg",
+  "stad": "Groningen",
+  "moment": "2026-12-16T10:00",
+  "label": "Vrije verkoop",
+  "waarom": [
+   "Ook zonder lidmaatschap te koop (vrije verkoop).",
+   "Gespeeld in Euroborg (Groningen)."
+  ]
+ },
+ {
+  "k": "bvb",
+  "naam": "Borussia Dortmund",
+  "tegen": "AEK Athens",
+  "comp": "Champions League",
+  "aftrap": "2027-01-27T21:00",
+  "stadion": "Signal Iduna Park",
+  "stad": "Dortmund",
+  "moment": "2026-12-16T12:00",
+  "label": "Vrije voorverkoop (BVB-Fan) (max. 6 tickets)",
+  "waarom": [
+   "Europese avond in Signal Iduna Park.",
+   "Kaarten zijn bij deze club doorgaans moeilijk te krijgen: wees er vroeg bij.",
+   "Gespeeld in Signal Iduna Park (Dortmund)."
+  ]
+ },
+ {
+  "k": "excelsior",
+  "naam": "Excelsior",
+  "tegen": "Feyenoord",
+  "comp": "Eredivisie",
+  "aftrap": "2027-01-16T18:45",
+  "stadion": "Van Donge & De Roo Stadion",
+  "stad": "Rotterdam",
+  "moment": "2026-12-16T12:59",
+  "label": "Start verkoop (doelgroep niet vermeld)",
+  "waarom": [
+   "Stadsderby: beide clubs komen uit Rotterdam.",
+   "Ook zonder lidmaatschap te koop (vrije verkoop).",
+   "Gespeeld in Van Donge & De Roo Stadion (Rotterdam)."
+  ]
+ },
+ {
+  "k": "brentford",
+  "naam": "Brentford",
+  "tegen": "Hull City",
+  "comp": "Fa Cup",
+  "aftrap": "2027-01-10T15:30",
+  "stadion": "Gtech Community Stadium",
+  "stad": "Londen",
+  "moment": "2026-12-16T15:00",
+  "label": "General sale (up to six tickets per account)",
+  "waarom": [
+   "Ook zonder lidmaatschap te koop (vrije verkoop).",
+   "Gespeeld in Gtech Community Stadium (Londen)."
+  ]
+ },
+ {
+  "k": "crystal-palace",
+  "naam": "Crystal Palace",
+  "tegen": "Tottenham Hotspur",
+  "comp": "Premier League",
+  "aftrap": "2027-01-23",
+  "stadion": "Selhurst Park",
+  "stad": "Londen",
+  "moment": "2026-12-17",
+  "label": "Overige leden en seizoenkaarthouders",
+  "waarom": [
+   "Stadsderby: beide clubs komen uit Londen.",
+   "Gespeeld in Selhurst Park (Londen)."
+  ]
+ },
+ {
+  "k": "hsv",
+  "naam": "Hamburger SV",
+  "tegen": "FC Augsburg",
+  "comp": "Bundesliga",
+  "aftrap": "2027-01-16T15:30",
+  "stadion": "Volksparkstadion",
+  "stad": "Hamburg",
+  "moment": "2026-12-17T10:00",
+  "label": "Vrije verkoop",
+  "waarom": [
+   "Ook zonder lidmaatschap te koop (vrije verkoop).",
+   "Gespeeld in Volksparkstadion (Hamburg)."
+  ]
+ },
+ {
+  "k": "leeds",
+  "naam": "Leeds United",
+  "tegen": "Manchester City",
+  "comp": "Premier League",
+  "aftrap": "2027-01-06T21:15",
+  "stadion": "Elland Road",
+  "stad": "Leeds",
+  "moment": "2026-12-17T11:00",
+  "label": "Fase 3: loting opent voor alle leden",
+  "waarom": [
+   "Gespeeld in Elland Road (Leeds)."
+  ]
+ },
+ {
+  "k": "everton",
+  "naam": "Everton",
+  "tegen": "Aston Villa",
+  "comp": "Premier League",
+  "aftrap": "2027-01-06",
+  "stadion": "Hill Dickinson Stadium",
+  "stad": "Liverpool",
+  "moment": "2026-12-18",
+  "label": "Forever Blue leden: verkoopvenster",
+  "waarom": [
+   "Gespeeld in Hill Dickinson Stadium (Liverpool)."
+  ]
+ },
+ {
+  "k": "ipswich-town",
+  "naam": "Ipswich Town",
+  "tegen": "Hull City",
+  "comp": "Premier League",
+  "aftrap": "2027-01-23T16:00",
+  "stadion": "Portman Road",
+  "stad": "Ipswich",
+  "moment": "2026-12-18",
+  "label": "Loting: uitslag en aankoopvenster opent",
+  "waarom": [
+   "Gespeeld in Portman Road (Ipswich)."
+  ]
+ },
+ {
+  "k": "heerenveen",
+  "naam": "SC Heerenveen",
+  "tegen": "Sparta Rotterdam",
+  "comp": "Eredivisie",
+  "aftrap": "2027-01-15T20:00",
+  "stadion": "Abe Lenstra Stadion",
+  "stad": "Heerenveen",
+  "moment": "2026-12-18T13:00",
+  "label": "Start verkoop (doelgroep niet vermeld)",
+  "waarom": [
+   "Ook zonder lidmaatschap te koop (vrije verkoop).",
+   "Gespeeld in Abe Lenstra Stadion (Heerenveen)."
+  ]
+ },
+ {
+  "k": "sunderland",
+  "naam": "Sunderland",
+  "tegen": "Coventry City",
+  "comp": "Premier League",
+  "aftrap": "2027-01-24T15:00",
+  "stadion": "Stadium of Light",
+  "stad": "Sunderland",
+  "moment": "2026-12-18T13:00",
+  "label": "Loting: uitslag en aankoopvenster opent",
+  "waarom": [
+   "Ook zonder lidmaatschap te koop (vrije verkoop).",
+   "Gespeeld in Stadium of Light (Sunderland)."
+  ]
+ }
+]

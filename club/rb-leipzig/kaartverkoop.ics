@@ -7,4 +7,16 @@ X-WR-CALNAME:Kaartverkoop RB Leipzig
 X-WR-TIMEZONE:Europe/Amsterdam
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:leipzig-2027-02-13-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:Kaartverkoop RB Leipzig – Bayer 04 Leverkusen: Voorverkoop (doelg
+ roep niet vermeld)
+DESCRIPTION:Voorverkoop (doelgroep niet vermeld). RB Leipzig – Bayer 04 L
+ everkusen (Bundesliga\, zaterdag 13 februari 2027). https://footballticket
+ scout.com/club/rb-leipzig/
+URL:https://footballticketscout.com/club/rb-leipzig/
+END:VEVENT
 END:VCALENDAR

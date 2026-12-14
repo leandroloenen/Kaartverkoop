@@ -1,0 +1,708 @@
+[
+ {
+  "k": "hull-city",
+  "naam": "Hull City",
+  "tegen": "Home Mkm Stadium Hull City 2 Tottenham Hotspur 0 Spurs Are Coming To The Mkm Stadium! The Tigers Are Set For Another Huge Premier League Occasion As Tottenham Hotspur Head To East Yorkshire On Monday 14 December, With Hull City Ready To Take On The North London Side Under The Lights At The Mkm Stadium. Tickets For The Fixture Will Go On Sale From Tuesday 3 November At 9:30Am, With The Match Designated As A Category A Fixture. Supporters Looking To Get Behind Sergej Jakirović'S Side Can Secure Their Seats, With Tickets Exclusively Available To Supporters Who Hold A 2026/27 Membership, Or Those Who Purchased Tickets For Any Hull City",
+  "comp": "Premier League",
+  "aftrap": "2026-12-14T21:00",
+  "stadion": "MKM Stadium",
+  "stad": "Hull",
+  "status": "Sale has started",
+  "waarom": [
+   "Played at MKM Stadium (Hull)."
+  ]
+ },
+ {
+  "k": "hull-city",
+  "naam": "Hull City",
+  "tegen": "Tottenham Hotspur",
+  "comp": "Premier League",
+  "aftrap": "2026-12-14T21:00",
+  "stadion": "MKM Stadium",
+  "stad": "Hull",
+  "status": "Sale has started",
+  "waarom": [
+   "Played at MKM Stadium (Hull)."
+  ]
+ },
+ {
+  "k": "mancity",
+  "naam": "Manchester City",
+  "tegen": "Bradford City",
+  "comp": "Premier League",
+  "aftrap": "2026-12-15T21:00",
+  "stadion": "Etihad Stadium",
+  "stad": "Manchester",
+  "status": "Tickets on sale",
+  "waarom": [
+   "Played at Etihad Stadium (Manchester)."
+  ]
+ },
+ {
+  "k": "psg",
+  "naam": "Paris Saint-Germain",
+  "tegen": "Finaliste",
+  "comp": "Coupe Intercontinentale de la FIFA",
+  "aftrap": "2026-12-16T19:00",
+  "stadion": "Parc des Princes",
+  "stad": "Parijs",
+  "status": "Sale info to follow",
+  "waarom": [
+   "Cup tie: the winner goes through, so it is all or nothing.",
+   "Played at Parc des Princes (Parijs)."
+  ]
+ },
+ {
+  "k": "liverpool",
+  "naam": "Liverpool",
+  "tegen": "Bournemouth",
+  "comp": "League Cup",
+  "aftrap": "2026-12-16T21:00",
+  "stadion": "Anfield",
+  "stad": "Liverpool",
+  "status": "Sale info to follow",
+  "waarom": [
+   "Cup tie: the winner goes through, so it is all or nothing.",
+   "Played at Anfield (Liverpool)."
+  ]
+ },
+ {
+  "k": "sporting",
+  "naam": "Sporting CP",
+  "tegen": "Atlético Cp",
+  "comp": "Taça de Portugal",
+  "aftrap": "2026-12-16T21:45",
+  "stadion": "Estádio José Alvalade",
+  "stad": "Lissabon",
+  "status": "Tickets on sale",
+  "waarom": [
+   "Can be combined with SL Benfica - CD Tondela in Lissabon on Thursday 17 December.",
+   "Played at Estádio José Alvalade (Lissabon)."
+  ]
+ },
+ {
+  "k": "atalanta",
+  "naam": "Atalanta",
+  "tegen": "Mjällby",
+  "comp": "Conference League",
+  "aftrap": "2026-12-17",
+  "stadion": "Gewiss Stadium",
+  "stad": "Bergamo",
+  "status": "Sale info to follow",
+  "waarom": [
+   "European night at Gewiss Stadium.",
+   "Played at Gewiss Stadium (Bergamo)."
+  ]
+ },
+ {
+  "k": "monaco",
+  "naam": "AS Monaco",
+  "tegen": "Lincoln Red Imps",
+  "comp": "Conference League",
+  "aftrap": "2026-12-17T21:00",
+  "stadion": "Stade Louis II",
+  "stad": "Monaco",
+  "status": "Tickets on sale",
+  "waarom": [
+   "European night at Stade Louis II.",
+   "Played at Stade Louis II (Monaco)."
+  ]
+ },
+ {
+  "k": "ajax",
+  "naam": "Ajax",
+  "tegen": "Getafe",
+  "comp": "Conference League",
+  "aftrap": "2026-12-17T21:00",
+  "stadion": "Johan Cruijff ArenA",
+  "stad": "Amsterdam",
+  "status": "Sale info to follow",
+  "waarom": [
+   "European night at Johan Cruijff ArenA.",
+   "Played at Johan Cruijff ArenA (Amsterdam)."
+  ]
+ },
+ {
+  "k": "twente",
+  "naam": "FC Twente",
+  "tegen": "Kairat Almaty",
+  "comp": "Conference League",
+  "aftrap": "2026-12-17T21:00",
+  "stadion": "Grolsch Veste",
+  "stad": "Enschede",
+  "status": "Tickets on sale",
+  "waarom": [
+   "European night at Grolsch Veste.",
+   "Played at Grolsch Veste (Enschede)."
+  ]
+ },
+ {
+  "k": "benfica",
+  "naam": "SL Benfica",
+  "tegen": "CD Tondela",
+  "comp": "PORTUGUESE CUP",
+  "aftrap": "2026-12-17T21:45",
+  "stadion": "Estádio da Luz",
+  "stad": "Lissabon",
+  "status": "Tickets on sale",
+  "waarom": [
+   "Can be combined with Sporting CP - Atlético Cp in Lissabon on Wednesday 16 December.",
+   "Available without a membership (general sale).",
+   "Played at Estádio da Luz (Lissabon)."
+  ]
+ },
+ {
+  "k": "telstar",
+  "naam": "SC Telstar",
+  "tegen": "Willem II",
+  "comp": "Eredivisie",
+  "aftrap": "2026-12-18T20:00",
+  "stadion": "BUKO Stadion",
+  "stad": "Velsen-Zuid",
+  "status": "Tickets on sale",
+  "waarom": [
+   "Available without a membership (general sale).",
+   "Played at BUKO Stadion (Velsen-Zuid)."
+  ]
+ },
+ {
+  "k": "bayern",
+  "naam": "Bayern München",
+  "tegen": "Werder Bremen",
+  "comp": "Bundesliga",
+  "aftrap": "2026-12-18T20:30",
+  "stadion": "",
+  "stad": "",
+  "status": "Sale info to follow",
+  "waarom": []
+ },
+ {
+  "k": "stpauli",
+  "naam": "FC St. Pauli",
+  "tegen": "Hertha BSC",
+  "comp": "2. Bundesliga",
+  "aftrap": "2026-12-19T13:00",
+  "stadion": "Millerntor-Stadion",
+  "stad": "Hamburg",
+  "status": "Sale has started",
+  "waarom": [
+   "Played at Millerntor-Stadion (Hamburg)."
+  ]
+ },
+ {
+  "k": "wolfsburg",
+  "naam": "VfL Wolfsburg",
+  "tegen": "Arminia Bielefeld",
+  "comp": "2. Bundesliga",
+  "aftrap": "2026-12-19T13:00",
+  "stadion": "Volkswagen Arena",
+  "stad": "Wolfsburg",
+  "status": "Sale has started",
+  "waarom": [
+   "Available without a membership (general sale).",
+   "Played at Volkswagen Arena (Wolfsburg)."
+  ]
+ },
+ {
+  "k": "brentford",
+  "naam": "Brentford",
+  "tegen": "Newcastle United",
+  "comp": "Premier League",
+  "aftrap": "2026-12-19T13:30",
+  "stadion": "Gtech Community Stadium",
+  "stad": "Londen",
+  "status": "Tickets on sale",
+  "waarom": [
+   "Can be combined with Arsenal - Manchester United in Londen on Sunday 20 December.",
+   "Played at Gtech Community Stadium (Londen)."
+  ]
+ },
+ {
+  "k": "sevilla",
+  "naam": "Sevilla FC",
+  "tegen": "Real Racing Club",
+  "comp": "La Liga",
+  "aftrap": "2026-12-19T14:00",
+  "stadion": "Estadio Ramón Sánchez-Pizjuán",
+  "stad": "Sevilla",
+  "status": "Tickets on sale",
+  "waarom": [
+   "Played at Estadio Ramón Sánchez-Pizjuán (Sevilla)."
+  ]
+ },
+ {
+  "k": "us-sassuolo",
+  "naam": "US Sassuolo",
+  "tegen": "Parma Calcio 1913",
+  "comp": "Serie A",
+  "aftrap": "2026-12-19T15:00",
+  "stadion": "Mapei Stadium",
+  "stad": "Reggio Emilia",
+  "status": "Sale info to follow",
+  "waarom": [
+   "Played at Mapei Stadium (Reggio Emilia)."
+  ]
+ },
+ {
+  "k": "mainz",
+  "naam": "1. FSV Mainz 05",
+  "tegen": "1. FC Köln",
+  "comp": "Bundesliga",
+  "aftrap": "2026-12-19T15:30",
+  "stadion": "Mewa Arena",
+  "stad": "Mainz",
+  "status": "Sale has started",
+  "waarom": [
+   "Played at Mewa Arena (Mainz)."
+  ]
+ },
+ {
+  "k": "leverkusen",
+  "naam": "Bayer Leverkusen",
+  "tegen": "Eintracht Frankfurt",
+  "comp": "Bundesliga",
+  "aftrap": "2026-12-19T15:30",
+  "stadion": "BayArena",
+  "stad": "Leverkusen",
+  "status": "Tickets on sale",
+  "waarom": [
+   "Played at BayArena (Leverkusen)."
+  ]
+ },
+ {
+  "k": "bournemouth",
+  "naam": "AFC Bournemouth",
+  "tegen": "Coventry City",
+  "comp": "Premier League",
+  "aftrap": "2026-12-19T16:00",
+  "stadion": "Vitality Stadium",
+  "stad": "Bournemouth",
+  "status": "Sale has started",
+  "waarom": [
+   "Played at Vitality Stadium (Bournemouth)."
+  ]
+ },
+ {
+  "k": "leeds",
+  "naam": "Leeds United",
+  "tegen": "Fulham",
+  "comp": "Premier League",
+  "aftrap": "2026-12-19T16:00",
+  "stadion": "Elland Road",
+  "stad": "Leeds",
+  "status": "Sale has started",
+  "waarom": [
+   "Played at Elland Road (Leeds)."
+  ]
+ },
+ {
+  "k": "mancity",
+  "naam": "Manchester City",
+  "tegen": "Hull City",
+  "comp": "Premier League",
+  "aftrap": "2026-12-19T16:00",
+  "stadion": "Etihad Stadium",
+  "stad": "Manchester",
+  "status": "Tickets on sale",
+  "waarom": [
+   "Played at Etihad Stadium (Manchester)."
+  ]
+ },
+ {
+  "k": "valencia",
+  "naam": "Valencia CF",
+  "tegen": "RCD Espanyol",
+  "comp": "La Liga",
+  "aftrap": "2026-12-19T16:15",
+  "stadion": "Mestalla",
+  "stad": "Valencia",
+  "status": "Tickets on sale",
+  "waarom": [
+   "Played at Mestalla (Valencia)."
+  ]
+ },
+ {
+  "k": "excelsior",
+  "naam": "Excelsior",
+  "tegen": "AZ",
+  "comp": "Eredivisie",
+  "aftrap": "2026-12-19T16:30",
+  "stadion": "Van Donge & De Roo Stadion",
+  "stad": "Rotterdam",
+  "status": "Tickets on sale",
+  "waarom": [
+   "Can be combined with Feyenoord - FC Twente in Rotterdam on Sunday 20 December.",
+   "Played at Van Donge & De Roo Stadion (Rotterdam)."
+  ]
+ },
+ {
+  "k": "milan",
+  "naam": "AC Milan",
+  "tegen": "Como",
+  "comp": "Serie A",
+  "aftrap": "2026-12-19T18:00",
+  "stadion": "San Siro",
+  "stad": "Milaan",
+  "status": "Tickets on sale",
+  "waarom": [
+   "Available without a membership (general sale).",
+   "Played at San Siro (Milaan)."
+  ]
+ },
+ {
+  "k": "osasuna",
+  "naam": "CA Osasuna",
+  "tegen": "Villarreal CF",
+  "comp": "La Liga",
+  "aftrap": "2026-12-19T18:30",
+  "stadion": "Estadio El Sadar",
+  "stad": "Pamplona",
+  "status": "Tickets on sale",
+  "waarom": [
+   "Played at Estadio El Sadar (Pamplona)."
+  ]
+ },
+ {
+  "k": "liverpool",
+  "naam": "Liverpool",
+  "tegen": "Tottenham Hotspur",
+  "comp": "Premier League",
+  "aftrap": "2026-12-19T18:30",
+  "stadion": "Anfield",
+  "stad": "Liverpool",
+  "status": "Sale info to follow",
+  "waarom": [
+   "Played at Anfield (Liverpool)."
+  ]
+ },
+ {
+  "k": "leipzig",
+  "naam": "RB Leipzig",
+  "tegen": "BV Borussia 09 Dortmund",
+  "comp": "Bundesliga",
+  "aftrap": "2026-12-19T18:30",
+  "stadion": "Red Bull Arena",
+  "stad": "Leipzig",
+  "status": "Tickets on sale",
+  "waarom": [
+   "Played at Red Bull Arena (Leipzig)."
+  ]
+ },
+ {
+  "k": "fortuna",
+  "naam": "Fortuna Sittard",
+  "tegen": "Sparta Rotterdam",
+  "comp": "Eredivisie",
+  "aftrap": "2026-12-19T18:45",
+  "stadion": "Fortuna Sittard Stadion",
+  "stad": "Sittard",
+  "status": "Tickets on sale",
+  "waarom": [
+   "Played at Fortuna Sittard Stadion (Sittard)."
+  ]
+ },
+ {
+  "k": "roma",
+  "naam": "AS Roma",
+  "tegen": "Juventus",
+  "comp": "Serie A",
+  "aftrap": "2026-12-19T20:45",
+  "stadion": "Stadio Olimpico",
+  "stad": "Rome",
+  "status": "Tickets on sale",
+  "waarom": [
+   "Played at Stadio Olimpico (Rome)."
+  ]
+ },
+ {
+  "k": "barcelona",
+  "naam": "FC Barcelona",
+  "tegen": "Real Sociedad",
+  "comp": "La Liga",
+  "aftrap": "2026-12-19T21:00",
+  "stadion": "Camp Nou",
+  "stad": "Barcelona",
+  "status": "Tickets on sale",
+  "waarom": [
+   "Played at Camp Nou (Barcelona)."
+  ]
+ },
+ {
+  "k": "utrecht",
+  "naam": "FC Utrecht",
+  "tegen": "SC Heerenveen",
+  "comp": "Eredivisie",
+  "aftrap": "2026-12-19T21:00",
+  "stadion": "Stadion Galgenwaard",
+  "stad": "Utrecht",
+  "status": "Tickets on sale",
+  "waarom": [
+   "Available without a membership (general sale).",
+   "Played at Stadion Galgenwaard (Utrecht)."
+  ]
+ },
+ {
+  "k": "atalanta",
+  "naam": "Atalanta",
+  "tegen": "Napoli",
+  "comp": "Serie A",
+  "aftrap": "2026-12-20",
+  "stadion": "Gewiss Stadium",
+  "stad": "Bergamo",
+  "status": "Sale info to follow",
+  "waarom": [
+   "Played at Gewiss Stadium (Bergamo)."
+  ]
+ },
+ {
+  "k": "nec",
+  "naam": "N.E.C.",
+  "tegen": "ADO Den Haag",
+  "comp": "Eredivisie",
+  "aftrap": "2026-12-20T12:15",
+  "stadion": "Stadion De Goffert",
+  "stad": "Nijmegen",
+  "status": "Sale has started",
+  "waarom": [
+   "Played at Stadion De Goffert (Nijmegen)."
+  ]
+ },
+ {
+  "k": "acf-fiorentina",
+  "naam": "ACF Fiorentina",
+  "tegen": "Bologna",
+  "comp": "Serie A",
+  "aftrap": "2026-12-20T12:30",
+  "stadion": "Stadio Artemio Franchi",
+  "stad": "Florence",
+  "status": "Sale info to follow",
+  "waarom": [
+   "Played at Stadio Artemio Franchi (Florence)."
+  ]
+ },
+ {
+  "k": "lyon",
+  "naam": "Olympique Lyon",
+  "tegen": "AS Nancy Lorraine",
+  "comp": "Coupe de France",
+  "aftrap": "2026-12-20T13:45",
+  "stadion": "Groupama Stadium",
+  "stad": "Lyon",
+  "status": "Tickets on sale",
+  "waarom": [
+   "Cup tie: the winner goes through, so it is all or nothing.",
+   "Played at Groupama Stadium (Lyon)."
+  ]
+ },
+ {
+  "k": "venezia",
+  "naam": "Venezia FC",
+  "tegen": "Monza",
+  "comp": "Serie A",
+  "aftrap": "2026-12-20T14:00",
+  "stadion": "Stadio Pierluigi Penzo",
+  "stad": "Venetië",
+  "status": "Sale info to follow",
+  "waarom": [
+   "Played at Stadio Pierluigi Penzo (Venetië)."
+  ]
+ },
+ {
+  "k": "feyenoord",
+  "naam": "Feyenoord",
+  "tegen": "FC Twente",
+  "comp": "Eredivisie",
+  "aftrap": "2026-12-20T14:30",
+  "stadion": "Kuip",
+  "stad": "Rotterdam",
+  "status": "Sale has started",
+  "waarom": [
+   "Can be combined with Excelsior - AZ in Rotterdam on Saturday 19 December.",
+   "Available without a membership (general sale).",
+   "Played at Kuip (Rotterdam)."
+  ]
+ },
+ {
+  "k": "cambuur",
+  "naam": "SC Cambuur",
+  "tegen": "FC Groningen",
+  "comp": "Eredivisie",
+  "aftrap": "2026-12-20T14:30",
+  "stadion": "Cambuur Stadion",
+  "stad": "Leeuwarden",
+  "status": "Tickets on sale",
+  "waarom": [
+   "Available without a membership (general sale).",
+   "Played at Cambuur Stadion (Leeuwarden)."
+  ]
+ },
+ {
+  "k": "freiburg",
+  "naam": "SC Freiburg",
+  "tegen": "VfB Stuttgart",
+  "comp": "Bundesliga",
+  "aftrap": "2026-12-20T14:30",
+  "stadion": "Europa-Park Stadion",
+  "stad": "Freiburg",
+  "status": "Sale has started",
+  "waarom": [
+   "Played at Europa-Park Stadion (Freiburg)."
+  ]
+ },
+ {
+  "k": "brighton",
+  "naam": "Brighton & Hove Albion",
+  "tegen": "Ipswich",
+  "comp": "Premier League",
+  "aftrap": "2026-12-20T15:00",
+  "stadion": "Amex Stadium",
+  "stad": "Brighton",
+  "status": "Sale info to follow",
+  "waarom": [
+   "Played at Amex Stadium (Brighton)."
+  ]
+ },
+ {
+  "k": "forest",
+  "naam": "Nottingham Forest",
+  "tegen": "Everton",
+  "comp": "Premier League",
+  "aftrap": "2026-12-20T15:00",
+  "stadion": "City Ground",
+  "stad": "Nottingham",
+  "status": "Sale has started",
+  "waarom": [
+   "Played at City Ground (Nottingham)."
+  ]
+ },
+ {
+  "k": "sunderland",
+  "naam": "Sunderland",
+  "tegen": "Crystal Palace",
+  "comp": "Premier League",
+  "aftrap": "2026-12-20T15:00",
+  "stadion": "Stadium of Light",
+  "stad": "Sunderland",
+  "status": "Sale has started",
+  "waarom": [
+   "Available without a membership (general sale).",
+   "Played at Stadium of Light (Sunderland)."
+  ]
+ },
+ {
+  "k": "torino",
+  "naam": "Torino FC",
+  "tegen": "Cagliari",
+  "comp": "Serie A",
+  "aftrap": "2026-12-20T15:00",
+  "stadion": "Stadio Olimpico Grande Torino",
+  "stad": "Turijn",
+  "status": "Tickets on sale",
+  "waarom": [
+   "Played at Stadio Olimpico Grande Torino (Turijn)."
+  ]
+ },
+ {
+  "k": "celta",
+  "naam": "Celta de Vigo",
+  "tegen": "Atlético De Madrid",
+  "comp": "La Liga",
+  "aftrap": "2026-12-20T16:15",
+  "stadion": "Abanca-Balaídos",
+  "stad": "Vigo",
+  "status": "Sale info to follow",
+  "waarom": [
+   "Played at Abanca-Balaídos (Vigo)."
+  ]
+ },
+ {
+  "k": "gae",
+  "naam": "Go Ahead Eagles",
+  "tegen": "Ajax",
+  "comp": "Eredivisie",
+  "aftrap": "2026-12-20T16:45",
+  "stadion": "Adelaarshorst",
+  "stad": "Deventer",
+  "status": "Sale info to follow",
+  "waarom": [
+   "Played at Adelaarshorst (Deventer)."
+  ]
+ },
+ {
+  "k": "union",
+  "naam": "1. FC Union Berlin",
+  "tegen": "TSG Hoffenheim",
+  "comp": "Bundesliga",
+  "aftrap": "2026-12-20T17:30",
+  "stadion": "Stadion An der Alten Försterei",
+  "stad": "Berlijn",
+  "status": "Sale info to follow",
+  "waarom": [
+   "Played at Stadion An der Alten Försterei (Berlijn)."
+  ]
+ },
+ {
+  "k": "arsenal",
+  "naam": "Arsenal",
+  "tegen": "Manchester United",
+  "comp": "Premier League",
+  "aftrap": "2026-12-20T17:30",
+  "stadion": "Emirates Stadium",
+  "stad": "Londen",
+  "status": "Sale info to follow",
+  "waarom": [
+   "Can be combined with Brentford - Newcastle United in Londen on Saturday 19 December.",
+   "Played at Emirates Stadium (Londen)."
+  ]
+ },
+ {
+  "k": "union-sg",
+  "naam": "Union SG",
+  "tegen": "Club Brugge",
+  "comp": "Jupiler Pro League",
+  "aftrap": "2026-12-20T18:30",
+  "stadion": "",
+  "stad": "",
+  "status": "Tickets on sale",
+  "waarom": []
+ },
+ {
+  "k": "schalke",
+  "naam": "Schalke 04",
+  "tegen": "Borussia Mönchengladbach",
+  "comp": "Bundesliga",
+  "aftrap": "2026-12-20T19:30",
+  "stadion": "Veltins-Arena",
+  "stad": "Gelsenkirchen",
+  "status": "Sale info to follow",
+  "waarom": [
+   "Played at Veltins-Arena (Gelsenkirchen)."
+  ]
+ },
+ {
+  "k": "psv",
+  "naam": "PSV",
+  "tegen": "PEC Zwolle",
+  "comp": "Eredivisie",
+  "aftrap": "2026-12-20T20:00",
+  "stadion": "Philips Stadion",
+  "stad": "Eindhoven",
+  "status": "Sale info to follow",
+  "waarom": [
+   "Played at Philips Stadion (Eindhoven)."
+  ]
+ },
+ {
+  "k": "deportivo",
+  "naam": "RC Deportivo",
+  "tegen": "Real Madrid CF",
+  "comp": "La Liga",
+  "aftrap": "2026-12-20T21:00",
+  "stadion": "Estadio de Riazor",
+  "stad": "A Coruña",
+  "status": "Tickets on sale",
+  "waarom": [
+   "Played at Estadio de Riazor (A Coruña)."
+  ]
+ }
+]
