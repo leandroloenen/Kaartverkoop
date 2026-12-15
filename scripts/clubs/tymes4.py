@@ -85,6 +85,8 @@ def _haal_json_via_browser_een_keer(pagina):
                     t.LAATSTE["tekst"] = "ADRES: " + pagina + "\n\n" + page.inner_text("body") + t._net_tekst(page, log, pagina)
                 except Exception:  # noqa: BLE001
                     pass
+                if "queue" in page.url or "waiting-room" in page.url:
+                    raise RuntimeError("de ticketshop heeft een wachtrij (druk); niet afgewacht")
                 raise
             return info.value.json()
         finally:
