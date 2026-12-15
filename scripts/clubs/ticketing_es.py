@@ -30,11 +30,19 @@ def haal_json_via_browser(pagina):
         browser = p.chromium.launch()
         try:
             page = browser.new_page(locale="es-ES")
-            with page.expect_response(
-                lambda r: r.url.split("?")[0].endswith("/api/events") and r.request.method == "GET" and r.status == 200,
-                timeout=60000,
-            ) as info:
-                page.goto(pagina, wait_until="domcontentloaded")
+            log = t._volg(page)
+            try:
+                with page.expect_response(
+                    lambda r: r.url.split("?")[0].endswith("/api/events") and r.request.method == "GET" and r.status == 200,
+                    timeout=60000,
+                ) as info:
+                    page.goto(pagina, wait_until="domcontentloaded")
+            except Exception:
+                try:  # bewaar wat de pagina deed, voor het diagnosebestand
+                    t.LAATSTE["tekst"] = "ADRES: " + pagina + "\n\n" + page.inner_text("body") + t._net_tekst(page, log, pagina)
+                except Exception:  # noqa: BLE001
+                    pass
+                raise
             return info.value.json()
         finally:
             browser.close()
