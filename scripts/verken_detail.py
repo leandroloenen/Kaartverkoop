@@ -5,6 +5,7 @@ Leest scripts/verken_detail_lijst.txt, regels van de vorm
     naam | startadres | modus | aantal | json=WOORD
 met als modus:
     geen            alleen de startpagina zelf lezen
+    pdf             het adres is een pdf-bestand: tekst eruit halen
     link:PATROON    alle links op de pagina waarvan het adres PATROON bevat openen (tot 'aantal')
     klik:PATROON    knoppen of links waarvan de tekst PATROON bevat aanklikken (tot 'aantal')
 Met json=WOORD (optioneel, laatste kolom) bewaren we het complete JSON-antwoord dat dat woord bevat.
@@ -12,7 +13,10 @@ Uitvoer: verkenning_detail.json. Gevoelig ogende waarden worden weggelaten; datu
 """
 import json
 import re
+import subprocess
 import sys
+import tempfile
+import urllib.request
 from pathlib import Path
 from urllib.parse import urljoin, urlsplit
 
@@ -123,6 +127,30 @@ def verken_club(browser, naam, adres, modus, aantal, json_woord=""):
     return uit
 
 
+def verken_pdf(naam, adres):
+    """Modus 'pdf': het bestand downloaden en de tekst eruit halen (pdftotext, anders pypdf)."""
+    uit = {"naam": naam, "startadres": schoon_url(adres), "modus": "pdf", "paginas": [], "links": [], "json_volledig": [], "fout": None}
+    try:
+        req = urllib.request.Request(adres, headers={"User-Agent": "Mozilla/5.0 (compatible; FootballTicketScout/1.0)"})
+        with urllib.request.urlopen(req, timeout=45) as r:
+            data = r.read()
+        with tempfile.TemporaryDirectory() as tmp:
+            pad = Path(tmp) / "bestand.pdf"
+            pad.write_bytes(data)
+            tekst = ""
+            try:
+                tekst = subprocess.run(["pdftotext", "-layout", str(pad), "-"], capture_output=True, text=True, timeout=60, check=True).stdout
+            except Exception:  # noqa: BLE001
+                from pypdf import PdfReader  # pip install pypdf
+
+                tekst = "\n".join((p.extract_text() or "") for p in PdfReader(str(pad)).pages)
+        tekst = re.sub(r"\n{3,}", "\n\n", tekst)
+        uit["paginas"].append({"adres": schoon_url(adres), "titel": "pdf", "tekst": LANGE_WAARDE.sub("[lange waarde weggelaten]", tekst)[:TEKSTLENGTE]})
+    except Exception as fout:  # noqa: BLE001
+        uit["fout"] = str(fout).splitlines()[0][:200]
+    return uit
+
+
 def main():
     from playwright.sync_api import sync_playwright
 
@@ -136,7 +164,7 @@ def main():
         browser = p.chromium.launch()
         for i, (naam, adres, modus, aantal, woord) in enumerate(taken, 1):
             print(f"[{i}/{len(taken)}] {naam}", flush=True)
-            resultaat.append(verken_club(browser, naam, adres, modus, aantal, woord))
+            resultaat.append(verken_pdf(naam, adres) if modus == "pdf" else verken_club(browser, naam, adres, modus, aantal, woord))
         browser.close()
     UIT.write_text(json.dumps(resultaat, ensure_ascii=False, indent=1), encoding="utf-8")
     print(f"{len(resultaat)} clubs verkend; resultaat in {UIT.name}")
