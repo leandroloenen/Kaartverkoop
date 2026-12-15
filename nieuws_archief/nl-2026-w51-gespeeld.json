@@ -244,6 +244,20 @@
   ]
  },
  {
+  "k": "us-sassuolo",
+  "naam": "US Sassuolo",
+  "tegen": "Parma",
+  "comp": "Serie A",
+  "aftrap": "2026-12-19T15:00",
+  "stadion": "Mapei Stadium",
+  "stad": "Reggio Emilia",
+  "status": "Verkoop start dinsdag 15 december 2026 om 16:00",
+  "waarom": [
+   "Ook zonder lidmaatschap te koop (vrije verkoop).",
+   "Gespeeld in Mapei Stadium (Reggio Emilia)."
+  ]
+ },
+ {
   "k": "mainz",
   "naam": "1. FSV Mainz 05",
   "tegen": "1. FC Köln",

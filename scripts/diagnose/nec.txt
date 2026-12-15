@@ -1,0 +1,63 @@
+ADRES: https://tickets.nec-nijmegen.nl/dashboard
+
+ENIESEE GEBRUUKT COOKIES!
+
+Als N.E.C’er verdien jij altijd en overal de best mogelijke ervaring, dus ook op onze online kanalen. Om deze ervaring mogelijk te maken, plaatsen wij cookies.   Privacy Statement
+
+Accepteer
+Weiger
+Meer Instellingen
+NL
+INLOGGEN
+INLOGGEN
+HOME
+ONZE TICKETSHOPS
+TICKETSHOP
+TWEEDEKANS VERKOOP
+Meer informatie
+Voorwaarden
+Seizoenkaart N.E.C. Nijmegen
+Hoe werkt de ticketshop
+Ticketinformatie
+Stadion informatie
+Contact
+Uitwedstrijden
+U BENT IN DE WACHTRIJ GEPLAATST
+Het is drukker dan verwacht, we controleren de beschikbaarheid. Een ogenblik geduld a.u.b.
+Wachtrijnummer:
+
+4201
+
+Laatste controle:10:43:21
+
+----- NETWERKDIAGNOSE -----
+hoofdpagina: 200 https://tickets.nec-nijmegen.nl/dashboard server=Plexus cf-ray=nee inhoud=text/html
+eindadres: https://tickets.nec-nijmegen.nl/queue/waiting-room
+titel: Officiële NEC Ticketshop
+lengte html: 516546 tekens; frames: 1
+xhr/fetch: 200 GET https://tymes4-v2-app-prod-api-shop.azurewebsites.net/v2/config/tickets.nec-nijmegen.nl (application/json; charset=utf-)
+xhr/fetch: 204 GET https://nec.api.tymes4-infra.com/v2/config/validate-shop (-)
+xhr/fetch: 200 GET https://nec.api.tymes4-infra.com/v2/Account/ensure-valid-token (application/json; charset=utf-)
+xhr/fetch: 200 GET https://tymes4-v2-app-prod-api-shop.azurewebsites.net/v2/config/tickets.nec-nijmegen.nl/validation (text/plain; charset=utf-8)
+xhr/fetch: 200 GET https://nec.api.tymes4-infra.com/v2/Config/sso (application/json; charset=utf-)
+xhr/fetch: 200 GET https://nec.api.tymes4-infra.com/v2/Config/config/tenant-shop-seo-config (application/json; charset=utf-)
+xhr/fetch: 200 GET https://nec.api.tymes4-infra.com/v2/Account/current (application/json; charset=utf-)
+xhr/fetch: 200 GET https://nec.api.tymes4-infra.com/V2/language/translations/nl (application/json; charset=utf-)
+xhr/fetch: 200 GET https://tickets.nec-nijmegen.nl/version.json?t=1797331370560 (application/json)
+xhr/fetch: 204 POST https://www.google-analytics.com/g/collect?v=2&tid=G-JV0FL785M4&gtm=45je6cb1v9243378502za20ozb9244706132zd9244706132xf1&_p=1797331370559&gcs (text/plain)
+xhr/fetch: 204 POST https://www.google-analytics.com/g/collect?v=2&tid=G-JV0FL785M4&gtm=45je6cb1v9243378502z89244706132za20gzb9244706132zd9244706132xf1&_p=17973 (text/plain)
+xhr/fetch: 200 GET https://nec.api.tymes4-infra.com/v2/Account/current (application/json; charset=utf-)
+xhr/fetch: 200 GET https://nec.api.tymes4-infra.com/v2/Account/current (application/json; charset=utf-)
+xhr/fetch: 200 POST https://y062.nec-nijmegen.nl/DG/DEFAULT/rest/rpc/635?referer=https%3A%2F%2Ftickets.nec-nijmegen.nl%2Fdashboard&bcsessionid=&bctempid=&overru (application/json;charset=utf-8)
+xhr/fetch: 204 GET https://nec.api.tymes4-infra.com/v2/PushNotification/1/active/false (-)
+xhr/fetch: 204 POST https://www.google-analytics.com/g/collect?v=2&tid=G-JV0FL785M4&gtm=45je6cb1v9243378502za20gzb9244706132zd9244706132xf1&_p=1797331370559&gcs (text/plain)
+xhr/fetch: 200 GET https://tymes4-shopping-guard-api-dyhme2dzc6bpfwdf.westeurope-01.azurewebsites.net/api/queue/token/04d6bb1a-500b-4db2-85d7-3fd15f19e413 (application/json; charset=utf-)
+xhr/fetch: 200 POST https://y062.nec-nijmegen.nl/DG/DEFAULT/rest/rpc/635/LB-Zone-2?referer=https%3A%2F%2Ftickets.nec-nijmegen.nl%2Fdashboard&bcsessionid=&bctemp (application/json;charset=utf-8)
+xhr/fetch: 204 GET https://nec.api.tymes4-infra.com/v2/PushNotification/1/active/true (-)
+xhr/fetch: 200 GET https://tymes4-shopping-guard-api-dyhme2dzc6bpfwdf.westeurope-01.azurewebsites.net/api/queue/token/04d6bb1a-500b-4db2-85d7-3fd15f19e413/3c03 (application/json; charset=utf-)
+xhr/fetch: 200 GET https://nec.api.tymes4-infra.com/v2/SalesChannel/list (application/json; charset=utf-)
+xhr/fetch: 200 GET https://nec.api.tymes4-infra.com/v2/Language/getlanguages (application/json; charset=utf-)
+xhr/fetch: 202 GET https://nec.api.tymes4-infra.com/Navigation/anonymous-navigation-items/1 (application/json; charset=utf-)
+xhr/fetch: 204 POST https://www.google-analytics.com/g/collect?v=2&tid=G-JV0FL785M4&gtm=45je6cb1v9243378502za20gzb9244706132zd9244706132xf1&_p=1797331370559&gcs (text/plain)
+xhr/fetch: 204 POST https://www.google-analytics.com/g/collect?v=2&tid=G-JV0FL785M4&gtm=45je6cb1v9243378502za20gzb9244706132zd9244706132xf1&_p=1797331370559&gcs (text/plain)
+begin html: <!DOCTYPE html><html lang="nl" data-beasties-container="" class="bc-scroll-lock"><head><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">   <!-- <script async src=""></script> -->   <script type="text/javascript" async="" src="https://www.googletagmanager.com/gtag/js?id=G-JV0FL785M4&amp;cx=c&amp;gtm=4e6cb1"></script><script async="" src="https://www.googletagmanager.com/gtm.js?id=GTM-WB3L8LBZ"></script><script>     window.dataLayer = window.dataLayer || [];     function gtm(

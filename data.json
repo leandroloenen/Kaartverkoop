@@ -974,147 +974,6 @@
    "bron": "https://www.nec-nijmegen.nl/nieuws/nieuws/kaartverkoopinformatie-europese-thuiswedstrijden.htm"
   },
   {
-   "club": "forest",
-   "tegen": "Everton",
-   "comp": "Premier League",
-   "aftrap": "2026-12-20T15:00",
-   "fases": [
-    [
-     "lid",
-     "2026-11-16T11:00",
-     "MyForest Pro-leden"
-    ],
-    [
-     "lid",
-     "2026-11-17T11:00",
-     "MyForest Plus-leden"
-    ],
-    [
-     "lid",
-     "2026-11-18T11:00",
-     "MyForest Core-leden, Junior Reds, International Reds"
-    ],
-    [
-     "lid",
-     "2026-11-18T15:00",
-     "Loting voor leden: aanvragen openen"
-    ],
-    [
-     "lid",
-     "2026-11-19T17:00",
-     "Loting: uitslag en aankoopvenster opent"
-    ],
-    [
-     "lid",
-     "2026-11-20T11:00",
-     "Tweede verkoop (leden)"
-    ]
-   ],
-   "nu": false,
-   "info": false,
-   "noot": "Kaarten zijn er alleen voor MyForest-leden. De hoogste lidmaatschappen kunnen als eerste kopen.",
-   "bron": "https://www.nottinghamforest.co.uk/news/2026/november/12/ticket-details---everton--h-/",
-   "auto": true
-  },
-  {
-   "club": "forest",
-   "tegen": "Brighton & Hove Albion",
-   "comp": "Premier League",
-   "aftrap": "2026-12-05T18:30",
-   "fases": [
-    [
-     "lid",
-     "2026-11-02T11:00",
-     "MyForest Pro-leden"
-    ],
-    [
-     "lid",
-     "2026-11-03T11:00",
-     "MyForest Plus-leden"
-    ],
-    [
-     "lid",
-     "2026-11-04T11:00",
-     "MyForest Core-leden, Junior Reds, International Reds"
-    ],
-    [
-     "lid",
-     "2026-11-04T15:00",
-     "Loting voor leden: aanvragen openen"
-    ],
-    [
-     "lid",
-     "2026-11-05T17:00",
-     "Loting: uitslag en aankoopvenster opent"
-    ],
-    [
-     "lid",
-     "2026-11-06T11:00",
-     "Tweede verkoop (leden)"
-    ]
-   ],
-   "nu": false,
-   "info": false,
-   "noot": "Kaarten zijn er alleen voor MyForest-leden. De hoogste lidmaatschappen kunnen als eerste kopen.",
-   "bron": "https://www.nottinghamforest.co.uk/news/2026/november/03/ticket-update---brighton---hove-albion--h-/",
-   "auto": true
-  },
-  {
-   "club": "forest",
-   "tegen": "Chelsea",
-   "comp": "Premier League",
-   "aftrap": "2026-11-27T21:00",
-   "fases": [
-    [
-     "lid",
-     "2026-10-19T11:00",
-     "MyForest Pro-leden"
-    ],
-    [
-     "lid",
-     "2026-10-20T11:00",
-     "MyForest Plus-leden"
-    ],
-    [
-     "lid",
-     "2026-10-21T11:00",
-     "MyForest Core-leden, Junior Reds, International Reds"
-    ],
-    [
-     "lid",
-     "2026-10-21T15:00",
-     "Loting voor leden: aanvragen openen"
-    ],
-    [
-     "lid",
-     "2026-10-22T17:00",
-     "Loting: uitslag en aankoopvenster opent"
-    ],
-    [
-     "lid",
-     "2026-10-23T11:00",
-     "Tweede verkoop (leden)"
-    ]
-   ],
-   "nu": false,
-   "info": false,
-   "noot": "Kaarten zijn er alleen voor MyForest-leden. De hoogste lidmaatschappen kunnen als eerste kopen.",
-   "bron": "https://www.nottinghamforest.co.uk/news/2026/october/20/ticket-update---chelsea--h-/",
-   "auto": true
-  },
-  {
-   "club": "forest",
-   "tegen": "Leicester City",
-   "comp": "Premier League",
-   "aftrap": "2026-11-15T15:00",
-   "fases": [],
-   "nu": false,
-   "info": true,
-   "noot": "",
-   "bron": "https://www.nottinghamforest.co.uk/news/2026/october/15/ticket-details---leicester-city--h-/",
-   "auto": true
-  },
-  {
    "club": "gladbach",
    "tegen": "SV Darmstadt 98",
    "comp": "DFB-Pokal",
@@ -1177,29 +1036,6 @@
    "bron": "https://www.tickets.union-zeughaus.de/shop?wes=58b1aa2a1&shopid=1&nextstate=2&lpShortcutId=13",
    "auto": true,
    "eerst_nu": "2026-11-11"
-  },
-  {
-   "club": "us-sassuolo",
-   "tegen": "Genoa",
-   "comp": "Serie A",
-   "aftrap": "2026-11-22T15:00",
-   "fases": [
-    [
-     "seizoen",
-     "2026-11-12T10:00",
-     "Seizoenkaarthouders (korting op 2 tickets)"
-    ],
-    [
-     "vrij",
-     "2026-11-17T16:00",
-     "Vrije verkoop"
-    ]
-   ],
-   "nu": false,
-   "info": false,
-   "noot": "Tickets voor Tribuna Sud zijn alleen voor houders van de SassuoloCard.",
-   "bron": "https://www.sassuolocalcio.it/biglietteria/sassuolo-genoa-info-prevendita-promozione-dedicata-agli-abbonati/",
-   "auto": true
   },
   {
    "club": "gae",
@@ -1303,43 +1139,6 @@
    "auto": true
   },
   {
-   "club": "telstar",
-   "tegen": "Willem II",
-   "comp": "Eredivisie",
-   "aftrap": "2026-12-18T20:00",
-   "fases": [
-    [
-     "vrij",
-     "2026-12-07",
-     "Start verkoop (doelgroep niet vermeld)"
-    ]
-   ],
-   "nu": true,
-   "info": false,
-   "noot": "Nu in de verkoop; startmoment onbekend.",
-   "bron": "https://tickets.sctelstar.nl/verkoop/Telstar---Willem-II-Vriendenloterij-Eredivisie",
-   "auto": true,
-   "eerst_nu": "2026-12-07"
-  },
-  {
-   "club": "telstar",
-   "tegen": "N.E.C Nijmegen",
-   "comp": "Eredivisie",
-   "aftrap": "2027-01-16T16:30",
-   "fases": [
-    [
-     "vrij",
-     "2027-01-04",
-     "Start verkoop (doelgroep niet vermeld)"
-    ]
-   ],
-   "nu": false,
-   "info": false,
-   "noot": "",
-   "bron": "",
-   "auto": true
-  },
-  {
    "club": "elche",
    "tegen": "Getafe CF",
    "comp": "La Liga",
@@ -1349,6 +1148,178 @@
    "info": true,
    "noot": "Staat in de shop, maar de verkoop is nog niet open. Datum en tijd zijn nog niet definitief.",
    "bron": "",
+   "auto": true
+  },
+  {
+   "club": "leverkusen",
+   "tegen": "Eintracht Frankfurt",
+   "comp": "Bundesliga",
+   "aftrap": "2026-12-19T15:30",
+   "fases": [],
+   "nu": true,
+   "info": false,
+   "noot": "Voorverkoop voor leden is bezig; de vrije verkoop volgt.",
+   "bron": "https://www.bayer04.de/en-us/shop/tickets/home-matches",
+   "auto": true,
+   "eerst_nu": "2026-12-04"
+  },
+  {
+   "club": "leverkusen",
+   "tegen": "FC Schalke 04",
+   "comp": "Bundesliga",
+   "aftrap": "2027-01-17T17:30",
+   "fases": [],
+   "nu": true,
+   "info": false,
+   "noot": "Voorverkoop voor leden is bezig; de vrije verkoop volgt.",
+   "bron": "https://www.bayer04.de/en-us/shop/tickets/home-matches",
+   "auto": true,
+   "eerst_nu": "2026-12-11"
+  },
+  {
+   "club": "leverkusen",
+   "tegen": "FC Salzburg",
+   "comp": "Bundesliga",
+   "aftrap": "2027-01-21T21:00",
+   "fases": [],
+   "nu": true,
+   "info": false,
+   "noot": "Algemene verkoop is gestart (startmoment niet getoond).",
+   "bron": "https://www.bayer04.de/en-us/shop/tickets/home-matches",
+   "auto": true,
+   "eerst_nu": "2026-11-27"
+  },
+  {
+   "club": "leverkusen",
+   "tegen": "SV 07 Elversberg",
+   "comp": "Bundesliga",
+   "aftrap": "2027-01-24T17:30",
+   "fases": [
+    [
+     "lid",
+     "2026-11-19T08:00",
+     "Seizoenkaarthouders en clubleden"
+    ],
+    [
+     "vrij",
+     "2026-11-27T08:00",
+     "Vrije verkoop (niet-leden)"
+    ]
+   ],
+   "nu": true,
+   "info": false,
+   "noot": "",
+   "bron": "https://www.bayer04.de/en-us/shop/tickets/home-matches",
+   "auto": true,
+   "eerst_nu": "2026-11-27"
+  },
+  {
+   "club": "leverkusen",
+   "tegen": "FC Augsburg",
+   "comp": "Bundesliga",
+   "aftrap": "2027-02-06T15:30",
+   "fases": [
+    [
+     "lid",
+     "2026-11-19T08:00",
+     "Seizoenkaarthouders en clubleden"
+    ],
+    [
+     "vrij",
+     "2026-11-27T08:00",
+     "Vrije verkoop (niet-leden)"
+    ]
+   ],
+   "nu": true,
+   "info": false,
+   "noot": "Algemene verkoop is gestart (startmoment niet getoond).",
+   "bron": "https://www.bayer04.de/en-us/shop/tickets/home-matches",
+   "auto": true,
+   "eerst_nu": "2026-11-27"
+  },
+  {
+   "club": "leverkusen",
+   "tegen": "1. FSV Mainz 05",
+   "comp": "Bundesliga",
+   "aftrap": "2027-02-20T15:30",
+   "fases": [
+    [
+     "lid",
+     "2026-11-19T08:00",
+     "Seizoenkaarthouders en clubleden"
+    ],
+    [
+     "vrij",
+     "2026-11-27T08:00",
+     "Vrije verkoop (niet-leden)"
+    ]
+   ],
+   "nu": true,
+   "info": false,
+   "noot": "Algemene verkoop is gestart (startmoment niet getoond).",
+   "bron": "https://www.bayer04.de/en-us/shop/tickets/home-matches",
+   "auto": true,
+   "eerst_nu": "2026-11-27"
+  },
+  {
+   "club": "leverkusen",
+   "tegen": "TSG 1899 Hoffenheim",
+   "comp": "Bundesliga",
+   "aftrap": "2027-03-03T19:30",
+   "fases": [],
+   "nu": true,
+   "info": false,
+   "noot": "Algemene verkoop is gestart (startmoment niet getoond).",
+   "bron": "https://www.bayer04.de/en-us/shop/tickets/home-matches",
+   "auto": true,
+   "eerst_nu": "2026-11-27"
+  },
+  {
+   "club": "leverkusen",
+   "tegen": "Borussia Dortmund",
+   "comp": "Bundesliga",
+   "aftrap": "2027-04-03T15:30",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Verkoop start binnenkort; datum nog niet bekend.",
+   "bron": "https://www.bayer04.de/en-us/shop/tickets/home-matches",
+   "auto": true
+  },
+  {
+   "club": "leverkusen",
+   "tegen": "SV Werder Bremen",
+   "comp": "Bundesliga",
+   "aftrap": "2027-04-17T15:30",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Verkoop start binnenkort; datum nog niet bekend.",
+   "bron": "https://www.bayer04.de/en-us/shop/tickets/home-matches",
+   "auto": true
+  },
+  {
+   "club": "leverkusen",
+   "tegen": "Hamburger SV",
+   "comp": "Bundesliga",
+   "aftrap": "2027-05-08T15:30",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Verkoop start binnenkort; datum nog niet bekend.",
+   "bron": "https://www.bayer04.de/en-us/shop/tickets/home-matches",
+   "auto": true
+  },
+  {
+   "club": "leverkusen",
+   "tegen": "FC Bayern München",
+   "comp": "Bundesliga",
+   "aftrap": "2027-05-15T15:30",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Verkoop start binnenkort; datum nog niet bekend.",
+   "bron": "https://www.bayer04.de/en-us/shop/tickets/home-matches",
    "auto": true
   },
   {
@@ -1566,12 +1537,17 @@
      "clubkaart",
      "2026-12-23T11:00",
      "(Seizoen)clubkaarthouders"
+    ],
+    [
+     "vrij",
+     "2026-12-23T11:00",
+     "Vrije verkoop"
     ]
    ],
    "nu": false,
    "info": false,
    "noot": "",
-   "bron": "",
+   "bron": "https://www.sparta-rotterdam.nl/ticketinformatie-26-27-sparta-rotterdam-telstar/",
    "auto": true
   },
   {
@@ -1780,6 +1756,43 @@
    "eerst_nu": "2026-12-15"
   },
   {
+   "club": "telstar",
+   "tegen": "Willem II",
+   "comp": "Eredivisie",
+   "aftrap": "2026-12-18T20:00",
+   "fases": [
+    [
+     "vrij",
+     "2026-12-07",
+     "Start verkoop (doelgroep niet vermeld)"
+    ]
+   ],
+   "nu": true,
+   "info": false,
+   "noot": "Nu in de verkoop; startmoment onbekend.",
+   "bron": "https://tickets.sctelstar.nl/verkoop/Telstar---Willem-II-Vriendenloterij-Eredivisie",
+   "auto": true,
+   "eerst_nu": "2026-12-07"
+  },
+  {
+   "club": "telstar",
+   "tegen": "N.E.C Nijmegen",
+   "comp": "Eredivisie",
+   "aftrap": "2027-01-16T16:30",
+   "fases": [
+    [
+     "lid",
+     "2027-01-04",
+     "Leden (supportersvereniging)"
+    ]
+   ],
+   "nu": false,
+   "info": false,
+   "noot": "",
+   "bron": "",
+   "auto": true
+  },
+  {
    "club": "bvb",
    "tegen": "FC Augsburg",
    "comp": "Bundesliga",
@@ -1929,178 +1942,6 @@
    "info": false,
    "noot": "",
    "bron": "https://www.fcgroningen.nl/kaartverkoopinformatie/",
-   "auto": true
-  },
-  {
-   "club": "leverkusen",
-   "tegen": "Eintracht Frankfurt",
-   "comp": "Bundesliga",
-   "aftrap": "2026-12-19T15:30",
-   "fases": [],
-   "nu": true,
-   "info": false,
-   "noot": "Voorverkoop voor leden is bezig; de vrije verkoop volgt.",
-   "bron": "https://www.bayer04.de/en-us/shop/tickets/home-matches",
-   "auto": true,
-   "eerst_nu": "2026-12-04"
-  },
-  {
-   "club": "leverkusen",
-   "tegen": "FC Schalke 04",
-   "comp": "Bundesliga",
-   "aftrap": "2027-01-17T17:30",
-   "fases": [],
-   "nu": true,
-   "info": false,
-   "noot": "Voorverkoop voor leden is bezig; de vrije verkoop volgt.",
-   "bron": "https://www.bayer04.de/en-us/shop/tickets/home-matches",
-   "auto": true,
-   "eerst_nu": "2026-12-11"
-  },
-  {
-   "club": "leverkusen",
-   "tegen": "FC Salzburg",
-   "comp": "Bundesliga",
-   "aftrap": "2027-01-21T21:00",
-   "fases": [],
-   "nu": true,
-   "info": false,
-   "noot": "Algemene verkoop is gestart (startmoment niet getoond).",
-   "bron": "https://www.bayer04.de/en-us/shop/tickets/home-matches",
-   "auto": true,
-   "eerst_nu": "2026-11-27"
-  },
-  {
-   "club": "leverkusen",
-   "tegen": "SV 07 Elversberg",
-   "comp": "Bundesliga",
-   "aftrap": "2027-01-24T17:30",
-   "fases": [
-    [
-     "lid",
-     "2026-11-19T08:00",
-     "Seizoenkaarthouders en clubleden"
-    ],
-    [
-     "vrij",
-     "2026-11-27T08:00",
-     "Vrije verkoop (niet-leden)"
-    ]
-   ],
-   "nu": true,
-   "info": false,
-   "noot": "",
-   "bron": "https://www.bayer04.de/en-us/shop/tickets/home-matches",
-   "auto": true,
-   "eerst_nu": "2026-11-27"
-  },
-  {
-   "club": "leverkusen",
-   "tegen": "FC Augsburg",
-   "comp": "Bundesliga",
-   "aftrap": "2027-02-06T15:30",
-   "fases": [
-    [
-     "lid",
-     "2026-11-19T08:00",
-     "Seizoenkaarthouders en clubleden"
-    ],
-    [
-     "vrij",
-     "2026-11-27T08:00",
-     "Vrije verkoop (niet-leden)"
-    ]
-   ],
-   "nu": true,
-   "info": false,
-   "noot": "Algemene verkoop is gestart (startmoment niet getoond).",
-   "bron": "https://www.bayer04.de/en-us/shop/tickets/home-matches",
-   "auto": true,
-   "eerst_nu": "2026-11-27"
-  },
-  {
-   "club": "leverkusen",
-   "tegen": "1. FSV Mainz 05",
-   "comp": "Bundesliga",
-   "aftrap": "2027-02-20T15:30",
-   "fases": [
-    [
-     "lid",
-     "2026-11-19T08:00",
-     "Seizoenkaarthouders en clubleden"
-    ],
-    [
-     "vrij",
-     "2026-11-27T08:00",
-     "Vrije verkoop (niet-leden)"
-    ]
-   ],
-   "nu": true,
-   "info": false,
-   "noot": "Algemene verkoop is gestart (startmoment niet getoond).",
-   "bron": "https://www.bayer04.de/en-us/shop/tickets/home-matches",
-   "auto": true,
-   "eerst_nu": "2026-11-27"
-  },
-  {
-   "club": "leverkusen",
-   "tegen": "TSG 1899 Hoffenheim",
-   "comp": "Bundesliga",
-   "aftrap": "2027-03-03T19:30",
-   "fases": [],
-   "nu": true,
-   "info": false,
-   "noot": "Algemene verkoop is gestart (startmoment niet getoond).",
-   "bron": "https://www.bayer04.de/en-us/shop/tickets/home-matches",
-   "auto": true,
-   "eerst_nu": "2026-11-27"
-  },
-  {
-   "club": "leverkusen",
-   "tegen": "Borussia Dortmund",
-   "comp": "Bundesliga",
-   "aftrap": "2027-04-03T15:30",
-   "fases": [],
-   "nu": false,
-   "info": true,
-   "noot": "Verkoop start binnenkort; datum nog niet bekend.",
-   "bron": "https://www.bayer04.de/en-us/shop/tickets/home-matches",
-   "auto": true
-  },
-  {
-   "club": "leverkusen",
-   "tegen": "SV Werder Bremen",
-   "comp": "Bundesliga",
-   "aftrap": "2027-04-17T15:30",
-   "fases": [],
-   "nu": false,
-   "info": true,
-   "noot": "Verkoop start binnenkort; datum nog niet bekend.",
-   "bron": "https://www.bayer04.de/en-us/shop/tickets/home-matches",
-   "auto": true
-  },
-  {
-   "club": "leverkusen",
-   "tegen": "Hamburger SV",
-   "comp": "Bundesliga",
-   "aftrap": "2027-05-08T15:30",
-   "fases": [],
-   "nu": false,
-   "info": true,
-   "noot": "Verkoop start binnenkort; datum nog niet bekend.",
-   "bron": "https://www.bayer04.de/en-us/shop/tickets/home-matches",
-   "auto": true
-  },
-  {
-   "club": "leverkusen",
-   "tegen": "FC Bayern München",
-   "comp": "Bundesliga",
-   "aftrap": "2027-05-15T15:30",
-   "fases": [],
-   "nu": false,
-   "info": true,
-   "noot": "Verkoop start binnenkort; datum nog niet bekend.",
-   "bron": "https://www.bayer04.de/en-us/shop/tickets/home-matches",
    "auto": true
   },
   {
@@ -2367,19 +2208,6 @@
    "noot": "Staat in de shop, maar de verkoop is nog niet open. Datum en tijd zijn nog niet definitief.",
    "bron": "",
    "auto": true
-  },
-  {
-   "club": "az",
-   "tegen": "N.E.C.",
-   "comp": "Eredivisie",
-   "aftrap": "2026-12-13T16:45",
-   "fases": [],
-   "nu": false,
-   "info": true,
-   "noot": "Nog niet in de verkoop.",
-   "bron": "https://www.az.nl/wedstrijden/tickets",
-   "auto": true,
-   "eerst_nu": "2026-11-09"
   },
   {
    "club": "az",
@@ -4421,6 +4249,79 @@
    "info": false,
    "noot": "De club noemt alleen de dagen, geen uren. Kaarten zijn er alleen voor leden.",
    "bron": "https://www.evertonfc.com/tickets/on-sale-dates",
+   "auto": true
+  },
+  {
+   "club": "forest",
+   "tegen": "Sheffield United",
+   "comp": "Premier League",
+   "aftrap": "2027-01-10T15:00",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "",
+   "bron": "https://www.nottinghamforest.co.uk/news/2026/december/14/ticket-details---sheffield-united--h-/",
+   "auto": true
+  },
+  {
+   "club": "forest",
+   "tegen": "Fulham",
+   "comp": "Premier League",
+   "aftrap": "2027-01-02T16:00",
+   "fases": [
+    [
+     "lid",
+     "2026-12-02T11:00",
+     "Verkoop voor MyForest-leden"
+    ]
+   ],
+   "nu": false,
+   "info": false,
+   "noot": "Kaarten zijn er alleen voor MyForest-leden. De hoogste lidmaatschappen kunnen als eerste kopen.",
+   "bron": "https://www.nottinghamforest.co.uk/news/2026/december/01/ticket-update---fulham--h-/",
+   "auto": true
+  },
+  {
+   "club": "forest",
+   "tegen": "Everton",
+   "comp": "Premier League",
+   "aftrap": "2026-12-20T15:00",
+   "fases": [
+    [
+     "lid",
+     "2026-11-16T11:00",
+     "MyForest Pro-leden"
+    ],
+    [
+     "lid",
+     "2026-11-17T11:00",
+     "MyForest Plus-leden"
+    ],
+    [
+     "lid",
+     "2026-11-18T11:00",
+     "MyForest Core-leden, Junior Reds, International Reds"
+    ],
+    [
+     "lid",
+     "2026-11-18T15:00",
+     "Loting voor leden: aanvragen openen"
+    ],
+    [
+     "lid",
+     "2026-11-19T17:00",
+     "Loting: uitslag en aankoopvenster opent"
+    ],
+    [
+     "lid",
+     "2026-11-20T11:00",
+     "Tweede verkoop (leden)"
+    ]
+   ],
+   "nu": false,
+   "info": false,
+   "noot": "Kaarten zijn er alleen voor MyForest-leden. De hoogste lidmaatschappen kunnen als eerste kopen.",
+   "bron": "https://www.nottinghamforest.co.uk/news/2026/november/18/ticket-update---everton--h-/",
    "auto": true
   },
   {
@@ -6477,6 +6378,24 @@
    "auto": true
   },
   {
+   "club": "us-sassuolo",
+   "tegen": "Parma",
+   "comp": "Serie A",
+   "aftrap": "2026-12-19T15:00",
+   "fases": [
+    [
+     "vrij",
+     "2026-12-15T16:00",
+     "Verkoop (vrije prijs; Tribuna Sud alleen met SassuoloCard)"
+    ]
+   ],
+   "nu": false,
+   "info": false,
+   "noot": "Tickets voor Tribuna Sud zijn alleen voor houders van de SassuoloCard.",
+   "bron": "https://www.sassuolocalcio.it/biglietteria/sassuolo-parma-info-prevendita-e-prezzi-biglietti/",
+   "auto": true
+  },
+  {
    "club": "fulham",
    "tegen": "Arsenal",
    "comp": "Premier League",
@@ -8171,6 +8090,30 @@
   },
   {
    "club": "sporting",
+   "tegen": "Cd Santa Clara",
+   "comp": "Primeira Liga",
+   "aftrap": "2027-01-02T21:30",
+   "fases": [
+    [
+     "lid",
+     "2026-12-15T12:00",
+     "Early Lion: leden met korting (op volgorde van lidmaatschapsduur)"
+    ],
+    [
+     "vrij",
+     "2026-12-16T12:00",
+     "Vrije verkoop (reguliere prijs)"
+    ]
+   ],
+   "nu": true,
+   "info": false,
+   "noot": "Verkoop is open (startmoment niet getoond).",
+   "bron": "https://sporting.pt/noticias/bilhetes-para-a-recepcao-ao-cd-santa-clara-com-desconto-ate-55-para-socios-em-ea",
+   "auto": true,
+   "eerst_nu": "2026-12-15"
+  },
+  {
+   "club": "sporting",
    "tegen": "FC Barcelona",
    "comp": "Champions League",
    "aftrap": "2027-01-20T21:00",
@@ -8582,18 +8525,6 @@
   {
    "club": "arsenal",
    "tegen": "Ipswich Town",
-   "comp": "Premier League",
-   "aftrap": "2027-01-02T16:00",
-   "fases": [],
-   "nu": false,
-   "info": true,
-   "noot": "Verkoopinfo volgt: de club heeft de kaartverkoop voor deze wedstrijd nog niet bekendgemaakt.",
-   "bron": "",
-   "fx": true
-  },
-  {
-   "club": "forest",
-   "tegen": "Fulham",
    "comp": "Premier League",
    "aftrap": "2027-01-02T16:00",
    "fases": [],
@@ -9560,18 +9491,6 @@
    "nu": false,
    "info": true,
    "noot": "Verkoopinfo volgt: de club heeft de kaartverkoop voor deze wedstrijd nog niet bekendgemaakt. Aanvangstijd nog niet bevestigd.",
-   "bron": "",
-   "fx": true
-  },
-  {
-   "club": "us-sassuolo",
-   "tegen": "Parma Calcio 1913",
-   "comp": "Serie A",
-   "aftrap": "2026-12-19T15:00",
-   "fases": [],
-   "nu": false,
-   "info": true,
-   "noot": "Verkoopinfo volgt: de club heeft de kaartverkoop voor deze wedstrijd nog niet bekendgemaakt.",
    "bron": "",
    "fx": true
   },
@@ -10729,18 +10648,6 @@
   },
   {
    "club": "sporting",
-   "tegen": "Santa Clara",
-   "comp": "Primeira Liga",
-   "aftrap": "2027-01-02T21:30",
-   "fases": [],
-   "nu": false,
-   "info": true,
-   "noot": "Verkoopinfo volgt: de club heeft de kaartverkoop voor deze wedstrijd nog niet bekendgemaakt.",
-   "bron": "",
-   "fx": true
-  },
-  {
-   "club": "sporting",
    "tegen": "Amadora",
    "comp": "Primeira Liga",
    "aftrap": "2027-01-16T21:30",
@@ -11462,11 +11369,11 @@
    "min": 20,
    "max": 20
   },
-  "telstar": {
-   "n": 1,
-   "mediaan": 11,
-   "min": 11,
-   "max": 11
+  "leverkusen": {
+   "n": 7,
+   "mediaan": 58,
+   "min": 15,
+   "max": 96
   },
   "feyenoord": {
    "n": 3,
@@ -11510,11 +11417,11 @@
    "min": 38,
    "max": 47
   },
-  "leverkusen": {
-   "n": 7,
-   "mediaan": 58,
-   "min": 15,
-   "max": 96
+  "telstar": {
+   "n": 1,
+   "mediaan": 11,
+   "min": 11,
+   "max": 11
   },
   "brentford": {
    "n": 3,
@@ -11541,8 +11448,8 @@
    "max": 6
   },
   "az": {
-   "n": 3,
-   "mediaan": 34,
+   "n": 2,
+   "mediaan": 41,
    "min": 29,
    "max": 41
   },
@@ -11673,10 +11580,10 @@
    "max": 59
   },
   "sporting": {
-   "n": 2,
+   "n": 3,
    "mediaan": 13,
    "min": 12,
-   "max": 13
+   "max": 18
   },
   "porto": {
    "n": 1,

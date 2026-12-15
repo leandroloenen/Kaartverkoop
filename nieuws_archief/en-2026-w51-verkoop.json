@@ -193,6 +193,21 @@
   ]
  },
  {
+  "k": "sporting",
+  "naam": "Sporting CP",
+  "tegen": "Cd Santa Clara",
+  "comp": "Primeira Liga",
+  "aftrap": "2027-01-02T21:30",
+  "stadion": "Estádio José Alvalade",
+  "stad": "Lissabon",
+  "moment": "2026-12-15T12:00",
+  "label": "Early Lion: members met korting (op volgorde van lidmaatschapsduur)",
+  "waarom": [
+   "Available without a membership (general sale).",
+   "Played at Estádio José Alvalade (Lissabon)."
+  ]
+ },
+ {
   "k": "ipswich-town",
   "naam": "Ipswich Town",
   "tegen": "Hull City",
@@ -253,6 +268,21 @@
   ]
  },
  {
+  "k": "us-sassuolo",
+  "naam": "US Sassuolo",
+  "tegen": "Parma",
+  "comp": "Serie A",
+  "aftrap": "2026-12-19T15:00",
+  "stadion": "Mapei Stadium",
+  "stad": "Reggio Emilia",
+  "moment": "2026-12-15T16:00",
+  "label": "Verkoop (vrije prijs; Tribuna Sud alleen met SassuoloCard)",
+  "waarom": [
+   "Available without a membership (general sale).",
+   "Played at Mapei Stadium (Reggio Emilia)."
+  ]
+ },
+ {
   "k": "utrecht",
   "naam": "FC Utrecht",
   "tegen": "FC Twente",
@@ -310,6 +340,21 @@
    "European night at Signal Iduna Park.",
    "Tickets are usually hard to get at this club: be early.",
    "Played at Signal Iduna Park (Dortmund)."
+  ]
+ },
+ {
+  "k": "sporting",
+  "naam": "Sporting CP",
+  "tegen": "Cd Santa Clara",
+  "comp": "Primeira Liga",
+  "aftrap": "2027-01-02T21:30",
+  "stadion": "Estádio José Alvalade",
+  "stad": "Lissabon",
+  "moment": "2026-12-16T12:00",
+  "label": "General sale (reguliere prijs)",
+  "waarom": [
+   "Available without a membership (general sale).",
+   "Played at Estádio José Alvalade (Lissabon)."
   ]
  },
  {

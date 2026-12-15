@@ -2087,6 +2087,21 @@
 ],
 "tegen": "Everton"
 },
+"forest|2027-01-02|Fulham": {
+"aftrap": "2027-01-02T16:00",
+"club": "forest",
+"comp": "Premier League",
+"eerst_gezien": "2026-12-15",
+"eerst_nu": null,
+"fases": [
+[
+"lid",
+"2026-12-02T11:00",
+"Verkoop voor MyForest-leden"
+]
+],
+"tegen": "Fulham"
+},
 "fortuna|2026-12-05|PEC Zwolle": {
 "aftrap": "2026-12-05T21:00",
 "club": "fortuna",
@@ -4760,7 +4775,7 @@
 [
 "vrij",
 "2026-12-23T11:00",
-"Start verkoop (doelgroep niet vermeld)"
+"Vrije verkoop"
 ],
 [
 "clubkaart",
@@ -4796,6 +4811,26 @@
 "eerst_nu": "2026-12-10",
 "fases": [],
 "tegen": "Gd Estoril Praia"
+},
+"sporting|2027-01-02|Cd Santa Clara": {
+"aftrap": "2027-01-02T21:30",
+"club": "sporting",
+"comp": "Primeira Liga",
+"eerst_gezien": "2026-12-15",
+"eerst_nu": "2026-12-15",
+"fases": [
+[
+"lid",
+"2026-12-15T12:00",
+"Early Lion: leden met korting (op volgorde van lidmaatschapsduur)"
+],
+[
+"vrij",
+"2026-12-16T12:00",
+"Vrije verkoop (reguliere prijs)"
+]
+],
+"tegen": "Cd Santa Clara"
 },
 "sporting|2027-01-20|FC Barcelona": {
 "aftrap": "2027-01-20T21:00",
@@ -5077,6 +5112,11 @@
 "vrij",
 "2027-01-04",
 "Start verkoop (doelgroep niet vermeld)"
+],
+[
+"lid",
+"2027-01-04",
+"Leden (supportersvereniging)"
 ]
 ],
 "tegen": "N.E.C Nijmegen"
@@ -5477,6 +5517,21 @@
 ]
 ],
 "tegen": "Genoa"
+},
+"us-sassuolo|2026-12-19|Parma": {
+"aftrap": "2026-12-19T15:00",
+"club": "us-sassuolo",
+"comp": "Serie A",
+"eerst_gezien": "2026-12-15",
+"eerst_nu": null,
+"fases": [
+[
+"vrij",
+"2026-12-15T16:00",
+"Verkoop (vrije prijs; Tribuna Sud alleen met SassuoloCard)"
+]
+],
+"tegen": "Parma"
 },
 "utrecht|2026-12-12|Fortuna Sittard": {
 "aftrap": "2026-12-12T16:30",

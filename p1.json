@@ -1,4 +1,1102 @@
 {
+ "com": {
+  "anderlecht|2027-01-31": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fjupiler-pro-league%2Fanderlecht-vs-kaa-gent"
+  },
+  "anderlecht|2027-02-14": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fjupiler-pro-league%2Fanderlecht-vs-kv-mechelen"
+  },
+  "anderlecht|2027-02-28": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fjupiler-pro-league%2Fanderlecht-vs-club-brugge"
+  },
+  "anderlecht|2027-03-14": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fjupiler-pro-league%2Fanderlecht-vs-lommel-sk"
+  },
+  "anderlecht|2027-04-10": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fjupiler-pro-league%2Fanderlecht-vs-sk-beveren"
+  },
+  "anderlecht|2027-04-24": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fjupiler-pro-league%2Fanderlecht-vs-cercle-brugge"
+  },
+  "anderlecht|2027-05-15": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fjupiler-pro-league%2Fanderlecht-vs-royal-antwerp-fc"
+  },
+  "arsenal|2026-12-20": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fpremier-league%2Farsenal-vs-manchester-united"
+  },
+  "arsenal|2027-01-02": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fpremier-league%2Farsenal-vs-ipswich-town"
+  },
+  "arsenal|2027-01-05": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fpremier-league%2Farsenal-vs-brentford"
+  },
+  "arsenal|2027-01-23": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fpremier-league%2Farsenal-vs-newcastle-united"
+  },
+  "arsenal|2027-01-27": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fchampions-league%2Farsenal-vs-sabah-fc"
+  },
+  "arsenal|2027-02-06": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fpremier-league%2Farsenal-vs-liverpool"
+  },
+  "arsenal|2027-02-20": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fpremier-league%2Farsenal-vs-fulham"
+  },
+  "aston-villa|2026-12-26": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fpremier-league%2Faston-villa-vs-leeds-united"
+  },
+  "aston-villa|2026-12-30": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fpremier-league%2Faston-villa-vs-liverpool"
+  },
+  "aston-villa|2027-01-16": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fpremier-league%2Faston-villa-vs-manchester-united"
+  },
+  "aston-villa|2027-01-19": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fchampions-league%2Faston-villa-vs-borussia-dortmund"
+  },
+  "aston-villa|2027-01-30": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fpremier-league%2Faston-villa-vs-ipswich-town"
+  },
+  "aston-villa|2027-02-10": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fpremier-league%2Faston-villa-vs-bournemouth-fc"
+  },
+  "aston-villa|2027-02-27": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fpremier-league%2Faston-villa-vs-chelsea"
+  },
+  "barcelona|2026-12-19": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fla-liga%2Ffc-barcelona-vs-real-sociedad"
+  },
+  "barcelona|2027-01-16": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fla-liga%2Ffc-barcelona-vs-elche"
+  },
+  "barcelona|2027-01-17": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fla-liga%2Ffc-barcelona-vs-elche"
+  },
+  "barcelona|2027-01-30": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fla-liga%2Ffc-barcelona-vs-valencia"
+  },
+  "barcelona|2027-02-20": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fla-liga%2Ffc-barcelona-vs-levante"
+  },
+  "barcelona|2027-03-06": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fla-liga%2Ffc-barcelona-vs-real-betis"
+  },
+  "barcelona|2027-03-13": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fla-liga%2Ffc-barcelona-vs-deportivo-de-la-coruna"
+  },
+  "barcelona|2027-04-03": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fla-liga%2Ffc-barcelona-vs-sevilla"
+  },
+  "barcelona|2027-04-17": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fla-liga%2Ffc-barcelona-vs-rcd-espanyol"
+  },
+  "barcelona|2027-05-01": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fla-liga%2Ffc-barcelona-vs-osasuna"
+  },
+  "barcelona|2027-05-22": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fla-liga%2Ffc-barcelona-vs-malaga-cf"
+  },
+  "bayern|2027-01-13": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fbundesliga%2Ffc-bayern-munich-vs-bayer-04-leverkusen"
+  },
+  "bayern|2027-01-27": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fchampions-league%2Ffc-bayern-munich-vs-real-betis"
+  },
+  "bayern|2027-01-30": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fbundesliga%2Ffc-bayern-munich-vs-fc-schalke-04"
+  },
+  "bayern|2027-02-06": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fbundesliga%2Ffc-bayern-munich-vs-sv-elversberg"
+  },
+  "bayern|2027-02-20": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fbundesliga%2Ffc-bayern-munich-vs-fc-augsburg"
+  },
+  "betis|2027-01-04": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fla-liga%2Freal-betis-vs-alaves"
+  },
+  "betis|2027-01-17": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fla-liga%2Freal-betis-vs-deportivo-de-la-coruna"
+  },
+  "betis|2027-01-20": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fchampions-league%2Freal-betis-vs-arsenal"
+  },
+  "betis|2027-01-31": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fla-liga%2Freal-betis-vs-elche"
+  },
+  "betis|2027-02-07": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fla-liga%2Freal-betis-vs-sevilla"
+  },
+  "betis|2027-02-28": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fla-liga%2Freal-betis-vs-villarreal"
+  },
+  "betis|2027-03-14": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fla-liga%2Freal-betis-vs-levante"
+  },
+  "betis|2027-04-04": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fla-liga%2Freal-betis-vs-celta-de-vigo"
+  },
+  "betis|2027-04-18": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fla-liga%2Freal-betis-vs-athletic-bilbao"
+  },
+  "betis|2027-05-02": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fla-liga%2Freal-betis-vs-valencia"
+  },
+  "betis|2027-05-09": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fla-liga%2Freal-betis-vs-rcd-espanyol"
+  },
+  "betis|2027-05-30": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fla-liga%2Freal-betis-vs-atletico-madrid"
+  },
+  "bournemouth|2026-12-19": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fpremier-league%2Fbournemouth-fc-vs-coventry-city"
+  },
+  "bournemouth|2027-01-17": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fpremier-league%2Fbournemouth-fc-vs-ipswich-town"
+  },
+  "bournemouth|2027-01-31": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fpremier-league%2Fbournemouth-fc-vs-fulham"
+  },
+  "bournemouth|2027-02-20": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fpremier-league%2Fbournemouth-fc-vs-crystal-palace"
+  },
+  "bvb|2027-01-08": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fbundesliga%2Fborussia-dortmund-vs-1-fsv-mainz-05"
+  },
+  "bvb|2027-01-16": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fbundesliga%2Fborussia-dortmund-vs-sport-club-freiburg"
+  },
+  "bvb|2027-01-27": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fchampions-league%2Fborussia-dortmund-vs-aek-athens"
+  },
+  "bvb|2027-01-30": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fbundesliga%2Fborussia-dortmund-vs-tsg-1899-hoffenheim"
+  },
+  "bvb|2027-02-27": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fbundesliga%2Fborussia-dortmund-vs-union-berlin"
+  },
+  "chelsea|2027-01-03": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fpremier-league%2Fchelsea-vs-newcastle-united"
+  },
+  "chelsea|2027-01-16": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fpremier-league%2Fchelsea-vs-sunderland"
+  },
+  "chelsea|2027-01-30": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fpremier-league%2Fchelsea-vs-nottingham-forest"
+  },
+  "chelsea|2027-02-20": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fpremier-league%2Fchelsea-vs-ipswich-town"
+  },
+  "crystal-palace|2026-12-27": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fpremier-league%2Fcrystal-palace-vs-arsenal"
+  },
+  "crystal-palace|2026-12-30": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fpremier-league%2Fcrystal-palace-vs-bournemouth-fc"
+  },
+  "crystal-palace|2027-01-06": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fpremier-league%2Fcrystal-palace-vs-chelsea"
+  },
+  "crystal-palace|2027-01-23": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fpremier-league%2Fcrystal-palace-vs-tottenham-hotspur"
+  },
+  "crystal-palace|2027-02-06": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fpremier-league%2Fcrystal-palace-vs-coventry-city"
+  },
+  "crystal-palace|2027-02-10": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fpremier-league%2Fcrystal-palace-vs-brentford"
+  },
+  "crystal-palace|2027-02-27": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fpremier-league%2Fcrystal-palace-vs-sunderland"
+  },
+  "crystal-palace|2027-03-13": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fpremier-league%2Fcrystal-palace-vs-fulham"
+  },
+  "crystal-palace|2027-04-10": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fpremier-league%2Fcrystal-palace-vs-everton"
+  },
+  "crystal-palace|2027-05-01": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fpremier-league%2Fcrystal-palace-vs-aston-villa"
+  },
+  "crystal-palace|2027-05-15": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fpremier-league%2Fcrystal-palace-vs-brighton-and-hove-albion"
+  },
+  "crystal-palace|2027-05-30": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fpremier-league%2Fcrystal-palace-vs-leeds-united"
+  },
+  "everton|2026-12-26": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fpremier-league%2Feverton-vs-sunderland"
+  },
+  "everton|2026-12-30": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fpremier-league%2Feverton-vs-manchester-city"
+  },
+  "everton|2027-01-06": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fpremier-league%2Feverton-vs-aston-villa"
+  },
+  "everton|2027-01-23": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fpremier-league%2Feverton-vs-brentford"
+  },
+  "everton|2027-02-06": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fpremier-league%2Feverton-vs-newcastle-united"
+  },
+  "everton|2027-02-10": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fpremier-league%2Feverton-vs-leeds-united"
+  },
+  "everton|2027-02-27": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fpremier-league%2Feverton-vs-nottingham-forest"
+  },
+  "everton|2027-03-20": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fpremier-league%2Feverton-vs-tottenham-hotspur"
+  },
+  "everton|2027-04-17": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fpremier-league%2Feverton-vs-bournemouth-fc"
+  },
+  "everton|2027-04-24": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fpremier-league%2Feverton-vs-brighton-and-hove-albion"
+  },
+  "everton|2027-05-08": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fpremier-league%2Feverton-vs-hull-city"
+  },
+  "everton|2027-05-23": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fpremier-league%2Feverton-vs-arsenal"
+  },
+  "feyenoord|2026-12-20": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Feredivisie%2Ffeyenoord-vs-fc-twente"
+  },
+  "feyenoord|2027-01-10": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Feredivisie%2Ffeyenoord-vs-psv"
+  },
+  "feyenoord|2027-01-23": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Feredivisie%2Ffeyenoord-vs-pec-zwolle"
+  },
+  "feyenoord|2027-01-27": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fchampions-league%2Ffeyenoord-vs-rb-leipzig"
+  },
+  "feyenoord|2027-02-13": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Feredivisie%2Ffeyenoord-vs-nec"
+  },
+  "feyenoord|2027-02-20": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Feredivisie%2Ffeyenoord-vs-telstar"
+  },
+  "fulham|2026-12-26": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fpremier-league%2Ffulham-vs-brighton-and-hove-albion"
+  },
+  "fulham|2026-12-30": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fpremier-league%2Ffulham-vs-arsenal"
+  },
+  "fulham|2027-01-06": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fpremier-league%2Ffulham-vs-tottenham-hotspur"
+  },
+  "fulham|2027-01-23": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fpremier-league%2Ffulham-vs-aston-villa"
+  },
+  "fulham|2027-02-06": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fpremier-league%2Ffulham-vs-manchester-city"
+  },
+  "fulham|2027-02-10": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fpremier-league%2Ffulham-vs-nottingham-forest"
+  },
+  "fulham|2027-02-27": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fpremier-league%2Ffulham-vs-leeds-united"
+  },
+  "gladbach|2027-01-09": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fbundesliga%2Fborussia-monchengladbach-vs-fc-bayern-munich"
+  },
+  "gladbach|2027-01-16": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fbundesliga%2Fborussia-monchengladbach-vs-union-berlin"
+  },
+  "gladbach|2027-01-23": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fbundesliga%2Fborussia-monchengladbach-vs-rb-leipzig"
+  },
+  "gladbach|2027-02-06": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fbundesliga%2Fborussia-monchengladbach-vs-sport-club-freiburg"
+  },
+  "gladbach|2027-02-20": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fbundesliga%2Fborussia-monchengladbach-vs-fc-koln"
+  },
+  "inter|2027-01-03": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fserie-a%2Ffc-internazionale-milano-vs-sassuolo"
+  },
+  "inter|2027-01-10": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fserie-a%2Ffc-internazionale-milano-vs-juventus"
+  },
+  "inter|2027-01-19": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fchampions-league%2Ffc-internazionale-milano-vs-liverpool"
+  },
+  "inter|2027-01-24": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fserie-a%2Ffc-internazionale-milano-vs-venezia"
+  },
+  "inter|2027-02-07": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fserie-a%2Ffc-internazionale-milano-vs-cagliari"
+  },
+  "inter|2027-02-14": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fserie-a%2Ffc-internazionale-milano-vs-ac-milan"
+  },
+  "inter|2027-02-28": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fserie-a%2Ffc-internazionale-milano-vs-atalanta-bergamo"
+  },
+  "inter|2027-03-21": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fserie-a%2Ffc-internazionale-milano-vs-frosinone"
+  },
+  "inter|2027-04-11": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fserie-a%2Ffc-internazionale-milano-vs-as-roma"
+  },
+  "inter|2027-04-25": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fserie-a%2Ffc-internazionale-milano-vs-bologna"
+  },
+  "inter|2027-05-09": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fserie-a%2Ffc-internazionale-milano-vs-us-lecce"
+  },
+  "inter|2027-05-23": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fserie-a%2Ffc-internazionale-milano-vs-lazio-roma"
+  },
+  "juventus|2027-01-06": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fserie-a%2Fjuventus-vs-torino"
+  },
+  "juventus|2027-01-17": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fserie-a%2Fjuventus-vs-genoa"
+  },
+  "juventus|2027-01-24": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fserie-a%2Fjuventus-vs-cagliari"
+  },
+  "juventus|2027-01-28": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Feuropa-league%2Fjuventus-vs-real-sociedad"
+  },
+  "juventus|2027-02-07": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fserie-a%2Fjuventus-vs-sassuolo"
+  },
+  "juventus|2027-02-21": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fserie-a%2Fjuventus-vs-bologna"
+  },
+  "juventus|2027-03-07": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fserie-a%2Fjuventus-vs-as-roma"
+  },
+  "juventus|2027-03-21": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fserie-a%2Fjuventus-vs-como-1907"
+  },
+  "juventus|2027-04-11": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fserie-a%2Fjuventus-vs-us-lecce"
+  },
+  "juventus|2027-04-25": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fserie-a%2Fjuventus-vs-acf-fiorentina"
+  },
+  "juventus|2027-05-16": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fserie-a%2Fjuventus-vs-fc-internazionale-milano"
+  },
+  "juventus|2027-05-30": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fserie-a%2Fjuventus-vs-frosinone"
+  },
+  "lazio|2027-01-06": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fserie-a%2Flazio-roma-vs-fc-internazionale-milano"
+  },
+  "lazio|2027-01-17": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fserie-a%2Flazio-roma-vs-bologna"
+  },
+  "lazio|2027-01-31": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fserie-a%2Flazio-roma-vs-venezia"
+  },
+  "lazio|2027-02-21": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fserie-a%2Flazio-roma-vs-napoli"
+  },
+  "leverkusen|2026-12-19": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fbundesliga%2Fbayer-04-leverkusen-vs-eintracht-frankfurt"
+  },
+  "leverkusen|2027-01-17": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fbundesliga%2Fbayer-04-leverkusen-vs-fc-schalke-04"
+  },
+  "leverkusen|2027-01-21": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Feuropa-league%2Fbayer-04-leverkusen-vs-salzburg"
+  },
+  "leverkusen|2027-02-06": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fbundesliga%2Fbayer-04-leverkusen-vs-fc-augsburg"
+  },
+  "leverkusen|2027-02-20": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fbundesliga%2Fbayer-04-leverkusen-vs-1-fsv-mainz-05"
+  },
+  "leverkusen|2027-03-03": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fbundesliga%2Fbayer-04-leverkusen-vs-tsg-1899-hoffenheim"
+  },
+  "leverkusen|2027-04-03": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fbundesliga%2Fbayer-04-leverkusen-vs-borussia-dortmund"
+  },
+  "leverkusen|2027-05-08": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fbundesliga%2Fbayer-04-leverkusen-vs-hamburger-sv"
+  },
+  "liverpool|2026-12-19": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fpremier-league%2Fliverpool-vs-tottenham-hotspur"
+  },
+  "liverpool|2027-01-02": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fpremier-league%2Fliverpool-vs-coventry-city"
+  },
+  "liverpool|2027-01-16": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fpremier-league%2Fliverpool-vs-crystal-palace"
+  },
+  "liverpool|2027-01-30": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fpremier-league%2Fliverpool-vs-everton"
+  },
+  "liverpool|2027-02-20": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fpremier-league%2Fliverpool-vs-hull-city"
+  },
+  "lyon|2026-12-20": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fcoupe-de-france%2Folympique-lyonnais-vs-as-nancy-lorraine"
+  },
+  "lyon|2027-01-17": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fligue-1%2Folympique-lyonnais-vs-lorient"
+  },
+  "lyon|2027-01-28": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Feuropa-league%2Folympique-lyonnais-vs-bayer-04-leverkusen"
+  },
+  "lyon|2027-01-31": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fligue-1%2Folympique-lyonnais-vs-lille-osc"
+  },
+  "lyon|2027-02-27": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fligue-1%2Folympique-lyonnais-vs-toulouse"
+  },
+  "mancity|2026-12-15": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fcarabao-cup%2Fmanchester-city-vs-bradford-city"
+  },
+  "mancity|2026-12-19": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fpremier-league%2Fmanchester-city-vs-hull-city"
+  },
+  "mancity|2027-01-03": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fpremier-league%2Fmanchester-city-vs-tottenham-hotspur"
+  },
+  "mancity|2027-01-16": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fpremier-league%2Fmanchester-city-vs-nottingham-forest"
+  },
+  "mancity|2027-01-27": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fchampions-league%2Fmanchester-city-vs-sporting-cp"
+  },
+  "mancity|2027-01-31": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fpremier-league%2Fmanchester-city-vs-arsenal"
+  },
+  "mancity|2027-02-20": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fpremier-league%2Fmanchester-city-vs-newcastle-united"
+  },
+  "mancity|2027-03-03": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fpremier-league%2Fmanchester-city-vs-everton"
+  },
+  "mancity|2027-03-20": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fpremier-league%2Fmanchester-city-vs-manchester-united"
+  },
+  "mancity|2027-04-17": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fpremier-league%2Fmanchester-city-vs-crystal-palace"
+  },
+  "mancity|2027-05-01": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fpremier-league%2Fmanchester-city-vs-brentford"
+  },
+  "mancity|2027-05-08": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fpremier-league%2Fmanchester-city-vs-liverpool"
+  },
+  "mancity|2027-05-23": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fpremier-league%2Fmanchester-city-vs-aston-villa"
+  },
+  "manutd|2026-12-27": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fpremier-league%2Fmanchester-united-vs-nottingham-forest"
+  },
+  "manutd|2026-12-30": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fpremier-league%2Fmanchester-united-vs-sunderland"
+  },
+  "manutd|2027-01-07": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fpremier-league%2Fmanchester-united-vs-newcastle-united"
+  },
+  "manutd|2027-01-20": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fchampions-league%2Fmanchester-united-vs-fc-bayern-munchen"
+  },
+  "manutd|2027-01-24": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fpremier-league%2Fmanchester-united-vs-liverpool"
+  },
+  "manutd|2027-02-06": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fpremier-league%2Fmanchester-united-vs-chelsea"
+  },
+  "manutd|2027-02-10": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fpremier-league%2Fmanchester-united-vs-brighton-and-hove-albion"
+  },
+  "manutd|2027-02-27": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fpremier-league%2Fmanchester-united-vs-arsenal"
+  },
+  "milan|2026-12-19": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fserie-a%2Fac-milan-vs-como-1907"
+  },
+  "milan|2027-01-05": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fserie-a%2Fac-milan-vs-acf-fiorentina"
+  },
+  "milan|2027-01-17": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fserie-a%2Fac-milan-vs-torino"
+  },
+  "milan|2027-01-31": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fserie-a%2Fac-milan-vs-juventus"
+  },
+  "milan|2027-02-21": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fserie-a%2Fac-milan-vs-genoa"
+  },
+  "monza|2027-01-02": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fserie-a%2Fac-monza-vs-ac-milan"
+  },
+  "monza|2027-01-09": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fserie-a%2Fas-monza-vs-frosinone"
+  },
+  "monza|2027-01-24": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fserie-a%2Fac-monza-vs-lazio-roma"
+  },
+  "monza|2027-01-31": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fserie-a%2Fac-monza-vs-as-roma"
+  },
+  "monza|2027-02-14": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fserie-a%2Fas-monza-vs-us-lecce"
+  },
+  "monza|2027-02-28": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fserie-a%2Fas-monza-vs-juventus"
+  },
+  "monza|2027-03-07": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fserie-a%2Fas-monza-vs-genoa"
+  },
+  "monza|2027-03-21": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fserie-a%2Fas-monza-vs-bologna"
+  },
+  "monza|2027-04-18": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fserie-a%2Fac-monza-vs-fc-internazionale-milano"
+  },
+  "monza|2027-05-02": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fserie-a%2Fas-monza-vs-venezia"
+  },
+  "monza|2027-05-16": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fserie-a%2Fas-monza-vs-parma-calcio-1913"
+  },
+  "monza|2027-05-30": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fserie-a%2Fas-monza-vs-torino"
+  },
+  "psg|2027-01-23": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fligue-1%2Fparis-saint-germain-vs-aj-auxerre"
+  },
+  "psg|2027-01-27": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fchampions-league%2Fparis-saint-germain-vs-galatasaray"
+  },
+  "psg|2027-02-07": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fligue-1%2Fparis-saint-germain-vs-olympique-marseille"
+  },
+  "psg|2027-02-20": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fligue-1%2Fparis-saint-germain-vs-brest"
+  },
+  "psg|2027-02-27": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fligue-1%2Fparis-saint-germain-vs-lens"
+  },
+  "psg|2027-03-07": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fligue-1%2Fparis-saint-germain-vs-stade-rennes"
+  },
+  "psg|2027-03-20": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fligue-1%2Fparis-saint-germain-vs-strasbourg"
+  },
+  "psg|2027-04-10": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fligue-1%2Fparis-saint-germain-vs-le-havre-ac"
+  },
+  "psg|2027-04-17": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fligue-1%2Fparis-saint-germain-vs-lille-osc"
+  },
+  "psg|2027-05-01": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fligue-1%2Fparis-saint-germain-vs-angers"
+  },
+  "psg|2027-05-16": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fligue-1%2Fparis-saint-germain-vs-ogc-nice"
+  },
+  "psg|2027-05-29": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fligue-1%2Fparis-saint-germain-vs-toulouse"
+  },
+  "rcd-espanyol|2027-01-02": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fla-liga%2Frcd-espanyol-vs-fc-barcelona"
+  },
+  "rcd-espanyol|2027-01-10": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fla-liga%2Frcd-espanyol-vs-real-betis"
+  },
+  "rcd-espanyol|2027-01-24": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fla-liga%2Frcd-espanyol-vs-villarreal"
+  },
+  "rcd-espanyol|2027-02-07": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fla-liga%2Frcd-espanyol-vs-rayo-vallecano"
+  },
+  "rcd-espanyol|2027-02-21": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fla-liga%2Frcd-espanyol-vs-osasuna"
+  },
+  "rcd-espanyol|2027-03-21": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fla-liga%2Frcd-espanyol-vs-athletic-bilbao"
+  },
+  "rcd-espanyol|2027-04-11": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fla-liga%2Frcd-espanyol-vs-malaga-cf"
+  },
+  "rcd-espanyol|2027-04-21": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fla-liga%2Frcd-espanyol-vs-real-sociedad"
+  },
+  "rcd-espanyol|2027-05-16": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fla-liga%2Frcd-espanyol-vs-valencia"
+  },
+  "rcd-espanyol|2027-05-30": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fla-liga%2Frcd-espanyol-vs-alaves"
+  },
+  "real-madrid|2027-01-03": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fla-liga%2Freal-madrid-vs-getafe"
+  },
+  "real-madrid|2027-01-10": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fla-liga%2Freal-madrid-vs-levante"
+  },
+  "real-madrid|2027-01-19": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fchampions-league%2Freal-madrid-vs-lask"
+  },
+  "real-madrid|2027-01-24": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fla-liga%2Freal-madrid-vs-real-betis"
+  },
+  "real-madrid|2027-02-14": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fla-liga%2Freal-madrid-vs-athletic-bilbao"
+  },
+  "real-madrid|2027-02-28": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fla-liga%2Freal-madrid-vs-valencia"
+  },
+  "roma|2026-12-19": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fserie-a%2Fas-roma-vs-juventus"
+  },
+  "roma|2027-01-02": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fserie-a%2Fas-roma-vs-frosinone"
+  },
+  "roma|2027-01-09": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fserie-a%2Fas-roma-vs-ac-milan"
+  },
+  "roma|2027-01-12": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fcoppa-italia%2Fas-roma-vs-hellas-verona"
+  },
+  "roma|2027-01-24": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fserie-a%2Fas-roma-vs-udinese"
+  },
+  "roma|2027-01-27": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fchampions-league%2Fas-roma-vs-lille-osc"
+  },
+  "roma|2027-02-07": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fserie-a%2Fas-roma-vs-torino"
+  },
+  "roma|2027-02-14": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fserie-a%2Fas-roma-vs-parma-calcio-1913"
+  },
+  "roma|2027-02-28": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fserie-a%2Fas-roma-vs-venezia"
+  },
+  "roma|2027-03-21": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fserie-a%2Fas-roma-vs-us-lecce"
+  },
+  "roma|2027-04-04": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fserie-a%2Fas-roma-vs-bologna"
+  },
+  "roma|2027-04-18": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fserie-a%2Fas-roma-vs-lazio-roma"
+  },
+  "roma|2027-05-02": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fserie-a%2Fas-roma-vs-napoli"
+  },
+  "roma|2027-05-23": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fserie-a%2Fas-roma-vs-como-1907"
+  },
+  "sevilla|2027-01-10": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fla-liga%2Fsevilla-vs-celta-de-vigo"
+  },
+  "sevilla|2027-01-31": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fla-liga%2Fsevilla-vs-athletic-bilbao"
+  },
+  "sevilla|2027-02-14": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fla-liga%2Fsevilla-vs-rcd-espanyol"
+  },
+  "sevilla|2027-02-21": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fla-liga%2Fsevilla-vs-real-madrid"
+  },
+  "sevilla|2027-03-07": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fla-liga%2Fsevilla-vs-real-sociedad"
+  },
+  "sevilla|2027-03-21": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fla-liga%2Fsevilla-vs-elche"
+  },
+  "sevilla|2027-04-21": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fla-liga%2Fsevilla-vs-levante"
+  },
+  "sevilla|2027-05-16": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fla-liga%2Fsevilla-vs-villarreal"
+  },
+  "sevilla|2027-05-23": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fla-liga%2Fsevilla-vs-getafe"
+  },
+  "sporting|2026-12-16": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Ftaca-de-portugal%2Fsporting-cp-vs-atletico-clube-de-portugal"
+  },
+  "sporting|2026-12-22": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fprimeira-liga%2Fsporting-cp-vs-estoril-praia"
+  },
+  "sporting|2027-01-02": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fprimeira-liga%2Fsporting-cp-vs-cd-santa-clara"
+  },
+  "sporting|2027-01-16": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fprimeira-liga%2Fsporting-cp-vs-estrela-da-amadora"
+  },
+  "sporting|2027-01-20": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fchampions-league%2Fsporting-cp-vs-fc-barcelona"
+  },
+  "sporting|2027-02-07": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fprimeira-liga%2Fsporting-cp-vs-rio-ave-fc"
+  },
+  "sporting|2027-02-21": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fprimeira-liga%2Fsporting-cp-vs-fc-famalicao"
+  },
+  "sunderland|2026-12-20": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fpremier-league%2Fsunderland-vs-crystal-palace"
+  },
+  "sunderland|2027-01-02": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fpremier-league%2Fsunderland-vs-hull-city"
+  },
+  "sunderland|2027-01-05": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fpremier-league%2Fsunderland-vs-liverpool"
+  },
+  "sunderland|2027-01-24": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fpremier-league%2Fsunderland-vs-coventry-city"
+  },
+  "sunderland|2027-01-28": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Feuropa-league%2Fsunderland-vs-levski-sofia"
+  },
+  "sunderland|2027-02-06": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fpremier-league%2Fsunderland-vs-aston-villa"
+  },
+  "sunderland|2027-02-20": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fpremier-league%2Fsunderland-vs-everton"
+  },
+  "tottenham|2026-12-26": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fpremier-league%2Ftottenham-hotspur-vs-bournemouth-fc"
+  },
+  "tottenham|2026-12-29": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fpremier-league%2Ftottenham-hotspur-vs-brighton-and-hove-albion"
+  },
+  "tottenham|2027-01-17": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fpremier-league%2Ftottenham-hotspur-vs-leeds-united"
+  },
+  "tottenham|2027-01-31": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fpremier-league%2Ftottenham-hotspur-vs-sunderland"
+  },
+  "tottenham|2027-02-10": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fpremier-league%2Ftottenham-hotspur-vs-manchester-city"
+  },
+  "tottenham|2027-02-27": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fpremier-league%2Ftottenham-hotspur-vs-liverpool"
+  },
+  "tottenham|2027-03-13": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fpremier-league%2Ftottenham-hotspur-vs-nottingham-forest"
+  },
+  "tottenham|2027-04-10": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fpremier-league%2Ftottenham-hotspur-vs-brentford"
+  },
+  "tottenham|2027-04-24": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fpremier-league%2Ftottenham-hotspur-vs-hull-city"
+  },
+  "tottenham|2027-05-08": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fpremier-league%2Ftottenham-hotspur-vs-chelsea"
+  },
+  "tottenham|2027-05-23": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fpremier-league%2Ftottenham-hotspur-vs-manchester-united"
+  },
+  "venezia|2027-01-05": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fserie-a%2Fvenezia-fc-vs-as-roma"
+  },
+  "venezia|2027-01-17": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fserie-a%2Fvenezia-fc-vs-frosinone"
+  },
+  "venezia|2027-02-07": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fserie-a%2Fvenezia-fc-vs-genoa"
+  },
+  "venezia|2027-02-21": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fserie-a%2Fvenezia-fc-vs-cagliari"
+  },
+  "venezia|2027-03-14": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fserie-a%2Fvenezia-fc-vs-atalanta-bergamo"
+  },
+  "venezia|2027-04-04": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fserie-a%2Fvenezia-fc-vs-parma-calcio-1913"
+  },
+  "venezia|2027-04-18": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fserie-a%2Fvenezia-fc-vs-juventus"
+  },
+  "venezia|2027-04-25": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fserie-a%2Fvenezia-fc-vs-torino"
+  },
+  "venezia|2027-05-09": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fserie-a%2Fvenezia-fc-vs-como-1907"
+  },
+  "venezia|2027-05-23": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fserie-a%2Fvenezia-fc-vs-ac-milan"
+  }
+ },
  "nl": {
   "anderlecht|2027-01-31": {
    "camref": "1110l3vRQ2",

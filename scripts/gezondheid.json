@@ -3,7 +3,7 @@
   "fouten_op_rij": 0,
   "laatste_fout": "",
   "laatste_ok": "",
-  "leeg_op_rij": 15,
+  "leeg_op_rij": 16,
   "max_n": 0,
   "n": 0
  },
@@ -53,7 +53,7 @@
   "laatste_ok": "2026-12-15",
   "leeg_op_rij": 0,
   "max_n": 4,
-  "n": 4
+  "n": 3
  },
  "barcelona": {
   "fouten_op_rij": 0,
@@ -184,7 +184,7 @@
   "n": 3
  },
  "elche": {
-  "fouten_op_rij": 1,
+  "fouten_op_rij": 2,
   "laatste_fout": "Page.expect_response: Timeout 60000ms exceeded while waiting for event \"response\"",
   "laatste_ok": "2026-12-15",
   "leeg_op_rij": 0,
@@ -218,10 +218,10 @@
  "forest": {
   "fouten_op_rij": 0,
   "laatste_fout": "",
-  "laatste_ok": "",
-  "leeg_op_rij": 15,
-  "max_n": 0,
-  "n": 0
+  "laatste_ok": "2026-12-15",
+  "leeg_op_rij": 0,
+  "max_n": 3,
+  "n": 3
  },
  "fortuna": {
   "fouten_op_rij": 0,
@@ -259,7 +259,7 @@
   "fouten_op_rij": 0,
   "laatste_fout": "",
   "laatste_ok": "",
-  "leeg_op_rij": 15,
+  "leeg_op_rij": 16,
   "max_n": 0,
   "n": 0
  },
@@ -275,7 +275,7 @@
   "fouten_op_rij": 0,
   "laatste_fout": "",
   "laatste_ok": "",
-  "leeg_op_rij": 15,
+  "leeg_op_rij": 16,
   "max_n": 0,
   "n": 0
  },
@@ -379,9 +379,9 @@
   "fouten_op_rij": 0,
   "laatste_fout": "",
   "laatste_ok": "2026-12-15",
-  "leeg_op_rij": 0,
+  "leeg_op_rij": 1,
   "max_n": 13,
-  "n": 11
+  "n": 0
  },
  "lille": {
   "fouten_op_rij": 0,
@@ -456,7 +456,7 @@
   "n": 12
  },
  "nec": {
-  "fouten_op_rij": 2,
+  "fouten_op_rij": 3,
   "laatste_fout": "Page.expect_response: Timeout 60000ms exceeded while waiting for event \"response\"",
   "laatste_ok": "2026-12-14",
   "leeg_op_rij": 0,
@@ -531,7 +531,7 @@
   "fouten_op_rij": 0,
   "laatste_fout": "",
   "laatste_ok": "2026-12-12",
-  "leeg_op_rij": 4,
+  "leeg_op_rij": 5,
   "max_n": 1,
   "n": 0
  },
@@ -572,14 +572,14 @@
   "laatste_fout": "",
   "laatste_ok": "2026-12-15",
   "leeg_op_rij": 0,
-  "max_n": 3,
-  "n": 3
+  "max_n": 4,
+  "n": 4
  },
  "ssc-napoli": {
   "fouten_op_rij": 0,
   "laatste_fout": "",
   "laatste_ok": "",
-  "leeg_op_rij": 15,
+  "leeg_op_rij": 16,
   "max_n": 0,
   "n": 0
  },
@@ -608,9 +608,9 @@
   "n": 6
  },
  "telstar": {
-  "fouten_op_rij": 2,
-  "laatste_fout": "'lid'",
-  "laatste_ok": "2026-12-14",
+  "fouten_op_rij": 0,
+  "laatste_fout": "",
+  "laatste_ok": "2026-12-15",
   "leeg_op_rij": 0,
   "max_n": 2,
   "n": 2
@@ -643,7 +643,7 @@
   "fouten_op_rij": 0,
   "laatste_fout": "",
   "laatste_ok": "",
-  "leeg_op_rij": 15,
+  "leeg_op_rij": 16,
   "max_n": 0,
   "n": 0
  },
@@ -651,7 +651,7 @@
   "fouten_op_rij": 0,
   "laatste_fout": "",
   "laatste_ok": "",
-  "leeg_op_rij": 15,
+  "leeg_op_rij": 16,
   "max_n": 0,
   "n": 0
  },
@@ -666,10 +666,10 @@
  "us-sassuolo": {
   "fouten_op_rij": 0,
   "laatste_fout": "",
-  "laatste_ok": "",
-  "leeg_op_rij": 15,
-  "max_n": 0,
-  "n": 0
+  "laatste_ok": "2026-12-15",
+  "leeg_op_rij": 0,
+  "max_n": 1,
+  "n": 1
  },
  "utrecht": {
   "fouten_op_rij": 0,

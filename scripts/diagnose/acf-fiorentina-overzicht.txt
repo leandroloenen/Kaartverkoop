@@ -111,27 +111,27 @@ https://www.iubenda.com/privacy-policy/77265022/cookie-policy
 hoofdpagina: 200 https://www.acffiorentina.com/en/news server=Kestrel cf-ray=nee inhoud=text/html; charset=utf-8
 eindadres: https://www.acffiorentina.com/en/news
 titel: ACF Fiorentina | News
-lengte html: 236021 tekens; frames: 2
-xhr/fetch: 200 POST https://pagead2.googlesyndication.com/ccm/collect?rcb=11&frm=0&apvc=1&ae=g&en=page_view&dl=https%3A%2F%2Fwww.acffiorentina.com%2Fen%2Fnews&s (-)
+lengte html: 235997 tekens; frames: 2
+xhr/fetch: 200 POST https://pagead2.googlesyndication.com/ccm/collect?rcb=17&frm=0&apvc=1&ae=g&en=page_view&dl=https%3A%2F%2Fwww.acffiorentina.com%2Fen%2Fnews&s (-)
 xhr/fetch: 200 GET https://maps.googleapis.com/maps/api/mapsjs/gen_204?csp_test=true (application/json; charset=UTF-)
 xhr/fetch: 200 POST https://www.acffiorentina.com/kentico.activities/kenticoactivitylogger/log (text/plain)
 xhr/fetch: 200 GET https://cdn.plyr.io/3.7.8/plyr.svg (image/svg+xml)
 xhr/fetch: 200 GET https://cdn.plyr.io/3.7.8/plyr.svg (image/svg+xml)
 xhr/fetch: 200 GET https://cdn.plyr.io/3.7.8/plyr.svg (image/svg+xml)
 xhr/fetch: 200 GET https://cdn.plyr.io/3.7.8/plyr.svg (image/svg+xml)
-xhr/fetch: 200 POST https://pagead2.googlesyndication.com/ccm/collect?rcb=7&frm=0&apvc=0&tid=AW-10865403917&en=page_view&dl=https%3A%2F%2Fwww.acffiorentina.com% (-)
+xhr/fetch: 200 POST https://pagead2.googlesyndication.com/ccm/collect?rcb=6&frm=0&apvc=0&tid=AW-10865403917&en=page_view&dl=https%3A%2F%2Fwww.acffiorentina.com% (-)
+xhr/fetch: 204 POST https://www.google-analytics.com/g/collect?v=2&tid=G-EKC655Q48G&gtm=45je6cb1v888750198za20ozb889289021zd889289021xf1&_p=1797332995740&gcs=G1 (text/plain)
 xhr/fetch: 204 POST https://idb.iubenda.com/csdata?db=hits1 (-)
-xhr/fetch: 204 POST https://www.google-analytics.com/g/collect?v=2&tid=G-EKC655Q48G&gtm=45je6cb1v888750198za20ozb889289021zd889289021xf1&_p=1797327788093&gcs=G1 (text/plain)
-xhr/fetch: 204 POST https://www.google-analytics.com/g/collect?v=2&tid=G-EKC655Q48G&gtm=45je6cb1v888750198z8889289021za20gzb889289021zd889289021xf1&_p=179732778 (text/plain)
-xhr/fetch: 204 POST https://www.google-analytics.com/g/collect?v=2&tid=G-EKC655Q48G&gtm=45je6cb1v888750198za20gzb889289021zd889289021xf1&_p=1797327788093&gcs=G1 (text/plain)
-mislukt: https://acffiorentina-cdn.thron.com/static/49VQYB_HL_14a_Primavera_Lazio-ACF_1-2__Jallow__autogol_A44MSR.mp4?xseo= -> net::ERR_ABORTED
-mislukt: https://acffiorentina-cdn.thron.com/static/49VQYB_HL_14a_Primavera_Lazio-ACF_1-2__Jallow__autogol_A44MSR.mp4?xseo= -> net::ERR_ABORTED
-mislukt: https://acffiorentina-cdn.thron.com/static/WZMCQS_Highlights_Parma_-_Fiorentina_1MKS0X.mp4?xseo= -> net::ERR_ABORTED
-mislukt: https://acffiorentina-cdn.thron.com/static/NGLBIF_Vanoli_post_Parma_AM41QP.mp4?xseo= -> net::ERR_ABORTED
-mislukt: https://acffiorentina-cdn.thron.com/static/WZMCQS_Highlights_Parma_-_Fiorentina_1MKS0X.mp4?xseo= -> net::ERR_ABORTED
-mislukt: https://acffiorentina-cdn.thron.com/static/NGLBIF_Vanoli_post_Parma_AM41QP.mp4?xseo= -> net::ERR_ABORTED
-mislukt: https://acffiorentina-cdn.thron.com/static/WZMCQS_Highlights_Parma_-_Fiorentina_1MKS0X.mp4?xseo= -> net::ERR_ABORTED
-mislukt: https://acffiorentina-cdn.thron.com/static/NGLBIF_Vanoli_post_Parma_AM41QP.mp4?xseo= -> net::ERR_ABORTED
+xhr/fetch: 204 POST https://www.google-analytics.com/g/collect?v=2&tid=G-EKC655Q48G&gtm=45je6cb1v888750198z8889289021za20gzb889289021zd889289021xf1&_p=179733299 (text/plain)
+xhr/fetch: 204 POST https://www.google-analytics.com/g/collect?v=2&tid=G-EKC655Q48G&gtm=45je6cb1v888750198za20gzb889289021zd889289021xf1&_p=1797332995740&gcs=G1 (text/plain)
 mislukt: https://acffiorentina-cdn.thron.com/static/THEQB1_DE_GEA_DOPO_PARMA_FUORI_722900.mp4?xseo= -> net::ERR_ABORTED
+mislukt: https://acffiorentina-cdn.thron.com/static/NGLBIF_Vanoli_post_Parma_AM41QP.mp4?xseo= -> net::ERR_ABORTED
+mislukt: https://acffiorentina-cdn.thron.com/static/49VQYB_HL_14a_Primavera_Lazio-ACF_1-2__Jallow__autogol_A44MSR.mp4?xseo= -> net::ERR_ABORTED
 mislukt: https://acffiorentina-cdn.thron.com/static/THEQB1_DE_GEA_DOPO_PARMA_FUORI_722900.mp4?xseo= -> net::ERR_ABORTED
+mislukt: https://acffiorentina-cdn.thron.com/static/49VQYB_HL_14a_Primavera_Lazio-ACF_1-2__Jallow__autogol_A44MSR.mp4?xseo= -> net::ERR_ABORTED
+mislukt: https://acffiorentina-cdn.thron.com/static/NGLBIF_Vanoli_post_Parma_AM41QP.mp4?xseo= -> net::ERR_ABORTED
+mislukt: https://acffiorentina-cdn.thron.com/static/WZMCQS_Highlights_Parma_-_Fiorentina_1MKS0X.mp4?xseo= -> net::ERR_ABORTED
+mislukt: https://acffiorentina-cdn.thron.com/static/WZMCQS_Highlights_Parma_-_Fiorentina_1MKS0X.mp4?xseo= -> net::ERR_ABORTED
+mislukt: https://acffiorentina-cdn.thron.com/static/49VQYB_HL_14a_Primavera_Lazio-ACF_1-2__Jallow__autogol_A44MSR.mp4?xseo= -> net::ERR_ABORTED
+mislukt: https://acffiorentina-cdn.thron.com/static/WZMCQS_Highlights_Parma_-_Fiorentina_1MKS0X.mp4?xseo= -> net::ERR_ABORTED
 begin html: <!DOCTYPE html><html lang="en" data-bs-theme="dark"><head>     <meta charset="utf-8">     <meta name="viewport" content="width=device-width, initial-scale=1">     <meta http-equiv="x-ua-compatible" content="ie=edge">     <meta name="referrer" content="always">      <title>ACF Fiorentina | News</title>          <meta name="description" content="News ACF Fiorentina: stay updated on all the latest news, matches, results, events and updates from the Viola world.">         <meta property="og:descript
