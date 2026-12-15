@@ -25,6 +25,12 @@ jobs:
           FOOTBALL_DATA_TOKEN: ${{ secrets.FOOTBALL_DATA_TOKEN }}
           MELDINGEN_UIT: ${{ runner.temp }}/meldingen_nieuw.json
         run: python scripts/update.py
+      - name: P1 Travel koppelen
+        continue-on-error: true   # lukt dit niet, dan blijft de oude koppeling staan
+        env:
+          P1_FEED_NL: ${{ secrets.P1_FEED_NL }}
+          P1_FEED_COM: ${{ secrets.P1_FEED_COM }}
+        run: python scripts/p1.py
       - name: Pagina's voor zoekmachines bouwen
         continue-on-error: true   # lukt dit niet, dan wordt de update zelf toch opgeslagen
         run: python scripts/bouw_site.py
