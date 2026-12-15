@@ -95,7 +95,13 @@ def competitie(naam):
 
 
 # Clubs die (volgens de club zelf) nooit vrij verkopen: een onbekende doelgroep is daar altijd deze groep.
-STANDAARD_GROEP = {"nec": "clubkaart"}
+STANDAARD_GROEP = {"nec": "clubkaart",
+                   "utrecht": "clubkaart",   # clubkaartverplichting: seizoenkaart- en club(uit)kaarthouders (popup op de ticketpagina)
+                   "twente": "clubkaart",    # (Seizoen)ClubCard-houders (popup)
+                   "excelsior": "clubkaart", # seizoen- en clubkaarthouders hebben voorrang (clubpagina)
+                   "heerenveen": "seizoen",  # volgens de gebruiker: seizoenkaarthouders (clubkaarthouders hebben geen aankooprecht)
+                   "feyenoord": "seizoen",   # eerste voorrangsperiode: aandeelhouders, certificaat- en seizoenkaarthouders
+                   "telstar": "lid"}         # eerste verkoop: leden van de supportersvereniging
 _HUIDIG = [None]
 
 
@@ -280,6 +286,10 @@ def parse(ruw, club, thuis_naam=None):
             aftrap = utc_naar_nl(item["EventStartDateTime"])
             fases, knoptekst = fases_uit_knop(item)
             fases += fases_uit_tekst(item, aftrap)
+            uniek = {}
+            for f in fases:  # dezelfde groep op hetzelfde moment: laat de uitgebreide tekst uit het popup-bericht winnen boven de knop
+                uniek[(f[0], f[1])] = f
+            fases = list(uniek.values())
             code = (item.get("ButtonData") or {}).get("TranslationCode")
             nu = bool(item.get("HasTicketsAvailable")) and code in ("BTN.SALE.BUYNOW", "BTN.SALE.LOGINTOBUY")
             info = (not fases) and (not nu) and ("volgt" in (knoptekst or "").lower())
