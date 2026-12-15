@@ -888,13 +888,13 @@ def parse_braga_artikel(tekst):
     return t.tekst_fmt(aftrap)[:10], fases
 
 
-def _met_artikelen(uit, start, patroon, lezer, naam_club, testmap_naam):
+def _met_artikelen(uit, start, patroon, lezer, naam_club, testmap_naam, tekst_patroon=None, tekst_basis=""):
     """Zet de fases uit nieuwsberichten bij de wedstrijd met dezelfde datum."""
     if not uit:
         return uit
     testmap = os.environ.get(testmap_naam, "")
     try:
-        paginas = t.haal_paginas(start, patroon, 14, testmap)
+        paginas = t.haal_paginas(start, patroon, 14, testmap, tekst_patroon, tekst_basis)
     except Exception as e:  # noqa: BLE001
         print(f"    let op ({naam_club}): berichten overgeslagen: {str(e).splitlines()[0][:120]}")
         return uit
@@ -921,11 +921,12 @@ def _met_artikelen(uit, start, patroon, lezer, naam_club, testmap_naam):
 
 
 def sporting_met_berichten(uit):
-    return _met_artikelen(uit, "https://sporting.pt/noticias", r"/noticias/bilhetes-para-[a-z0-9-]+", lambda x: parse_sporting_artikel(x) or parse_sporting_artikel_pt(x), "sporting", "SPORTING_DETAIL_MAP")
+    return _met_artikelen(uit, "https://sporting.pt/noticias", r"/noticias/bilhetes-para-[a-z0-9-]+", lambda x: parse_sporting_artikel(x) or parse_sporting_artikel_pt(x), "sporting", "SPORTING_DETAIL_MAP",
+                          tekst_patroon=r"bilhetes-para-[a-z0-9-]+", tekst_basis="https://sporting.pt/noticias/")  # de nieuwslijst komt uit een achtergrondverzoek, niet uit gewone links
 
 
 def porto_met_berichten(uit):
-    return _met_artikelen(uit, "https://www.fcporto.pt/pt/noticias", r"/pt/noticias/\d{8}-pt-(?:bilhetes-a-venda-|[a-z0-9-]*novos-bilhetes)[a-z0-9-]*", parse_porto_artikel, "porto", "PORTO_DETAIL_MAP")
+    return _met_artikelen(uit, "https://www.fcporto.pt/pt/noticias", r"/pt/noticias/\d{8}-pt-(?:bilhetes-a-venda-|bilhetes-para-[a-z0-9-]*a-venda[a-z0-9-]*|nova-tranche-de-bilhetes[a-z0-9-]*|[a-z0-9-]*novos-bilhetes)[a-z0-9-]*", parse_porto_artikel, "porto", "PORTO_DETAIL_MAP")
 
 
 def braga_met_berichten(uit):
