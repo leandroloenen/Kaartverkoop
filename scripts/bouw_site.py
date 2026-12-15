@@ -33,6 +33,7 @@ e = html.escape
 CFG = {}
 TAAL = "nl"
 PAGINAS = []  # (taal, pad, pad in de andere taal of None): voor sitemap en hreflang
+P1 = {}   # uit p1.json: feed ("nl"/"com") -> "club|datum" -> {dest, camref}; leeg als er geen P1-koppeling is
 WED_SLUG = {}   # (club, datum) -> adres van de wedstrijdpagina; voor beide talen gelijk (gevuld in main)
 
 TXT = {
@@ -143,6 +144,9 @@ TXT = {
         "club_pagina": "Clubpagina {naam}",
         "wed_h2_koop": "Zo koop je tickets",
         "wed_tips": 'Uitleg over verkoopfases en wat je doet als een wedstrijd is uitverkocht vind je bij de <a href="{href}">tips</a>.',
+        "p1_h2": "Tickets en reispakketten via P1 Travel", "p1_adv": "Advertentie: dit is een affiliate-link. Als je via deze link iets koopt, ontvangen wij een commissie. Voor jou kost het niets extra.",
+        "p1_tekst": "P1 Travel biedt tickets en reispakketten aan voor {club} \u2013 {tegen}. Dit aanbod en de prijzen zijn niet die van de club en kunnen hoger zijn dan de officiële prijs. Kijk daarom altijd eerst bij de officiële kaartverkoop van de club.",
+        "p1_knop": "Bekijk het aanbod bij P1 Travel",
         "wed_meer": "Meer wedstrijden van {club}",
         "wed_alle": "Alle wedstrijden en verkoopmomenten van {club}",
         "club_beschr": "Wanneer gaan de {naam}-tickets in de verkoop? Per thuiswedstrijd de verkoopmomenten voor leden, seizoenkaarthouders en vrije verkoop. Dagelijks bijgewerkt.",
@@ -273,6 +277,9 @@ TXT = {
         "club_pagina": "Club page {naam}",
         "wed_h2_koop": "How to buy tickets",
         "wed_tips": 'Explanations of sale phases and what to do if a match is sold out can be found in the <a href="{href}">tips</a>.',
+        "p1_h2": "Tickets and travel packages via P1 Travel", "p1_adv": "Advertisement: this is an affiliate link. If you buy something through this link, we receive a commission. It costs you nothing extra.",
+        "p1_tekst": "P1 Travel offers tickets and travel packages for {club} \u2013 {tegen}. This offer and its prices are not those of the club and may be higher than the official price. So always check the club's official ticket sale first.",
+        "p1_knop": "See the offer at P1 Travel",
         "wed_meer": "More {club} matches",
         "wed_alle": "All matches and sale dates for {club}",
         "club_beschr": "When do {naam} tickets go on sale? For each home match, the sale moments for members, season ticket holders and general sale. Updated daily.",
@@ -1017,6 +1024,18 @@ def _privacy_basis(bijgewerkt):
 
 
 def tekstpagina_privacy(bijgewerkt):
+    """Privacyverklaring, met een alinea over affiliate-links als er P1-links op de site staan."""
+    tekst = _tekstpagina_privacy_meldingen(bijgewerkt)
+    if not P1.get("nl" if TAAL == "nl" else "com"):
+        return tekst
+    if TAAL == "nl":
+        a, b = "<h2>Links naar andere sites</h2>", ("<h2>Affiliate-links</h2>\n<p>Op sommige wedstrijdpagina's staat een link naar P1 Travel, gemarkeerd als advertentie. Klik je erop en koop je daar iets, dan ontvangen wij via het affiliatenetwerk Partnerize een commissie. Voor jou verandert de prijs niet. Als je op de link klikt, geven wij de pagina waarvandaan je kwam door aan Partnerize en P1 Travel, zodat zij de aankoop aan ons kunnen toekennen. Partnerize en P1 Travel kunnen daarvoor eigen cookies plaatsen; daarvoor geldt hun privacybeleid. Wij meten het klikken op de link alleen als je Google Analytics hebt geaccepteerd.</p>\n")
+    else:
+        a, b = "<h2>Links to other sites</h2>", ("<h2>Affiliate links</h2>\n<p>Some match pages contain a link to P1 Travel, marked as an advertisement. If you click it and buy something there, we receive a commission through the affiliate network Partnerize. The price does not change for you. When you click the link, we pass on the page you came from to Partnerize and P1 Travel, so that they can attribute the purchase to us. Partnerize and P1 Travel may place their own cookies for this; their privacy policies apply. We only measure clicks on the link if you have accepted Google Analytics.</p>\n")
+    return tekst.replace(a, b + a, 1)
+
+
+def _tekstpagina_privacy_meldingen(bijgewerkt):
     """Privacyverklaring; met een alinea over e-mailmeldingen als die functie aan staat."""
     tekst = _privacy_basis(bijgewerkt)
     if not CFG.get("meldingen_url"):
@@ -1689,6 +1708,13 @@ def bouw_taal(taal, data, tips, index_bron, vandaag, bijgewerkt):
             inhoud += f"<h2>{tr('wed_h2_koop')}</h2>"
             if club.get("url"):
                 inhoud += "<p>" + tr("club_officieel", url=e(club["url"]), naam=e(naam)) + "</p>"
+            p1v = P1.get("nl" if TAAL == "nl" else "com", {}).get(f"{k}|{w['aftrap'][:10]}")
+            if p1v:
+                adref = f"{TAAL}-{sl}"[:80]
+                p1_url = f"https://p1travel.prf.hn/click/camref:{p1v['camref']}/pubref:footballticketscout/ar:{adref}/destination:{p1v['dest']}"
+                inhoud += (f"<h2>{tr('p1_h2')}</h2><p class=\"mute\">{e(tr('p1_adv'))}</p><p>{e(tr('p1_tekst', club=naam, tegen=w['tegen']))}</p>"
+                           f"<p><a href=\"{e(p1_url)}\" rel=\"sponsored nofollow noopener\" target=\"_blank\" "
+                           f"onclick=\"window.ftsEvent&&ftsEvent('p1_klik',{{wedstrijd:'{sl}',taal:'{TAAL}'}})\"><strong>{e(tr('p1_knop'))}</strong></a></p>")
             if CFG.get("tips"):
                 inhoud += "<p>" + tr("wed_tips", href="../../tips/") + "</p>"
             ander_w = [x for x in alle if x is not w][:4]
@@ -1918,6 +1944,10 @@ Laatste gegevenswijziging / last data change: {bijgewerkt}
 
 def main():
     data = json.loads((ROOT / "data.json").read_text(encoding="utf-8"))
+    try:
+        P1.update(json.loads((ROOT / "p1.json").read_text(encoding="utf-8")) if (ROOT / "p1.json").exists() else {})
+    except (OSError, ValueError):
+        pass
     site = json.loads((ROOT / "site.json").read_text(encoding="utf-8"))
     basis = site["basis_url"].rstrip("/")
     bew = site.get("bewaartermijn", "2 maanden")
