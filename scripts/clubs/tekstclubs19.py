@@ -98,7 +98,30 @@ FI_KOP = re.compile(r"Fiorentina\s+(?:vs\.?|v|-)\s+([A-Z][A-Za-z.' ]+?)(?:\s+tic
 FI_FASE = r"Phase\s*(\d)\s*[:\-–]?\s*([^\n]*)"
 
 
+FI_NIEUW_KOP = re.compile(r"TICKETS FOR FIORENTINA V(?:S\.?)? ([A-Z][A-Z.' ]+?) ON GENERAL SALE", re.I)
+FI_NIEUW_VERKOOP = re.compile(r"on general sale at (\d{1,2})[:.](\d{2}) CES?T on [A-Za-z]+,? ([A-Za-z]+) (\d{1,2}),? (\d{4})", re.I)
+FI_NIEUW_DAG = re.compile(r"From (\d{1,2})[:.](\d{2}) on [A-Za-z]+,? ([A-Za-z]+) (\d{1,2}),? (\d{4}),? matchday rates", re.I)
+
+
+def parse_fiorentina_algemeen(tekst, club="acf-fiorentina", bron=""):
+    """Nieuw bericht 'Tickets for Fiorentina v X on general sale': start vrije verkoop en wedstrijddag-tarief. De aanvangstijd staat er niet in (alleen de dag)."""
+    tekst = re.sub(r"[ \t\xa0]+", " ", tekst)
+    k, v, d = FI_NIEUW_KOP.search(tekst), FI_NIEUW_VERKOOP.search(tekst), FI_NIEUW_DAG.search(tekst)
+    if not k or not v or not d or not EN_MAAND.get(v.group(3).lower()) or not EN_MAAND.get(d.group(3).lower()):
+        return None
+    aftrap = f"{int(d.group(5)):04d}-{EN_MAAND[d.group(3).lower()]:02d}-{int(d.group(4)):02d}"
+    if not _toekomst(aftrap):
+        return None
+    start = f"{int(v.group(5)):04d}-{EN_MAAND[v.group(3).lower()]:02d}-{int(v.group(4)):02d}T{int(v.group(1)):02d}:{v.group(2)}"
+    dag = f"{aftrap}T{int(d.group(1)):02d}:{d.group(2)}"
+    fases = [["vrij", start, "Vrije verkoop (InViola-kaart niet nodig)"], ["vrij", dag, "Wedstrijddag (tarief op de dag zelf)"]]
+    return wedstrijd(club, k.group(1).strip().title(), "Serie A", aftrap, fases=fases, bron=bron)
+
+
 def parse_fiorentina(tekst, club="acf-fiorentina", bron=""):
+    nieuw = parse_fiorentina_algemeen(tekst, club, bron)
+    if nieuw:
+        return nieuw
     tekst = re.sub(r"[ \t\xa0]+", " ", tekst)
     k = FI_KOP.search(tekst)
     if not k:
