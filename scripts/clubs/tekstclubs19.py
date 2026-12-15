@@ -294,7 +294,9 @@ def haal_realmadrid(pagina, test, sleutel="real-madrid"):
             for _ in range(3):
                 page.evaluate("window.scrollTo(0, document.body.scrollHeight)")
                 page.wait_for_timeout(900)
-            wedstrijden = parse_rm_lijst(page.inner_text("body"), sleutel, pagina)
+            lijst_tekst = page.inner_text("body")
+            t.LAATSTE["tekst"] = "ADRES: " + pagina + "\n\n" + lijst_tekst  # voor het diagnosebestand als er niets uit komt
+            wedstrijden = parse_rm_lijst(lijst_tekst, sleutel, pagina)
             knoppen = page.get_by_role("link", name=re.compile(r"more information", re.I)).or_(page.get_by_role("button", name=re.compile(r"more information", re.I)))
             aantal = min(knoppen.count(), 12)
             for n in range(aantal):
