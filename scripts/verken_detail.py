@@ -76,7 +76,7 @@ def verken_club(browser, naam, adres, modus, aantal, json_woord=""):
     try:
         page.goto(adres, wait_until="domcontentloaded", timeout=45000)
         start = pagina_lezen(page, scroll=3)
-        start["tekst"] = start["tekst"][:5000]  # de startpagina kennen we al; hier gaat het om de details
+        start["tekst"] = start["tekst"][:9000]  # de startpagina kennen we al; hier gaat het om de details
         uit["paginas"].append(start)
         soort, _, patroon = modus.partition(":")
         # alle links van dezelfde site noteren, zodat we later kunnen zien welke pagina's er zijn
