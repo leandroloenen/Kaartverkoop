@@ -23,7 +23,7 @@ COMPETITIES = [("conference league", "Conference League"), ("europa league", "Eu
                ("champions league", "Champions League"), ("eredivisie", "Eredivisie"),
                ("knvb", "KNVB Beker"), ("beker", "KNVB Beker")]
 LABELS_KNOP = {"seizoen": "Seizoenkaarthouders (SCC)", "clubkaart": "(Seizoen)clubkaarthouders",
-               "vrij": "Vrije verkoop"}
+               "vrij": "Vrije verkoop", "lid": "Leden (supportersvereniging)"}
 LABELS_TEKST = {"seizoen": "Seizoenkaart-/aandeelhouders", "lid": "Leden Het Legioen / Junior Kameraadjes",
                 "vrij": "Vrije verkoop"}
 MAANDEN = {"januari": 1, "februari": 2, "maart": 3, "april": 4, "mei": 5, "juni": 6, "juli": 7,
@@ -70,12 +70,22 @@ def _haal_json_via_browser_een_keer(pagina):
     with sync_playwright() as p:
         browser = p.chromium.launch()
         try:
+            from . import tekst as t
+
             page = browser.new_page(locale="nl-NL")
-            with page.expect_response(
-                lambda r: "/v2/Event" in r.url and r.request.method == "GET" and r.status == 200,
-                timeout=60000,
-            ) as info:
-                page.goto(pagina, wait_until="domcontentloaded")
+            log = t._volg(page)
+            try:
+                with page.expect_response(
+                    lambda r: "/v2/Event" in r.url and r.request.method == "GET" and r.status == 200,
+                    timeout=60000,
+                ) as info:
+                    page.goto(pagina, wait_until="domcontentloaded")
+            except Exception:
+                try:  # bewaar wat de pagina deed, voor het diagnosebestand
+                    t.LAATSTE["tekst"] = "ADRES: " + pagina + "\n\n" + page.inner_text("body") + t._net_tekst(page, log, pagina)
+                except Exception:  # noqa: BLE001
+                    pass
+                raise
             return info.value.json()
         finally:
             browser.close()
