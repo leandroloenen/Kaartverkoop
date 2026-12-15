@@ -167,7 +167,7 @@ def parse_udinese(tekst, club="udinese-calcio", bron=""):
 def haal_udinese(pagina, test, sleutel="udinese-calcio"):
     testmap = os.environ.get("UDINESE_DETAIL_MAP", "")
     uit = []
-    for adres, tekst in t.haal_paginas(pagina, r"viewSection\?id=\d+", 15, testmap):
+    for adres, tekst in t.haal_paginas(pagina, r"/news/tickets/[a-z0-9-]+", 15, testmap):
         w = parse_udinese(tekst, sleutel, adres)
         if w and not any(x["tegen"] == w["tegen"] and x["aftrap"][:10] == w["aftrap"][:10] for x in uit):
             uit.append(w)
