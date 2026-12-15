@@ -115,8 +115,43 @@ def parse_cagliari_artikel(tekst, adres=""):
     return naam(sl.group(1).replace("-", " ").title()), t.tekst_fmt(d), fases
 
 
+CA_IT_KOP = re.compile(r"Cagliari\s*[–-]\s*([^|\n]+?)\s*\|\s*Le info sui biglietti", re.I)
+CA_IT_AFTRAP = re.compile(r"in programma\s+\w+\s+(\d{1,2})\s+([a-zà]+)\s+alle ore\s+(\d{1,2})(?:[.:](\d{2}))?", re.I)
+CA_IT_PRE = re.compile(r"dalle ore\s+(\d{1,2})(?:[.:](\d{2}))?\s+di\s+\w+\s+(\d{1,2})\s+([a-zà]+)\s+in prelazione", re.I)
+CA_IT_VRIJ = re.compile(r"vendita libera inizier[àa] dalle ore\s+(\d{1,2})(?:[.:](\d{2}))?\s+di\s+\w+\s+(\d{1,2})\s+([a-zà]+)", re.I)
+
+
+def parse_cagliari_info(tekst):
+    """(tegenstander, aftrap-datum, fases) uit het bericht 'Cagliari – X | Le info sui biglietti' op de ticketpagina, of None."""
+    tekst = tekst.replace("\xa0", " ")
+    k, af = CA_IT_KOP.search(tekst), CA_IT_AFTRAP.search(tekst)
+    mnd = MAANDEN_IT.get(af.group(2).lower()) if af else None
+    if not k or not af or not mnd:
+        return None
+    d = t.jaar_voor_dag(int(af.group(1)), mnd, int(af.group(3)), int(af.group(4) or 0), t.NL, terug=20)
+    if not d:
+        return None
+    fases = []
+    for rx, groep, label in ((CA_IT_PRE, "lid", "Islanders-leden (voorrang)"), (CA_IT_VRIJ, "vrij", "Vrije verkoop")):
+        m = rx.search(tekst)
+        mm = MAANDEN_IT.get(m.group(4).lower()) if m else None
+        if m and mm:
+            v = t.jaar_voor(int(m.group(3)), mm, int(m.group(1)), int(m.group(2) or 0), d, t.NL)
+            if v:
+                fases.append([groep, t.tekst_fmt(v), label])
+    if not fases:
+        return None
+    return naam(k.group(1).strip().title()), t.tekst_fmt(d), fases
+
+
 def haal_cagliari(pagina, test, sleutel="cagliari"):
-    uit = parse_cagliari(t.haal_tekst(pagina, test), sleutel, pagina)
+    ticketpagina = t.haal_tekst(pagina, test)
+    uit = parse_cagliari(ticketpagina, sleutel, pagina)
+    info = parse_cagliari_info(ticketpagina)
+    if info:
+        for w in uit:
+            if str(w["aftrap"])[:10] == info[1][:10]:
+                w["fases"], w["info"], w["noot"], w["bron"] = info[2], False, "", pagina
     testmap = os.environ.get("CAGLIARI_DETAIL_MAP", "")
     if test and not testmap:
         return uit
@@ -218,15 +253,18 @@ def haal_monza(pagina, test, sleutel="monza"):
     testmap = os.environ.get("MONZA_DETAIL_MAP", "")
     if test and not testmap:
         return uit
-    paginas = []
-    for start, patroon in (("https://www.acmonza.com/it/news/", r"/it/(?:news|notizie)/monza-[a-z0-9-]+-\d{4}-biglietti/?$"),
-                           ("https://www.acmonza.com/en/news/", r"/en/news/monza-[a-z0-9-]+-\d{4}-tickets/?$")):
+    paginas, eerste = [], None
+    for start, patroon in (("https://www.acmonza.com/it/notizie/", r"/it/(?:news|notizie)/monza-[a-z0-9-]+-\d{4}-biglietti/?$"),
+                           ("https://www.acmonza.com/it/ticketing/", r"/it/(?:news|notizie)/monza-[a-z0-9-]+-\d{4}-biglietti/?$")):
         try:
             paginas += t.haal_paginas(start, patroon, 10, testmap)
         except Exception:  # noqa: BLE001
             pass
+        eerste = eerste or t.LAATSTE.get("links")
         if paginas:
             break
+    if eerste:
+        t.LAATSTE["links"] = eerste  # in het diagnosebestand de eerste (belangrijkste) overzichtspagina bewaren
     if not paginas:
         print("    let op (monza): geen berichten gevonden op de nieuwspagina (zie scripts/diagnose/monza-overzicht.txt)")
         t.bewaar_overzicht("monza")
