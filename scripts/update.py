@@ -135,6 +135,10 @@ def noteer_gezondheid(gez, club, uitkomst, aantal=0, fout=""):
 
 def bewaar_diagnose(club):
     """Bewaar de tekst die we net van de clubpagina lazen, zodat we kunnen zien waarom er niets (of te weinig) uit kwam."""
+    if _tekst.LAATSTE.get("links"):  # lezers die via een overzichtspagina naar berichten zoeken: bewaar wat er op de overzichtspagina stond
+        _tekst.bewaar_overzicht(club)
+    if _tekst.LAATSTE.get("artikelen"):
+        _tekst.bewaar_detail(f"{club}-bericht", "\n\n=====\n\n".join(f"ADRES: {a}\n\n{x}" for a, x in _tekst.LAATSTE["artikelen"]))
     tekst = _tekst.LAATSTE.get("tekst", "")
     if not tekst:
         return
@@ -244,6 +248,8 @@ def main():
         rest = [w for w in wedstrijden if not (w.get("auto") and w["club"] == club)]
 
         _tekst.LAATSTE["tekst"] = ""
+        _tekst.LAATSTE["links"] = None
+        _tekst.LAATSTE["artikelen"] = []
         try:
             nieuw = module.haal_op()
         except Exception as fout:  # noqa: BLE001
