@@ -16,7 +16,7 @@ jobs:
           python-version: "3.12"
       - name: Browser installeren
         run: |
-          pip install playwright
+          pip install playwright pypdf
           playwright install --with-deps chromium
       - name: Pagina's verkennen
         run: python scripts/verken_detail.py
