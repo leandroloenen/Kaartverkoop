@@ -309,6 +309,7 @@ def haal_paginas(startpagina, link_patroon, maximum=20, testmap="", tekst_patroo
                     continue
         finally:
             browser.close()
+    LAATSTE["artikelen"] = [(a, x[:12000]) for a, x in uit[:2]]  # voor het diagnosebestand als er geen wedstrijd uit komt
     return uit
 
 
