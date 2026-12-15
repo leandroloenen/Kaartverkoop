@@ -42,6 +42,13 @@ def haal_json_via_browser(pagina):
                     t.LAATSTE["tekst"] = "ADRES: " + pagina + "\n\n" + page.inner_text("body") + t._net_tekst(page, log, pagina)
                 except Exception:  # noqa: BLE001
                     pass
+                try:
+                    if "request is blocked" in page.inner_text("body").lower():
+                        raise RuntimeError("de ticketsite blokkeert automatisch lezen (403)")
+                except RuntimeError:
+                    raise
+                except Exception:  # noqa: BLE001
+                    pass
                 raise
             return info.value.json()
         finally:
