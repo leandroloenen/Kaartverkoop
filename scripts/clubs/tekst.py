@@ -291,7 +291,8 @@ def haal_paginas(startpagina, link_patroon, maximum=20, testmap="", tekst_patroo
                 for b in bronnen:
                     for m in _re.finditer(tekst_patroon, b):
                         hrefs.append(m.group(0) if m.group(0).startswith("http") else tekst_basis + m.group(0).lstrip("/"))
-            doelen = list(dict.fromkeys(h.split("#")[0] for h in hrefs if _re.search(link_patroon, h)))[:maximum]
+            delen = _re.compile(r"^https?://(?:[a-z0-9-]+\.)*(?:wa\.me|whatsapp\.com|twitter\.com|x\.com|facebook\.com|linkedin\.com|t\.me|pinterest\.com)/", _re.I)  # deellinks bevatten het artikeladres als tekst
+            doelen = list(dict.fromkeys(h.split("#")[0] for h in hrefs if _re.search(link_patroon, h) and not delen.match(h)))[:maximum]
             LAATSTE["links"] = {"start": startpagina, "patroon": link_patroon, "aantal": len(hrefs), "alle": list(dict.fromkeys(hrefs))[:120],
                                 "net": _net_tekst(page, log, startpagina)}
             if _re.search(link_patroon, startpagina) and startpagina.split("#")[0] not in doelen:
