@@ -147,6 +147,7 @@ TXT = {
         "p1_h2": "Tickets en reispakketten via P1 Travel", "p1_adv": "Advertentie: dit is een affiliate-link. Als je via deze link iets koopt, ontvangen wij een commissie. Voor jou kost het niets extra.",
         "p1_tekst": "P1 Travel biedt tickets en reispakketten aan voor {club} \u2013 {tegen}. Dit aanbod en de prijzen zijn niet die van de club en kunnen hoger zijn dan de officiële prijs. Kijk daarom altijd eerst bij de officiële kaartverkoop van de club.",
         "p1_knop": "Bekijk het aanbod bij P1 Travel",
+        "p1_kort_adv": "Advertentie", "p1_kort_voor": "Uitverkocht? Geen tickets meer beschikbaar? Boek dan jouw tickets bij ", "p1_kort_link": "P1 Travel", "p1_kort_na": "!",
         "wed_meer": "Meer wedstrijden van {club}",
         "wed_alle": "Alle wedstrijden en verkoopmomenten van {club}",
         "club_beschr": "Wanneer gaan de {naam}-tickets in de verkoop? Per thuiswedstrijd de verkoopmomenten voor leden, seizoenkaarthouders en vrije verkoop. Dagelijks bijgewerkt.",
@@ -280,6 +281,7 @@ TXT = {
         "p1_h2": "Tickets and travel packages via P1 Travel", "p1_adv": "Advertisement: this is an affiliate link. If you buy something through this link, we receive a commission. It costs you nothing extra.",
         "p1_tekst": "P1 Travel offers tickets and travel packages for {club} \u2013 {tegen}. This offer and its prices are not those of the club and may be higher than the official price. So always check the club's official ticket sale first.",
         "p1_knop": "See the offer at P1 Travel",
+        "p1_kort_adv": "Advertisement", "p1_kort_voor": "Sold out? No tickets left? Then book your tickets at ", "p1_kort_link": "P1 Travel", "p1_kort_na": "!",
         "wed_meer": "More {club} matches",
         "wed_alle": "All matches and sale dates for {club}",
         "club_beschr": "When do {naam} tickets go on sale? For each home match, the sale moments for members, season ticket holders and general sale. Updated daily.",
@@ -525,7 +527,25 @@ def lees_verhaal(pad):
     return meta, tekst
 
 
-def kaartje(w, club_naam, club_url, vandaag, href=None, meld_club=None, club_pag=None):
+def p1_url(club, dag, plaats):
+    """Affiliate-link naar P1 Travel voor een thuiswedstrijd, of None. plaats = home / club / wedstrijd (komt in de adref, zodat P1 ziet waar de klik vandaan komt)."""
+    v = P1.get("nl" if TAAL == "nl" else "com", {}).get(f"{club}|{dag}")
+    if not v:
+        return None
+    sl_ = WED_SLUG.get((club, dag)) or f"{club}-{dag}"
+    adref = f"{TAAL}-{plaats}-{sl_}"[:80]
+    return f"https://p1travel.prf.hn/click/camref:{v['camref']}/pubref:footballticketscout/ar:{adref}/destination:{v['dest']}"
+
+
+def p1_regel(url, club, dag, plaats):
+    """Korte advertentieregel voor onder een wedstrijdkaart."""
+    return (f'<div class="p1" style="font-size:.9rem;margin-top:8px;padding-top:8px;border-top:1px dashed var(--line)">'
+            f'<span class="mute" style="font-size:.75rem;text-transform:uppercase;letter-spacing:.04em;margin-right:6px">{e(tr("p1_kort_adv"))}</span>'
+            f'{e(tr("p1_kort_voor"))}<a href="{e(url)}" rel="sponsored nofollow noopener" target="_blank" '
+            f'onclick="window.ftsEvent&&ftsEvent(\'p1_klik\',{{wedstrijd:\'{club}-{dag}\',taal:\'{TAAL}\',plaats:\'{plaats}\'}})"><strong>{e(tr("p1_kort_link"))}</strong></a>{e(tr("p1_kort_na"))}</div>')
+
+
+def kaartje(w, club_naam, club_url, vandaag, href=None, meld_club=None, club_pag=None, p1_plaats=None):
     aftrap = datum(w["aftrap"])
     labels = ""
     if w.get("nu"):
@@ -551,6 +571,10 @@ def kaartje(w, club_naam, club_url, vandaag, href=None, meld_club=None, club_pag
                  f'href="{e(_mail)}">{e(tr("klopt_niet"))}</a></div>')
     if meld_club and w.get("info") and not w.get("fases") and not w.get("nu"):
         noot += melding_formulier(meld_club, club_naam, w["tegen"], w["aftrap"][:10])
+    if p1_plaats and w.get("club"):
+        _u = p1_url(w["club"], w["aftrap"][:10], p1_plaats)
+        if _u:
+            noot += p1_regel(_u, w["club"], w["aftrap"][:10], p1_plaats)
     titel = f'{bol(w.get("club", ""))}{e(club_naam)} – {e(w["tegen"])}'
     if href:
         titel = f'<a href="{e(href)}">{titel}</a>'
@@ -707,6 +731,33 @@ def patch_index_clubpagina(s, clubslugs):
         return s
     s = s.replace(oud, "${L.ticketpagina}${c.naam}</a>${clubLink(c)}</div></div>", 1)
     return s.replace("function toon(){", lijst + "\n" + INDEX_CLUB_FUNCTIE + "function toon(){", 1)
+
+
+INDEX_P1_FUNCTIE = """function p1Regel(w){const u=P1L[w.club+"|"+w.aftrap.slice(0,10)];if(!u)return"";const id=w.club+"-"+w.aftrap.slice(0,10);return `<div class="p1"><span class="p1adv">${P1T[0]}</span> ${P1T[1]}<a href="${u}" rel="sponsored nofollow noopener" target="_blank" onclick="window.ftsEvent&&ftsEvent('p1_klik',{wedstrijd:'${id}',taal:'${LANG}',plaats:'home'})"><strong>${P1T[2]}</strong></a>${P1T[3]}</div>`}
+"""
+P1_CSS = ".p1{font-size:.9rem;margin:10px 0 0;padding-top:8px;border-top:1px dashed rgba(128,128,128,.4)}.p1adv{font-size:.75rem;text-transform:uppercase;letter-spacing:.04em;opacity:.7;margin-right:6px}"
+
+
+def patch_index_p1(s, wedstrijden):
+    """Hoofdpagina: onder elke wedstrijdkaart met een P1-aanbod een korte advertentieregel. De linklijst en teksten worden elke run ververst."""
+    links = {}
+    for w in wedstrijden:
+        if w.get("club") and aware(w["aftrap"]).date() >= datetime.datetime.now(NL).date():
+            u = p1_url(w["club"], w["aftrap"][:10], "home")
+            if u:
+                links[f'{w["club"]}|{w["aftrap"][:10]}'] = u
+    teksten = [tr("p1_kort_adv"), tr("p1_kort_voor"), tr("p1_kort_link"), tr("p1_kort_na")]
+    lijst = ("const P1L=" + json.dumps(links, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
+             + ";const P1T=" + json.dumps(teksten, ensure_ascii=False) + ";/*P1*/")
+    if "/*P1*/" in s:
+        return re.sub(r"const P1L=.*?;/\*P1\*/", lambda m: lijst, s, flags=re.S)
+    oud = '<div class="foot">${r.w.bron?'
+    if oud not in s or "function toon(){" not in s or "</style>" not in s:
+        print("LET OP: P1-regel niet op de hoofdpagina gezet (onderdeel niet gevonden)")
+        return s
+    s = s.replace(oud, "${p1Regel(r.w)}" + oud, 1)
+    s = s.replace("function toon(){", lijst + "\n" + INDEX_P1_FUNCTIE + "function toon(){", 1)
+    return s.replace("</style>", P1_CSS + "</style>", 1)
 
 
 INDEX_KLEUR_FUNCTIE = """function kl(k){return KL[k]?'<i class="kl" aria-hidden="true" style="background:'+KL[k]+'"></i>':""}
@@ -1634,7 +1685,7 @@ def bouw_taal(taal, data, tips, index_bron, vandaag, bijgewerkt):
                     f'{e(tr("ics_knop", naam=naam))}</a> <span class="mute">(<a data-ev="agenda_download" data-club="{e(k)}" href="{ics_naam}" download>download</a>) {e(tr("ics_uitleg"))}</span></p>')
         inhoud = f"{kband(k)}<h1>{bol(k)}{e(tr('club_h1', naam=naam))}</h1><p><strong>{e(antwoord)}</strong></p><p>{e(tr('club_intro', naam=naam, datum=datum(vandaag.date().isoformat(), False)))}</p>{melding_formulier(k, naam)}{ics_blok}{MELD_JS if CFG.get("meldingen_url") else ""}"
         zo_html, zo_faq = zo_werkt_html(k, naam)
-        inhoud += f"<h2>{tr('club_h2_wedstrijden')}</h2>" + "".join(kaartje(w, naam, club.get("url", ""), vandaag, href=(f"../../wedstrijd/{WED_SLUG[(k, w['aftrap'][:10])]}/" if (k, w["aftrap"][:10]) in WED_SLUG else None), meld_club=k) for w in wedstrijden)
+        inhoud += f"<h2>{tr('club_h2_wedstrijden')}</h2>" + "".join(kaartje(w, naam, club.get("url", ""), vandaag, href=(f"../../wedstrijd/{WED_SLUG[(k, w['aftrap'][:10])]}/" if (k, w["aftrap"][:10]) in WED_SLUG else None), meld_club=k, p1_plaats="club") for w in wedstrijden)
         if club.get("url"):
             inhoud += "<p>" + tr("club_officieel", url=e(club["url"]), naam=e(naam)) + "</p>"
         inhoud += zo_html
@@ -1710,10 +1761,9 @@ def bouw_taal(taal, data, tips, index_bron, vandaag, bijgewerkt):
                 inhoud += "<p>" + tr("club_officieel", url=e(club["url"]), naam=e(naam)) + "</p>"
             p1v = P1.get("nl" if TAAL == "nl" else "com", {}).get(f"{k}|{w['aftrap'][:10]}")
             if p1v:
-                adref = f"{TAAL}-{sl}"[:80]
-                p1_url = f"https://p1travel.prf.hn/click/camref:{p1v['camref']}/pubref:footballticketscout/ar:{adref}/destination:{p1v['dest']}"
+                p1_url_w = p1_url(k, w["aftrap"][:10], "wedstrijd")
                 inhoud += (f"<h2>{tr('p1_h2')}</h2><p class=\"mute\">{e(tr('p1_adv'))}</p><p>{e(tr('p1_tekst', club=naam, tegen=w['tegen']))}</p>"
-                           f"<p><a href=\"{e(p1_url)}\" rel=\"sponsored nofollow noopener\" target=\"_blank\" "
+                           f"<p><a href=\"{e(p1_url_w)}\" rel=\"sponsored nofollow noopener\" target=\"_blank\" "
                            f"onclick=\"window.ftsEvent&&ftsEvent('p1_klik',{{wedstrijd:'{sl}',taal:'{TAAL}'}})\"><strong>{e(tr('p1_knop'))}</strong></a></p>")
             if CFG.get("tips"):
                 inhoud += "<p>" + tr("wed_tips", href="../../tips/") + "</p>"
@@ -1850,6 +1900,7 @@ def bouw_taal(taal, data, tips, index_bron, vandaag, bijgewerkt):
         s = patch_index_wedstrijd(s)
         s = patch_index_clubpagina(s, set(slugs.values()))
         s = patch_index_kleur(s)
+        s = patch_index_p1(s, data["WEDSTRIJDEN"])
         s = patch_index_band_status(s)
         s = patch_index_donker(s)
         s = patch_index_extra(s, taal, CFG.get("email", ""))
