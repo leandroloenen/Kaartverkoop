@@ -1303,6 +1303,79 @@
    "auto": true
   },
   {
+   "club": "telstar",
+   "tegen": "Willem II",
+   "comp": "Eredivisie",
+   "aftrap": "2026-12-18T20:00",
+   "fases": [
+    [
+     "vrij",
+     "2026-12-07",
+     "Start verkoop (doelgroep niet vermeld)"
+    ]
+   ],
+   "nu": true,
+   "info": false,
+   "noot": "Nu in de verkoop; startmoment onbekend.",
+   "bron": "https://tickets.sctelstar.nl/verkoop/Telstar---Willem-II-Vriendenloterij-Eredivisie",
+   "auto": true,
+   "eerst_nu": "2026-12-07"
+  },
+  {
+   "club": "telstar",
+   "tegen": "N.E.C Nijmegen",
+   "comp": "Eredivisie",
+   "aftrap": "2027-01-16T16:30",
+   "fases": [
+    [
+     "vrij",
+     "2027-01-04",
+     "Start verkoop (doelgroep niet vermeld)"
+    ]
+   ],
+   "nu": false,
+   "info": false,
+   "noot": "",
+   "bron": "",
+   "auto": true
+  },
+  {
+   "club": "cagliari",
+   "tegen": "Genoa",
+   "comp": "Serie A",
+   "aftrap": "2027-01-02T12:30",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Verkoop start binnenkort; datum nog niet bekend.",
+   "bron": "https://cagliaricalcio.com/en/tickets/",
+   "auto": true
+  },
+  {
+   "club": "cagliari",
+   "tegen": "Sassuolo",
+   "comp": "Serie A",
+   "aftrap": "2027-01-11T18:30",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Kaartverkoop nog niet gestart.",
+   "bron": "https://cagliaricalcio.com/en/tickets/",
+   "auto": true
+  },
+  {
+   "club": "cagliari",
+   "tegen": "Como",
+   "comp": "Serie A",
+   "aftrap": "2027-01-17T20:45",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Kaartverkoop nog niet gestart.",
+   "bron": "https://cagliaricalcio.com/en/tickets/",
+   "auto": true
+  },
+  {
    "club": "feyenoord",
    "tegen": "FC Twente",
    "comp": "Eredivisie",
@@ -1411,9 +1484,9 @@
    "aftrap": "2027-01-27T21:00",
    "fases": [
     [
-     "vrij",
+     "seizoen",
      "2027-01-14",
-     "Start verkoop (doelgroep niet vermeld)"
+     "Seizoenkaarthouders (SCC)"
     ]
    ],
    "nu": false,
@@ -1448,9 +1521,9 @@
    "aftrap": "2027-01-17T12:15",
    "fases": [
     [
-     "vrij",
+     "clubkaart",
      "2026-12-16T09:30",
-     "Start verkoop (doelgroep niet vermeld)"
+     "(Seizoen)clubkaarthouders"
     ]
    ],
    "nu": false,
@@ -1514,9 +1587,9 @@
    "aftrap": "2027-01-30T16:30",
    "fases": [
     [
-     "vrij",
+     "clubkaart",
      "2026-12-23T11:00",
-     "Start verkoop (doelgroep niet vermeld)"
+     "(Seizoen)clubkaarthouders"
     ]
    ],
    "nu": false,
@@ -1550,9 +1623,9 @@
    "aftrap": "2027-01-31T12:15",
    "fases": [
     [
-     "vrij",
+     "seizoen",
      "2027-01-08T13:00",
-     "Start verkoop (doelgroep niet vermeld)"
+     "Seizoenkaarthouders (SCC)"
     ]
    ],
    "nu": false,
@@ -1612,9 +1685,9 @@
    "aftrap": "2027-01-16T18:45",
    "fases": [
     [
-     "vrij",
+     "clubkaart",
      "2026-12-16T12:59",
-     "Start verkoop (doelgroep niet vermeld)"
+     "(Seizoen)clubkaarthouders"
     ]
    ],
    "nu": false,
@@ -1706,46 +1779,9 @@
    "aftrap": "2027-01-31T14:30",
    "fases": [
     [
-     "vrij",
+     "clubkaart",
      "2026-12-15T09:00",
-     "Start verkoop (doelgroep niet vermeld)"
-    ]
-   ],
-   "nu": false,
-   "info": false,
-   "noot": "",
-   "bron": "",
-   "auto": true
-  },
-  {
-   "club": "telstar",
-   "tegen": "Willem II",
-   "comp": "Eredivisie",
-   "aftrap": "2026-12-18T20:00",
-   "fases": [
-    [
-     "vrij",
-     "2026-12-07",
-     "Start verkoop (doelgroep niet vermeld)"
-    ]
-   ],
-   "nu": true,
-   "info": false,
-   "noot": "Nu in de verkoop; startmoment onbekend.",
-   "bron": "https://tickets.sctelstar.nl/verkoop/Telstar---Willem-II-Vriendenloterij-Eredivisie",
-   "auto": true,
-   "eerst_nu": "2026-12-07"
-  },
-  {
-   "club": "telstar",
-   "tegen": "N.E.C Nijmegen",
-   "comp": "Eredivisie",
-   "aftrap": "2027-01-16T16:30",
-   "fases": [
-    [
-     "vrij",
-     "2027-01-04",
-     "Start verkoop (doelgroep niet vermeld)"
+     "(Seizoen)clubkaarthouders"
     ]
    ],
    "nu": false,
@@ -5469,51 +5505,21 @@
    "auto": true
   },
   {
-   "club": "cagliari",
-   "tegen": "Genoa",
-   "comp": "Serie A",
-   "aftrap": "2027-01-02T12:30",
-   "fases": [],
-   "nu": false,
-   "info": true,
-   "noot": "Verkoop start binnenkort; datum nog niet bekend.",
-   "bron": "https://cagliaricalcio.com/en/tickets/",
-   "auto": true
-  },
-  {
-   "club": "cagliari",
-   "tegen": "Sassuolo",
-   "comp": "Serie A",
-   "aftrap": "2027-01-11T18:30",
-   "fases": [],
-   "nu": false,
-   "info": true,
-   "noot": "Kaartverkoop nog niet gestart.",
-   "bron": "https://cagliaricalcio.com/en/tickets/",
-   "auto": true
-  },
-  {
-   "club": "cagliari",
-   "tegen": "Como",
-   "comp": "Serie A",
-   "aftrap": "2027-01-17T20:45",
-   "fases": [],
-   "nu": false,
-   "info": true,
-   "noot": "Kaartverkoop nog niet gestart.",
-   "bron": "https://cagliaricalcio.com/en/tickets/",
-   "auto": true
-  },
-  {
    "club": "monza",
    "tegen": "AC Milan",
    "comp": "Serie A",
    "aftrap": "2027-01-02T20:45",
-   "fases": [],
+   "fases": [
+    [
+     "clubkaart",
+     "2026-12-09T12:00",
+     "Houders AC Monza Card"
+    ]
+   ],
    "nu": false,
-   "info": true,
-   "noot": "Verkoopstatus niet getoond op de clubpagina.",
-   "bron": "https://www.acmonza.com/it/ticketing/",
+   "info": false,
+   "noot": "Vrije verkoop volgt zodra de autoriteiten het vrijgeven.",
+   "bron": "https://www.acmonza.com/it/news/monza-milan-2627-biglietti/",
    "auto": true
   },
   {
@@ -6607,24 +6613,6 @@
   },
   {
    "club": "hull-city",
-   "tegen": "Home Mkm Stadium Hull City 2 Tottenham Hotspur 0 Spurs Are Coming To The Mkm Stadium! The Tigers Are Set For Another Huge Premier League Occasion As Tottenham Hotspur Head To East Yorkshire On Monday 14 December, With Hull City Ready To Take On The North London Side Under The Lights At The Mkm Stadium. Tickets For The Fixture Will Go On Sale From Tuesday 3 November At 9:30Am, With The Match Designated As A Category A Fixture. Supporters Looking To Get Behind Sergej Jakirović'S Side Can Secure Their Seats, With Tickets Exclusively Available To Supporters Who Hold A 2026/27 Membership, Or Those Who Purchased Tickets For Any Hull City",
-   "comp": "Premier League",
-   "aftrap": "2026-12-14T21:00",
-   "fases": [
-    [
-     "lid",
-     "2026-11-03T10:30",
-     "Leden en supporters met aankoopgeschiedenis (max. 2 tickets)"
-    ]
-   ],
-   "nu": false,
-   "info": false,
-   "noot": "Kaarten zijn er alleen voor leden en voor supporters die dit of vorig seizoen een Hull-kaartje kochten.",
-   "bron": "https://www.wearehullcity.co.uk/news/2026/november/02/ticket-details-totthenham-hotspur-h-26-27/",
-   "auto": true
-  },
-  {
-   "club": "hull-city",
    "tegen": "Leeds United",
    "comp": "Premier League",
    "aftrap": "2026-12-29T20:30",
@@ -6639,24 +6627,6 @@
    "info": false,
    "noot": "Kaarten zijn er alleen voor leden en voor supporters die dit of vorig seizoen een Hull-kaartje kochten.",
    "bron": "https://www.wearehullcity.co.uk/news/2026/november/24/ticket-details-leeds-united-h-26-27/",
-   "auto": true
-  },
-  {
-   "club": "hull-city",
-   "tegen": "Tottenham Hotspur",
-   "comp": "Premier League",
-   "aftrap": "2026-12-14T21:00",
-   "fases": [
-    [
-     "lid",
-     "2026-11-03T10:30",
-     "Leden en supporters met aankoopgeschiedenis (max. 2 tickets)"
-    ]
-   ],
-   "nu": false,
-   "info": false,
-   "noot": "Kaarten zijn er alleen voor leden en voor supporters die dit of vorig seizoen een Hull-kaartje kochten.",
-   "bron": "https://www.wearehullcity.co.uk/news/2026/november/02/ticket-details-totthenham-hotspur-h-26-27/",
    "auto": true
   },
   {
@@ -9892,6 +9862,30 @@
    "fx": true
   },
   {
+   "club": "cagliari",
+   "tegen": "Udinese",
+   "comp": "Serie A",
+   "aftrap": "2027-02-28",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Verkoopinfo volgt: de club heeft de kaartverkoop voor deze wedstrijd nog niet bekendgemaakt. Aanvangstijd nog niet bevestigd.",
+   "bron": "",
+   "fx": true
+  },
+  {
+   "club": "parma",
+   "tegen": "US Sassuolo",
+   "comp": "Serie A",
+   "aftrap": "2027-02-28",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Verkoopinfo volgt: de club heeft de kaartverkoop voor deze wedstrijd nog niet bekendgemaakt. Aanvangstijd nog niet bevestigd.",
+   "bron": "",
+   "fx": true
+  },
+  {
    "club": "real-madrid",
    "tegen": "Getafe",
    "comp": "La Liga",
@@ -10148,6 +10142,42 @@
    "tegen": "Real Sociedad",
    "comp": "La Liga",
    "aftrap": "2027-02-21",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Verkoopinfo volgt: de club heeft de kaartverkoop voor deze wedstrijd nog niet bekendgemaakt. Aanvangstijd nog niet bevestigd.",
+   "bron": "",
+   "fx": true
+  },
+  {
+   "club": "celta",
+   "tegen": "RCD Espanyol",
+   "comp": "La Liga",
+   "aftrap": "2027-02-28",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Verkoopinfo volgt: de club heeft de kaartverkoop voor deze wedstrijd nog niet bekendgemaakt. Aanvangstijd nog niet bevestigd.",
+   "bron": "",
+   "fx": true
+  },
+  {
+   "club": "osasuna",
+   "tegen": "Sevilla FC",
+   "comp": "La Liga",
+   "aftrap": "2027-02-28",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Verkoopinfo volgt: de club heeft de kaartverkoop voor deze wedstrijd nog niet bekendgemaakt. Aanvangstijd nog niet bevestigd.",
+   "bron": "",
+   "fx": true
+  },
+  {
+   "club": "real-madrid",
+   "tegen": "Valencia CF",
+   "comp": "La Liga",
+   "aftrap": "2027-02-28",
    "fases": [],
    "nu": false,
    "info": true,
@@ -10816,6 +10846,18 @@
    "fx": true
   },
   {
+   "club": "benfica",
+   "tegen": "FC Porto",
+   "comp": "Primeira Liga",
+   "aftrap": "2027-02-28",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Verkoopinfo volgt: de club heeft de kaartverkoop voor deze wedstrijd nog niet bekendgemaakt. Aanvangstijd nog niet bevestigd.",
+   "bron": "",
+   "fx": true
+  },
+  {
    "club": "real-madrid",
    "tegen": "LASK",
    "comp": "Champions League",
@@ -11404,7 +11446,7 @@
    ]
   ]
  },
- "bijgewerkt": "2026-12-14",
+ "bijgewerkt": "2026-12-15",
  "SCHATTING": {
   "union": {
    "n": 1,
@@ -11417,6 +11459,12 @@
    "mediaan": 20,
    "min": 20,
    "max": 20
+  },
+  "telstar": {
+   "n": 1,
+   "mediaan": 11,
+   "min": 11,
+   "max": 11
   },
   "feyenoord": {
    "n": 3,
@@ -11459,12 +11507,6 @@
    "mediaan": 46,
    "min": 38,
    "max": 46
-  },
-  "telstar": {
-   "n": 1,
-   "mediaan": 11,
-   "min": 11,
-   "max": 11
   },
   "leverkusen": {
    "n": 7,

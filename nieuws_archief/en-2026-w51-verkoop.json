@@ -134,6 +134,20 @@
   ]
  },
  {
+  "k": "twente",
+  "naam": "FC Twente",
+  "tegen": "SC Cambuur",
+  "comp": "Eredivisie",
+  "aftrap": "2027-01-31T14:30",
+  "stadion": "Grolsch Veste",
+  "stad": "Enschede",
+  "moment": "2026-12-15T09:00",
+  "label": "(Season) club card holders",
+  "waarom": [
+   "Played at Grolsch Veste (Enschede)."
+  ]
+ },
+ {
   "k": "fulham",
   "naam": "Fulham",
   "tegen": "Tottenham Hotspur",
@@ -254,6 +268,20 @@
   ]
  },
  {
+  "k": "utrecht",
+  "naam": "FC Utrecht",
+  "tegen": "FC Twente",
+  "comp": "Eredivisie",
+  "aftrap": "2027-01-17T12:15",
+  "stadion": "Stadion Galgenwaard",
+  "stad": "Utrecht",
+  "moment": "2026-12-16T09:30",
+  "label": "(Season) club card holders",
+  "waarom": [
+   "Played at Stadion Galgenwaard (Utrecht)."
+  ]
+ },
+ {
   "k": "groningen",
   "naam": "FC Groningen",
   "tegen": "Go Ahead Eagles",
@@ -297,6 +325,21 @@
   "waarom": [
    "City derby: both clubs are from Rotterdam.",
    "Available without a membership (general sale).",
+   "Played at Van Donge & De Roo Stadion (Rotterdam)."
+  ]
+ },
+ {
+  "k": "excelsior",
+  "naam": "Excelsior",
+  "tegen": "Feyenoord",
+  "comp": "Eredivisie",
+  "aftrap": "2027-01-16T18:45",
+  "stadion": "Van Donge & De Roo Stadion",
+  "stad": "Rotterdam",
+  "moment": "2026-12-16T12:59",
+  "label": "(Season) club card holders",
+  "waarom": [
+   "City derby: both clubs are from Rotterdam.",
    "Played at Van Donge & De Roo Stadion (Rotterdam)."
   ]
  },

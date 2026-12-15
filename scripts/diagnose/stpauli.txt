@@ -493,7 +493,8 @@ Cookie Einstellungen
 hoofdpagina: 200 https://www.fcstpauli.com/fu%C3%9Fball/tickets/heimspiele server=- cf-ray=nee inhoud=text/html; charset=utf-8
 eindadres: https://www.fcstpauli.com/fu%C3%9Fball/tickets/heimspiele
 titel: FC St. Pauli | Heimspiele
-lengte html: 829348 tekens; frames: 11
-xhr/fetch: 204 POST https://www.google-analytics.com/g/collect?v=2&tid=G-16HMMTLJSC&gtm=45je6cb1v868623197z8810652099za20gzb810652099zd810652099xf1&_p=179728720 (text/plain)
-xhr/fetch: 204 POST https://www.google-analytics.com/g/collect?v=2&tid=G-16HMMTLJSC&gtm=45je6cb1v868623197z8810652099za20gzb810652099zd810652099xf1&_p=179728720 (text/plain)
+lengte html: 829896 tekens; frames: 11
+xhr/fetch: 200 POST https://report.fork.de/api/23/envelope/?sentry_version=7&sentry_key=b66aab5a8c75ed8ccc9c868169e77765&sentry_client=sentry.javascript.nextjs% (application/json)
+xhr/fetch: 204 POST https://www.google-analytics.com/g/collect?v=2&tid=G-16HMMTLJSC&gtm=45je6cb1v868623197z8810652099za20gzb810652099zd810652099xf1&_p=179732141 (text/plain)
+xhr/fetch: 204 POST https://www.google-analytics.com/g/collect?v=2&tid=G-16HMMTLJSC&gtm=45je6cb1v868623197z8810652099za20gzb810652099zd810652099xf1&_p=179732140 (text/plain)
 begin html: <!DOCTYPE html><html lang="de" class=" customelements eventlistener queryselector svg mutationobserver svgfilters classlist rgba cssanimations boxshadow csstransitions"><head><meta charset="utf-8"><style data-styles="">unidy-login{visibility:hidden}.hydrated{visibility:inherit}</style><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="preload" as="image" href="https://api.fcstpauli.com/uploads/images/_150xAUTO_crop_center-center_80_none/fcsp-logo.svg?v=1797006438"><li

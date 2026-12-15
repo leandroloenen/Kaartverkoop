@@ -8,17 +8,6 @@ X-WR-TIMEZONE:Europe/Amsterdam
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:everton-2027-01-06-lid-0@footballticketscout.com
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261214
-DTEND;VALUE=DATE:20261215
-SUMMARY:Ticket sale Everton – Aston Villa: Forever Blue+ members: ballot
-DESCRIPTION:Forever Blue+ members: ballot. Everton – Aston Villa (Premier
-  League\, Wednesday 6 January 2027). https://footballticketscout.com/en/cl
- ub/everton/
-URL:https://footballticketscout.com/en/club/everton/
-END:VEVENT
-BEGIN:VEVENT
 UID:everton-2027-01-06-lid-1@footballticketscout.com
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20261218

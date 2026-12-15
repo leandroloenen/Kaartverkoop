@@ -8,18 +8,6 @@ X-WR-TIMEZONE:Europe/Amsterdam
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:crystal-palace-2027-01-23-lid-0@footballticketscout.com
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261214
-DTEND;VALUE=DATE:20261215
-SUMMARY:Ticket sale Crystal Palace – Tottenham Hotspur: Gold Members and 
- Season Ticket+ holders (priority)
-DESCRIPTION:Gold Members and Season Ticket+ holders (priority). Crystal Pal
- ace – Tottenham Hotspur (Premier League\, Saturday 23 January 2027). htt
- ps://footballticketscout.com/en/club/crystal-palace/
-URL:https://footballticketscout.com/en/club/crystal-palace/
-END:VEVENT
-BEGIN:VEVENT
 UID:crystal-palace-2027-01-23-lid-1@footballticketscout.com
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20261217

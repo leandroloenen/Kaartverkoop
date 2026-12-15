@@ -1839,6 +1839,11 @@
 "vrij",
 "2026-12-16T12:59",
 "Start verkoop (doelgroep niet vermeld)"
+],
+[
+"clubkaart",
+"2026-12-16T12:59",
+"(Seizoen)clubkaarthouders"
 ]
 ],
 "tegen": "Feyenoord"
@@ -1944,6 +1949,11 @@
 "vrij",
 "2027-01-14",
 "Start verkoop (doelgroep niet vermeld)"
+],
+[
+"seizoen",
+"2027-01-14",
+"Seizoenkaarthouders (SCC)"
 ]
 ],
 "tegen": "RB Leipzig"
@@ -2640,6 +2650,11 @@
 "vrij",
 "2027-01-08T13:00",
 "Start verkoop (doelgroep niet vermeld)"
+],
+[
+"seizoen",
+"2027-01-08T13:00",
+"Seizoenkaarthouders (SCC)"
 ]
 ],
 "tegen": "Ajax"
@@ -4081,6 +4096,21 @@
 "fases": [],
 "tegen": "Paris Saint-Germain"
 },
+"monza|2027-01-02|AC Milan": {
+"aftrap": "2027-01-02T20:45",
+"club": "monza",
+"comp": "Serie A",
+"eerst_gezien": "2026-12-15",
+"eerst_nu": null,
+"fases": [
+[
+"clubkaart",
+"2026-12-09T12:00",
+"Houders AC Monza Card"
+]
+],
+"tegen": "AC Milan"
+},
 "nec|2026-10-15|Levski Sofia": {
 "aftrap": "2026-10-15T21:00",
 "club": "nec",
@@ -4722,6 +4752,11 @@
 "vrij",
 "2026-12-23T11:00",
 "Start verkoop (doelgroep niet vermeld)"
+],
+[
+"clubkaart",
+"2026-12-23T11:00",
+"(Seizoen)clubkaarthouders"
 ]
 ],
 "tegen": "Telstar"
@@ -5378,6 +5413,11 @@
 "vrij",
 "2026-12-15T09:00",
 "Start verkoop (doelgroep niet vermeld)"
+],
+[
+"clubkaart",
+"2026-12-15T09:00",
+"(Seizoen)clubkaarthouders"
 ]
 ],
 "tegen": "SC Cambuur"
@@ -5464,6 +5504,11 @@
 "vrij",
 "2026-12-16T09:30",
 "Start verkoop (doelgroep niet vermeld)"
+],
+[
+"clubkaart",
+"2026-12-16T09:30",
+"(Seizoen)clubkaarthouders"
 ]
 ],
 "tegen": "FC Twente"

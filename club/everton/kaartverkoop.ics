@@ -8,17 +8,6 @@ X-WR-TIMEZONE:Europe/Amsterdam
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:everton-2027-01-06-lid-0@footballticketscout.com
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261214
-DTEND;VALUE=DATE:20261215
-SUMMARY:Kaartverkoop Everton – Aston Villa: Forever Blue+ leden: loting
-DESCRIPTION:Forever Blue+ leden: loting. Everton – Aston Villa (Premier L
- eague\, woensdag 6 januari 2027). https://footballticketscout.com/club/eve
- rton/
-URL:https://footballticketscout.com/club/everton/
-END:VEVENT
-BEGIN:VEVENT
 UID:everton-2027-01-06-lid-1@footballticketscout.com
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20261218

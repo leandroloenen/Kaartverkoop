@@ -8,15 +8,14 @@ X-WR-TIMEZONE:Europe/Amsterdam
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:feyenoord-2027-01-27-vrij-0@footballticketscout.com
+UID:feyenoord-2027-01-27-seizoen-0@footballticketscout.com
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
-SUMMARY:Kaartverkoop Feyenoord – RB Leipzig: Start verkoop (doelgroep nie
- t vermeld)
-DESCRIPTION:Start verkoop (doelgroep niet vermeld). Feyenoord – RB Leipzi
- g (Champions League\, woensdag 27 januari 2027 om 21:00). https://football
- ticketscout.com/club/feyenoord/
+SUMMARY:Kaartverkoop Feyenoord – RB Leipzig: Seizoenkaarthouders (SCC)
+DESCRIPTION:Seizoenkaarthouders (SCC). Feyenoord – RB Leipzig (Champions 
+ League\, woensdag 27 januari 2027 om 21:00). https://footballticketscout.c
+ om/club/feyenoord/
 URL:https://footballticketscout.com/club/feyenoord/
 END:VEVENT
 END:VCALENDAR

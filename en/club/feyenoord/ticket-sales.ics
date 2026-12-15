@@ -8,15 +8,14 @@ X-WR-TIMEZONE:Europe/Amsterdam
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:feyenoord-2027-01-27-vrij-0@footballticketscout.com
+UID:feyenoord-2027-01-27-seizoen-0@footballticketscout.com
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
-SUMMARY:Ticket sale Feyenoord – RB Leipzig: Sales start (audience not sta
- ted)
-DESCRIPTION:Sales start (audience not stated). Feyenoord – RB Leipzig (Ch
- ampions League\, Wednesday 27 January 2027 at 21:00). https://footballtick
- etscout.com/en/club/feyenoord/
+SUMMARY:Ticket sale Feyenoord – RB Leipzig: Season ticket holders (SCC)
+DESCRIPTION:Season ticket holders (SCC). Feyenoord – RB Leipzig (Champion
+ s League\, Wednesday 27 January 2027 at 21:00). https://footballticketscou
+ t.com/en/club/feyenoord/
 URL:https://footballticketscout.com/en/club/feyenoord/
 END:VEVENT
 END:VCALENDAR
