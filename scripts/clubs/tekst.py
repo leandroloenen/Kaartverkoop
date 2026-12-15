@@ -76,6 +76,17 @@ def haal_tekst(pagina, testbestand="", locale="nl-NL"):
             for _ in range(3):  # scrollen zodat lange lijsten volledig laden
                 page.evaluate("window.scrollTo(0, document.body.scrollHeight)")
                 page.wait_for_timeout(1200)
+            if any(c.startswith("429 ") for c in log["calls"]):  # de site vraagt om even te wachten (rate limit): rustig wachten en één keer opnieuw laden
+                page.wait_for_timeout(45000)
+                log["calls"].clear()
+                page.reload(wait_until="domcontentloaded", timeout=45000)
+                try:
+                    page.wait_for_load_state("networkidle", timeout=15000)
+                except Exception:  # noqa: BLE001
+                    pass
+                for _ in range(3):
+                    page.evaluate("window.scrollTo(0, document.body.scrollHeight)")
+                    page.wait_for_timeout(1200)
             tekst = page.inner_text("body")
             LAATSTE["tekst"] = "ADRES: " + pagina + "\n\n" + tekst + _net_tekst(page, log, pagina)
             return tekst
@@ -122,6 +133,12 @@ def haal_tekst_klik(pagina, linktekst, locale="nl-NL"):
                 page.wait_for_load_state("networkidle", timeout=15000)
             except Exception:  # noqa: BLE001
                 pass
+            try:  # een cookiebanner kan de klik blokkeren
+                page.get_by_role("button", name=re.compile(r"alle akzeptieren|accept all|alles accepteren|akzeptieren", re.I)).first.click(timeout=4000)
+                page.wait_for_timeout(1000)
+            except Exception:  # noqa: BLE001
+                pass
+            voor = page.url
             try:
                 page.get_by_text(linktekst, exact=True).first.click(timeout=10000)
                 page.wait_for_timeout(2500)
@@ -131,6 +148,18 @@ def haal_tekst_klik(pagina, linktekst, locale="nl-NL"):
                     pass
             except Exception:  # noqa: BLE001
                 pass
+            if page.url == voor:  # de klik deed niets: open het adres van de link zelf
+                try:
+                    href = page.evaluate("(t) => { const a = Array.from(document.querySelectorAll('a')).find(x => (x.innerText || '').trim() === t); return a ? a.href : ''; }", linktekst)
+                    if href and href.split("#")[0] != voor.split("#")[0]:
+                        page.goto(href, wait_until="domcontentloaded", timeout=45000)
+                        page.wait_for_timeout(2500)
+                        try:
+                            page.wait_for_load_state("networkidle", timeout=15000)
+                        except Exception:  # noqa: BLE001
+                            pass
+                except Exception:  # noqa: BLE001
+                    pass
             for _ in range(3):
                 page.evaluate("window.scrollTo(0, document.body.scrollHeight)")
                 page.wait_for_timeout(1200)
@@ -218,7 +247,7 @@ def jaar_voor_dag(dag, maand, uur=0, minuut=0, zone=NL, terug=45):
     return None
 
 
-def haal_paginas(startpagina, link_patroon, maximum=20, testmap=""):
+def haal_paginas(startpagina, link_patroon, maximum=20, testmap="", tekst_patroon=None, tekst_basis=""):
     """Lees een overzichtspagina en daarna de pagina's waar die naar linkt (adres met 'link_patroon').
 
     Geeft een lijst (adres, tekst). Met testmap lezen we alle *.txt-bestanden uit die map in plaats van de site."""
@@ -234,6 +263,16 @@ def haal_paginas(startpagina, link_patroon, maximum=20, testmap=""):
         try:
             page = browser.new_page(locale="en-GB")
             log = _volg(page)
+            bodies = []
+
+            def bij_antwoord(r):  # sommige sites laden hun nieuwslijst via een achtergrondverzoek (JSON) en tonen geen gewone links
+                try:
+                    if tekst_patroon and r.request.resource_type in ("xhr", "fetch") and r.status == 200:
+                        bodies.append(r.text()[:3_000_000])
+                except Exception:  # noqa: BLE001
+                    pass
+
+            page.on("response", bij_antwoord)
             page.goto(startpagina, wait_until="domcontentloaded", timeout=45000)
             try:
                 page.wait_for_load_state("networkidle", timeout=15000)
@@ -243,6 +282,15 @@ def haal_paginas(startpagina, link_patroon, maximum=20, testmap=""):
                 page.evaluate("window.scrollTo(0, document.body.scrollHeight)")
                 page.wait_for_timeout(1200)
             hrefs = page.evaluate("() => Array.from(document.querySelectorAll('a[href]')).map(a => a.href)")
+            if tekst_patroon:
+                bronnen = [b.replace("\\/", "/") for b in bodies]
+                try:
+                    bronnen.append(page.content())
+                except Exception:  # noqa: BLE001
+                    pass
+                for b in bronnen:
+                    for m in _re.finditer(tekst_patroon, b):
+                        hrefs.append(m.group(0) if m.group(0).startswith("http") else tekst_basis + m.group(0).lstrip("/"))
             doelen = list(dict.fromkeys(h.split("#")[0] for h in hrefs if _re.search(link_patroon, h)))[:maximum]
             LAATSTE["links"] = {"start": startpagina, "patroon": link_patroon, "aantal": len(hrefs), "alle": list(dict.fromkeys(hrefs))[:120],
                                 "net": _net_tekst(page, log, startpagina)}
