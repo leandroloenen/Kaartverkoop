@@ -29,6 +29,7 @@ SA_TEGEN = re.compile(r"Sassuolo\s*[-–]\s*([A-Za-zÀ-ÿ' .]+?)\s*,\s*gara vali
 SA_AFTRAP = re.compile(r"(\d{1,2})\s+(gennaio|febbraio|marzo|aprile|maggio|giugno|luglio|agosto|settembre|ottobre|novembre|dicembre)\s+alle ore\s+(\d{1,2})[:.](\d{2})", re.I)
 SA_LIBERA = re.compile(r"dalle ore\s+(\d{1,2})(?:[:.](\d{2}))?\s+di\s+[a-zì]+\s+(\d{1,2})°?\s+([a-z]+)\s+inizia la vendita libera", re.I)
 SA_PROMO = re.compile(r"dalle ore\s+(\d{1,2})(?:[:.](\d{2}))?\s+di\s+[a-zì]+\s+(\d{1,2})°?(?:\s+(gennaio|febbraio|marzo|aprile|maggio|giugno|luglio|agosto|settembre|ottobre|novembre|dicembre))?\s+fino alle ore\s+\d{1,2}(?:[:.]\d{2})?\s+di\s+[a-zì]+\s+\d{1,2}°?\s+([a-z]+)[^.]*abbonati", re.I)
+SA_ATTIVA = re.compile(r"prevendita[^.]{0,200}?sar[àa] attiva dalle ore\s+(\d{1,2})(?:[:.](\d{2}))?\s+di\s+[a-zì]+\s+(\d{1,2})°?\s+([a-z]+)", re.I)
 SA_PREVENDITA = re.compile(r"prevendita prender[àa] il via\s+[a-zì]+\s+(\d{1,2})°?\s+([a-z]+)\s+alle ore\s+(\d{1,2})[:.](\d{2})", re.I)
 
 
@@ -62,6 +63,10 @@ def parse_sassuolo_artikel(tekst, club="us-sassuolo", bron="", alleen_toekomst=T
     p = SA_PROMO.search(tekst)
     if p:
         _fase("seizoen", p.group(3), p.group(4) or p.group(5), p.group(1), p.group(2), "Seizoenkaarthouders (korting op 2 tickets)")
+    if not fases:
+        at = SA_ATTIVA.search(tekst)  # "la prevendita ... sarà attiva dalle ore 16 di martedì 15 dicembre"
+        if at:
+            _fase("vrij", at.group(3), at.group(4), at.group(1), at.group(2), "Verkoop (vrije prijs; Tribuna Sud alleen met SassuoloCard)")
     if not fases:
         pv = SA_PREVENDITA.search(tekst)
         if pv:
