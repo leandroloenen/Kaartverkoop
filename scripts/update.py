@@ -260,7 +260,11 @@ def main():
         if not nieuw:
             noteer_gezondheid(gez, club, "leeg")
             bewaar_diagnose(club)
-            print(f"[{club}] WAARSCHUWING: geen wedstrijden gevonden; oude gegevens blijven staan")
+            _gelezen = _tekst.LAATSTE.get("tekst", "").lower()
+            if any(x in _gelezen for x in ("request is blocked", "ich bin kein roboter", "request id", "access denied", "not a bot", "waiting-room", "u bent in de wachtrij")):
+                print(f"[{club}] WAARSCHUWING: de site blokkeert automatisch lezen of heeft een wachtrij (zie scripts/diagnose/{club}.txt); oude gegevens blijven staan")
+            else:
+                print(f"[{club}] WAARSCHUWING: geen wedstrijden gevonden; oude gegevens blijven staan")
             continue
 
         noteer_gezondheid(gez, club, "ok", len(nieuw))
