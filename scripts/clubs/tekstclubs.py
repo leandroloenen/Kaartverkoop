@@ -360,6 +360,8 @@ def _maak(sleutel, naam, land, lijstnaam, standaard, parser):
     def haal_op():
         if sleutel == "hoffenheim":
             return haal_hoffenheim(pagina, test, sleutel)
+        if sleutel == "union" and not test:  # de herenwedstrijden staan pas na "PROFIS MÄNNER" in beeld (de link naar die pagina verliest zijn sessie)
+            return parser(t.haal_tekst_klik(pagina, "PROFIS MÄNNER"), sleutel, pagina)
         return parser(t.haal_tekst(pagina, test), sleutel, pagina)
 
     return SimpleNamespace(CLUB=sleutel, NAAM=naam, PAGINA=pagina, LAND=land, haal_op=haal_op)
