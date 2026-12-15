@@ -101,6 +101,7 @@ STANDAARD_GROEP = {"nec": "clubkaart",
                    "excelsior": "clubkaart", # seizoen- en clubkaarthouders hebben voorrang (clubpagina)
                    "heerenveen": "seizoen",  # volgens de gebruiker: seizoenkaarthouders (clubkaarthouders hebben geen aankooprecht)
                    "feyenoord": "seizoen",   # eerste voorrangsperiode: aandeelhouders, certificaat- en seizoenkaarthouders
+                   "sparta": "clubkaart",    # alleen SCC/CC-houders, "geen vrije verkoop" (ticketinformatie op de clubsite)
                    "telstar": "lid"}         # eerste verkoop: leden van de supportersvereniging
 _HUIDIG = [None]
 
