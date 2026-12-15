@@ -5,6 +5,9 @@ Middlesbrough artikel | https://www.mfc.co.uk/news/2026/november/19/on-sale-date
 Middlesbrough tickets | https://www.mfc.co.uk/tickets | geen | 1
 Wolves tickets | https://www.wolves.co.uk/tickets-hospitality/ | geen | 1
 Stoke tickets | https://tickets.stokecityfc.com/categories/home-tickets | geen | 1
+West Brom artikel | https://www.wba.co.uk/news/home-ticket-details-sheffield-united | geen | 1
+West Brom pdf thuisdata | https://cdn.wba.co.uk/sites/default/files/2026-07/250520_WBA_Fixture_Release_2627_Home_Dates.pdf | pdf | 1
+Wolves pdf uitwedstrijd Watford | https://www.wolves.co.uk/media/swqjxasv/away-info-watford.pdf | pdf | 1
 Birmingham artikel | https://www.bcfc.com/pages/en/media-article/ticket-details-birmingham-city-v-lincoln-city | geen | 1
 Swansea tickets | https://www.swanseacity.com/ticketing-information/ticket-sale-dates | geen | 1
 Southampton artikel | https://www.southamptonfc.com/en/news/article/ticketing-details-announced-for-millwall-fa-cup-tie-2627 | geen | 1
