@@ -87,7 +87,9 @@ def haal_everton(pagina, test, sleutel="everton"):
 
 # ---------------------------------------------------------------- Nottingham Forest
 FO_TITEL = re.compile(r"^(?:TICKET UPDATE|TICKET DETAILS)\s*\|\s*(.+?)\s*\(([HA])\)\s*$", re.I)
-FO_AFTRAP = re.compile(r"\bon\s+" + DAGEN + r"\s+(\d{1,2})" + ORD + r"\s+([A-Za-z]+)[^.]{0,40}?kick-off[^.]{0,40}?(\d{1,2})(?:[.:](\d{2}))?\s*(am|pm)", re.S | re.I)
+FO_AFTRAP = re.compile(r"\bon\s+" + DAGEN + r"\s+(\d{1,2})" + ORD + r"\s+([A-Za-z]+)[^.]{0,40}?kick[- ]?off[^.]{0,40}?(\d{1,2})(?:[.:](\d{2}))?\s*(am|pm)", re.S | re.I)
+FO_WIDGET = re.compile(r"\b(?:MON|TUE|WED|THU|FRI|SAT|SUN)\s+(\d{1,2})\s+([A-Z]{3})\s*\n+\s*(\d{1,2})[:.](\d{2})")
+FO_KOOP = re.compile(r"PURCHASE TICKETS FROM\s+(\d{1,2})(?:[.:](\d{2}))?\s*(AM|PM)\s+GMT\s+(?:MON|TUE|WED|THU|FRI|SAT|SUN)\s+(\d{1,2})\s+([A-Z]{3})", re.I)
 FO_RIJ_DAG = re.compile(r"^" + DAGEN + r"\s+(\d{1,2})\s+([A-Za-z]+)$")
 FO_TIJD = re.compile(r"^(\d{1,2})(?:[.:](\d{2}))?\s*(am|pm)$", re.I)
 
@@ -97,14 +99,19 @@ def parse_forest_artikel(tekst, club="forest", bron=""):
     kop = next((FO_TITEL.match(r) for r in regels[:40] if FO_TITEL.match(r)), None)
     if not kop or kop.group(2).upper() != "H" or any(w in kop.group(1).upper() for w in ("WOMEN", "B TEAM", "U21", "U18", "U23", "UNDER", "ACADEMY", "PL2")):
         return None
-    kop_tekst = " ".join(regels[:40]).upper()
+    i_kop = next(i for i, r in enumerate(regels[:40]) if FO_TITEL.match(r))
+    kop_tekst = " ".join(regels[i_kop:i_kop + 6]).upper()  # alleen de titel en de eerste regels (het menu bovenaan bevat o.a. 'FOREST WOMEN')
     if any(x in kop_tekst for x in ("PREMIER LEAGUE 2", "UNDER-21", "UNDER 21", "WOMEN", "WSL", "FEMALE")):
         return None
     af = FO_AFTRAP.search(tekst)
-    if not af:
-        return None
-    h, mi = uur(af.group(3), af.group(4), af.group(5))
-    aftrap = moment(af.group(1), af.group(2), h, mi, terug=20)
+    aftrap = None
+    if af:
+        h, mi = uur(af.group(3), af.group(4), af.group(5))
+        aftrap = moment(af.group(1), af.group(2), h, mi, terug=20)
+    else:
+        wg = FO_WIDGET.search(tekst)  # kaartje onderaan het bericht: "SAT 02 JAN / 15:00"
+        if wg:
+            aftrap = moment(wg.group(1), wg.group(2), int(wg.group(3)), int(wg.group(4)), terug=20)
     if not aftrap or not toekomst(aftrap):
         return None
     fases, gezien = [], set()
@@ -139,6 +146,13 @@ def parse_forest_artikel(tekst, club="forest", bron=""):
         if d and (label, d) not in gezien:
             gezien.add((label, d))
             fases.append(["lid", d, label])
+    if not fases:
+        kp = FO_KOOP.search(tekst)  # kort 'ticket update'-bericht zonder tabel
+        if kp:
+            h3, m3 = uur(kp.group(1), kp.group(2), kp.group(3))
+            d3 = moment(kp.group(4), kp.group(5), h3, m3)
+            if d3:
+                fases.append(["lid", d3, "Verkoop voor MyForest-leden"])
     fases.sort(key=lambda f: f[1])
     tegen = mooi(kop.group(1))
     comp = "Premier League"
