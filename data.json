@@ -1340,39 +1340,15 @@
    "auto": true
   },
   {
-   "club": "cagliari",
-   "tegen": "Genoa",
-   "comp": "Serie A",
-   "aftrap": "2027-01-02T12:30",
+   "club": "elche",
+   "tegen": "Getafe CF",
+   "comp": "La Liga",
+   "aftrap": "2027-01-10",
    "fases": [],
    "nu": false,
    "info": true,
-   "noot": "Verkoop start binnenkort; datum nog niet bekend.",
-   "bron": "https://cagliaricalcio.com/en/tickets/",
-   "auto": true
-  },
-  {
-   "club": "cagliari",
-   "tegen": "Sassuolo",
-   "comp": "Serie A",
-   "aftrap": "2027-01-11T18:30",
-   "fases": [],
-   "nu": false,
-   "info": true,
-   "noot": "Kaartverkoop nog niet gestart.",
-   "bron": "https://cagliaricalcio.com/en/tickets/",
-   "auto": true
-  },
-  {
-   "club": "cagliari",
-   "tegen": "Como",
-   "comp": "Serie A",
-   "aftrap": "2027-01-17T20:45",
-   "fases": [],
-   "nu": false,
-   "info": true,
-   "noot": "Kaartverkoop nog niet gestart.",
-   "bron": "https://cagliaricalcio.com/en/tickets/",
+   "noot": "Staat in de shop, maar de verkoop is nog niet open. Datum en tijd zijn nog niet definitief.",
+   "bron": "",
    "auto": true
   },
   {
@@ -1666,6 +1642,18 @@
    "auto": true
   },
   {
+   "club": "fortuna",
+   "tegen": "PSV",
+   "comp": "Eredivisie",
+   "aftrap": "2027-01-16T21:00",
+   "fases": [],
+   "nu": false,
+   "info": false,
+   "noot": "",
+   "bron": "",
+   "auto": true
+  },
+  {
    "club": "excelsior",
    "tegen": "AZ",
    "comp": "Eredivisie",
@@ -1784,11 +1772,12 @@
      "(Seizoen)clubkaarthouders"
     ]
    ],
-   "nu": false,
+   "nu": true,
    "info": false,
-   "noot": "",
-   "bron": "",
-   "auto": true
+   "noot": "Nu in de verkoop; startmoment onbekend.",
+   "bron": "https://kaartverkoop.fctwente.nl/verkoop/FC-Twente---SC-Cambuur-VriendenLoterij-Eredivisie",
+   "auto": true,
+   "eerst_nu": "2026-12-15"
   },
   {
    "club": "bvb",
@@ -2326,18 +2315,6 @@
    "nu": true,
    "info": false,
    "noot": "Het seizoen wordt in de zomer in één keer in de verkoop gebracht.",
-   "bron": "",
-   "auto": true
-  },
-  {
-   "club": "elche",
-   "tegen": "Getafe CF",
-   "comp": "La Liga",
-   "aftrap": "2027-01-10",
-   "fases": [],
-   "nu": false,
-   "info": true,
-   "noot": "Staat in de shop, maar de verkoop is nog niet open. Datum en tijd zijn nog niet definitief.",
    "bron": "",
    "auto": true
   },
@@ -3648,7 +3625,7 @@
    ],
    "nu": true,
    "info": false,
-   "noot": "Verkoop is open (startmoment niet getoond).",
+   "noot": "Verkoop is open (startmoment niet getoond). Beschikbaarheid: beperkt.",
    "bron": "https://rbleipzig.com/en/matches-tickets",
    "auto": true,
    "eerst_nu": "2026-12-01"
@@ -3697,9 +3674,9 @@
    "comp": "Bundesliga",
    "aftrap": "2027-01-30",
    "fases": [],
-   "nu": false,
-   "info": true,
-   "noot": "Nog niet in de verkoop.",
+   "nu": true,
+   "info": false,
+   "noot": "Verkoop is open (startmoment niet getoond). Beschikbaarheid: goed.",
    "bron": "https://rbleipzig.com/en/matches-tickets",
    "auto": true,
    "eerst_nu": "2026-11-06"
@@ -5505,6 +5482,42 @@
    "auto": true
   },
   {
+   "club": "cagliari",
+   "tegen": "Genoa",
+   "comp": "Serie A",
+   "aftrap": "2027-01-02T12:30",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Verkoop start binnenkort; datum nog niet bekend.",
+   "bron": "https://cagliaricalcio.com/en/tickets/",
+   "auto": true
+  },
+  {
+   "club": "cagliari",
+   "tegen": "Sassuolo",
+   "comp": "Serie A",
+   "aftrap": "2027-01-11T18:30",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Kaartverkoop nog niet gestart.",
+   "bron": "https://cagliaricalcio.com/en/tickets/",
+   "auto": true
+  },
+  {
+   "club": "cagliari",
+   "tegen": "Como",
+   "comp": "Serie A",
+   "aftrap": "2027-01-17T20:45",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Kaartverkoop nog niet gestart.",
+   "bron": "https://cagliaricalcio.com/en/tickets/",
+   "auto": true
+  },
+  {
    "club": "monza",
    "tegen": "AC Milan",
    "comp": "Serie A",
@@ -5879,8 +5892,8 @@
    "aftrap": "2026-12-17T21:00",
    "fases": [],
    "nu": false,
-   "info": true,
-   "noot": "Verkoopmomenten niet getoond.",
+   "info": false,
+   "noot": "Losse kaarten zijn uitverkocht; via Resale komen soms kaarten vrij.",
    "bron": "https://www.ajax.nl/fans/conference-league/",
    "auto": true
   },
@@ -8283,11 +8296,12 @@
    "comp": "Europa League",
    "aftrap": "2027-01-21T21:00",
    "fases": [],
-   "nu": false,
-   "info": true,
-   "noot": "Eerst voorrang voor abonnees en leden.",
+   "nu": true,
+   "info": false,
+   "noot": "Verkoop is open (startmoment niet getoond).",
    "bron": "https://www.rsca.be/en/fixture/list/20",
-   "auto": true
+   "auto": true,
+   "eerst_nu": "2026-12-15"
   },
   {
    "club": "anderlecht",
@@ -10270,18 +10284,6 @@
    "fx": true
   },
   {
-   "club": "fortuna",
-   "tegen": "PSV",
-   "comp": "Eredivisie",
-   "aftrap": "2027-01-16T21:00",
-   "fases": [],
-   "nu": false,
-   "info": true,
-   "noot": "Verkoopinfo volgt: de club heeft de kaartverkoop voor deze wedstrijd nog niet bekendgemaakt.",
-   "bron": "",
-   "fx": true
-  },
-  {
    "club": "gae",
    "tegen": "AZ",
    "comp": "Eredivisie",
@@ -11503,10 +11505,10 @@
    "max": 54
   },
   "twente": {
-   "n": 2,
+   "n": 3,
    "mediaan": 46,
    "min": 38,
-   "max": 46
+   "max": 47
   },
   "leverkusen": {
    "n": 7,
@@ -11681,6 +11683,12 @@
    "mediaan": 18,
    "min": 18,
    "max": 18
+  },
+  "anderlecht": {
+   "n": 1,
+   "mediaan": 37,
+   "min": 37,
+   "max": 37
   }
  }
 }

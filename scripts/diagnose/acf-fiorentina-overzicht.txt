@@ -1,0 +1,137 @@
+ADRES: https://www.acffiorentina.com/en/news
+patroon: /en/news/info-biglietti-fiorentina-vs-[a-z0-9-]+$
+aantal links op de pagina: 256
+
+https://www.acffiorentina.com/en/centenario
+https://www.acffiorentina.com/en/viola-park-efcba4463b517f137f62c85ae31dd127
+https://www.acffiorentina.com/en/ticketing
+https://www.fiorentinastore.com/gb?fr=1&utm_source=sito_club_eng&utm_medium=voce_menu_eng&utm_campaign=lead
+https://www.acffiorentina.com/en/inviola
+https://www.acffiorentina.com/en/viola-club
+https://www.acffiorentina.com/en/junior
+https://www.acffiorentina.com/en/board
+https://www.acffiorentina.com/en/palmares
+https://www.acffiorentina.com/en/stadio-artemio-franchi
+https://www.acffiorentina.com/en/societa-affiliate
+https://www.acffiorentina.com/en/affiliate-progetti-internazionali
+https://www.acffiorentina.com/en/whistleblowing
+https://www.acffiorentina.com/en/safeguarding
+https://www.acffiorentina.com/en/corporate-governance
+https://www.acffiorentina.com/en/bilanci-e-relazioni
+https://www.acffiorentina.com/en/inviola/contest
+https://www.acffiorentina.com/en/inviola/negozi-affiliati
+https://www.acffiorentina.com/en/inviola/catalogo-stagione
+https://www.acffiorentina.com/en/inviola/fiorentina-baby
+https://www.acffiorentina.com/en/news
+https://www.acffiorentina.com/en/podcast
+https://www.acffiorentina.com/en/fiorentina-first-team-men
+https://www.acffiorentina.com/en/fiorentina-women
+https://www.acffiorentina.com/en/special
+https://www.acffiorentina.com/en/calendar
+https://www.acffiorentina.com/en/ranking
+https://www.fiorentinastore.com/it
+https://www.acffiorentina.com/inviola/fiorentina-store
+https://www.acffiorentina.com/en/season-ticket-2627
+https://www.acffiorentina.com/en/diventa-un-utente-premium
+https://cambionome.acffiorentina.com/season/changeowner/access?id=089705&lang=en
+https://acffiorentina.vivaticket.it/index.php?nvpg[help]&page=resale
+https://ticketing.acffiorentina.com/index.php?nvpg[sellshow]&cmd=ShowListTicketInput
+https://acffiorentina.vivaticket.it/it/vivacard/prices?_gl=1*vrmgso*_gcl_au*MTYxNzcxMjIyMC4xNzE4MDk1NDY5*_ga*OTcyMjM0NTg4LjE2Nzk0OTE2MTY.*_ga_EKC655Q48G*MTcyMzAzNjk4NC4zOTIuMS4xNzIzMDQxMTEwLjYwLjAuMTI5NjQ0ODAyNg..
+https://www.acffiorentina.com/en/fiorentina-point
+https://www.acffiorentina.com/en/corporate-hospitality
+https://www.acffiorentina.com/en/diversamente-abili
+https://www.acffiorentina.com/en/modalita%E2%80%99-accredito-tessere-federali-(coni,-aia,-figc)
+https://www.acffiorentina.com/en/partners
+https://www.acffiorentina.com/en/news#mainMenuCollapseLanguage
+https://www.acffiorentina.com/news
+https://www.acffiorentina.com/en
+https://www.acffiorentina.com/en/news#
+https://www.acffiorentina.com/en/faq
+https://www.acffiorentina.com/en/authentication/login
+https://wa.me/?text=Italian%20football%20elected%20Adriano%20Galliani%20President:%20Fiorentina%27s%20statement%20https://www.acffiorentina.com/en/news/elezione-figc-nota-fiorentina
+http://twitter.com/share?url=https://www.acffiorentina.com/en/news/elezione-figc-nota-fiorentina
+https://www.facebook.com/sharer/sharer.php?u=https://www.acffiorentina.com/en/news/elezione-figc-nota-fiorentina
+https://www.acffiorentina.com/en/news/elezione-figc-nota-fiorentina
+https://wa.me/?text=Tickets%20for%20Fiorentina%20v%20Bologna%20on%20general%20sale%20https://www.acffiorentina.com/en/news/info-biglietti-fiorentina-vs-bologna-09126
+http://twitter.com/share?url=https://www.acffiorentina.com/en/news/info-biglietti-fiorentina-vs-bologna-09126
+https://www.facebook.com/sharer/sharer.php?u=https://www.acffiorentina.com/en/news/info-biglietti-fiorentina-vs-bologna-09126
+https://www.acffiorentina.com/en/news/info-biglietti-fiorentina-vs-bologna-09126
+https://wa.me/?text=Highlights:%20Parma%201-0%20Fiorentina%20https://www.acffiorentina.com/en/news/highlights-parma-fiorentina-0-1-131226
+http://twitter.com/share?url=https://www.acffiorentina.com/en/news/highlights-parma-fiorentina-0-1-131226
+https://www.facebook.com/sharer/sharer.php?u=https://www.acffiorentina.com/en/news/highlights-parma-fiorentina-0-1-131226
+https://www.acffiorentina.com/en/news/highlights-parma-fiorentina-0-1-131226
+https://wa.me/?text=De%20Gea%20analyzes%20Parma%20reverse%20https://www.acffiorentina.com/en/news/de-gea-dopo-il-parma-131226
+http://twitter.com/share?url=https://www.acffiorentina.com/en/news/de-gea-dopo-il-parma-131226
+https://www.facebook.com/sharer/sharer.php?u=https://www.acffiorentina.com/en/news/de-gea-dopo-il-parma-131226
+https://www.acffiorentina.com/en/news/de-gea-dopo-il-parma-131226
+https://wa.me/?text=Vanoli%20on%20Parma%20defeat%20https://www.acffiorentina.com/en/news/mister-vanoli-dopo-il-parma-131226
+http://twitter.com/share?url=https://www.acffiorentina.com/en/news/mister-vanoli-dopo-il-parma-131226
+https://www.facebook.com/sharer/sharer.php?u=https://www.acffiorentina.com/en/news/mister-vanoli-dopo-il-parma-131226
+https://www.acffiorentina.com/en/news/mister-vanoli-dopo-il-parma-131226
+https://wa.me/?text=Federico%20Croci%20wins%20U17%20World%20Cup%20with%20Italy%20https://www.acffiorentina.com/en/news/croci-mondiale-u17-qatar-italia-spagna-131226
+http://twitter.com/share?url=https://www.acffiorentina.com/en/news/croci-mondiale-u17-qatar-italia-spagna-131226
+https://www.facebook.com/sharer/sharer.php?u=https://www.acffiorentina.com/en/news/croci-mondiale-u17-qatar-italia-spagna-131226
+https://www.acffiorentina.com/en/news/croci-mondiale-u17-qatar-italia-spagna-131226
+https://wa.me/?text=Parma%201-0%20Fiorentina%20https://www.acffiorentina.com/en/news/parma-fiorentina-diretta-cronaca-serie-a
+http://twitter.com/share?url=https://www.acffiorentina.com/en/news/parma-fiorentina-diretta-cronaca-serie-a
+https://www.facebook.com/sharer/sharer.php?u=https://www.acffiorentina.com/en/news/parma-fiorentina-diretta-cronaca-serie-a
+https://www.acffiorentina.com/en/news/parma-fiorentina-diretta-cronaca-serie-a
+https://wa.me/?text=Primavera%20highlights:%20Lazio%201-2%20Fiorentina%20https://www.acffiorentina.com/en/news/highlights-primavera-lazio-fiorentina-1-2-131226
+http://twitter.com/share?url=https://www.acffiorentina.com/en/news/highlights-primavera-lazio-fiorentina-1-2-131226
+https://www.facebook.com/sharer/sharer.php?u=https://www.acffiorentina.com/en/news/highlights-primavera-lazio-fiorentina-1-2-131226
+https://www.acffiorentina.com/en/news/highlights-primavera-lazio-fiorentina-1-2-131226
+https://wa.me/?text=Squad%20for%20Parma%20v%20Fiorentina%20https://www.acffiorentina.com/en/news/convocati-121226
+http://twitter.com/share?url=https://www.acffiorentina.com/en/news/convocati-121226
+https://www.facebook.com/sharer/sharer.php?u=https://www.acffiorentina.com/en/news/convocati-121226
+https://www.acffiorentina.com/en/news/convocati-121226
+https://wa.me/?text=Viola%20Women%20beaten%202-0%20by%20Milan%20%20https://www.acffiorentina.com/en/news/12-12-26-match-report-milan-fw-2-0
+http://twitter.com/share?url=https://www.acffiorentina.com/en/news/12-12-26-match-report-milan-fw-2-0
+https://www.facebook.com/sharer/sharer.php?u=https://www.acffiorentina.com/en/news/12-12-26-match-report-milan-fw-2-0
+https://www.acffiorentina.com/en/news/12-12-26-match-report-milan-fw-2-0
+https://www.joma-sport.com/it_IT/
+https://www.estra.it/
+https://www.bet365scores.it/
+https://www.facebook.com/ACFFiorentina
+https://www.youtube.com/acffiorentina
+https://www.twitch.tv/acffiorentina
+https://www.instagram.com/acffiorentina/
+https://www.tiktok.com/@acffiorentina
+https://twitter.com/acffiorentina
+https://www.acffiorentina.com/en/ticketing/women
+https://www.acffiorentina.com/en/fiorentina-youth-men-u20
+https://www.fiorentinastore.com/gb
+https://www.acffiorentina.com/en/inviola/baby-pack
+https://www.acffiorentina.com/en/stampa
+https://www.acffiorentina.com/en/documents
+https://www.acffiorentina.com/getContentAsset/95102c67-976d-466d-a7da-14769f7e81ca/19f907e4-0a53-4ae6-8e45-26658ac24c6c/Term-Of-Use.pdf?language=en
+https://www.acffiorentina.com/getContentAsset/53ea96c7-007d-49c3-a725-50a2bdc4ea6f/19f907e4-0a53-4ae6-8e45-26658ac24c6c/EN_Privacy-e-Cookie-policy-Fiorentina-Official-App-e-sito_rev-6-0_29102026.pdf?language=en
+https://www.iubenda.com/privacy-policy/77265022/cookie-policy
+
+----- NETWERKDIAGNOSE -----
+hoofdpagina: 200 https://www.acffiorentina.com/en/news server=Kestrel cf-ray=nee inhoud=text/html; charset=utf-8
+eindadres: https://www.acffiorentina.com/en/news
+titel: ACF Fiorentina | News
+lengte html: 236021 tekens; frames: 2
+xhr/fetch: 200 POST https://pagead2.googlesyndication.com/ccm/collect?rcb=11&frm=0&apvc=1&ae=g&en=page_view&dl=https%3A%2F%2Fwww.acffiorentina.com%2Fen%2Fnews&s (-)
+xhr/fetch: 200 GET https://maps.googleapis.com/maps/api/mapsjs/gen_204?csp_test=true (application/json; charset=UTF-)
+xhr/fetch: 200 POST https://www.acffiorentina.com/kentico.activities/kenticoactivitylogger/log (text/plain)
+xhr/fetch: 200 GET https://cdn.plyr.io/3.7.8/plyr.svg (image/svg+xml)
+xhr/fetch: 200 GET https://cdn.plyr.io/3.7.8/plyr.svg (image/svg+xml)
+xhr/fetch: 200 GET https://cdn.plyr.io/3.7.8/plyr.svg (image/svg+xml)
+xhr/fetch: 200 GET https://cdn.plyr.io/3.7.8/plyr.svg (image/svg+xml)
+xhr/fetch: 200 POST https://pagead2.googlesyndication.com/ccm/collect?rcb=7&frm=0&apvc=0&tid=AW-10865403917&en=page_view&dl=https%3A%2F%2Fwww.acffiorentina.com% (-)
+xhr/fetch: 204 POST https://idb.iubenda.com/csdata?db=hits1 (-)
+xhr/fetch: 204 POST https://www.google-analytics.com/g/collect?v=2&tid=G-EKC655Q48G&gtm=45je6cb1v888750198za20ozb889289021zd889289021xf1&_p=1797327788093&gcs=G1 (text/plain)
+xhr/fetch: 204 POST https://www.google-analytics.com/g/collect?v=2&tid=G-EKC655Q48G&gtm=45je6cb1v888750198z8889289021za20gzb889289021zd889289021xf1&_p=179732778 (text/plain)
+xhr/fetch: 204 POST https://www.google-analytics.com/g/collect?v=2&tid=G-EKC655Q48G&gtm=45je6cb1v888750198za20gzb889289021zd889289021xf1&_p=1797327788093&gcs=G1 (text/plain)
+mislukt: https://acffiorentina-cdn.thron.com/static/49VQYB_HL_14a_Primavera_Lazio-ACF_1-2__Jallow__autogol_A44MSR.mp4?xseo= -> net::ERR_ABORTED
+mislukt: https://acffiorentina-cdn.thron.com/static/49VQYB_HL_14a_Primavera_Lazio-ACF_1-2__Jallow__autogol_A44MSR.mp4?xseo= -> net::ERR_ABORTED
+mislukt: https://acffiorentina-cdn.thron.com/static/WZMCQS_Highlights_Parma_-_Fiorentina_1MKS0X.mp4?xseo= -> net::ERR_ABORTED
+mislukt: https://acffiorentina-cdn.thron.com/static/NGLBIF_Vanoli_post_Parma_AM41QP.mp4?xseo= -> net::ERR_ABORTED
+mislukt: https://acffiorentina-cdn.thron.com/static/WZMCQS_Highlights_Parma_-_Fiorentina_1MKS0X.mp4?xseo= -> net::ERR_ABORTED
+mislukt: https://acffiorentina-cdn.thron.com/static/NGLBIF_Vanoli_post_Parma_AM41QP.mp4?xseo= -> net::ERR_ABORTED
+mislukt: https://acffiorentina-cdn.thron.com/static/WZMCQS_Highlights_Parma_-_Fiorentina_1MKS0X.mp4?xseo= -> net::ERR_ABORTED
+mislukt: https://acffiorentina-cdn.thron.com/static/NGLBIF_Vanoli_post_Parma_AM41QP.mp4?xseo= -> net::ERR_ABORTED
+mislukt: https://acffiorentina-cdn.thron.com/static/THEQB1_DE_GEA_DOPO_PARMA_FUORI_722900.mp4?xseo= -> net::ERR_ABORTED
+mislukt: https://acffiorentina-cdn.thron.com/static/THEQB1_DE_GEA_DOPO_PARMA_FUORI_722900.mp4?xseo= -> net::ERR_ABORTED
+begin html: <!DOCTYPE html><html lang="en" data-bs-theme="dark"><head>     <meta charset="utf-8">     <meta name="viewport" content="width=device-width, initial-scale=1">     <meta http-equiv="x-ua-compatible" content="ie=edge">     <meta name="referrer" content="always">      <title>ACF Fiorentina | News</title>          <meta name="description" content="News ACF Fiorentina: stay updated on all the latest news, matches, results, events and updates from the Viola world.">         <meta property="og:descript

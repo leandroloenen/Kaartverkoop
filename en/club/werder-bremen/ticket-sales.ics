@@ -8,24 +8,6 @@ X-WR-TIMEZONE:Europe/Amsterdam
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:werder-bremen-2027-02-05-lid-0@footballticketscout.com
-DTSTAMP:20260101T000000Z
-DTSTART:20261214T093000Z
-DTEND:20261214T094500Z
-SUMMARY:Ticket sale Werder Bremen – FC Köln: Members' ordering period op
- ens
-DESCRIPTION:Members' ordering period opens. Werder Bremen – FC Köln (Bun
- desliga\, Friday 5 February 2027). https://footballticketscout.com/en/club
- /werder-bremen/
-URL:https://footballticketscout.com/en/club/werder-bremen/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Ticket sale Werder Bremen – FC Köln: Members' ordering perio
- d opens
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:werder-bremen-2027-02-05-lid-1@footballticketscout.com
 DTSTAMP:20260101T000000Z
 DTSTART:20261221T093000Z

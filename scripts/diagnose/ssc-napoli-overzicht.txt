@@ -1,0 +1,86 @@
+ADRES: https://sscnapoli.it/en/news
+patroon: /en/news/[a-z0-9-]*(?:biglietti|tickets|ticket)
+aantal links op de pagina: 79
+
+https://sscnapoli.it/en/news#contenuto
+https://sscnapoli.it/en/il-club
+https://sscnapoli.it/en/news
+https://store.sscnapoli.it/
+https://sscnapoli.it/en/ricerca
+https://sscnapoli.it/en/login
+https://sscnapoli.it/en
+https://sscnapoli.it/en/news/coppa-italia-napoli-fiorentina-arbitra-manganiello
+https://sscnapoli.it/en/news/report-allenamento-14-dicembre
+https://sscnapoli.it/en/news/match-report-napoli-vs-milan
+https://sscnapoli.it/en/news/i-convocati-per-il-match-contro-il-milan
+https://sscnapoli.it/en/news/primavera-napoli-vs-palermo-domani-alle-ore-14-30-i-convocati-del-tecnico-nocerino
+https://sscnapoli.it/en/news/match-preview-napoli-milan
+https://sscnapoli.it/en/news/report-allenamento-12-dicembre
+https://sscnapoli.it/en/news/report-allenamento-11-dicembre
+https://sscnapoli.it/en/news/report-allenamento-10-dicembre
+https://sscnapoli.it/en/news/serie-a-napoli-milan-arbitra-marcenaro
+https://sscnapoli.it/en/news/scott-mctominay-e-il-player-of-the-month-di-novembre
+https://sscnapoli.it/en/news/report-allenamento-9-dicembre
+https://sscnapoli.it/en/news/champions-league-match-report-napoli-club-brugge
+https://sscnapoli.it/en/news/i-convocati-per-il-match-contro-il-club-brugge
+https://sscnapoli.it/en/news/napoli-club-brugge-le-delegazioni-si-incontrano-per-il-pranzo-uefa
+https://sscnapoli.it/en/news/youth-league-napoli-clubb-brugge-domani-alle-ore-10-i-convocati-del-tecnico-nocerino
+https://sscnapoli.it/en/news/buon-compleanno-a-mctominay
+https://sscnapoli.it/en/news/allegri-domani-partita-di-grande-intensita-mi-aspetto-una-risposta-importante-della-squadra
+https://sscnapoli.it/en/news/beukema-dobbiamo-dimostrare-in-campo-il-nostro-valore-col-bruges-daremo-tutto
+https://sscnapoli.it/en/news/report-allenamento-7-dicembre
+https://sscnapoli.it/en/news/report-allenamento-6-dicembre
+https://sscnapoli.it/en/news/napoli-club-brugge-arbitra
+https://sscnapoli.it/en/news/match-report-napoli-lecce
+https://sscnapoli.it/en/news/primavera-napoli-vs-pescara-domani-alle-ore-14-30-i-convocati-del-tecnico-nocerino
+https://sscnapoli.it/en/news/i-convocati-per-il-match-contro-il-lecce
+https://sscnapoli.it/en/news/match-preview-napoli-lecce
+https://www.msccrociere.it/
+https://www.armani.com/it-it/ea7/experience/ea7-for-napoli/
+https://www.acquasorgesana.it/
+https://www.dongfeng-italia.it/
+https://www.coca-cola.com/it/it
+https://www.ea.com/games/ea-sports-fc/fc-25/buy
+https://gemini.google.com/
+https://store.google.com/it/category/phones?hl=it
+mailto:info@sscnapoli.it
+https://apps.apple.com/it/app/ssc-napoli-app-ufficiale/id1637655895
+https://play.google.com/store/apps/details?id=it.sscnapoli.app
+https://facebook.com/sscnapoli
+https://x.com/sscnapoli
+https://instagram.com/officialsscnapoli
+https://tiktok.com/@sscnapoli
+https://youtube.com/sscnapoli
+https://linkedin.com/company/sscnapoli
+https://sscnapoli.it/en/il-presidente
+https://sscnapoli.it/en/contatti
+https://sscnapoli.it/en/stagione/calendario
+https://sscnapoli.it/en/stagione/classifica
+https://sscnapoli.it/en/napoli-play
+https://sscnapoli.ticketone.it/catalog
+https://www.p1travel.com/en/organizer/napoli?type=organizer
+https://sscnapoli.it/en/elenco-punti-vendita
+https://sscnapoli.it/en/cambio-utilizzatore
+https://sscnapoli.it/en/procedura-di-accredito-per-tifosi-con-disabilita
+https://sscnapoli.it/en/ingressi-gratuiti-minori-14
+https://sscnapoli.it/en/negozio-ufficiale
+https://sscnapoli.it/en/regolamento-duso-dellimpianto-stadio-diego-armando-maradona
+https://sscnapoli.it/en/arrivare-allo-stadio
+https://sscnapoli.it/en/tribuna-family
+https://sscnapoli.it/en/normativa-striscioni
+https://sscnapoli.it/en/utilizzo-stampelle-deroga-regolamento-duso
+https://sscnapoli.it/en/codice-di-condotta
+https://sscnapoli.it/en/privacy-policy
+https://sscnapoli.it/en/cookie-policy
+https://sscnapoli.it/en/termini-di-servizio
+https://www.iubenda.com/privacy-policy/43030479/legal?an=no&s_ck=false&newmarkup=yes
+
+----- NETWERKDIAGNOSE -----
+hoofdpagina: 200 https://sscnapoli.it/en/news server=Vercel cf-ray=nee inhoud=text/html; charset=utf-8
+eindadres: https://sscnapoli.it/en/news
+titel: Latest news · SSC Napoli
+lengte html: 452920 tekens; frames: 2
+xhr/fetch: 200 GET https://sscnapoli.it/en/login?_rsc=Xjt1WMX6gUiJ1EaB (text/x-component)
+xhr/fetch: 200 GET https://sscnapoli.it/en/login?_rsc=5bA12q59p0aCDsaf (text/x-component)
+xhr/fetch: 204 POST https://idb.iubenda.com/csdata?db=hits1 (-)
+begin html: <!DOCTYPE html><html lang="en" class="_0stfDq_variable BYx8eW_variable U1komq_variable duHPra_variable"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="preload" as="image" fetchpriority="high" imagesrcset="/_next/image?url=https%3A%2F%2Fcms.sscnapoli.it%2Fassets%2F06ea63c4-32c5-40ae-82fc-5abd82527d97%3Fwidth%3D2376%26height%3D1438%26quality%3D90%26fit%3Dcover%26format%3Dwebp&amp;w=828&amp;q=75 828w, /_next/image?url=https%3A%2F%2Fcms.ssc

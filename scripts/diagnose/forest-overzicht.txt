@@ -1,0 +1,111 @@
+ADRES: https://www.nottinghamforest.co.uk/tickets/
+patroon: /news/2026/[a-z]+/\d+/ticket-[a-z0-9-]+-h-/
+aantal links op de pagina: 101
+
+https://www.cookieyes.com/product/cookie-consent/?ref=cypbcyb&utm_source=cookie-banner&utm_medium=fl-branding
+https://www.cookieyes.com/product/cookie-consent/?ref=cypbcyb&utm_source=cookie-banner&utm_medium=sl-branding
+https://www.nottinghamforest.co.uk/
+https://www.nottinghamforest.co.uk/news
+https://www.nottinghamforest.co.uk/teams
+https://www.nottinghamforest.co.uk/matches
+https://www.nottinghamforest.co.uk/videos
+https://www.nottinghamforest.co.uk/tickets
+https://www.marex.com/
+https://www.eonnext.com/
+https://www.ballys.com/home/default.aspx
+https://www.adidas.co.uk/football-shoes
+https://www.eticketing.co.uk/nottinghamforest/?utm_source=forest_web_banner&utm_medium=internal&utm_campaign=mainnavticketing&utm_content=navbar
+https://www.nottinghamforest.co.uk/hospitality
+https://shop.nottinghamforest.co.uk/?utm_source=forest_web_banner&utm_medium=internal&utm_campaign=mainnavshop&utm_content=navbar
+https://www.nottinghamforest.co.uk/memberships
+https://app.nottinghamforest.co.uk/zwqvz9
+https://www.nottinghamforest.co.uk/forest-women
+https://www.nottinghamforest.co.uk/news/2026/december/05/ticket-details---hull-city--h-/
+https://www.nottinghamforest.co.uk/news/2026/december/01/ticket-update---fulham--h-/
+https://www.nottinghamforest.co.uk/news/2026/december/14/ticket-details---sheffield-united--h-/
+https://www.nottinghamforest.co.uk/news/2026/december/10/ticket-update---everton--h-/
+https://www.nottinghamforest.co.uk/news/2026/december/06/ticket-details---newcastle-united--a-/
+https://www.eticketing.co.uk/nottinghamforest?utm_source=forest_web_banner&utm_medium=internal&utm_campaign=ticketing&utm_content=tickets_page
+https://www.nottinghamforest.co.uk/hospitality/discoverhospitality
+https://www.nottinghamforest.co.uk/tickets/stadium-museum-tours
+https://www.nottinghamforest.co.uk/hospitality/discoverhospitality?utm_source=forest_web_banner&utm_medium=internal&utm_campaign=tickets&utm_content=hospitalitylounges
+https://www.nottinghamforest.co.uk/hospitality?utm_source=forest_web_news&utm_medium=internal&utm_campaign=matchdayhospitality&utm_content=ticketspage
+https://www.nottinghamforest.co.uk/news/2026/november/30/brighton---hove-albion--h--on-general-sale/
+https://www.nottinghamforest.co.uk/news/2026/november/29/ticket-details---manchester-united--a-/
+https://www.nottinghamforest.co.uk/news/2026/november/28/ticket-details---fulham--h-/
+https://www.nottinghamforest.co.uk/news/2026/november/25/chelsea--h--on-general-sale/
+https://www.nottinghamforest.co.uk/news/2026/november/18/ticket-update---everton--h-/
+https://www.nottinghamforest.co.uk/news/2026/november/15/ticket-details---sunderland--a-/
+https://www.nottinghamforest.co.uk/news/2026/november/12/ticket-details---everton--h-/
+https://www.nottinghamforest.co.uk/news/tickets
+https://www.eticketing.co.uk/nottinghamforest/Common/CustomPage/SecondSection/4
+https://www.nottinghamforest.co.uk/tickets/2026-27-ticketing
+https://www.nottinghamforest.co.uk/tickets/season-card-waiting-list
+https://www.nottinghamforest.co.uk/tickets/ticket-exchange
+https://www.nottinghamforest.co.uk/tickets/ticket-forwarding-upgrades
+https://www.nottinghamforest.co.uk/tickets/accessibility
+https://www.eticketing.co.uk/nottinghamforest/edp/season/index/1328?utm_source=forest_web_banner&utm_medium=internal&utm_campaign=womenseasoncards&utm_content=ticketspage
+https://www.motorpointarenanottingham.com/netball/
+https://www.nottinghamforest.co.uk/tickets/ticketing-tcs
+https://www.nottinghamforest.co.uk/club-information/policies/club-sanctions
+https://www.premierleague.com/legal/unauthorised-ticket-websites
+mailto:touting@nottinghamforest.co.uk
+https://www.eticketing.co.uk/nottinghamforest/
+https://www.premierleague.com/tickets/safe-ticket-buying
+https://www.nottinghamforest.co.uk/tickets/ticketing-terms-and-conditions/
+mailto:ticketoffice@nottinghamforest.co.uk
+https://www.ballycasino.co.uk/
+https://www.etoro.com/?msclkid=15c4416524a613e7903f283eefd3073c
+https://www.ideagen.com/
+https://www.strauss.com/?utm_source=web&utm_medium=extern&utm_campaign=nottingham
+https://www.bmihealthcare.co.uk/hospitals/bmi-the-park-hospital
+https://www.boylesports.com/
+https://swizzels.com/
+https://www.facebook.com/officialnffc
+https://www.instagram.com/officialnffc/
+https://twitter.com/nffc
+https://www.youtube.com/@NottinghamForestFC/
+https://www.tiktok.com/@officialnffc
+https://www.nottinghamforest.co.uk/privacy-policy
+https://www.nottinghamforest.co.uk/terms-of-use
+https://www.nottinghamforest.co.uk/club-information/company-details
+https://www.nottinghamforest.co.uk/club-information/contact-us
+https://www.nottinghamforest.co.uk/club-information/safeguarding
+https://www.nottinghamforest.co.uk/news/2026/december/14/christmas-countdown-is-now-on/
+
+----- NETWERKDIAGNOSE -----
+hoofdpagina: 200 https://www.nottinghamforest.co.uk/tickets/ server=AmazonS3 cf-ray=nee inhoud=text/html
+eindadres: https://www.nottinghamforest.co.uk/tickets/
+titel: Tickets
+lengte html: 453586 tekens; frames: 8
+xhr/fetch: 200 GET https://cdn-cookieyes.com/common/iab-gvl-v3.json (application/json)
+xhr/fetch: 200 GET https://eu-assets.i.posthog.com/array/phc_yAZDbGZQQNW9kqMhckDVfzBWZUmBKoYCMSPJto8bEuLt/config (application/json)
+xhr/fetch: 200 GET https://cdn-cookieyes.com/client_data/67d6a4ffabfef902e7c892a94f5f53df/zkXceiPc.json (application/json)
+xhr/fetch: 200 POST https://api.userway.org/api/v1/tunings/Jy4B8i01xh (application/json; charset=utf-)
+xhr/fetch: 200 GET https://cdn-cookieyes.com/client_data/67d6a4ffabfef902e7c892a94f5f53df/config/4cgzu16t.json (application/json)
+xhr/fetch: 204 POST https://o.clarity.ms/collect (-)
+xhr/fetch: 200 GET https://cdn.userway.org/widgetapp/2026-11-24-13-11-54/locales/en-US.json (application/json)
+xhr/fetch: 200 GET https://cdn-cookieyes.com/client_data/67d6a4ffabfef902e7c892a94f5f53df/translations/esqg2Sh4.json (application/json)
+xhr/fetch: 200 GET https://web.gc.nffcservices.co.uk/v2/location (application/json)
+xhr/fetch: 200 GET https://cdn-cookieyes.com/client_data/67d6a4ffabfef902e7c892a94f5f53df/audit-table/82JE3LU3.json (application/json)
+xhr/fetch: 204 POST https://o.clarity.ms/collect (-)
+xhr/fetch: 200 GET https://pages.cms.web.gc.nffcservices.co.uk/v2/?fullPath=tickets (application/json)
+xhr/fetch: 200 POST https://m.stripe.com/6 (application/json;charset=utf-8)
+xhr/fetch: 200 GET https://pages.cms.web.gc.nffcservices.co.uk/v2/?page.size=200 (application/json)
+xhr/fetch: 200 GET https://news.cms.web.gc.nffcservices.co.uk/v2/search?page.size=5&page.number=1&sort=publishedDateTime%3Adesc&q=%28postCategory%3A%22%2Fticke (application/json)
+xhr/fetch: 200 GET https://news.cms.web.gc.nffcservices.co.uk/v2/search?sort=publishedDateTime%3Adesc&page.size=12&page.number=1&sort=publishedDateTime%3Adesc& (application/json)
+xhr/fetch: 200 GET https://sponsors.cms.web.gc.nffcservices.co.uk/v1/footersponsors?pageSize=10 (application/json)
+xhr/fetch: 200 GET https://promo-overlays.cms.web.gc.nffcservices.co.uk/v1/promo-overlays/?channel=Web (application/json)
+xhr/fetch: 200 GET https://www.nottinghamforest.co.uk/_nuxt/builds/meta/15fb7c9d-b174-485f-8f0a-05c02fabbee4.json (application/json)
+xhr/fetch: 200 GET https://www.nottinghamforest.co.uk/teams/_payload.json?_b=15fb7c9d-b174-485f-8f0a-05c02fabbee4 (application/json)
+xhr/fetch: 200 GET https://www.nottinghamforest.co.uk/matches/_payload.json?_b=15fb7c9d-b174-485f-8f0a-05c02fabbee4 (text/html)
+xhr/fetch: 200 GET https://www.nottinghamforest.co.uk/_payload.json?_b=15fb7c9d-b174-485f-8f0a-05c02fabbee4 (application/json)
+xhr/fetch: 200 GET https://www.nottinghamforest.co.uk/news/_payload.json?_b=15fb7c9d-b174-485f-8f0a-05c02fabbee4 (application/json)
+xhr/fetch: 204 POST https://o.clarity.ms/collect (-)
+xhr/fetch: 200 GET https://www.nottinghamforest.co.uk/_payload.json?_b=15fb7c9d-b174-485f-8f0a-05c02fabbee4 (application/json)
+mislukt: https://www.youtube.com/embed/-79zelvSI40?controls=0&autoplay=1&mute=1&loop=1&playlist=-79zelvSI40&modestbranding=1&rel= -> net::ERR_ABORTED
+console-fout: requestStorageAccess: Permission denied.
+console-fout: requestStorageAccess: Permission denied.
+console-fout: [NUXT_E7002]
+console-fout: [NUXT_E7002]
+begin html: <!DOCTYPE html><html data-uw-w-loader="" style="--header-offset: 76px;"><head><link rel="canonical" href="/tickets/"><script id="SEOSchema" type="application/ld+json">[{"@context":"https://schema.org","@type":"WebPage","name":"Tickets ","author":"Nottingham Forest FC","url":"https://www.nottinghamforest.co.uk/tickets/","mainEntityOfPage":"https://www.nottinghamforest.co.uk/tickets/","description":"The Official Website of Nottingham Forest Football Club: get the latest news, highlights, fixtures 

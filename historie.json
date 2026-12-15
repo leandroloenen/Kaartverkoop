@@ -213,6 +213,15 @@
 "fases": [],
 "tegen": "Sint-Truiden"
 },
+"anderlecht|2027-01-21|Sunderland": {
+"aftrap": "2027-01-21T21:00",
+"club": "anderlecht",
+"comp": "Europa League",
+"eerst_gezien": "2026-12-15",
+"eerst_nu": "2026-12-15",
+"fases": [],
+"tegen": "Sunderland"
+},
 "aston-villa|2026-12-05|Crystal Palace": {
 "aftrap": "2026-12-05T16:00",
 "club": "aston-villa",
@@ -5407,7 +5416,7 @@
 "club": "twente",
 "comp": "Eredivisie",
 "eerst_gezien": "2026-12-03",
-"eerst_nu": null,
+"eerst_nu": "2026-12-15",
 "fases": [
 [
 "vrij",

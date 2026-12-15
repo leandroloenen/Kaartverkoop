@@ -1,0 +1,110 @@
+ADRES: https://www.borussia.de/news
+patroon: /news/[a-z0-9-]*ticket
+aantal links op de pagina: 83
+
+https://www.borussia.de/news#content
+https://www.borussia.de/news#footer
+https://shop.borussia.de/
+https://www.ticket-onlineshop.com/ols/borussia-tickets/?emid=6442794d80fbc8c3dc0791b5&emid=6b210a9165d837b1b9979de3
+https://www.borussia.de/mitgliedschaft
+https://www.borussia.de/erleben
+https://www.borussia.de/news
+https://www.borussia.de/medienspiegel
+https://www.borussia.de/spieltagsinfo
+https://www.borussia.de/spielplaene-und-tabellen
+https://www.borussia.de/maenner
+https://www.borussia.de/frauen
+https://www.borussia.de/nachwuchs
+https://www.borussia.de/e-sports
+https://www.borussia.de/stadion-und-vereinsgelaende
+https://www.borussia.de/shop
+https://www.borussia.de/museum
+https://www.borussia.de/escaperoom
+https://www.borussia.de/fohlenakademie
+https://www.borussia.de/gastronomie
+https://www.borussia.de/dein-event
+https://www.borussia.de/h4-hotel
+https://www.borussia.de/medizinische-einrichtungen
+https://www.borussia.de/ueber-uns
+https://www.borussia.de/historie
+https://www.borussia.de/nlz-ueberblick
+https://www.borussia.de/fans
+https://www.borussia.de/juenter
+https://www.borussia.de/soziales-engagement
+https://www.borussia.de/nachhaltigkeit
+https://www.borussia.de/partner
+https://www.borussia.de/andere-sportarten
+https://www.borussia.de/jobs
+https://www.borussia.de/adventskalender?utm_source=borussia-de&utm_medium=website&utm_campaign=de_b2c_tra_bild_news-kachel_45_tar_mar_digitaler-adventskalender_2627_dez
+https://shop.borussia.de/de-de/trikots?utm_source=borussia-de&utm_medium=website&utm_campaign=de_b2c_tra_bild_news-kachel_45_tar_mer_weihnachten_2627
+https://www.borussia.de/
+https://www.reuter.de/
+https://www.ista.com/de/borussia/?utm_medium=display_io&utm_source=bmg&utm_campaign=2026_bmg_awareness_puls_energie_sichtbar&utm_content=borussia_de_website_logo
+https://www.puma.com/
+https://www.sonepar.de/
+https://www.borussia.de/news/inside-bmgsge-verdienter-punkt-gegen-frankfurt
+https://www.borussia.de/news/kw-51-2026-jahresabschluss-auf-schalke
+https://www.borussia.de/news/fohlen-akademie-neue-kurse-und-camps-fuer-2027-ab-sofort-buchbar
+https://account.borussia.de/identity/memberships/membership-application-christmas?utm_source=borussia-de&utm_medium=website&utm_campaign=de_b2c_tra_bild_banner_tar_mit_mg-verschenken_2627
+https://www.borussia.de/news/ab-montag-tickets-fuer-fcabmg-verfuegbar
+https://buchen.ihr-nordseeurlaub.de/Nordsee/Ostfriesland/Norddeich/FW.FohlenKoje
+https://www.borussia.de/news/mutig-bis-zum-schluss
+https://policies.google.com/privacy
+https://policies.google.com/terms
+https://www.borussia.de/datenschutzerklaerung
+https://www.reuter.de/?utm_source=sportsponsoring&utm_medium=borussia-website&utm_campaign=startseite-logo-footer
+https://www.aok.de/
+https://www.bitburger.de/
+https://elten.com/
+https://www.flatex.de/
+https://www.lvm.de/
+https://www.openbank.de/
+https://www.borussia.de/kontakt
+https://www.borussia.de/barrierefreiheit
+https://www.borussia.de/sitemap-barrierefrei
+https://www.borussia.de/anfahrt
+https://www.borussia.de/presse
+https://d2m68vyp61dni.cloudfront.net/asset/975050198774/document_tq7112vtd565tbp4ibi0nj6u2a?content-disposition=inline
+https://www.borussia.de/stadionordnung
+https://www.borussia.de/code-of-conduct
+https://borussia.whizzla.com/
+https://www.borussia.de/impressum
+https://www.borussia.de/widerrufsbelehrung
+https://www.borussia.de/agb
+https://www.ticket-onlineshop.com/ols/borussia-tickets/de/heim/channel/shop/index/agb?back=true&emid=64ff2c2b54413015b10821f9&_gl=1*1rb104q*_ga*MTYxNzU0OTY3OC4xNjk1Nzk3Njg4*_ga_9Z8N8KRZDH*MTcxODk5MDM0NC4xNjcuMS4xNzE4OTkyNzY4LjAuMC4w&emid=6b210a9165d837b1b9979de3
+https://www.borussia.de/#cmpscreen
+https://www.bundesliga.com/de/bundesliga
+http://www.ecaeurope.com/
+
+----- NETWERKDIAGNOSE -----
+hoofdpagina: 200 https://www.borussia.de/news server=- cf-ray=nee inhoud=text/html; charset=utf-8
+eindadres: https://www.borussia.de/news
+titel: News | Borussia Mönchengladbach
+lengte html: 126740 tekens; frames: 9
+xhr/fetch: 200 GET https://dev.visualwebsiteoptimizer.com/j.php?a=989619&u=https%3A%2F%2Fwww.borussia.de%2Fnews&vn=2.2&ph=1&st=583.0999999998603&x=true (application/javascript; charse)
+xhr/fetch: 200 POST https://www.borussia.de/graphql (application/json; charset=utf-)
+xhr/fetch: 200 POST https://www.borussia.de/graphql (application/json; charset=utf-)
+xhr/fetch: 200 POST https://www.borussia.de/graphql (application/json; charset=utf-)
+xhr/fetch: 200 POST https://www.borussia.de/graphql (application/json; charset=utf-)
+xhr/fetch: 200 GET https://www.borussia.de/api/auth/session (application/json)
+xhr/fetch: 200 GET https://www.borussia.de/api/redirects?pagination[pageSize]=100 (application/json; charset=utf-)
+xhr/fetch: 200 POST https://www.borussia.de/graphql (application/json; charset=utf-)
+xhr/fetch: 200 POST https://www.borussia.de/graphql (application/json; charset=utf-)
+xhr/fetch: 200 POST https://www.borussia.de/graphql (application/json; charset=utf-)
+xhr/fetch: 200 POST https://www.borussia.de/graphql (application/json; charset=utf-)
+xhr/fetch: 200 GET https://www.borussia.de/?_rsc=ZT0-uqATtlNBUI5v (text/x-component)
+xhr/fetch: 200 POST https://www.borussia.de/graphql (application/json; charset=utf-)
+xhr/fetch: 200 GET https://www.borussia.de/api/auth/session (application/json)
+xhr/fetch: 200 POST https://www.borussia.de/graphql (application/json; charset=utf-)
+xhr/fetch: 200 POST https://www.borussia.de/graphql (application/json; charset=utf-)
+xhr/fetch: 204 POST https://ad.doubleclick.net/ccm/s/collect?auid=1147844627.1797327505&gtm=45He6cb1v9176788466za200zd9176788466xeaxf1&fmt=8 (-)
+xhr/fetch: 200 POST https://www.google.com/ccm/collect?rcb=19&frm=0&apvc=1&ae=g&auid=1147844627.1797327505&dt=News%20%7C%20Borussia%20M%C3%B6nchengladbach&en=pa (-)
+xhr/fetch: 200 GET https://www.borussia.de/?_rsc=FlMgHlqNLWRsmRi_ (text/x-component)
+xhr/fetch: 200 POST https://www.borussia.de/graphql (application/json; charset=utf-)
+xhr/fetch: 200 POST https://www.borussia.de/graphql (application/json; charset=utf-)
+xhr/fetch: 200 POST https://www.borussia.de/graphql (application/json; charset=utf-)
+xhr/fetch: 204 POST https://a.clarity.ms/collect (-)
+xhr/fetch: 204 POST https://a.clarity.ms/collect (-)
+xhr/fetch: 200 GET https://www.borussia.de/news/fohlen-akademie-neue-kurse-und-camps-fuer-2027-ab-sofort-buchbar?_rsc=ZT0-uqATtlNBUI5v (text/x-component)
+console-fout: requestStorageAccess: Permission denied.
+begin html: <!DOCTYPE html><html lang="de"><head><meta http-equiv="origin-trial" content="A7vZI3v+Gz7JfuRolKNM4Aff6zaGuT7X0mf3wtoZTnKv6497cVMnhy03KDqX7kBz/q/iidW7srW31oQbBt4VhgoAAACUeyJvcmlnaW4iOiJodHRwczovL3d3dy5nb29nbGUuY29tOjQ0MyIsImZlYXR1cmUiOiJEaXNhYmxlVGhpcmRQYXJ0eVN0b3JhZ2VQYXJ0aXRpb25pbmczIiwiZXhwaXJ5IjoxNzU3OTgwODAwLCJpc1N1YmRvbWFpbiI6dHJ1ZSwiaXNUaGlyZFBhcnR5Ijp0cnVlfQ=="><style class="vjs-styles-defaults">       .video-js {         width: 300px;         height: 150px;       }        .vjs-fluid:not
