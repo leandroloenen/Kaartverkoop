@@ -1,8 +1,28 @@
-# Detailverkenning ronde 3: de tekst zoals de update die leest. Per regel: naam | startadres | modus | aantal
-Union SG Pro League | https://rusg.brussels/nl/kalender?calendar-filter=869&ranking-filter=867 | geen | 1
-Union SG Europa League | https://rusg.brussels/nl/kalender?calendar-filter=868&ranking-filter=867 | geen | 1
-Union SG beker | https://rusg.brussels/nl/kalender?calendar-filter=870&ranking-filter=867 | geen | 1
-Bayern aanvragen | https://tickets.fcbayern.com/internetverkaufanfragen/EventList.aspx | geen | 1
-Arsenal tickets | https://www.arsenal.com/tickets/men | geen | 1
-Club Brugge askclub | https://www.askclub.be/hc/nl/articles/53695700949652-Voor-welke-wedstrijden-kan-ik-tickets-kopen | geen | 1
-Lyon billetterie | https://billetterie.ol.fr/ | geen | 1
+# Detailverkenning Championship: per club het voorbeeldartikel van de gebruiker en de ticket-/nieuwspagina. Per regel: naam | startadres | modus | aantal
+West Ham artikel | https://www.whufc.com/en/tickets/home-matches/norwich-city-h | geen | 1
+West Ham lijst | https://www.whufc.com/en/tickets/home-matches | geen | 1
+Middlesbrough artikel | https://www.mfc.co.uk/news/2026/november/19/on-sale-dates-confirmed-for-festive-fixtures/ | geen | 1
+Middlesbrough tickets | https://www.mfc.co.uk/tickets | geen | 1
+Wolves tickets | https://www.wolves.co.uk/tickets-hospitality/ | geen | 1
+Stoke tickets | https://tickets.stokecityfc.com/categories/home-tickets | geen | 1
+Birmingham artikel | https://www.bcfc.com/pages/en/media-article/ticket-details-birmingham-city-v-lincoln-city | geen | 1
+Swansea tickets | https://www.swanseacity.com/ticketing-information/ticket-sale-dates | geen | 1
+Southampton artikel | https://www.southamptonfc.com/en/news/article/ticketing-details-announced-for-millwall-fa-cup-tie-2627 | geen | 1
+Sheffield United tickets | https://tickets.sufc.co.uk/event/home | geen | 1
+Sheffield United artikel | https://www.sufc.co.uk/news/2026/december/15/bristolcity-home-tickets/ | geen | 1
+QPR artikel | https://www.qpr.co.uk/news/2026/september/24/tickets-burnley-home/ | geen | 1
+Bolton artikel 1 | https://www.bwfc.co.uk/news/november-home-games-now-sale | geen | 1
+Bolton artikel 2 | https://www.bwfc.co.uk/news/two-big-home-games-coming-be-there-and-make-difference | geen | 1
+Norwich tickets | https://tickets.canaries.co.uk/ | geen | 1
+Norwich artikel | https://www.canaries.co.uk/news/ticket-information-wolves-charlton-and-lincoln-h | geen | 1
+Wrexham artikel | https://www.wrexhamafc.co.uk/news/2026/september/29/ballot-open-for-middlesbrough-and-wolves/ | geen | 1
+Portsmouth artikel | https://www.portsmouthfc.co.uk/news/2026/december/06/ticket-information-for-next-batch-of-home-games/ | geen | 1
+Blackburn artikel | https://www.rovers.co.uk/news/2026/december/02/ticket-news--rovers-v-west-bromwich-albion/ | geen | 1
+Cardiff artikel | https://www.cardiffcityfc.co.uk/news/ticket-news-winter-fixtures-ccs | geen | 1
+Charlton artikel | https://www.cafc.co.uk/news/ticketing-information-southampton-fixture | geen | 1
+Millwall artikel | https://www.millwallfc.co.uk/news/2026/december/15/tickets---millwall-v-west-bromwich-albion/ | geen | 1
+Bristol City artikel | https://www.bcfc.co.uk/news/west-ham-tickets-set-for-priority-sale/ | geen | 1
+Derby artikel | https://www.dcfc.co.uk/news/2026/07/tickets-first-six-home-league-matches-on-sale-now | geen | 1
+Watford artikel | https://www.watfordfc.com/news/2026/november/27/home-tickets-norwich-sheffield-united/ | geen | 1
+Burnley tickets | https://www.eticketing.co.uk/burnleyfc/Events | geen | 1
+Preston artikel | https://www.pnefc.net/news/2026/december/14/tickets---west-ham-united--fa-cup-third-round-/ | geen | 1
