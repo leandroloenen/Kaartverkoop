@@ -751,6 +751,7 @@ def _u12(u, ap):
 
 SPO_PT_AFTRAP = re.compile(r"agendado para\s+(\d{1,2})\s+de\s+([A-Za-zçÇãÃ]+),?\s+[àa]s\s+(\d{1,2})h(\d{2})?", re.I)
 SPO_PT_EARLY = re.compile(r"(?:esta|nesta)\s+[a-zç-]+,?\s+(\d{1,2})\s+de\s+([A-Za-zçÇãÃ]+),?\s+[àa]s\s+(\d{1,2})h(\d{2})?,?\s+ser[ãa]o disponibilizados", re.I)
+SPO_PT_EARLY2 = re.compile(r"ser[ãa]o disponibilizados\s+[àa]s\s+(\d{1,2})h(\d{2})?\s+(?:desta|deste|nesta|neste)\s+[a-zç-]+,?\s+(?:dia\s+)?(\d{1,2})\s+de\s+([A-Za-zçÇãÃ]+)", re.I)
 SPO_PT_ADEPTOS = re.compile(r"Adeptos\s*\n\s*(\d{1,2})\s+de\s+([A-Za-zçÇãÃ]+)\s*\|[^|\n]*\|\s*a partir das\s+(\d{1,2})h(\d{2})?", re.I)
 
 
@@ -769,9 +770,13 @@ def parse_sporting_artikel_pt(tekst):
     for rx, groep, label in ((SPO_PT_EARLY, "lid", "Early Lion: leden met korting (op volgorde van lidmaatschapsduur)"),
                              (SPO_PT_ADEPTOS, "vrij", "Vrije verkoop (reguliere prijs)")):
         m = rx.search(tekst)
-        mm = PT_MAAND.get(m.group(2).lower()) if m else None
+        dag_i, maand_i, uur_i, min_i = 1, 2, 3, 4
+        if not m and rx is SPO_PT_EARLY:  # andere zinsvolgorde: "serão disponibilizados às 11h00 desta terça-feira, 15 de Dezembro"
+            m = SPO_PT_EARLY2.search(tekst)
+            dag_i, maand_i, uur_i, min_i = 3, 4, 1, 2
+        mm = PT_MAAND.get(m.group(maand_i).lower()) if m else None
         if m and mm:
-            v = t.jaar_voor(int(m.group(1)), mm, int(m.group(3)), int(m.group(4) or 0), aftrap.astimezone(t.NL), LISSABON)
+            v = t.jaar_voor(int(m.group(dag_i)), mm, int(m.group(uur_i)), int(m.group(min_i) or 0), aftrap.astimezone(t.NL), LISSABON)
             if v:
                 fases.append([groep, t.tekst_fmt(v), label])
     if not fases:
@@ -899,10 +904,12 @@ def _met_artikelen(uit, start, patroon, lezer, naam_club, testmap_naam, tekst_pa
         print(f"    let op ({naam_club}): berichten overgeslagen: {str(e).splitlines()[0][:120]}")
         return uit
     gelezen = 0
+    ontleed = 0
     for adres, tekst in paginas:
         res = lezer(tekst)
         if not res:
             continue
+        ontleed += 1
         datum, fases = res
         for w in uit:
             if str(w["aftrap"])[:10] == datum and not w["fases"]:
@@ -915,7 +922,10 @@ def _met_artikelen(uit, start, patroon, lezer, naam_club, testmap_naam, tekst_pa
         print(f"    let op ({naam_club}): geen berichten gevonden op {start} (zie scripts/diagnose/{naam_club}-overzicht.txt)")
         t.bewaar_overzicht(naam_club)
     elif not gelezen:
-        print(f"    let op ({naam_club}): {len(paginas)} bericht(en) gelezen, geen verkoopfases bij een wedstrijd gezet (zie scripts/diagnose/{naam_club}-bericht.txt)")
+        if ontleed:
+            print(f"    let op ({naam_club}): {ontleed} bericht(en) gelezen, maar de wedstrijd staat niet in onze lijst (zie scripts/diagnose/{naam_club}-bericht.txt)")
+        else:
+            print(f"    info ({naam_club}): {len(paginas)} bericht(en) gelezen, geen daarvan gaat over een thuiswedstrijd in de voetbalcompetitie (uitwedstrijd, beker uit of andere sport)")
         t.bewaar_detail(f"{naam_club}-bericht", "\n\n=====\n\n".join(f"ADRES: {a}\n\n{x}" for a, x in paginas[:3]) + "\n\nWEDSTRIJDEN: " + ", ".join(f"{w['tegen']} {str(w['aftrap'])[:10]}" for w in uit[:12]))
     return uit
 
