@@ -15,7 +15,7 @@ from .tekstclubs12 import _jaar_voor_fase
 from .tekstclubs5 import DAGEN, ORD, maand, moment, regels_van, toekomst, uur
 
 DAG3 = r"(?:Mon|Tue|Wed|Thu|Fri|Sat|Sun)"
-KOP = re.compile(DAG3 + r"[A-Za-z]*\s+(\d{1,2})\s+([A-Za-z]{3})[a-z]*\s+(\d{1,2}):(\d{2})\s+(.+?)\s+(HOME|AWAY)\b", re.S | re.I)
+KOP = re.compile(DAG3 + r"[A-Za-z]*\s+(\d{1,2})\s+([A-Za-z]{3})[a-z]*\s+(\d{1,2}):(\d{2})\s+(.{1,40}?)\s+(HOME|AWAY)\b", re.S | re.I)
 TIJD_AM = re.compile(r"(\d{1,2})(?:[.:](\d{2}))?\s*(am|pm)", re.I)
 MD = r"(\d{1,2})" + ORD + r"?\s+([A-Za-z]+)"
 
@@ -36,7 +36,10 @@ def _kop(tekst):
     aftrap = moment(m.group(1), m.group(2), int(m.group(3)), int(m.group(4)), terug=20)
     if not aftrap or not toekomst(aftrap):
         return None
-    return aftrap, " ".join(m.group(5).split()).title()
+    tegen = " ".join(m.group(5).split())
+    if len(tegen) > 40 or re.search(r"\d", tegen):  # geen clubnaam maar een stuk lopende tekst
+        return None
+    return aftrap, tegen.title()
 
 
 # ---------------------------------------------------------------- Aston Villa
