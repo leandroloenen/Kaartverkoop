@@ -1,0 +1,101 @@
+ADRES: https://www.portsmouthfc.co.uk/news
+patroon: /news/\d{4}/[a-z]+/\d+/ticket-information[a-z0-9-]*/
+aantal links op de pagina: 83
+
+https://www.cookieyes.com/product/cookie-consent/?ref=cypbcyb&utm_source=cookie-banner&utm_medium=fl-branding
+https://www.cookieyes.com/product/cookie-consent/?ref=cypbcyb&utm_source=cookie-banner&utm_medium=sl-branding
+https://www.portsmouthfc.co.uk/
+https://www.portsmouthfc.co.uk/news
+https://www.portsmouthfc.co.uk/matches
+https://www.portsmouthfc.co.uk/teams
+https://www.portsmouthfc.co.uk/videos
+https://www.pompeyshop.co.uk/
+https://www.portsmouthfc.co.uk/retail/official-club-lottery
+https://www.portsmouthfc.co.uk/club/club-information
+https://portsmouth100.co.uk/
+https://www.port.ac.uk/
+https://www.eticketing.co.uk/pompeyfc/
+https://pompey.clubstore.co.uk/
+https://www.portsmouthfc.co.uk/fratton-park
+https://www.portsmouthfc.co.uk/live
+https://www.portsmouthfc.co.uk/club/official-app-social-media
+https://www.portsmouthfc.co.uk/news/2026/december/15/adams--progress-is-pleasing/
+https://www.portsmouthfc.co.uk/news/2026/december/14/ticket-news--luton--a-/
+https://www.portsmouthfc.co.uk/news/2026/december/14/pompey-to-visit-leicester-in-women-s-fa-cup/
+https://www.portsmouthfc.co.uk/news/2026/december/13/pompey-women-2-mk-dons-0/
+https://www.portsmouthfc.co.uk/news/2026/december/13/young-blues-win-seven-goal-thriller/
+https://www.portsmouthfc.co.uk/news/2026/december/13/highlights--pompey-0-birmingham-1/
+https://www.portsmouthfc.co.uk/news/2026/december/12/kamara--we-need-to-fix-the-little-things/
+https://www.portsmouthfc.co.uk/news/2026/december/12/gallery--pompey-0-birmingham-1/
+https://www.portsmouthfc.co.uk/news/2026/december/12/mousinho--we-cost-ourselves-the-game/
+https://www.portsmouthfc.co.uk/news/2026/december/12/match-report--pompey-v-birmingham/
+https://lswaste.co.uk/
+https://www.neutonic.com/
+https://pmcconstruction.co.uk/
+https://www.richmondmotorgroup.com/pages/pfc
+https://www.portsmouthfc.co.uk/news/www.b-fresh.co.uk/
+https://www.greeneking.co.uk/
+https://www.key2uk.com/
+https://www.lalyspharmacy.co.uk/
+https://milkwoodcare.co.uk/
+https://www.nike.com/gb/
+https://www.nutritionx.co.uk/
+https://www.onecom.co.uk/
+https://onecommatrix.co.uk/
+https://panchaea.com/
+https://www.britvic.com/
+https://www.physique.co.uk/
+https://pompeyhealthandfitnessclub.co.uk/
+https://www.sjpowerltd.com/
+https://soccerleaseuk.sgfleet.com/
+https://www.portsmouthfc.co.uk/news/www.firstbus.co.uk/portsmouth-fareham-gosport/
+https://www.ubereats.com/gb/
+https://www.visitannapolis.org/
+https://www.wightlink.co.uk/
+https://willyspies.com/
+https://www.facebook.com/officialpfc
+https://x.com/pompey
+https://www.youtube.com/officialpfc
+https://www.instagram.com/pompey/
+https://www.linkedin.com/company/portsmouth-football-club/
+https://www.tiktok.com/@pompey?lang=en
+https://www.portsmouthfc.co.uk/privacy-policy
+https://www.portsmouthfc.co.uk/accessibility
+https://www.portsmouthfc.co.uk/company-details
+https://www.portsmouthfc.co.uk/contact-us
+https://www.portsmouthfc.co.uk/misc/brand-protection/
+https://www.portsmouthfc.co.uk/misc/terms-conditions
+
+----- NETWERKDIAGNOSE -----
+hoofdpagina: 302 https://www.portsmouthfc.co.uk/news server=AmazonS3 cf-ray=nee inhoud=text/html; charset=utf-8
+eindadres: https://www.portsmouthfc.co.uk/news/
+titel: News - Portsmouth FC
+lengte html: 273774 tekens; frames: 6
+xhr/fetch: 200 GET https://cdn-cookieyes.com/client_data/ff0d593d94087b9f0e57a5c18a550ffb/WxoA23Vs.json (application/json)
+xhr/fetch: 200 GET https://cdn-cookieyes.com/client_data/ff0d593d94087b9f0e57a5c18a550ffb/config/9lwv-ByF.json (application/json)
+xhr/fetch: 200 GET https://cdn-cookieyes.com/client_data/ff0d593d94087b9f0e57a5c18a550ffb/translations/LTimPUOF.json (application/json)
+xhr/fetch: 200 GET https://cdn-cookieyes.com/client_data/ff0d593d94087b9f0e57a5c18a550ffb/audit-table/CkPt2T_P.json (application/json)
+xhr/fetch: 200 POST https://api.userway.org/api/v1/tunings/Jy4B8i01xh (application/json; charset=utf-)
+xhr/fetch: 200 GET https://cdn.userway.org/widgetapp/2026-12-15-10-58-25/locales/en-US.json (application/json)
+xhr/fetch: 200 GET https://web.gc.portsmouthfcservices.co.uk/v2/location (application/json)
+xhr/fetch: 200 POST https://m.stripe.com/6 (application/json;charset=utf-8)
+xhr/fetch: 200 GET https://page-templates.cms.web.gc.portsmouthfcservices.co.uk/v2/news-listing (application/json)
+xhr/fetch: 200 GET https://www.portsmouthfc.co.uk/_nuxt/builds/meta/7e32a56a-925e-48d8-906f-c1457cd38f1d.json (application/json)
+xhr/fetch: 200 GET https://www.portsmouthfc.co.uk/news/_payload.json?_b=7e32a56a-925e-48d8-906f-c1457cd38f1d (application/json)
+xhr/fetch: 200 GET https://sponsors.cms.web.gc.portsmouthfcservices.co.uk/v1/footersponsors?pageSize=10 (application/json)
+xhr/fetch: 200 GET https://promo-overlays.cms.web.gc.portsmouthfcservices.co.uk/v1/promo-overlays/?channel=Web (application/json)
+xhr/fetch: 200 GET https://news.cms.web.gc.portsmouthfcservices.co.uk/v2/search?page.size=12&page.number=1&sort=featuredOrder%3Aasc&q=(featured%3A1) (application/json)
+xhr/fetch: 200 GET https://www.portsmouthfc.co.uk/_payload.json?_b=7e32a56a-925e-48d8-906f-c1457cd38f1d (application/json)
+xhr/fetch: 200 GET https://www.portsmouthfc.co.uk/matches/_payload.json?_b=7e32a56a-925e-48d8-906f-c1457cd38f1d (text/html)
+xhr/fetch: 200 GET https://www.portsmouthfc.co.uk/teams/_payload.json?_b=7e32a56a-925e-48d8-906f-c1457cd38f1d (application/json)
+xhr/fetch: 200 GET https://news.cms.web.gc.portsmouthfcservices.co.uk/v2/search?page.size=12&page.number=1&sort=featuredOrder%3Aasc&q=(featured%3A1) (application/json)
+xhr/fetch: 200 GET https://pages.cms.web.gc.portsmouthfcservices.co.uk/v2/?page.size=200 (application/json)
+xhr/fetch: 200 GET https://sponsors.cms.web.gc.portsmouthfcservices.co.uk/v1/sections/sponsors?sectionID=newsListing_Web (application/json)
+xhr/fetch: 200 GET https://news.cms.web.gc.portsmouthfcservices.co.uk/v1/categories?pageSize=100 (application/json)
+xhr/fetch: 200 GET https://advertising.cms.web.gc.portsmouthfcservices.co.uk/v2/slots/news_page_slot?includeAllAdverts=true (application/json)
+xhr/fetch: 200 GET https://news.cms.web.gc.portsmouthfcservices.co.uk/v2/search?page.size=10&page.number=1&sort=publishedDateTime%3Adesc (application/json)
+xhr/fetch: 200 GET https://api.userway.org/api/a11y-data/v0/page/https%3A%2F%2Fwww.portsmouthfc.co.uk%2Fnews%2F/DESKTOP/WIDGET_OFF/status (application/json; charset=utf-)
+console-fout: Hydration completed but contains mismatches.
+console-fout: Failed to initialize parser
+console-fout: [NUXT_E7002]
+begin html: <!DOCTYPE html><html data-uw-w-loader="" style="--header-offset: 0px;"><head><link rel="canonical" href="/news/"><script id="SEOSchema" type="application/ld+json">[{"@context":"https://schema.org","@type":"WebPage","name":"Portsmouth FC","author":"Portsmouth FC","url":"https://www.portsmouthfc.co.uk/news/","mainEntityOfPage":"https://www.portsmouthfc.co.uk/news/","description":"The Official Website of Portsmouth Football Club","creator":{"@type":"SportsTeam","name":"Portsmouth FC","sport":"Footb

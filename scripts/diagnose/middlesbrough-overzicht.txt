@@ -1,0 +1,85 @@
+ADRES: https://www.mfc.co.uk/news
+patroon: /news/\d{4}/[a-z]+/\d+/[a-z0-9-]*(?:on-sale|tickets)[a-z0-9-]*/
+aantal links op de pagina: 49
+
+https://www.cookieyes.com/product/cookie-consent/?ref=cypbcyb&utm_source=cookie-banner&utm_medium=fl-branding
+https://www.cookieyes.com/product/cookie-consent/?ref=cypbcyb&utm_source=cookie-banner&utm_medium=sl-branding
+https://www.mfc.co.uk/
+https://www.mfc.co.uk/videos
+https://www.mfcofficialdirect.co.uk/
+http://tickets.mfc.co.uk/
+https://www.mfc.co.uk/news
+https://www.mfc.co.uk/matches
+https://www.mfc.co.uk/teams
+https://www.mfc.co.uk/tickets
+https://www.mfc.co.uk/news/2026/december/15/boro-teams-join-in-teesside-festivities--/
+https://www.mfc.co.uk/news/2026/december/15/boro-women-s-wfa-cup-win-in-photos/
+https://www.mfc.co.uk/news/2026/december/14/inside-matchday--preston-north-end-v-boro/
+https://www.mfc.co.uk/news/2026/december/14/festive-opening-hours/
+https://www.mfc.co.uk/news/2026/december/13/match-review--boro-women-5-crewe-alexandra-0/
+https://www.mfc.co.uk/news/2026/december/13/highlights--preston-1-boro-3/
+https://www.mfc.co.uk/news/2026/december/12/one-week-until-half-season-ticket-deadline/
+https://www.mfc.co.uk/news/2026/december/12/match-review--preston-north-end-1-boro-3/
+https://www.mfc.co.uk/news/2026/december/12/Post-Match-Reaction---Preston/
+https://www.mfc.co.uk/news/2026/december/12/kim-hellberg--post-match-reaction---preston/
+https://www.midnite.com/
+https://castore.com/
+https://www.percofoods.com/
+https://telcoss.co.uk/
+https://no.co/
+https://utilita.co.uk/
+https://budweiser.co.uk/
+https://tees.ac.uk/
+https://imperialrecruitmentgroup.com/
+https://mfcfoundation.co.uk/
+https://www.mascotworkwear.com/en
+https://www.durhamanimalfeeds.co.uk/
+https://www.circlehealthgroup.co.uk/hospitals/woodlands-hospital
+https://blueskiesstays.co.uk/
+https://www.facebook.com/MFCofficial/
+https://www.instagram.com/theboroofficial/
+https://x.com/Boro
+https://www.youtube.com/channel/UCdXWsJhkXzx5hFJGcxjy_5Q
+https://www.tiktok.com/@boro?
+https://www.mfc.co.uk/club/safeguarding
+https://www.mfc.co.uk/club/policies-and-terms
+https://www.mfc.co.uk/privacy-notice
+https://www.mfc.co.uk/cookie-policy
+https://www.mfc.co.uk/riversidebyside
+https://www.mfc.co.uk/careers
+https://www.mfc.co.uk/contact-us
+https://tickets.mfc.co.uk/subscriptions
+
+----- NETWERKDIAGNOSE -----
+hoofdpagina: 302 https://www.mfc.co.uk/news server=cloudflare cf-ray=ja inhoud=text/html; charset=utf-8
+eindadres: https://www.mfc.co.uk/news/
+titel: News
+lengte html: 262973 tekens; frames: 8
+xhr/fetch: 200 GET https://cdn-cookieyes.com/common/iab-gvl-v3.json (application/json)
+xhr/fetch: 200 GET https://cdn-cookieyes.com/client_data/e70ffc4a65ec7e3b32e83c772f74689b/3x3Wy8z0.json (application/json)
+xhr/fetch: 200 GET https://cdn-cookieyes.com/client_data/e70ffc4a65ec7e3b32e83c772f74689b/config/O4hH04Yo.json (application/json)
+xhr/fetch: 200 GET https://cdn-cookieyes.com/client_data/e70ffc4a65ec7e3b32e83c772f74689b/translations/YrxxM90F.json (application/json)
+xhr/fetch: 200 GET https://cdn-cookieyes.com/client_data/e70ffc4a65ec7e3b32e83c772f74689b/audit-table/7fTJbUkj.json (application/json)
+xhr/fetch: 200 POST https://api.userway.org/api/v1/tunings/Jy4B8i01xh (application/json; charset=utf-)
+xhr/fetch: 200 GET https://cdn.userway.org/widgetapp/2026-12-15-10-58-25/locales/en-US.json (application/json)
+xhr/fetch: 200 GET https://web.gc.middlesbroughfcservices.co.uk/v2/location (application/json)
+xhr/fetch: 200 POST https://m.stripe.com/6 (application/json;charset=utf-8)
+xhr/fetch: 200 GET https://page-templates.cms.web.gc.middlesbroughfcservices.co.uk/v2/news-listing (application/json)
+xhr/fetch: 200 GET https://sponsors.cms.web.gc.middlesbroughfcservices.co.uk/v1/footersponsors?pageSize=10 (application/json)
+xhr/fetch: 200 GET https://www.mfc.co.uk/_nuxt/builds/meta/ae2d55e0-49cc-457f-bd8c-a550cf8abd30.json (application/json)
+xhr/fetch: 200 GET https://www.mfc.co.uk/news/_payload.json?_b=ae2d55e0-49cc-457f-bd8c-a550cf8abd30 (application/json)
+xhr/fetch: 200 GET https://promo-overlays.cms.web.gc.middlesbroughfcservices.co.uk/v1/promo-overlays/?channel=Web (application/json)
+xhr/fetch: 200 GET https://pages.cms.web.gc.middlesbroughfcservices.co.uk/v2/?page.size=200 (application/json)
+xhr/fetch: 200 GET https://www.mfc.co.uk/_payload.json?_b=ae2d55e0-49cc-457f-bd8c-a550cf8abd30 (application/json)
+xhr/fetch: 200 GET https://www.mfc.co.uk/teams/_payload.json?_b=ae2d55e0-49cc-457f-bd8c-a550cf8abd30 (application/json)
+xhr/fetch: 200 GET https://www.mfc.co.uk/matches/_payload.json?_b=ae2d55e0-49cc-457f-bd8c-a550cf8abd30 (text/html)
+xhr/fetch: 200 GET https://news.cms.web.gc.middlesbroughfcservices.co.uk/v1/categories?pageSize=100 (application/json)
+xhr/fetch: 200 GET https://advertising.cms.web.gc.middlesbroughfcservices.co.uk/v2/slots/news_page_slot?includeAllAdverts=true (application/json)
+xhr/fetch: 200 GET https://news.cms.web.gc.middlesbroughfcservices.co.uk/v2/search?page.size=10&page.number=1&sort=publishedDateTime%3Adesc (application/json)
+xhr/fetch: 200 GET https://api.userway.org/api/a11y-data/v0/page/https%3A%2F%2Fwww.mfc.co.uk%2Fnews%2F/DESKTOP/WIDGET_OFF/status (application/json; charset=utf-)
+console-fout: requestStorageAccess: Permission denied.
+console-fout: requestStorageAccess: Permission denied.
+console-fout: Hydration completed but contains mismatches.
+console-fout: Failed to initialize parser
+console-fout: [NUXT_E7002]
+begin html: <!DOCTYPE html><html data-uw-w-loader="" style="--header-offset: 0px;"><head><link rel="canonical" href="/news/"><script id="SEOSchema" type="application/ld+json">[{"@context":"https://schema.org","@type":"WebPage","name":"","author":"Middlesbrough FC","url":"https://www.mfc.co.uk/news/","mainEntityOfPage":"https://www.mfc.co.uk/news/","description":"The home of Middlesbrough FC ","creator":{"@type":"SportsTeam","name":"Middlesbrough FC","sport":"Football"}},{"@context":"https://schema.org","@ty

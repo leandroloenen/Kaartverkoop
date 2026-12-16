@@ -24,6 +24,26 @@
 ],
 "tegen": "Cagliari"
 },
+"acf-fiorentina|2026-12-20|Bologna": {
+"aftrap": "2026-12-20",
+"club": "acf-fiorentina",
+"comp": "Serie A",
+"eerst_gezien": "2026-12-16",
+"eerst_nu": null,
+"fases": [
+[
+"vrij",
+"2026-12-14T12:00",
+"Vrije verkoop (InViola-kaart niet nodig)"
+],
+[
+"vrij",
+"2026-12-20T09:00",
+"Wedstrijddag (tarief op de dag zelf)"
+]
+],
+"tegen": "Bologna"
+},
 "ado|2027-01-10|Telstar": {
 "aftrap": "2027-01-10T14:30",
 "club": "ado",
@@ -615,6 +635,186 @@
 "fases": [],
 "tegen": "Deportivo Alavés"
 },
+"birmingham|2026-12-16|Nottingham Forest Women": {
+"aftrap": "2026-12-16T20:00",
+"club": "birmingham",
+"comp": "Championship",
+"eerst_gezien": "2026-12-16",
+"eerst_nu": null,
+"fases": [
+[
+"seizoen",
+"2026-11-10T11:00",
+"Seizoenkaarthouders"
+],
+[
+"vrij",
+"2026-11-12T11:00",
+"Vrije verkoop"
+]
+],
+"tegen": "Nottingham Forest Women"
+},
+"birmingham|2026-12-19|West Ham United": {
+"aftrap": "2026-12-19T13:30",
+"club": "birmingham",
+"comp": "Championship",
+"eerst_gezien": "2026-12-16",
+"eerst_nu": null,
+"fases": [
+[
+"seizoen",
+"2026-11-16T15:00",
+"Seizoenkaarthouders"
+],
+[
+"seizoen",
+"2026-11-18T11:00",
+"Seizoenkaarthouders"
+],
+[
+"vrij",
+"2026-11-18T15:00",
+"Vrije verkoop"
+],
+[
+"vrij",
+"2026-11-20T11:00",
+"Vrije verkoop"
+]
+],
+"tegen": "West Ham United"
+},
+"birmingham|2026-12-20|Nottingham Forest": {
+"aftrap": "2026-12-20T15:00",
+"club": "birmingham",
+"comp": "Championship",
+"eerst_gezien": "2026-12-16",
+"eerst_nu": null,
+"fases": [
+[
+"seizoen",
+"2026-11-24T11:00",
+"Seizoenkaarthouders"
+],
+[
+"vrij",
+"2026-11-26T11:00",
+"Vrije verkoop"
+]
+],
+"tegen": "Nottingham Forest"
+},
+"birmingham|2026-12-29|Cardiff City": {
+"aftrap": "2026-12-29T21:00",
+"club": "birmingham",
+"comp": "Championship",
+"eerst_gezien": "2026-12-16",
+"eerst_nu": null,
+"fases": [
+[
+"seizoen",
+"2026-11-23T15:00",
+"Seizoenkaarthouders"
+],
+[
+"seizoen",
+"2026-11-25T11:00",
+"Seizoenkaarthouders"
+],
+[
+"vrij",
+"2026-11-25T15:00",
+"Vrije verkoop"
+],
+[
+"vrij",
+"2026-11-27T11:00",
+"Vrije verkoop"
+]
+],
+"tegen": "Cardiff City"
+},
+"birmingham|2027-01-01|Portsmouth": {
+"aftrap": "2027-01-01T16:00",
+"club": "birmingham",
+"comp": "Championship",
+"eerst_gezien": "2026-12-16",
+"eerst_nu": null,
+"fases": [
+[
+"seizoen",
+"2026-11-30T15:00",
+"Seizoenkaarthouders"
+],
+[
+"seizoen",
+"2026-12-02T11:00",
+"Seizoenkaarthouders"
+],
+[
+"vrij",
+"2026-12-02T15:00",
+"Vrije verkoop"
+],
+[
+"vrij",
+"2026-12-04T11:00",
+"Vrije verkoop"
+]
+],
+"tegen": "Portsmouth"
+},
+"birmingham|2027-01-10|Nottingham Forest": {
+"aftrap": "2027-01-10T15:00",
+"club": "birmingham",
+"comp": "Championship",
+"eerst_gezien": "2026-12-16",
+"eerst_nu": null,
+"fases": [
+[
+"seizoen",
+"2026-12-15T11:00",
+"Seizoenkaarthouders"
+],
+[
+"vrij",
+"2026-12-17T11:00",
+"Vrije verkoop"
+]
+],
+"tegen": "Nottingham Forest"
+},
+"birmingham|2027-01-23|Lincoln City": {
+"aftrap": "2027-01-23T13:30",
+"club": "birmingham",
+"comp": "Championship",
+"eerst_gezien": "2026-12-16",
+"eerst_nu": null,
+"fases": [
+[
+"seizoen",
+"2026-12-14T15:00",
+"Seizoenkaarthouders"
+],
+[
+"seizoen",
+"2026-12-16T11:00",
+"Seizoenkaarthouders"
+],
+[
+"vrij",
+"2026-12-16T15:00",
+"Vrije verkoop"
+],
+[
+"vrij",
+"2026-12-18T11:00",
+"Vrije verkoop"
+]
+],
+"tegen": "Lincoln City"
+},
 "bournemouth|2026-12-19|Coventry City": {
 "aftrap": "2026-12-19T16:00",
 "club": "bournemouth",
@@ -1013,7 +1213,7 @@
 "tegen": "Paris Saint-Germain"
 },
 "como|2027-01-24|SSC Napoli": {
-"aftrap": "2027-01-24",
+"aftrap": "2027-01-24T15:00",
 "club": "como",
 "comp": "Serie A",
 "eerst_gezien": "2026-12-03",
@@ -2120,6 +2320,15 @@
 "fases": [],
 "tegen": "Sparta Rotterdam"
 },
+"fortuna|2027-01-16|PSV": {
+"aftrap": "2027-01-16T21:00",
+"club": "fortuna",
+"comp": "Eredivisie",
+"eerst_gezien": "2026-12-16",
+"eerst_nu": "2026-12-16",
+"fases": [],
+"tegen": "PSV"
+},
 "frankfurt|2026-12-02|Borussia Dortmund": {
 "aftrap": "2026-12-02T20:45",
 "club": "frankfurt",
@@ -2936,6 +3145,15 @@
 ],
 "tegen": "Liverpool FC"
 },
+"inter|2027-01-23|Venezia": {
+"aftrap": "2027-01-23T17:00",
+"club": "inter",
+"comp": "Serie A",
+"eerst_gezien": "2026-12-16",
+"eerst_nu": "2026-12-16",
+"fases": [],
+"tegen": "Venezia"
+},
 "inter|2027-01-24|Venezia": {
 "aftrap": "2027-01-24",
 "club": "inter",
@@ -3203,7 +3421,7 @@
 "tegen": "Torino"
 },
 "juventus|2027-01-17|Genoa": {
-"aftrap": "2027-01-17",
+"aftrap": "2027-01-17T19:45",
 "club": "juventus",
 "comp": "Serie A",
 "eerst_gezien": "2026-12-03",
@@ -3223,7 +3441,7 @@
 "tegen": "Genoa"
 },
 "juventus|2027-01-24|Cagliari": {
-"aftrap": "2027-01-24",
+"aftrap": "2027-01-24T19:45",
 "club": "juventus",
 "comp": "Serie A",
 "eerst_gezien": "2026-12-03",
@@ -3527,7 +3745,7 @@
 "leverkusen|2027-01-21|FC Salzburg": {
 "aftrap": "2027-01-21T21:00",
 "club": "leverkusen",
-"comp": "Bundesliga",
+"comp": "Europees",
 "eerst_gezien": "2026-12-03",
 "eerst_nu": "2026-11-27",
 "fases": [],
@@ -4075,6 +4293,46 @@
 ],
 "tegen": "Como"
 },
+"millwall|2027-01-26|Birmingham City": {
+"aftrap": "2027-01-26T20:45",
+"club": "millwall",
+"comp": "Championship",
+"eerst_gezien": "2026-12-16",
+"eerst_nu": null,
+"fases": [
+[
+"lid",
+"2026-12-17T10:30",
+"Leden"
+],
+[
+"vrij",
+"2026-12-22T10:30",
+"Vrije verkoop"
+]
+],
+"tegen": "Birmingham City"
+},
+"millwall|2027-01-30|West Bromwich Albion": {
+"aftrap": "2027-01-30T16:00",
+"club": "millwall",
+"comp": "Championship",
+"eerst_gezien": "2026-12-16",
+"eerst_nu": null,
+"fases": [
+[
+"lid",
+"2026-12-17T10:30",
+"Leden"
+],
+[
+"vrij",
+"2026-12-22T10:30",
+"Vrije verkoop"
+]
+],
+"tegen": "West Bromwich Albion"
+},
 "monaco|2026-12-05|Angers": {
 "aftrap": "2026-12-05T20:45",
 "club": "monaco",
@@ -4386,6 +4644,26 @@
 "eerst_nu": "2026-12-10",
 "fases": [],
 "tegen": "National CD"
+},
+"preston|2027-01-10|West Ham United": {
+"aftrap": "2027-01-10T15:30",
+"club": "preston",
+"comp": "FA Cup",
+"eerst_gezien": "2026-12-16",
+"eerst_nu": null,
+"fases": [
+[
+"seizoen",
+"2026-12-15T10:00",
+"Seizoenkaarthouders (plekken gereserveerd)"
+],
+[
+"vrij",
+"2026-12-23T10:00",
+"Vrije verkoop"
+]
+],
+"tegen": "West Ham United"
 },
 "psg|2026-12-12|Paris FC": {
 "aftrap": "2026-12-12T17:15",
@@ -4699,6 +4977,56 @@
 "eerst_nu": null,
 "fases": [],
 "tegen": "Getafe CF"
+},
+"sheffield-united|2027-01-16|Bristol City": {
+"aftrap": "2027-01-16T16:00",
+"club": "sheffield-united",
+"comp": "Championship",
+"eerst_gezien": "2026-12-16",
+"eerst_nu": null,
+"fases": [
+[
+"lid",
+"2026-12-14T10:00",
+"Leden"
+],
+[
+"vrij",
+"2026-12-17T10:00",
+"Vrije verkoop"
+]
+],
+"tegen": "Bristol City"
+},
+"southampton|2027-01-08|Millwall": {
+"aftrap": "2027-01-08T20:30",
+"club": "southampton",
+"comp": "FA Cup",
+"eerst_gezien": "2026-12-16",
+"eerst_nu": null,
+"fases": [
+[
+"seizoen",
+"2026-12-15T10:30",
+"Seizoenkaarthouders"
+],
+[
+"lid",
+"2026-12-18T10:30",
+"Leden"
+],
+[
+"seizoen",
+"2026-12-18T15:30",
+"Seizoenkaarthouders (extra tickets)"
+],
+[
+"vrij",
+"2026-12-21T10:30",
+"Vrije verkoop"
+]
+],
+"tegen": "Millwall"
 },
 "sparta|2026-12-05|N.E.C.": {
 "aftrap": "2026-12-05T18:45",
@@ -5070,6 +5398,331 @@
 ]
 ],
 "tegen": "Aston Villa"
+},
+"swansea|2026-12-19|Preston North End": {
+"aftrap": "2026-12-19T13:30",
+"club": "swansea",
+"comp": "Championship",
+"eerst_gezien": "2026-12-16",
+"eerst_nu": null,
+"fases": [
+[
+"lid",
+"2026-11-17T11:00",
+"Leden (Jack Army+, Jack Army en International)"
+],
+[
+"seizoen",
+"2026-11-20T11:00",
+"Seizoenkaarthouders (extra tickets)"
+],
+[
+"vrij",
+"2026-11-24T11:00",
+"Vrije verkoop"
+]
+],
+"tegen": "Preston North End"
+},
+"swansea|2026-12-29|Queens Park Rangers": {
+"aftrap": "2026-12-29T20:45",
+"club": "swansea",
+"comp": "Championship",
+"eerst_gezien": "2026-12-16",
+"eerst_nu": null,
+"fases": [
+[
+"lid",
+"2026-12-01T11:00",
+"Leden (Jack Army+, Jack Army en International)"
+],
+[
+"seizoen",
+"2026-12-04T11:00",
+"Seizoenkaarthouders (extra tickets)"
+],
+[
+"vrij",
+"2026-12-08T11:00",
+"Vrije verkoop"
+]
+],
+"tegen": "Queens Park Rangers"
+},
+"swansea|2027-01-01|Charlton Athletic": {
+"aftrap": "2027-01-01T16:00",
+"club": "swansea",
+"comp": "Championship",
+"eerst_gezien": "2026-12-16",
+"eerst_nu": null,
+"fases": [
+[
+"lid",
+"2027-12-01T11:00",
+"Leden (Jack Army+, Jack Army en International)"
+],
+[
+"seizoen",
+"2027-12-04T11:00",
+"Seizoenkaarthouders (extra tickets)"
+],
+[
+"vrij",
+"2027-12-08T11:00",
+"Vrije verkoop"
+]
+],
+"tegen": "Charlton Athletic"
+},
+"swansea|2027-01-27|Portsmouth": {
+"aftrap": "2027-01-27T21:00",
+"club": "swansea",
+"comp": "Championship",
+"eerst_gezien": "2026-12-16",
+"eerst_nu": null,
+"fases": [
+[
+"seizoen",
+"2027-01-01T11:00",
+"Seizoenkaarthouders (extra tickets)"
+],
+[
+"vrij",
+"2027-01-05T11:00",
+"Vrije verkoop"
+],
+[
+"lid",
+"2027-12-29T11:00",
+"Leden (Jack Army+, Jack Army en International)"
+]
+],
+"tegen": "Portsmouth"
+},
+"swansea|2027-01-30|Birmingham City": {
+"aftrap": "2027-01-30T13:30",
+"club": "swansea",
+"comp": "Championship",
+"eerst_gezien": "2026-12-16",
+"eerst_nu": null,
+"fases": [
+[
+"seizoen",
+"2027-01-01T11:00",
+"Seizoenkaarthouders (extra tickets)"
+],
+[
+"vrij",
+"2027-01-05T11:00",
+"Vrije verkoop"
+],
+[
+"lid",
+"2027-12-29T11:00",
+"Leden (Jack Army+, Jack Army en International)"
+]
+],
+"tegen": "Birmingham City"
+},
+"swansea|2027-02-17|Millwall": {
+"aftrap": "2027-02-17T20:45",
+"club": "swansea",
+"comp": "Championship",
+"eerst_gezien": "2026-12-16",
+"eerst_nu": null,
+"fases": [
+[
+"lid",
+"2027-01-19T11:00",
+"Leden (Jack Army+, Jack Army en International)"
+],
+[
+"seizoen",
+"2027-01-22T11:00",
+"Seizoenkaarthouders (extra tickets)"
+],
+[
+"vrij",
+"2027-01-26T11:00",
+"Vrije verkoop"
+]
+],
+"tegen": "Millwall"
+},
+"swansea|2027-02-20|Lincoln City": {
+"aftrap": "2027-02-20T16:00",
+"club": "swansea",
+"comp": "Championship",
+"eerst_gezien": "2026-12-16",
+"eerst_nu": null,
+"fases": [
+[
+"lid",
+"2027-01-19T11:00",
+"Leden (Jack Army+, Jack Army en International)"
+],
+[
+"seizoen",
+"2027-01-22T11:00",
+"Seizoenkaarthouders (extra tickets)"
+],
+[
+"vrij",
+"2027-01-26T11:00",
+"Vrije verkoop"
+]
+],
+"tegen": "Lincoln City"
+},
+"swansea|2027-03-06|Stoke City": {
+"aftrap": "2027-03-06T16:00",
+"club": "swansea",
+"comp": "Championship",
+"eerst_gezien": "2026-12-16",
+"eerst_nu": null,
+"fases": [
+[
+"lid",
+"2027-02-02T11:00",
+"Leden (Jack Army+, Jack Army en International)"
+],
+[
+"seizoen",
+"2027-02-05T11:00",
+"Seizoenkaarthouders (extra tickets)"
+],
+[
+"vrij",
+"2027-02-09T11:00",
+"Vrije verkoop"
+]
+],
+"tegen": "Stoke City"
+},
+"swansea|2027-03-16|Bristol City": {
+"aftrap": "2027-03-16T20:45",
+"club": "swansea",
+"comp": "Championship",
+"eerst_gezien": "2026-12-16",
+"eerst_nu": null,
+"fases": [
+[
+"lid",
+"2027-02-16T11:00",
+"Leden (Jack Army+, Jack Army en International)"
+],
+[
+"seizoen",
+"2027-02-19T11:00",
+"Seizoenkaarthouders (extra tickets)"
+],
+[
+"vrij",
+"2027-02-23T11:00",
+"Vrije verkoop"
+]
+],
+"tegen": "Bristol City"
+},
+"swansea|2027-03-20|Wolverhampton Wanderers": {
+"aftrap": "2027-03-20T16:00",
+"club": "swansea",
+"comp": "Championship",
+"eerst_gezien": "2026-12-16",
+"eerst_nu": null,
+"fases": [
+[
+"lid",
+"2027-02-16T11:00",
+"Leden (Jack Army+, Jack Army en International)"
+],
+[
+"seizoen",
+"2027-02-19T11:00",
+"Seizoenkaarthouders (extra tickets)"
+],
+[
+"vrij",
+"2027-02-23T11:00",
+"Vrije verkoop"
+]
+],
+"tegen": "Wolverhampton Wanderers"
+},
+"swansea|2027-04-06|Southampton": {
+"aftrap": "2027-04-06T20:45",
+"club": "swansea",
+"comp": "Championship",
+"eerst_gezien": "2026-12-16",
+"eerst_nu": null,
+"fases": [
+[
+"lid",
+"2027-03-09T11:00",
+"Leden (Jack Army+, Jack Army en International)"
+],
+[
+"seizoen",
+"2027-03-12T11:00",
+"Seizoenkaarthouders (extra tickets)"
+],
+[
+"vrij",
+"2027-03-16T11:00",
+"Vrije verkoop"
+]
+],
+"tegen": "Southampton"
+},
+"swansea|2027-04-17|Derby County": {
+"aftrap": "2027-04-17T16:00",
+"club": "swansea",
+"comp": "Championship",
+"eerst_gezien": "2026-12-16",
+"eerst_nu": null,
+"fases": [
+[
+"lid",
+"2027-03-16T11:00",
+"Leden (Jack Army+, Jack Army en International)"
+],
+[
+"seizoen",
+"2027-03-19T11:00",
+"Seizoenkaarthouders (extra tickets)"
+],
+[
+"vrij",
+"2027-03-23T11:00",
+"Vrije verkoop"
+]
+],
+"tegen": "Derby County"
+},
+"swansea|2027-05-01|Middlesbrough": {
+"aftrap": "2027-05-01T13:30",
+"club": "swansea",
+"comp": "Championship",
+"eerst_gezien": "2026-12-16",
+"eerst_nu": null,
+"fases": [
+[
+"lid",
+"2027-03-30T11:00",
+"Leden (Jack Army+, Jack Army en International)"
+],
+[
+"seizoen",
+"2027-04-02T11:00",
+"Seizoenkaarthouders (extra tickets)"
+],
+[
+"vrij",
+"2027-04-06T11:00",
+"Vrije verkoop"
+]
+],
+"tegen": "Middlesbrough"
 },
 "telstar|2026-12-04|FC Groningen": {
 "aftrap": "2026-12-04T20:00",
@@ -5909,6 +6562,45 @@
 ]
 ],
 "tegen": "FC Schalke 04"
+},
+"west-brom|2026-12-18|Sheffield United": {
+"aftrap": "2026-12-18T21:00",
+"club": "west-brom",
+"comp": "Championship",
+"eerst_gezien": "2026-12-16",
+"eerst_nu": null,
+"fases": [],
+"tegen": "Sheffield United"
+},
+"west-ham|2026-12-26|Norwich City": {
+"aftrap": "2026-12-26T16:00",
+"club": "west-ham",
+"comp": "Championship",
+"eerst_gezien": "2026-12-16",
+"eerst_nu": null,
+"fases": [
+[
+"lid",
+"2026-11-03T12:00",
+"Bondholders (seizoenstickets) – eigen stoelen"
+],
+[
+"seizoen",
+"2026-11-04T12:00",
+"Seizoenkaarthouders (extra tickets)"
+],
+[
+"vrij",
+"2026-11-04T16:00",
+"Vrije verkoop"
+],
+[
+"lid",
+"2026-12-11T12:00",
+"Bondholders (seizoenstickets) – gastenstoelen"
+]
+],
+"tegen": "Norwich City"
 },
 "willem2|2026-12-05|Feyenoord": {
 "aftrap": "2026-12-05T16:30",

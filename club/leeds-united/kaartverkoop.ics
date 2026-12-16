@@ -8,24 +8,6 @@ X-WR-TIMEZONE:Europe/Amsterdam
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:leeds-2027-01-06-lid-0@footballticketscout.com
-DTSTAMP:20260101T000000Z
-DTSTART:20261214T130000Z
-DTEND:20261214T131500Z
-SUMMARY:Kaartverkoop Leeds United – Manchester City: Fase 1: My Leeds Pri
- ority-leden (wie het eerst komt\, het eerst)
-DESCRIPTION:Fase 1: My Leeds Priority-leden (wie het eerst komt\, het eerst
- ). Leeds United – Manchester City (Premier League\, woensdag 6 januari 2
- 027 om 21:15). https://footballticketscout.com/club/leeds-united/
-URL:https://footballticketscout.com/club/leeds-united/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Kaartverkoop Leeds United – Manchester City: Fase 1: My Leeds
-  Priority-leden (wie het eerst komt\, het eerst)
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:leeds-2027-01-06-lid-1@footballticketscout.com
 DTSTAMP:20260101T000000Z
 DTSTART:20261215T100000Z

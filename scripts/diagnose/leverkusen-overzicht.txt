@@ -1,0 +1,90 @@
+ADRES: https://www.bayer04.de/en-us/news/bundesliga/tickets-for-the-home-match-against-sv-07-elversberg
+patroon: /news/(?:bundesliga|europa-league)/tickets-for-the-(?:europa-league-)?home-match-against-[a-z0-9-]+$
+aantal links op de pagina: 55
+
+https://www.bayer04.de/de-de/shop/product/bayer-04-vs-sv-07-elversberg/34398438
+https://www.bayer04.de/de-de/shop/schwarz-rote-woche-2026
+https://b04-ep-media-prod.azureedge.net/pickerdocuments/Preisgrafik_TK_BL_2627_B_20260430_882357_original.pdf
+https://www.bayer04.de/en-us/news/bayer04/easier-access-to-home-matches-match-tickets-valid-on-public-transport
+https://b04-ep-media-prod.azureedge.net/pickerdocuments/20260505_Bayer04-ATGB-DinA4-2026_882421_original.pdf
+https://werkselfgo.bayer04.de/
+https://bayer0401.webtrekk.net/969665527401678/re.pl?t=https%3A%2F%2Fwww.monsterenergy.com%2Fde-de%2Fenergy-drinks%2Fmonster-energy%2Fzero-sugar-monster-energy%2F%0A%0A&c=Marketing%3A%20Banner%20Medium%20Rectangle%20Monster%20Zero%20Sugar%2014032024%0A
+https://www.bayer04.de/en-us/shop/jerseys-co/third-jersey?wt_mc=webseite.news_en.ausweichtrikot_2026_27.sidetower.ad
+https://www.bayer04.de/en-us/news/bayer04/maza-named-algerian-player-of-the-year-2026
+https://www.bayer04.de/en-us/news/werkself-tv/women-tv-highlights-of-1-1-draw-against-koeln
+https://www.bayer04.de/en-us/news/bundesliga/tickets-for-the-home-match-against-schalke-04
+https://www.bayer04.de/en-us/news/werkself-tv/tv-highlights-of-3-0-win-at-werder-bremen
+https://bayer0401.webtrekk.net/969665527401678/re.pl?t=https%3A%2F%2Fwww.bayer.de%0A%0A&c=Marketing%3A%20Logo%20Bayer%20Footer%20140823
+https://bayer0401.webtrekk.net/969665527401678/re.pl?t=https%3A%2F%2Fbarmeniagothaer.de%2F%0A%0A&c=Marketing%3A%20Logo%20BarmeniaGothaer%20Footer%2008102024
+https://bayer0401.webtrekk.net/969665527401678/re.pl?t=https%3A%2F%2Fwww.newbalance.de%2Fde%0A%0A&c=Marketing%3A%20Logo%20New%20Balance%20Footer%2001072025
+https://bayer0401.webtrekk.net/969665527401678/re.pl?t=https%3A%2F%2Fwww.niedax-group.com%2F%0A%0A&c=Marketing%3A%20Logo%20Niedax%20Footer%20Neu%2019072024
+https://bayer0401.webtrekk.net/969665527401678/re.pl?t=https%3A%2F%2Fwww.anheuser-busch-bud.de%2F%0A%0A&c=Marketing%3A%20Logo%20Anheuser-Busch-Bud%20Footer%2001072026
+https://bayer0401.webtrekk.net/969665527401678/re.pl?t=https%3A%2F%2Fwww.ceat.eu%2Fde%2Fde%2Fcar-tyres.html%0A%0A&c=Marketing%3A%20Logo%20CEAT%20Footer%2019072024
+https://bayer0401.webtrekk.net/969665527401678/re.pl?t=https%3A%2F%2Fdrivio.de%2F%0A%0A&c=Marketing%3A%20Logo%20Drivio%20Footer%2001072026
+https://bayer0401.webtrekk.net/969665527401678/re.pl?t=https%3A%2F%2Fdxc.com%2F%0A%0A&c=Marketing%3A%20Logo%20DXC%20Footer%2004092026
+https://bayer0401.webtrekk.net/969665527401678/re.pl?t=https%3A%2F%2Fwww.etoro.com%2Fde%2F%0A%0A&c=Marketing%3A%20Logo%20eToro%20Footer%2003092024
+https://www.bayer04.de/de-de
+https://bayer0401.webtrekk.net/969665527401678/re.pl?t=https%3A%2F%2Fwww.ledvance.de%2F%0A%0A&c=Marketing%3A%20Logo%20Ledvance%20Footer%2001072022
+https://bayer0401.webtrekk.net/969665527401678/re.pl?t=https%3A%2F%2Fwww.lerros.com%2F%0A%0A&c=Marketing%3A%20Logo%20Lerros%20Footer%2001072024
+https://bayer0401.webtrekk.net/969665527401678/re.pl?t=https%3A%2F%2Fwww.tipwin.de%0A%0A&c=Marketing%3A%20Logo%20Tipwin%20Footer%20150219
+https://bayer0401.webtrekk.net/969665527401678/re.pl?t=https%3A%2F%2Fwww.facebook.com%2Fbayer04leverkusen%0A%0A&c=Marketing%3A%20Footer%20Social%20Facebook%20EN%20NewWeb%20231123%0A
+https://bayer0401.webtrekk.net/969665527401678/re.pl?t=http%3A%2F%2Ftwitter.com%2Fbayer04_en%0A%0A&c=Marketing%3A%20Footer%20Social%20X%20EN%20NewWeb%20231123%0A
+https://bayer0401.webtrekk.net/969665527401678/re.pl?t=http%3A%2F%2Finstagram.com%2Fbayer04fussball%0A%0A&c=Marketing%3A%20Footer%20Social%20Instagram%20NewWeb%20231123%0A
+https://bayer0401.webtrekk.net/969665527401678/re.pl?t=https%3A%2F%2Fwww.linkedin.com%2Fcompany%2Fbayer-04-leverkusen%0A%0A&c=Marketing%3A%20Footer%20Social%20LinkedIn%20NewWeb%20231123%0A
+https://bayer0401.webtrekk.net/969665527401678/re.pl?t=http%3A%2F%2Fwww.youtube.com%2Fbayerleverkusen%0A%0A&c=Marketing%3A%20Footer%20Social%20YouTube%20NewWeb%20231123%0A
+https://bayer0401.webtrekk.net/969665527401678/re.pl?t=https%3A%2F%2Fwww.tiktok.com%2F%40bayer04%0A%0A&c=Marketing%3A%20Footer%20Social%20TikTok%20NewWeb%20231123%0A
+https://bayer0401.webtrekk.net/969665527401678/re.pl?t=http%3A%2F%2Fsnapchat.com%2Fadd%2Fbayer04snaps%0A%0A&c=Marketing%3A%20Footer%20Social%20Snapchat%20NewWeb%20231123%0A
+https://bayer0401.webtrekk.net/969665527401678/re.pl?t=https%3A%2F%2Fwhatsapp.com%2Fchannel%2F0029Va9d2vYLCoX6EFw2xp1h%0A%0A&c=Marketing%3A%20Footer%20Social%20WhatsApp%20NewWeb%20231123%0A
+https://bayer0401.webtrekk.net/969665527401678/re.pl?t=https%3A%2F%2Fwww.threads.net%2F%40bayer04fussball%0A%0A&c=Marketing%3A%20Footer%20Social%20Threads%20NewWeb%2023012024%0A
+https://www.bayer04.de/en-us/page/news-centre
+https://www.bayer04.de/en-us/match/202627-season/bundesliga/14th-matchday
+https://www.bayer04.de/en-us/page/teams
+https://www.bayer04.de/en-us/page/performance-centre
+https://www.bayer04.de/en-us/page/fans
+https://www.bayer04.de/en-us/page/memberships
+https://www.bayer04.de/en-us/page/service
+https://www.bayer04.de/en-us/page/bayarena
+https://www.bayer04.de/en-us/page/media
+https://tv.bayer04.de/
+https://www.bayer04.de/en-us/page/history
+https://www.bayer04.de/en-us/page/organisation
+https://www.bayer04.de/en-us/page/sustainability
+tel:+4921450001904
+https://www.bayer04.de/en-us
+https://www.bayer04.de/en-us/page/imprint
+https://www.bayer04.de/en-us/page/data-privacy-statement
+https://www.bayer04.de/en-us/page/digital-accessibility
+
+----- NETWERKDIAGNOSE -----
+hoofdpagina: 200 https://www.bayer04.de/en-us/news/bundesliga/tickets-for-the-home-match-against-sv-07-elversberg server=- cf-ray=nee inhoud=text/html; charset=utf-8
+eindadres: https://www.bayer04.de/en-us/news/bundesliga/tickets-for-the-home-match-against-sv-07-elversberg
+titel: Tickets for the home match against SV 07 Elversberg | Bayer04.de
+lengte html: 145645 tekens; frames: 1
+xhr/fetch: 200 GET https://www.bayer04.de/env.json (application/json; charset=UTF-)
+xhr/fetch: 204 POST https://ad.doubleclick.net/ccm/s/collect?auid=940044240.1797382871&gtm=45be6ce1v9165828971za208zd9165828971xecxf1&fmt=8 (-)
+xhr/fetch: 200 POST https://www.google.com/rmkt/collect/11217995571/?random=1797382870514&cv=11&fst=1797382870514&fmt=8&bg=ffffff&guid=ON&async=1&en=gtag.config (-)
+xhr/fetch: 200 POST https://www.google.com/ccm/collect?rcb=3&frm=0&apvc=1&auid=940044240.1797382871&dt=Tickets%20for%20the%20home%20match%20against%20SV%2007%20 (-)
+xhr/fetch: 200 GET https://www.bayer04.de/assets/i18n/de-de.json (application/json; charset=UTF-)
+xhr/fetch: 200 GET https://www.bayer04.de/assets/i18n/en-us.json (application/json; charset=UTF-)
+xhr/fetch: 200 GET https://werkself-web-api-prod-cached.b04itpg.de/api/metadata/settings?exclude=routes (application/json; charset=utf-)
+xhr/fetch: 200 GET https://werkself-web-api-prod-cached.b04itpg.de/api/metadata/translations (text/plain; charset=utf-8)
+xhr/fetch: 200 GET https://werkself-web-api-prod-cached.b04itpg.de/api/metadata/translations (text/plain; charset=utf-8)
+xhr/fetch: 200 GET https://api.usercentrics.eu/settings/GBUfjS3d1/latest/languages.json (application/json)
+xhr/fetch: 200 GET https://werkself-web-api-prod-cached.b04itpg.de/api/metadata/menu/web (application/json; charset=utf-)
+xhr/fetch: 200 GET https://werkself-web-api-prod-cached.b04itpg.de/api/live_ticker/game_state (application/json; charset=utf-)
+xhr/fetch: 200 GET https://werkself-web-api-prod-cached.b04itpg.de/api/metadata/available_languages (application/json; charset=utf-)
+xhr/fetch: 200 HEAD https://b04-ep-media-prod.azureedge.net/pickerimages/20250515_Webseite_Flyout-Menue_Hintergrund_729799_XL.jpg (image/jpeg)
+xhr/fetch: 200 GET https://werkself-web-api-prod-cached.b04itpg.de/api/metadata/entity/byRoute?route=/en-us/news/bundesliga/tickets-for-the-home-match-against- (application/json; charset=utf-)
+xhr/fetch: 200 GET https://api.usercentrics.eu/settings/GBUfjS3d1/latest/en.json (application/json)
+xhr/fetch: 200 GET https://werkself-web-api-prod-cached.b04itpg.de/api/matchDays/b98e2b64ffe7461fb068190ffd260711 (application/json; charset=utf-)
+xhr/fetch: 200 POST https://www.bayer04.de/shop/api/v1/cart (application/json)
+xhr/fetch: 200 GET https://werkself-web-api-prod-cached.b04itpg.de/api/metadata/entity/byRoute?route=/en-us/news/bundesliga/tickets-for-the-home-match-against- (application/json; charset=utf-)
+xhr/fetch: 200 GET https://werkself-web-api-prod-cached.b04itpg.de/api/metadata/routes/byEntity/66141e898142418fa50aa2b7a888c7e2 (application/json; charset=utf-)
+xhr/fetch: 200 GET https://werkself-web-api-prod-cached.b04itpg.de/api/news/66141e898142418fa50aa2b7a888c7e2 (application/json; charset=utf-)
+xhr/fetch: 200 GET https://werkself-web-api-prod-cached.b04itpg.de/api/metadata/seoAndTracking/66141e898142418fa50aa2b7a888c7e2 (application/json; charset=utf-)
+xhr/fetch: 200 GET https://werkself-web-api-prod-cached.b04itpg.de/api/layout/news/66141e898142418fa50aa2b7a888c7e2 (application/json; charset=utf-)
+xhr/fetch: 200 GET https://api.usercentrics.eu/translations/translations-en.json (application/json)
+xhr/fetch: 200 GET https://werkself-web-api-prod-cached.b04itpg.de/api/metadata/routes/byEntity/66141e89-8142-418f-a50a-a2b7a888c7e2 (application/json; charset=utf-)
+mislukt: https://responder.wt-safetag.com/resp/api/get/969665527401678?url=https%3A%2F%2Fwww.bayer04.de%2F&v=5 -> net::ERR_ABORTED
+console-fout: Failed to load resource: the server responded with a status of 404 (Not Found)
+begin html: <!DOCTYPE html><html lang="en" translate="no" cdkscrollable="" data-beasties-container=""><head>     <meta charset="utf-8">     <meta name="theme-color" content="#000000">     <title>Tickets for the home match against SV 07 Elversberg | Bayer04.de</title>     <base href="/">     <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=2, viewport-fit=cover">      <link rel="dns-prefetch" href="https://cdn.bayer04.de">     <link rel="dns-prefetch" href="https://app.userce

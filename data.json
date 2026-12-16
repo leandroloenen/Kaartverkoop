@@ -592,6 +592,144 @@
    "land": "EN",
    "mijn": "vrij",
    "url": "https://www.manutd.com/en/tickets-and-hospitality"
+  },
+  "west-ham": {
+   "naam": "West Ham United",
+   "land": "EN",
+   "mijn": "vrij",
+   "url": "https://www.whufc.com/en/tickets/home-matches"
+  },
+  "birmingham": {
+   "naam": "Birmingham City",
+   "land": "EN",
+   "mijn": "vrij",
+   "url": "https://www.bcfc.com/pages/en/ticket-news"
+  },
+  "sheffield-united": {
+   "naam": "Sheffield United",
+   "land": "EN",
+   "mijn": "vrij",
+   "url": "https://www.sufc.co.uk/news"
+  },
+  "millwall": {
+   "naam": "Millwall",
+   "land": "EN",
+   "mijn": "vrij",
+   "url": "https://www.millwallfc.co.uk/news"
+  },
+  "southampton": {
+   "naam": "Southampton",
+   "land": "EN",
+   "mijn": "vrij",
+   "url": "https://www.southamptonfc.com/en/news/category/ticketing"
+  },
+  "swansea": {
+   "naam": "Swansea City",
+   "land": "EN",
+   "mijn": "vrij",
+   "url": "https://www.swanseacity.com/ticketing-information/ticket-sale-dates"
+  },
+  "preston": {
+   "naam": "Preston North End",
+   "land": "EN",
+   "mijn": "vrij",
+   "url": "https://www.pnefc.net/news"
+  },
+  "west-brom": {
+   "naam": "West Bromwich Albion",
+   "land": "EN",
+   "mijn": "vrij",
+   "url": "https://www.wba.co.uk/news"
+  },
+  "blackburn": {
+   "naam": "Blackburn Rovers",
+   "land": "EN",
+   "mijn": "vrij",
+   "url": "https://www.rovers.co.uk/news"
+  },
+  "middlesbrough": {
+   "naam": "Middlesbrough",
+   "land": "EN",
+   "mijn": "vrij",
+   "url": "https://www.mfc.co.uk/tickets"
+  },
+  "wolves": {
+   "naam": "Wolverhampton Wanderers",
+   "land": "EN",
+   "mijn": "vrij",
+   "url": "https://www.wolves.co.uk/tickets-hospitality/"
+  },
+  "stoke": {
+   "naam": "Stoke City",
+   "land": "EN",
+   "mijn": "vrij",
+   "url": "https://tickets.stokecityfc.com/categories/home-tickets"
+  },
+  "qpr": {
+   "naam": "Queens Park Rangers",
+   "land": "EN",
+   "mijn": "vrij",
+   "url": "https://www.qpr.co.uk/"
+  },
+  "bolton": {
+   "naam": "Bolton Wanderers",
+   "land": "EN",
+   "mijn": "vrij",
+   "url": "https://www.bwfc.co.uk/"
+  },
+  "norwich": {
+   "naam": "Norwich City",
+   "land": "EN",
+   "mijn": "vrij",
+   "url": "https://tickets.canaries.co.uk/"
+  },
+  "wrexham": {
+   "naam": "Wrexham",
+   "land": "EN",
+   "mijn": "vrij",
+   "url": "https://www.wrexhamafc.co.uk/"
+  },
+  "portsmouth": {
+   "naam": "Portsmouth",
+   "land": "EN",
+   "mijn": "vrij",
+   "url": "https://www.portsmouthfc.co.uk/"
+  },
+  "cardiff": {
+   "naam": "Cardiff City",
+   "land": "EN",
+   "mijn": "vrij",
+   "url": "https://www.cardiffcityfc.co.uk/"
+  },
+  "charlton": {
+   "naam": "Charlton Athletic",
+   "land": "EN",
+   "mijn": "vrij",
+   "url": "https://www.cafc.co.uk/"
+  },
+  "bristol-city": {
+   "naam": "Bristol City",
+   "land": "EN",
+   "mijn": "vrij",
+   "url": "https://www.bcfc.co.uk/"
+  },
+  "derby": {
+   "naam": "Derby County",
+   "land": "EN",
+   "mijn": "vrij",
+   "url": "https://www.dcfc.co.uk/"
+  },
+  "watford": {
+   "naam": "Watford",
+   "land": "EN",
+   "mijn": "vrij",
+   "url": "https://www.watfordfc.com/"
+  },
+  "burnley": {
+   "naam": "Burnley",
+   "land": "EN",
+   "mijn": "vrij",
+   "url": "https://www.eticketing.co.uk/burnleyfc/Events"
   }
  },
  "WEDSTRIJDEN": [
@@ -997,34 +1135,6 @@
    "auto": true
   },
   {
-   "club": "acf-fiorentina",
-   "tegen": "Cagliari",
-   "comp": "Serie A",
-   "aftrap": "2026-12-07T20:45",
-   "fases": [
-    [
-     "clubkaart",
-     "2026-11-17T10:00",
-     "InViola Premium Card-houders"
-    ],
-    [
-     "vrij",
-     "2026-11-25T10:00",
-     "Vrije verkoop"
-    ],
-    [
-     "vrij",
-     "2026-12-07T09:00",
-     "Wedstrijddag (tarief op de dag zelf)"
-    ]
-   ],
-   "nu": false,
-   "info": false,
-   "noot": "",
-   "bron": "https://www.acffiorentina.com/en/news/info-biglietti-fiorentina-vs-cagliari-161126",
-   "auto": true
-  },
-  {
    "club": "union",
    "tegen": "Bayer Leverkusen",
    "comp": "Bundesliga",
@@ -1084,6 +1194,18 @@
    "auto": true
   },
   {
+   "club": "elche",
+   "tegen": "Getafe CF",
+   "comp": "La Liga",
+   "aftrap": "2027-01-10",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Staat in de shop, maar de verkoop is nog niet open. Datum en tijd zijn nog niet definitief.",
+   "bron": "",
+   "auto": true
+  },
+  {
    "club": "nec",
    "tegen": "ADO Den Haag",
    "comp": "Eredivisie",
@@ -1098,7 +1220,7 @@
    "nu": false,
    "info": false,
    "noot": "",
-   "bron": "",
+   "bron": "https://tickets.nec-nijmegen.nl/verkoop/N.E.C.---ADO-Den-Haag-VriendenLoterij-Eredivisie-2026---2027",
    "auto": true,
    "eerst_nu": "2026-11-30"
   },
@@ -1136,190 +1258,6 @@
    "info": false,
    "noot": "",
    "bron": "",
-   "auto": true
-  },
-  {
-   "club": "elche",
-   "tegen": "Getafe CF",
-   "comp": "La Liga",
-   "aftrap": "2027-01-10",
-   "fases": [],
-   "nu": false,
-   "info": true,
-   "noot": "Staat in de shop, maar de verkoop is nog niet open. Datum en tijd zijn nog niet definitief.",
-   "bron": "",
-   "auto": true
-  },
-  {
-   "club": "leverkusen",
-   "tegen": "Eintracht Frankfurt",
-   "comp": "Bundesliga",
-   "aftrap": "2026-12-19T15:30",
-   "fases": [],
-   "nu": true,
-   "info": false,
-   "noot": "Voorverkoop voor leden is bezig; de vrije verkoop volgt.",
-   "bron": "https://www.bayer04.de/en-us/shop/tickets/home-matches",
-   "auto": true,
-   "eerst_nu": "2026-12-04"
-  },
-  {
-   "club": "leverkusen",
-   "tegen": "FC Schalke 04",
-   "comp": "Bundesliga",
-   "aftrap": "2027-01-17T17:30",
-   "fases": [],
-   "nu": true,
-   "info": false,
-   "noot": "Voorverkoop voor leden is bezig; de vrije verkoop volgt.",
-   "bron": "https://www.bayer04.de/en-us/shop/tickets/home-matches",
-   "auto": true,
-   "eerst_nu": "2026-12-11"
-  },
-  {
-   "club": "leverkusen",
-   "tegen": "FC Salzburg",
-   "comp": "Bundesliga",
-   "aftrap": "2027-01-21T21:00",
-   "fases": [],
-   "nu": true,
-   "info": false,
-   "noot": "Algemene verkoop is gestart (startmoment niet getoond).",
-   "bron": "https://www.bayer04.de/en-us/shop/tickets/home-matches",
-   "auto": true,
-   "eerst_nu": "2026-11-27"
-  },
-  {
-   "club": "leverkusen",
-   "tegen": "SV 07 Elversberg",
-   "comp": "Bundesliga",
-   "aftrap": "2027-01-24T17:30",
-   "fases": [
-    [
-     "lid",
-     "2026-11-19T08:00",
-     "Seizoenkaarthouders en clubleden"
-    ],
-    [
-     "vrij",
-     "2026-11-27T08:00",
-     "Vrije verkoop (niet-leden)"
-    ]
-   ],
-   "nu": true,
-   "info": false,
-   "noot": "",
-   "bron": "https://www.bayer04.de/en-us/shop/tickets/home-matches",
-   "auto": true,
-   "eerst_nu": "2026-11-27"
-  },
-  {
-   "club": "leverkusen",
-   "tegen": "FC Augsburg",
-   "comp": "Bundesliga",
-   "aftrap": "2027-02-06T15:30",
-   "fases": [
-    [
-     "lid",
-     "2026-11-19T08:00",
-     "Seizoenkaarthouders en clubleden"
-    ],
-    [
-     "vrij",
-     "2026-11-27T08:00",
-     "Vrije verkoop (niet-leden)"
-    ]
-   ],
-   "nu": true,
-   "info": false,
-   "noot": "Algemene verkoop is gestart (startmoment niet getoond).",
-   "bron": "https://www.bayer04.de/en-us/shop/tickets/home-matches",
-   "auto": true,
-   "eerst_nu": "2026-11-27"
-  },
-  {
-   "club": "leverkusen",
-   "tegen": "1. FSV Mainz 05",
-   "comp": "Bundesliga",
-   "aftrap": "2027-02-20T15:30",
-   "fases": [
-    [
-     "lid",
-     "2026-11-19T08:00",
-     "Seizoenkaarthouders en clubleden"
-    ],
-    [
-     "vrij",
-     "2026-11-27T08:00",
-     "Vrije verkoop (niet-leden)"
-    ]
-   ],
-   "nu": true,
-   "info": false,
-   "noot": "Algemene verkoop is gestart (startmoment niet getoond).",
-   "bron": "https://www.bayer04.de/en-us/shop/tickets/home-matches",
-   "auto": true,
-   "eerst_nu": "2026-11-27"
-  },
-  {
-   "club": "leverkusen",
-   "tegen": "TSG 1899 Hoffenheim",
-   "comp": "Bundesliga",
-   "aftrap": "2027-03-03T19:30",
-   "fases": [],
-   "nu": true,
-   "info": false,
-   "noot": "Algemene verkoop is gestart (startmoment niet getoond).",
-   "bron": "https://www.bayer04.de/en-us/shop/tickets/home-matches",
-   "auto": true,
-   "eerst_nu": "2026-11-27"
-  },
-  {
-   "club": "leverkusen",
-   "tegen": "Borussia Dortmund",
-   "comp": "Bundesliga",
-   "aftrap": "2027-04-03T15:30",
-   "fases": [],
-   "nu": false,
-   "info": true,
-   "noot": "Verkoop start binnenkort; datum nog niet bekend.",
-   "bron": "https://www.bayer04.de/en-us/shop/tickets/home-matches",
-   "auto": true
-  },
-  {
-   "club": "leverkusen",
-   "tegen": "SV Werder Bremen",
-   "comp": "Bundesliga",
-   "aftrap": "2027-04-17T15:30",
-   "fases": [],
-   "nu": false,
-   "info": true,
-   "noot": "Verkoop start binnenkort; datum nog niet bekend.",
-   "bron": "https://www.bayer04.de/en-us/shop/tickets/home-matches",
-   "auto": true
-  },
-  {
-   "club": "leverkusen",
-   "tegen": "Hamburger SV",
-   "comp": "Bundesliga",
-   "aftrap": "2027-05-08T15:30",
-   "fases": [],
-   "nu": false,
-   "info": true,
-   "noot": "Verkoop start binnenkort; datum nog niet bekend.",
-   "bron": "https://www.bayer04.de/en-us/shop/tickets/home-matches",
-   "auto": true
-  },
-  {
-   "club": "leverkusen",
-   "tegen": "FC Bayern München",
-   "comp": "Bundesliga",
-   "aftrap": "2027-05-15T15:30",
-   "fases": [],
-   "nu": false,
-   "info": true,
-   "noot": "Verkoop start binnenkort; datum nog niet bekend.",
-   "bron": "https://www.bayer04.de/en-us/shop/tickets/home-matches",
    "auto": true
   },
   {
@@ -1623,11 +1561,12 @@
    "comp": "Eredivisie",
    "aftrap": "2027-01-16T21:00",
    "fases": [],
-   "nu": false,
+   "nu": true,
    "info": false,
-   "noot": "",
+   "noot": "Nu in de verkoop; startmoment onbekend.",
    "bron": "",
-   "auto": true
+   "auto": true,
+   "eerst_nu": "2026-12-16"
   },
   {
    "club": "excelsior",
@@ -1669,7 +1608,7 @@
    "nu": true,
    "info": false,
    "noot": "Nu in de verkoop; startmoment onbekend.",
-   "bron": "",
+   "bron": "https://ticketshop.willem-ii.nl/verkoop/Willem-II---Ajax-VriendenLoterij-Eredivisie",
    "auto": true,
    "eerst_nu": "2026-12-07"
   },
@@ -1751,7 +1690,7 @@
    "nu": true,
    "info": false,
    "noot": "Nu in de verkoop; startmoment onbekend.",
-   "bron": "https://kaartverkoop.fctwente.nl/verkoop/FC-Twente---SC-Cambuur-VriendenLoterij-Eredivisie",
+   "bron": "",
    "auto": true,
    "eerst_nu": "2026-12-15"
   },
@@ -1942,6 +1881,178 @@
    "info": false,
    "noot": "",
    "bron": "https://www.fcgroningen.nl/kaartverkoopinformatie/",
+   "auto": true
+  },
+  {
+   "club": "leverkusen",
+   "tegen": "Eintracht Frankfurt",
+   "comp": "Bundesliga",
+   "aftrap": "2026-12-19T15:30",
+   "fases": [],
+   "nu": true,
+   "info": false,
+   "noot": "Voorverkoop voor leden is bezig; de vrije verkoop volgt.",
+   "bron": "https://www.bayer04.de/en-us/shop/tickets/home-matches",
+   "auto": true,
+   "eerst_nu": "2026-12-04"
+  },
+  {
+   "club": "leverkusen",
+   "tegen": "FC Schalke 04",
+   "comp": "Bundesliga",
+   "aftrap": "2027-01-17T17:30",
+   "fases": [],
+   "nu": false,
+   "info": false,
+   "noot": "Uitverkocht.",
+   "bron": "https://www.bayer04.de/en-us/shop/tickets/home-matches",
+   "auto": true,
+   "eerst_nu": "2026-12-11"
+  },
+  {
+   "club": "leverkusen",
+   "tegen": "FC Salzburg",
+   "comp": "Europees",
+   "aftrap": "2027-01-21T21:00",
+   "fases": [],
+   "nu": true,
+   "info": false,
+   "noot": "Algemene verkoop is gestart (startmoment niet getoond).",
+   "bron": "https://www.bayer04.de/en-us/shop/tickets/home-matches",
+   "auto": true,
+   "eerst_nu": "2026-11-27"
+  },
+  {
+   "club": "leverkusen",
+   "tegen": "SV 07 Elversberg",
+   "comp": "Bundesliga",
+   "aftrap": "2027-01-24T17:30",
+   "fases": [
+    [
+     "lid",
+     "2026-11-19T08:00",
+     "Seizoenkaarthouders en clubleden"
+    ],
+    [
+     "vrij",
+     "2026-11-27T08:00",
+     "Vrije verkoop (niet-leden)"
+    ]
+   ],
+   "nu": true,
+   "info": false,
+   "noot": "",
+   "bron": "https://www.bayer04.de/en-us/shop/tickets/home-matches",
+   "auto": true,
+   "eerst_nu": "2026-11-27"
+  },
+  {
+   "club": "leverkusen",
+   "tegen": "FC Augsburg",
+   "comp": "Bundesliga",
+   "aftrap": "2027-02-06T15:30",
+   "fases": [
+    [
+     "lid",
+     "2026-11-19T08:00",
+     "Seizoenkaarthouders en clubleden"
+    ],
+    [
+     "vrij",
+     "2026-11-27T08:00",
+     "Vrije verkoop (niet-leden)"
+    ]
+   ],
+   "nu": true,
+   "info": false,
+   "noot": "Algemene verkoop is gestart (startmoment niet getoond).",
+   "bron": "https://www.bayer04.de/en-us/shop/tickets/home-matches",
+   "auto": true,
+   "eerst_nu": "2026-11-27"
+  },
+  {
+   "club": "leverkusen",
+   "tegen": "1. FSV Mainz 05",
+   "comp": "Bundesliga",
+   "aftrap": "2027-02-20T15:30",
+   "fases": [
+    [
+     "lid",
+     "2026-11-19T08:00",
+     "Seizoenkaarthouders en clubleden"
+    ],
+    [
+     "vrij",
+     "2026-11-27T08:00",
+     "Vrije verkoop (niet-leden)"
+    ]
+   ],
+   "nu": true,
+   "info": false,
+   "noot": "Algemene verkoop is gestart (startmoment niet getoond).",
+   "bron": "https://www.bayer04.de/en-us/shop/tickets/home-matches",
+   "auto": true,
+   "eerst_nu": "2026-11-27"
+  },
+  {
+   "club": "leverkusen",
+   "tegen": "TSG 1899 Hoffenheim",
+   "comp": "Bundesliga",
+   "aftrap": "2027-03-03T19:30",
+   "fases": [],
+   "nu": true,
+   "info": false,
+   "noot": "Algemene verkoop is gestart (startmoment niet getoond).",
+   "bron": "https://www.bayer04.de/en-us/shop/tickets/home-matches",
+   "auto": true,
+   "eerst_nu": "2026-11-27"
+  },
+  {
+   "club": "leverkusen",
+   "tegen": "Borussia Dortmund",
+   "comp": "Bundesliga",
+   "aftrap": "2027-04-03T15:30",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Verkoop start binnenkort; datum nog niet bekend.",
+   "bron": "https://www.bayer04.de/en-us/shop/tickets/home-matches",
+   "auto": true
+  },
+  {
+   "club": "leverkusen",
+   "tegen": "SV Werder Bremen",
+   "comp": "Bundesliga",
+   "aftrap": "2027-04-17T15:30",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Verkoop start binnenkort; datum nog niet bekend.",
+   "bron": "https://www.bayer04.de/en-us/shop/tickets/home-matches",
+   "auto": true
+  },
+  {
+   "club": "leverkusen",
+   "tegen": "Hamburger SV",
+   "comp": "Bundesliga",
+   "aftrap": "2027-05-08T15:30",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Verkoop start binnenkort; datum nog niet bekend.",
+   "bron": "https://www.bayer04.de/en-us/shop/tickets/home-matches",
+   "auto": true
+  },
+  {
+   "club": "leverkusen",
+   "tegen": "FC Bayern München",
+   "comp": "Bundesliga",
+   "aftrap": "2027-05-15T15:30",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Verkoop start binnenkort; datum nog niet bekend.",
+   "bron": "https://www.bayer04.de/en-us/shop/tickets/home-matches",
    "auto": true
   },
   {
@@ -3024,19 +3135,6 @@
   },
   {
    "club": "mancity",
-   "tegen": "Bradford City",
-   "comp": "Premier League",
-   "aftrap": "2026-12-15T21:00",
-   "fases": [],
-   "nu": true,
-   "info": false,
-   "noot": "Verkoop is open (startmoment niet getoond).",
-   "bron": "https://www.mancity.com/tickets/mens",
-   "auto": true,
-   "eerst_nu": "2026-11-12"
-  },
-  {
-   "club": "mancity",
    "tegen": "Hull City",
    "comp": "Premier League",
    "aftrap": "2026-12-19T16:00",
@@ -3243,18 +3341,6 @@
    "auto": true
   },
   {
-   "club": "liverpool",
-   "tegen": "Everton",
-   "comp": "Premier League",
-   "aftrap": "2027-01-30T13:30",
-   "fases": [],
-   "nu": false,
-   "info": true,
-   "noot": "Verkoopstatus niet getoond; kaarten zijn alleen voor leden (All Red).",
-   "bron": "https://www.liverpoolfc.com/tickets",
-   "auto": true
-  },
-  {
    "club": "juventus",
    "tegen": "Torino",
    "comp": "Serie A",
@@ -3281,7 +3367,7 @@
    "club": "juventus",
    "tegen": "Genoa",
    "comp": "Serie A",
-   "aftrap": "2027-01-17",
+   "aftrap": "2027-01-17T19:45",
    "fases": [
     [
      "lid",
@@ -3305,7 +3391,7 @@
    "club": "juventus",
    "tegen": "Cagliari",
    "comp": "Serie A",
-   "aftrap": "2027-01-24",
+   "aftrap": "2027-01-24T19:45",
    "fases": [
     [
      "lid",
@@ -4558,7 +4644,7 @@
    "club": "venezia",
    "tegen": "Frosinone",
    "comp": "Serie A",
-   "aftrap": "2027-01-17",
+   "aftrap": "2027-01-17T00:00",
    "fases": [],
    "nu": false,
    "info": true,
@@ -4687,6 +4773,18 @@
    "auto": true
   },
   {
+   "club": "parma",
+   "tegen": "Internazionale",
+   "comp": "Serie A",
+   "aftrap": "2027-01-15T18:30",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Verkoopmomenten nog niet bekendgemaakt.",
+   "bron": "https://www.parmacalcio1913.com/en/tickets/",
+   "auto": true
+  },
+  {
    "club": "atalanta",
    "tegen": "Mjällby",
    "comp": "Conference League",
@@ -4715,6 +4813,18 @@
    "tegen": "Como",
    "comp": "Serie A",
    "aftrap": "2027-01-06",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Verkoopmomenten nog niet bekendgemaakt.",
+   "bron": "https://en.atalanta.it/ticket",
+   "auto": true
+  },
+  {
+   "club": "atalanta",
+   "tegen": "Roma",
+   "comp": "Serie A",
+   "aftrap": "2027-01-15",
    "fases": [],
    "nu": false,
    "info": true,
@@ -4922,7 +5032,7 @@
    "club": "roma",
    "tegen": "Udinese",
    "comp": "Serie A",
-   "aftrap": "2027-01-24",
+   "aftrap": "2027-01-23T20:45",
    "fases": [],
    "nu": false,
    "info": true,
@@ -5079,7 +5189,7 @@
    "club": "como",
    "tegen": "SSC Napoli",
    "comp": "Serie A",
-   "aftrap": "2027-01-24",
+   "aftrap": "2027-01-24T15:00",
    "fases": [],
    "nu": true,
    "info": false,
@@ -5278,13 +5388,14 @@
    "club": "inter",
    "tegen": "Venezia",
    "comp": "Serie A",
-   "aftrap": "2027-01-24",
+   "aftrap": "2027-01-23T17:00",
    "fases": [],
    "nu": true,
    "info": false,
    "noot": "Verkoop is open (startmoment niet getoond).",
    "bron": "https://www.inter.it/en/tickets",
-   "auto": true
+   "auto": true,
+   "eerst_nu": "2026-12-16"
   },
   {
    "club": "inter",
@@ -5452,7 +5563,7 @@
    "club": "monza",
    "tegen": "S.S. Lazio",
    "comp": "Serie A",
-   "aftrap": "2027-01-24",
+   "aftrap": "2027-01-25T20:45",
    "fases": [],
    "nu": false,
    "info": true,
@@ -7168,6 +7279,29 @@
    "auto": true
   },
   {
+   "club": "acf-fiorentina",
+   "tegen": "Bologna",
+   "comp": "Serie A",
+   "aftrap": "2026-12-20",
+   "fases": [
+    [
+     "vrij",
+     "2026-12-14T12:00",
+     "Vrije verkoop (InViola-kaart niet nodig)"
+    ],
+    [
+     "vrij",
+     "2026-12-20T09:00",
+     "Wedstrijddag (tarief op de dag zelf)"
+    ]
+   ],
+   "nu": false,
+   "info": false,
+   "noot": "",
+   "bron": "https://www.acffiorentina.com/en/news/info-biglietti-fiorentina-vs-bologna-09126",
+   "auto": true
+  },
+  {
    "club": "rcd-espanyol",
    "tegen": "FC Barcelona",
    "comp": "La Liga",
@@ -8108,7 +8242,7 @@
    "nu": true,
    "info": false,
    "noot": "Verkoop is open (startmoment niet getoond).",
-   "bron": "https://sporting.pt/noticias/bilhetes-para-a-recepcao-ao-cd-santa-clara-com-desconto-ate-55-para-socios-em-ea",
+   "bron": "https://tickets.sporting.pt/pt",
    "auto": true,
    "eerst_nu": "2026-12-15"
   },
@@ -8475,6 +8609,789 @@
    "auto": true
   },
   {
+   "club": "west-ham",
+   "tegen": "Norwich City",
+   "comp": "Championship",
+   "aftrap": "2026-12-26T16:00",
+   "fases": [
+    [
+     "lid",
+     "2026-11-03T12:00",
+     "Bondholders (seizoenstickets) – eigen stoelen"
+    ],
+    [
+     "seizoen",
+     "2026-11-04T12:00",
+     "Seizoenkaarthouders (extra tickets)"
+    ],
+    [
+     "vrij",
+     "2026-11-04T16:00",
+     "Vrije verkoop"
+    ],
+    [
+     "lid",
+     "2026-12-11T12:00",
+     "Bondholders (seizoenstickets) – gastenstoelen"
+    ]
+   ],
+   "nu": false,
+   "info": false,
+   "noot": "",
+   "bron": "https://www.whufc.com/en/tickets/home-matches/norwich-city-h",
+   "auto": true
+  },
+  {
+   "club": "birmingham",
+   "tegen": "Nottingham Forest",
+   "comp": "Championship",
+   "aftrap": "2027-01-10T15:00",
+   "fases": [
+    [
+     "seizoen",
+     "2026-12-15T11:00",
+     "Seizoenkaarthouders"
+    ],
+    [
+     "vrij",
+     "2026-12-17T11:00",
+     "Vrije verkoop"
+    ]
+   ],
+   "nu": false,
+   "info": false,
+   "noot": "",
+   "bron": "https://www.bcfc.com/pages/en/media-article/ticket-details-confirmed-for-charlton-women",
+   "auto": true
+  },
+  {
+   "club": "birmingham",
+   "tegen": "Lincoln City",
+   "comp": "Championship",
+   "aftrap": "2027-01-23T13:30",
+   "fases": [
+    [
+     "seizoen",
+     "2026-12-14T15:00",
+     "Seizoenkaarthouders"
+    ],
+    [
+     "seizoen",
+     "2026-12-16T11:00",
+     "Seizoenkaarthouders"
+    ],
+    [
+     "vrij",
+     "2026-12-16T15:00",
+     "Vrije verkoop"
+    ],
+    [
+     "vrij",
+     "2026-12-18T11:00",
+     "Vrije verkoop"
+    ]
+   ],
+   "nu": false,
+   "info": false,
+   "noot": "",
+   "bron": "https://www.bcfc.com/pages/en/media-article/ticket-details-birmingham-city-v-lincoln-city",
+   "auto": true
+  },
+  {
+   "club": "birmingham",
+   "tegen": "Portsmouth",
+   "comp": "Championship",
+   "aftrap": "2027-01-01T16:00",
+   "fases": [
+    [
+     "seizoen",
+     "2026-11-30T15:00",
+     "Seizoenkaarthouders"
+    ],
+    [
+     "seizoen",
+     "2026-12-02T11:00",
+     "Seizoenkaarthouders"
+    ],
+    [
+     "vrij",
+     "2026-12-02T15:00",
+     "Vrije verkoop"
+    ],
+    [
+     "vrij",
+     "2026-12-04T11:00",
+     "Vrije verkoop"
+    ]
+   ],
+   "nu": false,
+   "info": false,
+   "noot": "",
+   "bron": "https://www.bcfc.com/pages/en/media-article/ticket-details-birmingham-city-v-portsmouth",
+   "auto": true
+  },
+  {
+   "club": "birmingham",
+   "tegen": "Nottingham Forest",
+   "comp": "Championship",
+   "aftrap": "2026-12-20T15:00",
+   "fases": [
+    [
+     "seizoen",
+     "2026-11-24T11:00",
+     "Seizoenkaarthouders"
+    ],
+    [
+     "vrij",
+     "2026-11-26T11:00",
+     "Vrije verkoop"
+    ]
+   ],
+   "nu": false,
+   "info": false,
+   "noot": "",
+   "bron": "https://www.bcfc.com/pages/en/media-article/ticket-details-for-away-fixture-against-west-ham",
+   "auto": true
+  },
+  {
+   "club": "birmingham",
+   "tegen": "Cardiff City",
+   "comp": "Championship",
+   "aftrap": "2026-12-29T21:00",
+   "fases": [
+    [
+     "seizoen",
+     "2026-11-23T15:00",
+     "Seizoenkaarthouders"
+    ],
+    [
+     "seizoen",
+     "2026-11-25T11:00",
+     "Seizoenkaarthouders"
+    ],
+    [
+     "vrij",
+     "2026-11-25T15:00",
+     "Vrije verkoop"
+    ],
+    [
+     "vrij",
+     "2026-11-27T11:00",
+     "Vrije verkoop"
+    ]
+   ],
+   "nu": false,
+   "info": false,
+   "noot": "",
+   "bron": "https://www.bcfc.com/pages/en/media-article/ticket-details-birmingham-city-v-cardiff-city",
+   "auto": true
+  },
+  {
+   "club": "birmingham",
+   "tegen": "Arsenal",
+   "comp": "Championship",
+   "aftrap": "2027-02-07T15:00",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "",
+   "bron": "https://www.bcfc.com/pages/en/media-article/ticket-details-birmingham-city-women-v-arsenal",
+   "auto": true
+  },
+  {
+   "club": "birmingham",
+   "tegen": "West Ham United",
+   "comp": "Championship",
+   "aftrap": "2026-12-19T13:30",
+   "fases": [
+    [
+     "seizoen",
+     "2026-11-16T15:00",
+     "Seizoenkaarthouders"
+    ],
+    [
+     "seizoen",
+     "2026-11-18T11:00",
+     "Seizoenkaarthouders"
+    ],
+    [
+     "vrij",
+     "2026-11-18T15:00",
+     "Vrije verkoop"
+    ],
+    [
+     "vrij",
+     "2026-11-20T11:00",
+     "Vrije verkoop"
+    ]
+   ],
+   "nu": false,
+   "info": false,
+   "noot": "",
+   "bron": "https://www.bcfc.com/pages/en/media-article/ticket-details-birmingham-city-v-west-ham-united",
+   "auto": true
+  },
+  {
+   "club": "birmingham",
+   "tegen": "Nottingham Forest Women",
+   "comp": "Championship",
+   "aftrap": "2026-12-16T20:00",
+   "fases": [
+    [
+     "seizoen",
+     "2026-11-10T11:00",
+     "Seizoenkaarthouders"
+    ],
+    [
+     "vrij",
+     "2026-11-12T11:00",
+     "Vrije verkoop"
+    ]
+   ],
+   "nu": false,
+   "info": false,
+   "noot": "",
+   "bron": "https://www.bcfc.com/pages/en/media-article/ticket-details-birmingham-city-women-v-nottingham-forest-women",
+   "auto": true
+  },
+  {
+   "club": "sheffield-united",
+   "tegen": "Bristol City",
+   "comp": "Championship",
+   "aftrap": "2027-01-16T16:00",
+   "fases": [
+    [
+     "lid",
+     "2026-12-14T10:00",
+     "Leden"
+    ],
+    [
+     "vrij",
+     "2026-12-17T10:00",
+     "Vrije verkoop"
+    ]
+   ],
+   "nu": false,
+   "info": false,
+   "noot": "",
+   "bron": "https://www.sufc.co.uk/news/2026/december/15/bristolcity-home-tickets/",
+   "auto": true
+  },
+  {
+   "club": "millwall",
+   "tegen": "West Bromwich Albion",
+   "comp": "Championship",
+   "aftrap": "2027-01-30T16:00",
+   "fases": [
+    [
+     "lid",
+     "2026-12-17T10:30",
+     "Leden"
+    ],
+    [
+     "vrij",
+     "2026-12-22T10:30",
+     "Vrije verkoop"
+    ]
+   ],
+   "nu": false,
+   "info": false,
+   "noot": "",
+   "bron": "https://www.millwallfc.co.uk/news/2026/december/15/tickets---millwall-v-west-bromwich-albion/",
+   "auto": true
+  },
+  {
+   "club": "millwall",
+   "tegen": "Birmingham City",
+   "comp": "Championship",
+   "aftrap": "2027-01-26T20:45",
+   "fases": [
+    [
+     "lid",
+     "2026-12-17T10:30",
+     "Leden"
+    ],
+    [
+     "vrij",
+     "2026-12-22T10:30",
+     "Vrije verkoop"
+    ]
+   ],
+   "nu": false,
+   "info": false,
+   "noot": "",
+   "bron": "https://www.millwallfc.co.uk/news/2026/december/15/tickets---millwall-v-birmingham-city/",
+   "auto": true
+  },
+  {
+   "club": "southampton",
+   "tegen": "Millwall In The Third Round Of The Emirates Fa Cup",
+   "comp": "FA Cup",
+   "aftrap": "2027-01-08T20:30",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "",
+   "bron": "https://www.southamptonfc.com/en/news/article/season-ticket-holder-window-begins-for-millwall-fa-cup-clash",
+   "auto": true
+  },
+  {
+   "club": "southampton",
+   "tegen": "Millwall",
+   "comp": "FA Cup",
+   "aftrap": "2027-01-08T20:30",
+   "fases": [
+    [
+     "seizoen",
+     "2026-12-15T10:30",
+     "Seizoenkaarthouders"
+    ],
+    [
+     "lid",
+     "2026-12-18T10:30",
+     "Leden"
+    ],
+    [
+     "seizoen",
+     "2026-12-18T15:30",
+     "Seizoenkaarthouders (extra tickets)"
+    ],
+    [
+     "vrij",
+     "2026-12-21T10:30",
+     "Vrije verkoop"
+    ]
+   ],
+   "nu": false,
+   "info": false,
+   "noot": "",
+   "bron": "https://www.southamptonfc.com/en/news/article/ticketing-details-announced-for-millwall-fa-cup-tie-2627",
+   "auto": true
+  },
+  {
+   "club": "southampton",
+   "tegen": "Cardiff City",
+   "comp": "Championship",
+   "aftrap": "2027-01-01T16:00",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "",
+   "bron": "https://www.southamptonfc.com/en/news/article/west-ham-and-cardiff-city-on-general-sale-2627",
+   "auto": true
+  },
+  {
+   "club": "swansea",
+   "tegen": "Preston North End",
+   "comp": "Championship",
+   "aftrap": "2026-12-19T13:30",
+   "fases": [
+    [
+     "lid",
+     "2026-11-17T11:00",
+     "Leden (Jack Army+, Jack Army en International)"
+    ],
+    [
+     "seizoen",
+     "2026-11-20T11:00",
+     "Seizoenkaarthouders (extra tickets)"
+    ],
+    [
+     "vrij",
+     "2026-11-24T11:00",
+     "Vrije verkoop"
+    ]
+   ],
+   "nu": false,
+   "info": false,
+   "noot": "",
+   "bron": "https://www.swanseacity.com/ticketing-information/ticket-sale-dates",
+   "auto": true
+  },
+  {
+   "club": "swansea",
+   "tegen": "Queens Park Rangers",
+   "comp": "Championship",
+   "aftrap": "2026-12-29T20:45",
+   "fases": [
+    [
+     "lid",
+     "2026-12-01T11:00",
+     "Leden (Jack Army+, Jack Army en International)"
+    ],
+    [
+     "seizoen",
+     "2026-12-04T11:00",
+     "Seizoenkaarthouders (extra tickets)"
+    ],
+    [
+     "vrij",
+     "2026-12-08T11:00",
+     "Vrije verkoop"
+    ]
+   ],
+   "nu": false,
+   "info": false,
+   "noot": "",
+   "bron": "https://www.swanseacity.com/ticketing-information/ticket-sale-dates",
+   "auto": true
+  },
+  {
+   "club": "swansea",
+   "tegen": "Charlton Athletic",
+   "comp": "Championship",
+   "aftrap": "2027-01-01T16:00",
+   "fases": [
+    [
+     "lid",
+     "2027-12-01T11:00",
+     "Leden (Jack Army+, Jack Army en International)"
+    ],
+    [
+     "seizoen",
+     "2027-12-04T11:00",
+     "Seizoenkaarthouders (extra tickets)"
+    ],
+    [
+     "vrij",
+     "2027-12-08T11:00",
+     "Vrije verkoop"
+    ]
+   ],
+   "nu": false,
+   "info": false,
+   "noot": "",
+   "bron": "https://www.swanseacity.com/ticketing-information/ticket-sale-dates",
+   "auto": true
+  },
+  {
+   "club": "swansea",
+   "tegen": "Portsmouth",
+   "comp": "Championship",
+   "aftrap": "2027-01-27T21:00",
+   "fases": [
+    [
+     "seizoen",
+     "2027-01-01T11:00",
+     "Seizoenkaarthouders (extra tickets)"
+    ],
+    [
+     "vrij",
+     "2027-01-05T11:00",
+     "Vrije verkoop"
+    ],
+    [
+     "lid",
+     "2027-12-29T11:00",
+     "Leden (Jack Army+, Jack Army en International)"
+    ]
+   ],
+   "nu": false,
+   "info": false,
+   "noot": "",
+   "bron": "https://www.swanseacity.com/ticketing-information/ticket-sale-dates",
+   "auto": true
+  },
+  {
+   "club": "swansea",
+   "tegen": "Birmingham City",
+   "comp": "Championship",
+   "aftrap": "2027-01-30T13:30",
+   "fases": [
+    [
+     "seizoen",
+     "2027-01-01T11:00",
+     "Seizoenkaarthouders (extra tickets)"
+    ],
+    [
+     "vrij",
+     "2027-01-05T11:00",
+     "Vrije verkoop"
+    ],
+    [
+     "lid",
+     "2027-12-29T11:00",
+     "Leden (Jack Army+, Jack Army en International)"
+    ]
+   ],
+   "nu": false,
+   "info": false,
+   "noot": "",
+   "bron": "https://www.swanseacity.com/ticketing-information/ticket-sale-dates",
+   "auto": true
+  },
+  {
+   "club": "swansea",
+   "tegen": "Millwall",
+   "comp": "Championship",
+   "aftrap": "2027-02-17T20:45",
+   "fases": [
+    [
+     "lid",
+     "2027-01-19T11:00",
+     "Leden (Jack Army+, Jack Army en International)"
+    ],
+    [
+     "seizoen",
+     "2027-01-22T11:00",
+     "Seizoenkaarthouders (extra tickets)"
+    ],
+    [
+     "vrij",
+     "2027-01-26T11:00",
+     "Vrije verkoop"
+    ]
+   ],
+   "nu": false,
+   "info": false,
+   "noot": "",
+   "bron": "https://www.swanseacity.com/ticketing-information/ticket-sale-dates",
+   "auto": true
+  },
+  {
+   "club": "swansea",
+   "tegen": "Lincoln City",
+   "comp": "Championship",
+   "aftrap": "2027-02-20T16:00",
+   "fases": [
+    [
+     "lid",
+     "2027-01-19T11:00",
+     "Leden (Jack Army+, Jack Army en International)"
+    ],
+    [
+     "seizoen",
+     "2027-01-22T11:00",
+     "Seizoenkaarthouders (extra tickets)"
+    ],
+    [
+     "vrij",
+     "2027-01-26T11:00",
+     "Vrije verkoop"
+    ]
+   ],
+   "nu": false,
+   "info": false,
+   "noot": "",
+   "bron": "https://www.swanseacity.com/ticketing-information/ticket-sale-dates",
+   "auto": true
+  },
+  {
+   "club": "swansea",
+   "tegen": "Stoke City",
+   "comp": "Championship",
+   "aftrap": "2027-03-06T16:00",
+   "fases": [
+    [
+     "lid",
+     "2027-02-02T11:00",
+     "Leden (Jack Army+, Jack Army en International)"
+    ],
+    [
+     "seizoen",
+     "2027-02-05T11:00",
+     "Seizoenkaarthouders (extra tickets)"
+    ],
+    [
+     "vrij",
+     "2027-02-09T11:00",
+     "Vrije verkoop"
+    ]
+   ],
+   "nu": false,
+   "info": false,
+   "noot": "",
+   "bron": "https://www.swanseacity.com/ticketing-information/ticket-sale-dates",
+   "auto": true
+  },
+  {
+   "club": "swansea",
+   "tegen": "Bristol City",
+   "comp": "Championship",
+   "aftrap": "2027-03-16T20:45",
+   "fases": [
+    [
+     "lid",
+     "2027-02-16T11:00",
+     "Leden (Jack Army+, Jack Army en International)"
+    ],
+    [
+     "seizoen",
+     "2027-02-19T11:00",
+     "Seizoenkaarthouders (extra tickets)"
+    ],
+    [
+     "vrij",
+     "2027-02-23T11:00",
+     "Vrije verkoop"
+    ]
+   ],
+   "nu": false,
+   "info": false,
+   "noot": "",
+   "bron": "https://www.swanseacity.com/ticketing-information/ticket-sale-dates",
+   "auto": true
+  },
+  {
+   "club": "swansea",
+   "tegen": "Wolverhampton Wanderers",
+   "comp": "Championship",
+   "aftrap": "2027-03-20T16:00",
+   "fases": [
+    [
+     "lid",
+     "2027-02-16T11:00",
+     "Leden (Jack Army+, Jack Army en International)"
+    ],
+    [
+     "seizoen",
+     "2027-02-19T11:00",
+     "Seizoenkaarthouders (extra tickets)"
+    ],
+    [
+     "vrij",
+     "2027-02-23T11:00",
+     "Vrije verkoop"
+    ]
+   ],
+   "nu": false,
+   "info": false,
+   "noot": "",
+   "bron": "https://www.swanseacity.com/ticketing-information/ticket-sale-dates",
+   "auto": true
+  },
+  {
+   "club": "swansea",
+   "tegen": "Southampton",
+   "comp": "Championship",
+   "aftrap": "2027-04-06T20:45",
+   "fases": [
+    [
+     "lid",
+     "2027-03-09T11:00",
+     "Leden (Jack Army+, Jack Army en International)"
+    ],
+    [
+     "seizoen",
+     "2027-03-12T11:00",
+     "Seizoenkaarthouders (extra tickets)"
+    ],
+    [
+     "vrij",
+     "2027-03-16T11:00",
+     "Vrije verkoop"
+    ]
+   ],
+   "nu": false,
+   "info": false,
+   "noot": "",
+   "bron": "https://www.swanseacity.com/ticketing-information/ticket-sale-dates",
+   "auto": true
+  },
+  {
+   "club": "swansea",
+   "tegen": "Derby County",
+   "comp": "Championship",
+   "aftrap": "2027-04-17T16:00",
+   "fases": [
+    [
+     "lid",
+     "2027-03-16T11:00",
+     "Leden (Jack Army+, Jack Army en International)"
+    ],
+    [
+     "seizoen",
+     "2027-03-19T11:00",
+     "Seizoenkaarthouders (extra tickets)"
+    ],
+    [
+     "vrij",
+     "2027-03-23T11:00",
+     "Vrije verkoop"
+    ]
+   ],
+   "nu": false,
+   "info": false,
+   "noot": "",
+   "bron": "https://www.swanseacity.com/ticketing-information/ticket-sale-dates",
+   "auto": true
+  },
+  {
+   "club": "swansea",
+   "tegen": "Middlesbrough",
+   "comp": "Championship",
+   "aftrap": "2027-05-01T13:30",
+   "fases": [
+    [
+     "lid",
+     "2027-03-30T11:00",
+     "Leden (Jack Army+, Jack Army en International)"
+    ],
+    [
+     "seizoen",
+     "2027-04-02T11:00",
+     "Seizoenkaarthouders (extra tickets)"
+    ],
+    [
+     "vrij",
+     "2027-04-06T11:00",
+     "Vrije verkoop"
+    ]
+   ],
+   "nu": false,
+   "info": false,
+   "noot": "",
+   "bron": "https://www.swanseacity.com/ticketing-information/ticket-sale-dates",
+   "auto": true
+  },
+  {
+   "club": "preston",
+   "tegen": "West Ham United",
+   "comp": "FA Cup",
+   "aftrap": "2027-01-10T15:30",
+   "fases": [
+    [
+     "seizoen",
+     "2026-12-15T10:00",
+     "Seizoenkaarthouders (plekken gereserveerd)"
+    ],
+    [
+     "vrij",
+     "2026-12-23T10:00",
+     "Vrije verkoop"
+    ]
+   ],
+   "nu": false,
+   "info": false,
+   "noot": "",
+   "bron": "https://www.pnefc.net/news/2026/december/14/tickets---west-ham-united--fa-cup-third-round-/",
+   "auto": true
+  },
+  {
+   "club": "west-brom",
+   "tegen": "Sheffield United",
+   "comp": "Championship",
+   "aftrap": "2026-12-18T21:00",
+   "fases": [],
+   "nu": true,
+   "info": false,
+   "noot": "",
+   "bron": "https://www.wba.co.uk/news/home-ticket-details-sheffield-united",
+   "auto": true
+  },
+  {
+   "club": "blackburn",
+   "tegen": "Birmingham City",
+   "comp": "Championship",
+   "aftrap": "2026-12-26T16:00",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "",
+   "bron": "https://www.rovers.co.uk/news/2026/december/08/ticket-news--rovers-v-birmingham-city/",
+   "auto": true
+  },
+  {
    "club": "arsenal",
    "tegen": "Manchester United",
    "comp": "Premier League",
@@ -8683,6 +9600,18 @@
    "tegen": "Chelsea",
    "comp": "Premier League",
    "aftrap": "2027-01-25T21:00",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Verkoopinfo volgt: de club heeft de kaartverkoop voor deze wedstrijd nog niet bekendgemaakt.",
+   "bron": "",
+   "fx": true
+  },
+  {
+   "club": "liverpool",
+   "tegen": "Everton",
+   "comp": "Premier League",
+   "aftrap": "2027-01-30T13:30",
    "fases": [],
    "nu": false,
    "info": true,
@@ -9111,6 +10040,1590 @@
    "fx": true
   },
   {
+   "club": "bristol-city",
+   "tegen": "Cardiff City",
+   "comp": "Championship",
+   "aftrap": "2026-12-19",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Verkoopinfo volgt: de club heeft de kaartverkoop voor deze wedstrijd nog niet bekendgemaakt. Aanvangstijd nog niet bevestigd.",
+   "bron": "",
+   "fx": true
+  },
+  {
+   "club": "millwall",
+   "tegen": "Charlton Athletic",
+   "comp": "Championship",
+   "aftrap": "2026-12-19",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Verkoopinfo volgt: de club heeft de kaartverkoop voor deze wedstrijd nog niet bekendgemaakt. Aanvangstijd nog niet bevestigd.",
+   "bron": "",
+   "fx": true
+  },
+  {
+   "club": "watford",
+   "tegen": "Bolton Wanderers",
+   "comp": "Championship",
+   "aftrap": "2026-12-19",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Verkoopinfo volgt: de club heeft de kaartverkoop voor deze wedstrijd nog niet bekendgemaakt. Aanvangstijd nog niet bevestigd.",
+   "bron": "",
+   "fx": true
+  },
+  {
+   "club": "middlesbrough",
+   "tegen": "Portsmouth",
+   "comp": "Championship",
+   "aftrap": "2026-12-19",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Verkoopinfo volgt: de club heeft de kaartverkoop voor deze wedstrijd nog niet bekendgemaakt. Aanvangstijd nog niet bevestigd.",
+   "bron": "",
+   "fx": true
+  },
+  {
+   "club": "norwich",
+   "tegen": "Wolverhampton Wanderers",
+   "comp": "Championship",
+   "aftrap": "2026-12-19",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Verkoopinfo volgt: de club heeft de kaartverkoop voor deze wedstrijd nog niet bekendgemaakt. Aanvangstijd nog niet bevestigd.",
+   "bron": "",
+   "fx": true
+  },
+  {
+   "club": "burnley",
+   "tegen": "Stoke City",
+   "comp": "Championship",
+   "aftrap": "2026-12-19",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Verkoopinfo volgt: de club heeft de kaartverkoop voor deze wedstrijd nog niet bekendgemaakt. Aanvangstijd nog niet bevestigd.",
+   "bron": "",
+   "fx": true
+  },
+  {
+   "club": "derby",
+   "tegen": "Lincoln City",
+   "comp": "Championship",
+   "aftrap": "2026-12-19",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Verkoopinfo volgt: de club heeft de kaartverkoop voor deze wedstrijd nog niet bekendgemaakt. Aanvangstijd nog niet bevestigd.",
+   "bron": "",
+   "fx": true
+  },
+  {
+   "club": "wrexham",
+   "tegen": "Queens Park Rangers",
+   "comp": "Championship",
+   "aftrap": "2026-12-19",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Verkoopinfo volgt: de club heeft de kaartverkoop voor deze wedstrijd nog niet bekendgemaakt. Aanvangstijd nog niet bevestigd.",
+   "bron": "",
+   "fx": true
+  },
+  {
+   "club": "southampton",
+   "tegen": "Blackburn Rovers",
+   "comp": "Championship",
+   "aftrap": "2026-12-19",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Verkoopinfo volgt: de club heeft de kaartverkoop voor deze wedstrijd nog niet bekendgemaakt. Aanvangstijd nog niet bevestigd.",
+   "bron": "",
+   "fx": true
+  },
+  {
+   "club": "bolton",
+   "tegen": "Burnley",
+   "comp": "Championship",
+   "aftrap": "2026-12-26",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Verkoopinfo volgt: de club heeft de kaartverkoop voor deze wedstrijd nog niet bekendgemaakt. Aanvangstijd nog niet bevestigd.",
+   "bron": "",
+   "fx": true
+  },
+  {
+   "club": "sheffield-united",
+   "tegen": "Middlesbrough",
+   "comp": "Championship",
+   "aftrap": "2026-12-26",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Verkoopinfo volgt: de club heeft de kaartverkoop voor deze wedstrijd nog niet bekendgemaakt. Aanvangstijd nog niet bevestigd.",
+   "bron": "",
+   "fx": true
+  },
+  {
+   "club": "portsmouth",
+   "tegen": "Watford",
+   "comp": "Championship",
+   "aftrap": "2026-12-26",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Verkoopinfo volgt: de club heeft de kaartverkoop voor deze wedstrijd nog niet bekendgemaakt. Aanvangstijd nog niet bevestigd.",
+   "bron": "",
+   "fx": true
+  },
+  {
+   "club": "wolves",
+   "tegen": "Swansea City",
+   "comp": "Championship",
+   "aftrap": "2026-12-26",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Verkoopinfo volgt: de club heeft de kaartverkoop voor deze wedstrijd nog niet bekendgemaakt. Aanvangstijd nog niet bevestigd.",
+   "bron": "",
+   "fx": true
+  },
+  {
+   "club": "qpr",
+   "tegen": "Bristol City",
+   "comp": "Championship",
+   "aftrap": "2026-12-26",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Verkoopinfo volgt: de club heeft de kaartverkoop voor deze wedstrijd nog niet bekendgemaakt. Aanvangstijd nog niet bevestigd.",
+   "bron": "",
+   "fx": true
+  },
+  {
+   "club": "stoke",
+   "tegen": "Wrexham",
+   "comp": "Championship",
+   "aftrap": "2026-12-26",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Verkoopinfo volgt: de club heeft de kaartverkoop voor deze wedstrijd nog niet bekendgemaakt. Aanvangstijd nog niet bevestigd.",
+   "bron": "",
+   "fx": true
+  },
+  {
+   "club": "cardiff",
+   "tegen": "Millwall",
+   "comp": "Championship",
+   "aftrap": "2026-12-26",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Verkoopinfo volgt: de club heeft de kaartverkoop voor deze wedstrijd nog niet bekendgemaakt. Aanvangstijd nog niet bevestigd.",
+   "bron": "",
+   "fx": true
+  },
+  {
+   "club": "preston",
+   "tegen": "Derby County",
+   "comp": "Championship",
+   "aftrap": "2026-12-26",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Verkoopinfo volgt: de club heeft de kaartverkoop voor deze wedstrijd nog niet bekendgemaakt. Aanvangstijd nog niet bevestigd.",
+   "bron": "",
+   "fx": true
+  },
+  {
+   "club": "charlton",
+   "tegen": "Southampton",
+   "comp": "Championship",
+   "aftrap": "2026-12-26",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Verkoopinfo volgt: de club heeft de kaartverkoop voor deze wedstrijd nog niet bekendgemaakt. Aanvangstijd nog niet bevestigd.",
+   "bron": "",
+   "fx": true
+  },
+  {
+   "club": "wrexham",
+   "tegen": "Blackburn Rovers",
+   "comp": "Championship",
+   "aftrap": "2026-12-29",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Verkoopinfo volgt: de club heeft de kaartverkoop voor deze wedstrijd nog niet bekendgemaakt. Aanvangstijd nog niet bevestigd.",
+   "bron": "",
+   "fx": true
+  },
+  {
+   "club": "west-brom",
+   "tegen": "Preston North End",
+   "comp": "Championship",
+   "aftrap": "2026-12-29",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Verkoopinfo volgt: de club heeft de kaartverkoop voor deze wedstrijd nog niet bekendgemaakt. Aanvangstijd nog niet bevestigd.",
+   "bron": "",
+   "fx": true
+  },
+  {
+   "club": "derby",
+   "tegen": "Sheffield United",
+   "comp": "Championship",
+   "aftrap": "2026-12-29",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Verkoopinfo volgt: de club heeft de kaartverkoop voor deze wedstrijd nog niet bekendgemaakt. Aanvangstijd nog niet bevestigd.",
+   "bron": "",
+   "fx": true
+  },
+  {
+   "club": "watford",
+   "tegen": "Wolverhampton Wanderers",
+   "comp": "Championship",
+   "aftrap": "2026-12-29",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Verkoopinfo volgt: de club heeft de kaartverkoop voor deze wedstrijd nog niet bekendgemaakt. Aanvangstijd nog niet bevestigd.",
+   "bron": "",
+   "fx": true
+  },
+  {
+   "club": "norwich",
+   "tegen": "Charlton Athletic",
+   "comp": "Championship",
+   "aftrap": "2026-12-29",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Verkoopinfo volgt: de club heeft de kaartverkoop voor deze wedstrijd nog niet bekendgemaakt. Aanvangstijd nog niet bevestigd.",
+   "bron": "",
+   "fx": true
+  },
+  {
+   "club": "burnley",
+   "tegen": "Lincoln City",
+   "comp": "Championship",
+   "aftrap": "2026-12-29",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Verkoopinfo volgt: de club heeft de kaartverkoop voor deze wedstrijd nog niet bekendgemaakt. Aanvangstijd nog niet bevestigd.",
+   "bron": "",
+   "fx": true
+  },
+  {
+   "club": "middlesbrough",
+   "tegen": "Bolton Wanderers",
+   "comp": "Championship",
+   "aftrap": "2026-12-29",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Verkoopinfo volgt: de club heeft de kaartverkoop voor deze wedstrijd nog niet bekendgemaakt. Aanvangstijd nog niet bevestigd.",
+   "bron": "",
+   "fx": true
+  },
+  {
+   "club": "bristol-city",
+   "tegen": "Stoke City",
+   "comp": "Championship",
+   "aftrap": "2026-12-29",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Verkoopinfo volgt: de club heeft de kaartverkoop voor deze wedstrijd nog niet bekendgemaakt. Aanvangstijd nog niet bevestigd.",
+   "bron": "",
+   "fx": true
+  },
+  {
+   "club": "millwall",
+   "tegen": "Portsmouth",
+   "comp": "Championship",
+   "aftrap": "2026-12-29",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Verkoopinfo volgt: de club heeft de kaartverkoop voor deze wedstrijd nog niet bekendgemaakt. Aanvangstijd nog niet bevestigd.",
+   "bron": "",
+   "fx": true
+  },
+  {
+   "club": "southampton",
+   "tegen": "West Ham United",
+   "comp": "Championship",
+   "aftrap": "2026-12-29",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Verkoopinfo volgt: de club heeft de kaartverkoop voor deze wedstrijd nog niet bekendgemaakt. Aanvangstijd nog niet bevestigd.",
+   "bron": "",
+   "fx": true
+  },
+  {
+   "club": "middlesbrough",
+   "tegen": "Preston North End",
+   "comp": "Championship",
+   "aftrap": "2027-01-01",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Verkoopinfo volgt: de club heeft de kaartverkoop voor deze wedstrijd nog niet bekendgemaakt. Aanvangstijd nog niet bevestigd.",
+   "bron": "",
+   "fx": true
+  },
+  {
+   "club": "watford",
+   "tegen": "Queens Park Rangers",
+   "comp": "Championship",
+   "aftrap": "2027-01-01",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Verkoopinfo volgt: de club heeft de kaartverkoop voor deze wedstrijd nog niet bekendgemaakt. Aanvangstijd nog niet bevestigd.",
+   "bron": "",
+   "fx": true
+  },
+  {
+   "club": "burnley",
+   "tegen": "Sheffield United",
+   "comp": "Championship",
+   "aftrap": "2027-01-01",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Verkoopinfo volgt: de club heeft de kaartverkoop voor deze wedstrijd nog niet bekendgemaakt. Aanvangstijd nog niet bevestigd.",
+   "bron": "",
+   "fx": true
+  },
+  {
+   "club": "derby",
+   "tegen": "Blackburn Rovers",
+   "comp": "Championship",
+   "aftrap": "2027-01-01",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Verkoopinfo volgt: de club heeft de kaartverkoop voor deze wedstrijd nog niet bekendgemaakt. Aanvangstijd nog niet bevestigd.",
+   "bron": "",
+   "fx": true
+  },
+  {
+   "club": "west-brom",
+   "tegen": "Stoke City",
+   "comp": "Championship",
+   "aftrap": "2027-01-01",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Verkoopinfo volgt: de club heeft de kaartverkoop voor deze wedstrijd nog niet bekendgemaakt. Aanvangstijd nog niet bevestigd.",
+   "bron": "",
+   "fx": true
+  },
+  {
+   "club": "norwich",
+   "tegen": "Lincoln City",
+   "comp": "Championship",
+   "aftrap": "2027-01-01",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Verkoopinfo volgt: de club heeft de kaartverkoop voor deze wedstrijd nog niet bekendgemaakt. Aanvangstijd nog niet bevestigd.",
+   "bron": "",
+   "fx": true
+  },
+  {
+   "club": "wrexham",
+   "tegen": "Bolton Wanderers",
+   "comp": "Championship",
+   "aftrap": "2027-01-01",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Verkoopinfo volgt: de club heeft de kaartverkoop voor deze wedstrijd nog niet bekendgemaakt. Aanvangstijd nog niet bevestigd.",
+   "bron": "",
+   "fx": true
+  },
+  {
+   "club": "millwall",
+   "tegen": "Wolverhampton Wanderers",
+   "comp": "Championship",
+   "aftrap": "2027-01-01",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Verkoopinfo volgt: de club heeft de kaartverkoop voor deze wedstrijd nog niet bekendgemaakt. Aanvangstijd nog niet bevestigd.",
+   "bron": "",
+   "fx": true
+  },
+  {
+   "club": "bristol-city",
+   "tegen": "West Ham United",
+   "comp": "Championship",
+   "aftrap": "2027-01-01",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Verkoopinfo volgt: de club heeft de kaartverkoop voor deze wedstrijd nog niet bekendgemaakt. Aanvangstijd nog niet bevestigd.",
+   "bron": "",
+   "fx": true
+  },
+  {
+   "club": "west-ham",
+   "tegen": "Swansea City",
+   "comp": "Championship",
+   "aftrap": "2027-01-15",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Verkoopinfo volgt: de club heeft de kaartverkoop voor deze wedstrijd nog niet bekendgemaakt. Aanvangstijd nog niet bevestigd.",
+   "bron": "",
+   "fx": true
+  },
+  {
+   "club": "stoke",
+   "tegen": "Derby County",
+   "comp": "Championship",
+   "aftrap": "2027-01-16",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Verkoopinfo volgt: de club heeft de kaartverkoop voor deze wedstrijd nog niet bekendgemaakt. Aanvangstijd nog niet bevestigd.",
+   "bron": "",
+   "fx": true
+  },
+  {
+   "club": "wolves",
+   "tegen": "Burnley",
+   "comp": "Championship",
+   "aftrap": "2027-01-16",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Verkoopinfo volgt: de club heeft de kaartverkoop voor deze wedstrijd nog niet bekendgemaakt. Aanvangstijd nog niet bevestigd.",
+   "bron": "",
+   "fx": true
+  },
+  {
+   "club": "preston",
+   "tegen": "Wrexham",
+   "comp": "Championship",
+   "aftrap": "2027-01-16",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Verkoopinfo volgt: de club heeft de kaartverkoop voor deze wedstrijd nog niet bekendgemaakt. Aanvangstijd nog niet bevestigd.",
+   "bron": "",
+   "fx": true
+  },
+  {
+   "club": "cardiff",
+   "tegen": "Middlesbrough",
+   "comp": "Championship",
+   "aftrap": "2027-01-16",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Verkoopinfo volgt: de club heeft de kaartverkoop voor deze wedstrijd nog niet bekendgemaakt. Aanvangstijd nog niet bevestigd.",
+   "bron": "",
+   "fx": true
+  },
+  {
+   "club": "portsmouth",
+   "tegen": "Norwich City",
+   "comp": "Championship",
+   "aftrap": "2027-01-16",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Verkoopinfo volgt: de club heeft de kaartverkoop voor deze wedstrijd nog niet bekendgemaakt. Aanvangstijd nog niet bevestigd.",
+   "bron": "",
+   "fx": true
+  },
+  {
+   "club": "qpr",
+   "tegen": "Birmingham City",
+   "comp": "Championship",
+   "aftrap": "2027-01-16",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Verkoopinfo volgt: de club heeft de kaartverkoop voor deze wedstrijd nog niet bekendgemaakt. Aanvangstijd nog niet bevestigd.",
+   "bron": "",
+   "fx": true
+  },
+  {
+   "club": "bolton",
+   "tegen": "Southampton",
+   "comp": "Championship",
+   "aftrap": "2027-01-16",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Verkoopinfo volgt: de club heeft de kaartverkoop voor deze wedstrijd nog niet bekendgemaakt. Aanvangstijd nog niet bevestigd.",
+   "bron": "",
+   "fx": true
+  },
+  {
+   "club": "blackburn",
+   "tegen": "West Bromwich Albion",
+   "comp": "Championship",
+   "aftrap": "2027-01-16",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Verkoopinfo volgt: de club heeft de kaartverkoop voor deze wedstrijd nog niet bekendgemaakt. Aanvangstijd nog niet bevestigd.",
+   "bron": "",
+   "fx": true
+  },
+  {
+   "club": "charlton",
+   "tegen": "Watford",
+   "comp": "Championship",
+   "aftrap": "2027-01-17",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Verkoopinfo volgt: de club heeft de kaartverkoop voor deze wedstrijd nog niet bekendgemaakt. Aanvangstijd nog niet bevestigd.",
+   "bron": "",
+   "fx": true
+  },
+  {
+   "club": "preston",
+   "tegen": "Stoke City",
+   "comp": "Championship",
+   "aftrap": "2027-01-22",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Verkoopinfo volgt: de club heeft de kaartverkoop voor deze wedstrijd nog niet bekendgemaakt. Aanvangstijd nog niet bevestigd.",
+   "bron": "",
+   "fx": true
+  },
+  {
+   "club": "wrexham",
+   "tegen": "Sheffield United",
+   "comp": "Championship",
+   "aftrap": "2027-01-23",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Verkoopinfo volgt: de club heeft de kaartverkoop voor deze wedstrijd nog niet bekendgemaakt. Aanvangstijd nog niet bevestigd.",
+   "bron": "",
+   "fx": true
+  },
+  {
+   "club": "qpr",
+   "tegen": "Southampton",
+   "comp": "Championship",
+   "aftrap": "2027-01-23",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Verkoopinfo volgt: de club heeft de kaartverkoop voor deze wedstrijd nog niet bekendgemaakt. Aanvangstijd nog niet bevestigd.",
+   "bron": "",
+   "fx": true
+  },
+  {
+   "club": "bristol-city",
+   "tegen": "Bolton Wanderers",
+   "comp": "Championship",
+   "aftrap": "2027-01-23",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Verkoopinfo volgt: de club heeft de kaartverkoop voor deze wedstrijd nog niet bekendgemaakt. Aanvangstijd nog niet bevestigd.",
+   "bron": "",
+   "fx": true
+  },
+  {
+   "club": "derby",
+   "tegen": "Millwall",
+   "comp": "Championship",
+   "aftrap": "2027-01-23",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Verkoopinfo volgt: de club heeft de kaartverkoop voor deze wedstrijd nog niet bekendgemaakt. Aanvangstijd nog niet bevestigd.",
+   "bron": "",
+   "fx": true
+  },
+  {
+   "club": "portsmouth",
+   "tegen": "Burnley",
+   "comp": "Championship",
+   "aftrap": "2027-01-23",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Verkoopinfo volgt: de club heeft de kaartverkoop voor deze wedstrijd nog niet bekendgemaakt. Aanvangstijd nog niet bevestigd.",
+   "bron": "",
+   "fx": true
+  },
+  {
+   "club": "charlton",
+   "tegen": "Middlesbrough",
+   "comp": "Championship",
+   "aftrap": "2027-01-23",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Verkoopinfo volgt: de club heeft de kaartverkoop voor deze wedstrijd nog niet bekendgemaakt. Aanvangstijd nog niet bevestigd.",
+   "bron": "",
+   "fx": true
+  },
+  {
+   "club": "watford",
+   "tegen": "Norwich City",
+   "comp": "Championship",
+   "aftrap": "2027-01-23",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Verkoopinfo volgt: de club heeft de kaartverkoop voor deze wedstrijd nog niet bekendgemaakt. Aanvangstijd nog niet bevestigd.",
+   "bron": "",
+   "fx": true
+  },
+  {
+   "club": "west-brom",
+   "tegen": "West Ham United",
+   "comp": "Championship",
+   "aftrap": "2027-01-23",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Verkoopinfo volgt: de club heeft de kaartverkoop voor deze wedstrijd nog niet bekendgemaakt. Aanvangstijd nog niet bevestigd.",
+   "bron": "",
+   "fx": true
+  },
+  {
+   "club": "blackburn",
+   "tegen": "Swansea City",
+   "comp": "Championship",
+   "aftrap": "2027-01-23",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Verkoopinfo volgt: de club heeft de kaartverkoop voor deze wedstrijd nog niet bekendgemaakt. Aanvangstijd nog niet bevestigd.",
+   "bron": "",
+   "fx": true
+  },
+  {
+   "club": "cardiff",
+   "tegen": "Wolverhampton Wanderers",
+   "comp": "Championship",
+   "aftrap": "2027-01-24",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Verkoopinfo volgt: de club heeft de kaartverkoop voor deze wedstrijd nog niet bekendgemaakt. Aanvangstijd nog niet bevestigd.",
+   "bron": "",
+   "fx": true
+  },
+  {
+   "club": "bolton",
+   "tegen": "Charlton Athletic",
+   "comp": "Championship",
+   "aftrap": "2027-01-26",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Verkoopinfo volgt: de club heeft de kaartverkoop voor deze wedstrijd nog niet bekendgemaakt. Aanvangstijd nog niet bevestigd.",
+   "bron": "",
+   "fx": true
+  },
+  {
+   "club": "norwich",
+   "tegen": "Derby County",
+   "comp": "Championship",
+   "aftrap": "2027-01-26",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Verkoopinfo volgt: de club heeft de kaartverkoop voor deze wedstrijd nog niet bekendgemaakt. Aanvangstijd nog niet bevestigd.",
+   "bron": "",
+   "fx": true
+  },
+  {
+   "club": "sheffield-united",
+   "tegen": "Preston North End",
+   "comp": "Championship",
+   "aftrap": "2027-01-26",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Verkoopinfo volgt: de club heeft de kaartverkoop voor deze wedstrijd nog niet bekendgemaakt. Aanvangstijd nog niet bevestigd.",
+   "bron": "",
+   "fx": true
+  },
+  {
+   "club": "southampton",
+   "tegen": "West Bromwich Albion",
+   "comp": "Championship",
+   "aftrap": "2027-01-26",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Verkoopinfo volgt: de club heeft de kaartverkoop voor deze wedstrijd nog niet bekendgemaakt. Aanvangstijd nog niet bevestigd.",
+   "bron": "",
+   "fx": true
+  },
+  {
+   "club": "stoke",
+   "tegen": "Blackburn Rovers",
+   "comp": "Championship",
+   "aftrap": "2027-01-26",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Verkoopinfo volgt: de club heeft de kaartverkoop voor deze wedstrijd nog niet bekendgemaakt. Aanvangstijd nog niet bevestigd.",
+   "bron": "",
+   "fx": true
+  },
+  {
+   "club": "burnley",
+   "tegen": "Queens Park Rangers",
+   "comp": "Championship",
+   "aftrap": "2027-01-26",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Verkoopinfo volgt: de club heeft de kaartverkoop voor deze wedstrijd nog niet bekendgemaakt. Aanvangstijd nog niet bevestigd.",
+   "bron": "",
+   "fx": true
+  },
+  {
+   "club": "wolves",
+   "tegen": "Bristol City",
+   "comp": "Championship",
+   "aftrap": "2027-01-27",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Verkoopinfo volgt: de club heeft de kaartverkoop voor deze wedstrijd nog niet bekendgemaakt. Aanvangstijd nog niet bevestigd.",
+   "bron": "",
+   "fx": true
+  },
+  {
+   "club": "west-ham",
+   "tegen": "Cardiff City",
+   "comp": "Championship",
+   "aftrap": "2027-01-27",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Verkoopinfo volgt: de club heeft de kaartverkoop voor deze wedstrijd nog niet bekendgemaakt. Aanvangstijd nog niet bevestigd.",
+   "bron": "",
+   "fx": true
+  },
+  {
+   "club": "middlesbrough",
+   "tegen": "Wrexham",
+   "comp": "Championship",
+   "aftrap": "2027-01-27",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Verkoopinfo volgt: de club heeft de kaartverkoop voor deze wedstrijd nog niet bekendgemaakt. Aanvangstijd nog niet bevestigd.",
+   "bron": "",
+   "fx": true
+  },
+  {
+   "club": "burnley",
+   "tegen": "Cardiff City",
+   "comp": "Championship",
+   "aftrap": "2027-01-30",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Verkoopinfo volgt: de club heeft de kaartverkoop voor deze wedstrijd nog niet bekendgemaakt. Aanvangstijd nog niet bevestigd.",
+   "bron": "",
+   "fx": true
+  },
+  {
+   "club": "southampton",
+   "tegen": "Preston North End",
+   "comp": "Championship",
+   "aftrap": "2027-01-30",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Verkoopinfo volgt: de club heeft de kaartverkoop voor deze wedstrijd nog niet bekendgemaakt. Aanvangstijd nog niet bevestigd.",
+   "bron": "",
+   "fx": true
+  },
+  {
+   "club": "wolves",
+   "tegen": "Wrexham",
+   "comp": "Championship",
+   "aftrap": "2027-01-30",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Verkoopinfo volgt: de club heeft de kaartverkoop voor deze wedstrijd nog niet bekendgemaakt. Aanvangstijd nog niet bevestigd.",
+   "bron": "",
+   "fx": true
+  },
+  {
+   "club": "stoke",
+   "tegen": "Portsmouth",
+   "comp": "Championship",
+   "aftrap": "2027-01-30",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Verkoopinfo volgt: de club heeft de kaartverkoop voor deze wedstrijd nog niet bekendgemaakt. Aanvangstijd nog niet bevestigd.",
+   "bron": "",
+   "fx": true
+  },
+  {
+   "club": "bolton",
+   "tegen": "Derby County",
+   "comp": "Championship",
+   "aftrap": "2027-01-30",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Verkoopinfo volgt: de club heeft de kaartverkoop voor deze wedstrijd nog niet bekendgemaakt. Aanvangstijd nog niet bevestigd.",
+   "bron": "",
+   "fx": true
+  },
+  {
+   "club": "west-ham",
+   "tegen": "Blackburn Rovers",
+   "comp": "Championship",
+   "aftrap": "2027-01-30",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Verkoopinfo volgt: de club heeft de kaartverkoop voor deze wedstrijd nog niet bekendgemaakt. Aanvangstijd nog niet bevestigd.",
+   "bron": "",
+   "fx": true
+  },
+  {
+   "club": "middlesbrough",
+   "tegen": "Watford",
+   "comp": "Championship",
+   "aftrap": "2027-01-30",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Verkoopinfo volgt: de club heeft de kaartverkoop voor deze wedstrijd nog niet bekendgemaakt. Aanvangstijd nog niet bevestigd.",
+   "bron": "",
+   "fx": true
+  },
+  {
+   "club": "sheffield-united",
+   "tegen": "Charlton Athletic",
+   "comp": "Championship",
+   "aftrap": "2027-01-30",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Verkoopinfo volgt: de club heeft de kaartverkoop voor deze wedstrijd nog niet bekendgemaakt. Aanvangstijd nog niet bevestigd.",
+   "bron": "",
+   "fx": true
+  },
+  {
+   "club": "norwich",
+   "tegen": "Bristol City",
+   "comp": "Championship",
+   "aftrap": "2027-01-31",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Verkoopinfo volgt: de club heeft de kaartverkoop voor deze wedstrijd nog niet bekendgemaakt. Aanvangstijd nog niet bevestigd.",
+   "bron": "",
+   "fx": true
+  },
+  {
+   "club": "bristol-city",
+   "tegen": "Middlesbrough",
+   "comp": "Championship",
+   "aftrap": "2027-02-05",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Verkoopinfo volgt: de club heeft de kaartverkoop voor deze wedstrijd nog niet bekendgemaakt. Aanvangstijd nog niet bevestigd.",
+   "bron": "",
+   "fx": true
+  },
+  {
+   "club": "west-brom",
+   "tegen": "Swansea City",
+   "comp": "Championship",
+   "aftrap": "2027-02-06",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Verkoopinfo volgt: de club heeft de kaartverkoop voor deze wedstrijd nog niet bekendgemaakt. Aanvangstijd nog niet bevestigd.",
+   "bron": "",
+   "fx": true
+  },
+  {
+   "club": "derby",
+   "tegen": "Southampton",
+   "comp": "Championship",
+   "aftrap": "2027-02-06",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Verkoopinfo volgt: de club heeft de kaartverkoop voor deze wedstrijd nog niet bekendgemaakt. Aanvangstijd nog niet bevestigd.",
+   "bron": "",
+   "fx": true
+  },
+  {
+   "club": "watford",
+   "tegen": "Sheffield United",
+   "comp": "Championship",
+   "aftrap": "2027-02-06",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Verkoopinfo volgt: de club heeft de kaartverkoop voor deze wedstrijd nog niet bekendgemaakt. Aanvangstijd nog niet bevestigd.",
+   "bron": "",
+   "fx": true
+  },
+  {
+   "club": "preston",
+   "tegen": "West Ham United",
+   "comp": "Championship",
+   "aftrap": "2027-02-06",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Verkoopinfo volgt: de club heeft de kaartverkoop voor deze wedstrijd nog niet bekendgemaakt. Aanvangstijd nog niet bevestigd.",
+   "bron": "",
+   "fx": true
+  },
+  {
+   "club": "portsmouth",
+   "tegen": "Bolton Wanderers",
+   "comp": "Championship",
+   "aftrap": "2027-02-06",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Verkoopinfo volgt: de club heeft de kaartverkoop voor deze wedstrijd nog niet bekendgemaakt. Aanvangstijd nog niet bevestigd.",
+   "bron": "",
+   "fx": true
+  },
+  {
+   "club": "qpr",
+   "tegen": "Millwall",
+   "comp": "Championship",
+   "aftrap": "2027-02-06",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Verkoopinfo volgt: de club heeft de kaartverkoop voor deze wedstrijd nog niet bekendgemaakt. Aanvangstijd nog niet bevestigd.",
+   "bron": "",
+   "fx": true
+  },
+  {
+   "club": "charlton",
+   "tegen": "Wolverhampton Wanderers",
+   "comp": "Championship",
+   "aftrap": "2027-02-06",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Verkoopinfo volgt: de club heeft de kaartverkoop voor deze wedstrijd nog niet bekendgemaakt. Aanvangstijd nog niet bevestigd.",
+   "bron": "",
+   "fx": true
+  },
+  {
+   "club": "wrexham",
+   "tegen": "Lincoln City",
+   "comp": "Championship",
+   "aftrap": "2027-02-06",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Verkoopinfo volgt: de club heeft de kaartverkoop voor deze wedstrijd nog niet bekendgemaakt. Aanvangstijd nog niet bevestigd.",
+   "bron": "",
+   "fx": true
+  },
+  {
+   "club": "cardiff",
+   "tegen": "Norwich City",
+   "comp": "Championship",
+   "aftrap": "2027-02-06",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Verkoopinfo volgt: de club heeft de kaartverkoop voor deze wedstrijd nog niet bekendgemaakt. Aanvangstijd nog niet bevestigd.",
+   "bron": "",
+   "fx": true
+  },
+  {
+   "club": "birmingham",
+   "tegen": "Stoke City",
+   "comp": "Championship",
+   "aftrap": "2027-02-06",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Verkoopinfo volgt: de club heeft de kaartverkoop voor deze wedstrijd nog niet bekendgemaakt. Aanvangstijd nog niet bevestigd.",
+   "bron": "",
+   "fx": true
+  },
+  {
+   "club": "blackburn",
+   "tegen": "Burnley",
+   "comp": "Championship",
+   "aftrap": "2027-02-07",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Verkoopinfo volgt: de club heeft de kaartverkoop voor deze wedstrijd nog niet bekendgemaakt. Aanvangstijd nog niet bevestigd.",
+   "bron": "",
+   "fx": true
+  },
+  {
+   "club": "birmingham",
+   "tegen": "Derby County",
+   "comp": "Championship",
+   "aftrap": "2027-02-12",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Verkoopinfo volgt: de club heeft de kaartverkoop voor deze wedstrijd nog niet bekendgemaakt. Aanvangstijd nog niet bevestigd.",
+   "bron": "",
+   "fx": true
+  },
+  {
+   "club": "bristol-city",
+   "tegen": "Southampton",
+   "comp": "Championship",
+   "aftrap": "2027-02-13",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Verkoopinfo volgt: de club heeft de kaartverkoop voor deze wedstrijd nog niet bekendgemaakt. Aanvangstijd nog niet bevestigd.",
+   "bron": "",
+   "fx": true
+  },
+  {
+   "club": "qpr",
+   "tegen": "West Bromwich Albion",
+   "comp": "Championship",
+   "aftrap": "2027-02-13",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Verkoopinfo volgt: de club heeft de kaartverkoop voor deze wedstrijd nog niet bekendgemaakt. Aanvangstijd nog niet bevestigd.",
+   "bron": "",
+   "fx": true
+  },
+  {
+   "club": "norwich",
+   "tegen": "Middlesbrough",
+   "comp": "Championship",
+   "aftrap": "2027-02-13",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Verkoopinfo volgt: de club heeft de kaartverkoop voor deze wedstrijd nog niet bekendgemaakt. Aanvangstijd nog niet bevestigd.",
+   "bron": "",
+   "fx": true
+  },
+  {
+   "club": "wolves",
+   "tegen": "Sheffield United",
+   "comp": "Championship",
+   "aftrap": "2027-02-13",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Verkoopinfo volgt: de club heeft de kaartverkoop voor deze wedstrijd nog niet bekendgemaakt. Aanvangstijd nog niet bevestigd.",
+   "bron": "",
+   "fx": true
+  },
+  {
+   "club": "stoke",
+   "tegen": "Watford",
+   "comp": "Championship",
+   "aftrap": "2027-02-13",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Verkoopinfo volgt: de club heeft de kaartverkoop voor deze wedstrijd nog niet bekendgemaakt. Aanvangstijd nog niet bevestigd.",
+   "bron": "",
+   "fx": true
+  },
+  {
+   "club": "wrexham",
+   "tegen": "West Ham United",
+   "comp": "Championship",
+   "aftrap": "2027-02-13",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Verkoopinfo volgt: de club heeft de kaartverkoop voor deze wedstrijd nog niet bekendgemaakt. Aanvangstijd nog niet bevestigd.",
+   "bron": "",
+   "fx": true
+  },
+  {
+   "club": "burnley",
+   "tegen": "Swansea City",
+   "comp": "Championship",
+   "aftrap": "2027-02-13",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Verkoopinfo volgt: de club heeft de kaartverkoop voor deze wedstrijd nog niet bekendgemaakt. Aanvangstijd nog niet bevestigd.",
+   "bron": "",
+   "fx": true
+  },
+  {
+   "club": "portsmouth",
+   "tegen": "Charlton Athletic",
+   "comp": "Championship",
+   "aftrap": "2027-02-13",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Verkoopinfo volgt: de club heeft de kaartverkoop voor deze wedstrijd nog niet bekendgemaakt. Aanvangstijd nog niet bevestigd.",
+   "bron": "",
+   "fx": true
+  },
+  {
+   "club": "millwall",
+   "tegen": "Blackburn Rovers",
+   "comp": "Championship",
+   "aftrap": "2027-02-13",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Verkoopinfo volgt: de club heeft de kaartverkoop voor deze wedstrijd nog niet bekendgemaakt. Aanvangstijd nog niet bevestigd.",
+   "bron": "",
+   "fx": true
+  },
+  {
+   "club": "cardiff",
+   "tegen": "Bolton Wanderers",
+   "comp": "Championship",
+   "aftrap": "2027-02-14",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Verkoopinfo volgt: de club heeft de kaartverkoop voor deze wedstrijd nog niet bekendgemaakt. Aanvangstijd nog niet bevestigd.",
+   "bron": "",
+   "fx": true
+  },
+  {
+   "club": "blackburn",
+   "tegen": "Bristol City",
+   "comp": "Championship",
+   "aftrap": "2027-02-16",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Verkoopinfo volgt: de club heeft de kaartverkoop voor deze wedstrijd nog niet bekendgemaakt. Aanvangstijd nog niet bevestigd.",
+   "bron": "",
+   "fx": true
+  },
+  {
+   "club": "sheffield-united",
+   "tegen": "Portsmouth",
+   "comp": "Championship",
+   "aftrap": "2027-02-16",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Verkoopinfo volgt: de club heeft de kaartverkoop voor deze wedstrijd nog niet bekendgemaakt. Aanvangstijd nog niet bevestigd.",
+   "bron": "",
+   "fx": true
+  },
+  {
+   "club": "west-ham",
+   "tegen": "Lincoln City",
+   "comp": "Championship",
+   "aftrap": "2027-02-16",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Verkoopinfo volgt: de club heeft de kaartverkoop voor deze wedstrijd nog niet bekendgemaakt. Aanvangstijd nog niet bevestigd.",
+   "bron": "",
+   "fx": true
+  },
+  {
+   "club": "charlton",
+   "tegen": "Burnley",
+   "comp": "Championship",
+   "aftrap": "2027-02-16",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Verkoopinfo volgt: de club heeft de kaartverkoop voor deze wedstrijd nog niet bekendgemaakt. Aanvangstijd nog niet bevestigd.",
+   "bron": "",
+   "fx": true
+  },
+  {
+   "club": "preston",
+   "tegen": "Birmingham City",
+   "comp": "Championship",
+   "aftrap": "2027-02-16",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Verkoopinfo volgt: de club heeft de kaartverkoop voor deze wedstrijd nog niet bekendgemaakt. Aanvangstijd nog niet bevestigd.",
+   "bron": "",
+   "fx": true
+  },
+  {
+   "club": "west-brom",
+   "tegen": "Wrexham",
+   "comp": "Championship",
+   "aftrap": "2027-02-16",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Verkoopinfo volgt: de club heeft de kaartverkoop voor deze wedstrijd nog niet bekendgemaakt. Aanvangstijd nog niet bevestigd.",
+   "bron": "",
+   "fx": true
+  },
+  {
+   "club": "derby",
+   "tegen": "Queens Park Rangers",
+   "comp": "Championship",
+   "aftrap": "2027-02-16",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Verkoopinfo volgt: de club heeft de kaartverkoop voor deze wedstrijd nog niet bekendgemaakt. Aanvangstijd nog niet bevestigd.",
+   "bron": "",
+   "fx": true
+  },
+  {
+   "club": "middlesbrough",
+   "tegen": "Stoke City",
+   "comp": "Championship",
+   "aftrap": "2027-02-16",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Verkoopinfo volgt: de club heeft de kaartverkoop voor deze wedstrijd nog niet bekendgemaakt. Aanvangstijd nog niet bevestigd.",
+   "bron": "",
+   "fx": true
+  },
+  {
+   "club": "watford",
+   "tegen": "Cardiff City",
+   "comp": "Championship",
+   "aftrap": "2027-02-17",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Verkoopinfo volgt: de club heeft de kaartverkoop voor deze wedstrijd nog niet bekendgemaakt. Aanvangstijd nog niet bevestigd.",
+   "bron": "",
+   "fx": true
+  },
+  {
+   "club": "bolton",
+   "tegen": "Wolverhampton Wanderers",
+   "comp": "Championship",
+   "aftrap": "2027-02-17",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Verkoopinfo volgt: de club heeft de kaartverkoop voor deze wedstrijd nog niet bekendgemaakt. Aanvangstijd nog niet bevestigd.",
+   "bron": "",
+   "fx": true
+  },
+  {
+   "club": "southampton",
+   "tegen": "Norwich City",
+   "comp": "Championship",
+   "aftrap": "2027-02-17",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Verkoopinfo volgt: de club heeft de kaartverkoop voor deze wedstrijd nog niet bekendgemaakt. Aanvangstijd nog niet bevestigd.",
+   "bron": "",
+   "fx": true
+  },
+  {
+   "club": "middlesbrough",
+   "tegen": "Birmingham City",
+   "comp": "Championship",
+   "aftrap": "2027-02-19",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Verkoopinfo volgt: de club heeft de kaartverkoop voor deze wedstrijd nog niet bekendgemaakt. Aanvangstijd nog niet bevestigd.",
+   "bron": "",
+   "fx": true
+  },
+  {
+   "club": "southampton",
+   "tegen": "Wrexham",
+   "comp": "Championship",
+   "aftrap": "2027-02-20",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Verkoopinfo volgt: de club heeft de kaartverkoop voor deze wedstrijd nog niet bekendgemaakt. Aanvangstijd nog niet bevestigd.",
+   "bron": "",
+   "fx": true
+  },
+  {
+   "club": "charlton",
+   "tegen": "Cardiff City",
+   "comp": "Championship",
+   "aftrap": "2027-02-20",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Verkoopinfo volgt: de club heeft de kaartverkoop voor deze wedstrijd nog niet bekendgemaakt. Aanvangstijd nog niet bevestigd.",
+   "bron": "",
+   "fx": true
+  },
+  {
+   "club": "sheffield-united",
+   "tegen": "Stoke City",
+   "comp": "Championship",
+   "aftrap": "2027-02-20",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Verkoopinfo volgt: de club heeft de kaartverkoop voor deze wedstrijd nog niet bekendgemaakt. Aanvangstijd nog niet bevestigd.",
+   "bron": "",
+   "fx": true
+  },
+  {
+   "club": "preston",
+   "tegen": "Queens Park Rangers",
+   "comp": "Championship",
+   "aftrap": "2027-02-20",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Verkoopinfo volgt: de club heeft de kaartverkoop voor deze wedstrijd nog niet bekendgemaakt. Aanvangstijd nog niet bevestigd.",
+   "bron": "",
+   "fx": true
+  },
+  {
+   "club": "derby",
+   "tegen": "Burnley",
+   "comp": "Championship",
+   "aftrap": "2027-02-20",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Verkoopinfo volgt: de club heeft de kaartverkoop voor deze wedstrijd nog niet bekendgemaakt. Aanvangstijd nog niet bevestigd.",
+   "bron": "",
+   "fx": true
+  },
+  {
+   "club": "watford",
+   "tegen": "Bristol City",
+   "comp": "Championship",
+   "aftrap": "2027-02-20",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Verkoopinfo volgt: de club heeft de kaartverkoop voor deze wedstrijd nog niet bekendgemaakt. Aanvangstijd nog niet bevestigd.",
+   "bron": "",
+   "fx": true
+  },
+  {
+   "club": "blackburn",
+   "tegen": "Portsmouth",
+   "comp": "Championship",
+   "aftrap": "2027-02-20",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Verkoopinfo volgt: de club heeft de kaartverkoop voor deze wedstrijd nog niet bekendgemaakt. Aanvangstijd nog niet bevestigd.",
+   "bron": "",
+   "fx": true
+  },
+  {
+   "club": "bolton",
+   "tegen": "Norwich City",
+   "comp": "Championship",
+   "aftrap": "2027-02-20",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Verkoopinfo volgt: de club heeft de kaartverkoop voor deze wedstrijd nog niet bekendgemaakt. Aanvangstijd nog niet bevestigd.",
+   "bron": "",
+   "fx": true
+  },
+  {
+   "club": "west-brom",
+   "tegen": "Wolverhampton Wanderers",
+   "comp": "Championship",
+   "aftrap": "2027-02-20",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Verkoopinfo volgt: de club heeft de kaartverkoop voor deze wedstrijd nog niet bekendgemaakt. Aanvangstijd nog niet bevestigd.",
+   "bron": "",
+   "fx": true
+  },
+  {
+   "club": "west-ham",
+   "tegen": "Millwall",
+   "comp": "Championship",
+   "aftrap": "2027-02-21",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Verkoopinfo volgt: de club heeft de kaartverkoop voor deze wedstrijd nog niet bekendgemaakt. Aanvangstijd nog niet bevestigd.",
+   "bron": "",
+   "fx": true
+  },
+  {
+   "club": "birmingham",
+   "tegen": "West Bromwich Albion",
+   "comp": "Championship",
+   "aftrap": "2027-02-26",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Verkoopinfo volgt: de club heeft de kaartverkoop voor deze wedstrijd nog niet bekendgemaakt. Aanvangstijd nog niet bevestigd.",
+   "bron": "",
+   "fx": true
+  },
+  {
+   "club": "qpr",
+   "tegen": "West Ham United",
+   "comp": "Championship",
+   "aftrap": "2027-02-27",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Verkoopinfo volgt: de club heeft de kaartverkoop voor deze wedstrijd nog niet bekendgemaakt. Aanvangstijd nog niet bevestigd.",
+   "bron": "",
+   "fx": true
+  },
+  {
+   "club": "stoke",
+   "tegen": "Bolton Wanderers",
+   "comp": "Championship",
+   "aftrap": "2027-02-27",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Verkoopinfo volgt: de club heeft de kaartverkoop voor deze wedstrijd nog niet bekendgemaakt. Aanvangstijd nog niet bevestigd.",
+   "bron": "",
+   "fx": true
+  },
+  {
+   "club": "norwich",
+   "tegen": "Swansea City",
+   "comp": "Championship",
+   "aftrap": "2027-02-27",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Verkoopinfo volgt: de club heeft de kaartverkoop voor deze wedstrijd nog niet bekendgemaakt. Aanvangstijd nog niet bevestigd.",
+   "bron": "",
+   "fx": true
+  },
+  {
+   "club": "wrexham",
+   "tegen": "Derby County",
+   "comp": "Championship",
+   "aftrap": "2027-02-27",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Verkoopinfo volgt: de club heeft de kaartverkoop voor deze wedstrijd nog niet bekendgemaakt. Aanvangstijd nog niet bevestigd.",
+   "bron": "",
+   "fx": true
+  },
+  {
+   "club": "wolves",
+   "tegen": "Middlesbrough",
+   "comp": "Championship",
+   "aftrap": "2027-02-27",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Verkoopinfo volgt: de club heeft de kaartverkoop voor deze wedstrijd nog niet bekendgemaakt. Aanvangstijd nog niet bevestigd.",
+   "bron": "",
+   "fx": true
+  },
+  {
+   "club": "bristol-city",
+   "tegen": "Charlton Athletic",
+   "comp": "Championship",
+   "aftrap": "2027-02-27",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Verkoopinfo volgt: de club heeft de kaartverkoop voor deze wedstrijd nog niet bekendgemaakt. Aanvangstijd nog niet bevestigd.",
+   "bron": "",
+   "fx": true
+  },
+  {
+   "club": "burnley",
+   "tegen": "Watford",
+   "comp": "Championship",
+   "aftrap": "2027-02-27",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Verkoopinfo volgt: de club heeft de kaartverkoop voor deze wedstrijd nog niet bekendgemaakt. Aanvangstijd nog niet bevestigd.",
+   "bron": "",
+   "fx": true
+  },
+  {
+   "club": "cardiff",
+   "tegen": "Blackburn Rovers",
+   "comp": "Championship",
+   "aftrap": "2027-02-27",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Verkoopinfo volgt: de club heeft de kaartverkoop voor deze wedstrijd nog niet bekendgemaakt. Aanvangstijd nog niet bevestigd.",
+   "bron": "",
+   "fx": true
+  },
+  {
+   "club": "millwall",
+   "tegen": "Preston North End",
+   "comp": "Championship",
+   "aftrap": "2027-02-27",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Verkoopinfo volgt: de club heeft de kaartverkoop voor deze wedstrijd nog niet bekendgemaakt. Aanvangstijd nog niet bevestigd.",
+   "bron": "",
+   "fx": true
+  },
+  {
+   "club": "portsmouth",
+   "tegen": "Southampton",
+   "comp": "Championship",
+   "aftrap": "2027-02-28",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Verkoopinfo volgt: de club heeft de kaartverkoop voor deze wedstrijd nog niet bekendgemaakt. Aanvangstijd nog niet bevestigd.",
+   "bron": "",
+   "fx": true
+  },
+  {
    "club": "bayern",
    "tegen": "Werder Bremen",
    "comp": "Bundesliga",
@@ -9496,18 +12009,6 @@
   },
   {
    "club": "acf-fiorentina",
-   "tegen": "Bologna",
-   "comp": "Serie A",
-   "aftrap": "2026-12-20T12:30",
-   "fases": [],
-   "nu": false,
-   "info": true,
-   "noot": "Verkoopinfo volgt: de club heeft de kaartverkoop voor deze wedstrijd nog niet bekendgemaakt.",
-   "bron": "",
-   "fx": true
-  },
-  {
-   "club": "acf-fiorentina",
    "tegen": "SS Lazio",
    "comp": "Serie A",
    "aftrap": "2027-01-02T15:00",
@@ -9615,8 +12116,32 @@
    "fx": true
   },
   {
+   "club": "inter",
+   "tegen": "Venezia FC",
+   "comp": "Serie A",
+   "aftrap": "2027-01-24",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Verkoopinfo volgt: de club heeft de kaartverkoop voor deze wedstrijd nog niet bekendgemaakt. Aanvangstijd nog niet bevestigd.",
+   "bron": "",
+   "fx": true
+  },
+  {
    "club": "acf-fiorentina",
    "tegen": "US Sassuolo",
+   "comp": "Serie A",
+   "aftrap": "2027-01-24",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Verkoopinfo volgt: de club heeft de kaartverkoop voor deze wedstrijd nog niet bekendgemaakt. Aanvangstijd nog niet bevestigd.",
+   "bron": "",
+   "fx": true
+  },
+  {
+   "club": "monza",
+   "tegen": "SS Lazio",
    "comp": "Serie A",
    "aftrap": "2027-01-24",
    "fases": [],
@@ -10175,6 +12700,18 @@
    "nu": false,
    "info": true,
    "noot": "Verkoopinfo volgt: de club heeft de kaartverkoop voor deze wedstrijd nog niet bekendgemaakt. Aanvangstijd nog niet bevestigd.",
+   "bron": "",
+   "fx": true
+  },
+  {
+   "club": "psg",
+   "tegen": "RC Lens",
+   "comp": "Ligue 1",
+   "aftrap": "2027-02-28T20:45",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Verkoopinfo volgt: de club heeft de kaartverkoop voor deze wedstrijd nog niet bekendgemaakt.",
    "bron": "",
    "fx": true
   },
@@ -11355,7 +13892,7 @@
    ]
   ]
  },
- "bijgewerkt": "2026-12-15",
+ "bijgewerkt": "2026-12-16",
  "SCHATTING": {
   "union": {
    "n": 1,
@@ -11368,12 +13905,6 @@
    "mediaan": 20,
    "min": 20,
    "max": 20
-  },
-  "leverkusen": {
-   "n": 7,
-   "mediaan": 58,
-   "min": 15,
-   "max": 96
   },
   "feyenoord": {
    "n": 3,
@@ -11399,6 +13930,12 @@
    "min": 19,
    "max": 19
   },
+  "fortuna": {
+   "n": 1,
+   "mediaan": 31,
+   "min": 31,
+   "max": 31
+  },
   "excelsior": {
    "n": 1,
    "mediaan": 31,
@@ -11422,6 +13959,12 @@
    "mediaan": 11,
    "min": 11,
    "max": 11
+  },
+  "leverkusen": {
+   "n": 7,
+   "mediaan": 58,
+   "min": 15,
+   "max": 96
   },
   "brentford": {
    "n": 3,
@@ -11490,7 +14033,7 @@
    "max": 85
   },
   "mancity": {
-   "n": 4,
+   "n": 3,
    "mediaan": 49,
    "min": 20,
    "max": 73
@@ -11536,6 +14079,12 @@
    "mediaan": 32,
    "min": 31,
    "max": 48
+  },
+  "inter": {
+   "n": 1,
+   "mediaan": 38,
+   "min": 38,
+   "max": 38
   },
   "hsv": {
    "n": 3,

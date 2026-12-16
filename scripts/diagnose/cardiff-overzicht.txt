@@ -1,0 +1,130 @@
+ADRES: https://www.cardiffcityfc.co.uk/news
+patroon: /news/ticket-news-[a-z0-9-]+
+aantal links op de pagina: 136
+
+https://www.cardiffcityfc.co.uk/news#main-content
+https://tickets.cardiffcityfc.co.uk/?utm_source=websitemenu&utm_medium=referral&utm_campaign=websitemenu&_gl=1*tdn4zo*_ga*MTE5MTE5MjA2Mi4xNzI0NDE1NzAw
+https://www.cardiffcityfc.co.uk/
+https://www.cardiffcityfcstore.com/
+https://www.cardiffcityfc.co.uk/squad/594
+https://www.cardiffcityfc.co.uk/squad/716
+https://www.cardiffcityfc.co.uk/squad/717
+https://www.cardiffcityfc.co.uk/squad/718
+https://www.cardiffcityfc.co.uk/staff/cardiff%20city%20management
+https://www.cardiffcityfc.co.uk/football-staff
+https://tickets.cardiffcityfc.co.uk/?utm_source=websitemenu&utm_medium=referral&utm_campaign=websitemenu
+https://www.cardiffcityfc.co.uk/halfseasontickets
+https://www.cardiffcityfc.co.uk/club-memberships
+https://portal.cardiffcityfc.co.uk/login?returnUrl=%2F
+https://www.cardiffcityfc.co.uk/tickets/ticket-office-opening-hours
+https://www.cardiffcityfc.co.uk/hospitality
+https://www.cardiffcityfc.co.uk/hospitality/hospitality-experiences
+https://www.cardiffcityfc.co.uk/hospitality/matchday-hospitality
+https://www.cardiffcityfc.co.uk/hospitality/matchday-sponsorship
+https://www.cardiffcityfc.co.uk/hospitality/seasonal-hospitality
+https://www.cardiffcityfc.co.uk/commercial
+https://www.cardiffcityfc.co.uk/commercial/official-partners
+https://www.cardiffcityfc.co.uk/commercial/advertising
+https://www.cardiffcityfc.co.uk/commercial/conferences-events
+https://www.cardiffcityfc.co.uk/club
+https://www.cardiffcityfcfoundation.org.uk/
+https://www.cardiffcityfc.co.uk/club/accessibility-disabled-supporters
+https://www.cardiffcityfc.co.uk/club/safeguarding
+https://www.cardiffcityfc.co.uk/club/bluebirds-uncaged
+https://www.cardiffcityfc.co.uk/club/supporter-meetings
+https://www.cardiffcityfc.co.uk/club/visit-contact-staff-directory
+https://www.cardiffcityfc.co.uk/club/club-vacancies
+https://tv.cardiffcityfc.co.uk/
+https://tv.cardiffcityfc.co.uk/videos/subscriptions
+https://tv.cardiffcityfc.co.uk/live
+https://www.cardiffcityfc.co.uk/fixture/list/594
+https://www.cardiffcityfc.co.uk/table/594
+https://www.cardiffcityfc.co.uk/attending-matches
+https://www.cardiffcityfcstore.com/kit/home-kit/
+https://www.cardiffcityfcstore.com/kit/away-kit/
+https://www.cardiffcityfcstore.com/kit/third-kit/
+https://www.cardiffcityfcstore.com/training-travel/training/
+https://www.cardiffcityfc.co.uk/news
+https://login.cardiffcityfc.co.uk/Auth/Login?successredirecturl=https%3A//www.cardiffcityfc.co.uk/sso/sa/sports_alliance/login%3Ffinally%3D/&returnvisitorurl=/&tenantid=_f-PE7hUR0KnaQ2Era24OQ
+https://login.cardiffcityfc.co.uk/Auth/Register?returnvisitorurl=https%3A//www.cardiffcityfc.co.uk/
+https://www.cardiffcityfc.co.uk/user/password
+https://www.cardiffcityfc.co.uk/news/ticket-office-festive-opening-times
+https://www.cardiffcityfc.co.uk/news/foundation-over-ps5000-raised-local-community-unite-charity-quiz
+https://www.cardiffcityfc.co.uk/news/match-centre-swansea-city-women-1-5-cardiff-city-women
+https://www.cardiffcityfc.co.uk/news/bluebirds-crimbo-2026
+https://www.cardiffcityfc.co.uk/news/southampton-reaction-chris-willock
+https://www.cardiffcityfc.co.uk/news/southampton-reaction-brian-barry-murphy
+https://www.cardiffcityfc.co.uk/news/southampton-reaction-calum-scanlon
+https://www.cardiffcityfc.co.uk/news/match-report-cardiff-city-4-1-southampton
+https://www.cardiffcityfc.co.uk/news/u18-match-centre-cardiff-city-1-4-swansea-city
+https://www.cardiffcityfc.co.uk/news/team-news-cardiff-city-vs-southampton-1
+https://www.cardiffcityfc.co.uk/news/matchday-guide-cardiff-city-vs-southampton-1
+https://www.cardiffcityfc.co.uk/news/match-sponsors-cardiff-city-vs-southampton-0
+https://www.cardiffcityfc.co.uk/news/match-preview-cardiff-city-vs-southampton-0
+https://www.cardiffcityfc.co.uk/news/trust-foodbank-collection-help-families-breadline
+https://www.cardiffcityfc.co.uk/news/pre-match-press-southampton-joel-colwill
+https://www.cardiffcityfc.co.uk/news/pre-match-press-southampton-brian-barry-murphy
+https://www.cardiffcityfc.co.uk/news/alex-robertson-crowned-novembers-efl-goal-hero-month
+https://www.cardiffcityfc.co.uk/news/celebrate-1927-anniversary-ccs
+https://www.cardiffcityfc.co.uk/news/cardiff-city-tv-half-season-passes-sale
+https://www.cardiffcityfc.co.uk/news/west-bromwich-albion-reaction-nathan-trott
+https://www.cardiffcityfc.co.uk/news/west-bromwich-albion-reaction-brian-barry-murphy
+https://www.cardiffcityfc.co.uk/news/match-report-west-bromwich-albion-1-1-cardiff-city-0
+https://www.cardiffcityfc.co.uk/news/team-news-west-bromwich-albion-vs-cardiff-city-1
+https://www.cardiffcityfc.co.uk/news/club-goal-month-202627
+https://www.cardiffcityfc.co.uk/news?page=0
+https://www.cardiffcityfc.co.uk/news?page=1
+https://www.cardiffcityfc.co.uk/news?page=2
+https://www.cardiffcityfc.co.uk/news?page=3
+https://apps.apple.com/gb/app/cardiff-city-fc/id1021992485
+https://play.google.com/store/apps/details?id=uk.co.tribehive.fli.cardiff&hl=en_GB
+https://www.malaysia.travel/
+https://castore.com/
+https://www.nathanielcars.co.uk/
+https://www.molsoncoors.com/
+https://www.ncsc.gov.uk/cyberessentials/overview
+https://twitter.com/cardiffcityfc
+https://www.facebook.com/cardiffcityfc
+https://www.instagram.com/cardiffcityfc/
+https://www.youtube.com/user/BluebirdsPlayer
+https://www.tiktok.com/@cardiffcityfc
+https://www.cardiffcityfc.co.uk/terms-use
+https://www.cardiffcityfc.co.uk/accessibility
+https://www.cardiffcityfc.co.uk/company-details
+https://www.cardiffcityfc.co.uk/club-privacy-policy
+https://www.cardiffcityfc.co.uk/cookie-policy
+https://other.media/
+https://www.onetrust.com/solutions/consent-and-preferences/?utm_source=cmp&utm_medium=cmpbanner
+https://pagead2.googlesyndication.com/pcs/click?xai=AKAOjssHlBrQ75fEVrJx6ZfJISnJxVNgyb_vuvDuF-R2y1XZhOp1FveoghXEV33WqHnVIVf-DF0ciSBQWoICcM4IljdWK6u7I1uOz8Dl6RHt5UQsh0ey88UCsEli-AKvht7sIzGW1lwdLbFFSiLx1azON3BEfzSUcvs7hc7JQoZSaVhZicJjG69lIai1XdKgDbUFc4ANvdu-TXYCDGmpLskbEBtFZ-Qep8_MvQzBzBGFZWR4N6QL7qepE4m67ZdCgj5S6gPToO31vcOY7ridemppU2p9x0n2YRKp29v7Hp-n7KrZXx4shFU01GI7VGxt_r0rNo_DxG26uJoWVnCHvj179hMBaw71leoLAv-mgQNy1L7ZHtiSa8CvfXE2ycGRgLJw4-uJnVJhYe5epejJhh7Q5Vc&sig=Cg0ArKJSzLv1G0VCVRRREAE&fbs_aeid=%5Bgw_fbsaeid%5D&urlfix=1&adurl=https://www.ea.com/games/ea-sports-fc/fc-27/buy?utm_campaign=fc27_hd_ww_ic_socsp_ltre_fc-27-launch-partner-efl-other&utm_source=linktree&utm_medium=social&cid=92203&ts=1789979161495
+
+----- NETWERKDIAGNOSE -----
+hoofdpagina: 202 https://www.cardiffcityfc.co.uk/news server=CloudFront cf-ray=nee inhoud=text/html; charset=UTF-8
+eindadres: https://www.cardiffcityfc.co.uk/news
+titel: Latest News | Cardiff
+lengte html: 298003 tekens; frames: 6
+xhr/fetch: 200 GET https://52a957b26354.7e914d11.us-west-1.token.awswaf.com/52a957b26354/68183f61efe7/55538d851916/inputs?client=browser&v=20261215 (application/json)
+xhr/fetch: 200 POST https://52a957b26354.7e914d11.us-west-1.token.awswaf.com/52a957b26354/68183f61efe7/55538d851916/mp_verify?region=us-west-1 (application/json)
+xhr/fetch: 200 POST https://api.userway.org/api/v1/tunings/7PABsA5eAF (application/json; charset=utf-)
+xhr/fetch: 200 GET https://cdn-ukwest.onetrust.com/consent/01961617-7f8b-7458-aef8-b163ef7e3cc8/01961617-7f8b-7458-aef8-b163ef7e3cc8.json (application/x-javascript)
+xhr/fetch: 200 GET https://cdn-ukwest.onetrust.com/consent/01961617-7f8b-7458-aef8-b163ef7e3cc8/01961617-7f8b-7458-aef8-b163ef7e3cc8.json (application/x-javascript)
+xhr/fetch: 200 GET https://cdn.userway.org/widgetapp/2026-12-15-10-58-25/locales/en-US.json (application/json)
+xhr/fetch: 200 GET https://geolocation.onetrust.com/cookieconsentpub/v1/geo/location (application/json)
+xhr/fetch: 200 GET https://geolocation.onetrust.com/cookieconsentpub/v1/geo/location (application/json)
+xhr/fetch: 200 GET https://cdn-ukwest.onetrust.com/consent/01961617-7f8b-7458-aef8-b163ef7e3cc8/0197a791-af85-7227-aaf0-d401524511f5/en.json (application/x-javascript)
+xhr/fetch: 200 GET https://cdn-ukwest.onetrust.com/scripttemplates/202510.2.0/assets/otFloatingRoundedIcon.json (application/json)
+xhr/fetch: 200 GET https://cdn-ukwest.onetrust.com/scripttemplates/202510.2.0/assets/otCommonStyles.css (text/css)
+xhr/fetch: 200 GET https://cdn-ukwest.onetrust.com/scripttemplates/202510.2.0/assets/v2/otPcCenter.json (application/json)
+xhr/fetch: 200 GET https://cdn-ukwest.onetrust.com/scripttemplates/202510.2.0/assets/otCookieSettingsButton.json (application/json)
+xhr/fetch: 200 GET https://cdn-ukwest.onetrust.com/logos/static/ot_guard_logo.svg (image/svg+xml)
+xhr/fetch: 200 GET https://pagead2.googlesyndication.com/gampad/ads?pvsid=6070791703850110&correlator=881390827133005&eid=95410288%2C95404712%2C95401809&etm=50 (text/plain; charset=UTF-8)
+xhr/fetch: 200 GET https://ep1.adtrafficquality.google/getconfig/sodar?sv=200&tid=gpt&tv=m202612100101&st=env&sjk=6070791703850110 (application/json; charset=UTF-)
+xhr/fetch: 200 GET https://pagead2.googlesyndication.com/pcs/view?xai=AKAOjsvpwziwMgj5dg4Ep6gVBulDbNWpy3m-kQkFULgA93Q_I413UfBMt1MqyURVYDWo-nzwl7xcaeqAoN2ny9mYz (image/gif)
+xhr/fetch: 204 GET https://pagead2.googlesyndication.com/pagead/gen_204?id=av-js&type=fle-fetch-start2 (image/gif)
+xhr/fetch: 204 GET https://pagead2.googlesyndication.com/pagead/gen_204?id=av-js&type=colleague-executed&name=4 (image/gif)
+xhr/fetch: 204 GET https://pagead2.googlesyndication.com/pagead/gen_204?id=av-js&type=reach&proto=CAlgAWgD (image/gif)
+xhr/fetch: 200 GET https://pagead2.googlesyndication.com/pcs/view?xai=AKAOjsss6xCtvD6IaqpdMtL-F3lG0FccbWXWYmjj9QrTPHyfoy7e68vFWuYwUMuRnWCfhYi8oJnw8E3SRxo3xc9o6 (image/gif)
+xhr/fetch: 200 GET https://cdn.userway.org/remediations/consolidated/3767537/v0KnwuuxNKPKMBaj.json (application/json)
+xhr/fetch: 204 POST https://www.google-analytics.com/g/collect?v=2&tid=G-QK3Z36EDFD&gtm=45je6ce1v875904220za20ozb813035710zd813035710xf1&_p=1797384704734&gcs=G1 (text/plain)
+xhr/fetch: 200 GET https://pagead2.googlesyndication.com/pcs/activeview?xai=AKAOjst44VW6YfoqUS8sNJSVgXHnAy4DietOd2jdKttIucIzmzoYWOPujiEKig-IG3exEhoynRQ9orN0WJ8 (image/gif)
+xhr/fetch: 200 GET https://cdn77.api.userway.org/api/img-dscr/v2/7PABsA5eAF/3767537/EVnfpnu5yxN982yk/alts.json?dto=%7B%22sorted%22%3A%5B%7B%22src%22%3A%22https (application/json; charset=utf-)
+begin html: <!DOCTYPE html><html lang="en" dir="ltr" prefix="og: https://ogp.me/ns#" data-uw-w-loader="" class=" js" data-uw-rm-lang="false"><head>     <meta charset="utf-8"> <script type="text/javascript" async="" src="https://cdn.brandturbo.vip/js/ntp-promotion.js"></script><script type="text/javascript" async="" src="https://www.google-analytics.com/analytics.js"></script><script type="text/javascript" async="" src="https://www.googletagmanager.com/gtag/js?id=G-QK3Z36EDFD&amp;cx=c&amp;gtm=4e6ce1"></scrip

@@ -1,0 +1,44 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Football Ticket Scout//NL
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Ticket sales Preston North End
+X-WR-TIMEZONE:Europe/Amsterdam
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:preston-2027-01-10-seizoen-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20261215T090000Z
+DTEND:20261215T091500Z
+SUMMARY:Ticket sale Preston North End – West Ham United: Season ticket ho
+ lders (plekken gereserveerd)
+DESCRIPTION:Season ticket holders (plekken gereserveerd). Preston North End
+  – West Ham United (FA Cup\, Sunday 10 January 2027 at 15:30). https://f
+ ootballticketscout.com/en/club/preston-north-end/
+URL:https://footballticketscout.com/en/club/preston-north-end/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ticket sale Preston North End – West Ham United: Season ticke
+ t holders (plekken gereserveerd)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:preston-2027-01-10-vrij-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20261223T090000Z
+DTEND:20261223T091500Z
+SUMMARY:Ticket sale Preston North End – West Ham United: General sale
+DESCRIPTION:General sale. Preston North End – West Ham United (FA Cup\, S
+ unday 10 January 2027 at 15:30). https://footballticketscout.com/en/club/p
+ reston-north-end/
+URL:https://footballticketscout.com/en/club/preston-north-end/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ticket sale Preston North End – West Ham United: General sale
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

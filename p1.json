@@ -128,10 +128,6 @@
    "camref": "1110l3vRQ2",
    "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fla-liga%2Ffc-barcelona-vs-malaga-cf"
   },
-  "bayern|2027-01-13": {
-   "camref": "1110l3vRQ2",
-   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fbundesliga%2Ffc-bayern-munich-vs-bayer-04-leverkusen"
-  },
   "bayern|2027-01-27": {
    "camref": "1110l3vRQ2",
    "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fchampions-league%2Ffc-bayern-munich-vs-real-betis"
@@ -247,10 +243,6 @@
   "chelsea|2027-02-20": {
    "camref": "1110l3vRQ2",
    "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fpremier-league%2Fchelsea-vs-ipswich-town"
-  },
-  "crystal-palace|2026-12-27": {
-   "camref": "1110l3vRQ2",
-   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fpremier-league%2Fcrystal-palace-vs-arsenal"
   },
   "crystal-palace|2026-12-30": {
    "camref": "1110l3vRQ2",
@@ -428,6 +420,10 @@
    "camref": "1110l3vRQ2",
    "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fchampions-league%2Ffc-internazionale-milano-vs-liverpool"
   },
+  "inter|2027-01-23": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fserie-a%2Ffc-internazionale-milano-vs-venezia"
+  },
   "inter|2027-01-24": {
    "camref": "1110l3vRQ2",
    "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fserie-a%2Ffc-internazionale-milano-vs-venezia"
@@ -600,10 +596,6 @@
    "camref": "1110l3vRQ2",
    "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fligue-1%2Folympique-lyonnais-vs-toulouse"
   },
-  "mancity|2026-12-15": {
-   "camref": "1110l3vRQ2",
-   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fcarabao-cup%2Fmanchester-city-vs-bradford-city"
-  },
   "mancity|2026-12-19": {
    "camref": "1110l3vRQ2",
    "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fpremier-league%2Fmanchester-city-vs-hull-city"
@@ -704,6 +696,30 @@
    "camref": "1110l3vRQ2",
    "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fserie-a%2Fac-milan-vs-genoa"
   },
+  "millwall|2026-12-29": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fchampionship%2Fmillwall-fc-vs-portsmouth"
+  },
+  "millwall|2027-01-01": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fchampionship%2Fmillwall-fc-vs-wolverhampton-wanderers"
+  },
+  "millwall|2027-01-26": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fchampionship%2Fmillwall-fc-vs-birmingham-city"
+  },
+  "millwall|2027-01-30": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fchampionship%2Fmillwall-fc-vs-west-bromwich-albion"
+  },
+  "millwall|2027-02-13": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fchampionship%2Fmillwall-fc-vs-blackburn-rovers"
+  },
+  "millwall|2027-02-27": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fchampionship%2Fmillwall-fc-vs-preston-north-end"
+  },
   "monza|2027-01-02": {
    "camref": "1110l3vRQ2",
    "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fserie-a%2Fac-monza-vs-ac-milan"
@@ -713,6 +729,10 @@
    "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fserie-a%2Fas-monza-vs-frosinone"
   },
   "monza|2027-01-24": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fserie-a%2Fac-monza-vs-lazio-roma"
+  },
+  "monza|2027-01-25": {
    "camref": "1110l3vRQ2",
    "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fserie-a%2Fac-monza-vs-lazio-roma"
   },
@@ -880,7 +900,7 @@
    "camref": "1110l3vRQ2",
    "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fcoppa-italia%2Fas-roma-vs-hellas-verona"
   },
-  "roma|2027-01-24": {
+  "roma|2027-01-23": {
    "camref": "1110l3vRQ2",
    "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fserie-a%2Fas-roma-vs-udinese"
   },
@@ -955,6 +975,34 @@
   "sevilla|2027-05-23": {
    "camref": "1110l3vRQ2",
    "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fla-liga%2Fsevilla-vs-getafe"
+  },
+  "southampton|2026-12-19": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fchampionship%2Fsouthampton-vs-blackburn-rovers"
+  },
+  "southampton|2026-12-29": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fchampionship%2Fsouthampton-vs-west-ham-united"
+  },
+  "southampton|2027-01-01": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fchampionship%2Fsouthampton-vs-cardiff-city"
+  },
+  "southampton|2027-01-26": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fchampionship%2Fsouthampton-vs-west-bromwich-albion"
+  },
+  "southampton|2027-01-30": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fchampionship%2Fsouthampton-vs-preston-north-end"
+  },
+  "southampton|2027-02-17": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fchampionship%2Fsouthampton-vs-norwich-city"
+  },
+  "southampton|2027-02-20": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fchampionship%2Fsouthampton-vs-wrexham"
   },
   "sporting|2026-12-16": {
    "camref": "1110l3vRQ2",
@@ -1095,6 +1143,26 @@
   "venezia|2027-05-23": {
    "camref": "1110l3vRQ2",
    "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fserie-a%2Fvenezia-fc-vs-ac-milan"
+  },
+  "west-ham|2026-12-26": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fchampionship%2Fwest-ham-united-vs-norwich-city"
+  },
+  "west-ham|2027-01-15": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fchampionship%2Fwest-ham-united-vs-swansea-city"
+  },
+  "west-ham|2027-01-27": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fchampionship%2Fwest-ham-united-vs-cardiff-city"
+  },
+  "west-ham|2027-01-30": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fchampionship%2Fwest-ham-united-vs-blackburn-rovers"
+  },
+  "west-ham|2027-02-16": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fchampionship%2Fwest-ham-united-vs-lincoln-city"
   }
  },
  "nl": {
@@ -1350,10 +1418,6 @@
    "camref": "1110l3vRQ2",
    "dest": "https%3A%2F%2Fwww.p1travel.com%2Fnl%2Ffootball%2Fpremier-league%2Fchelsea-vs-ipswich-town"
   },
-  "crystal-palace|2026-12-27": {
-   "camref": "1110l3vRQ2",
-   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fnl%2Ffootball%2Fpremier-league%2Fcrystal-palace-vs-arsenal"
-  },
   "crystal-palace|2026-12-30": {
    "camref": "1110l3vRQ2",
    "dest": "https%3A%2F%2Fwww.p1travel.com%2Fnl%2Ffootball%2Fpremier-league%2Fcrystal-palace-vs-bournemouth-fc"
@@ -1529,6 +1593,10 @@
   "inter|2027-01-19": {
    "camref": "1110l3vRQ2",
    "dest": "https%3A%2F%2Fwww.p1travel.com%2Fnl%2Ffootball%2Fchampions-league%2Ffc-internazionale-milano-vs-liverpool"
+  },
+  "inter|2027-01-23": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fnl%2Ffootball%2Fserie-a%2Ffc-internazionale-milano-vs-venezia"
   },
   "inter|2027-01-24": {
    "camref": "1110l3vRQ2",
@@ -1718,10 +1786,6 @@
    "camref": "1110l3vRQ2",
    "dest": "https%3A%2F%2Fwww.p1travel.com%2Fnl%2Ffootball%2Fligue-1%2Folympique-lyonnais-vs-toulouse"
   },
-  "mancity|2026-12-15": {
-   "camref": "1110l3vRQ2",
-   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fnl%2Ffootball%2Fcarabao-cup%2Fmanchester-city-vs-bradford-city"
-  },
   "mancity|2026-12-19": {
    "camref": "1110l3vRQ2",
    "dest": "https%3A%2F%2Fwww.p1travel.com%2Fnl%2Ffootball%2Fpremier-league%2Fmanchester-city-vs-hull-city"
@@ -1822,6 +1886,30 @@
    "camref": "1110l3vRQ2",
    "dest": "https%3A%2F%2Fwww.p1travel.com%2Fnl%2Ffootball%2Fserie-a%2Fac-milan-vs-genoa"
   },
+  "millwall|2026-12-29": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fnl%2Ffootball%2Fchampionship%2Fmillwall-fc-vs-portsmouth"
+  },
+  "millwall|2027-01-01": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fnl%2Ffootball%2Fchampionship%2Fmillwall-fc-vs-wolverhampton-wanderers"
+  },
+  "millwall|2027-01-26": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fnl%2Ffootball%2Fchampionship%2Fmillwall-fc-vs-birmingham-city"
+  },
+  "millwall|2027-01-30": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fnl%2Ffootball%2Fchampionship%2Fmillwall-fc-vs-west-bromwich-albion"
+  },
+  "millwall|2027-02-13": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fnl%2Ffootball%2Fchampionship%2Fmillwall-fc-vs-blackburn-rovers"
+  },
+  "millwall|2027-02-27": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fnl%2Ffootball%2Fchampionship%2Fmillwall-fc-vs-preston-north-end"
+  },
   "monza|2027-01-02": {
    "camref": "1110l3vRQ2",
    "dest": "https%3A%2F%2Fwww.p1travel.com%2Fnl%2Ffootball%2Fserie-a%2Fac-monza-vs-ac-milan"
@@ -1831,6 +1919,10 @@
    "dest": "https%3A%2F%2Fwww.p1travel.com%2Fnl%2Ffootball%2Fserie-a%2Fas-monza-vs-frosinone"
   },
   "monza|2027-01-24": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fnl%2Ffootball%2Fserie-a%2Fac-monza-vs-lazio-roma"
+  },
+  "monza|2027-01-25": {
    "camref": "1110l3vRQ2",
    "dest": "https%3A%2F%2Fwww.p1travel.com%2Fnl%2Ffootball%2Fserie-a%2Fac-monza-vs-lazio-roma"
   },
@@ -1885,6 +1977,10 @@
   "psg|2027-02-20": {
    "camref": "1110l3vRQ2",
    "dest": "https%3A%2F%2Fwww.p1travel.com%2Fnl%2Ffootball%2Fligue-1%2Fparis-saint-germain-vs-brest"
+  },
+  "psg|2027-02-28": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fnl%2Ffootball%2Fligue-1%2Fparis-saint-germain-vs-lens"
   },
   "psg|2027-03-07": {
    "camref": "1110l3vRQ2",
@@ -1994,7 +2090,7 @@
    "camref": "1110l3vRQ2",
    "dest": "https%3A%2F%2Fwww.p1travel.com%2Fnl%2Ffootball%2Fcoppa-italia%2Fas-roma-vs-hellas-verona"
   },
-  "roma|2027-01-24": {
+  "roma|2027-01-23": {
    "camref": "1110l3vRQ2",
    "dest": "https%3A%2F%2Fwww.p1travel.com%2Fnl%2Ffootball%2Fserie-a%2Fas-roma-vs-udinese"
   },
@@ -2069,6 +2165,34 @@
   "sevilla|2027-05-23": {
    "camref": "1110l3vRQ2",
    "dest": "https%3A%2F%2Fwww.p1travel.com%2Fnl%2Ffootball%2Fla-liga%2Fsevilla-vs-getafe"
+  },
+  "southampton|2026-12-19": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fnl%2Ffootball%2Fchampionship%2Fsouthampton-vs-blackburn-rovers"
+  },
+  "southampton|2026-12-29": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fnl%2Ffootball%2Fchampionship%2Fsouthampton-vs-west-ham-united"
+  },
+  "southampton|2027-01-01": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fnl%2Ffootball%2Fchampionship%2Fsouthampton-vs-cardiff-city"
+  },
+  "southampton|2027-01-26": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fnl%2Ffootball%2Fchampionship%2Fsouthampton-vs-west-bromwich-albion"
+  },
+  "southampton|2027-01-30": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fnl%2Ffootball%2Fchampionship%2Fsouthampton-vs-preston-north-end"
+  },
+  "southampton|2027-02-17": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fnl%2Ffootball%2Fchampionship%2Fsouthampton-vs-norwich-city"
+  },
+  "southampton|2027-02-20": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fnl%2Ffootball%2Fchampionship%2Fsouthampton-vs-wrexham"
   },
   "sporting|2026-12-16": {
    "camref": "1110l3vRQ2",
@@ -2209,6 +2333,26 @@
   "venezia|2027-05-23": {
    "camref": "1110l3vRQ2",
    "dest": "https%3A%2F%2Fwww.p1travel.com%2Fnl%2Ffootball%2Fserie-a%2Fvenezia-fc-vs-ac-milan"
+  },
+  "west-ham|2026-12-26": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fnl%2Ffootball%2Fchampionship%2Fwest-ham-united-vs-norwich-city"
+  },
+  "west-ham|2027-01-15": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fnl%2Ffootball%2Fchampionship%2Fwest-ham-united-vs-swansea-city"
+  },
+  "west-ham|2027-01-27": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fnl%2Ffootball%2Fchampionship%2Fwest-ham-united-vs-cardiff-city"
+  },
+  "west-ham|2027-01-30": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fnl%2Ffootball%2Fchampionship%2Fwest-ham-united-vs-blackburn-rovers"
+  },
+  "west-ham|2027-02-16": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fnl%2Ffootball%2Fchampionship%2Fwest-ham-united-vs-lincoln-city"
   }
  }
 }

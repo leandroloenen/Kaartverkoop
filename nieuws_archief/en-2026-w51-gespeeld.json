@@ -53,6 +53,19 @@
   ]
  },
  {
+  "k": "birmingham",
+  "naam": "Birmingham City",
+  "tegen": "Nottingham Forest Women",
+  "comp": "Championship",
+  "aftrap": "2026-12-16T20:00",
+  "stadion": "",
+  "stad": "",
+  "status": "Sale has started",
+  "waarom": [
+   "Available without a membership (general sale)."
+  ]
+ },
+ {
   "k": "liverpool",
   "naam": "Liverpool",
   "tegen": "Bournemouth",
@@ -177,6 +190,116 @@
   "waarom": []
  },
  {
+  "k": "west-brom",
+  "naam": "West Bromwich Albion",
+  "tegen": "Sheffield United",
+  "comp": "Championship",
+  "aftrap": "2026-12-18T21:00",
+  "stadion": "",
+  "stad": "",
+  "status": "Tickets on sale",
+  "waarom": []
+ },
+ {
+  "k": "bristol-city",
+  "naam": "Bristol City",
+  "tegen": "Cardiff City",
+  "comp": "Championship",
+  "aftrap": "2026-12-19",
+  "stadion": "",
+  "stad": "",
+  "status": "Sale info to follow",
+  "waarom": []
+ },
+ {
+  "k": "burnley",
+  "naam": "Burnley",
+  "tegen": "Stoke City",
+  "comp": "Championship",
+  "aftrap": "2026-12-19",
+  "stadion": "",
+  "stad": "",
+  "status": "Sale info to follow",
+  "waarom": []
+ },
+ {
+  "k": "derby",
+  "naam": "Derby County",
+  "tegen": "Lincoln City",
+  "comp": "Championship",
+  "aftrap": "2026-12-19",
+  "stadion": "",
+  "stad": "",
+  "status": "Sale info to follow",
+  "waarom": []
+ },
+ {
+  "k": "middlesbrough",
+  "naam": "Middlesbrough",
+  "tegen": "Portsmouth",
+  "comp": "Championship",
+  "aftrap": "2026-12-19",
+  "stadion": "",
+  "stad": "",
+  "status": "Sale info to follow",
+  "waarom": []
+ },
+ {
+  "k": "millwall",
+  "naam": "Millwall",
+  "tegen": "Charlton Athletic",
+  "comp": "Championship",
+  "aftrap": "2026-12-19",
+  "stadion": "",
+  "stad": "",
+  "status": "Sale info to follow",
+  "waarom": []
+ },
+ {
+  "k": "norwich",
+  "naam": "Norwich City",
+  "tegen": "Wolverhampton Wanderers",
+  "comp": "Championship",
+  "aftrap": "2026-12-19",
+  "stadion": "",
+  "stad": "",
+  "status": "Sale info to follow",
+  "waarom": []
+ },
+ {
+  "k": "southampton",
+  "naam": "Southampton",
+  "tegen": "Blackburn Rovers",
+  "comp": "Championship",
+  "aftrap": "2026-12-19",
+  "stadion": "",
+  "stad": "",
+  "status": "Sale info to follow",
+  "waarom": []
+ },
+ {
+  "k": "watford",
+  "naam": "Watford",
+  "tegen": "Bolton Wanderers",
+  "comp": "Championship",
+  "aftrap": "2026-12-19",
+  "stadion": "",
+  "stad": "",
+  "status": "Sale info to follow",
+  "waarom": []
+ },
+ {
+  "k": "wrexham",
+  "naam": "Wrexham",
+  "tegen": "Queens Park Rangers",
+  "comp": "Championship",
+  "aftrap": "2026-12-19",
+  "stadion": "",
+  "stad": "",
+  "status": "Sale info to follow",
+  "waarom": []
+ },
+ {
   "k": "stpauli",
   "naam": "FC St. Pauli",
   "tegen": "Hertha BSC",
@@ -204,6 +327,19 @@
   ]
  },
  {
+  "k": "birmingham",
+  "naam": "Birmingham City",
+  "tegen": "West Ham United",
+  "comp": "Championship",
+  "aftrap": "2026-12-19T13:30",
+  "stadion": "",
+  "stad": "",
+  "status": "Sale has started",
+  "waarom": [
+   "Available without a membership (general sale)."
+  ]
+ },
+ {
   "k": "brentford",
   "naam": "Brentford",
   "tegen": "Newcastle United",
@@ -215,6 +351,19 @@
   "waarom": [
    "Can be combined with Arsenal - Manchester United in Londen on Sunday 20 December.",
    "Played at Gtech Community Stadium (Londen)."
+  ]
+ },
+ {
+  "k": "swansea",
+  "naam": "Swansea City",
+  "tegen": "Preston North End",
+  "comp": "Championship",
+  "aftrap": "2026-12-19T13:30",
+  "stadion": "",
+  "stad": "",
+  "status": "Sale has started",
+  "waarom": [
+   "Available without a membership (general sale)."
   ]
  },
  {
@@ -251,7 +400,7 @@
   "aftrap": "2026-12-19T15:00",
   "stadion": "Mapei Stadium",
   "stad": "Reggio Emilia",
-  "status": "Sale starts Tuesday 15 December 2026 at 16:00",
+  "status": "Sale has started",
   "waarom": [
    "Available without a membership (general sale).",
    "Played at Mapei Stadium (Reggio Emilia)."
@@ -456,6 +605,20 @@
   ]
  },
  {
+  "k": "acf-fiorentina",
+  "naam": "ACF Fiorentina",
+  "tegen": "Bologna",
+  "comp": "Serie A",
+  "aftrap": "2026-12-20",
+  "stadion": "Stadio Artemio Franchi",
+  "stad": "Florence",
+  "status": "Sale starts Sunday 20 December 2026 at 09:00",
+  "waarom": [
+   "Available without a membership (general sale).",
+   "Played at Stadio Artemio Franchi (Florence)."
+  ]
+ },
+ {
   "k": "atalanta",
   "naam": "Atalanta",
   "tegen": "Napoli",
@@ -561,6 +724,19 @@
   "status": "Sale has started",
   "waarom": [
    "Played at Europa-Park Stadion (Freiburg)."
+  ]
+ },
+ {
+  "k": "birmingham",
+  "naam": "Birmingham City",
+  "tegen": "Nottingham Forest",
+  "comp": "Championship",
+  "aftrap": "2026-12-20T15:00",
+  "stadion": "",
+  "stad": "",
+  "status": "Sale has started",
+  "waarom": [
+   "Available without a membership (general sale)."
   ]
  },
  {

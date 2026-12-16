@@ -1,0 +1,137 @@
+ADRES: https://www.dcfc.co.uk/news
+patroon: /news/\d{4}/\d+/[a-z0-9-]*ticket[a-z0-9-]*
+aantal links op de pagina: 259
+
+https://www.dcfc.co.uk/
+https://www.dcfc.co.uk/news
+https://www.dcfc.co.uk/news?type=&archive=&category=first-team
+https://www.dcfc.co.uk/news?type=&archive=&category=derby-county-women&display=
+https://www.dcfc.co.uk/news?type=&archive=&category=academy&display=
+https://www.dcfc.co.uk/news?type=&archive=&category=dcct&display=
+https://www.dcfc.co.uk/news?type=&archive=&category=interview
+https://www.dcfc.co.uk/teams
+https://www.dcfc.co.uk/fixtures
+https://www.dcfc.co.uk/fixtures/table
+https://www.dcfc.co.uk/teams/staff
+https://www.dcfc.co.uk/fixtures?team=298
+https://www.dcfc.co.uk/fixtures/table?team=298
+https://www.dcfc.co.uk/teams/womens-first-team
+https://derbycountycommunitytrust.com/what-we-do/female-talent-pathway/
+https://www.dcfc.co.uk/fixtures?team=629&competition=&home_away=&display=
+https://www.dcfc.co.uk/fixtures?team=32&competition=&season=&home_away=&display=
+https://www.dcfc.co.uk/fixtures/table/u23
+https://www.dcfc.co.uk/teams/u21
+https://www.dcfc.co.uk/page/talent-id-programme
+https://www.dcfc.co.uk/fixtures?team=168&competition=&season=&home_away=&display=
+https://www.premierleague.com/en/other-competitions/u18/tables?competition=568&season=2025&round=L_1&matchweek=-1&ha=-1
+https://www.dcfc.co.uk/teams/u18
+javascript:;
+https://www.dcfc.co.uk/page/ownership-board
+https://www.dcfc.co.uk/page/club-directory
+https://www.dcfc.co.uk/page/club-charter
+https://www.dcfc.co.uk/page/brand-protection
+https://www.dcfc.co.uk/page/edi
+https://www.dcfc.co.uk/page/esg
+https://www.dcfc.co.uk/page/gender-pay-gap-report
+https://www.dcfc.co.uk/page/derby-county-supporting-armed-forces-covenant
+https://www.dcfc.co.uk/page/pride-park-stadium-tours
+http://www.derbycountycommunitytrust.com/
+https://www.dcfc.co.uk/page/contact-us
+https://www.dcfc.co.uk/page/jobsandcareers
+https://www.dcfc.co.uk/page/reporting-an-incident-or-concern
+https://www.dcfc.co.uk/page/safeguarding
+https://www.dcfc.co.uk/page/charity-requests-signed-items
+https://www.dcfc.co.uk/page/the-history-of-derby-county
+https://www.dcfc.co.uk/page/legacy-numbers
+https://www.dcfc.co.uk/page/derby-county-club-honours
+https://www.dcfc.co.uk/page/academy-hall-of-fame
+https://www.dcfc.co.uk/page/the-baseball-ground
+https://www.dcfc.co.uk/type/sponsors
+https://www.dcfc.co.uk/page/becoming-a-partner
+https://www.dcfc.co.uk/news#
+https://www.dcfc.co.uk/page/matchday-hub
+https://www.dcfc.co.uk/page/away-supporter-hub
+https://www.dcfc.co.uk/page/accessibility-hub
+https://www.dcfc.co.uk/page/womens-matchday-hub
+https://www.dcfc.co.uk/media/get/Pride%20Park%20Stadium%20Map.pdf
+https://www.dcfc.co.uk/page/matchday-soundtrack
+https://www.derbycountycommunitytrust.com/fundraising-and-events/matchday-experiences/sensory-room
+https://www.dcfc.co.uk/page/matchday-travel
+https://www.dcfc.co.uk/page/matchday-experiences
+https://www.ignitionsportsmedia.com/collections/derby-county-1
+https://www.dcfc.co.uk/page/medical-emergencies
+https://www.dcfc.co.uk/ramsremember
+https://www.dcfc.co.uk/page/flags
+https://www.dcfc.co.uk/type/fan-offers
+https://www.dcfc.co.uk/page/our-commitment-to-supporter-engagement
+https://www.dcfc.co.uk/media/get/Fan%20Engagement%20Plan%202627.pdf
+https://www.dcfc.co.uk/media/get/2526%20Fan%20Engagement%20Report.pdf
+https://www.dcfc.co.uk/page/supporter-charter-group
+https://www.dcfc.co.uk/page/supporters-board-home-page
+https://www.dcfc.co.uk/page/fans-forum
+https://www.dcfc.co.uk/page/you-asked-we-answered
+https://www.dcfc.co.uk/page/your-conference-event
+https://www.dcfc.co.uk/page/faqs
+http://www.x.com/dcfcofficial
+https://www.facebook.com/dcfcofficial/
+http://instagram.com/dcfcofficial
+https://www.threads.net/@dcfcofficial
+https://www.youtube.com/user/DCTV1884/
+https://www.tiktok.com/@dcfcofficial
+https://x.com/dcfcwomen
+https://www.facebook.com/DerbyCountyFCWomen/
+https://www.instagram.com/derbycountyfcwomen/
+https://x.com/dcfcacademy
+https://www.facebook.com/dcfcacademy
+https://www.instagram.com/dcfcacademy/
+https://www.linkedin.com/company/the-derby-county-fc-academy-limited/
+https://www.linkedin.com/company/derby-county-football-club/
+https://x.com/DCFC_SLO
+https://x.com/dcfctickets/
+https://x.com/DCCTOfficial
+https://en-gb.facebook.com/DerbyCountyCommunityTrust/
+https://www.instagram.com/dcctofficial/
+https://tickets.dcfc.co.uk/
+https://ramstv.dcfc.co.uk/
+https://www.dcfcmegastore.co.uk/en/?_s=bm-FI-PSC-DCFC-TopNavButton
+https://www.dcfc.co.uk/customer/login
+https://www.dcfc.co.uk/page/academy
+https://www.dcfc.co.uk/page/pride-park-stadium
+https://www.dcfc.co.uk/news/2026/12/competition-win-a-console-bundle-from-loaded
+https://www.dcfc.co.uk/news/2026/12/highlights-derby-county-u21-vs-fulham-u21-202627
+https://www.dcfc.co.uk/news/2026/12/report-derby-county-u21-vs-fulham-u21
+https://www.dcfc.co.uk/news/2026/12/women-ewes-fa-cup-fourth-round-draw
+https://www.dcfc.co.uk/news/2026/12/access-all-areas-blackburn-rovers-a
+https://www.dcfc.co.uk/news/2026/12/fixtures-all-efl-games-to-be-shown-live-on-sky-sports-during-festive-period
+https://www.dcfc.co.uk/news/2026/12/tickets-lincoln-h
+https://www.dcfc.co.uk/news/2026/12/post-match-sam-griffiths-leeds-united-women-h
+https://www.dcfc.co.uk/news/2026/12/post-match-minnie-wilson-and-eleanor-ashton-leeds-united-women-h
+https://www.dcfc.co.uk/news/2026/12/report-derby-county-women-vs-leeds-united-women
+https://www.dcfc.co.uk/news/2026/12/derby-debrief-blackburn-rovers-a
+https://www.dcfc.co.uk/news/2026/12/highlights-blackburn-rovers-0-1-derby-county
+http://www.dcfc.co.uk/news?page=2
+https://www.dcfc.co.uk/customer/register
+https://urbanzoo.io/
+http://www.toyotauk.com/
+https://www.derby.ac.uk/
+https://sportfive.com/
+https://www.macmillan.org.uk/
+https://www.molsoncoors.com/
+https://www.matchwornshirt.com/category/derby-county
+https://seatgeek.com/
+https://www.chasetowncivil.co.uk/
+https://www.derbycountycommunitytrust.com/
+https://outfox.energy/
+
+----- NETWERKDIAGNOSE -----
+hoofdpagina: 200 https://www.dcfc.co.uk/news server=cloudflare cf-ray=ja inhoud=text/html; charset=utf-8
+eindadres: https://www.dcfc.co.uk/news
+titel: Latest News - Derby County
+lengte html: 127031 tekens; frames: 2
+xhr/fetch: 200 GET https://settings.luckyorange.net/?u=https%3A%2F%2Fwww.dcfc.co.uk%2Fnews&s=188864 (application/json)
+xhr/fetch: 204 POST https://www.google-analytics.com/g/collect?v=2&tid=G-Y4P7QQLGM2&gtm=45je6ce1v9103822968za20ozb9104303114zd9104303114xf1&_p=1797384776973&gcd (text/plain)
+xhr/fetch: 204 POST https://www.google-analytics.com/g/collect?v=2&tid=G-K2ECMCJBFQ&gtm=45je6ce1v894627690za208zb9104303114zd9104303114xf1&_p=1797384776973&gcd= (text/plain)
+xhr/fetch: 200 POST https://mpc-prod-27-s6uit34pua-uk.a.run.app/events?cee=no (application/json)
+xhr/fetch: 204 POST https://www.google-analytics.com/g/collect?v=2&tid=G-SQ24F7Q7YW&gtm=45je6ce1v889735285za200zb9104303114zd9104303114xf1&_p=1797384776973&gcd= (text/plain)
+xhr/fetch: 200 GET https://www.dcfc.co.uk/api/render?actions%5B0%5D%5Bmethod%5D=account-bar&actions%5B0%5D%5Bcallback%5D=renderAccountBar&actions%5B0%5D%5Bguid (application/json)
+begin html: <!DOCTYPE html><html lang="en" xmlns:esro="https://tickets.dcfc.co.uk/"><head><meta charset="utf-8"><meta http-equiv="X-UA-Compatible" content="IE=Edge"><title>                     Latest News          - Derby County     </title><meta name="author" content=""><meta name="description" content="Our Blog"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="google-site-verification" content="Fp_8-VCPAME3Klew_Fh_AdWbOvS480B3n1eibhKIS4c"><meta name="facebook-domain-verifica

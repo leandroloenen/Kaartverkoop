@@ -44,6 +44,20 @@
   ]
  },
  {
+  "k": "sheffield-united",
+  "naam": "Sheffield United",
+  "tegen": "Bristol City",
+  "comp": "Championship",
+  "aftrap": "2027-01-16T16:00",
+  "stadion": "",
+  "stad": "",
+  "moment": "2026-12-14T10:00",
+  "label": "Leden",
+  "waarom": [
+   "Ook zonder lidmaatschap te koop (vrije verkoop)."
+  ]
+ },
+ {
   "k": "fulham",
   "naam": "Fulham",
   "tegen": "Tottenham Hotspur",
@@ -75,6 +89,21 @@
   ]
  },
  {
+  "k": "acf-fiorentina",
+  "naam": "ACF Fiorentina",
+  "tegen": "Bologna",
+  "comp": "Serie A",
+  "aftrap": "2026-12-20",
+  "stadion": "Stadio Artemio Franchi",
+  "stad": "Florence",
+  "moment": "2026-12-14T12:00",
+  "label": "Vrije verkoop (InViola-kaart niet nodig)",
+  "waarom": [
+   "Ook zonder lidmaatschap te koop (vrije verkoop).",
+   "Gespeeld in Stadio Artemio Franchi (Florence)."
+  ]
+ },
+ {
   "k": "leeds",
   "naam": "Leeds United",
   "tegen": "Manchester City",
@@ -86,6 +115,20 @@
   "label": "Fase 1: My Leeds Priority-leden (wie het eerst komt, het eerst)",
   "waarom": [
    "Gespeeld in Elland Road (Leeds)."
+  ]
+ },
+ {
+  "k": "birmingham",
+  "naam": "Birmingham City",
+  "tegen": "Lincoln City",
+  "comp": "Championship",
+  "aftrap": "2027-01-23T13:30",
+  "stadion": "",
+  "stad": "",
+  "moment": "2026-12-14T15:00",
+  "label": "Seizoenkaarthouders",
+  "waarom": [
+   "Ook zonder lidmaatschap te koop (vrije verkoop)."
   ]
  },
  {
@@ -148,6 +191,21 @@
   ]
  },
  {
+  "k": "preston",
+  "naam": "Preston North End",
+  "tegen": "West Ham United",
+  "comp": "FA Cup",
+  "aftrap": "2027-01-10T15:30",
+  "stadion": "",
+  "stad": "",
+  "moment": "2026-12-15T10:00",
+  "label": "Seizoenkaarthouders (plekken gereserveerd)",
+  "waarom": [
+   "Bekerwedstrijd: de winnaar gaat door, dus het is alles of niets.",
+   "Ook zonder lidmaatschap te koop (vrije verkoop)."
+  ]
+ },
+ {
   "k": "fulham",
   "naam": "Fulham",
   "tegen": "Tottenham Hotspur",
@@ -176,6 +234,35 @@
   "label": "Leden en supporters met aankoopgeschiedenis (max. 2 tickets)",
   "waarom": [
    "Gespeeld in MKM Stadium (Hull)."
+  ]
+ },
+ {
+  "k": "southampton",
+  "naam": "Southampton",
+  "tegen": "Millwall",
+  "comp": "FA Cup",
+  "aftrap": "2027-01-08T20:30",
+  "stadion": "",
+  "stad": "",
+  "moment": "2026-12-15T10:30",
+  "label": "Seizoenkaarthouders",
+  "waarom": [
+   "Bekerwedstrijd: de winnaar gaat door, dus het is alles of niets.",
+   "Ook zonder lidmaatschap te koop (vrije verkoop)."
+  ]
+ },
+ {
+  "k": "birmingham",
+  "naam": "Birmingham City",
+  "tegen": "Nottingham Forest",
+  "comp": "Championship",
+  "aftrap": "2027-01-10T15:00",
+  "stadion": "",
+  "stad": "",
+  "moment": "2026-12-15T11:00",
+  "label": "Seizoenkaarthouders",
+  "waarom": [
+   "Ook zonder lidmaatschap te koop (vrije verkoop)."
   ]
  },
  {
@@ -327,6 +414,20 @@
   ]
  },
  {
+  "k": "birmingham",
+  "naam": "Birmingham City",
+  "tegen": "Lincoln City",
+  "comp": "Championship",
+  "aftrap": "2027-01-23T13:30",
+  "stadion": "",
+  "stad": "",
+  "moment": "2026-12-16T11:00",
+  "label": "Seizoenkaarthouders",
+  "waarom": [
+   "Ook zonder lidmaatschap te koop (vrije verkoop)."
+  ]
+ },
+ {
   "k": "bvb",
   "naam": "Borussia Dortmund",
   "tegen": "AEK Athens",
@@ -389,6 +490,20 @@
   ]
  },
  {
+  "k": "birmingham",
+  "naam": "Birmingham City",
+  "tegen": "Lincoln City",
+  "comp": "Championship",
+  "aftrap": "2027-01-23T13:30",
+  "stadion": "",
+  "stad": "",
+  "moment": "2026-12-16T15:00",
+  "label": "Vrije verkoop",
+  "waarom": [
+   "Ook zonder lidmaatschap te koop (vrije verkoop)."
+  ]
+ },
+ {
   "k": "brentford",
   "naam": "Brentford",
   "tegen": "Hull City",
@@ -434,6 +549,62 @@
   ]
  },
  {
+  "k": "sheffield-united",
+  "naam": "Sheffield United",
+  "tegen": "Bristol City",
+  "comp": "Championship",
+  "aftrap": "2027-01-16T16:00",
+  "stadion": "",
+  "stad": "",
+  "moment": "2026-12-17T10:00",
+  "label": "Vrije verkoop",
+  "waarom": [
+   "Ook zonder lidmaatschap te koop (vrije verkoop)."
+  ]
+ },
+ {
+  "k": "millwall",
+  "naam": "Millwall",
+  "tegen": "West Bromwich Albion",
+  "comp": "Championship",
+  "aftrap": "2027-01-30T16:00",
+  "stadion": "",
+  "stad": "",
+  "moment": "2026-12-17T10:30",
+  "label": "Leden",
+  "waarom": [
+   "Ook zonder lidmaatschap te koop (vrije verkoop)."
+  ]
+ },
+ {
+  "k": "millwall",
+  "naam": "Millwall",
+  "tegen": "Birmingham City",
+  "comp": "Championship",
+  "aftrap": "2027-01-26T20:45",
+  "stadion": "",
+  "stad": "",
+  "moment": "2026-12-17T10:30",
+  "label": "Leden",
+  "waarom": [
+   "Ook zonder lidmaatschap te koop (vrije verkoop)."
+  ]
+ },
+ {
+  "k": "birmingham",
+  "naam": "Birmingham City",
+  "tegen": "Nottingham Forest",
+  "comp": "Championship",
+  "aftrap": "2027-01-10T15:00",
+  "stadion": "",
+  "stad": "",
+  "moment": "2026-12-17T11:00",
+  "label": "Vrije verkoop",
+  "waarom": [
+   "Ook zonder lidmaatschap te koop (vrije verkoop)."
+  ]
+ },
+ {
   "k": "leeds",
   "naam": "Leeds United",
   "tegen": "Manchester City",
@@ -476,6 +647,35 @@
   ]
  },
  {
+  "k": "southampton",
+  "naam": "Southampton",
+  "tegen": "Millwall",
+  "comp": "FA Cup",
+  "aftrap": "2027-01-08T20:30",
+  "stadion": "",
+  "stad": "",
+  "moment": "2026-12-18T10:30",
+  "label": "Leden",
+  "waarom": [
+   "Bekerwedstrijd: de winnaar gaat door, dus het is alles of niets.",
+   "Ook zonder lidmaatschap te koop (vrije verkoop)."
+  ]
+ },
+ {
+  "k": "birmingham",
+  "naam": "Birmingham City",
+  "tegen": "Lincoln City",
+  "comp": "Championship",
+  "aftrap": "2027-01-23T13:30",
+  "stadion": "",
+  "stad": "",
+  "moment": "2026-12-18T11:00",
+  "label": "Vrije verkoop",
+  "waarom": [
+   "Ook zonder lidmaatschap te koop (vrije verkoop)."
+  ]
+ },
+ {
   "k": "heerenveen",
   "naam": "SC Heerenveen",
   "tegen": "Sparta Rotterdam",
@@ -503,6 +703,36 @@
   "waarom": [
    "Ook zonder lidmaatschap te koop (vrije verkoop).",
    "Gespeeld in Stadium of Light (Sunderland)."
+  ]
+ },
+ {
+  "k": "southampton",
+  "naam": "Southampton",
+  "tegen": "Millwall",
+  "comp": "FA Cup",
+  "aftrap": "2027-01-08T20:30",
+  "stadion": "",
+  "stad": "",
+  "moment": "2026-12-18T15:30",
+  "label": "Seizoenkaarthouders (extra tickets)",
+  "waarom": [
+   "Bekerwedstrijd: de winnaar gaat door, dus het is alles of niets.",
+   "Ook zonder lidmaatschap te koop (vrije verkoop)."
+  ]
+ },
+ {
+  "k": "acf-fiorentina",
+  "naam": "ACF Fiorentina",
+  "tegen": "Bologna",
+  "comp": "Serie A",
+  "aftrap": "2026-12-20",
+  "stadion": "Stadio Artemio Franchi",
+  "stad": "Florence",
+  "moment": "2026-12-20T09:00",
+  "label": "Wedstrijddag (tarief op de dag zelf)",
+  "waarom": [
+   "Ook zonder lidmaatschap te koop (vrije verkoop).",
+   "Gespeeld in Stadio Artemio Franchi (Florence)."
   ]
  }
 ]

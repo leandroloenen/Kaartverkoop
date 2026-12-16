@@ -1,0 +1,94 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Football Ticket Scout//NL
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Kaartverkoop Birmingham City
+X-WR-TIMEZONE:Europe/Amsterdam
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:birmingham-2027-01-10-seizoen-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20261215T100000Z
+DTEND:20261215T101500Z
+SUMMARY:Kaartverkoop Birmingham City – Nottingham Forest: Seizoenkaarthou
+ ders
+DESCRIPTION:Seizoenkaarthouders. Birmingham City – Nottingham Forest (Cha
+ mpionship\, zondag 10 januari 2027 om 15:00). https://footballticketscout.
+ com/club/birmingham-city/
+URL:https://footballticketscout.com/club/birmingham-city/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop Birmingham City – Nottingham Forest: Seizoenkaar
+ thouders
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:birmingham-2027-01-10-vrij-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20261217T100000Z
+DTEND:20261217T101500Z
+SUMMARY:Kaartverkoop Birmingham City – Nottingham Forest: Vrije verkoop
+DESCRIPTION:Vrije verkoop. Birmingham City – Nottingham Forest (Champions
+ hip\, zondag 10 januari 2027 om 15:00). https://footballticketscout.com/cl
+ ub/birmingham-city/
+URL:https://footballticketscout.com/club/birmingham-city/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop Birmingham City – Nottingham Forest: Vrije verko
+ op
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:birmingham-2027-01-23-seizoen-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20261216T100000Z
+DTEND:20261216T101500Z
+SUMMARY:Kaartverkoop Birmingham City – Lincoln City: Seizoenkaarthouders
+DESCRIPTION:Seizoenkaarthouders. Birmingham City – Lincoln City (Champion
+ ship\, zaterdag 23 januari 2027 om 13:30). https://footballticketscout.com
+ /club/birmingham-city/
+URL:https://footballticketscout.com/club/birmingham-city/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop Birmingham City – Lincoln City: Seizoenkaarthoud
+ ers
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:birmingham-2027-01-23-vrij-2@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20261216T140000Z
+DTEND:20261216T141500Z
+SUMMARY:Kaartverkoop Birmingham City – Lincoln City: Vrije verkoop
+DESCRIPTION:Vrije verkoop. Birmingham City – Lincoln City (Championship\,
+  zaterdag 23 januari 2027 om 13:30). https://footballticketscout.com/club/
+ birmingham-city/
+URL:https://footballticketscout.com/club/birmingham-city/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop Birmingham City – Lincoln City: Vrije verkoop
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:birmingham-2027-01-23-vrij-3@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20261218T100000Z
+DTEND:20261218T101500Z
+SUMMARY:Kaartverkoop Birmingham City – Lincoln City: Vrije verkoop
+DESCRIPTION:Vrije verkoop. Birmingham City – Lincoln City (Championship\,
+  zaterdag 23 januari 2027 om 13:30). https://footballticketscout.com/club/
+ birmingham-city/
+URL:https://footballticketscout.com/club/birmingham-city/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop Birmingham City – Lincoln City: Vrije verkoop
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,149 @@
+ADRES: https://www.canaries.co.uk/news
+patroon: /news/ticket-information-[a-z0-9-]+
+aantal links op de pagina: 136
+
+https://www.canaries.co.uk/news#main-content
+https://www.canaries.co.uk/
+https://tickets.canaries.co.uk/
+https://shop.canaries.co.uk/
+https://www.canaries.co.uk/juniors
+https://www.carrowroad.co.uk/
+https://blakelyclothing.com/
+https://www.canaries.co.uk/news
+https://www.canaries.co.uk/news?field_category_target_id=349
+https://www.canaries.co.uk/news?field_category_target_id=346
+https://www.canaries.co.uk/news?field_category_target_id=335
+https://www.canaries.co.uk/news?field_category_target_id=340
+https://www.canaries.co.uk/news?field_category_target_id=337
+https://www.canaries.co.uk/canaries-tv
+https://www.canaries.co.uk/video-list
+https://www.canaries.co.uk/video-media/37240
+https://www.canaries.co.uk/video-media/29984
+https://www.canaries.co.uk/video-media/37701
+https://www.canaries.co.uk/canaries-tv-streaming-passes-subscriptions
+https://www.canaries.co.uk/fixture/list/197
+https://www.canaries.co.uk/fixture/result/197
+https://www.canaries.co.uk/table/197
+https://www.canaries.co.uk/matchdays
+https://www.canaries.co.uk/squad/197
+https://www.canaries.co.uk/womens-team
+https://www.canaries.co.uk/squad/947
+https://www.canaries.co.uk/squad/987
+https://www.canaries.co.uk/tickets
+https://tickets.canaries.co.uk/en-GB/categories/experiences
+https://tickets.canaries.co.uk/memberships
+https://www.canaries.co.uk/lotteries
+https://tickets.canaries.co.uk/en-GB/categories/whatson
+https://www.canaries.co.uk/premiumexperiences
+https://tickets.canaries.co.uk/en-GB/categories/mbmpremium#fine
+https://tickets.canaries.co.uk/en-GB/categories/mbmpremium#match
+https://tickets.canaries.co.uk/en-GB/categories/mbmpremium#sponsor
+https://tickets.canaries.co.uk/en-GB/categories/nr1
+https://www.canaries.co.uk/club
+https://www.canaries.co.uk/our-club
+https://www.canaries.co.uk/visit-us
+https://www.canaries.co.uk/our-supporters
+https://www.canaries.co.uk/our-culture
+https://careers.canaries.co.uk/
+https://www.canaries.co.uk/commercial
+https://www.canaries.co.uk/user/register
+https://www.canaries.co.uk/user/login
+https://www.canaries.co.uk/news/groves-wins-november-player-month
+https://www.canaries.co.uk/news/ticket-information-watford
+https://www.canaries.co.uk/news/ticket-information-derby-county-h-fa-cup
+https://www.canaries.co.uk/news/gallery-players-deliver-christmas-presents-local-hospitals
+https://www.canaries.co.uk/news/junior-canaries-christmas-advent-calendar-day-15
+https://www.canaries.co.uk/news/under-21s-report-blackburn-rovers-1-1-norwich-city
+https://www.canaries.co.uk/news/long-read-ben-knappers-message-support-philippe-clement
+https://www.canaries.co.uk/news/loan-watch-forson-and-jurasek-european-action
+https://www.canaries.co.uk/news/junior-canaries-christmas-advent-calendar-day-14
+https://www.canaries.co.uk/news/reaction-darling-we-knew-it-was-going-be-tough-game
+https://www.canaries.co.uk/news/reaction-garry-were-disappointed-not-win-proud-teams-resilience
+https://www.canaries.co.uk/news/match-report-lincoln-city-2-2-norwich-city
+https://www.canaries.co.uk/news/womens-report-norwich-city-1-2-bristol-city-fa-cup
+https://www.canaries.co.uk/news/junior-canaries-christmas-advent-calendar-day-13
+https://www.canaries.co.uk/news/under-18s-report-norwich-city-1-0-crystal-palace
+https://www.canaries.co.uk/news/junior-canaries-christmas-advent-calendar-day-12
+https://www.canaries.co.uk/news/niko-tkaczuk-joins-dereham-loan
+https://www.canaries.co.uk/news/team-news-lincoln-city
+https://www.canaries.co.uk/news/press-conference-garry-its-going-be-tough-game-against-challenging-team
+https://www.canaries.co.uk/news/time-and-date-confirmed-derby-county-fa-cup-tie
+https://www.canaries.co.uk/news/under-21s-preview-blackburn-rovers-v-norwich-city
+https://www.canaries.co.uk/news/match-preview-lincoln-city
+https://www.canaries.co.uk/news/junior-canaries-christmas-advent-calendar-day-11
+https://www.canaries.co.uk/news/junior-canaries-christmas-advent-calendar-day-10
+https://www.canaries.co.uk/news?page=0
+https://www.canaries.co.uk/news?page=1
+https://www.canaries.co.uk/news?page=2
+https://www.canaries.co.uk/news?page=3
+https://betwright.com/
+https://www.glcg.co.uk/
+https://www.joma-sport.com/en_IE/
+https://zelt.app/
+https://www.alanboswell.com/
+https://www.anglianhome.co.uk/
+https://avanttecno.com/uk/
+https://bluespaceltd.co.uk/
+https://www.elevensportsmedia.com/
+https://fosters-solicitors.co.uk/
+https://www.greeneking.co.uk/
+https://www.jarrolds.co.uk/
+https://lavishlifecompetitions.co.uk/
+https://lucozade.com/
+https://www.macbrookgas.co.uk/
+https://mws.com/
+https://norwichaccountancy.co.uk/
+https://www.regencysecurity.co.uk/
+https://www.spreadex.com/
+https://ybmortgages.co.uk/
+https://www.ifxpayments.com/
+https://www.canaries.co.uk/partner-portfolio
+https://www.facebook.com/NorwichCityFC
+https://www.instagram.com/NorwichCityFC
+https://twitter.com/NorwichCityFC
+https://www.youtube.com/user/NorwichCityFC
+https://www.tiktok.com/@NorwichCityFC
+https://uk.linkedin.com/company/norwich-city-football-club
+https://apps.apple.com/gb/app/norwich-city-fc/id1560960878
+https://play.google.com/store/apps/details?id=com.incrowdsports.football.norwich
+https://www.canaries.co.uk/tickets-and-premium
+https://www.canaries.co.uk/privacy-policy
+https://www.canaries.co.uk/cookie-policy
+https://www.canaries.co.uk/terms-of-use
+https://www.canaries.co.uk/accessibility
+https://www.canaries.co.uk/contact-us
+https://www.canaries.co.uk/company-details
+https://www.canaries.co.uk/modern-slavery
+https://other.media/
+
+----- NETWERKDIAGNOSE -----
+hoofdpagina: 202 https://www.canaries.co.uk/news server=CloudFront cf-ray=nee inhoud=text/html; charset=UTF-8
+eindadres: https://www.canaries.co.uk/news
+titel: Latest News | Norwich City
+lengte html: 176845 tekens; frames: 10
+xhr/fetch: 200 GET https://52a957b26354.7e914d11.us-west-1.token.awswaf.com/52a957b26354/68183f61efe7/a9c06bb05e31/inputs?client=browser&v=20261215 (application/json)
+xhr/fetch: 200 POST https://52a957b26354.7e914d11.us-west-1.token.awswaf.com/52a957b26354/68183f61efe7/a9c06bb05e31/mp_verify?region=us-west-1 (application/json)
+xhr/fetch: 200 GET https://ep1.adtrafficquality.google/getconfig/sodar?sv=200&tid=gpt&tv=m202612100101&st=env&sjk=3179191773204730 (application/json; charset=UTF-)
+xhr/fetch: 200 GET https://pagead2.googlesyndication.com/gampad/ads?pvsid=3179191773204730&correlator=3813719627585248&eid=95403397%2C122881582%2C122882400%2C1 (text/plain; charset=UTF-8)
+xhr/fetch: 200 GET https://pagead2.googlesyndication.com/pcs/view?xai=AKAOjstGrMyiutKfw8_o5r-A8viH5tKqkdFNLo2WfmUHwFCSZk6ijaeoNZdkoV3LE6EXtwWonatsaAPDSx3pQi3Aw (image/gif)
+xhr/fetch: 200 GET https://pagead2.googlesyndication.com/gampad/ads?pvsid=3179191773204730&correlator=3813719627585248&eid=95403397%2C122881582%2C122882400%2C1 (text/plain; charset=UTF-8)
+xhr/fetch: 200 GET https://pagead2.googlesyndication.com/gampad/ads?pvsid=3179191773204730&correlator=3813719627585248&eid=95403397%2C122881582%2C122882400%2C1 (text/plain; charset=UTF-8)
+xhr/fetch: 204 GET https://pagead2.googlesyndication.com/pagead/gen_204?id=av-js&type=fle-fetch-start2 (image/gif)
+xhr/fetch: 204 GET https://pagead2.googlesyndication.com/pagead/gen_204?id=av-js&type=colleague-executed&name=4 (image/gif)
+xhr/fetch: 204 GET https://pagead2.googlesyndication.com/pagead/gen_204?id=av-js&type=reach&proto=CAlgAWgD (image/gif)
+xhr/fetch: 200 GET https://pagead2.googlesyndication.com/gampad/ads?pvsid=3179191773204730&correlator=3813719627585248&eid=95403397%2C122881582%2C122882400%2C1 (text/plain; charset=UTF-8)
+xhr/fetch: 200 GET https://pagead2.googlesyndication.com/gampad/ads?pvsid=3179191773204730&correlator=3813719627585248&eid=95403397%2C122881582%2C122882400%2C1 (text/plain; charset=UTF-8)
+xhr/fetch: 200 GET https://pagead2.googlesyndication.com/gampad/ads?pvsid=3179191773204730&correlator=3813719627585248&eid=95403397%2C122881582%2C122882400%2C1 (text/plain; charset=UTF-8)
+xhr/fetch: 200 GET https://pagead2.googlesyndication.com/pcs/view?xai=AKAOjstFaW8xnEyPdRAeda2KUK8N91OW6yx4JGadGqz1ywxB0w18BLR2RJkwfh46qoWh971Rlr4gLW396JBf0VDTr (image/gif)
+xhr/fetch: 200 GET https://pagead2.googlesyndication.com/pcs/view?xai=AKAOjsth4PRWhaMaTGSA_Xk_FFOp3BFXx7iUaBkpN_gdRJnSwGf2uiwrnQou2sRaoOG6dJoguciqhQMCBh6oBpb0k (image/gif)
+xhr/fetch: 204 GET https://pagead2.googlesyndication.com/pagead/gen_204?id=av-js&type=fle-fetch-start2 (image/gif)
+xhr/fetch: 204 GET https://pagead2.googlesyndication.com/pagead/gen_204?id=av-js&type=colleague-executed&name=4 (image/gif)
+xhr/fetch: 200 GET https://pagead2.googlesyndication.com/pcs/view?xai=AKAOjsur9ufcoJeR4Tx2svUEGSRb1LXqgJK-XNHSuiuDBCKHCfvUbLxTebzuhB9J40ztNY0nQ9JD-iDUI-nYX6Ez4 (image/gif)
+xhr/fetch: 204 GET https://pagead2.googlesyndication.com/pagead/gen_204?id=av-js&type=reach&proto=CAlgAWgD (image/gif)
+xhr/fetch: 204 GET https://pagead2.googlesyndication.com/pagead/gen_204?id=av-js&type=fle-fetch-start2 (image/gif)
+xhr/fetch: 200 GET https://pagead2.googlesyndication.com/pcs/view?xai=AKAOjssZR6lcUmZG4ABvSWVDMB-YuIhRj2fa4VFR5YaP8dgVF8Y7jujDV0WOqPU9DY-Jo3khZws_2VUUEeUoFFs51 (image/gif)
+xhr/fetch: 204 GET https://pagead2.googlesyndication.com/pagead/gen_204?id=av-js&type=colleague-executed&name=4 (image/gif)
+xhr/fetch: 204 GET https://pagead2.googlesyndication.com/pagead/gen_204?id=av-js&type=reach&proto=CAlgAWgD (image/gif)
+xhr/fetch: 200 GET https://pagead2.googlesyndication.com/pcs/view?xai=AKAOjsvISTUQ1kLVhHTvcbQUwynUiLiRySTvQ4S4qQBnzGOSbC_612os41k-jt6BjwShydyTS2R7o3LY_VZxAk1TF (image/gif)
+xhr/fetch: 200 GET https://pagead2.googlesyndication.com/pcs/view?xai=AKAOjst9WQ1FQUg5rEWKRK-QEkYU06Qj9SB1CnaNbkEq8t9lPub_dJ0_Q7TVtJ2Mpl0uORuf5yldZ_z5ITHAD1oXq (image/gif)
+begin html: <!DOCTYPE html><html lang="en" dir="ltr" prefix="og: https://ogp.me/ns#" class=" js"><head>     <meta charset="utf-8"> <script type="text/javascript" async="" src="https://analytics.tiktok.com/i18n/pixel/static/identify_14b81ed9.js"></script><script type="text/javascript" async="" src="https://analytics.tiktok.com/i18n/pixel/static/main.MWNmOTJiZGY5MQ.js" data-id="CQ3BUU3C77U3D7M711K0"></script><script src="https://pagead2.googlesyndication.com/pagead/managed/js/adsense/m202612100101/show_ads_im

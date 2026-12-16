@@ -1,0 +1,74 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Football Ticket Scout//NL
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Ticket sales Millwall
+X-WR-TIMEZONE:Europe/Amsterdam
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:millwall-2027-01-26-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20261217T093000Z
+DTEND:20261217T094500Z
+SUMMARY:Ticket sale Millwall – Birmingham City: Members
+DESCRIPTION:Members. Millwall – Birmingham City (Championship\, Tuesday 2
+ 6 January 2027 at 20:45). https://footballticketscout.com/en/club/millwall
+ /
+URL:https://footballticketscout.com/en/club/millwall/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ticket sale Millwall – Birmingham City: Members
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:millwall-2027-01-26-vrij-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20261222T093000Z
+DTEND:20261222T094500Z
+SUMMARY:Ticket sale Millwall – Birmingham City: General sale
+DESCRIPTION:General sale. Millwall – Birmingham City (Championship\, Tues
+ day 26 January 2027 at 20:45). https://footballticketscout.com/en/club/mil
+ lwall/
+URL:https://footballticketscout.com/en/club/millwall/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ticket sale Millwall – Birmingham City: General sale
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:millwall-2027-01-30-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20261217T093000Z
+DTEND:20261217T094500Z
+SUMMARY:Ticket sale Millwall – West Bromwich Albion: Members
+DESCRIPTION:Members. Millwall – West Bromwich Albion (Championship\, Satu
+ rday 30 January 2027 at 16:00). https://footballticketscout.com/en/club/mi
+ llwall/
+URL:https://footballticketscout.com/en/club/millwall/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ticket sale Millwall – West Bromwich Albion: Members
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:millwall-2027-01-30-vrij-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20261222T093000Z
+DTEND:20261222T094500Z
+SUMMARY:Ticket sale Millwall – West Bromwich Albion: General sale
+DESCRIPTION:General sale. Millwall – West Bromwich Albion (Championship\,
+  Saturday 30 January 2027 at 16:00). https://footballticketscout.com/en/cl
+ ub/millwall/
+URL:https://footballticketscout.com/en/club/millwall/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ticket sale Millwall – West Bromwich Albion: General sale
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

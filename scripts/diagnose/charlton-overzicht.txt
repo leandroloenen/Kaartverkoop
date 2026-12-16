@@ -1,0 +1,143 @@
+ADRES: https://www.cafc.co.uk/news
+patroon: /news/ticket[a-z0-9-]*
+aantal links op de pagina: 198
+
+https://www.cafc.co.uk/news#main-content
+https://www.cafc.co.uk/
+https://clubshop.cafc.co.uk/?utm_source=MainSiteReferral&utm_medium=Nav&utm_campaign=Shop
+https://booking.cafc.co.uk/
+https://www.cafc.co.uk/video/live
+https://www.cafc.co.uk/news
+https://www.cafc.co.uk/news?category=2&field_tags_target_id=All
+https://www.cafc.co.uk/news?category=5&field_tags_target_id=All
+https://www.cafc.co.uk/news?category=All&field_tags_target_id=65
+https://www.cafc.co.uk/news?category=928&field_tags_target_id=All
+https://www.cafc.co.uk/news?category=8&field_tags_target_id=All
+https://www.cafc.co.uk/news?category=All&field_tags_target_id=28
+https://www.cafc.co.uk/news?category=All&field_tags_target_id=930
+https://www.cafc.co.uk/news?category=All&field_tags_target_id=927
+https://www.charltonafc.com/teams
+https://www.cafc.co.uk/squad/8
+https://www.cafc.co.uk/squad/1043
+https://www.cafc.co.uk/squad/818
+https://www.cafc.co.uk/squad/763
+https://www.cafc.co.uk/squad/1161
+https://www.charltonafc.com/teams/womens-academy
+https://www.cafc.co.uk/staff/Men%27s%20First%20Team%20Coaching%20Staff
+https://www.cafc.co.uk/staff/Women%E2%80%99s%20First%20Team%20Coaching%20Staff
+https://www.cafc.co.uk/staff/Academy%20Coaching%20Staff
+https://www.cafc.co.uk/fixture/list/8
+https://www.cafc.co.uk/fixture/list/763
+https://www.charltonafc.com/fixture/list/1043
+https://www.cafc.co.uk/fixture/list/818
+https://www.cafc.co.uk/table/8
+https://www.cafc.co.uk/table/763
+https://www.charltonafc.com/table/1043
+https://www.cafc.co.uk/table/818
+https://booking.cafc.co.uk/en-GB/categories/Home%20Games
+https://booking.cafc.co.uk/en-GB/categories/Away%20Games
+https://www.charltonafc.com/matchday-experiences
+https://www.charltonafc.com/valley-express
+https://www.cafc.co.uk/bundles
+https://www.charltonafc.com/tickets/group-bookings
+https://booking.cafc.co.uk/memberships
+https://www.charltonafc.com/loyalty-points-explained
+https://www.charltonafc.com/ticket-office-opening-hours
+https://www.charltonafc.com/academy-tickets
+https://cdn.charltonafc.com/sites/default/files/2025-01/Charlton%20Athletic%20Code%20of%20Conduct%20for%20supporters.pdf
+https://booking.cafc.co.uk/en-GB/categories/Womens%20Home%20Games
+https://www.cafc.co.uk/womens-matchday-experience-packages
+https://booking.cafc.co.uk/en-GB/categories/womens%20away%20games
+https://booking.cafc.co.uk/subscriptions
+https://booking.cafc.co.uk/en-GB/subscriptions/2026-27%20half%20league%20season?hallmap
+https://booking.cafc.co.uk/en-GB/subscriptions/2026-27%20women's%20half%20league%20season?hallmap
+https://www.cafc.co.uk/season-ticket-information
+https://www.cafc.co.uk/season-ticket-terms-conditions
+https://booking.cafc.co.uk/hospitality
+https://www.cafc.co.uk/hospitality/matchday-hospitality
+https://booking.cafc.co.uk/hospitalitysubscription
+https://cc-cdn.cafc.co.uk/sites/default/files/2026-12/26.27%20Charlton%20Athletic%20Hospitality%20Brochure.pdf
+https://www.charltonafc.com/commercial/match-sponsorship
+http://charltonevents.com/
+https://www.charltonevents.com/christmas-parties
+https://r1.dotmailer-surveys.com/cf0e3e62b690302c4w9v820b18bf2216349a-47a1899b514d8e744szkb0c282f3e32bf168
+https://www.cafc.co.uk/charltontv
+https://www.charltonafc.com/get-in-touch
+https://www.cafc.co.uk/charltontv/what-you-can-watch
+https://www.cafc.co.uk/video-packages
+https://www.cafc.co.uk/video/section?feed=ffb9f603-c358-4ce8-b0d3-5f67c0fec53a&section=d1629432-df7c-497a-a58c-a573b1225ca1
+https://www.cafc.co.uk/video/section?feed=cc79074f-9393-4553-8443-3e74d7820786&section=4a016bb5-2ac5-4d7f-8503-668a2422fd8d
+https://www.cafc.co.uk/video/section?feed=82ddd5d2-4c9d-40ec-acf2-14c558280f23&section=75c779b1-c569-4322-87fd-931586c694bf
+https://www.cafc.co.uk/video/section?feed=0ef1ede2-ce71-4103-b148-263b8fcd88a1&section=0d824f7a-8e4c-42a3-8907-9281f9130e5e
+https://www.cafc.co.uk/video/section?feed=7ab8d440-a46a-436b-ac2e-4b6aa9abaa78&section=6bc2f5d7-f63a-4734-bbb5-b4a24a15365f
+https://www.cafc.co.uk/video/search
+https://www.cafc.co.uk/video/section?feed=2f477b1f-7290-4a18-b789-2b9b8d884883&section=ea91636a-07f3-492c-8369-c85eda6ecfbf
+https://www.cafc.co.uk/user/login
+https://charltonafc.com/user/register
+https://www.cafc.co.uk/charltontv/faqs
+https://www.cafc.co.uk/club
+https://www.cafc.co.uk/academy
+https://www.cafc.co.uk/equality-diversity-and-inclusion
+https://www.cafc.co.uk/ex-players-association
+https://www.cafc.co.uk/club/fans
+https://www.cafc.co.uk/history
+https://www.cafc.co.uk/policies
+https://www.charltonafc.com/policies/safeguarding
+https://www.cafc.co.uk/schools-partnership-scheme
+https://www.cafc.co.uk/staff
+https://www.charltonafc.com/sustainability
+https://www.cafc.co.uk/club/the-valley
+https://www.cafc.co.uk/sparrows-lane-training-ground
+https://www.cafc.co.uk/vacancies
+https://www.charltonafc.com/commercial/club-partners
+https://www.charltonafc.com/charlton-athletic-business-club
+https://www.cafc.co.uk/commercial/partners-sponsors
+https://www.charltonevents.com/
+https://www.cafc.co.uk/cact
+https://www.cafc.co.uk/cact/about-us
+https://www.cafc.co.uk/cact/courses-events
+https://cact.gives/donate
+https://www.cafc.co.uk/cact/get-involved
+https://www.cafc.co.uk/cact-news
+https://www.cafc.co.uk/cact/what-we-do
+https://www.cafc.co.uk/advisory-board
+https://cc-cdn.cafc.co.uk/sites/default/files/2026-07/Charlton%20Athletic%20Football%20Club%20Charter%202026-27.pdf
+https://www.cafc.co.uk/fans/fan-engagement-framework
+https://cc-cdn.cafc.co.uk/sites/default/files/2026-07/2026%3A27%20Charlton%20Athletic%20Fan%20Engagement%20Plan.pdf
+https://www.cafc.co.uk/news/fan-engagement-improvements-ahead-202627-season
+https://www.cafc.co.uk/fans/supporter-forum
+https://www.cafc.co.uk/supporter-groups
+https://cc-cdn.cafc.co.uk/sites/default/files/2026-08/2026-27%20Visitors%20Guide.pdf
+https://cc-cdn.cafc.co.uk/sites/default/files/2026-11/2026-27%20Visitors%20Guide_Update.pdf
+https://cc-cdn.cafc.co.uk/sites/default/files/2026-11/2026-27%20Away%20Visitors%20Guide_Update.pdf
+https://www.cafc.co.uk/user/register
+https://www.cafc.co.uk/user/password
+https://www.cafc.co.uk/news/ticket-office-festive-opening-hours-confirmed
+https://www.cafc.co.uk/news/u21s-report-millwall-4-charlton-2
+https://www.cafc.co.uk/news/match-preview-leicester-vs-charlton
+https://www.cafc.co.uk/news/christmas-junior-kit-bundle
+https://www.cafc.co.uk/news/addicks-drawn-home-fa-cup-0
+https://www.cafc.co.uk/news/tate-elliott-joins-torquay-united-loan
+https://www.cafc.co.uk/news/ball-number-confirmed-fa-cup-draw
+https://www.cafc.co.uk/news/kick-time-moved-man-city-clash
+https://www.cafc.co.uk/news/u18s-report-qpr-5-charlton-3
+https://www.cafc.co.uk/news/loan-watch-asiimwe-impresses-salford-city
+
+----- NETWERKDIAGNOSE -----
+hoofdpagina: 202 https://www.cafc.co.uk/news server=CloudFront cf-ray=nee inhoud=text/html; charset=UTF-8
+eindadres: https://www.cafc.co.uk/news
+titel: Latest News | Charlton Athletic Football Club
+lengte html: 176847 tekens; frames: 1
+xhr/fetch: 200 GET https://52a957b26354.7e914d11.us-west-1.token.awswaf.com/52a957b26354/68183f61efe7/865acc31abf4/inputs?client=browser&v=20261216 (application/json)
+xhr/fetch: 200 POST https://52a957b26354.7e914d11.us-west-1.token.awswaf.com/52a957b26354/68183f61efe7/865acc31abf4/mp_verify?region=us-west-1 (application/json)
+xhr/fetch: 200 GET https://ep1.adtrafficquality.google/getconfig/sodar?sv=200&tid=gpt&tv=m202612100101&st=env&sjk=144703205534697 (application/json; charset=UTF-)
+xhr/fetch: 200 GET https://pagead2.googlesyndication.com/gampad/ads?pvsid=144703205534697&correlator=4255984050963317&eid=95408120&etm=332&output=ldjh&gdfp_req (text/plain; charset=UTF-8)
+xhr/fetch: 200 GET https://pagead2.googlesyndication.com/gampad/ads?pvsid=144703205534697&correlator=4255984050963317&eid=95408120&etm=332&output=ldjh&gdfp_req (text/plain; charset=UTF-8)
+xhr/fetch: 200 GET https://pagead2.googlesyndication.com/gampad/ads?pvsid=144703205534697&correlator=4255984050963317&eid=95408120&etm=332&output=ldjh&gdfp_req (text/plain; charset=UTF-8)
+xhr/fetch: 200 GET https://pagead2.googlesyndication.com/gampad/ads?pvsid=144703205534697&correlator=4255984050963317&eid=95408120&etm=332&output=ldjh&gdfp_req (text/plain; charset=UTF-8)
+xhr/fetch: 200 GET https://pagead2.googlesyndication.com/gampad/ads?pvsid=144703205534697&correlator=4255984050963317&eid=95408120&etm=332&output=ldjh&gdfp_req (text/plain; charset=UTF-8)
+xhr/fetch: 204 POST https://www.google-analytics.com/g/collect?v=2&tid=G-MCL5HVBTWM&gtm=45je6ce1v9135661185za20ozb870995697zd870995697xf1&_p=1797384742263&gcs=G (text/plain)
+xhr/fetch: 204 POST https://www.google-analytics.com/g/collect?v=2&tid=G-RLFZFJRFRP&gtm=45je6ce1v9285195418za20ozb870995697zd870995697xf1&_p=1797384742263&gcs=G (text/plain)
+xhr/fetch: 200 GET https://pagead2.googlesyndication.com/gampad/ads?pvsid=144703205534697&correlator=4255984050963317&eid=95408120&etm=332&output=ldjh&gdfp_req (text/plain; charset=UTF-8)
+xhr/fetch: 204 POST https://www.google-analytics.com/g/collect?v=2&tid=G-0DJGLWMNLP&gtm=45je6ce1v870995294z8870995697za20gzb870995697zd870995697xf1&_p=179738474 (text/plain)
+begin html: <!DOCTYPE html><html lang="en" dir="ltr" prefix="og: https://ogp.me/ns#" class=" js"><head>     <meta charset="utf-8"> <script type="text/javascript" async="" src="https://www.googletagmanager.com/gtag/destination?id=G-0DJGLWMNLP&amp;cx=c&amp;gtm=4e6ce1"></script><script type="text/javascript" async="" src="https://www.googletagmanager.com/gtag/js?id=G-MCL5HVBTWM&amp;cx=c&amp;gtm=4e6ce1"></script><script type="text/javascript" async="" src="https://www.googletagmanager.com/gtag/js?id=G-RLFZFJRFR

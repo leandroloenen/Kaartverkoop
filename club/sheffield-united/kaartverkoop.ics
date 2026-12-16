@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Football Ticket Scout//NL
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Kaartverkoop Sheffield United
+X-WR-TIMEZONE:Europe/Amsterdam
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:sheffield-united-2027-01-16-vrij-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20261217T090000Z
+DTEND:20261217T091500Z
+SUMMARY:Kaartverkoop Sheffield United – Bristol City: Vrije verkoop
+DESCRIPTION:Vrije verkoop. Sheffield United – Bristol City (Championship\
+ , zaterdag 16 januari 2027 om 16:00). https://footballticketscout.com/club
+ /sheffield-united/
+URL:https://footballticketscout.com/club/sheffield-united/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop Sheffield United – Bristol City: Vrije verkoop
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

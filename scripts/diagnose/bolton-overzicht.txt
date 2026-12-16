@@ -1,0 +1,139 @@
+ADRES: https://www.bwfc.co.uk/news?category=ticketing
+patroon: /news/[a-z0-9-]*(?:home-games|home-tickets|tickets)[a-z0-9-]*
+aantal links op de pagina: 166
+
+https://www.bwfc.co.uk/news?category=ticketing#main-content
+https://www.bwfc.co.uk/
+https://www.eticketing.co.uk/bwfc
+https://www.bwfcdirect.co.uk/
+https://www.eticketing.co.uk/bwfc/Hospitality/LandingPage
+https://www.boltonstadiumhotel.co.uk/
+https://www.bwfc.co.uk/user/login
+https://www.bwfc.co.uk/user/register
+https://www.bwfc.co.uk/user/password
+https://www.bwfc.co.uk/fixture/view/12271
+https://www.bwfc.co.uk/fixture/list/68
+https://www.bwfc.co.uk/table/68
+https://www.bwfc.co.uk/fixture/list/4
+https://www.premierleague.com/en/tables/u21/professional-development-league/2026-27?round=L_1
+https://www.bwfc.co.uk/fixture/list/143
+https://www.lfe.org.uk/league-tables/
+https://www.bwfc.co.uk/club/202627-fixture-hub
+https://www.bwfc.co.uk/fixture/list/861
+https://fulltime.thefa.com/table.html?league=4674028&selectedSeason=382925243&selectedDivision=319275546&selectedCompetition=0&selectedFixtureGroupKey=1_416501658
+https://www.bwfc.co.uk/news
+https://www.bwfc.co.uk/news?category=All&field_tags_target_id=All
+https://www.bwfc.co.uk/news?category=All&field_tags_target_id=1283
+https://www.bwfc.co.uk/news?category=All&field_tags_target_id=1284
+https://www.bwfc.co.uk/news?category=All&field_tags_target_id=1285
+https://www.bwfc.co.uk/news?category=2159&field_tags_target_id=All
+https://www.bwfc.co.uk/news?category=1250&field_tags_target_id=All
+https://www.bwfc.co.uk/news?category=1256&field_tags_target_id=All
+https://www.bwfc.co.uk/news?category=1258&field_tags_target_id=All
+https://www.bwfc.co.uk/news?category=1254&field_tags_target_id=All
+https://www.bwfc.co.uk/news?category=1257&field_tags_target_id=All
+https://www.bwfc.co.uk/news?category=1253&field_tags_target_id=All
+https://www.bwfc.co.uk/news?category=1252&field_tags_target_id=All
+https://www.bwfc.co.uk/news?category=1251&field_tags_target_id=All
+https://www.bwfc.co.uk/wanderers-tv
+https://www.bwfc.co.uk/video/live
+https://www.bwfc.co.uk/video/section?feed=da07d8c8-f228-4932-8514-ab9a40419f37&section=15379c45-b9fa-4b7e-881f-0d8d255684cf
+https://www.bwfc.co.uk/video/section?feed=da07d8c8-f228-4932-8514-ab9a40419f37&section=ee83d52a-14fc-44ff-a699-3b415640a0a5
+https://www.bwfc.co.uk/video/section?feed=da07d8c8-f228-4932-8514-ab9a40419f37&section=9d74d5f7-cfde-4e8e-8e4a-0b7341fa5a15
+https://www.bwfc.co.uk/video/section?feed=da07d8c8-f228-4932-8514-ab9a40419f37&section=7bae00a1-5948-4de6-be31-ffd8312a1977
+https://www.bwfc.co.uk/video/section?feed=da07d8c8-f228-4932-8514-ab9a40419f37&section=73acf28a-c043-4c73-9680-efd84b17ef2c
+https://www.bwfc.co.uk/video/section?feed=da07d8c8-f228-4932-8514-ab9a40419f37&section=e6335ac2-5ba5-41a1-81ef-4e2fa68834dc
+https://www.bwfc.co.uk/video/section?feed=da07d8c8-f228-4932-8514-ab9a40419f37&section=56b82491-c36c-4aee-b230-5312aa433acb
+https://www.bwfc.co.uk/video/section?feed=da07d8c8-f228-4932-8514-ab9a40419f37&section=525aa2b3-dad1-4f07-ac4b-eeb827f45e9b
+https://www.bwfc.co.uk/video/section?feed=da07d8c8-f228-4932-8514-ab9a40419f37&section=b1355183-8631-4466-a3a6-8f601ba42f52
+https://www.bwfc.co.uk/video/section?feed=da07d8c8-f228-4932-8514-ab9a40419f37&section=fb898b0f-35c2-42ef-96df-6795fdbfb39c
+https://www.bwfc.co.uk/subscriptions-and-passes
+https://www.bwfc.co.uk/news?category=ticketing
+https://www.bwfc.co.uk/wanderers-tv/key-information/faqs
+https://www.bwfc.co.uk/wanderers-tv/key-information/ts-and-cs
+https://www.bwfc.co.uk/contact-wanderers-tv/contact
+https://www.bwfc.co.uk/teams
+https://www.bwfc.co.uk/squad/68
+https://www.bwfc.co.uk/staff/First%20Team
+https://www.bwfc.co.uk/staff/B%20Team
+https://www.bwfc.co.uk/squad/4
+https://www.bwfc.co.uk/staff/Youth%20Team
+https://www.bwfc.co.uk/squad/143
+https://www.bwfc.co.uk/squad/861
+https://www.bwfc.co.uk/staff/women
+https://www.bwfc.co.uk/club
+https://www.bwfc.co.uk/club/history
+https://www.bwfc.co.uk/club/honours
+https://www.bwfc.co.uk/club/directory
+https://www.bwfc.co.uk/club/policies-reports
+https://www.bwfc.co.uk/vacancies
+https://www.bwfc.co.uk/club/equality-diversity-and-inclusion
+https://www.bwfc.co.uk/club/one-wanderers-family-safeguarding
+https://www.bwfc.co.uk/club/trade-union-access-requests
+https://www.bwfc.co.uk/form/contact
+https://www.bwfc.co.uk/club/company-details
+https://www.bwfc.co.uk/commercial
+https://www.bwfc.co.uk/commercial/business-partnerships-leds
+https://www.bwfc.co.uk/commercial/wanderers-business-club
+https://www.bwfc.co.uk/more/commercial/matchday-sponsorship
+https://www.bwfc.co.uk/more/commercial/player-sponsorship
+https://www.bwfc.co.uk/commercial/club-partners
+https://www.bwfc.co.uk/commercial/advertising
+https://www.bwfc.co.uk/club-bolton/upcoming-events/christmas-2026-bwfc
+https://www.bwfc.co.uk/commercial/international-football-development
+https://www.myclubcashback.com/bwfc
+https://www.bwfc.co.uk/club-bolton
+https://www.bwfc.co.uk/club-bolton/club-bolton-202627-seasonal-hospitality
+https://www.bwfc.co.uk/club-bolton/club-bolton-hospitality-202627/lion-vienna
+https://www.bwfc.co.uk/club-bolton/match-match-hospitality
+https://www.bwfc.co.uk/club-bolton/upcoming-events
+https://www.bwfc.co.uk/commercial/club-bolton/conferences
+https://www.bwfc.co.uk/club-bolton/boxoso-premier-suite
+https://www.bwfc.co.uk/club-bolton/weddings-whites
+https://www.bwfc.co.uk/club-bolton/enquire-now
+https://www.bwfc.co.uk/fans
+https://www.bwfc.co.uk/fans/junior-whites
+https://www.bwfc.co.uk/fans/matchday-buses
+https://www.bwfc.co.uk/fans/bwfc-supporters-trust
+https://www.bwfc.co.uk/fans/supporter-charter
+https://cdn.bwfc.co.uk/sites/default/files/2026-09/Fan%20Engagement%20Presentation%2026%2027.pdf?_gl=1*1c74bp9*_ga*NTIxNzEzODI1LjE3NjA5ODM4NTQ.*_ga_0LZTERDHRP*czE3ODg4NzI1NjckbzM3NiRnMSR0MTc4ODg3NDIzMiRqMzkkbDAkaDA.*_ga_XWC08E6JBN*czE3ODg4NzI1NjckbzQzJGcxJHQxNzg4ODc0MjMyJGozOSRsMCRoMA..
+https://www.bwfc.co.uk/fans/disabled-supporters
+https://www.bwfc.co.uk/remember-2025-tribute-loyal-supporters
+https://www.bwfc.co.uk/fans/bwda-lotteries
+https://www.bwfc.co.uk/fans/fan-requests
+https://www.bwfc.co.uk/more/fans/one-wanderers-family
+https://www.bwfc.co.uk/tickets
+https://www.bwfc.co.uk/more/tickets/season-tickets-202627
+https://cdn.bwfc.co.uk/sites/default/files/2026-09/26%2027%20Home%20Fans%20guide.pdf?_gl=1*4b8add*_ga*NTA0ODQ2NTM5LjE3NjQ2OTQyMTk.*_ga_0LZTERDHRP*czE3ODkzNzUzMTMkbzI2OCRnMSR0MTc4OTM3NTYxMyRqMzIkbDAkaDA.*_ga_XWC08E6JBN*czE3ODkzNzUzMTMkbzkyMiRnMSR0MTc4OTM3NTYxMyRqMzIkbDAkaDA.
+https://cdn.bwfc.co.uk/sites/default/files/2025-10/25%2026%20Away%20Fans%20guide.pdf
+https://www.bwfc.co.uk/official-membership
+https://www.bwfc.co.uk/stadium-tours
+https://www.bwfc.co.uk/more-bwfc
+https://www.bwitc.org.uk/
+https://www.facebook.com/officialbwfc/?locale=en_GB
+https://www.threads.net/@officialbwfc
+https://uk.linkedin.com/company/bolton-wanderers-football-club
+https://twitter.com/OfficialBWFC
+https://www.instagram.com/officialbwfc/
+https://www.tiktok.com/@officialbwfc
+https://www.toughsheet.co.uk/
+https://www.victorianplumbing.co.uk/
+https://www.nationwidefrankingsense.co.uk/
+https://www.macron.com/uk/
+https://eventura.com/
+https://www.carrspasties.co.uk/
+
+----- NETWERKDIAGNOSE -----
+hoofdpagina: 202 https://www.bwfc.co.uk/news?category=ticketing server=CloudFront cf-ray=nee inhoud=text/html; charset=UTF-8
+eindadres: https://www.bwfc.co.uk/news?category=ticketing
+titel: Latest News | Bolton Wanderers FC
+lengte html: 113797 tekens; frames: 1
+xhr/fetch: 200 GET https://52a957b26354.7e914d11.us-west-1.token.awswaf.com/52a957b26354/68183f61efe7/6dfd342dbb61/inputs?client=browser&v=20261216 (application/json)
+xhr/fetch: 200 POST https://52a957b26354.7e914d11.us-west-1.token.awswaf.com/52a957b26354/68183f61efe7/6dfd342dbb61/mp_verify?region=us-west-1 (application/json)
+xhr/fetch: 200 GET https://pagead2.googlesyndication.com/gampad/ads?pvsid=995877838639497&correlator=2569041360881729&eid=95410288%2C122882438%2C122882442%2C95 (text/plain; charset=UTF-8)
+xhr/fetch: 204 POST https://www.google-analytics.com/g/collect?v=2&tid=G-0LZTERDHRP&gtm=45je6ce1v9122437353za20ozb9133711675zd9133711675xf1&_p=1797384724998&gcd (text/plain)
+xhr/fetch: 204 POST https://www.google-analytics.com/g/collect?v=2&tid=G-XWC08E6JBN&gtm=45je6ce1v9122437353za20ozb9133711675zd9133711675xf1&_p=1797384724998&gcd (text/plain)
+xhr/fetch: 200 GET https://pagead2.googlesyndication.com/gampad/ads?pvsid=995877838639497&correlator=2569041360881729&eid=95410288%2C122882438%2C122882442%2C95 (text/plain; charset=UTF-8)
+xhr/fetch: 200 GET https://ep1.adtrafficquality.google/getconfig/sodar?sv=200&tid=gpt&tv=m202612100101&st=env&sjk=995877838639497 (application/json; charset=UTF-)
+mislukt: https://www.google.com/url?q=https://widget.set1.io/index.js&source=gmail-imap&ust=1772014477000000&usg=AOvVaw29r3K4O5_r -> net::ERR_BLOCKED_BY_ORB
+begin html: <!DOCTYPE html><html lang="en" dir="ltr" prefix="og: https://ogp.me/ns#" class=" js"><head>     <meta charset="utf-8"> <script type="text/javascript" async="" src="https://www.googletagmanager.com/gtag/js?id=G-0LZTERDHRP&amp;cx=c&amp;gtm=4e6ce1"></script><script async="" src="https://www.googletagmanager.com/gtm.js?id=GTM-W3MC9CP"></script><script async="" src="https://api.clubcast.co.uk/analytics/cda.js?id=bol"></script><script async="async" src="https://pagead2.googlesyndication.com/tag/js/gpt

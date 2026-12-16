@@ -1,0 +1,168 @@
+ADRES: https://www.bcfc.co.uk/news/
+patroon: /news/[a-z0-9-]*ticket[a-z0-9-]*/
+aantal links op de pagina: 300
+
+https://www.bcfc.co.uk/news/#primary
+https://xledger.com/uk/our-partnership-with-bristol-sport/
+https://www.bristol-sport.co.uk/
+https://www.bristolbearsrugby.com/
+https://www.bristolflyers.co.uk/
+https://www.bcfc.co.uk/robins-foundation/
+https://www.victorianplumbing.co.uk/
+https://www.bcfc.co.uk/our-club-partners/huboo/
+https://www.bcfc.co.uk/
+https://www.bcfc.co.uk/latest-news/
+https://www.bcfc.co.uk/city-men-news/
+https://www.bcfc.co.uk/city-women-news/
+https://www.bcfc.co.uk/academy-news/
+https://www.bcfc.co.uk/foundation-news/
+https://www.bcfc.co.uk/fan-engagement
+https://www.bcfc.co.uk/gallery
+https://www.bcfc.co.uk/ticket-information/
+https://official-tickets.bristol-sport.co.uk/bristolsport_city/events/57968
+https://robinstv.bcfc.co.uk/
+https://www.bcfc.co.uk/video/
+https://www.bcfc.co.uk/latest-videos/
+https://www.bcfc.co.uk/video/highlights/
+https://www.bcfc.co.uk/video/city-women-video/
+https://www.bcfc.co.uk/video/academy-video/
+https://www.bcfc.co.uk/news/#
+https://www.bcfc.co.uk/match-centre/teams/bristol-city/fixtures/
+https://www.bcfc.co.uk/match-centre/teams/bristol-city/players
+https://www.bcfc.co.uk/match-centre/teams/bristol-city/fixtures
+https://www.bcfc.co.uk/match-centre/teams/bristol-city/standings
+https://www.bcfc.co.uk/teams/men-staff/
+https://www.bcfc.co.uk/match-centre/teams/bristol-city-u21/players
+https://www.bcfc.co.uk/match-centre/teams/bristol-city-u21/fixtures
+https://www.bcfc.co.uk/match-centre/teams/bristol-city-u18s/fixtures
+https://www.bcfc.co.uk/match-centre/teams/bristol-city-u18s/players
+https://bristolcitywomenfc.com/
+https://official-tickets.bristol-sport.co.uk/bristolsport_city/events
+https://www.bcfc.co.uk/2026-27-half-season-tickets/
+https://www.bcfc.co.uk/2026-27-bristol-city-membership/
+https://www.bcfc.co.uk/wp-content/uploads/2026/07/City_2627_MatchTicketPrices_A4.jpg
+https://www.bcfc.co.uk/hospitality/
+https://www.bcfc.co.uk/group-tickets-2/
+https://www.bcfc.co.uk/mascot-packages/
+https://www.bcfc.co.uk/digital-ticketing-2/
+https://www.bcfc.co.uk/mens-matchdays-at-ashton-gate/
+https://www.bcfc.co.uk/supporter-guides/
+https://www.bcfc.co.uk/junior-reds/
+https://www.bcfc.co.uk/wp-content/uploads/2026/07/Bristol-City-Fan-Engagement-Plan-202627.pdf
+https://www.bcfc.co.uk/supporter-groups/
+https://www.bcfc.co.uk/fan-advisory-board/
+https://www.bcfc.co.uk/future-reds-collective/
+https://shop.bristol-sport.co.uk/bcfc/
+javascript:void(0)
+https://www.bcfc.co.uk/?s=
+https://www.bcfc.co.uk/club-personnel/
+https://www.bcfc.co.uk/annual-accounts/
+https://www.bcfc.co.uk/media/
+https://www.bcfc.co.uk/company-details/
+https://www.bcfc.co.uk/wp-content/uploads/2025/05/BCFC-EFL-Rule-N-Submission-202425-Season-.pdf
+https://www.bristol-sport.co.uk/project-whitebeam/about-project-whitebeam/
+https://www.bcfc.co.uk/club-history/
+https://www.bcfc.co.uk/bristol-city-women/
+https://www.bcfc.co.uk/academy/
+https://www.bcfc.co.uk/ashton-gate-eight/
+https://www.bcfc.co.uk/legacy/
+https://www.bcfc.co.uk/our-club-partners/
+https://www.bcfc.co.uk/sponsorship-packages/
+https://www.bcfc.co.uk/venues/
+https://www.bcfc.co.uk/mens-matchdays-at-ashton-gate/stadium/
+https://www.bcfc.co.uk/robins-high-performance-centre-rhpc/
+https://www.bristol-sport.co.uk/careers/bristol-city/
+https://www.bcfc.co.uk/policies/
+https://www.bcfc.co.uk/contact-us/
+https://www.bcfc.co.uk/official-bristol-city-app/
+https://www.bcfc.co.uk/terms/
+https://www.north.cloud/
+https://www.oneills.com/
+https://feverup.com/en
+https://exactatech.com/
+https://goskippy.com/
+https://www.nuffieldhealth.com/hospitals/bristol
+https://www.thatcherscider.co.uk/
+https://www.bcfc.co.uk/city-men-news/smith-to-receive-legacy-cap/
+https://www.bcfc.co.uk/news/
+https://www.bcfc.co.uk/news/meet-the-players-at-late-night-shopping/
+https://www.bcfc.co.uk/fan-engagement/
+https://www.bcfc.co.uk/fan-engagement/gibson-yah-delivers-meals-to-homeless/
+https://www.bcfc.co.uk/gallery/
+https://www.bcfc.co.uk/gallery/gallery-gibson-yah-makes-food-donation/
+https://www.bcfc.co.uk/fan-engagement/festive-fun-for-severnside-derby/
+https://www.bcfc.co.uk/ticket-information/date-for-fa-cup-third-round-confirmed/
+https://www.bcfc.co.uk/gallery/fan-gallery-city-at-west-ham/
+https://www.bcfc.co.uk/gallery/match-gallery-west-ham-2-0-bristol-city/
+https://www.bcfc.co.uk/match-reports/report-west-ham-united-2-0-bristol-city/
+https://www.bcfc.co.uk/city-men-news/bid-on-match-worn-city-shirts/
+https://www.bcfc.co.uk/ticket-information/west-ham-away-ticket-information/
+https://www.bcfc.co.uk/gallery/gallery-city-visit-grassroots-club/
+https://www.bcfc.co.uk/fan-engagement/city-trio-inspire-next-generation/
+https://www.bcfc.co.uk/city-men-news/michael-skubala-leaves-bristol-city/
+https://www.bcfc.co.uk/match-reports/report-derby-county-3-0-bristol-city-3/
+https://www.bcfc.co.uk/news/under-19s-half-price-curry-night-for-stoke/
+https://www.bcfc.co.uk/home-top-featured/
+https://www.bcfc.co.uk/academy-news
+https://www.bcfc.co.uk/academy-news/city-face-kingstonian-in-fa-youth-cup/
+https://www.bcfc.co.uk/match-reports/report-bristol-city-u18s-2-3-qpr-u18s/
+https://www.bcfc.co.uk/match-reports/
+https://www.bcfc.co.uk/academy-news/appleton-bennett-joins-larkhall-on-loan/
+https://www.bcfc.co.uk/academy-news/murphy-joins-bristol-manor-farm-on-loan/
+https://www.bcfc.co.uk/academy-news/under-21s-to-host-norwich-city/
+https://www.bcfc.co.uk/academy-news/harry-hogg-joins-frome-town-on-loan/
+https://www.bcfc.co.uk/city-women-news
+https://www.bcfc.co.uk/city-women-news/city-women-season-tickets-on-sale/
+https://www.bcfc.co.uk/city-women-news/city-women-season-tickets-set-for-sale/
+https://www.bcfc.co.uk/city-women-news/city-women-international-watch-june/
+https://www.bcfc.co.uk/city-women-news/__trashed-2/
+https://www.bcfc.co.uk/city-women-news/ward-selected-for-international-duty/
+https://www.bcfc.co.uk/city-women-news/city-women-confirm-trio-of-departures/
+https://www.bcfc.co.uk/news/two-city-players-shortlisted-for-awards/
+https://www.bcfc.co.uk/news/two-city-players-shortlisted-for-awards-2/
+https://www.bcfc.co.uk/foundation-news
+https://www.bcfc.co.uk/foundation-news/2026-efl-utilita-kids-cup-quarter-final-gallery/
+
+----- NETWERKDIAGNOSE -----
+hoofdpagina: 200 https://www.bcfc.co.uk/news/ server=nginx cf-ray=nee inhoud=text/html; charset=UTF-8
+eindadres: https://www.bcfc.co.uk/news/
+titel: NEWS - Bristol City FC
+lengte html: 415958 tekens; frames: 8
+xhr/fetch: 200 GET https://securepubads.g.doubleclick.net/gampad/ads?pvsid=1437192898669461&correlator=1662401886002857&eid=95414145%2C122882399%2C122882442%2C (text/plain; charset=UTF-8)
+xhr/fetch: 200 GET https://securepubads.g.doubleclick.net/gampad/ads?pvsid=1437192898669461&correlator=1662401886002857&eid=95414145%2C122882399%2C122882442%2C (text/plain; charset=UTF-8)
+xhr/fetch: 200 GET https://securepubads.g.doubleclick.net/pcs/view?xai=AKAOjsslvpCjFwvGOvplW77S_gy8GqzwLlmLOWS24Md6xX8xrn9Njs4l6jFlkmwPin5hyEelg83wlicFweFCj02n (image/gif)
+xhr/fetch: 200 GET https://securepubads.g.doubleclick.net/pcs/view?xai=AKAOjstTIAYimnQWtqjQ_JvOOQaD21Q8rT3c3ZzchYya4Wvyk-p8YVYV1u3SmnEQ2ntBiGgPS3u6ItUxDPKdJAyh (image/gif)
+xhr/fetch: 204 GET https://pagead2.googlesyndication.com/pagead/gen_204?id=av-js&type=colleague-executed&name=4 (image/gif)
+xhr/fetch: 204 GET https://pagead2.googlesyndication.com/pagead/gen_204?id=av-js&type=fle-fetch-start2 (image/gif)
+xhr/fetch: 204 GET https://pagead2.googlesyndication.com/pagead/gen_204?id=av-js&type=reach&proto=CAlgAWgD (image/gif)
+xhr/fetch: 200 POST https://pagead2.googlesyndication.com/ccm/collect?rcb=11&frm=0&apvc=1&ae=g&en=page_view&dl=https%3A%2F%2Fwww.bcfc.co.uk%2Fnews&scrsrc=www.go (-)
+xhr/fetch: 200 GET https://securepubads.g.doubleclick.net/pcs/view?xai=AKAOjsuGoO-i9wSQtyfuLDR1cxtyD8JQ-onegcsYLanBKA79sr5figfp3epQUEekHeLBOp2rQTpp0vTcavRmvbTx (image/gif)
+xhr/fetch: 204 GET https://pagead2.googlesyndication.com/pagead/gen_204?id=av-js&type=fle-fetch-start2 (image/gif)
+xhr/fetch: 204 GET https://pagead2.googlesyndication.com/pagead/gen_204?id=av-js&type=colleague-executed&name=4 (image/gif)
+xhr/fetch: 204 GET https://pagead2.googlesyndication.com/pagead/gen_204?id=av-js&type=reach&proto=CAlgAWgD (image/gif)
+xhr/fetch: 200 GET https://securepubads.g.doubleclick.net/pcs/view?xai=AKAOjsuM3pK5r_9eTX0VaV76pLndSy7lxzEyG49Hm6ROrKMO9vRsnWqqbFQ_4ZJ8ik4Byfu0vRO1QzAb5eUzgleQ (image/gif)
+xhr/fetch: 204 POST https://idb.iubenda.com/csdata?db=hits1 (-)
+xhr/fetch: 204 POST https://www.google-analytics.com/g/collect?v=2&tid=G-7GWFQRY9YY&gtm=45je6ce1v9123157244za20ozb76754462zd76754462xf1&_p=1797384752036&gcs=G10 (text/plain)
+xhr/fetch: 200 POST https://api.userway.org/api/v1/tunings/OcOHsebtTs (application/json; charset=utf-)
+xhr/fetch: 200 GET https://cdn.userway.org/widgetapp/2026-12-15-10-58-25/locales/en-US.json (application/json)
+xhr/fetch: 200 POST https://q.clarity.ms/collect (text/plain; charset=utf-8)
+xhr/fetch: 204 POST https://px.ads.linkedin.com/wa/?medium=fetch&fmt=g (-)
+xhr/fetch: 204 POST https://q.clarity.ms/collect (-)
+xhr/fetch: 200 GET https://pagead2.googlesyndication.com/pcs/activeview?xai=AKAOjsuq7sP4UEpvMYOMTfpe2rXw2Z5kYFYpVlv17xqqlWxTOCvSlHZXrs6wAcf-hGcoHbi4XX1QTd02yC3 (image/gif)
+xhr/fetch: 200 GET https://ep1.adtrafficquality.google/getconfig/sodar?sv=200&tid=gpt&tv=m202612100101&st=env&sjk=1437192898669461 (application/json; charset=UTF-)
+xhr/fetch: 204 POST https://q.clarity.ms/collect (-)
+xhr/fetch: 200 GET https://api.userway.org/api/a11y-data/v0/page/https%3A%2F%2Fwww.bcfc.co.uk%2Fnews%2F/DESKTOP/WIDGET_OFF/status (application/json; charset=utf-)
+xhr/fetch: 204 POST https://q.clarity.ms/collect (-)
+mislukt: https://bristolcitypayments.streamamg.com/_resx/js/stream-payments.js?ver=2026.12.10 -> net::ERR_NAME_NOT_RESOLVED
+mislukt: https://open.http.mp.streamamg.com/p/3000034/sp/300003400/embedIframeJs/uiconf_id/30031552/partner_id/3000034?ver=2026.1 -> net::ERR_NAME_NOT_RESOLVED
+mislukt: https://e6cabf574feef0092c9f0467830d3778.safeframe.googlesyndication.com/safeframe/1-0-46/html/container.html -> net::ERR_ABORTED
+mislukt: https://cmp.quantcast.com/choice/62UPZWqnvp1r_/www.bcfc.co.uk/choice.js?tag_version=V2 -> net::ERR_NAME_NOT_RESOLVED
+console-fout: Failed to load resource: net::ERR_NAME_NOT_RESOLVED
+console-fout: Failed to load resource: net::ERR_NAME_NOT_RESOLVED
+console-fout: [GPT] Error in googletag.defineSlot: Cannot create slot /196880958/BIGLEADER. Div element "Big-Leader_block-advert-block_c2946d364840702fa6765ef21bb38
+console-fout: Exception in queued GPT command TypeError: Cannot read properties of null (reading 'defineSizeMapping')
+    at https://www.bcfc.co.uk/news/:3153:45
+  
+console-fout: [GPT] Exception in googletag.cmd function: TypeError: Cannot read properties of null (reading 'defineSizeMapping').
+https://goo.gle/gpt-message#30
+begin html: <!DOCTYPE html><html lang="en-ZA" data-uw-w-loader=""><head><script type="text/javascript" async="" src="https://analytics.tiktok.com/i18n/pixel/static/identify_14b81ed9.js"></script><script type="text/javascript" async="" src="https://analytics.tiktok.com/i18n/pixel/static/main.MWNmOTJiZGY5OQ.js" data-id="D51SPCBC77U2LK24DF50"></script><script type="text/javascript" async="" src="https://www.googletagmanager.com/gtag/destination?id=DC-11438907&amp;cx=c&amp;gtm=4e6ce1"></script><script type="tex

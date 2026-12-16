@@ -8,42 +8,6 @@ X-WR-TIMEZONE:Europe/Amsterdam
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:brentford-2027-01-10-seizoen-0@footballticketscout.com
-DTSTAMP:20260101T000000Z
-DTSTART:20261214T150000Z
-DTEND:20261214T151500Z
-SUMMARY:Ticket sale Brentford – Hull City: Season ticket holders reserved
-  seat
-DESCRIPTION:Season ticket holders reserved seat. Brentford – Hull City (F
- a Cup\, Sunday 10 January 2027 at 15:30). https://footballticketscout.com/
- en/club/brentford/
-URL:https://footballticketscout.com/en/club/brentford/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Ticket sale Brentford – Hull City: Season ticket holders rese
- rved seat
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:brentford-2027-01-10-seizoen-1@footballticketscout.com
-DTSTAMP:20260101T000000Z
-DTSTART:20261214T150000Z
-DTEND:20261214T151500Z
-SUMMARY:Ticket sale Brentford – Hull City: Premium seat holders complimen
- tary seat
-DESCRIPTION:Premium seat holders complimentary seat. Brentford – Hull Cit
- y (Fa Cup\, Sunday 10 January 2027 at 15:30). https://footballticketscout.
- com/en/club/brentford/
-URL:https://footballticketscout.com/en/club/brentford/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Ticket sale Brentford – Hull City: Premium seat holders compl
- imentary seat
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:brentford-2027-01-10-seizoen-2@footballticketscout.com
 DTSTAMP:20260101T000000Z
 DTSTART:20261215T140000Z
