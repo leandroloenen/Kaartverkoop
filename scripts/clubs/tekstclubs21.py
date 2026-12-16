@@ -15,7 +15,7 @@ from .tekstclubs5 import DAGEN, ORD, maand, moment, mooi, regels_van, toekomst
 
 MND = r"(?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]*"
 DATUM = re.compile(r"(?:" + DAGEN + r")\.?,?\s+(?:(\d{1,2})" + ORD + r"\s+(?:of\s+)?(" + MND + r")|(" + MND + r")\s+(\d{1,2})" + ORD + r")(?!\d)", re.I)
-TIJD = re.compile(r"(?<![\d.:])(\d{1,2})(?:[.:](\d{2}))?\s*(am|pm)\b|(?<![\d.:])(\d{1,2}):(\d{2})(?!\d)|(?<![\d.:])(12)\s*noon\b", re.I)
+TIJD = re.compile(r"(?<![\d.:])(\d{1,2})(?:[.:](\d{2}))?\s*(am|pm)\b|(?<![\d.:])(\d{1,2}):(\d{2})(?!\d)|(?<![\d.:])(12)\s*noon\b|\bmid-?day\b", re.I)
 STOP_ZIN = re.compile(r"\b(close|closes|closing|deadline|until|ends?|downloads?|forwarding|upgrades?|exchange|hospitality|parking|coach|kick-?off|ko)\b", re.I)
 WIDGET = re.compile(r"\b(?:MON|TUE|WED|THU|FRI|SAT|SUN)\s+(\d{1,2})\s+([A-Z]{3})\s*\n\s*(\d{1,2}):(\d{2})\s*\n\s*([A-Z][A-Z .&'’-]+?)\s*\n\s*(HOME|AWAY)\b")
 COMPS = (("FA CUP", "FA Cup"), ("CARABAO", "EFL Cup"), ("EFL CUP", "EFL Cup"), ("LEAGUE CUP", "EFL Cup"), ("PAPA JOHNS", "EFL Trophy"))
@@ -83,7 +83,8 @@ def fases_uit_tekst(tekst, volgorde="voor"):
     """Zoek de verkoopmomenten. volgorde = 'voor': de doelgroep staat boven de datum; 'na': eronder (alleen nodig als ze niet op dezelfde regel staan)."""
     regels = regels_van(tekst)
     uit, gezien = [], set()
-    ontbrekend = []
+    st = re.search(r"\bat (\d{1,2}(?:[.:]\d{2})?\s*(?:am|pm)) on the following", tekst, re.I)
+    standaard = tijd_in(st.group(1)) if st else None
 
     def voeg(groep, d, tijd, aud):
         if not tijd:
@@ -106,13 +107,14 @@ def fases_uit_tekst(tekst, volgorde="voor"):
                     voeg(g, (int(zin.group(2)), zin.group(3)), tijd_in(zin.group(1)), s)
                 continue
             d = datum_in(s)
-            if not d or STOP_ZIN.search(s) or len(s) > 220:
+            begint = bool(re.match(r"\s*" + DAGEN, s, re.I))
+            if not d or (STOP_ZIN.search(s) and not begint) or len(s) > 220:
                 continue
             rest = DATUM.sub(" ", s)
             rest = TIJD.sub(" ", rest)
             g = groep_van(rest)
             aud = rest
-            tijd = tijd_in(s)
+            tijd = tijd_in(re.split(r"\b(?:until|held)\b", s)[0] if begint else s) or (standaard if begint else None)
             buren = [regels[i - 1]] if volgorde == "voor" and i else []
             buren += [regels[i + 1]] if i + 1 < len(regels) else []
             if volgorde == "na":
@@ -269,7 +271,7 @@ def parse_qpr(tekst, club="qpr", bron=""):
 
 
 def haal_qpr(pagina, test, sleutel="qpr"):
-    return _lees(sleutel, pagina, r"/news/\d{4}/[a-z]+/\d+/tickets-[a-z0-9-]+/", parse_qpr, "QPR")
+    return _lees(sleutel, pagina, r"/news/\d{4}/[a-z]+/\d+/[a-z0-9-]*(?:ticket|on-sale)[a-z0-9-]*/", parse_qpr, "QPR")
 
 
 WB_TITEL = re.compile(r"^HOME TICKET DETAILS\s*\|\s*(.+)$", re.I | re.M)
@@ -315,7 +317,7 @@ def haal_millwall(pagina, test, sleutel="millwall"):
 
 
 def haal_middlesbrough(pagina, test, sleutel="middlesbrough"):
-    return _lees(sleutel, pagina, r"/news/\d{4}/[a-z]+/\d+/[a-z0-9-]*(?:on-sale|tickets)[a-z0-9-]*/", lambda x, c, b: parse_widget_artikel(x, c, b, "voor"), "MIDDLESBROUGH")
+    return _lees(sleutel, pagina, r"/news/\d{4}/[a-z]+/\d+/[a-z0-9-]*(?:on-sale|ticket)[a-z0-9-]*/", lambda x, c, b: parse_widget_artikel(x, c, b, "voor"), "MIDDLESBROUGH", EXTRA["middlesbrough"])
 
 
 # ---------------------------------------------------------------- Southampton (bericht per wedstrijd; ook FA Cup)
@@ -349,11 +351,15 @@ def parse_norwich(tekst, club="norwich", bron=""):
     uit, gezien = [], set()
     kandidaten = []
     for s in re.split(r"(?<=[.!?])\s+", tekst):
-        for m in re.finditer(r"([A-Z][A-Za-z.&' ]+?)(?:\s+at\s+Carrow Road)?\s+on\s+(?:" + DAGEN + r"),?\s+(" + MND + r")\s+(\d{1,2})[^.()]{0,25}?(?:\(KO\s+)?(\d{1,2})(?:[.:](\d{2}))?\s*(am|pm)", s):
+        for m in re.finditer(r"([A-Z][A-Za-z.&' ]+?)(?:\s+at\s+Carrow Road)?\s+on\s+(?:" + DAGEN + r"),?\s+(" + MND + r")\s+(\d{1,2})[^.()]{0,45}?(?:\(KO\s+)?(\d{1,2})(?:[.:](\d{2}))?\s*(am|pm)", s):
             kandidaten.append(m)
+    kop = re.search(r"Ticket Information \|\s*(.+?)\s*\(H\)", tekst)
+    enkel = kop.group(1) if kop and not re.search(r",|\band\b|&", kop.group(1)) else None
     for m in kandidaten:
         naam = re.sub(r"^.*\b(?:host|facing|face|to face|before facing)\s+", "", m.group(1)).strip()
         naam = re.sub(r"^(?:The Canaries|Canaries)\s+host\s+", "", naam)
+        if enkel and enkel.lower().startswith(naam.lower()):
+            naam = enkel
         if not naam or len(naam) > 40 or naam in gezien:
             continue
         gezien.add(naam)
@@ -366,7 +372,7 @@ def parse_norwich(tekst, club="norwich", bron=""):
 
 
 def haal_norwich(pagina, test, sleutel="norwich"):
-    return _lees(sleutel, pagina, r"/news/ticket-information-[a-z0-9-]+", parse_norwich, "NORWICH")
+    return _lees(sleutel, pagina, r"/news/ticket-information-[a-z0-9-]+", parse_norwich, "NORWICH", EXTRA["norwich"])
 
 
 # ---------------------------------------------------------------- Portsmouth (tabel met een reeks thuiswedstrijden + tabel met verkoopmomenten)
@@ -398,7 +404,7 @@ def parse_portsmouth(tekst, club="portsmouth", bron=""):
 
 
 def haal_portsmouth(pagina, test, sleutel="portsmouth"):
-    return _lees(sleutel, pagina, r"/news/\d{4}/[a-z]+/\d+/ticket-information[a-z0-9-]*/", parse_portsmouth, "PORTSMOUTH")
+    return _lees(sleutel, pagina, r"/news/\d{4}/[a-z]+/\d+/[a-z0-9-]*ticket[a-z0-9-]*/", parse_portsmouth, "PORTSMOUTH", EXTRA["portsmouth"])
 
 
 # ---------------------------------------------------------------- Swansea (een pagina met het hele seizoen)
@@ -434,30 +440,33 @@ def haal_swansea(pagina, test, sleutel="swansea"):
     return uit
 
 
-# ---------------------------------------------------------------- Wolves (een pagina met alle wedstrijden en hun status)
-WO_BLOK = re.compile(r"^Wolves\nV\n(.+?)\n(" + DAGEN[:-3] + r"[a-z]*day) (\d{1,2}) (" + MND + r") (\d{1,2}):(\d{2}) UTC\nMolineux\n(.+?)\n(.*?)(?=^(?:[A-Za-z .'&]+)\nV\n|\nBack to top|\Z)", re.M | re.S)
+# ---------------------------------------------------------------- Wolves (een pagina met alle wedstrijden en hun status; datums in het Nederlands, tijden in UTC)
+NL_MND = {"jan": 1, "feb": 2, "mrt": 3, "apr": 4, "mei": 5, "jun": 6, "jul": 7, "aug": 8, "sep": 9, "okt": 10, "nov": 11, "dec": 12}
+WO_BLOK = re.compile(r"^Wolves\nV\n(.+?)\n[a-z]+ (\d{1,2}) ([a-z]{3}) (\d{1,2}):(\d{2}) UTC\nMolineux\n(.*?)(?=^[^\n]+\nV\n|\nBack to top|\Z)", re.M | re.S)
 WO_LID = re.compile(r"Members available from (\d{2})/(\d{2})/(\d{4}) (\d{1,2}):(\d{2})")
 
 
 def parse_wolves(tekst, club="wolves", bron=""):
+    from datetime import datetime
+    from zoneinfo import ZoneInfo
     uit = []
     for m in WO_BLOK.finditer(tekst):
-        a = moment(m.group(3), m.group(4), int(m.group(5)), int(m.group(6)), terug=45)
-        blok = m.group(8)
+        mnd = NL_MND.get(m.group(3))
+        if not mnd:
+            continue
+        d = t.jaar_voor_dag(int(m.group(2)), mnd, int(m.group(4)), int(m.group(5)), ZoneInfo("UTC"), terug=45)
+        a = t.tekst_fmt(d) if d else None
+        blok = m.group(6)
         fases = []
         lid = WO_LID.search(blok)
         if lid:
-            fases.append(["lid", f"{lid.group(3)}-{lid.group(2)}-{lid.group(1)}T{int(lid.group(4)):02d}:{lid.group(5)}", "Leden"])
-            # tijd is Engelse tijd; omrekenen naar Nederlandse tijd
-            fases[0][1] = moment(int(lid.group(1)), _MND_NAMEN[int(lid.group(2))], int(lid.group(4)), int(lid.group(5)))
+            dt = datetime(int(lid.group(3)), int(lid.group(2)), int(lid.group(1)), int(lid.group(4)), int(lid.group(5)), tzinfo=t.LONDEN).astimezone(t.NL)
+            fases.append(["lid", t.tekst_fmt(dt), "Leden"])
         nu = bool(re.search(r"GENERAL SALE BUY NOW|TICKETS NOW ON SALE", blok))
-        x = _bouw(club, m.group(1), a, [f for f in fases if f[1]], blok, bron, nu=nu)
+        x = _bouw(club, m.group(1), a, fases, blok, bron, nu=nu)
         if x:
             uit.append(x)
     return uit
-
-
-_MND_NAMEN = {1: "Jan", 2: "Feb", 3: "Mar", 4: "Apr", 5: "May", 6: "Jun", 7: "Jul", 8: "Aug", 9: "Sep", 10: "Oct", 11: "Nov", 12: "Dec"}
 
 
 def haal_wolves(pagina, test, sleutel="wolves"):
@@ -485,7 +494,7 @@ def parse_watford(tekst, club="watford", bron=""):
 
 
 def haal_watford(pagina, test, sleutel="watford"):
-    return _lees(sleutel, pagina, r"/news/\d{4}/[a-z]+/\d+/home-tickets-[a-z0-9-]+/", parse_watford, "WATFORD")
+    return _lees(sleutel, pagina, r"/news/\d{4}/[a-z]+/\d+/(?!away)[a-z0-9-]*tickets[a-z0-9-]*/", parse_watford, "WATFORD", EXTRA["watford"])
 
 
 # ---------------------------------------------------------------- Preston (bericht per wedstrijd, o.a. FA Cup)
@@ -534,7 +543,7 @@ def parse_cardiff(tekst, club="cardiff", bron=""):
 
 
 def haal_cardiff(pagina, test, sleutel="cardiff"):
-    return _lees(sleutel, pagina, r"/news/ticket-news-[a-z0-9-]+", parse_cardiff, "CARDIFF")
+    return _lees(sleutel, pagina, r"/news/ticket-news-[a-z0-9-]+", parse_cardiff, "CARDIFF", EXTRA["cardiff"])
 
 
 # ---------------------------------------------------------------- Bolton (bericht met 'Tickets for the X fixture at 3pm on Saturday 21st November ...')
@@ -556,15 +565,99 @@ def haal_bolton(pagina, test, sleutel="bolton"):
     return _lees(sleutel, pagina, r"/news/[a-z0-9-]*(?:home-games|home-tickets|tickets)[a-z0-9-]*", parse_bolton, "BOLTON")
 
 
+# ---------------------------------------------------------------- Wrexham ('Wrexham AFC vs X (FA Cup ...)' met lijst 'Members – From ...')
+WR_TITEL = re.compile(r"^Wrexham AFC vs (.+?) \(([^)]*)\)", re.M)
+
+
+def parse_wrexham(tekst, club="wrexham", bron=""):
+    k = WR_TITEL.search(tekst)
+    if not k:
+        return None
+    d = datum_in(next((z for z in re.split(r"(?<=[.!?])\s+|\n", tekst) if "Racecourse" in z and datum_in(z)), ""))
+    tm = tijd_in(next((z for z in re.split(r"(?<=[.!?])\s+|\n", tekst) if re.search(r"kicks? off", z, re.I)), ""))
+    if not d or not tm:
+        return None
+    a = moment(d[0], d[1], tm[0], tm[1], terug=45)
+    return _bouw(club, k.group(1), a, fases_uit_tekst(tekst, "voor"), tekst, bron, nu=_nu(tekst))
+
+
+def haal_wrexham(pagina, test, sleutel="wrexham"):
+    return _lees(sleutel, pagina, r"/news/\d{4}/[a-z]+/\d+/wrexham-afc-vs-[a-z0-9-]+/", parse_wrexham, "WREXHAM")
+
+
+# ---------------------------------------------------------------- Derby ('TICKETS: X (H)', 'Match Date' en 'Competition')
+DE_TITEL = re.compile(r"^TICKETS:\s*(.+?)\s*\(H\)\s*$", re.M)
+DE_DATUM = re.compile(r"(\d{1,2})" + ORD + r"\s+(" + MND + r")\s+(\d{4}),?\s*(\d{1,2})(?:[.:](\d{2}))?\s*(am|pm)", re.I)
+
+
+def parse_derby(tekst, club="derby", bron=""):
+    k = DE_TITEL.search(tekst)
+    md = re.search(r"Match Date\s*\n+\s*(.+)", tekst)
+    if not k or not md:
+        return None
+    m = DE_DATUM.search(md.group(1))
+    if not m:
+        return None
+    h = int(m.group(4)) % 12 + (12 if m.group(6).lower() == "pm" else 0)
+    a = moment_jaar(m.group(1), m.group(2), m.group(3), h, int(m.group(5) or 0))
+    comp = re.search(r"Competition\s*\n+\s*(.+)", tekst)
+    x = _bouw(club, k.group(1).title(), a, [], tekst, bron, nu=bool(re.search(r"can be purchased online", tekst, re.I)))
+    if x and comp and "fa cup" in comp.group(1).lower():
+        x["comp"] = "FA Cup"
+    return x
+
+
+def haal_derby(pagina, test, sleutel="derby"):
+    return _lees(sleutel, pagina, r"/news/\d{4}/\d+/tickets-[a-z0-9-]+-h$", parse_derby, "DERBY")
+
+
+# ---------------------------------------------------------------- Charlton ('... home fixture against X on Saturday, December 26th (3pm GMT) ...')
+CH_WEDSTRIJD = re.compile(r"home (?:fixture|game|match|clash)[^.]*?against ([A-Z][A-Za-z.&' ]+?) on (?:" + DAGEN + r"),?\s+(" + MND + r")\s+(\d{1,2})" + ORD + r"\s+\((\d{1,2})(?:[.:](\d{2}))?\s*(am|pm)", re.I)
+
+
+def parse_charlton(tekst, club="charlton", bron=""):
+    m = CH_WEDSTRIJD.search(tekst)
+    if not m:
+        return None
+    h = int(m.group(4)) % 12 + (12 if m.group(6).lower() == "pm" else 0)
+    a = moment(m.group(3), m.group(2), h, int(m.group(5) or 0), terug=45)
+    return _bouw(club, m.group(1), a, [], tekst, bron, nu=bool(re.search(r"now on general sale|are now on general sale", tekst, re.I)))
+
+
+def haal_charlton(pagina, test, sleutel="charlton"):
+    return _lees(sleutel, pagina, r"/news/[a-z0-9-]*ticket[a-z0-9-]*", lambda x, c, b: [parse_charlton(x, c, b)], "CHARLTON", EXTRA["charlton"])
+
+
 # ---------------------------------------------------------------- hulpfunctie: pagina's lezen
-def _lees(sleutel, pagina, patroon, parser, testnaam):
+EXTRA = {
+    "middlesbrough": ["https://www.mfc.co.uk/news/2026/november/19/on-sale-dates-confirmed-for-festive-fixtures/"],
+    "norwich": ["https://www.canaries.co.uk/news/ticket-information-wolves-charlton-and-lincoln-h"],
+    "portsmouth": ["https://www.portsmouthfc.co.uk/news/2026/december/06/ticket-information-for-next-batch-of-home-games/"],
+    "watford": ["https://www.watfordfc.com/news/2026/november/27/home-tickets-norwich-sheffield-united/"],
+    "cardiff": ["https://www.cardiffcityfc.co.uk/news/ticket-news-winter-fixtures-ccs"],
+    "charlton": ["https://www.cafc.co.uk/news/ticketing-information-southampton-fixture"],
+}
+
+
+def _lees(sleutel, pagina, patroon, parser, testnaam, extra=()):
+    """Lees de overzichtspagina met zijn berichten, plus een paar bekende oudere berichten die niet meer op de overzichtspagina staan maar nog lopen."""
     testmap = os.environ.get(f"{testnaam}_DETAIL_MAP", "")
     uit = []
-    for adres, tekst in t.haal_paginas(pagina, patroon, 12, testmap):
+
+    def toevoegen(adres, tekst):
         res = parser(tekst, sleutel, adres)
         for w in (res if isinstance(res, list) else [res]):
             if w and not any(x["tegen"] == w["tegen"] and x["aftrap"] == w["aftrap"] for x in uit):
                 uit.append(w)
+
+    for adres, tekst in t.haal_paginas(pagina, patroon, 12, testmap):
+        toevoegen(adres, tekst)
+    if not testmap:
+        for adres in extra:
+            try:
+                toevoegen(adres, t.haal_tekst(adres))
+            except Exception as fout:  # noqa: BLE001
+                print(f"[{sleutel}] bericht niet gelezen ({adres}): {str(fout).splitlines()[0][:100]}")
     return uit
 
 
@@ -582,10 +675,10 @@ def _verken_club(patroon):
 CLUBS = [
     ("cardiff", "Cardiff City", "EN", "Cardiff (nieuws)", "https://www.cardiffcityfc.co.uk/news", haal_cardiff, True),
     ("bolton", "Bolton Wanderers", "EN", "Bolton (nieuws)", "https://www.bwfc.co.uk/news?category=ticketing", haal_bolton, True),
-    ("wrexham", "Wrexham", "EN", "Wrexham (nieuws)", "https://www.wrexhamafc.co.uk/news", _verken_club(r"/news/\d{4}/[a-z]+/\d+/[a-z0-9-]*(?:ticket|ballot)[a-z0-9-]*/"), True),
-    ("charlton", "Charlton Athletic", "EN", "Charlton (nieuws)", "https://www.cafc.co.uk/news", _verken_club(r"/news/ticket[a-z0-9-]*"), True),
+    ("wrexham", "Wrexham", "EN", "Wrexham (nieuws)", "https://www.wrexhamafc.co.uk/news", haal_wrexham, True),
+    ("charlton", "Charlton Athletic", "EN", "Charlton (nieuws)", "https://www.cafc.co.uk/news", haal_charlton, True),
     ("bristol-city", "Bristol City", "EN", "Bristol City (nieuws)", "https://www.bcfc.co.uk/news/", _verken_club(r"/news/[a-z0-9-]*ticket[a-z0-9-]*/"), True),
-    ("derby", "Derby County", "EN", "Derby (nieuws)", "https://www.dcfc.co.uk/news", _verken_club(r"/news/\d{4}/\d+/[a-z0-9-]*ticket[a-z0-9-]*"), True),
+    ("derby", "Derby County", "EN", "Derby (nieuws)", "https://www.dcfc.co.uk/news", haal_derby, True),
     ("west-ham", "West Ham United", "EN", "West Ham (tickets)", "https://www.whufc.com/en/tickets/home-matches", haal_west_ham, True),
     ("birmingham", "Birmingham City", "EN", "Birmingham (nieuws)", "https://www.bcfc.com/pages/en/ticket-news", haal_birmingham, True),
     ("sheffield-united", "Sheffield United", "EN", "Sheffield United (nieuws)", "https://www.sufc.co.uk/news", haal_sheffield, True),
