@@ -224,9 +224,19 @@ def _tegen_v(tekst, eigen):
     return None
 
 
+def _vrouwen(tekst, tegen):
+    """Het bericht gaat over het vrouwenelftal: 'Women' of WSL in de titel of de eerste regels na de titel."""
+    regels = regels_van(tekst)
+    for i, r in enumerate(regels[:160]):
+        if len(r) < 90 and re.search(r"\s(?:v|vs\.?)\s", r, re.I) and tegen.split()[0].lower() in r.lower():
+            kop = " ".join(regels[i:i + 12])
+            return bool(re.search(r"\bwomen|\bwsl\b|\bwfc\b|super league|lionesses", kop, re.I))
+    return False
+
+
 def parse_birmingham(tekst, club="birmingham", bron=""):
     tegen = _tegen_v(tekst, ("birmingham",))
-    if not tegen:
+    if not tegen or "women" in tegen.lower() or _vrouwen(tekst, tegen):
         return None
     return _bouw(club, tegen, _aftrap_zin(tekst), fases_uit_tekst(tekst, "voor"), tekst, bron)
 
@@ -319,7 +329,8 @@ def parse_southampton(tekst, club="southampton", bron=""):
     h = int(m.group(4)) % 12 + (12 if m.group(6).lower() == "pm" else 0)
     aftrap = moment(m.group(2), m.group(3), h, int(m.group(5) or 0), terug=45)
     fases = fases_uit_tekst(tekst, "voor")
-    return _bouw(club, m.group(1), aftrap, fases, tekst, bron)
+    tegen = re.split(r"\s+(?:in|at|for|to|on)\s+the\b|\s+in\s+the\b", m.group(1))[0].strip()
+    return _bouw(club, tegen, aftrap, fases, tekst, bron)
 
 
 def haal_southampton(pagina, test, sleutel="southampton"):
