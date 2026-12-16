@@ -8,24 +8,6 @@ X-WR-TIMEZONE:Europe/Amsterdam
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:sporting-2027-01-02-lid-0@footballticketscout.com
-DTSTAMP:20260101T000000Z
-DTSTART:20261215T110000Z
-DTEND:20261215T111500Z
-SUMMARY:Ticket sale Sporting CP – Cd Santa Clara: Early Lion: members met
-  korting (op volgorde van lidmaatschapsduur)
-DESCRIPTION:Early Lion: members met korting (op volgorde van lidmaatschapsd
- uur). Sporting CP – Cd Santa Clara (Primeira Liga\, Saturday 2 January 2
- 027 at 21:30). https://footballticketscout.com/en/club/sporting-cp/
-URL:https://footballticketscout.com/en/club/sporting-cp/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Ticket sale Sporting CP – Cd Santa Clara: Early Lion: members
-  met korting (op volgorde van lidmaatschapsduur)
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:sporting-2027-01-02-vrij-1@footballticketscout.com
 DTSTAMP:20260101T000000Z
 DTSTART:20261216T110000Z

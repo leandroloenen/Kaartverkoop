@@ -8,24 +8,6 @@ X-WR-TIMEZONE:Europe/Amsterdam
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:brentford-2027-01-10-seizoen-2@footballticketscout.com
-DTSTAMP:20260101T000000Z
-DTSTART:20261215T140000Z
-DTEND:20261215T141500Z
-SUMMARY:Ticket sale Brentford – Hull City: All members\, season ticket ho
- lders & premium seat holders (up to six tickets per account)
-DESCRIPTION:All members\, season ticket holders & premium seat holders (up 
- to six tickets per account). Brentford – Hull City (Fa Cup\, Sunday 10 J
- anuary 2027 at 15:30). https://footballticketscout.com/en/club/brentford/
-URL:https://footballticketscout.com/en/club/brentford/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Ticket sale Brentford – Hull City: All members\, season ticke
- t holders & premium seat holders (up to six tickets per account)
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:brentford-2027-01-10-vrij-3@footballticketscout.com
 DTSTAMP:20260101T000000Z
 DTSTART:20261216T140000Z

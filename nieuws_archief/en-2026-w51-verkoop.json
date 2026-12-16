@@ -414,6 +414,21 @@
   ]
  },
  {
+  "k": "norwich",
+  "naam": "Norwich City",
+  "tegen": "Derby County",
+  "comp": "FA Cup",
+  "aftrap": "2027-01-10T15:30",
+  "stadion": "",
+  "stad": "",
+  "moment": "2026-12-16T10:30",
+  "label": "Season ticket holders",
+  "waarom": [
+   "Cup tie: the winner goes through, so it is all or nothing.",
+   "Available without a membership (general sale)."
+  ]
+ },
+ {
   "k": "birmingham",
   "naam": "Birmingham City",
   "tegen": "Lincoln City",
@@ -616,6 +631,34 @@
   "label": "Phase 3: ballot opens for all members",
   "waarom": [
    "Played at Elland Road (Leeds)."
+  ]
+ },
+ {
+  "k": "middlesbrough",
+  "naam": "Middlesbrough",
+  "tegen": "Bolton Wanderers",
+  "comp": "Championship",
+  "aftrap": "2026-12-29T20:45",
+  "stadion": "",
+  "stad": "",
+  "moment": "2026-12-17T11:00",
+  "label": "General sale",
+  "waarom": [
+   "Available without a membership (general sale)."
+  ]
+ },
+ {
+  "k": "middlesbrough",
+  "naam": "Middlesbrough",
+  "tegen": "Preston North End",
+  "comp": "Championship",
+  "aftrap": "2027-01-01T16:00",
+  "stadion": "",
+  "stad": "",
+  "moment": "2026-12-17T11:00",
+  "label": "General sale",
+  "waarom": [
+   "Available without a membership (general sale)."
   ]
  },
  {

@@ -635,6 +635,15 @@
 "fases": [],
 "tegen": "Deportivo Alavés"
 },
+"betis|2027-01-20|Arsenal": {
+"aftrap": "2027-01-20T21:00",
+"club": "betis",
+"comp": "Champions League",
+"eerst_gezien": "2026-12-16",
+"eerst_nu": "2026-12-16",
+"fases": [],
+"tegen": "Arsenal"
+},
 "birmingham|2026-12-16|Nottingham Forest Women": {
 "aftrap": "2026-12-16T20:00",
 "club": "birmingham",
@@ -1160,6 +1169,42 @@
 ]
 ],
 "tegen": "FC Groningen"
+},
+"cardiff|2026-12-26|Millwall": {
+"aftrap": "2026-12-26T16:00",
+"club": "cardiff",
+"comp": "Championship",
+"eerst_gezien": "2026-12-16",
+"eerst_nu": null,
+"fases": [],
+"tegen": "Millwall"
+},
+"cardiff|2027-01-16|Middlesbrough": {
+"aftrap": "2027-01-16T16:00",
+"club": "cardiff",
+"comp": "Championship",
+"eerst_gezien": "2026-12-16",
+"eerst_nu": null,
+"fases": [],
+"tegen": "Middlesbrough"
+},
+"cardiff|2027-01-24|Wolverhampton Wanderers": {
+"aftrap": "2027-01-24T13:00",
+"club": "cardiff",
+"comp": "Championship",
+"eerst_gezien": "2026-12-16",
+"eerst_nu": null,
+"fases": [],
+"tegen": "Wolverhampton Wanderers"
+},
+"cardiff|2027-02-06|Norwich City": {
+"aftrap": "2027-02-06T16:00",
+"club": "cardiff",
+"comp": "Championship",
+"eerst_gezien": "2026-12-16",
+"eerst_nu": null,
+"fases": [],
+"tegen": "Norwich City"
 },
 "chelsea|2026-12-05|Liverpool": {
 "aftrap": "2026-12-05T13:30",
@@ -1754,6 +1799,15 @@
 "fases": [],
 "tegen": "Real Madrid CF"
 },
+"derby|2026-12-19|Lincoln City": {
+"aftrap": "2026-12-19T16:00",
+"club": "derby",
+"comp": "Championship",
+"eerst_gezien": "2026-12-16",
+"eerst_nu": null,
+"fases": [],
+"tegen": "Lincoln City"
+},
 "elche|2026-12-11|Sevilla FC": {
 "aftrap": "2026-12-11T21:00",
 "club": "elche",
@@ -1762,6 +1816,15 @@
 "eerst_nu": "2026-11-23",
 "fases": [],
 "tegen": "Sevilla FC"
+},
+"elche|2027-01-08|Pack \"Juntos, a lo Elche\"": {
+"aftrap": "2027-01-08T21:00",
+"club": "elche",
+"comp": "La Liga",
+"eerst_gezien": "2026-12-16",
+"eerst_nu": "2026-12-16",
+"fases": [],
+"tegen": "Pack \"Juntos, a lo Elche\""
 },
 "everton|2026-12-05|Fulham": {
 "aftrap": "2026-12-05",
@@ -2484,7 +2547,7 @@
 "club": "freiburg",
 "comp": "Bundesliga",
 "eerst_gezien": "2026-12-04",
-"eerst_nu": null,
+"eerst_nu": "2026-12-16",
 "fases": [
 [
 "lid",
@@ -3162,6 +3225,15 @@
 "eerst_nu": null,
 "fases": [],
 "tegen": "Venezia"
+},
+"inter|2027-02-03|Bologna": {
+"aftrap": "2027-02-03",
+"club": "inter",
+"comp": "Serie A",
+"eerst_gezien": "2026-12-16",
+"eerst_nu": "2026-12-16",
+"fases": [],
+"tegen": "Bologna"
 },
 "inter|2027-02-07|Cagliari": {
 "aftrap": "2027-02-07",
@@ -4229,6 +4301,36 @@
 "fases": [],
 "tegen": "Lyon"
 },
+"middlesbrough|2026-12-29|Bolton Wanderers": {
+"aftrap": "2026-12-29T20:45",
+"club": "middlesbrough",
+"comp": "Championship",
+"eerst_gezien": "2026-12-16",
+"eerst_nu": null,
+"fases": [
+[
+"vrij",
+"2026-12-17T11:00",
+"Vrije verkoop"
+]
+],
+"tegen": "Bolton Wanderers"
+},
+"middlesbrough|2027-01-01|Preston North End": {
+"aftrap": "2027-01-01T16:00",
+"club": "middlesbrough",
+"comp": "Championship",
+"eerst_gezien": "2026-12-16",
+"eerst_nu": null,
+"fases": [
+[
+"vrij",
+"2026-12-17T11:00",
+"Vrije verkoop"
+]
+],
+"tegen": "Preston North End"
+},
 "milan|2026-12-06|Parma": {
 "aftrap": "2026-12-06T20:45",
 "club": "milan",
@@ -4377,6 +4479,15 @@
 "eerst_nu": null,
 "fases": [],
 "tegen": "Paris Saint-Germain"
+},
+"monaco|2027-02-21|Le Mans": {
+"aftrap": "2027-02-21",
+"club": "monaco",
+"comp": "Ligue 1",
+"eerst_gezien": "2026-12-16",
+"eerst_nu": "2026-12-16",
+"fases": [],
+"tegen": "Le Mans"
 },
 "monza|2027-01-02|AC Milan": {
 "aftrap": "2027-01-02T20:45",
@@ -4582,6 +4693,86 @@
 ],
 "tegen": "Nottingham Forest"
 },
+"norwich|2026-12-19|Wolverhampton Wanderers": {
+"aftrap": "2026-12-19T16:00",
+"club": "norwich",
+"comp": "Championship",
+"eerst_gezien": "2026-12-16",
+"eerst_nu": null,
+"fases": [
+[
+"lid",
+"2026-11-18T10:30",
+"Leden – Home Group 1"
+],
+[
+"lid",
+"2026-11-19T10:30",
+"Leden – Home Group 3"
+],
+[
+"seizoen",
+"2026-11-20T10:30",
+"Seizoenkaarthouders"
+],
+[
+"vrij",
+"2026-11-23T10:30",
+"Vrije verkoop"
+]
+],
+"tegen": "Wolverhampton Wanderers"
+},
+"norwich|2026-12-29|Charlton Athletic": {
+"aftrap": "2026-12-29T20:45",
+"club": "norwich",
+"comp": "Championship",
+"eerst_gezien": "2026-12-16",
+"eerst_nu": null,
+"fases": [
+[
+"lid",
+"2026-11-18T10:30",
+"Leden – Home Group 1"
+],
+[
+"lid",
+"2026-11-19T10:30",
+"Leden – Home Group 3"
+],
+[
+"seizoen",
+"2026-11-20T10:30",
+"Seizoenkaarthouders"
+],
+[
+"vrij",
+"2026-11-23T10:30",
+"Vrije verkoop"
+]
+],
+"tegen": "Charlton Athletic"
+},
+"norwich|2027-01-10|Derby County": {
+"aftrap": "2027-01-10T15:30",
+"club": "norwich",
+"comp": "FA Cup",
+"eerst_gezien": "2026-12-16",
+"eerst_nu": null,
+"fases": [
+[
+"seizoen",
+"2026-12-16T10:30",
+"Seizoenkaarthouders"
+],
+[
+"vrij",
+"2026-12-21T12:30",
+"Vrije verkoop"
+]
+],
+"tegen": "Derby County"
+},
 "osasuna|2026-12-06|Elche CF": {
 "aftrap": "2026-12-06T14:00",
 "club": "osasuna",
@@ -4644,6 +4835,86 @@
 "eerst_nu": "2026-12-10",
 "fases": [],
 "tegen": "National CD"
+},
+"portsmouth|2027-01-16|Norwich": {
+"aftrap": "2027-01-16T16:00",
+"club": "portsmouth",
+"comp": "Championship",
+"eerst_gezien": "2026-12-16",
+"eerst_nu": null,
+"fases": [
+[
+"lid",
+"2026-12-10T11:00",
+"Leden"
+],
+[
+"vrij",
+"2026-12-11T11:00",
+"Vrije verkoop"
+]
+],
+"tegen": "Norwich"
+},
+"portsmouth|2027-01-23|Burnley": {
+"aftrap": "2027-01-23T16:00",
+"club": "portsmouth",
+"comp": "Championship",
+"eerst_gezien": "2026-12-16",
+"eerst_nu": null,
+"fases": [
+[
+"lid",
+"2026-12-10T11:00",
+"Leden"
+],
+[
+"vrij",
+"2026-12-11T11:00",
+"Vrije verkoop"
+]
+],
+"tegen": "Burnley"
+},
+"portsmouth|2027-02-06|Bolton": {
+"aftrap": "2027-02-06T16:00",
+"club": "portsmouth",
+"comp": "Championship",
+"eerst_gezien": "2026-12-16",
+"eerst_nu": null,
+"fases": [
+[
+"lid",
+"2026-12-10T11:00",
+"Leden"
+],
+[
+"vrij",
+"2026-12-11T11:00",
+"Vrije verkoop"
+]
+],
+"tegen": "Bolton"
+},
+"portsmouth|2027-02-13|Charlton": {
+"aftrap": "2027-02-13T13:30",
+"club": "portsmouth",
+"comp": "Championship",
+"eerst_gezien": "2026-12-16",
+"eerst_nu": null,
+"fases": [
+[
+"lid",
+"2026-12-10T11:00",
+"Leden"
+],
+[
+"vrij",
+"2026-12-11T11:00",
+"Vrije verkoop"
+]
+],
+"tegen": "Charlton"
 },
 "preston|2027-01-10|West Ham United": {
 "aftrap": "2027-01-10T15:30",
@@ -4861,6 +5132,15 @@
 "fases": [],
 "tegen": "Hellas Verona"
 },
+"roma|2027-01-27|Lille": {
+"aftrap": "2027-01-27T21:00",
+"club": "roma",
+"comp": "UEFA",
+"eerst_gezien": "2026-12-16",
+"eerst_nu": "2026-12-16",
+"fases": [],
+"tegen": "Lille"
+},
 "roma|2027-01-27|Losc Lille": {
 "aftrap": "2027-01-27T21:00",
 "club": "roma",
@@ -4894,6 +5174,15 @@
 "comp": "La Liga",
 "eerst_gezien": "2026-12-03",
 "eerst_nu": null,
+"fases": [],
+"tegen": "RC Celta de Vigo"
+},
+"sevilla|2027-01-11|RC Celta de Vigo": {
+"aftrap": "2027-01-11T21:00",
+"club": "sevilla",
+"comp": "La Liga",
+"eerst_gezien": "2026-12-16",
+"eerst_nu": "2026-12-16",
 "fases": [],
 "tegen": "RC Celta de Vigo"
 },
@@ -4977,6 +5266,26 @@
 "eerst_nu": null,
 "fases": [],
 "tegen": "Getafe CF"
+},
+"sheffield-united|2026-12-26|Middlesbrough": {
+"aftrap": "2026-12-26T13:30",
+"club": "sheffield-united",
+"comp": "Championship",
+"eerst_gezien": "2026-12-16",
+"eerst_nu": null,
+"fases": [
+[
+"lid",
+"2026-11-30T10:00",
+"Leden"
+],
+[
+"vrij",
+"2026-12-03T10:00",
+"Vrije verkoop"
+]
+],
+"tegen": "Middlesbrough"
 },
 "sheffield-united|2027-01-16|Bristol City": {
 "aftrap": "2027-01-16T16:00",
@@ -6215,7 +6524,7 @@
 "club": "utrecht",
 "comp": "Eredivisie",
 "eerst_gezien": "2026-12-14",
-"eerst_nu": null,
+"eerst_nu": "2026-12-16",
 "fases": [
 [
 "vrij",
@@ -6342,6 +6651,76 @@
 "eerst_nu": "2026-12-07",
 "fases": [],
 "tegen": "Racing"
+},
+"watford|2027-02-17|Cardiff City": {
+"aftrap": "2027-02-17T21:00",
+"club": "watford",
+"comp": "Championship",
+"eerst_gezien": "2026-12-16",
+"eerst_nu": null,
+"fases": [
+[
+"lid",
+"2026-11-30T13:00",
+"Leden – Home Group A"
+],
+[
+"lid",
+"2026-12-02T13:00",
+"Leden – Home Group B"
+],
+[
+"lid",
+"2026-12-04T13:00",
+"Leden – Home Group C"
+],
+[
+"lid",
+"2026-12-07T11:00",
+"Leden – Home Group D"
+],
+[
+"vrij",
+"2026-12-07T16:00",
+"Vrije verkoop"
+]
+],
+"tegen": "Cardiff City"
+},
+"watford|2027-02-20|Bristol City": {
+"aftrap": "2027-02-20T13:30",
+"club": "watford",
+"comp": "Championship",
+"eerst_gezien": "2026-12-16",
+"eerst_nu": null,
+"fases": [
+[
+"lid",
+"2026-11-30T13:00",
+"Leden – Home Group A"
+],
+[
+"lid",
+"2026-12-02T13:00",
+"Leden – Home Group B"
+],
+[
+"lid",
+"2026-12-04T13:00",
+"Leden – Home Group C"
+],
+[
+"lid",
+"2026-12-07T11:00",
+"Leden – Home Group D"
+],
+[
+"vrij",
+"2026-12-07T16:00",
+"Vrije verkoop"
+]
+],
+"tegen": "Bristol City"
 },
 "werder-bremen|2026-12-13|Bayer 04 Leverkusen": {
 "aftrap": "2026-12-13T19:30",
@@ -6677,5 +7056,184 @@
 ]
 ],
 "tegen": "Arminia Bielefeld"
+},
+"wolves|2026-12-26|Swansea City": {
+"aftrap": "2026-12-26T16:00",
+"club": "wolves",
+"comp": "Championship",
+"eerst_gezien": "2026-12-16",
+"eerst_nu": null,
+"fases": [],
+"tegen": "Swansea City"
+},
+"wolves|2027-01-16|Burnley": {
+"aftrap": "2027-01-16T13:30",
+"club": "wolves",
+"comp": "Championship",
+"eerst_gezien": "2026-12-16",
+"eerst_nu": null,
+"fases": [
+[
+"lid",
+"2026-12-22T10:00",
+"Leden"
+]
+],
+"tegen": "Burnley"
+},
+"wolves|2027-01-27|Bristol City": {
+"aftrap": "2027-01-27T20:45",
+"club": "wolves",
+"comp": "Championship",
+"eerst_gezien": "2026-12-16",
+"eerst_nu": null,
+"fases": [
+[
+"lid",
+"2027-01-05T10:00",
+"Leden"
+]
+],
+"tegen": "Bristol City"
+},
+"wolves|2027-01-30|Wrexham AFC": {
+"aftrap": "2027-01-30T13:30",
+"club": "wolves",
+"comp": "Championship",
+"eerst_gezien": "2026-12-16",
+"eerst_nu": null,
+"fases": [
+[
+"lid",
+"2027-01-05T10:00",
+"Leden"
+]
+],
+"tegen": "Wrexham AFC"
+},
+"wolves|2027-02-13|Sheffield United": {
+"aftrap": "2027-02-13T16:00",
+"club": "wolves",
+"comp": "Championship",
+"eerst_gezien": "2026-12-16",
+"eerst_nu": null,
+"fases": [
+[
+"lid",
+"2027-01-19T10:00",
+"Leden"
+]
+],
+"tegen": "Sheffield United"
+},
+"wolves|2027-02-27|Middlesbrough": {
+"aftrap": "2027-02-27T16:00",
+"club": "wolves",
+"comp": "Championship",
+"eerst_gezien": "2026-12-16",
+"eerst_nu": null,
+"fases": [
+[
+"lid",
+"2027-02-02T10:00",
+"Leden"
+]
+],
+"tegen": "Middlesbrough"
+},
+"wolves|2027-03-03|Preston North End": {
+"aftrap": "2027-03-03T20:45",
+"club": "wolves",
+"comp": "Championship",
+"eerst_gezien": "2026-12-16",
+"eerst_nu": null,
+"fases": [
+[
+"lid",
+"2027-02-02T10:00",
+"Leden"
+]
+],
+"tegen": "Preston North End"
+},
+"wolves|2027-03-13|Lincoln City": {
+"aftrap": "2027-03-13T16:00",
+"club": "wolves",
+"comp": "Championship",
+"eerst_gezien": "2026-12-16",
+"eerst_nu": null,
+"fases": [
+[
+"lid",
+"2027-02-16T10:00",
+"Leden"
+]
+],
+"tegen": "Lincoln City"
+},
+"wolves|2027-04-03|Norwich City": {
+"aftrap": "2027-04-03T17:00",
+"club": "wolves",
+"comp": "Championship",
+"eerst_gezien": "2026-12-16",
+"eerst_nu": null,
+"fases": [
+[
+"lid",
+"2027-03-09T10:00",
+"Leden"
+]
+],
+"tegen": "Norwich City"
+},
+"wolves|2027-04-20|West Ham United": {
+"aftrap": "2027-04-20T21:45",
+"club": "wolves",
+"comp": "Championship",
+"eerst_gezien": "2026-12-16",
+"eerst_nu": null,
+"fases": [
+[
+"lid",
+"2027-03-23T10:00",
+"Leden"
+]
+],
+"tegen": "West Ham United"
+},
+"wolves|2027-04-24|Queens Park Rangers": {
+"aftrap": "2027-04-24T17:00",
+"club": "wolves",
+"comp": "Championship",
+"eerst_gezien": "2026-12-16",
+"eerst_nu": null,
+"fases": [
+[
+"lid",
+"2027-03-30T10:00",
+"Leden"
+]
+],
+"tegen": "Queens Park Rangers"
+},
+"wrexham|2027-01-09|Watford": {
+"aftrap": "2027-01-09T18:15",
+"club": "wrexham",
+"comp": "FA Cup",
+"eerst_gezien": "2026-12-16",
+"eerst_nu": null,
+"fases": [
+[
+"lid",
+"2026-12-22T13:00",
+"Leden"
+],
+[
+"vrij",
+"2027-01-04T11:00",
+"Vrije verkoop"
+]
+],
+"tegen": "Watford"
 }
 }

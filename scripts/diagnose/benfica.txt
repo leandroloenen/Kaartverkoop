@@ -15,76 +15,15 @@ SL Benfica
 
 vs
 
-OFI Crete
+CD Tondela
 FOOTBALL
 
-UEFA EUROPA LEAGUE – MD6
+PORTUGUESE CUP
 
-Thu 10 Dez, 8:00pm
+Thu, 17 Dec, 8:45 pm
 Estádio do Sport Lisboa e Benfica
 Information
 Tickets
-
-Bet on
-
-Sales Criteria
-Prices
-Points of Sale
-Information
-
-9 to 11 November: priority for Red Pass holders to purchase their seat (they will receive a direct communication);
-
-13 November, from 3:00 p.m.: tickets go on sale exclusively to members whose membership fees are up to date and who joined by 27 August (inclusive);
-
-14 November, from 3:00 p.m.: tickets go on sale to Registered Supporters who registered by 27 August (inclusive).
-
-2 December from 3:00 p.m.: tickets go on sale to the general public, excluding Greek nationals*.
-
-
-
-
-*Purchases will be monitored. If any purchases are found to violate these restrictions, SL Benfica reserves the right to cancel the tickets in question for security reasons.
-
-Not started
-
-SL Benfica
-
-vs
-
-SC Braga
-FOOTBALL
-
-LIGA BETCLIC | MATCHDAY 14
-
-Mon, 14 Dec, 8:15 pm
-Estádio do Sport Lisboa e Benfica
-Information
-
-Bet on
-
-Sales Sales Criteria
-Prices
-Points of Sale
-Information
-
-Thursday, 3 December at 3:00 pm: tickets go on sale exclusively to Members whose membership fees are up to date;
-
-Friday, 4 December at 3:00 pm: tickets go on sale to Registered Fans and Casa Benfica Members;
-
-Sold out
-
-CD Nacional
-
-vs
-
-SL Benfica
-FOOTBALL
-
-LIGA BETCLIC | MATCHDAY 13
-
-Sat, 5 Dec, 3:30 pm
-Estádio da Madeira
-Information
 
 Bet on
 
@@ -93,18 +32,86 @@ Prices
 Points of Sale
 Information
 
-Start: Tuesday, 1 December at 10:00 am;
+Monday, 7 December at 3:00 pm: tickets go on sale exclusively to Members whose membership fees are up to date;
 
-End: Thursday, 3 December at 6:00 pm, or until sold out
+Tuesday, 8 December at 3:00 pm: tickets go on sale to Registered Fans, Casa Benfica Members and the general public;
+
+Sold out
+
+Rio Ave FC
+
+vs
+
+SL Benfica
+FOOTBALL
+
+LIGA BETCLIC | MATCHDAY 15
+
+Mon, 21 Dec, 6:45 pm
+Estádio dos Arcos
+Information
+
+Bet on
+
+Sales Criteria
+Prices
+Points of Sale
+Information
+
+Start: Tuesday, 15 December at 10:00 am;
+
+End: Thursday, 17 December at 6:00 pm, or until sold out.
 
 
 
 
-1 December at 10:00 am: priority access for SL Benfica Members who hold a Red Pass.
+15 December at 10:00 am: priority access for SL Benfica Members who hold a Red Pass.
 
-2 December at 10:00 am: tickets go on sale to all SL Benfica Members whose membership fees are up to date.
+16 December at 10:00 am: tickets go on sale to all SL Benfica Members whose membership fees are up to date.
 
-3 December at 10:00 am: tickets go on sale to the general public, if tickets from the previous sales phases remain.
+17 December at 10:00 am: tickets go on sale to the general public, if tickets from the previous sales phases remain.
+
+Temporarily sold out
+
+FC Porto
+
+vs
+
+SL Benfica
+FOOTBALL
+
+ALLIANZ CUP | SEMI-FINAL
+
+Tue, 5 Jan, 8:15 pm
+Estádio Municipal Dr. Magalhães Pessoa
+Information
+
+Bet on
+
+Sales Criteria
+Prices
+Points of Sale
+Information
+
+Start: Wednesday, 16 December at 3:00 pm;
+
+End: Friday, 25 December at 6:00 pm, or until sold out.
+
+
+
+
+16 December at 3:00 pm: priority sales open to SL Benfica Members holding a Red Pass who have attended all 8 domestic competition matches of the 2026/27 season played at Estádio do Sport Lisboa e Benfica*.
+
+17 December at 10:00 am: if tickets remain from the previous sales phase, sales open to all other Red Pass holders*.
+
+17 December at 3:00 pm: tickets go on sale to all SL Benfica Members whose membership fees are up to date.
+
+18 December at 10:00 am: tickets go on sale to the general public, subject to availability.
+
+
+
+
+* SL Benfica Members holding a Red Pass will receive an individual notification by 16 December 2026, informing them of the date from which they can purchase their ticket.
 
 This is the way to live Benfica
 
@@ -221,7 +228,6 @@ Football and Other Sports
 Red Pass
 Stadium and Museum
 Store
-Black Friday
 Christmas
 New In
 Kits
@@ -284,3 +290,24 @@ Accessibility
 O SL Benfica utiliza cookies para melhorar a navegação do site e personalizar o conteúdo disponibilizado. Poderá aceitar ou rejeitar todos os cookies que não sejam estritamente necessários, através dos botões, ou gerir estes ficheiros clicando em “Definições de Cookies” ou no link disponível no rodapé da página. Para mais informação visite a nossa Politica de cookies
 
 Definições de cookies REJEITAR TODOS OS COOKIES ACEITAR TODOS OS COOKIES
+----- NETWERKDIAGNOSE -----
+hoofdpagina: 200 https://www.slbenfica.pt/en-us/loja/bilhetes/futebol-modalidades server=- cf-ray=nee inhoud=text/html; charset=utf-8
+eindadres: https://www.slbenfica.pt/en-us/loja/bilhetes/futebol-modalidades
+titel: Football and Other Sports Tickets - SL Benfica - SL Benfica
+lengte html: 669803 tekens; frames: 4
+xhr/fetch: 200 GET https://cdn.cookielaw.org/consent/3d38830a-0290-4e60-9bf5-7c1c44cfdac9/3d38830a-0290-4e60-9bf5-7c1c44cfdac9.json (application/json)
+xhr/fetch: 200 GET https://geolocation.onetrust.com/cookieconsentpub/v1/geo/location (application/json)
+xhr/fetch: 200 GET https://cdn.cookielaw.org/consent/3d38830a-0290-4e60-9bf5-7c1c44cfdac9/3f227c0f-6bd2-42d9-9537-b82fa32b7b39/pt.json (application/json)
+xhr/fetch: 200 GET https://cdn.cookielaw.org/scripttemplates/6.20.0/assets/v2/otPcCenter.json (application/json)
+xhr/fetch: 200 GET https://cdn.cookielaw.org/scripttemplates/6.20.0/assets/otFlat.json (application/json)
+xhr/fetch: 200 POST https://pagead2.googlesyndication.com/ccm/collect?rcb=15&frm=0&apvc=1&ae=g&en=page_view&dl=https%3A%2F%2Fwww.slbenfica.pt%2Fen-us%2Floja%2Fb (-)
+xhr/fetch: 204 POST https://g.clarity.ms/collect (-)
+xhr/fetch: 200 GET https://maps.googleapis.com/maps/api/mapsjs/gen_204?csp_test=true (application/json; charset=UTF-)
+xhr/fetch: 204 POST https://g.clarity.ms/collect (-)
+xhr/fetch: 200 POST https://dc.services.visualstudio.com/v2/track (application/json; charset=utf-)
+xhr/fetch: 200 GET https://geolocation.sleeknote.com/ (application/json)
+xhr/fetch: 204 POST https://www.google-analytics.com/g/collect?v=2&tid=G-SM8ESL7FXF&gtm=45je6ce1v9123326026za20ozb79495038zd79495038xf1&_p=1797437936267&gcs=G10 (text/plain)
+xhr/fetch: 200 POST https://www.slbenfica.pt/api/sitecore/PublicityBanner/IncrementBannerViewClick (application/json; charset=utf-)
+xhr/fetch: 204 POST https://g.clarity.ms/collect (-)
+xhr/fetch: 204 POST https://g.clarity.ms/collect (-)
+begin html: <!DOCTYPE html><html lang="en" class=" no-touchevents" style="--contactsPaddingTop: NaNpx; --contactsMarginTop: NaNpx;"><head>     <meta charset="utf-8">     <meta name="viewport" content="width=device-width, initial-scale=1.0">     <meta http-equiv="Content-Security-Policy" content="upgrade-insecure-requests">            <link rel="canonical" href="https://www.slbenfica.pt/en-us/loja/bilhetes/futebol-modalidades">           <title>Football and Other Sports Tickets - SL Benfica - SL Benfica</tit

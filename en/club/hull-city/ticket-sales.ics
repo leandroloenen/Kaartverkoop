@@ -7,22 +7,4 @@ X-WR-CALNAME:Ticket sales Hull City
 X-WR-TIMEZONE:Europe/Amsterdam
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
-BEGIN:VEVENT
-UID:hull-city-2027-01-16-lid-0@footballticketscout.com
-DTSTAMP:20260101T000000Z
-DTSTART:20261215T093000Z
-DTEND:20261215T094500Z
-SUMMARY:Ticket sale Hull City – Arsenal: Members and supporters with purc
- hase history (max. 2 tickets)
-DESCRIPTION:Members and supporters with purchase history (max. 2 tickets). 
- Hull City – Arsenal (Premier League\, Saturday 16 January 2027 at 16:00)
- . https://footballticketscout.com/en/club/hull-city/
-URL:https://footballticketscout.com/en/club/hull-city/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Ticket sale Hull City – Arsenal: Members and supporters with 
- purchase history (max. 2 tickets)
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
 END:VCALENDAR

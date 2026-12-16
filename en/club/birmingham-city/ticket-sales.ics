@@ -8,24 +8,6 @@ X-WR-TIMEZONE:Europe/Amsterdam
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:birmingham-2027-01-10-seizoen-0@footballticketscout.com
-DTSTAMP:20260101T000000Z
-DTSTART:20261215T100000Z
-DTEND:20261215T101500Z
-SUMMARY:Ticket sale Birmingham City – Nottingham Forest: Season ticket ho
- lders
-DESCRIPTION:Season ticket holders. Birmingham City – Nottingham Forest (C
- hampionship\, Sunday 10 January 2027 at 15:00). https://footballticketscou
- t.com/en/club/birmingham-city/
-URL:https://footballticketscout.com/en/club/birmingham-city/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Ticket sale Birmingham City – Nottingham Forest: Season ticke
- t holders
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:birmingham-2027-01-10-vrij-1@footballticketscout.com
 DTSTAMP:20260101T000000Z
 DTSTART:20261217T100000Z
@@ -42,7 +24,7 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:birmingham-2027-01-23-seizoen-1@footballticketscout.com
+UID:birmingham-2027-01-23-seizoen-0@footballticketscout.com
 DTSTAMP:20260101T000000Z
 DTSTART:20261216T100000Z
 DTEND:20261216T101500Z
@@ -59,23 +41,7 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:birmingham-2027-01-23-vrij-2@footballticketscout.com
-DTSTAMP:20260101T000000Z
-DTSTART:20261216T140000Z
-DTEND:20261216T141500Z
-SUMMARY:Ticket sale Birmingham City – Lincoln City: General sale
-DESCRIPTION:General sale. Birmingham City – Lincoln City (Championship\, 
- Saturday 23 January 2027 at 13:30). https://footballticketscout.com/en/clu
- b/birmingham-city/
-URL:https://footballticketscout.com/en/club/birmingham-city/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Ticket sale Birmingham City – Lincoln City: General sale
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:birmingham-2027-01-23-vrij-3@footballticketscout.com
+UID:birmingham-2027-01-23-vrij-1@footballticketscout.com
 DTSTAMP:20260101T000000Z
 DTSTART:20261218T100000Z
 DTEND:20261218T101500Z

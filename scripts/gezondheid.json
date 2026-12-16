@@ -85,7 +85,7 @@
   "laatste_ok": "2026-12-16",
   "leeg_op_rij": 0,
   "max_n": 8,
-  "n": 8
+  "n": 4
  },
  "blackburn": {
   "fouten_op_rij": 0,
@@ -99,7 +99,7 @@
   "fouten_op_rij": 0,
   "laatste_fout": "",
   "laatste_ok": "",
-  "leeg_op_rij": 1,
+  "leeg_op_rij": 2,
   "max_n": 0,
   "n": 0
  },
@@ -139,7 +139,7 @@
   "fouten_op_rij": 0,
   "laatste_fout": "",
   "laatste_ok": "",
-  "leeg_op_rij": 1,
+  "leeg_op_rij": 2,
   "max_n": 0,
   "n": 0
  },
@@ -149,7 +149,7 @@
   "laatste_ok": "2026-12-16",
   "leeg_op_rij": 0,
   "max_n": 5,
-  "n": 4
+  "n": 3
  },
  "cagliari": {
   "fouten_op_rij": 0,
@@ -170,10 +170,10 @@
  "cardiff": {
   "fouten_op_rij": 0,
   "laatste_fout": "",
-  "laatste_ok": "",
-  "leeg_op_rij": 1,
-  "max_n": 0,
-  "n": 0
+  "laatste_ok": "2026-12-16",
+  "leeg_op_rij": 0,
+  "max_n": 4,
+  "n": 4
  },
  "celta": {
   "fouten_op_rij": 0,
@@ -186,10 +186,10 @@
  "charlton": {
   "fouten_op_rij": 0,
   "laatste_fout": "",
-  "laatste_ok": "",
-  "leeg_op_rij": 1,
-  "max_n": 0,
-  "n": 0
+  "laatste_ok": "2026-12-16",
+  "leeg_op_rij": 0,
+  "max_n": 1,
+  "n": 1
  },
  "chelsea": {
   "fouten_op_rij": 0,
@@ -234,18 +234,18 @@
  "derby": {
   "fouten_op_rij": 0,
   "laatste_fout": "",
-  "laatste_ok": "",
-  "leeg_op_rij": 1,
-  "max_n": 0,
-  "n": 0
- },
- "elche": {
-  "fouten_op_rij": 3,
-  "laatste_fout": "de ticketsite blokkeert automatisch lezen (403)",
-  "laatste_ok": "2026-12-15",
+  "laatste_ok": "2026-12-16",
   "leeg_op_rij": 0,
   "max_n": 1,
   "n": 1
+ },
+ "elche": {
+  "fouten_op_rij": 0,
+  "laatste_fout": "",
+  "laatste_ok": "2026-12-16",
+  "leeg_op_rij": 0,
+  "max_n": 4,
+  "n": 4
  },
  "everton": {
   "fouten_op_rij": 0,
@@ -277,7 +277,7 @@
   "laatste_ok": "2026-12-16",
   "leeg_op_rij": 0,
   "max_n": 3,
-  "n": 3
+  "n": 2
  },
  "fortuna": {
   "fouten_op_rij": 0,
@@ -293,7 +293,7 @@
   "laatste_ok": "2026-12-16",
   "leeg_op_rij": 0,
   "max_n": 12,
-  "n": 11
+  "n": 12
  },
  "freiburg": {
   "fouten_op_rij": 0,
@@ -315,7 +315,7 @@
   "fouten_op_rij": 0,
   "laatste_fout": "",
   "laatste_ok": "",
-  "leeg_op_rij": 17,
+  "leeg_op_rij": 18,
   "max_n": 0,
   "n": 0
  },
@@ -331,7 +331,7 @@
   "fouten_op_rij": 0,
   "laatste_fout": "",
   "laatste_ok": "",
-  "leeg_op_rij": 17,
+  "leeg_op_rij": 18,
   "max_n": 0,
   "n": 0
  },
@@ -381,7 +381,7 @@
   "laatste_ok": "2026-12-16",
   "leeg_op_rij": 0,
   "max_n": 13,
-  "n": 12
+  "n": 13
  },
  "ipswich-town": {
   "fouten_op_rij": 0,
@@ -490,10 +490,10 @@
  "middlesbrough": {
   "fouten_op_rij": 0,
   "laatste_fout": "",
-  "laatste_ok": "",
-  "leeg_op_rij": 1,
-  "max_n": 0,
-  "n": 0
+  "laatste_ok": "2026-12-16",
+  "leeg_op_rij": 0,
+  "max_n": 2,
+  "n": 2
  },
  "milan": {
   "fouten_op_rij": 0,
@@ -546,10 +546,10 @@
  "norwich": {
   "fouten_op_rij": 0,
   "laatste_fout": "",
-  "laatste_ok": "",
-  "leeg_op_rij": 1,
-  "max_n": 0,
-  "n": 0
+  "laatste_ok": "2026-12-16",
+  "leeg_op_rij": 0,
+  "max_n": 3,
+  "n": 3
  },
  "osasuna": {
   "fouten_op_rij": 0,
@@ -586,10 +586,10 @@
  "portsmouth": {
   "fouten_op_rij": 0,
   "laatste_fout": "",
-  "laatste_ok": "",
-  "leeg_op_rij": 1,
-  "max_n": 0,
-  "n": 0
+  "laatste_ok": "2026-12-16",
+  "leeg_op_rij": 0,
+  "max_n": 4,
+  "n": 4
  },
  "preston": {
   "fouten_op_rij": 0,
@@ -619,7 +619,7 @@
   "fouten_op_rij": 0,
   "laatste_fout": "",
   "laatste_ok": "",
-  "leeg_op_rij": 1,
+  "leeg_op_rij": 2,
   "max_n": 0,
   "n": 0
  },
@@ -635,7 +635,7 @@
   "fouten_op_rij": 0,
   "laatste_fout": "",
   "laatste_ok": "2026-12-12",
-  "leeg_op_rij": 6,
+  "leeg_op_rij": 7,
   "max_n": 1,
   "n": 0
  },
@@ -668,8 +668,8 @@
   "laatste_fout": "",
   "laatste_ok": "2026-12-16",
   "leeg_op_rij": 0,
-  "max_n": 1,
-  "n": 1
+  "max_n": 2,
+  "n": 2
  },
  "southampton": {
   "fouten_op_rij": 0,
@@ -677,7 +677,7 @@
   "laatste_ok": "2026-12-16",
   "leeg_op_rij": 0,
   "max_n": 3,
-  "n": 3
+  "n": 2
  },
  "sparta": {
   "fouten_op_rij": 0,
@@ -699,7 +699,7 @@
   "fouten_op_rij": 0,
   "laatste_fout": "",
   "laatste_ok": "",
-  "leeg_op_rij": 17,
+  "leeg_op_rij": 18,
   "max_n": 0,
   "n": 0
  },
@@ -771,7 +771,7 @@
   "fouten_op_rij": 0,
   "laatste_fout": "",
   "laatste_ok": "",
-  "leeg_op_rij": 17,
+  "leeg_op_rij": 18,
   "max_n": 0,
   "n": 0
  },
@@ -779,7 +779,7 @@
   "fouten_op_rij": 0,
   "laatste_fout": "",
   "laatste_ok": "",
-  "leeg_op_rij": 17,
+  "leeg_op_rij": 18,
   "max_n": 0,
   "n": 0
  },
@@ -834,10 +834,10 @@
  "watford": {
   "fouten_op_rij": 0,
   "laatste_fout": "",
-  "laatste_ok": "",
-  "leeg_op_rij": 1,
-  "max_n": 0,
-  "n": 0
+  "laatste_ok": "2026-12-16",
+  "leeg_op_rij": 0,
+  "max_n": 2,
+  "n": 2
  },
  "werder-bremen": {
   "fouten_op_rij": 0,
@@ -882,17 +882,17 @@
  "wolves": {
   "fouten_op_rij": 0,
   "laatste_fout": "",
-  "laatste_ok": "",
-  "leeg_op_rij": 1,
-  "max_n": 0,
-  "n": 0
+  "laatste_ok": "2026-12-16",
+  "leeg_op_rij": 0,
+  "max_n": 11,
+  "n": 11
  },
  "wrexham": {
   "fouten_op_rij": 0,
   "laatste_fout": "",
-  "laatste_ok": "",
-  "leeg_op_rij": 1,
-  "max_n": 0,
-  "n": 0
+  "laatste_ok": "2026-12-16",
+  "leeg_op_rij": 0,
+  "max_n": 1,
+  "n": 1
  }
 }

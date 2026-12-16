@@ -28,10 +28,6 @@
    "camref": "1110l3vRQ2",
    "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fjupiler-pro-league%2Fanderlecht-vs-royal-antwerp-fc"
   },
-  "arsenal|2026-12-20": {
-   "camref": "1110l3vRQ2",
-   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fpremier-league%2Farsenal-vs-manchester-united"
-  },
   "arsenal|2027-01-02": {
    "camref": "1110l3vRQ2",
    "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fpremier-league%2Farsenal-vs-ipswich-town"
@@ -128,6 +124,10 @@
    "camref": "1110l3vRQ2",
    "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fla-liga%2Ffc-barcelona-vs-malaga-cf"
   },
+  "bayern|2027-01-13": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fbundesliga%2Ffc-bayern-munich-vs-bayer-04-leverkusen"
+  },
   "bayern|2027-01-27": {
    "camref": "1110l3vRQ2",
    "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fchampions-league%2Ffc-bayern-munich-vs-real-betis"
@@ -191,10 +191,6 @@
   "betis|2027-05-30": {
    "camref": "1110l3vRQ2",
    "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fla-liga%2Freal-betis-vs-atletico-madrid"
-  },
-  "bournemouth|2026-12-19": {
-   "camref": "1110l3vRQ2",
-   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fpremier-league%2Fbournemouth-fc-vs-coventry-city"
   },
   "bournemouth|2027-01-17": {
    "camref": "1110l3vRQ2",
@@ -864,7 +860,7 @@
    "camref": "1110l3vRQ2",
    "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fla-liga%2Freal-madrid-vs-getafe"
   },
-  "real-madrid|2027-01-10": {
+  "real-madrid|2027-01-09": {
    "camref": "1110l3vRQ2",
    "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fla-liga%2Freal-madrid-vs-levante"
   },
@@ -940,7 +936,7 @@
    "camref": "1110l3vRQ2",
    "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fserie-a%2Fas-roma-vs-como-1907"
   },
-  "sevilla|2027-01-10": {
+  "sevilla|2027-01-11": {
    "camref": "1110l3vRQ2",
    "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fla-liga%2Fsevilla-vs-celta-de-vigo"
   },
@@ -1108,7 +1104,7 @@
    "camref": "1110l3vRQ2",
    "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fserie-a%2Fvenezia-fc-vs-as-roma"
   },
-  "venezia|2027-01-17": {
+  "venezia|2027-01-18": {
    "camref": "1110l3vRQ2",
    "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fserie-a%2Fvenezia-fc-vs-frosinone"
   },
@@ -1197,10 +1193,6 @@
   "anderlecht|2027-05-15": {
    "camref": "1110l3vRQ2",
    "dest": "https%3A%2F%2Fwww.p1travel.com%2Fnl%2Ffootball%2Fjupiler-pro-league%2Fanderlecht-vs-royal-antwerp-fc"
-  },
-  "arsenal|2026-12-20": {
-   "camref": "1110l3vRQ2",
-   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fnl%2Ffootball%2Fpremier-league%2Farsenal-vs-manchester-united"
   },
   "arsenal|2027-01-02": {
    "camref": "1110l3vRQ2",
@@ -1365,10 +1357,6 @@
   "betis|2027-05-30": {
    "camref": "1110l3vRQ2",
    "dest": "https%3A%2F%2Fwww.p1travel.com%2Fnl%2Ffootball%2Fla-liga%2Freal-betis-vs-atletico-madrid"
-  },
-  "bournemouth|2026-12-19": {
-   "camref": "1110l3vRQ2",
-   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fnl%2Ffootball%2Fpremier-league%2Fbournemouth-fc-vs-coventry-city"
   },
   "bournemouth|2027-01-17": {
    "camref": "1110l3vRQ2",
@@ -2054,7 +2042,7 @@
    "camref": "1110l3vRQ2",
    "dest": "https%3A%2F%2Fwww.p1travel.com%2Fnl%2Ffootball%2Fla-liga%2Freal-madrid-vs-getafe"
   },
-  "real-madrid|2027-01-10": {
+  "real-madrid|2027-01-09": {
    "camref": "1110l3vRQ2",
    "dest": "https%3A%2F%2Fwww.p1travel.com%2Fnl%2Ffootball%2Fla-liga%2Freal-madrid-vs-levante"
   },
@@ -2130,7 +2118,7 @@
    "camref": "1110l3vRQ2",
    "dest": "https%3A%2F%2Fwww.p1travel.com%2Fnl%2Ffootball%2Fserie-a%2Fas-roma-vs-como-1907"
   },
-  "sevilla|2027-01-10": {
+  "sevilla|2027-01-11": {
    "camref": "1110l3vRQ2",
    "dest": "https%3A%2F%2Fwww.p1travel.com%2Fnl%2Ffootball%2Fla-liga%2Fsevilla-vs-celta-de-vigo"
   },
@@ -2298,7 +2286,7 @@
    "camref": "1110l3vRQ2",
    "dest": "https%3A%2F%2Fwww.p1travel.com%2Fnl%2Ffootball%2Fserie-a%2Fvenezia-fc-vs-as-roma"
   },
-  "venezia|2027-01-17": {
+  "venezia|2027-01-18": {
    "camref": "1110l3vRQ2",
    "dest": "https%3A%2F%2Fwww.p1travel.com%2Fnl%2Ffootball%2Fserie-a%2Fvenezia-fc-vs-frosinone"
   },

@@ -414,6 +414,21 @@
   ]
  },
  {
+  "k": "norwich",
+  "naam": "Norwich City",
+  "tegen": "Derby County",
+  "comp": "FA Cup",
+  "aftrap": "2027-01-10T15:30",
+  "stadion": "",
+  "stad": "",
+  "moment": "2026-12-16T10:30",
+  "label": "Seizoenkaarthouders",
+  "waarom": [
+   "Bekerwedstrijd: de winnaar gaat door, dus het is alles of niets.",
+   "Ook zonder lidmaatschap te koop (vrije verkoop)."
+  ]
+ },
+ {
   "k": "birmingham",
   "naam": "Birmingham City",
   "tegen": "Lincoln City",
@@ -616,6 +631,34 @@
   "label": "Fase 3: loting opent voor alle leden",
   "waarom": [
    "Gespeeld in Elland Road (Leeds)."
+  ]
+ },
+ {
+  "k": "middlesbrough",
+  "naam": "Middlesbrough",
+  "tegen": "Bolton Wanderers",
+  "comp": "Championship",
+  "aftrap": "2026-12-29T20:45",
+  "stadion": "",
+  "stad": "",
+  "moment": "2026-12-17T11:00",
+  "label": "Vrije verkoop",
+  "waarom": [
+   "Ook zonder lidmaatschap te koop (vrije verkoop)."
+  ]
+ },
+ {
+  "k": "middlesbrough",
+  "naam": "Middlesbrough",
+  "tegen": "Preston North End",
+  "comp": "Championship",
+  "aftrap": "2027-01-01T16:00",
+  "stadion": "",
+  "stad": "",
+  "moment": "2026-12-17T11:00",
+  "label": "Vrije verkoop",
+  "waarom": [
+   "Ook zonder lidmaatschap te koop (vrije verkoop)."
   ]
  },
  {

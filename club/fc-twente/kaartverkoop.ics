@@ -7,21 +7,4 @@ X-WR-CALNAME:Kaartverkoop FC Twente
 X-WR-TIMEZONE:Europe/Amsterdam
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
-BEGIN:VEVENT
-UID:twente-2027-01-31-clubkaart-0@footballticketscout.com
-DTSTAMP:20260101T000000Z
-DTSTART:20261215T080000Z
-DTEND:20261215T081500Z
-SUMMARY:Kaartverkoop FC Twente – SC Cambuur: (Seizoen)clubkaarthouders
-DESCRIPTION:(Seizoen)clubkaarthouders. FC Twente – SC Cambuur (Eredivisie
- \, zondag 31 januari 2027 om 14:30). https://footballticketscout.com/club/
- fc-twente/
-URL:https://footballticketscout.com/club/fc-twente/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Kaartverkoop FC Twente – SC Cambuur: (Seizoen)clubkaarthouder
- s
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
 END:VCALENDAR

@@ -8,22 +8,6 @@ X-WR-TIMEZONE:Europe/Amsterdam
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:southampton-2027-01-08-seizoen-0@footballticketscout.com
-DTSTAMP:20260101T000000Z
-DTSTART:20261215T093000Z
-DTEND:20261215T094500Z
-SUMMARY:Ticket sale Southampton – Millwall: Season ticket holders
-DESCRIPTION:Season ticket holders. Southampton – Millwall (FA Cup\, Frida
- y 8 January 2027 at 20:30). https://footballticketscout.com/en/club/southa
- mpton/
-URL:https://footballticketscout.com/en/club/southampton/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Ticket sale Southampton – Millwall: Season ticket holders
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:southampton-2027-01-08-lid-1@footballticketscout.com
 DTSTAMP:20260101T000000Z
 DTSTART:20261218T093000Z

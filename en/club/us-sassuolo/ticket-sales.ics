@@ -7,22 +7,4 @@ X-WR-CALNAME:Ticket sales US Sassuolo
 X-WR-TIMEZONE:Europe/Amsterdam
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
-BEGIN:VEVENT
-UID:us-sassuolo-2026-12-19-vrij-0@footballticketscout.com
-DTSTAMP:20260101T000000Z
-DTSTART:20261215T150000Z
-DTEND:20261215T151500Z
-SUMMARY:Ticket sale US Sassuolo – Parma: Verkoop (vrije prijs\; Tribuna S
- ud alleen met SassuoloCard)
-DESCRIPTION:Verkoop (vrije prijs\; Tribuna Sud alleen met SassuoloCard). US
-  Sassuolo – Parma (Serie A\, Saturday 19 December 2026 at 15:00). https:
- //footballticketscout.com/en/club/us-sassuolo/
-URL:https://footballticketscout.com/en/club/us-sassuolo/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Ticket sale US Sassuolo – Parma: Verkoop (vrije prijs\; Tribu
- na Sud alleen met SassuoloCard)
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
 END:VCALENDAR

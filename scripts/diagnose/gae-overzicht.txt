@@ -101,8 +101,8 @@ https://www.ga-eagles.nl/disclaimer/
 hoofdpagina: 301 https://www.ga-eagles.nl/category/eerste-selectie/ server=cloudflare cf-ray=ja inhoud=text/html; charset=UTF-8
 eindadres: https://www.ga-eagles.nl/eerste-selectie/
 titel: Eerste Selectie - Go Ahead Eagles
-lengte html: 151788 tekens; frames: 3
-xhr/fetch: 204 POST https://www.google-analytics.com/g/collect?v=2&tid=G-M5NKHE17B7&gtm=45je6ce1v890201025za20ozb849713464zd849713464xf1&_p=1797384138136&gcs=G1 (text/plain)
+lengte html: 151620 tekens; frames: 3
 xhr/fetch: 200 GET https://consentcdn.cookiebot.eu/consentconfig/16559856-6305-4d7c-8ac8-050f49321409/settings.json (application/json)
+xhr/fetch: 204 POST https://www.google-analytics.com/g/collect?v=2&tid=G-M5NKHE17B7&gtm=45je6ce1h1v890201025za20ozb849713464zd849713464xf1&_p=1797437596264&gcs= (text/plain)
 xhr/fetch: 204 POST https://www.ga-eagles.nl/cdn-cgi/rum? (text/plain)
-begin html: <!DOCTYPE html><html lang="nl-NL"><head> 	<meta charset="UTF-8"> 	<meta name="viewport" content="width=device-width, initial-scale=1"> 	<link rel="profile" href="https://gmpg.org/xfn/11"> 		<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">  	<!-- This site is optimized with the Yoast SEO plugin v29.0 - https://yoast.com/product/yoast-seo-wordpress/ --> 	<title>Eerste Selectie - Go Ahead Eagles</title> <link data-rocket-prefetch="" href="h
+begin html: <!DOCTYPE html><html lang="nl-NL"><head> 	<meta charset="UTF-8"> 	<meta name="viewport" content="width=device-width, initial-scale=1"> 	<link rel="profile" href="https://gmpg.org/xfn/11"> 		<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">  	<!-- This site is optimized with the Yoast SEO plugin v29.1 - https://yoast.com/product/yoast-seo-wordpress/ --> 	<title>Eerste Selectie - Go Ahead Eagles</title> 	<link rel="canonical" href="https://

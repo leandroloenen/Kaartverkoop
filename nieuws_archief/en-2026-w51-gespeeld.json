@@ -157,7 +157,7 @@
   "aftrap": "2026-12-17T21:45",
   "stadion": "Estádio da Luz",
   "stad": "Lissabon",
-  "status": "Tickets on sale",
+  "status": "Sale has started",
   "waarom": [
    "Can be combined with Sporting CP - Atlético Cp in Lissabon on Wednesday 16 December.",
    "Available without a membership (general sale).",
@@ -446,6 +446,17 @@
   ]
  },
  {
+  "k": "derby",
+  "naam": "Derby County",
+  "tegen": "Lincoln City",
+  "comp": "Championship",
+  "aftrap": "2026-12-19T16:00",
+  "stadion": "",
+  "stad": "",
+  "status": "Tickets on sale",
+  "waarom": []
+ },
+ {
   "k": "leeds",
   "naam": "Leeds United",
   "tegen": "Fulham",
@@ -469,6 +480,19 @@
   "status": "Tickets on sale",
   "waarom": [
    "Played at Etihad Stadium (Manchester)."
+  ]
+ },
+ {
+  "k": "norwich",
+  "naam": "Norwich City",
+  "tegen": "Wolverhampton Wanderers",
+  "comp": "Championship",
+  "aftrap": "2026-12-19T16:00",
+  "stadion": "",
+  "stad": "",
+  "status": "Sale has started",
+  "waarom": [
+   "Available without a membership (general sale)."
   ]
  },
  {
@@ -639,7 +663,7 @@
   "aftrap": "2026-12-20T12:15",
   "stadion": "Stadion De Goffert",
   "stad": "Nijmegen",
-  "status": "Sale has started",
+  "status": "Tickets on sale",
   "waarom": [
    "Played at Stadion De Goffert (Nijmegen)."
   ]
@@ -760,7 +784,7 @@
   "aftrap": "2026-12-20T15:00",
   "stadion": "City Ground",
   "stad": "Nottingham",
-  "status": "Sale has started",
+  "status": "Sale info to follow",
   "waarom": [
    "Played at City Ground (Nottingham)."
   ]

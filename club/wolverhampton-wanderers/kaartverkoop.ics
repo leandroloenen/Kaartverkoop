@@ -7,4 +7,167 @@ X-WR-CALNAME:Kaartverkoop Wolverhampton Wanderers
 X-WR-TIMEZONE:Europe/Amsterdam
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:wolves-2027-01-16-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20261222T090000Z
+DTEND:20261222T091500Z
+SUMMARY:Kaartverkoop Wolverhampton Wanderers – Burnley: Leden
+DESCRIPTION:Leden. Wolverhampton Wanderers – Burnley (Championship\, zate
+ rdag 16 januari 2027 om 13:30). https://footballticketscout.com/club/wolve
+ rhampton-wanderers/
+URL:https://footballticketscout.com/club/wolverhampton-wanderers/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop Wolverhampton Wanderers – Burnley: Leden
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wolves-2027-01-27-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270105T090000Z
+DTEND:20270105T091500Z
+SUMMARY:Kaartverkoop Wolverhampton Wanderers – Bristol City: Leden
+DESCRIPTION:Leden. Wolverhampton Wanderers – Bristol City (Championship\,
+  woensdag 27 januari 2027 om 20:45). https://footballticketscout.com/club/
+ wolverhampton-wanderers/
+URL:https://footballticketscout.com/club/wolverhampton-wanderers/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop Wolverhampton Wanderers – Bristol City: Leden
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wolves-2027-01-30-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270105T090000Z
+DTEND:20270105T091500Z
+SUMMARY:Kaartverkoop Wolverhampton Wanderers – Wrexham AFC: Leden
+DESCRIPTION:Leden. Wolverhampton Wanderers – Wrexham AFC (Championship\, 
+ zaterdag 30 januari 2027 om 13:30). https://footballticketscout.com/club/w
+ olverhampton-wanderers/
+URL:https://footballticketscout.com/club/wolverhampton-wanderers/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop Wolverhampton Wanderers – Wrexham AFC: Leden
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wolves-2027-02-13-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270119T090000Z
+DTEND:20270119T091500Z
+SUMMARY:Kaartverkoop Wolverhampton Wanderers – Sheffield United: Leden
+DESCRIPTION:Leden. Wolverhampton Wanderers – Sheffield United (Championsh
+ ip\, zaterdag 13 februari 2027 om 16:00). https://footballticketscout.com/
+ club/wolverhampton-wanderers/
+URL:https://footballticketscout.com/club/wolverhampton-wanderers/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop Wolverhampton Wanderers – Sheffield United: Lede
+ n
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wolves-2027-02-27-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270202T090000Z
+DTEND:20270202T091500Z
+SUMMARY:Kaartverkoop Wolverhampton Wanderers – Middlesbrough: Leden
+DESCRIPTION:Leden. Wolverhampton Wanderers – Middlesbrough (Championship\
+ , zaterdag 27 februari 2027 om 16:00). https://footballticketscout.com/clu
+ b/wolverhampton-wanderers/
+URL:https://footballticketscout.com/club/wolverhampton-wanderers/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop Wolverhampton Wanderers – Middlesbrough: Leden
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wolves-2027-03-03-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270202T090000Z
+DTEND:20270202T091500Z
+SUMMARY:Kaartverkoop Wolverhampton Wanderers – Preston North End: Leden
+DESCRIPTION:Leden. Wolverhampton Wanderers – Preston North End (Champions
+ hip\, woensdag 3 maart 2027 om 20:45). https://footballticketscout.com/clu
+ b/wolverhampton-wanderers/
+URL:https://footballticketscout.com/club/wolverhampton-wanderers/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop Wolverhampton Wanderers – Preston North End: Led
+ en
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wolves-2027-03-13-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270216T090000Z
+DTEND:20270216T091500Z
+SUMMARY:Kaartverkoop Wolverhampton Wanderers – Lincoln City: Leden
+DESCRIPTION:Leden. Wolverhampton Wanderers – Lincoln City (Championship\,
+  zaterdag 13 maart 2027 om 16:00). https://footballticketscout.com/club/wo
+ lverhampton-wanderers/
+URL:https://footballticketscout.com/club/wolverhampton-wanderers/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop Wolverhampton Wanderers – Lincoln City: Leden
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wolves-2027-04-03-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270309T090000Z
+DTEND:20270309T091500Z
+SUMMARY:Kaartverkoop Wolverhampton Wanderers – Norwich City: Leden
+DESCRIPTION:Leden. Wolverhampton Wanderers – Norwich City (Championship\,
+  zaterdag 3 april 2027 om 17:00). https://footballticketscout.com/club/wol
+ verhampton-wanderers/
+URL:https://footballticketscout.com/club/wolverhampton-wanderers/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop Wolverhampton Wanderers – Norwich City: Leden
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wolves-2027-04-20-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270323T090000Z
+DTEND:20270323T091500Z
+SUMMARY:Kaartverkoop Wolverhampton Wanderers – West Ham United: Leden
+DESCRIPTION:Leden. Wolverhampton Wanderers – West Ham United (Championshi
+ p\, dinsdag 20 april 2027 om 21:45). https://footballticketscout.com/club/
+ wolverhampton-wanderers/
+URL:https://footballticketscout.com/club/wolverhampton-wanderers/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop Wolverhampton Wanderers – West Ham United: Leden
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wolves-2027-04-24-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270330T080000Z
+DTEND:20270330T081500Z
+SUMMARY:Kaartverkoop Wolverhampton Wanderers – Queens Park Rangers: Leden
+DESCRIPTION:Leden. Wolverhampton Wanderers – Queens Park Rangers (Champio
+ nship\, zaterdag 24 april 2027 om 17:00). https://footballticketscout.com/
+ club/wolverhampton-wanderers/
+URL:https://footballticketscout.com/club/wolverhampton-wanderers/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop Wolverhampton Wanderers – Queens Park Rangers: L
+ eden
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
 END:VCALENDAR
