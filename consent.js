@@ -1,3 +1,4 @@
+/* Cookiebanner en Google Analytics: Analytics wordt pas geladen nadat de bezoeker toestemming geeft. */
 (function () {
   // Meting van eigen gebeurtenissen (alleen als Analytics is geladen, dus na toestemming): elementen met data-ev="naam" en uitgaande links.
   window.ftsEvent = function (naam, extra) { try { if (window.gtag) window.gtag("event", naam, extra || {}); } catch (e) {} };
@@ -12,16 +13,30 @@
   var GA = script && script.getAttribute("data-ga");
   var PRIVACY = (script && script.getAttribute("data-privacy")) || "privacy/";
   if (!GA) return;
-  var EN = (script && script.getAttribute("data-lang")) === "en";
-  var T = EN ? {
-    label: "Cookie settings",
-    tekst: "May we keep anonymous visitor statistics with Google Analytics? Google places cookies for this. Without your consent we do not measure anything. Read more in the ",
-    link: "privacy policy", ja: "Accept", nee: "Decline"
-  } : {
-    label: "Cookie-instellingen",
-    tekst: "Mogen wij anonieme bezoekersstatistieken bijhouden met Google Analytics? Daarvoor plaatst Google cookies. Zonder toestemming meten wij niets. Lees meer in de ",
-    link: "privacyverklaring", ja: "Accepteren", nee: "Weigeren"
+  var LANGC = (script && script.getAttribute("data-lang")) || "nl";
+  var TEKSTEN = {
+    en: {
+      label: "Cookie settings",
+      tekst: "May we keep anonymous visitor statistics with Google Analytics? Google places cookies for this. Without your consent we do not measure anything. Read more in the ",
+      link: "privacy policy", ja: "Accept", nee: "Decline"
+    },
+    nl: {
+      label: "Cookie-instellingen",
+      tekst: "Mogen wij anonieme bezoekersstatistieken bijhouden met Google Analytics? Daarvoor plaatst Google cookies. Zonder toestemming meten wij niets. Lees meer in de ",
+      link: "privacyverklaring", ja: "Accepteren", nee: "Weigeren"
+    },
+    es: {
+      label: "Configuración de cookies",
+      tekst: "¿Podemos llevar estadísticas anónimas de visitas con Google Analytics? Google coloca cookies para ello. Sin tu consentimiento no medimos nada. Más información en la ",
+      link: "política de privacidad", ja: "Aceptar", nee: "Rechazar"
+    },
+    de: {
+      label: "Cookie-Einstellungen",
+      tekst: "Dürfen wir anonyme Besucherstatistiken mit Google Analytics führen? Google setzt dafür Cookies. Ohne deine Einwilligung messen wir nichts. Mehr dazu in der ",
+      link: "Datenschutzerklärung", ja: "Akzeptieren", nee: "Ablehnen"
+    }
   };
+  var T = TEKSTEN[LANGC] || TEKSTEN.nl;
   var SLEUTEL = "cookie_toestemming";
 
   function lees() { try { return localStorage.getItem(SLEUTEL); } catch (e) { return null; } }
