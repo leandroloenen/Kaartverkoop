@@ -264,19 +264,27 @@ def vertaal(tekst):
     return uit
 
 
-def vertaal_data(data):
-    """Maak een kopie van data.json met Engelse labels en notities."""
+def vertaal_data(data, taal="en"):
+    """Zet de labels en notities van data.json om naar een taal (en, es of de). Voor es en de vertalen we eerst naar het Engels en daarna verder."""
     import copy
+    from vertaal_meer import naar
+
+    def v(t):
+        t = vertaal(t)
+        return naar(taal, t) if taal in ("es", "de") else t
 
     nieuw = copy.deepcopy(data)
     for g in nieuw.get("GROEPEN", {}).values():
-        g["l"] = vertaal(g["l"])
-    nieuw["TOEGANG"] = {k: vertaal(v) for k, v in nieuw.get("TOEGANG", {}).items()}
-    nieuw["BANDEN"] = {"very-limited": "Very hard", "limited": "Limited", "variable": "Varies per match", "often-available": "Often general sale"}
+        g["l"] = v(g["l"])
+    nieuw["TOEGANG"] = {k: v(x) for k, x in nieuw.get("TOEGANG", {}).items()}
+    banden = {"en": {"very-limited": "Very hard", "limited": "Limited", "variable": "Varies per match", "often-available": "Often general sale"},
+              "es": {"very-limited": "Muy difícil", "limited": "Limitado", "variable": "Varía según el partido", "often-available": "Suele haber venta general"},
+              "de": {"very-limited": "Sehr schwer", "limited": "Begrenzt", "variable": "Je nach Spiel verschieden", "often-available": "Oft freier Verkauf"}}
+    nieuw["BANDEN"] = banden[taal]
     for w in nieuw.get("WEDSTRIJDEN", []):
         if w.get("noot"):
-            w["noot"] = vertaal(w["noot"])
+            w["noot"] = v(w["noot"])
         for f in w.get("fases", []):
             if len(f) > 2:
-                f[2] = vertaal(f[2])
+                f[2] = v(f[2])
     return nieuw
