@@ -7,6 +7,7 @@ hoeveel wedstrijden vooruit de club verkoopt.
 import json
 import os
 import urllib.request
+import re
 from datetime import datetime, timezone
 from types import SimpleNamespace
 
@@ -68,6 +69,9 @@ def parse(events, club, naam=""):
     uit = []
     for e in wedstrijden:
         if (e.get("localTeam") or {}).get("name") != thuis:
+            continue
+        tegen_naam = (e.get("awayTeam") or {}).get("name", "Onbekend")
+        if re.search(r"\b(pack|abono|bono|pase|carnet|socio|pass)\b", tegen_naam, re.I):  # een pakket of abonnement, geen tegenstander
             continue
         d = datetime.fromisoformat(e["date"].replace("Z", "+00:00")).astimezone(t.NL)
         open_ = e.get("standardSaleType") == "public" and e.get("allowed", True)
