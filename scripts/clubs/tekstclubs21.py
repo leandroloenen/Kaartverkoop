@@ -261,10 +261,29 @@ def haal_blackburn(pagina, test, sleutel="blackburn"):
 QPR_WIDGET = re.compile(r"\b(?:MON|TUE|WED|THU|FRI|SAT|SUN)\s+(\d{1,2})\s+([A-Z]{3})\s*\n\s*(\d{1,2}):(\d{2})\s*\n\s*HOME\b")
 
 
+def parse_qpr_lijst(tekst, club, bron):
+    """Bericht 'Jan & Feb home games on sale': een kaartje per thuiswedstrijd; nu te koop voor leden en seizoenkaarthouders, vrije verkoop vier weken voor de wedstrijd."""
+    if not re.search(r"now on sale to", tekst, re.I):
+        return []
+    noot = "Nu te koop voor Hoops Members en seizoenkaarthouders. De vrije verkoop start vier weken voor de wedstrijd (tijd niet bekend gemaakt)."
+    uit = []
+    for w in QPR_KAART.finditer(tekst):
+        a = moment(w.group(1), w.group(2), int(w.group(3)), int(w.group(4)), terug=45)
+        x = _bouw(club, w.group(5), a, [], tekst, bron, nu=True)
+        if x:
+            x["noot"] = noot
+            x["info"] = False
+            uit.append(x)
+    return uit
+
+
+QPR_KAART = re.compile(r"\b(?:MON|TUE|WED|THU|FRI|SAT|SUN)\s+(\d{1,2})\s+([A-Z]{3})\s*\n\s*(\d{1,2}):(\d{2})\s*\n\s*([A-Z][A-Z .&'’-]+?)\s*\n\s*HOME\b")
+
+
 def parse_qpr(tekst, club="qpr", bron=""):
     tegen = _tegen_v(tekst, ("qpr", "queens park"))
     if not tegen:
-        return None
+        return parse_qpr_lijst(tekst, club, bron)
     w = QPR_WIDGET.search(tekst)
     aftrap = moment(w.group(1), w.group(2), int(w.group(3)), int(w.group(4)), terug=45) if w else _aftrap_zin(tekst)
     return _bouw(club, tegen, aftrap, fases_uit_tekst(tekst, "voor"), tekst, bron, nu=_nu(tekst))
@@ -562,7 +581,7 @@ def parse_bolton(tekst, club="bolton", bron=""):
 
 
 def haal_bolton(pagina, test, sleutel="bolton"):
-    return _lees(sleutel, pagina, r"/news/[a-z0-9-]*(?:home-games|home-tickets|tickets)[a-z0-9-]*", parse_bolton, "BOLTON")
+    return _lees(sleutel, pagina, r"/news/[a-z0-9-]*(?:home-games|home-tickets|ticket|on-sale|now-sale)[a-z0-9-]*", parse_bolton, "BOLTON")
 
 
 # ---------------------------------------------------------------- Wrexham ('Wrexham AFC vs X (FA Cup ...)' met lijst 'Members – From ...')
@@ -674,10 +693,10 @@ def _verken_club(patroon):
 # (sleutel, naam, land, lijstnaam, standaardadres, functie, behoud)
 CLUBS = [
     ("cardiff", "Cardiff City", "EN", "Cardiff (nieuws)", "https://www.cardiffcityfc.co.uk/news", haal_cardiff, True),
-    ("bolton", "Bolton Wanderers", "EN", "Bolton (nieuws)", "https://www.bwfc.co.uk/news?category=ticketing", haal_bolton, True),
+    ("bolton", "Bolton Wanderers", "EN", "Bolton (nieuws)", "https://www.bwfc.co.uk/news", haal_bolton, True),
     ("wrexham", "Wrexham", "EN", "Wrexham (nieuws)", "https://www.wrexhamafc.co.uk/news", haal_wrexham, True),
     ("charlton", "Charlton Athletic", "EN", "Charlton (nieuws)", "https://www.cafc.co.uk/news", haal_charlton, True),
-    ("bristol-city", "Bristol City", "EN", "Bristol City (nieuws)", "https://www.bcfc.co.uk/news/", _verken_club(r"/news/[a-z0-9-]*ticket[a-z0-9-]*/"), True),
+    ("bristol-city", "Bristol City", "EN", "Bristol City (nieuws)", "https://www.bcfc.co.uk/news/", _verken_club(r"/ticket-information/[a-z0-9-]+/"), True),
     ("derby", "Derby County", "EN", "Derby (nieuws)", "https://www.dcfc.co.uk/news", haal_derby, True),
     ("west-ham", "West Ham United", "EN", "West Ham (tickets)", "https://www.whufc.com/en/tickets/home-matches", haal_west_ham, True),
     ("birmingham", "Birmingham City", "EN", "Birmingham (nieuws)", "https://www.bcfc.com/pages/en/ticket-news", haal_birmingham, True),
