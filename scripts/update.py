@@ -287,7 +287,10 @@ def main():
 
         if getattr(module, "BEHOUD", False):  # clubs met nieuwsberichten: een bericht verdwijnt snel van de overzichtspagina, de wedstrijd blijft
             nu_k = {sleutel(w) for w in toe}
+            negeer = {(n.lower(), d) for n, d in getattr(module, "NEGEER", ())}  # foutief gelezen wedstrijden die we niet willen behouden
             for w in oud_auto:
+                if (w["tegen"].lower(), w["aftrap"][:10]) in negeer:
+                    continue
                 if sleutel(w) not in nu_k and w["aftrap"][:10] >= datetime.date.today().isoformat():
                     toe.append(w)
 
