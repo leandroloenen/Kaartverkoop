@@ -599,6 +599,21 @@
 ],
 "tegen": "CD Tondela"
 },
+"benfica|2026-12-29|Sporting CP": {
+"aftrap": "2026-12-29T21:45",
+"club": "benfica",
+"comp": "Primeira Liga",
+"eerst_gezien": "2026-12-17",
+"eerst_nu": null,
+"fases": [
+[
+"clubkaart",
+"2026-12-18T16:00",
+"Geregistreerde supporters"
+]
+],
+"tegen": "Sporting CP"
+},
 "betis|2026-11-28|Rayo Vallecano": {
 "aftrap": "2026-11-28T14:00",
 "club": "betis",
@@ -979,6 +994,26 @@
 ],
 "tegen": "Hull City"
 },
+"brentford|2027-01-18|Brighton And Hove Albion": {
+"aftrap": "2027-01-18T21:00",
+"club": "brentford",
+"comp": "Premier League",
+"eerst_gezien": "2026-12-17",
+"eerst_nu": null,
+"fases": [
+[
+"lid",
+"2026-12-17T15:00",
+"All my bees members (+2 extra tickets)"
+],
+[
+"seizoen",
+"2027-01-15T15:00",
+"Season ticket holders (+2 extra tickets)"
+]
+],
+"tegen": "Brighton And Hove Albion"
+},
 "brighton|2027-01-23|Manchester City": {
 "aftrap": "2027-01-23T21:00",
 "club": "brighton",
@@ -1220,6 +1255,21 @@
 ]
 ],
 "tegen": "Liverpool"
+},
+"chelsea|2027-01-10|Manchester United": {
+"aftrap": "2027-01-10T17:30",
+"club": "chelsea",
+"comp": "FA Cup",
+"eerst_gezien": "2026-12-17",
+"eerst_nu": null,
+"fases": [
+[
+"lid",
+"2026-09-21T13:00",
+"Aanvraagvenster voor leden (True Blue+, True Blue, CFC Blue, Junior Blue)"
+]
+],
+"tegen": "Manchester United"
 },
 "como|2026-12-12|Bologna FC 1909": {
 "aftrap": "2026-12-12T20:45",
@@ -5052,6 +5102,51 @@
 "eerst_nu": "2026-11-13",
 "fases": [],
 "tegen": "VfB Stuttgart"
+},
+"qpr|2027-01-16|Birmingham City": {
+"aftrap": "2027-01-16T13:30",
+"club": "qpr",
+"comp": "Championship",
+"eerst_gezien": "2026-12-17",
+"eerst_nu": null,
+"fases": [],
+"tegen": "Birmingham City"
+},
+"qpr|2027-01-23|Southampton": {
+"aftrap": "2027-01-23T13:30",
+"club": "qpr",
+"comp": "Championship",
+"eerst_gezien": "2026-12-17",
+"eerst_nu": null,
+"fases": [],
+"tegen": "Southampton"
+},
+"qpr|2027-02-06|Millwall": {
+"aftrap": "2027-02-06T16:00",
+"club": "qpr",
+"comp": "Championship",
+"eerst_gezien": "2026-12-17",
+"eerst_nu": null,
+"fases": [],
+"tegen": "Millwall"
+},
+"qpr|2027-02-13|West Bromwich Albion": {
+"aftrap": "2027-02-13T16:00",
+"club": "qpr",
+"comp": "Championship",
+"eerst_gezien": "2026-12-17",
+"eerst_nu": null,
+"fases": [],
+"tegen": "West Bromwich Albion"
+},
+"qpr|2027-02-27|West Ham United": {
+"aftrap": "2027-02-27T13:30",
+"club": "qpr",
+"comp": "Championship",
+"eerst_gezien": "2026-12-17",
+"eerst_nu": null,
+"fases": [],
+"tegen": "West Ham United"
 },
 "real-madrid|2026-12-13|Osasuna": {
 "aftrap": "2026-12-13T21:00",

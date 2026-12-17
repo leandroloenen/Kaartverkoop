@@ -1,6 +1,6 @@
 ADRES: https://www.fcporto.pt/pt/noticias
 patroon: /pt/noticias/\d{8}-pt-(?:bilhetes-a-venda-|bilhetes-para-[a-z0-9-]*a-venda[a-z0-9-]*|nova-tranche-de-bilhetes[a-z0-9-]*|[a-z0-9-]*novos-bilhetes)[a-z0-9-]*
-aantal links op de pagina: 61
+aantal links op de pagina: 64
 
 https://www.fcporto.pt/pt
 https://www.fcporto.pt/pt/pesquisa
@@ -15,18 +15,19 @@ https://www.fcporto.pt/pt/revista
 https://www.fcporto.pt/pt/multimedia
 https://casas.fcporto.pt/
 https://www.fcporto.pt/pt/feedback
-https://www.fcporto.pt/pt/noticias/20261215-pt-zaidu-renova-ate-2029
 https://www.fcporto.pt/pt/pesquisa?n=1
+https://www.fcporto.pt/pt/noticias/20261217-pt-antevisao-ud-leiria-fc-porto
 https://www.fcporto.pt/pt/noticias/20261216-pt-num-jogo-a-eliminar-o-nivel-tem-de-ser-ainda-mais-elevado
-https://www.fcporto.pt/pt/noticias/20261216-pt-encaramos-todas-as-competicoes-com-o-mesmo-objetivo-que-e-ganhar
 https://www.fcporto.pt/pt/noticias/20261216-pt-reta-final-da-preparacao-para-o-ud-leiria-fc-porto
-https://www.fcporto.pt/pt/noticias/20261216-pt-ultimo-treino-antes-da-viagem-para-brighton
-https://www.fcporto.pt/pt/noticias/20261216-pt-informacao-sobre-os-bilhetes-para-o-fc-porto-b-sporting-b
-https://www.fcporto.pt/pt/noticias/20261216-pt-bcr-invencibilidade-posta-a-prova-em-cascais
-https://www.fcporto.pt/pt/noticias/20261216-pt-o-fc-porto-sempre-me-ajudou-a-estar-perto-da-minha-familia
-https://www.fcporto.pt/pt/noticias/20261216-pt-fc-porto-lanca-edicao-revista-e-atualizada-de-a-pele-do-dragao
-https://www.fcporto.pt/pt/noticias/20261215-pt-queremos-terminar-o-ano-so-com-vitorias-no-campeonato
-https://www.fcporto.pt/pt/noticias/20261215-pt-lider-imparavel-no-campeonato-de-andebol
+https://www.fcporto.pt/pt/noticias/20261216-pt-jogamos-muito-bem-como-equipa
+https://www.fcporto.pt/pt/noticias/20261216-pt-segundo-triunfo-portista-na-champions-de-basquetebol
+https://www.fcporto.pt/pt/noticias/20261216-pt-vitoria-na-suica-e-eliminatoria-para-fechar-no-dragao-arena
+https://www.fcporto.pt/pt/noticias/20261216-pt-miguel-nogueira-dirige-o-fc-famalicao-fc-porto
+https://www.fcporto.pt/pt/noticias/20261216-pt-mentoring-beyond-talent-prepara-o-futuro-do-futebol-feminino
+https://www.fcporto.pt/pt/noticias/20261216-pt-informacao-sobre-os-bilhetes-para-o-fc-porto-baskets-bonn
+https://www.fcporto.pt/pt/noticias/20261216-pt-queremos-os-tres-pontos-porque-estamos-a-representar-o-fc-porto
+https://www.fcporto.pt/pt/noticias/20261216-pt-vamos-encarar-este-jogo-com-a-maxima-responsabilidade-e-seriedade
+https://www.fcporto.pt/pt/noticias/20261216-pt-andebol-fc-gaia-e-o-adversario-nos-oitavos-da-taca-de-portugal
 https://www.facebook.com/FCPorto
 https://www.instagram.com/fcporto/
 https://twitter.com/FCPorto
@@ -45,16 +46,16 @@ https://www.fcporto.pt/pt/acreditacoes
 hoofdpagina: 200 https://www.fcporto.pt/pt/noticias server=cloudflare cf-ray=ja inhoud=text/html; charset=utf-8
 eindadres: https://www.fcporto.pt/pt/noticias
 titel: FC Porto - Notícias
-lengte html: 371799 tekens; frames: 4
-xhr/fetch: 200 POST https://www.google-analytics.com/j/collect?v=1&_v=j102&a=2009868329&t=pageview&_s=1&dl=https%3A%2F%2Fwww.fcporto.pt%2Fpt%2Fnoticias&ul=en-gb (text/plain)
-xhr/fetch: 204 POST https://analytics.google.com/g/collect?v=2&tid=G-T5DCM09DCZ&gtm=45je6ce1v9125817282za20gxf1&_p=1797438099527&_gaz=1&gcd=13l3l3l3l2l1&npa=0&d (text/plain)
-xhr/fetch: 200 POST https://www.fcporto.pt/cdn-cgi/challenge-platform/h/g/precursor/17ee31ac63b7/0.8098509601997035:1797433528:-hIgMGJ5lnmb7QQmRvlB1NOZzKWk-aXMr (application/json; charset=UTF-)
+lengte html: 356652 tekens; frames: 4
+xhr/fetch: 200 POST https://www.google-analytics.com/j/collect?v=1&_v=j102&a=314805192&t=pageview&_s=1&dl=https%3A%2F%2Fwww.fcporto.pt%2Fpt%2Fnoticias&ul=en-gb& (text/plain)
+xhr/fetch: 200 POST https://www.fcporto.pt/cdn-cgi/challenge-platform/h/g/precursor/17ee31ac63b7/0.7279010625017:1797495040:R3x2pc6uOzirIaG07l1ud6wc4E-VVBmozN_P (application/json; charset=UTF-)
 xhr/fetch: 200 GET https://connect.facebook.net/app_config/json/510215085792813/ (application/json; charset=utf-)
+xhr/fetch: 204 POST https://analytics.google.com/g/collect?v=2&tid=G-T5DCM09DCZ&gtm=45je6cf1h1v9125817282za20gxf1&_p=1797498159756&_gaz=1&gcd=13l3l3l3l2l1&npa=0 (text/plain)
 xhr/fetch: 200 POST https://www.googleapis.com/identitytoolkit/v3/relyingparty/signupNewUser?key=AIzaSyDYEGs1z3GMow626bIZuqfxHwA-aj21Asg (application/json; charset=UTF-)
 xhr/fetch: 200 POST https://www.googleapis.com/identitytoolkit/v3/relyingparty/getAccountInfo?key=AIzaSyDYEGs1z3GMow626bIZuqfxHwA-aj21Asg (application/json; charset=UTF-)
-xhr/fetch: 200 GET https://api.app.fcporto.pt/v2/news?visibility[website]=1&locale=pt&fields=slug,message,category&category=&season=&bundle=pt.thingpink.web.fc (application/json; charset=UTF-)
-xhr/fetch: 200 GET https://api.app.fcporto.pt/v2/content-categories?locale=pt&bundle=pt.thingpink.web.fcporto&platform=5 (application/json; charset=UTF-)
-xhr/fetch: 200 GET https://api.app.fcporto.pt/v2/containerSections/2?fields=slug,media,category,target,blocks&locale=pt&bundle=pt.thingpink.web.fcporto&platfor (application/json; charset=UTF-)
 xhr/fetch: 200 GET https://api.app.fcporto.pt/v2/seasons?locale=pt&bundle=pt.thingpink.web.fcporto&platform=5 (application/json; charset=UTF-)
+xhr/fetch: 200 GET https://api.app.fcporto.pt/v2/content-categories?locale=pt&bundle=pt.thingpink.web.fcporto&platform=5 (application/json; charset=UTF-)
+xhr/fetch: 200 GET https://api.app.fcporto.pt/v2/news?visibility[website]=1&locale=pt&fields=slug,message,category&category=&season=&bundle=pt.thingpink.web.fc (application/json; charset=UTF-)
+xhr/fetch: 200 GET https://api.app.fcporto.pt/v2/containerSections/2?fields=slug,media,category,target,blocks&locale=pt&bundle=pt.thingpink.web.fcporto&platfor (application/json; charset=UTF-)
 console-fout: requestStorageAccess: Permission denied.
 begin html: <!DOCTYPE html><html lang="pt" amp="" data-react-helmet="lang,amp"><head><meta http-equiv="origin-trial" content="A7vZI3v+Gz7JfuRolKNM4Aff6zaGuT7X0mf3wtoZTnKv6497cVMnhy03KDqX7kBz/q/iidW7srW31oQbBt4VhgoAAACUeyJvcmlnaW4iOiJodHRwczovL3d3dy5nb29nbGUuY29tOjQ0MyIsImZlYXR1cmUiOiJEaXNhYmxlVGhpcmRQYXJ0eVN0b3JhZ2VQYXJ0aXRpb25pbmczIiwiZXhwaXJ5IjoxNzU3OTgwODAwLCJpc1N1YmRvbWFpbiI6dHJ1ZSwiaXNUaGlyZFBhcnR5Ijp0cnVlfQ==">     <meta charset="UTF-8">     <link async="" defer="" rel="stylesheet" type="text/css" hre

@@ -1,0 +1,23 @@
+ADRES: https://www.athletic-club.eus/club-athletic/noticias
+patroon: /noticias/\d{4}/\d{1,2}/\d{1,2}/club-athletic-entradas-para-el-athletic-club[a-z0-9-]*
+aantal links op de pagina: 2
+
+https://www.cloudflare.com/?utm_source=challenge&utm_campaign=m
+https://www.cloudflare.com/privacypolicy/
+
+----- NETWERKDIAGNOSE -----
+hoofdpagina: 307 https://www.athletic-club.eus/club-athletic/noticias server=- cf-ray=nee inhoud=-
+eindadres: https://www.athletic-club.eus/club-athletic/noticias
+titel: Just a moment...
+lengte html: 45209 tekens; frames: 2
+xhr/fetch: 200 POST https://www.athletic-club.eus/cdn-cgi/challenge-platform/h/g/fo/1206313211:1797495032:vw7U2-s3eTTz5HBQ2G9Vf017CJG-C_9jQ-xXd0pLDYY/a6b4cc3e08 (text/plain; charset=UTF-8)
+xhr/fetch: 200 POST https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/fo/18924114:1797495035:UMUqSnChcsiZ5AOn0oV9GX-BNqwDR5uCpaAwV8qxP2g/a6b4cc40 (text/plain; charset=UTF-8)
+xhr/fetch: 401 GET https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/pat/a6b4cc403f14a096/1797498660122/94db03358931bfa72581e6d01055a4f59f3b7a46 (text/plain; charset=utf-8)
+xhr/fetch: 200 POST https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/fo/18924114:1797495035:UMUqSnChcsiZ5AOn0oV9GX-BNqwDR5uCpaAwV8qxP2g/a6b4cc40 (text/plain; charset=UTF-8)
+mislukt: https://brunhild.challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/i/a6b4cc403f14a096/CntGIGybQAg6quMCQF51LNlyroZ -> net::ERR_NAME_NOT_RESOLVED
+console-fout: Failed to load resource: the server responded with a status of 403 ()
+console-fout: Failed to load resource: the server responded with a status of 403 ()
+console-fout: %c%d font-size:0;color:transparent NaN
+console-fout: %c%d font-size:0;color:transparent NaN
+console-fout: %c%o font-size:0;color:transparent {}
+begin html: <!DOCTYPE html><html lang="en-us" dir="ltr"><head><title>Just a moment...</title><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><meta http-equiv="X-UA-Compatible" content="IE=Edge"><meta name="robots" content="noindex,nofollow"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="content-security-policy" content="default-src 'none'; script-src 'nonce-KNhFn9fqoQxXy0RifvM26W' 'unsafe-eval' https://challenges.cloudflare.com; script-src-attr 'none'

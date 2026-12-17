@@ -47,6 +47,8 @@ https://shop.parmacalcio1913.com/?utm_source=sito_ParmaCalcio1913&utm_medium=men
 https://shop.parmacalcio1913.com/it/
 https://www.parmacalcio1913.com/tardini-card-2/
 https://www.parmacalcio1913.com/biglietteria/accrediti/
+https://www.parmacalcio1913.com/news/primavera-1-lallenatore-nicola-corrent-grande-vittoria-di-tutto-il-gruppo
+https://www.parmacalcio1913.com/news/primavera-1-milan-parma-0-2
 https://www.parmacalcio1913.com/news/torna-parma-unplugged-nuove-pagine-per-raccontare-il-club
 https://www.parmacalcio1913.com/news/serie-a-enilive-date-e-orari-dei-match-con-inter-20a-e-genoa-21a
 https://www.parmacalcio1913.com/news/coppa-italia-women-parma-milan-il-terzo-tempo-arriva-al-tardini
@@ -54,8 +56,6 @@ https://www.parmacalcio1913.com/news/bollettino-medico-diego-carlos
 https://www.parmacalcio1913.com/news/serie-a-enilive-sassuolo-parma-info-prevendita-settore-ospiti-2
 https://www.parmacalcio1913.com/news/le-emozioni-del-tardini-una-domenica-nel-segno-dellinclusione-e-della-musica
 https://www.parmacalcio1913.com/news/serie-a-enilive-parma-fiorentina-1-0-2
-https://www.parmacalcio1913.com/news/serie-a-women-athora-como-1907-parma-1-1
-https://www.parmacalcio1913.com/news/serie-a-enilive-i-convocati-per-parma-fiorentina
 https://www.credit-agricole.it/
 https://www.admiralbet.news/
 https://www.moby.it/
@@ -86,7 +86,7 @@ https://wpml.org/troubleshooting/site-keys/?utm_source=wpml-plugin&utm_medium=no
 hoofdpagina: 200 https://www.parmacalcio1913.com/news/ server=nginx cf-ray=nee inhoud=text/html; charset=UTF-8
 eindadres: https://www.parmacalcio1913.com/news/
 titel: News | Parma Calcio 1913
-lengte html: 1907484 tekens; frames: 4
+lengte html: 1908883 tekens; frames: 4
 xhr/fetch: 200 GET https://www.parmacalcio1913.com/wp-content/uploads/2023/04/parma_logo.svg (image/svg+xml)
 xhr/fetch: 200 GET https://www.parmacalcio1913.com/assets/img/icons/ico_user.svg (image/svg+xml)
 xhr/fetch: 200 GET https://www.parmacalcio1913.com/assets/img/icons/ico_search.svg (image/svg+xml)
@@ -96,8 +96,8 @@ xhr/fetch: 200 GET https://www.parmacalcio1913.com/wp-content/uploads/2023/04/pa
 xhr/fetch: 200 GET https://www.parmacalcio1913.com/wp-content/uploads/2023/04/parma_logo.svg (image/svg+xml)
 xhr/fetch: 200 GET https://www.parmacalcio1913.com/wp-content/plugins/sitepress-multilingual-cms/res/flags/it.svg (image/svg+xml)
 xhr/fetch: 200 GET https://www.parmacalcio1913.com/wp-content/plugins/sitepress-multilingual-cms/res/flags/en.svg (image/svg+xml)
-xhr/fetch: 204 POST https://analytics.google.com/g/collect?v=2&tid=G-T1TJG4ELHC&gtm=45je6ce1h1v9134465659za20ozb9166172581zd9166172581xf1&_p=1797437135954&_gaz= (text/plain)
-xhr/fetch: 204 POST https://analytics.google.com/g/collect?v=2&tid=G-SQSL7KQTXN&gtm=45je6ce1h1v9134495335za20ozb9166172581zd9166172581xf1&_p=1797437135954&_gaz= (text/plain)
-xhr/fetch: 204 POST https://analytics.google.com/g/collect?v=2&tid=G-8Q27NB5ZWT&gtm=45je6ce1h1v9170965413za20ozb9166172581zd9166172581xf1&_p=1797437135954&_gaz= (text/plain)
+xhr/fetch: 204 POST https://analytics.google.com/g/collect?v=2&tid=G-T1TJG4ELHC&gtm=45je6cf1v9134465659za20ozb9166172581zd9166172581xf1&_p=1797497110897&_gaz=1& (text/plain)
+xhr/fetch: 204 POST https://analytics.google.com/g/collect?v=2&tid=G-SQSL7KQTXN&gtm=45je6cf1v9134495335za20ozb9166172581zd9166172581xf1&_p=1797497110897&_gaz=1& (text/plain)
+xhr/fetch: 204 POST https://analytics.google.com/g/collect?v=2&tid=G-8Q27NB5ZWT&gtm=45je6cf1v9170965413za20ozb9166172581zd9166172581xf1&_p=1797497110897&_gaz=1& (text/plain)
 console-fout: requestStorageAccess: Permission denied.
 begin html: <!DOCTYPE html><html lang="it"><head><meta http-equiv="origin-trial" content="A7vZI3v+Gz7JfuRolKNM4Aff6zaGuT7X0mf3wtoZTnKv6497cVMnhy03KDqX7kBz/q/iidW7srW31oQbBt4VhgoAAACUeyJvcmlnaW4iOiJodHRwczovL3d3dy5nb29nbGUuY29tOjQ0MyIsImZlYXR1cmUiOiJEaXNhYmxlVGhpcmRQYXJ0eVN0b3JhZ2VQYXJ0aXRpb25pbmczIiwiZXhwaXJ5IjoxNzU3OTgwODAwLCJpc1N1YmRvbWFpbiI6dHJ1ZSwiaXNUaGlyZFBhcnR5Ijp0cnVlfQ==">			<script type="text/javascript" async="" src="https://analytics.tiktok.com/i18n/pixel/static/identify_14b81ed9.js"></script><s
