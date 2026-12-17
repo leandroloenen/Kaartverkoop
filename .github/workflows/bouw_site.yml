@@ -1,0 +1,24 @@
+name: Alleen site bouwen
+
+on:
+  workflow_dispatch:       # alleen handmatig starten via de knop "Run workflow"
+
+permissions:
+  contents: write
+
+jobs:
+  bouwen:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Pagina's bouwen
+        run: python scripts/bouw_site.py
+      - name: Opslaan als er iets veranderd is
+        run: |
+          git config user.name "update-bot"
+          git config user.email "update-bot@users.noreply.github.com"
+          git add -A
+          git diff --staged --quiet || (git commit -m "Site opnieuw gebouwd" && git push)
