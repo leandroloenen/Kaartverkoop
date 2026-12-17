@@ -69,7 +69,7 @@ TXT = {
         "w_combi": "Te combineren met {tegen} - {thuis} in {stad} op {dag}.",
         "w_tip": "Meer ideeën: ", "w_tip_link": "meerdere wedstrijden in één trip combineren",
         "disclaimer": "Dit overzicht is niet gelieerd aan de genoemde clubs. Controleer verkoopmomenten altijd op de officiële ticketsite van de club.",
-        "tijdnoot": "Tijden op club- en wedstrijdpagina's zijn Nederlandse tijd (CET/CEST). Op de hoofdpagina zie je de tijden in jouw eigen tijdzone.",
+        "tijdnoot": "Tijden worden getoond in jouw eigen tijdzone. Zonder JavaScript zie je Nederlandse tijd (CET/CEST).",
         "voet_tips": "Tips voor het kopen van kaarten", "voet_over": "Over deze site", "voet_privacy": "Privacyverklaring", "voet_cookie": "Cookie-instellingen",
         "nu": "Nu te koop", "info": "Verkoopinfo volgt", "gestart": " (gestart)", "om": " om ",
         "alle_clubs": "Alle clubs", "wedstrijd_1": "wedstrijd", "wedstrijd_n": "wedstrijden",
@@ -203,7 +203,7 @@ TXT = {
         "w_combi": "Can be combined with {tegen} - {thuis} in {stad} on {dag}.",
         "w_tip": "More ideas: ", "w_tip_link": "combining several matches in one trip",
         "disclaimer": "This overview is not affiliated with the clubs mentioned. Always check sale moments on the club's official ticket site.",
-        "tijdnoot": "Times on club and match pages are Central European Time (CET/CEST), the time in the Netherlands. On the home page, times are shown in your own time zone.",
+        "tijdnoot": "Times are shown in your own time zone. Without JavaScript you see Dutch time (CET/CEST).",
         "voet_tips": "Tips for buying tickets", "voet_over": "About this site", "voet_privacy": "Privacy policy", "voet_cookie": "Cookie settings",
         "nu": "On sale now", "info": "Sale info to follow", "gestart": " (started)", "om": " at ",
         "alle_clubs": "All clubs", "wedstrijd_1": "match", "wedstrijd_n": "matches",
@@ -479,10 +479,54 @@ def aware(s):
     return d.replace(tzinfo=NL)
 
 
+LT_A, LT_B, LT_C = "\ue000", "\ue001", "\ue002"   # onzichtbare markeringen rond een tijdstip; zie lt_verwerk()
+
+
+def lt_mark(formaat, iso, tekst):
+    return f"{LT_A}{formaat}|{iso}{LT_B}{tekst}{LT_C}"
+
+
+def lt_plat(s):
+    """Haal de markeringen weg en laat de (Nederlandse) tekst staan: voor titels, meta-tekst, JSON-LD, agenda-bestanden."""
+    return re.sub(LT_A + r"[^" + LT_B + "]*" + LT_B + "|" + LT_C, "", s)
+
+
+def lt_verwerk(html_):
+    """Zet de markeringen in de zichtbare tekst om in <time class="lt" ...> (het script in de pagina rekent het om naar de tijdzone van de bezoeker);
+    overal anders (hoofd van de pagina, attributen, scripts) blijft de Nederlandse tekst staan."""
+    if LT_A not in html_:
+        return html_
+    kop, sep, rest = html_.partition("<body")
+    delen = re.split(r"(<[^>]*>)", rest)
+    uit, binnen = [], None
+    mark = re.compile(LT_A + r"([a-z])\|([^" + LT_B + r"]*)" + LT_B + r"(.*?)" + LT_C, re.S)
+    for d in delen:
+        if d.startswith("<"):
+            m = re.match(r"<(/?)(script|style|title|textarea)\b", d, re.I)
+            if m:
+                binnen = None if m.group(1) else m.group(2).lower()
+            uit.append(lt_plat(d))
+        elif binnen:
+            uit.append(lt_plat(d))
+        else:
+            uit.append(mark.sub(lambda m: f'<time class="lt" data-f="{m.group(1)}" datetime="{m.group(2)}">{m.group(3)}</time>', d))
+    return lt_plat(kop) + sep + "".join(uit)
+
+
+LT_JS = ("<script>(function(){var en=document.documentElement.lang==='en',L=en?'en-GB':'nl-NL';"
+         "document.querySelectorAll('time.lt').forEach(function(t){var d=new Date(t.getAttribute('datetime'));if(isNaN(d))return;"
+         "var k=t.getAttribute('data-f')==='k',o=t.textContent,"
+         "tijd=d.toLocaleTimeString(L,{hour:'2-digit',minute:'2-digit'}),"
+         "dag=k?d.toLocaleDateString(L,{weekday:'short',day:'numeric',month:'short'}):d.toLocaleDateString(L,{weekday:'long',day:'numeric',month:'long',year:'numeric'});"
+         "t.textContent=k?dag+' '+tijd:dag+(en?' at ':' om ')+tijd;t.title=(en?'Dutch time: ':'Nederlandse tijd: ')+o;});})();</script>")
+
+
 def datum(s, met_tijd=True):
     d = aware(s)
     uit = f"{DAGEN[TAAL][d.weekday()]} {d.day} {MAANDEN[TAAL][d.month - 1]} {d.year}"
-    return uit + (f"{tr('om')}{d:%H:%M}" if met_tijd and len(s) > 10 else "")
+    if met_tijd and len(s) > 10:
+        return lt_mark("l", d.isoformat(), f"{uit}{tr('om')}{d:%H:%M}")
+    return uit
 
 
 def mini_markdown(tekst):
@@ -655,7 +699,7 @@ def maak_ics(k, naam, wedstrijden, pagina_url):
             label = f[2] if len(f) > 2 and f[2] else f[0]
             titel = tr("ics_titel", naam=naam, tegen=w["tegen"], fase=label)
             uid = f"{k}-{w['aftrap'][:10]}-{f[0]}-{i}@footballticketscout.com"
-            beschr = f"{label}. {naam} – {w['tegen']} ({w['comp']}, {datum(w['aftrap'])}). {pagina_url}"
+            beschr = f"{label}. {naam} – {w['tegen']} ({w['comp']}, {lt_plat(datum(w['aftrap']))}). {pagina_url}"
             regels += ["BEGIN:VEVENT", "UID:" + uid, "DTSTAMP:" + ICS_STAMP]
             if len(f[1]) <= 10:
                 dag_ = start.date()
@@ -976,7 +1020,8 @@ def pagina(titel, beschrijving, pad, inhoud, jsonld="", nav="", actief="", alt_p
 {terugregel}{inhoud}
 {nav}
 <footer class="mute">{voet(prefix)}{tr("disclaimer")}{tijdnoot}</footer>
-</main></body></html>"""
+</main>{LT_JS}</body></html>"""
+    uit = lt_verwerk(uit)
     PAGINA_HASH[(TAAL, pad)] = hash_voor_sitemap(uit)
     return uit
 
@@ -1489,7 +1534,7 @@ def bouw_nieuws(taal, ander, data, toekomst, clubs, slugs, mijn_tips, schrijf, v
         dt = aware(d)
         dag = DAGEN[TAAL][dt.weekday()]
         uit = f"{dag[:2] if TAAL == 'nl' else dag[:3].capitalize()} {dt.day} {MAANDEN[TAAL][dt.month - 1][:3]}"
-        return uit + (f" {dt:%H:%M}" if len(d) > 10 else "")
+        return lt_mark("k", dt.isoformat(), f"{uit} {dt:%H:%M}") if len(d) > 10 else uit
 
     def hn_rij(tijd, it, extra):
         naam_html = f'<a href="club/{slugs[it["k"]]}/">{e(it["naam"])}</a>' if it["k"] in slugs else e(it["naam"])
@@ -1916,6 +1961,8 @@ def bouw_taal(taal, data, tips, index_bron, vandaag, bijgewerkt):
                 if nl_tekst not in s:
                     print("LET OP: tekst niet gevonden op de hoofdpagina:", nl_tekst[:60])
                 s = s.replace(nl_tekst, en_tekst, 1)
+        if LT_A in s:
+            s = lt_verwerk(s).replace("</body>", LT_JS + "</body>", 1)
         UIT.mkdir(parents=True, exist_ok=True)
         (UIT / "index.html").write_text(s, encoding="utf-8")
         PAGINA_HASH[(taal, "")] = hash_voor_sitemap(s)
