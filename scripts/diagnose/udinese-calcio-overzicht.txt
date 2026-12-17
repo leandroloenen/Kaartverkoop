@@ -128,15 +128,15 @@ hoofdpagina: 200 https://www.udinese.it/eng/news server=nginx cf-ray=nee inhoud=
 eindadres: https://www.udinese.it/eng/news
 titel: News < Udinese
 lengte html: 572354 tekens; frames: 3
-xhr/fetch: 204 POST https://www.google-analytics.com/g/collect?v=2&tid=G-K2ECMCJBFQ&gtm=45je6cf1v894627690za208zb842847548zd842847548xf1&_p=1797497905338&gcd=13 (text/plain)
-xhr/fetch: 204 POST https://www.google-analytics.com/g/collect?v=2&tid=G-3MZX5Z0BXR&gtm=45je6cf1v891163900za20ozb842847548zd842847548xf1&_p=1797497905338&gcd=13 (text/plain)
-xhr/fetch: 200 POST https://www.google-analytics.com/j/collect?v=1&_v=j102&aip=1&a=234973117&t=pageview&_s=1&dl=https%3A%2F%2Fwww.udinese.it%2Feng%2Fnews&ul=en- (text/plain)
+xhr/fetch: 204 POST https://www.google-analytics.com/g/collect?v=2&tid=G-K2ECMCJBFQ&gtm=45je6cf1v894627690za208zb842847548zd842847548xf1&_p=1797503734579&gcd=13 (text/plain)
+xhr/fetch: 200 POST https://www.google-analytics.com/j/collect?v=1&_v=j102&aip=1&a=1766815527&t=pageview&_s=1&dl=https%3A%2F%2Fwww.udinese.it%2Feng%2Fnews&ul=en (text/plain)
+xhr/fetch: 200 POST https://www.google.com/ccm/collect?rcb=6&frm=0&apvc=1&ae=g&auid=861876529.1797503735&dt=News%20%3C%20Udinese&en=page_view&dl=https%3A%2F%2Fw (-)
 xhr/fetch: 200 GET https://cdn.iubenda.com/cs/tcf/v3-versioned/vendorlist.189.json (application/json)
-xhr/fetch: 204 POST https://ad.doubleclick.net/ccm/s/collect?auid=957004837.1797497906&gtm=45He6cf1v842847548za200zd842847548xeaxf1&fmt=8 (-)
-xhr/fetch: 200 POST https://www.google.com/ccm/collect?rcb=4&frm=0&apvc=1&ae=g&auid=957004837.1797497906&dt=News%20%3C%20Udinese&en=page_view&dl=https%3A%2F%2Fw (-)
+xhr/fetch: 204 POST https://ad.doubleclick.net/ccm/s/collect?auid=861876529.1797503735&gtm=45He6cf1v842847548za200zd842847548xeaxf1&fmt=8 (-)
+xhr/fetch: 204 POST https://www.google-analytics.com/g/collect?v=2&tid=G-3MZX5Z0BXR&gtm=45je6cf1v891163900za20ozb842847548zd842847548xf1&_p=1797503734579&gcd=13 (text/plain)
 xhr/fetch: 200 GET https://cdn.iubenda.com/cs/tcf/gac-vendors.json (application/json)
-xhr/fetch: 204 POST https://analytics.google.com/g/collect?v=2&tid=G-X4R1L4NCEL&gtm=45je6cf1v9134477174za20gxf1&_p=1797497905338&_gaz=1&gcd=13l3l3l3l2l1&npa=0&d (text/plain)
 xhr/fetch: 200 GET https://www.udinese.it/ipstack (application/json)
 xhr/fetch: 204 POST https://idb.iubenda.com/csdata?db=hits1 (-)
+xhr/fetch: 204 POST https://analytics.google.com/g/collect?v=2&tid=G-X4R1L4NCEL&gtm=45je6cf1v9134477174za20gxf1&_p=1797503734579&_gaz=1&gcd=13l3l3l3l2l1&npa=0&d (text/plain)
 mislukt: https://secure.widget.cloud.opta.net/subscriptions/v3_94aa92241e6cd67756035c3be3b8e12b.json -> net::ERR_BLOCKED_BY_ORB
 begin html: <!DOCTYPE html><html lang="en" class="flexbox flexboxlegacy no-flexboxtweener tablesaw-enhanced"><head>     <meta charset="utf-8">     <meta http-equiv="X-UA-Compatible" content="IE=edge">     <title>News &lt; Udinese</title>   <meta name="keywords">     <meta name="viewport" content="width=device-width, initial-scale=1">     <meta name="format-detection" content="telephone=no">     <link href="https://www.udinese.it/favicon.ico" rel="shortcut icon">     <link href="https://fonts.googleapis.com/

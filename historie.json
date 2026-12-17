@@ -2760,6 +2760,42 @@
 "fases": [],
 "tegen": "Lommel SK"
 },
+"genk|2027-01-24|Zulte Waregem": {
+"aftrap": "2027-01-24T19:15",
+"club": "genk",
+"comp": "Jupiler Pro League",
+"eerst_gezien": "2026-12-17",
+"eerst_nu": "2026-12-17",
+"fases": [],
+"tegen": "Zulte Waregem"
+},
+"genk|2027-02-07|Antwerp": {
+"aftrap": "2027-02-07T13:30",
+"club": "genk",
+"comp": "Jupiler Pro League",
+"eerst_gezien": "2026-12-17",
+"eerst_nu": "2026-12-17",
+"fases": [],
+"tegen": "Antwerp"
+},
+"genk|2027-02-28|Union SG": {
+"aftrap": "2027-02-28T13:30",
+"club": "genk",
+"comp": "Jupiler Pro League",
+"eerst_gezien": "2026-12-17",
+"eerst_nu": "2026-12-17",
+"fases": [],
+"tegen": "Union SG"
+},
+"genk|2027-03-14|Sint-Truiden": {
+"aftrap": "2027-03-14T13:30",
+"club": "genk",
+"comp": "Jupiler Pro League",
+"eerst_gezien": "2026-12-17",
+"eerst_nu": "2026-12-17",
+"fases": [],
+"tegen": "Sint-Truiden"
+},
 "gladbach|2026-12-01|SV Darmstadt 98": {
 "aftrap": "2026-12-01T20:45",
 "club": "gladbach",
@@ -4172,6 +4208,11 @@
 "clubkaart",
 "2026-11-23T10:00",
 "Bestandskunden / 11er-Karteninhaber"
+],
+[
+"vrij",
+"2026-12-17T10:00",
+"Freier Verkauf (max. 4 tickets)"
 ]
 ],
 "tegen": "1. FC Köln"
