@@ -19,16 +19,26 @@ from zoneinfo import ZoneInfo
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import vertaal  # noqa: E402
+import teksten_pagina  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 NL = ZoneInfo("Europe/Amsterdam")
+TALEN = ["nl", "en", "es", "de"]   # nl staat in de hoofdmap, de andere talen in een eigen map (en/, es/, de/)
+HTML_TAAL = {"nl": "nl", "en": "en", "es": "es", "de": "de"}
+LOCALE = {"nl": "nl-NL", "en": "en-GB", "es": "es-ES", "de": "de-DE"}
 DAGEN = {"nl": ["maandag", "dinsdag", "woensdag", "donderdag", "vrijdag", "zaterdag", "zondag"],
-         "en": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"]}
+         "en": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+         "es": ["lunes", "martes", "miércoles", "jueves", "viernes", "sábado", "domingo"],
+         "de": ["Montag", "Dienstag", "Mittwoch", "Donnerstag", "Freitag", "Samstag", "Sonntag"]}
 MAANDEN = {"nl": ["januari", "februari", "maart", "april", "mei", "juni", "juli", "augustus", "september", "oktober", "november", "december"],
-           "en": ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"]}
+           "en": ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"],
+           "es": ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "septiembre", "octubre", "noviembre", "diciembre"],
+           "de": ["Januar", "Februar", "März", "April", "Mai", "Juni", "Juli", "August", "September", "Oktober", "November", "Dezember"]}
 LIGAS = ["Eredivisie", "Premier League", "Bundesliga", "La Liga", "Serie A", "Eerste Divisie", "Championship", "2. Bundesliga", "La Liga 2", "Ligue 1", "Primeira Liga", "Jupiler Pro League"]
 MAPPEN = {"nl": {"clubs": "clubs_info", "tips": "tips_info", "pagina": "pagina_info"},
-          "en": {"clubs": "clubs_info_en", "tips": "tips_info_en", "pagina": "pagina_info_en"}}
+          "en": {"clubs": "clubs_info_en", "tips": "tips_info_en", "pagina": "pagina_info_en"},
+          "es": {"clubs": "clubs_info_es", "tips": "tips_info_es", "pagina": "pagina_info_es"},
+          "de": {"clubs": "clubs_info_de", "tips": "tips_info_de", "pagina": "pagina_info_de"}}
 e = html.escape
 CFG = {}
 TAAL = "nl"
@@ -308,6 +318,11 @@ TXT = {
 }
 
 
+from teksten_es import TXT_ES  # noqa: E402
+from teksten_de import TXT_DE  # noqa: E402
+TXT["es"], TXT["de"] = TXT_ES, TXT_DE
+
+
 def tr(sleutel, **kw):
     s = TXT[TAAL][sleutel]
     return s.format(**kw) if kw else s
@@ -426,7 +441,19 @@ PIJL = '<svg width="10" height="10" viewBox="0 0 10 10" aria-hidden="true"><path
 
 def basis_taal(taal=None):
     taal = taal or TAAL
-    return CFG["basis"] + ("/en" if taal == "en" else "")
+    return CFG["basis"] + ("" if taal == "nl" else "/" + taal)
+
+
+def taalmap(taal):
+    """'' voor Nederlands, anders 'en/', 'es/', 'de/'."""
+    return "" if taal == "nl" else taal + "/"
+
+
+def alt_voor(alt, taal):
+    """Het adres van deze pagina in een andere taal. alt: None (geen vertaling), een tekst (voor alle talen gelijk) of een dict taal -> adres."""
+    if isinstance(alt, dict):
+        return alt.get(taal)
+    return alt
 
 
 def prefix_van(pad):
@@ -434,14 +461,16 @@ def prefix_van(pad):
 
 
 def taal_hrefs(pad, alt_pad, prefix):
-    """Relatieve adressen van de Nederlandse en Engelse versie van deze pagina (None als er geen vertaling is)."""
-    if TAAL == "nl":
-        nl = (prefix + pad) or "./"
-        en = f"{prefix}en/{alt_pad}" if alt_pad is not None else f"{prefix}en/"
-    else:
-        en = (prefix + pad) or "./"
-        nl = f"{prefix}../{alt_pad}" if alt_pad is not None else f"{prefix}../"
-    return nl, en
+    """Relatieve adressen van alle taalversies van deze pagina (taal -> adres). Zonder vertaling: naar de hoofdpagina van die taal."""
+    uit = {}
+    wortel = prefix + ("" if TAAL == "nl" else "../")
+    for t_ in TALEN:
+        if t_ == TAAL:
+            uit[t_] = (prefix + pad) or "./"
+        else:
+            a = alt_voor(alt_pad, t_)
+            uit[t_] = (f"{wortel}{taalmap(t_)}{a or ''}") or "./"
+    return uit
 
 
 def menu(prefix, actief="", pad="", alt_pad=None):
@@ -456,11 +485,10 @@ def menu(prefix, actief="", pad="", alt_pad=None):
     for k, t, h in items:
         extra = ' actief" aria-current="page' if k == actief else ""
         links += f'<a class="item{extra}" href="{h}">{t}</a>'
-    nl, en = taal_hrefs(pad, alt_pad, prefix)
-    act_nl = ' class="actief" aria-current="true"' if TAAL == "nl" else ""
-    act_en = ' class="actief" aria-current="true"' if TAAL == "en" else ""
-    talen = (f'<a href="{nl}" hreflang="nl" lang="nl"{act_nl}>Nederlands</a>'
-             f'<a href="{en}" hreflang="en" lang="en"{act_en}>English</a>')
+    hrefs = taal_hrefs(pad, alt_pad, prefix)
+    namen = {"nl": "Nederlands", "en": "English", "es": "Español", "de": "Deutsch"}
+    talen = "".join(f'<a href="{hrefs[t_]}" hreflang="{t_}" lang="{t_}"{" class=actief aria-current=true" if t_ == TAAL else ""}>{namen[t_]}</a>'.replace("class=actief aria-current=true", 'class="actief" aria-current="true"')
+                    for t_ in TALEN if t_ in hrefs)
     thuis = prefix or "./"
     return (f'<nav class="topmenu" aria-label="{tr("hoofdmenu")}"><a class="merk" href="{thuis}">{e(CFG.get("sitenaam", ""))}</a>'
             f'<div class="rechts"><div class="dd"><button class="tbtn" type="button" aria-label="{tr("taal_kies")}" aria-expanded="false">{TAAL.upper()}{PIJL}</button>'
@@ -513,12 +541,13 @@ def lt_verwerk(html_):
     return lt_plat(kop) + sep + "".join(uit)
 
 
-LT_JS = ("<script>(function(){var en=document.documentElement.lang==='en',L=en?'en-GB':'nl-NL';"
+LT_JS = ("<script>(function(){var T=document.documentElement.lang,LL={nl:'nl-NL',en:'en-GB',es:'es-ES',de:'de-DE'},WW={nl:' om ',en:' at ',es:' a las ',de:' um '},"
+         "NN={nl:'Nederlandse tijd: ',en:'Dutch time: ',es:'Hora neerlandesa: ',de:'Niederländische Zeit: '},L=LL[T]||'en-GB';"
          "document.querySelectorAll('time.lt').forEach(function(t){var d=new Date(t.getAttribute('datetime'));if(isNaN(d))return;"
          "var k=t.getAttribute('data-f')==='k',o=t.textContent,"
          "tijd=d.toLocaleTimeString(L,{hour:'2-digit',minute:'2-digit'}),"
          "dag=k?d.toLocaleDateString(L,{weekday:'short',day:'numeric',month:'short'}):d.toLocaleDateString(L,{weekday:'long',day:'numeric',month:'long',year:'numeric'});"
-         "t.textContent=k?dag+' '+tijd:dag+(en?' at ':' om ')+tijd;t.title=(en?'Dutch time: ':'Nederlandse tijd: ')+o;});})();</script>")
+         "t.textContent=k?dag+' '+tijd:dag+(WW[T]||' at ')+tijd;t.title=(NN[T]||'Dutch time: ')+o;});})();</script>")
 
 
 def datum(s, met_tijd=True):
@@ -634,19 +663,19 @@ def voet(prefix):
 def analytics_tag(prefix):
     if not CFG.get("ga"):
         return ""
-    wortel = prefix + ("../" if TAAL == "en" else "")
+    wortel = prefix + ("" if TAAL == "nl" else "../")
     return f'<script defer src="{wortel}consent.js" data-ga="{e(CFG["ga"])}" data-privacy="{prefix}privacy/" data-lang="{TAAL}"></script>'
 
 
 def hreflang_tags(pad, alt_pad):
     if alt_pad is None:
         return ""
-    if TAAL == "nl":
-        nl, en = f"{CFG['basis']}/{pad}", f"{CFG['basis']}/en/{alt_pad}"
-    else:
-        en, nl = f"{CFG['basis']}/en/{pad}", f"{CFG['basis']}/{alt_pad}"
-    return (f'<link rel="alternate" hreflang="nl" href="{e(nl)}"><link rel="alternate" hreflang="en" href="{e(en)}">'
-            f'<link rel="alternate" hreflang="x-default" href="{e(nl)}">')
+    adressen = {TAAL: f"{CFG['basis']}/{taalmap(TAAL)}{pad}"}
+    for t_ in TALEN:
+        if t_ != TAAL and alt_voor(alt_pad, t_) is not None:
+            adressen[t_] = f"{CFG['basis']}/{taalmap(t_)}{alt_voor(alt_pad, t_)}"
+    tags = "".join(f'<link rel="alternate" hreflang="{t_}" href="{e(adressen[t_])}">' for t_ in TALEN if t_ in adressen)
+    return tags + f'<link rel="alternate" hreflang="x-default" href="{e(adressen.get("nl") or adressen[TAAL])}">'
 
 
 MELD_JS = """<script>(function(){var h=location.hash;if(h.indexOf("#meld")===0){var d=document.getElementById(h.slice(1));if(d){d.open=true;d.scrollIntoView()}}})();document.addEventListener("submit",function(ev){var f=ev.target;if(!f.classList||!f.classList.contains("meld"))return;ev.preventDefault();
@@ -721,12 +750,13 @@ def vandaag_ics():
 
 
 def melding_formulier(club, naam, tegen="", datum="", privacy="../../privacy/", titel=""):
+    TAAL_FORM = TAAL if TAAL in ("nl", "en") else "en"   # de meldingenserver kent alleen nl en en; es en de krijgen voorlopig Engelse mails
     """Inschrijfformulier voor de e-mailmelding; alleen als site.json een meldingen_url heeft."""
     if not CFG.get("meldingen_url"):
         return ""
     kop = titel or (tr("meld_wed") if datum else tr("meld_club", naam=naam))
     return (f'<details class="meldblok" id="{"meld-" + datum if datum else "meld"}"><summary>{e(kop)}</summary>'
-            f'<form class="meld" data-url="{e(CFG["meldingen_url"])}" data-club="{e(club)}" data-naam="{e(naam)}" data-tegen="{e(tegen)}" data-datum="{e(datum)}" data-taal="{TAAL}" '
+            f'<form class="meld" data-url="{e(CFG["meldingen_url"])}" data-club="{e(club)}" data-naam="{e(naam)}" data-tegen="{e(tegen)}" data-datum="{e(datum)}" data-taal="{TAAL_FORM}" '
             f'data-ok="{e(tr("meld_ok"))}" data-fout="{e(tr("meld_fout"))}" data-druk="{e(tr("meld_druk"))}">'
             f'<input type="email" required maxlength="254" autocomplete="email" placeholder="{e(tr("meld_email"))}" aria-label="{e(tr("meld_email"))}">'
             f'<input type="text" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">'
@@ -734,7 +764,7 @@ def melding_formulier(club, naam, tegen="", datum="", privacy="../../privacy/", 
             f'<label>{tr("meld_akkoord", privacy=e(privacy))}</label><span class="meld-status" role="status"></span></form></details>')
 
 
-INDEX_MELD_FUNCTIE = """const MELD_LBL=LANG==="en"?"E-mail me when the sale moment is known":"Mail mij als het verkoopmoment bekend is";
+INDEX_MELD_FUNCTIE = """const MELD_LBL=T("Mail mij als het verkoopmoment bekend is","E-mail me when the sale moment is known","Avísame por correo cuando se conozca el momento de venta","Benachrichtige mich per E-Mail, sobald der Verkaufstermin bekannt ist");
 function slugNaam(t){return t.normalize("NFKD").replace(/[^\\x00-\\x7F]/g,"").toLowerCase().replace(/\\./g,"").replace(/[^a-z0-9]+/g,"-").replace(/^-+|-+$/g,"")}
 function meldKnop(r,c){return r.info&&!r.nu?`<div class="note"><a href="club/${slugNaam(c.naam)}/#meld-${r.w.aftrap.slice(0,10)}">\\u{1F514} ${MELD_LBL}</a></div>`:""}
 """
@@ -760,7 +790,7 @@ def patch_index_wedstrijd(s):
 
 
 INDEX_CLUB_FUNCTIE = """function slugClub(t){return t.normalize("NFKD").replace(/[^\\x00-\\x7F]/g,"").toLowerCase().replace(/\\./g,"").replace(/[^a-z0-9]+/g,"-").replace(/^-+|-+$/g,"")}
-function clubLink(c){const s=slugClub(c.naam);return CLUBPAG.has(s)?`<a href="club/${s}/">${LANG==="en"?"Club page ":"Clubpagina "}${c.naam}</a>`:""}
+function clubLink(c){const s=slugClub(c.naam);return CLUBPAG.has(s)?`<a href="club/${s}/">${T("Clubpagina ","Club page ","Página del club ","Vereinsseite ")}${c.naam}</a>`:""}
 """
 
 
@@ -852,11 +882,11 @@ def patch_index_donker(s):
 INDEX_EXTRA_JS = r"""function favs(){try{return JSON.parse(localStorage.getItem("fts_fav")||"[]")}catch(e){return []}}
 function favSet(a){try{localStorage.setItem("fts_fav",JSON.stringify(a))}catch(e){}}
 function favOk(k){const c=document.getElementById("fFav");return !(c&&c.checked)||favs().indexOf(k)>=0}
-function favKnop(k){const a=favs().indexOf(k)>=0;return `<button type="button" class="fav${a?" aan":""}" data-fav="${k}" data-ev="favoriet_klik" data-club="${k}" aria-pressed="${a}" title="${LANG==="en"?"Follow this club":"Volg deze club"}">${a?"\u2605":"\u2606"}</button>`}
+function favKnop(k){const a=favs().indexOf(k)>=0;return `<button type="button" class="fav${a?" aan":""}" data-fav="${k}" data-ev="favoriet_klik" data-club="${k}" aria-pressed="${a}" title="${T("Volg deze club","Follow this club","Seguir este club","Diesem Verein folgen")}">${a?"\u2605":"\u2606"}</button>`}
 const FB_MAIL="__MAIL__";
-function fbLink(c,w){if(!FB_MAIL)return "";const t=c.naam+" \u2013 "+w.tegen+" ("+w.aftrap.slice(0,10)+")";const en=LANG==="en";
-  const sub=(en?"Something wrong: ":"Klopt niet: ")+t, body=(en?"What is wrong?\n\n\n(Match: ":"Wat klopt er niet?\n\n\n(Wedstrijd: ")+t+")";
-  return `<a class="fb" data-ev="klopt_niet_klik" data-club="${w.club}" href="mailto:${FB_MAIL}?subject=${encodeURIComponent(sub)}&body=${encodeURIComponent(body)}">${en?"Something wrong?":"Klopt dit niet?"}</a>`}
+function fbLink(c,w){if(!FB_MAIL)return "";const t=c.naam+" \u2013 "+w.tegen+" ("+w.aftrap.slice(0,10)+")";
+  const sub=T("Klopt niet: ","Something wrong: ","Hay un error: ","Stimmt nicht: ")+t, body=T("Wat klopt er niet?\n\n\n(Wedstrijd: ","What is wrong?\n\n\n(Match: ","¿Qué no es correcto?\n\n\n(Partido: ","Was stimmt nicht?\n\n\n(Spiel: ")+t+")";
+  return `<a class="fb" data-ev="klopt_niet_klik" data-club="${w.club}" href="mailto:${FB_MAIL}?subject=${encodeURIComponent(sub)}&body=${encodeURIComponent(body)}">${T("Klopt dit niet?","Something wrong?","¿Hay algún error?","Stimmt etwas nicht?")}</a>`}
 const LIMIET=30;/*EXTRA*/
 """
 INDEX_EXTRA_CSS = ".fav{background:none;border:0;font-size:1.15rem;line-height:1;cursor:pointer;color:var(--mute);margin-left:8px;padding:0 2px;vertical-align:middle}.fav.aan{color:var(--accent)}.fav:hover{color:var(--accent)}.meer{text-align:center;margin:18px 0}.meer button{font:inherit;font-weight:600;padding:10px 22px;border-radius:10px;border:2px solid var(--ink);background:var(--card);color:var(--ink);cursor:pointer}.foot a.fb{color:var(--mute);font-size:.85rem}"
@@ -870,8 +900,8 @@ def patch_index_extra(s, taal, mail):
         ("${wedKop(c,r.w,af)}</div>", "${wedKop(c,r.w,af)}${favKnop(r.w.club)}</div>"),
         ("${clubLink(c)}</div></div>", "${clubLink(c)}${fbLink(c,r.w)}</div></div>"),
         ("  rijen.forEach(r=>{\n    const c=CLUBS[r.w.club]", "  (window.fts_alles?rijen:rijen.slice(0,LIMIET)).forEach(r=>{\n    const c=CLUBS[r.w.club]"),
-        ("  if(!html) html=", "  const fc0=document.getElementById(\"fFav\");\n  if(rijen.length>LIMIET&&!window.fts_alles) html+=`<p class=\"meer\"><button type=\"button\" id=\"meer\">${LANG===\"en\"?\"Show more\":\"Toon meer\"} (${rijen.length-LIMIET})</button></p>`;\n"
-         "  if(!html&&fc0&&fc0.checked&&!favs().length) html=`<p class=\"empty\">${LANG===\"en\"?\"You have not picked any clubs yet. Tap the star next to a match to follow a club.\":\"Je hebt nog geen clubs gekozen. Klik op de ster bij een wedstrijd om een club te volgen.\"}</p>`;\n  if(!html) html="),
+        ("  if(!html) html=", "  const fc0=document.getElementById(\"fFav\");\n  if(rijen.length>LIMIET&&!window.fts_alles) html+=`<p class=\"meer\"><button type=\"button\" id=\"meer\">${T(\"Toon meer\",\"Show more\",\"Mostrar más\",\"Mehr anzeigen\")} (${rijen.length-LIMIET})</button></p>`;\n"
+         "  if(!html&&fc0&&fc0.checked&&!favs().length) html=`<p class=\"empty\">${T(\"Je hebt nog geen clubs gekozen. Klik op de ster bij een wedstrijd om een club te volgen.\",\"You have not picked any clubs yet. Tap the star next to a match to follow a club.\",\"Todavía no has elegido ningún club. Toca la estrella junto a un partido para seguir a un club.\",\"Du hast noch keine Vereine gewählt. Tippe auf den Stern neben einem Spiel, um einem Verein zu folgen.\")}</p>`;\n  if(!html) html="),
         ("  $(\"list\").innerHTML=html;", "  $(\"list\").innerHTML=html;\n  const mb=$(\"meer\");if(mb)mb.onclick=()=>{window.fts_alles=true;toon()};\n"
          "  document.querySelectorAll(\".fav\").forEach(b=>b.onclick=()=>{const k=b.dataset.fav,a=favs(),i=a.indexOf(k);if(i>=0)a.splice(i,1);else a.push(k);favSet(a);toon()});"),
         ("WEDSTRIJDEN.filter(w=>CLUBS[w.club]&&", "WEDSTRIJDEN.filter(w=>CLUBS[w.club]&&favOk(w.club)&&"),
@@ -1034,6 +1064,12 @@ def contact_html():
 
 def tekstpagina_over(aantal_clubs, aantal_wedstrijden, bijgewerkt, waarom_md):
     nm = e(CFG["sitenaam"])
+    if TAAL in ("es", "de"):
+        if TAAL == "es":
+            waarom = ("<h2>¿Por qué esta web?</h2>" + mini_markdown(waarom_md)) if waarom_md.strip() else ""
+        else:
+            waarom = ("<h2>Warum diese Seite?</h2>" + mini_markdown(waarom_md)) if waarom_md.strip() else ""
+        return teksten_pagina.over(TAAL, nm, aantal_clubs, aantal_wedstrijden, e(datum(bijgewerkt, False)), waarom, bool(CFG.get("tips")), contact_html())
     if TAAL == "nl":
         waarom = ("<h2>Waarom deze site?</h2>" + mini_markdown(waarom_md)) if waarom_md.strip() else ""
         tips = '<p>Hulp nodig bij het kopen van kaarten? Lees onze <a href="../tips/">tips voor het kopen van wedstrijdkaarten</a>.</p>' if CFG.get("tips") else ""
@@ -1121,6 +1157,10 @@ def _privacy_basis(bijgewerkt):
 
 def tekstpagina_privacy(bijgewerkt):
     """Privacyverklaring, met een alinea over affiliate-links als er P1-links op de site staan."""
+    if TAAL in ("es", "de"):
+        cookies = '<a href="#" onclick="window.cookieInstellingen&&cookieInstellingen();return false">{}</a>'
+        return teksten_pagina.privacy(TAAL, e(CFG["sitenaam"]), e(CFG.get("beheerder") or ""), contact_html(), e(datum(bijgewerkt, False)),
+                                      e(teksten_pagina.bewaar(TAAL, CFG.get("bewaartermijn"))), cookies, bool(CFG.get("meldingen_url")), bool(P1.get("com")))
     tekst = _tekstpagina_privacy_meldingen(bijgewerkt)
     if not P1.get("nl" if TAAL == "nl" else "com"):
         return tekst
@@ -1194,7 +1234,7 @@ def laad_tips(taal):
                       "beschrijving": beschrijving, "volgorde": volgorde, "tekst": tekst})
     uniek = {}
     for t in lijst:  # twee bestanden met dezelfde slug: het bestand met -en in de naam wint (handig bij het uploaden van Engelse versies)
-        if t["slug"] not in uniek or t["stem"].endswith("-en"):
+        if t["slug"] not in uniek or t["stem"].endswith(("-en", "-es", "-de")):
             uniek[t["slug"]] = t
     lijst = list(uniek.values())
     lijst.sort(key=lambda x: (x["volgorde"], x["titel"]))
@@ -1204,8 +1244,8 @@ def laad_tips(taal):
 def verhaal_voor(k, naam, taal):
     namen = []
     for sleutel in (k, slug(naam)):
-        if taal == "en":
-            namen.append(f"{sleutel}-en")  # Engelse bestanden mogen <sleutel>-en.md heten; dat is onderscheidend bij het uploaden
+        if taal != "nl":
+            namen.append(f"{sleutel}-{taal}")  # vertaalde bestanden mogen <sleutel>-en.md, -es.md of -de.md heten; dat is onderscheidend bij het uploaden
         namen.append(sleutel)
     for bestand in namen:
         meta, tekst = lees_verhaal(ROOT / MAPPEN[taal]["clubs"] / f"{bestand}.md")
@@ -1215,7 +1255,8 @@ def verhaal_voor(k, naam, taal):
 
 
 # Teksten op de hoofdpagina die voor de Engelse versie worden vervangen (de rest staat in het script van index.html)
-INDEX_EN = [
+INDEX_VERT = {}
+INDEX_VERT['en'] = [
     ('<html lang="nl">', '<html lang="en">'),
     ("<h1>Wanneer gaan de tickets in de verkoop?</h1>", "<h1>When do tickets go on sale?</h1>"),
     ("Per wedstrijd zie je onder elkaar wanneer de verkoop start voor elke doelgroep. Filter hieronder op competitie, club of datum.",
@@ -1227,6 +1268,30 @@ INDEX_EN = [
     ('Wedstrijd tussen <input type="date" id="fVan" aria-label="Vanaf datum"> en <input type="date" id="fTot" aria-label="Tot en met datum">',
      'Match between <input type="date" id="fVan" aria-label="From date"> and <input type="date" id="fTot" aria-label="Until date">'),
 ]
+
+
+def _index_vert(taal, h1, intro, comp_aria, alle_comp, club_aria, alle_clubs, gestart, mijn, tussen, van_aria, en_, tot_aria):
+    return [
+        ('<html lang="nl">', f'<html lang="{taal}">'),
+        ("<h1>Wanneer gaan de tickets in de verkoop?</h1>", f"<h1>{h1}</h1>"),
+        ("Per wedstrijd zie je onder elkaar wanneer de verkoop start voor elke doelgroep. Filter hieronder op competitie, club of datum.", intro),
+        ('aria-label="Competitie"><option value="">Alle competities</option>', f'aria-label="{comp_aria}"><option value="">{alle_comp}</option>'),
+        ('aria-label="Club"><option value="">Alle clubs</option>', f'aria-label="{club_aria}"><option value="">{alle_clubs}</option>'),
+        (" Toon al gestarte verkoop", f" {gestart}"),
+        (" Alleen mijn clubs</label>", f" {mijn}</label>"),
+        ('Wedstrijd tussen <input type="date" id="fVan" aria-label="Vanaf datum"> en <input type="date" id="fTot" aria-label="Tot en met datum">',
+         f'{tussen} <input type="date" id="fVan" aria-label="{van_aria}"> {en_} <input type="date" id="fTot" aria-label="{tot_aria}">'),
+    ]
+
+
+INDEX_VERT["es"] = _index_vert("es", "¿Cuándo salen a la venta las entradas?",
+                               "De cada partido ves, una debajo de otra, las fechas en que empieza la venta para cada público. Filtra abajo por competición, club o fecha. Las horas se muestran en tu propia zona horaria.",
+                               "Competición", "Todas las competiciones", "Club", "Todos los clubes", "Mostrar ventas ya iniciadas", "Solo mis clubes",
+                               "Partido entre el", "Desde la fecha", "y el", "Hasta la fecha")
+INDEX_VERT["de"] = _index_vert("de", "Wann gehen die Tickets in den Verkauf?",
+                               "Zu jedem Spiel siehst du untereinander, wann der Verkauf für jede Zielgruppe startet. Filtere unten nach Wettbewerb, Verein oder Datum. Die Zeiten werden in deiner eigenen Zeitzone angezeigt.",
+                               "Wettbewerb", "Alle Wettbewerbe", "Verein", "Alle Vereine", "Bereits gestartete Verkäufe anzeigen", "Nur meine Vereine",
+                               "Spiel zwischen dem", "Ab Datum", "und dem", "Bis Datum")
 
 
 LOS_WOORDEN = {"fc", "afc", "ac", "as", "sc", "ssc", "us", "ss", "cf", "cfc", "rcd", "ud", "ca", "1", "04", "05", "1907", "vfb", "vfl", "sv", "rb", "fsv", "tsg", "calcio", "bayer", "borussia", "real"}
@@ -1250,7 +1315,9 @@ def lees_notities():
             continue
         nl = delen[3]
         en = delen[4] if len(delen) > 4 and delen[4] else ""
-        uit.setdefault((slug(delen[0]), slug(delen[1]), delen[2]), {"nl": nl, "en": en})
+        es = delen[5] if len(delen) > 5 and delen[5] else ""
+        de = delen[6] if len(delen) > 6 and delen[6] else ""
+        uit.setdefault((slug(delen[0]), slug(delen[1]), delen[2]), {"nl": nl, "en": en, "es": es, "de": de})
     return uit
 
 
@@ -1278,7 +1345,7 @@ def ontlink_clubs(html_tekst, geldig, prefix):
 
 
 
-def bouw_nieuws(taal, ander, data, toekomst, clubs, slugs, mijn_tips, schrijf, vandaag, sitenaam):
+def bouw_nieuws(taal, data, toekomst, clubs, slugs, mijn_tips, schrijf, vandaag, sitenaam):
     notities = lees_notities()
     nl_stad = {}
     for f in (ROOT / "clubs_info").glob("*.md"):
@@ -1446,7 +1513,7 @@ def bouw_nieuws(taal, ander, data, toekomst, clubs, slugs, mijn_tips, schrijf, v
     van_t, tot_t = datum(vd.isoformat(), False), datum(t7.isoformat(), False)
     # --- actuele pagina's
     pad = pad_van(taal, "verkoop")
-    alt = pad_van(ander, "verkoop")
+    alt = {t_: pad_van(t_, "verkoop") for t_ in TALEN if t_ != taal}
     pre = prefix_van(pad)
     if verkoop7:
         n_cl = len({x["k"] for x in verkoop7})
@@ -1466,7 +1533,7 @@ def bouw_nieuws(taal, ander, data, toekomst, clubs, slugs, mijn_tips, schrijf, v
     schrijf(pad, pagina(tr("vk_titel", site=sitenaam), tr("vk_beschr"), pad, inhoud, "", "", "nieuws", alt_pad=alt))
 
     pad = pad_van(taal, "gespeeld")
-    alt = pad_van(ander, "gespeeld")
+    alt = {t_: pad_van(t_, "gespeeld") for t_ in TALEN if t_ != taal}
     pre = prefix_van(pad)
     if wed7:
         n_cl = len({x["k"] for x in wed7})
@@ -1499,7 +1566,7 @@ def bouw_nieuws(taal, ander, data, toekomst, clubs, slugs, mijn_tips, schrijf, v
             if not items:
                 continue
             pad = pad_van(taal, soort, j, wk)
-            alt = pad_van(ander, soort, j, wk)
+            alt = {t_: pad_van(t_, soort, j, wk) for t_ in TALEN if t_ != taal}
             pre = prefix_van(pad)
             van_s, tot_s = datum(mon.isoformat(), False), datum(zon.isoformat(), False)
             actueel = pad_van(taal, soort)
@@ -1512,7 +1579,7 @@ def bouw_nieuws(taal, ander, data, toekomst, clubs, slugs, mijn_tips, schrijf, v
 
     # --- overzichtspagina van het nieuws
     pad = tr("nieuws_pad") + "/"
-    alt = TXT[ander]["nieuws_pad"] + "/"
+    alt = {t_: TXT[t_]["nieuws_pad"] + "/" for t_ in TALEN if t_ != taal}
     pre = prefix_van(pad)
     kaarten = "".join(f'<div class="kaart"><b><a href="{pre}{pad_van(taal, s_)}">{e(tr(t_).replace(" | {site}", ""))}</a></b><div class="mute">{e(tr(b_))}</div></div>'
                       for s_, t_, b_ in (("verkoop", "vk_titel", "vk_beschr"), ("gespeeld", "gp_titel", "gp_beschr")))
@@ -1533,7 +1600,7 @@ def bouw_nieuws(taal, ander, data, toekomst, clubs, slugs, mijn_tips, schrijf, v
     def kort(d):
         dt = aware(d)
         dag = DAGEN[TAAL][dt.weekday()]
-        uit = f"{dag[:2] if TAAL == 'nl' else dag[:3].capitalize()} {dt.day} {MAANDEN[TAAL][dt.month - 1][:3]}"
+        uit = f"{dag[:2] if TAAL in ('nl', 'de') else dag[:3].capitalize()} {dt.day} {MAANDEN[TAAL][dt.month - 1][:3]}"
         return lt_mark("k", dt.isoformat(), f"{uit} {dt:%H:%M}") if len(d) > 10 else uit
 
     def hn_rij(tijd, it, extra):
@@ -1572,7 +1639,7 @@ def bouw_nieuws(taal, ander, data, toekomst, clubs, slugs, mijn_tips, schrijf, v
 
 
 
-RANG_PAD = {"nl": "kaarten-krijgen/", "en": "getting-tickets/"}
+RANG_PAD = {"nl": "kaarten-krijgen/", "en": "getting-tickets/", "es": "conseguir-entradas/", "de": "karten-bekommen/"}
 STAT = {}   # club -> verkoopstatistieken uit data.json + archief (taalonafhankelijk, gevuld in main)
 
 
@@ -1647,8 +1714,7 @@ def bouw_taal(taal, data, tips, index_bron, vandaag, bijgewerkt):
     """Bouw alle pagina's van een taal. Nederlands komt in de hoofdmap, Engels in en/."""
     global TAAL
     TAAL = taal
-    UIT = ROOT if taal == "nl" else ROOT / "en"
-    ander = "en" if taal == "nl" else "nl"
+    UIT = ROOT if taal == "nl" else ROOT / taal
     sitenaam = CFG["sitenaam"]
     CFG["tips"] = bool(tips[taal])
     schatting = data.get("SCHATTING", {})
@@ -1719,7 +1785,7 @@ def bouw_taal(taal, data, tips, index_bron, vandaag, bijgewerkt):
         sc = schatting.get(k)
         if sc and sc["n"] >= 2:
             antwoord += tr("ant_schatting", naam=naam, mediaan=sc["mediaan"], n=sc["n"])
-        ics_naam = "kaartverkoop.ics" if taal == "nl" else "ticket-sales.ics"
+        ics_naam = {"nl": "kaartverkoop.ics", "en": "ticket-sales.ics", "es": "venta-entradas.ics", "de": "kartenverkauf.ics"}[taal]
         ics_pad = f"club/{slugs[k]}/"
         ics_url = f"{basis_taal()}/{ics_pad}"
         ics_tekst, ics_n = maak_ics(k, naam, toekomst[k], ics_url)
@@ -1889,27 +1955,27 @@ def bouw_taal(taal, data, tips, index_bron, vandaag, bijgewerkt):
         faq = [(tr("rang_faq_q1"), tr("rang_faq_a1", lijst=top)), (tr("rang_faq_q2"), tr("rang_faq_a2"))]
         inhoud += faq_html(faq)
         pad = RANG_PAD[taal]
-        alt = RANG_PAD[ander]
+        alt = {t_: RANG_PAD[t_] for t_ in TALEN if t_ != taal}
         schrijf(pad, pagina(tr("rang_titel", site=sitenaam), tr("rang_beschr"), pad, inhoud,
                             seo_ld(f"{basis_taal()}/{pad}", tr("rang_titel", site=sitenaam), vandaag.date().isoformat(), faq), nav_html("../"), "clubs", alt_pad=alt))
 
     # ---------- tips voor het kopen van kaarten
     mijn_tips = tips[taal]
-    stems_ander = {x["stem"]: x["slug"] for x in tips[ander]}
+    stems_ander = {t_: {x["stem"]: x["slug"] for x in tips[t_]} for t_ in TALEN if t_ != taal}
     if mijn_tips:
         def tips_nav(prefix, huidig=""):
             return (f'<h2>{tr("tips_meer")}</h2><ul>' + "".join(f'<li><a href="{prefix}tips/{x["slug"]}/">{e(x["titel"])}</a></li>' for x in mijn_tips if x["slug"] != huidig) + "</ul>")
         intro = (f"<h1>{tr('tips_h1')}</h1><p>{tr('tips_intro')}</p>"
                  + "".join(f'<div class="kaart"><b><a href="{x["slug"]}/">{e(x["titel"])}</a></b><div class="mute">{e(x["beschrijving"])}</div></div>' for x in mijn_tips))
-        schrijf("tips/", pagina(tr("tips_titel", site=sitenaam), tr("tips_beschr"), "tips/", intro, "", "", "tips", alt_pad="tips/" if tips[ander] else None))
+        schrijf("tips/", pagina(tr("tips_titel", site=sitenaam), tr("tips_beschr"), "tips/", intro, "", "", "tips", alt_pad={t_: "tips/" for t_ in TALEN if t_ != taal and tips[t_]} or None))
         for x in mijn_tips:
             pad = f"tips/{x['slug']}/"
-            alt = f"tips/{stems_ander[x['stem']]}/" if x["stem"] in stems_ander else None
-            inhoud = f"<h1>{e(x['titel'])}</h1>" + ontlink_clubs(mini_markdown(x["tekst"]), set(slugs.values()), "/club/" if taal == "nl" else "/en/club/")
+            alt = {t_: f"tips/{stems_ander[t_][x['stem']]}/" for t_ in stems_ander if x["stem"] in stems_ander[t_]} or None
+            inhoud = f"<h1>{e(x['titel'])}</h1>" + ontlink_clubs(mini_markdown(x["tekst"]), set(slugs.values()), "/club/" if taal == "nl" else f"/{taal}/club/")
             schrijf(pad, pagina(f"{x['titel']} | {sitenaam}", x["beschrijving"], pad, inhoud, "", tips_nav("../../", x["slug"]), "tips", alt_pad=alt))
 
     # ---------- nieuws: deze week in de verkoop en deze week gespeeld
-    nieuws_home = bouw_nieuws(taal, ander, data, toekomst, clubs, slugs, mijn_tips, schrijf, vandaag, sitenaam)
+    nieuws_home = bouw_nieuws(taal, data, toekomst, clubs, slugs, mijn_tips, schrijf, vandaag, sitenaam)
 
     # ---------- Over en Privacy
     aantal_w = sum(len(v) for v in toekomst.values())
@@ -1956,8 +2022,8 @@ def bouw_taal(taal, data, tips, index_bron, vandaag, bijgewerkt):
             s = re.sub(r"<!--NIEUWS-->.*?<!--/NIEUWS-->", lambda m: nblok, s, flags=re.S)
         else:
             s = s.replace('<div class="filters">', nblok + '<div class="filters">', 1)
-        if taal == "en":
-            for nl_tekst, en_tekst in INDEX_EN:
+        if taal != "nl":
+            for nl_tekst, en_tekst in INDEX_VERT[taal]:
                 if nl_tekst not in s:
                     print("LET OP: tekst niet gevonden op de hoofdpagina:", nl_tekst[:60])
                 s = s.replace(nl_tekst, en_tekst, 1)
@@ -1978,7 +2044,7 @@ def schrijf_sitemap(lms):
         state = {}
     nieuw_state = {}
     for taal, pad, alt in PAGINAS:
-        url = basis + ("/en/" if taal == "en" else "/") + pad
+        url = basis + "/" + taalmap(taal) + pad
         if url in gezien:
             continue
         gezien.add(url)
@@ -1988,10 +2054,13 @@ def schrijf_sitemap(lms):
         nieuw_state[url] = {"h": h, "lm": lm}
         extra = ""
         if alt is not None:
-            nl = f"{basis}/{pad if taal == 'nl' else alt}"
-            en = f"{basis}/en/{alt if taal == 'nl' else pad}"
-            extra = (f'<xhtml:link rel="alternate" hreflang="nl" href="{e(nl)}"/><xhtml:link rel="alternate" hreflang="en" href="{e(en)}"/>'
-                     f'<xhtml:link rel="alternate" hreflang="x-default" href="{e(nl)}"/>')
+            versies = {taal: pad}
+            for t_ in TALEN:
+                if t_ != taal and alt_voor(alt, t_) is not None:
+                    versies[t_] = alt_voor(alt, t_)
+            adres = {t_: f"{basis}/{taalmap(t_)}{pd_}" for t_, pd_ in versies.items()}
+            extra = "".join(f'<xhtml:link rel="alternate" hreflang="{t_}" href="{e(adres[t_])}"/>' for t_ in TALEN if t_ in adres)
+            extra += f'<xhtml:link rel="alternate" hreflang="x-default" href="{e(adres.get("nl") or adres[taal])}"/>'
         regels.append(f"<url><loc>{e(url)}</loc><lastmod>{lm}</lastmod>{extra}</url>\n")
     (ROOT / "sitemap_state.json").write_text(json.dumps(nieuw_state, separators=(",", ":"), sort_keys=True), encoding="utf-8")
     (ROOT / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" '
@@ -2013,7 +2082,7 @@ def schrijf_llms(data, bijgewerkt):
     comps = sorted({w["comp"] for w in data["WEDSTRIJDEN"]})
     tekst = f"""# {nm}
 
-> {nm} laat zien wanneer de kaartverkoop begint voor thuiswedstrijden van voetbalclubs, per doelgroep (seizoenkaarthouders, leden, vrije verkoop). Gratis, in het Nederlands en Engels. / {nm} shows when ticket sales start for football clubs' home matches, per audience (season ticket holders, members, general sale). Free, in Dutch and English.
+> {nm} laat zien wanneer de kaartverkoop begint voor thuiswedstrijden van voetbalclubs, per doelgroep (seizoenkaarthouders, leden, vrije verkoop). Gratis, in het Nederlands, Engels, Spaans en Duits. / {nm} shows when ticket sales start for football clubs' home matches, per audience (season ticket holders, members, general sale). Free, in Dutch and English.
 
 Gegevens komen van de officiële clubsites en worden dagelijks automatisch gecontroleerd; elke pagina toont de controledatum en een bronlink. We verkopen zelf geen tickets: koop altijd bij de officiële ticketsite van de club.
 Data comes from official club sites and is checked automatically every day; each page shows the check date and a source link. We do not sell tickets ourselves: always buy from the club's official ticket site.
@@ -2021,8 +2090,8 @@ Data comes from official club sites and is checked automatically every day; each
 Laatste gegevenswijziging / last data change: {bijgewerkt}
 
 ## Pagina's / Pages
-- [Alle clubs (NL)]({basis}/club/) · [All clubs (EN)]({basis}/en/club/)
-- [Nieuws (NL)]({basis}/nieuws/) · [News (EN)]({basis}/en/nieuws/)
+- [Alle clubs (NL)]({basis}/club/) · [All clubs (EN)]({basis}/en/club/) · [Todos los clubes (ES)]({basis}/es/club/) · [Alle Vereine (DE)]({basis}/de/club/)
+- [Nieuws (NL)]({basis}/nieuws/) · [News (EN)]({basis}/en/news/) · [Noticias (ES)]({basis}/es/noticias/) · [Aktuell (DE)]({basis}/de/aktuell/)
 - [Tips (NL)]({basis}/tips/) · [Tips (EN)]({basis}/en/tips/)
 - [Over deze site]({basis}/over/) · [About]({basis}/en/over/)
 - Clubpagina: {basis}/club/<club>/ (EN: {basis}/en/club/<club>/): verkoopmomenten per thuiswedstrijd + veelgestelde vragen / sale dates per home match + FAQ
@@ -2073,15 +2142,23 @@ def main():
             print(f"{nieuw_og} deelplaatjes gemaakt in de map og/")
     except Exception as fout:  # noqa: BLE001
         print(f"LET OP: deelplaatjes niet gemaakt ({str(fout).splitlines()[0][:120]})")
-    data_en = vertaal.vertaal_data(data)
-    (ROOT / "data_en.json").write_text(json.dumps(data_en, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
-    tips = {"nl": laad_tips("nl"), "en": laad_tips("en")}
+    data_talen = {"nl": data}
+    for t_ in TALEN[1:]:
+        data_talen[t_] = vertaal.vertaal_data(data, t_)
+        (ROOT / f"data_{t_}.json").write_text(json.dumps(data_talen[t_], ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+    tips = {t_: laad_tips(t_) for t_ in TALEN}
     n_clubs = n_comp = 0
-    for taal, d in (("nl", data), ("en", data_en)):
+    for taal in TALEN:
+        d = data_talen[taal]
         n_clubs, n_comp = bouw_taal(taal, d, tips, index_bron, vandaag, bijgewerkt)
     aantal = schrijf_sitemap(datetime.date.fromisoformat(bijgewerkt).isoformat())
     schrijf_llms(data, bijgewerkt)
-    print(f"{aantal} pagina's gebouwd in twee talen ({n_clubs} clubs, {n_comp} competities waarvan een deel genoeg wedstrijden heeft)")
+    print(f"{aantal} pagina's gebouwd in {len(TALEN)} talen ({n_clubs} clubs, {n_comp} competities waarvan een deel genoeg wedstrijden heeft)")
+    import vertaal_meer
+    if vertaal_meer.NIET_VERTAALD:
+        print("NOG NIET IN HET SPAANS/DUITS (blijft Engels; voeg toe aan scripts/vertaal_meer.py):")
+        for x in sorted(vertaal_meer.NIET_VERTAALD):
+            print("  -", x[:160])
     if vertaal.ONBEKEND:
         print("NIET VERTAALD (voeg toe aan scripts/vertaal.py):")
         for x in sorted(vertaal.ONBEKEND):
