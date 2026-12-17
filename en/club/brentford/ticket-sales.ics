@@ -25,4 +25,40 @@ DESCRIPTION:Ticket sale Brentford – Hull City: General sale (up to six ti
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
+BEGIN:VEVENT
+UID:brentford-2027-01-18-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20261217T140000Z
+DTEND:20261217T141500Z
+SUMMARY:Ticket sale Brentford – Brighton And Hove Albion: All my bees mem
+ bers (+2 extra tickets)
+DESCRIPTION:All my bees members (+2 extra tickets). Brentford – Brighton 
+ And Hove Albion (Premier League\, Monday 18 January 2027 at 21:00). https:
+ //footballticketscout.com/en/club/brentford/
+URL:https://footballticketscout.com/en/club/brentford/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ticket sale Brentford – Brighton And Hove Albion: All my bees
+  members (+2 extra tickets)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:brentford-2027-01-18-seizoen-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270115T140000Z
+DTEND:20270115T141500Z
+SUMMARY:Ticket sale Brentford – Brighton And Hove Albion: Season ticket h
+ olders (+2 extra tickets)
+DESCRIPTION:Season ticket holders (+2 extra tickets). Brentford – Brighto
+ n And Hove Albion (Premier League\, Monday 18 January 2027 at 21:00). http
+ s://footballticketscout.com/en/club/brentford/
+URL:https://footballticketscout.com/en/club/brentford/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ticket sale Brentford – Brighton And Hove Albion: Season tick
+ et holders (+2 extra tickets)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
 END:VCALENDAR

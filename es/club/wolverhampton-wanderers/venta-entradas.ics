@@ -1,0 +1,183 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Football Ticket Scout//NL
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Venta de entradas Wolverhampton Wanderers
+X-WR-TIMEZONE:Europe/Amsterdam
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:wolves-2027-01-16-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20261222T090000Z
+DTEND:20261222T091500Z
+SUMMARY:Venta de entradas Wolverhampton Wanderers – Burnley: Socios
+DESCRIPTION:Socios. Wolverhampton Wanderers – Burnley (Championship\, sá
+ bado 16 enero 2027 a las 13:30). https://footballticketscout.com/es/club/w
+ olverhampton-wanderers/
+URL:https://footballticketscout.com/es/club/wolverhampton-wanderers/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Venta de entradas Wolverhampton Wanderers – Burnley: Socios
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wolves-2027-01-27-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270105T090000Z
+DTEND:20270105T091500Z
+SUMMARY:Venta de entradas Wolverhampton Wanderers – Bristol City: Socios
+DESCRIPTION:Socios. Wolverhampton Wanderers – Bristol City (Championship\
+ , miércoles 27 enero 2027 a las 20:45). https://footballticketscout.com/e
+ s/club/wolverhampton-wanderers/
+URL:https://footballticketscout.com/es/club/wolverhampton-wanderers/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Venta de entradas Wolverhampton Wanderers – Bristol City: Soc
+ ios
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wolves-2027-01-30-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270105T090000Z
+DTEND:20270105T091500Z
+SUMMARY:Venta de entradas Wolverhampton Wanderers – Wrexham AFC: Socios
+DESCRIPTION:Socios. Wolverhampton Wanderers – Wrexham AFC (Championship\,
+  sábado 30 enero 2027 a las 13:30). https://footballticketscout.com/es/cl
+ ub/wolverhampton-wanderers/
+URL:https://footballticketscout.com/es/club/wolverhampton-wanderers/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Venta de entradas Wolverhampton Wanderers – Wrexham AFC: Soci
+ os
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wolves-2027-02-13-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270119T090000Z
+DTEND:20270119T091500Z
+SUMMARY:Venta de entradas Wolverhampton Wanderers – Sheffield United: Soc
+ ios
+DESCRIPTION:Socios. Wolverhampton Wanderers – Sheffield United (Champions
+ hip\, sábado 13 febrero 2027 a las 16:00). https://footballticketscout.co
+ m/es/club/wolverhampton-wanderers/
+URL:https://footballticketscout.com/es/club/wolverhampton-wanderers/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Venta de entradas Wolverhampton Wanderers – Sheffield United:
+  Socios
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wolves-2027-02-27-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270202T090000Z
+DTEND:20270202T091500Z
+SUMMARY:Venta de entradas Wolverhampton Wanderers – Middlesbrough: Socios
+DESCRIPTION:Socios. Wolverhampton Wanderers – Middlesbrough (Championship
+ \, sábado 27 febrero 2027 a las 16:00). https://footballticketscout.com/e
+ s/club/wolverhampton-wanderers/
+URL:https://footballticketscout.com/es/club/wolverhampton-wanderers/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Venta de entradas Wolverhampton Wanderers – Middlesbrough: So
+ cios
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wolves-2027-03-03-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270202T090000Z
+DTEND:20270202T091500Z
+SUMMARY:Venta de entradas Wolverhampton Wanderers – Preston North End: So
+ cios
+DESCRIPTION:Socios. Wolverhampton Wanderers – Preston North End (Champion
+ ship\, miércoles 3 marzo 2027 a las 20:45). https://footballticketscout.c
+ om/es/club/wolverhampton-wanderers/
+URL:https://footballticketscout.com/es/club/wolverhampton-wanderers/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Venta de entradas Wolverhampton Wanderers – Preston North End
+ : Socios
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wolves-2027-03-13-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270216T090000Z
+DTEND:20270216T091500Z
+SUMMARY:Venta de entradas Wolverhampton Wanderers – Lincoln City: Socios
+DESCRIPTION:Socios. Wolverhampton Wanderers – Lincoln City (Championship\
+ , sábado 13 marzo 2027 a las 16:00). https://footballticketscout.com/es/c
+ lub/wolverhampton-wanderers/
+URL:https://footballticketscout.com/es/club/wolverhampton-wanderers/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Venta de entradas Wolverhampton Wanderers – Lincoln City: Soc
+ ios
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wolves-2027-04-03-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270309T090000Z
+DTEND:20270309T091500Z
+SUMMARY:Venta de entradas Wolverhampton Wanderers – Norwich City: Socios
+DESCRIPTION:Socios. Wolverhampton Wanderers – Norwich City (Championship\
+ , sábado 3 abril 2027 a las 17:00). https://footballticketscout.com/es/cl
+ ub/wolverhampton-wanderers/
+URL:https://footballticketscout.com/es/club/wolverhampton-wanderers/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Venta de entradas Wolverhampton Wanderers – Norwich City: Soc
+ ios
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wolves-2027-04-20-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270323T090000Z
+DTEND:20270323T091500Z
+SUMMARY:Venta de entradas Wolverhampton Wanderers – West Ham United: Soci
+ os
+DESCRIPTION:Socios. Wolverhampton Wanderers – West Ham United (Championsh
+ ip\, martes 20 abril 2027 a las 21:45). https://footballticketscout.com/es
+ /club/wolverhampton-wanderers/
+URL:https://footballticketscout.com/es/club/wolverhampton-wanderers/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Venta de entradas Wolverhampton Wanderers – West Ham United: 
+ Socios
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wolves-2027-04-24-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270330T080000Z
+DTEND:20270330T081500Z
+SUMMARY:Venta de entradas Wolverhampton Wanderers – Queens Park Rangers: 
+ Socios
+DESCRIPTION:Socios. Wolverhampton Wanderers – Queens Park Rangers (Champi
+ onship\, sábado 24 abril 2027 a las 17:00). https://footballticketscout.c
+ om/es/club/wolverhampton-wanderers/
+URL:https://footballticketscout.com/es/club/wolverhampton-wanderers/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Venta de entradas Wolverhampton Wanderers – Queens Park Range
+ rs: Socios
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

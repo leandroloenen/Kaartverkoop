@@ -1,0 +1,244 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Football Ticket Scout//NL
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Venta de entradas Werder Bremen
+X-WR-TIMEZONE:Europe/Amsterdam
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:werder-bremen-2027-02-05-lid-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20261221T093000Z
+DTEND:20261221T094500Z
+SUMMARY:Venta de entradas Werder Bremen – FC Köln: Se cierra el plazo de
+  pedido para socios
+DESCRIPTION:Se cierra el plazo de pedido para socios. Werder Bremen – FC 
+ Köln (Bundesliga\, viernes 5 febrero 2027). https://footballticketscout.c
+ om/es/club/werder-bremen/
+URL:https://footballticketscout.com/es/club/werder-bremen/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Venta de entradas Werder Bremen – FC Köln: Se cierra el plaz
+ o de pedido para socios
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:werder-bremen-2027-02-19-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270111T093000Z
+DTEND:20270111T094500Z
+SUMMARY:Venta de entradas Werder Bremen – Borussia Dortmund: Se abre el p
+ lazo de pedido para socios
+DESCRIPTION:Se abre el plazo de pedido para socios. Werder Bremen – Borus
+ sia Dortmund (Bundesliga\, viernes 19 febrero 2027). https://footballticke
+ tscout.com/es/club/werder-bremen/
+URL:https://footballticketscout.com/es/club/werder-bremen/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Venta de entradas Werder Bremen – Borussia Dortmund: Se abre 
+ el plazo de pedido para socios
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:werder-bremen-2027-02-19-lid-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270118T093000Z
+DTEND:20270118T094500Z
+SUMMARY:Venta de entradas Werder Bremen – Borussia Dortmund: Se cierra el
+  plazo de pedido para socios
+DESCRIPTION:Se cierra el plazo de pedido para socios. Werder Bremen – Bor
+ ussia Dortmund (Bundesliga\, viernes 19 febrero 2027). https://footballtic
+ ketscout.com/es/club/werder-bremen/
+URL:https://footballticketscout.com/es/club/werder-bremen/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Venta de entradas Werder Bremen – Borussia Dortmund: Se cierr
+ a el plazo de pedido para socios
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:werder-bremen-2027-03-02-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270118T093000Z
+DTEND:20270118T094500Z
+SUMMARY:Venta de entradas Werder Bremen – 1. FSV Mainz 05: Se abre el pla
+ zo de pedido para socios
+DESCRIPTION:Se abre el plazo de pedido para socios. Werder Bremen – 1. FS
+ V Mainz 05 (Bundesliga\, martes 2 marzo 2027). https://footballticketscout
+ .com/es/club/werder-bremen/
+URL:https://footballticketscout.com/es/club/werder-bremen/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Venta de entradas Werder Bremen – 1. FSV Mainz 05: Se abre el
+  plazo de pedido para socios
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:werder-bremen-2027-03-02-lid-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270125T093000Z
+DTEND:20270125T094500Z
+SUMMARY:Venta de entradas Werder Bremen – 1. FSV Mainz 05: Se cierra el p
+ lazo de pedido para socios
+DESCRIPTION:Se cierra el plazo de pedido para socios. Werder Bremen – 1. 
+ FSV Mainz 05 (Bundesliga\, martes 2 marzo 2027). https://footballticketsco
+ ut.com/es/club/werder-bremen/
+URL:https://footballticketscout.com/es/club/werder-bremen/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Venta de entradas Werder Bremen – 1. FSV Mainz 05: Se cierra 
+ el plazo de pedido para socios
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:werder-bremen-2027-03-12-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270125T093000Z
+DTEND:20270125T094500Z
+SUMMARY:Venta de entradas Werder Bremen – VfB Stuttgart: Se abre el plazo
+  de pedido para socios
+DESCRIPTION:Se abre el plazo de pedido para socios. Werder Bremen – VfB S
+ tuttgart (Bundesliga\, viernes 12 marzo 2027). https://footballticketscout
+ .com/es/club/werder-bremen/
+URL:https://footballticketscout.com/es/club/werder-bremen/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Venta de entradas Werder Bremen – VfB Stuttgart: Se abre el p
+ lazo de pedido para socios
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:werder-bremen-2027-03-12-lid-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270201T093000Z
+DTEND:20270201T094500Z
+SUMMARY:Venta de entradas Werder Bremen – VfB Stuttgart: Se cierra el pla
+ zo de pedido para socios
+DESCRIPTION:Se cierra el plazo de pedido para socios. Werder Bremen – VfB
+  Stuttgart (Bundesliga\, viernes 12 marzo 2027). https://footballticketsco
+ ut.com/es/club/werder-bremen/
+URL:https://footballticketscout.com/es/club/werder-bremen/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Venta de entradas Werder Bremen – VfB Stuttgart: Se cierra el
+  plazo de pedido para socios
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:werder-bremen-2027-04-09-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270208T093000Z
+DTEND:20270208T094500Z
+SUMMARY:Venta de entradas Werder Bremen – Eintracht Frankfurt: Se abre el
+  plazo de pedido para socios
+DESCRIPTION:Se abre el plazo de pedido para socios. Werder Bremen – Eintr
+ acht Frankfurt (Bundesliga\, viernes 9 abril 2027). https://footballticket
+ scout.com/es/club/werder-bremen/
+URL:https://footballticketscout.com/es/club/werder-bremen/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Venta de entradas Werder Bremen – Eintracht Frankfurt: Se abr
+ e el plazo de pedido para socios
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:werder-bremen-2027-04-09-lid-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270215T093000Z
+DTEND:20270215T094500Z
+SUMMARY:Venta de entradas Werder Bremen – Eintracht Frankfurt: Se cierra 
+ el plazo de pedido para socios
+DESCRIPTION:Se cierra el plazo de pedido para socios. Werder Bremen – Ein
+ tracht Frankfurt (Bundesliga\, viernes 9 abril 2027). https://footballtick
+ etscout.com/es/club/werder-bremen/
+URL:https://footballticketscout.com/es/club/werder-bremen/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Venta de entradas Werder Bremen – Eintracht Frankfurt: Se cie
+ rra el plazo de pedido para socios
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:werder-bremen-2027-04-23-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270222T093000Z
+DTEND:20270222T094500Z
+SUMMARY:Venta de entradas Werder Bremen – FC Bayern München: Se abre el 
+ plazo de pedido para socios
+DESCRIPTION:Se abre el plazo de pedido para socios. Werder Bremen – FC Ba
+ yern München (Bundesliga\, viernes 23 abril 2027). https://footballticket
+ scout.com/es/club/werder-bremen/
+URL:https://footballticketscout.com/es/club/werder-bremen/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Venta de entradas Werder Bremen – FC Bayern München: Se abre
+  el plazo de pedido para socios
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:werder-bremen-2027-04-23-lid-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270301T093000Z
+DTEND:20270301T094500Z
+SUMMARY:Venta de entradas Werder Bremen – FC Bayern München: Se cierra e
+ l plazo de pedido para socios
+DESCRIPTION:Se cierra el plazo de pedido para socios. Werder Bremen – FC 
+ Bayern München (Bundesliga\, viernes 23 abril 2027). https://footballtick
+ etscout.com/es/club/werder-bremen/
+URL:https://footballticketscout.com/es/club/werder-bremen/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Venta de entradas Werder Bremen – FC Bayern München: Se cier
+ ra el plazo de pedido para socios
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:werder-bremen-2027-05-14-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270308T093000Z
+DTEND:20270308T094500Z
+SUMMARY:Venta de entradas Werder Bremen – FC Schalke 04: Se abre el plazo
+  de pedido para socios
+DESCRIPTION:Se abre el plazo de pedido para socios. Werder Bremen – FC Sc
+ halke 04 (Bundesliga\, viernes 14 mayo 2027). https://footballticketscout.
+ com/es/club/werder-bremen/
+URL:https://footballticketscout.com/es/club/werder-bremen/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Venta de entradas Werder Bremen – FC Schalke 04: Se abre el p
+ lazo de pedido para socios
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:werder-bremen-2027-05-14-lid-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270315T093000Z
+DTEND:20270315T094500Z
+SUMMARY:Venta de entradas Werder Bremen – FC Schalke 04: Se cierra el pla
+ zo de pedido para socios
+DESCRIPTION:Se cierra el plazo de pedido para socios. Werder Bremen – FC 
+ Schalke 04 (Bundesliga\, viernes 14 mayo 2027). https://footballticketscou
+ t.com/es/club/werder-bremen/
+URL:https://footballticketscout.com/es/club/werder-bremen/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Venta de entradas Werder Bremen – FC Schalke 04: Se cierra el
+  plazo de pedido para socios
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

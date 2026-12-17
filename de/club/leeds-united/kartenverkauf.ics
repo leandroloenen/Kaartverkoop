@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Football Ticket Scout//NL
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Kartenverkauf Leeds United
+X-WR-TIMEZONE:Europe/Amsterdam
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:leeds-2027-01-06-lid-2@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20261217T100000Z
+DTEND:20261217T101500Z
+SUMMARY:Kartenverkauf Leeds United – Manchester City: Phase 3: ballot ope
+ ns for all Mitglieder
+DESCRIPTION:Phase 3: ballot opens for all Mitglieder. Leeds United – Manc
+ hester City (Premier League\, Mittwoch 6 Januar 2027 um 21:15). https://fo
+ otballticketscout.com/de/club/leeds-united/
+URL:https://footballticketscout.com/de/club/leeds-united/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kartenverkauf Leeds United – Manchester City: Phase 3: ballot
+  opens for all Mitglieder
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

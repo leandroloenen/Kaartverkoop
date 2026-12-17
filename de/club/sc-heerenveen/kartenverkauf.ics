@@ -1,0 +1,44 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Football Ticket Scout//NL
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Kartenverkauf SC Heerenveen
+X-WR-TIMEZONE:Europe/Amsterdam
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:heerenveen-2027-01-15-vrij-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20261218T120000Z
+DTEND:20261218T121500Z
+SUMMARY:Kartenverkauf SC Heerenveen – Sparta Rotterdam: Verkaufsstart (Zi
+ elgruppe nicht angegeben)
+DESCRIPTION:Verkaufsstart (Zielgruppe nicht angegeben). SC Heerenveen – S
+ parta Rotterdam (Eredivisie\, Freitag 15 Januar 2027 um 20:00). https://fo
+ otballticketscout.com/de/club/sc-heerenveen/
+URL:https://footballticketscout.com/de/club/sc-heerenveen/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kartenverkauf SC Heerenveen – Sparta Rotterdam: Verkaufsstart
+  (Zielgruppe nicht angegeben)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:heerenveen-2027-01-31-seizoen-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270108T120000Z
+DTEND:20270108T121500Z
+SUMMARY:Kartenverkauf SC Heerenveen – Ajax: Dauerkarteninhaber (SCC)
+DESCRIPTION:Dauerkarteninhaber (SCC). SC Heerenveen – Ajax (Eredivisie\, 
+ Sonntag 31 Januar 2027 um 12:15). https://footballticketscout.com/de/club/
+ sc-heerenveen/
+URL:https://footballticketscout.com/de/club/sc-heerenveen/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kartenverkauf SC Heerenveen – Ajax: Dauerkarteninhaber (SCC)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

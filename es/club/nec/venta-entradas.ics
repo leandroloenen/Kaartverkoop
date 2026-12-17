@@ -1,0 +1,46 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Football Ticket Scout//NL
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Venta de entradas N.E.C.
+X-WR-TIMEZONE:Europe/Amsterdam
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:nec-2027-01-10-clubkaart-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20261221T110000Z
+DTEND:20261221T111500Z
+SUMMARY:Venta de entradas N.E.C. – SC Cambuur: Titulares de carnet del cl
+ ub (de temporada)
+DESCRIPTION:Titulares de carnet del club (de temporada). N.E.C. – SC Camb
+ uur (Eredivisie\, domingo 10 enero 2027 a las 12:15). https://footballtick
+ etscout.com/es/club/nec/
+URL:https://footballticketscout.com/es/club/nec/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Venta de entradas N.E.C. – SC Cambuur: Titulares de carnet de
+ l club (de temporada)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:nec-2027-01-24-clubkaart-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270104T110000Z
+DTEND:20270104T111500Z
+SUMMARY:Venta de entradas N.E.C. – Willem II: Titulares de carnet del clu
+ b (de temporada)
+DESCRIPTION:Titulares de carnet del club (de temporada). N.E.C. – Willem 
+ II (Eredivisie\, domingo 24 enero 2027 a las 14:30). https://footballticke
+ tscout.com/es/club/nec/
+URL:https://footballticketscout.com/es/club/nec/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Venta de entradas N.E.C. – Willem II: Titulares de carnet del
+  club (de temporada)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

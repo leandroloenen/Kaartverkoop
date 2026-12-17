@@ -1,0 +1,322 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Football Ticket Scout//NL
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Venta de entradas Crystal Palace
+X-WR-TIMEZONE:Europe/Amsterdam
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:crystal-palace-2027-01-23-lid-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:Venta de entradas Crystal Palace – Tottenham Hotspur: Otros socio
+ s y abonados
+DESCRIPTION:Otros socios y abonados. Crystal Palace – Tottenham Hotspur (
+ Premier League\, sábado 23 enero 2027). https://footballticketscout.com/e
+ s/club/crystal-palace/
+URL:https://footballticketscout.com/es/club/crystal-palace/
+END:VEVENT
+BEGIN:VEVENT
+UID:crystal-palace-2027-01-23-lid-2@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:Venta de entradas Crystal Palace – Tottenham Hotspur: Entradas de
+  invitado para socios y abonados
+DESCRIPTION:Entradas de invitado para socios y abonados. Crystal Palace –
+  Tottenham Hotspur (Premier League\, sábado 23 enero 2027). https://footb
+ allticketscout.com/es/club/crystal-palace/
+URL:https://footballticketscout.com/es/club/crystal-palace/
+END:VEVENT
+BEGIN:VEVENT
+UID:crystal-palace-2027-02-06-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Venta de entradas Crystal Palace – Coventry City: Gold Members y 
+ titulares de Season Ticket+ (prioridad)
+DESCRIPTION:Gold Members y titulares de Season Ticket+ (prioridad). Crystal
+  Palace – Coventry City (Premier League\, sábado 6 febrero 2027). https
+ ://footballticketscout.com/es/club/crystal-palace/
+URL:https://footballticketscout.com/es/club/crystal-palace/
+END:VEVENT
+BEGIN:VEVENT
+UID:crystal-palace-2027-02-06-lid-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:Venta de entradas Crystal Palace – Coventry City: Otros socios y 
+ abonados
+DESCRIPTION:Otros socios y abonados. Crystal Palace – Coventry City (Prem
+ ier League\, sábado 6 febrero 2027). https://footballticketscout.com/es/c
+ lub/crystal-palace/
+URL:https://footballticketscout.com/es/club/crystal-palace/
+END:VEVENT
+BEGIN:VEVENT
+UID:crystal-palace-2027-02-06-lid-2@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:Venta de entradas Crystal Palace – Coventry City: Entradas de inv
+ itado para socios y abonados
+DESCRIPTION:Entradas de invitado para socios y abonados. Crystal Palace –
+  Coventry City (Premier League\, sábado 6 febrero 2027). https://football
+ ticketscout.com/es/club/crystal-palace/
+URL:https://footballticketscout.com/es/club/crystal-palace/
+END:VEVENT
+BEGIN:VEVENT
+UID:crystal-palace-2027-02-10-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Venta de entradas Crystal Palace – Brentford: Gold Members y titu
+ lares de Season Ticket+ (prioridad)
+DESCRIPTION:Gold Members y titulares de Season Ticket+ (prioridad). Crystal
+  Palace – Brentford (Premier League\, miércoles 10 febrero 2027). https
+ ://footballticketscout.com/es/club/crystal-palace/
+URL:https://footballticketscout.com/es/club/crystal-palace/
+END:VEVENT
+BEGIN:VEVENT
+UID:crystal-palace-2027-02-10-lid-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:Venta de entradas Crystal Palace – Brentford: Otros socios y abon
+ ados
+DESCRIPTION:Otros socios y abonados. Crystal Palace – Brentford (Premier 
+ League\, miércoles 10 febrero 2027). https://footballticketscout.com/es/c
+ lub/crystal-palace/
+URL:https://footballticketscout.com/es/club/crystal-palace/
+END:VEVENT
+BEGIN:VEVENT
+UID:crystal-palace-2027-02-10-lid-2@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:Venta de entradas Crystal Palace – Brentford: Entradas de invitad
+ o para socios y abonados
+DESCRIPTION:Entradas de invitado para socios y abonados. Crystal Palace –
+  Brentford (Premier League\, miércoles 10 febrero 2027). https://football
+ ticketscout.com/es/club/crystal-palace/
+URL:https://footballticketscout.com/es/club/crystal-palace/
+END:VEVENT
+BEGIN:VEVENT
+UID:crystal-palace-2027-02-27-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Venta de entradas Crystal Palace – Sunderland: Gold Members y tit
+ ulares de Season Ticket+ (prioridad)
+DESCRIPTION:Gold Members y titulares de Season Ticket+ (prioridad). Crystal
+  Palace – Sunderland (Premier League\, sábado 27 febrero 2027). https:/
+ /footballticketscout.com/es/club/crystal-palace/
+URL:https://footballticketscout.com/es/club/crystal-palace/
+END:VEVENT
+BEGIN:VEVENT
+UID:crystal-palace-2027-02-27-lid-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:Venta de entradas Crystal Palace – Sunderland: Otros socios y abo
+ nados
+DESCRIPTION:Otros socios y abonados. Crystal Palace – Sunderland (Premier
+  League\, sábado 27 febrero 2027). https://footballticketscout.com/es/clu
+ b/crystal-palace/
+URL:https://footballticketscout.com/es/club/crystal-palace/
+END:VEVENT
+BEGIN:VEVENT
+UID:crystal-palace-2027-02-27-lid-2@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:Venta de entradas Crystal Palace – Sunderland: Entradas de invita
+ do para socios y abonados
+DESCRIPTION:Entradas de invitado para socios y abonados. Crystal Palace –
+  Sunderland (Premier League\, sábado 27 febrero 2027). https://footballti
+ cketscout.com/es/club/crystal-palace/
+URL:https://footballticketscout.com/es/club/crystal-palace/
+END:VEVENT
+BEGIN:VEVENT
+UID:crystal-palace-2027-03-13-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Venta de entradas Crystal Palace – Fulham: Gold Members y titular
+ es de Season Ticket+ (prioridad)
+DESCRIPTION:Gold Members y titulares de Season Ticket+ (prioridad). Crystal
+  Palace – Fulham (Premier League\, sábado 13 marzo 2027). https://footb
+ allticketscout.com/es/club/crystal-palace/
+URL:https://footballticketscout.com/es/club/crystal-palace/
+END:VEVENT
+BEGIN:VEVENT
+UID:crystal-palace-2027-03-13-lid-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270205
+SUMMARY:Venta de entradas Crystal Palace – Fulham: Otros socios y abonado
+ s
+DESCRIPTION:Otros socios y abonados. Crystal Palace – Fulham (Premier Lea
+ gue\, sábado 13 marzo 2027). https://footballticketscout.com/es/club/crys
+ tal-palace/
+URL:https://footballticketscout.com/es/club/crystal-palace/
+END:VEVENT
+BEGIN:VEVENT
+UID:crystal-palace-2027-03-13-lid-2@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270210
+SUMMARY:Venta de entradas Crystal Palace – Fulham: Entradas de invitado p
+ ara socios y abonados
+DESCRIPTION:Entradas de invitado para socios y abonados. Crystal Palace –
+  Fulham (Premier League\, sábado 13 marzo 2027). https://footballticketsc
+ out.com/es/club/crystal-palace/
+URL:https://footballticketscout.com/es/club/crystal-palace/
+END:VEVENT
+BEGIN:VEVENT
+UID:crystal-palace-2027-04-10-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:Venta de entradas Crystal Palace – Everton: Gold Members y titula
+ res de Season Ticket+ (prioridad)
+DESCRIPTION:Gold Members y titulares de Season Ticket+ (prioridad). Crystal
+  Palace – Everton (Premier League\, sábado 10 abril 2027). https://foot
+ ballticketscout.com/es/club/crystal-palace/
+URL:https://footballticketscout.com/es/club/crystal-palace/
+END:VEVENT
+BEGIN:VEVENT
+UID:crystal-palace-2027-04-10-lid-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270305
+SUMMARY:Venta de entradas Crystal Palace – Everton: Otros socios y abonad
+ os
+DESCRIPTION:Otros socios y abonados. Crystal Palace – Everton (Premier Le
+ ague\, sábado 10 abril 2027). https://footballticketscout.com/es/club/cry
+ stal-palace/
+URL:https://footballticketscout.com/es/club/crystal-palace/
+END:VEVENT
+BEGIN:VEVENT
+UID:crystal-palace-2027-04-10-lid-2@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270310
+SUMMARY:Venta de entradas Crystal Palace – Everton: Entradas de invitado 
+ para socios y abonados
+DESCRIPTION:Entradas de invitado para socios y abonados. Crystal Palace –
+  Everton (Premier League\, sábado 10 abril 2027). https://footballtickets
+ cout.com/es/club/crystal-palace/
+URL:https://footballticketscout.com/es/club/crystal-palace/
+END:VEVENT
+BEGIN:VEVENT
+UID:crystal-palace-2027-05-01-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270329
+DTEND;VALUE=DATE:20270330
+SUMMARY:Venta de entradas Crystal Palace – Aston Villa: Gold Members y ti
+ tulares de Season Ticket+ (prioridad)
+DESCRIPTION:Gold Members y titulares de Season Ticket+ (prioridad). Crystal
+  Palace – Aston Villa (Premier League\, sábado 1 mayo 2027). https://fo
+ otballticketscout.com/es/club/crystal-palace/
+URL:https://footballticketscout.com/es/club/crystal-palace/
+END:VEVENT
+BEGIN:VEVENT
+UID:crystal-palace-2027-05-01-lid-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:Venta de entradas Crystal Palace – Aston Villa: Otros socios y ab
+ onados
+DESCRIPTION:Otros socios y abonados. Crystal Palace – Aston Villa (Premie
+ r League\, sábado 1 mayo 2027). https://footballticketscout.com/es/club/c
+ rystal-palace/
+URL:https://footballticketscout.com/es/club/crystal-palace/
+END:VEVENT
+BEGIN:VEVENT
+UID:crystal-palace-2027-05-01-lid-2@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270406
+DTEND;VALUE=DATE:20270407
+SUMMARY:Venta de entradas Crystal Palace – Aston Villa: Entradas de invit
+ ado para socios y abonados
+DESCRIPTION:Entradas de invitado para socios y abonados. Crystal Palace –
+  Aston Villa (Premier League\, sábado 1 mayo 2027). https://footballticke
+ tscout.com/es/club/crystal-palace/
+URL:https://footballticketscout.com/es/club/crystal-palace/
+END:VEVENT
+BEGIN:VEVENT
+UID:crystal-palace-2027-05-15-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270412
+DTEND;VALUE=DATE:20270413
+SUMMARY:Venta de entradas Crystal Palace – Brighton & Hove Albion: Gold M
+ embers y titulares de Season Ticket+ (prioridad)
+DESCRIPTION:Gold Members y titulares de Season Ticket+ (prioridad). Crystal
+  Palace – Brighton & Hove Albion (Premier League\, sábado 15 mayo 2027)
+ . https://footballticketscout.com/es/club/crystal-palace/
+URL:https://footballticketscout.com/es/club/crystal-palace/
+END:VEVENT
+BEGIN:VEVENT
+UID:crystal-palace-2027-05-15-lid-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270416
+SUMMARY:Venta de entradas Crystal Palace – Brighton & Hove Albion: Otros 
+ socios y abonados
+DESCRIPTION:Otros socios y abonados. Crystal Palace – Brighton & Hove Alb
+ ion (Premier League\, sábado 15 mayo 2027). https://footballticketscout.c
+ om/es/club/crystal-palace/
+URL:https://footballticketscout.com/es/club/crystal-palace/
+END:VEVENT
+BEGIN:VEVENT
+UID:crystal-palace-2027-05-15-lid-2@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270420
+DTEND;VALUE=DATE:20270421
+SUMMARY:Venta de entradas Crystal Palace – Brighton & Hove Albion: Entrad
+ as de invitado para socios y abonados
+DESCRIPTION:Entradas de invitado para socios y abonados. Crystal Palace –
+  Brighton & Hove Albion (Premier League\, sábado 15 mayo 2027). https://f
+ ootballticketscout.com/es/club/crystal-palace/
+URL:https://footballticketscout.com/es/club/crystal-palace/
+END:VEVENT
+BEGIN:VEVENT
+UID:crystal-palace-2027-05-30-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270412
+DTEND;VALUE=DATE:20270413
+SUMMARY:Venta de entradas Crystal Palace – Leeds United: Gold Members y t
+ itulares de Season Ticket+ (prioridad)
+DESCRIPTION:Gold Members y titulares de Season Ticket+ (prioridad). Crystal
+  Palace – Leeds United (Premier League\, domingo 30 mayo 2027). https://
+ footballticketscout.com/es/club/crystal-palace/
+URL:https://footballticketscout.com/es/club/crystal-palace/
+END:VEVENT
+BEGIN:VEVENT
+UID:crystal-palace-2027-05-30-lid-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270416
+SUMMARY:Venta de entradas Crystal Palace – Leeds United: Otros socios y a
+ bonados
+DESCRIPTION:Otros socios y abonados. Crystal Palace – Leeds United (Premi
+ er League\, domingo 30 mayo 2027). https://footballticketscout.com/es/club
+ /crystal-palace/
+URL:https://footballticketscout.com/es/club/crystal-palace/
+END:VEVENT
+BEGIN:VEVENT
+UID:crystal-palace-2027-05-30-lid-2@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270420
+DTEND;VALUE=DATE:20270421
+SUMMARY:Venta de entradas Crystal Palace – Leeds United: Entradas de invi
+ tado para socios y abonados
+DESCRIPTION:Entradas de invitado para socios y abonados. Crystal Palace –
+  Leeds United (Premier League\, domingo 30 mayo 2027). https://footballtic
+ ketscout.com/es/club/crystal-palace/
+URL:https://footballticketscout.com/es/club/crystal-palace/
+END:VEVENT
+END:VCALENDAR

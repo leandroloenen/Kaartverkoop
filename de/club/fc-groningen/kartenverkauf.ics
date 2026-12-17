@@ -1,0 +1,43 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Football Ticket Scout//NL
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Kartenverkauf FC Groningen
+X-WR-TIMEZONE:Europe/Amsterdam
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:groningen-2027-01-31-clubkaart-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20261230T090000Z
+DTEND:20261230T091500Z
+SUMMARY:Kartenverkauf FC Groningen – N.E.C.: Inhaber der (Dauer-)Vereinsk
+ arte\, 2 pro Inhaber
+DESCRIPTION:Inhaber der (Dauer-)Vereinskarte\, 2 pro Inhaber. FC Groningen 
+ – N.E.C. (Eredivisie\, Sonntag 31 Januar 2027). https://footballticketsc
+ out.com/de/club/fc-groningen/
+URL:https://footballticketscout.com/de/club/fc-groningen/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kartenverkauf FC Groningen – N.E.C.: Inhaber der (Dauer-)Vere
+ inskarte\, 2 pro Inhaber
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:groningen-2027-01-31-vrij-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270106T090000Z
+DTEND:20270106T091500Z
+SUMMARY:Kartenverkauf FC Groningen – N.E.C.: Freier Verkauf
+DESCRIPTION:Freier Verkauf. FC Groningen – N.E.C. (Eredivisie\, Sonntag 3
+ 1 Januar 2027). https://footballticketscout.com/de/club/fc-groningen/
+URL:https://footballticketscout.com/de/club/fc-groningen/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kartenverkauf FC Groningen – N.E.C.: Freier Verkauf
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

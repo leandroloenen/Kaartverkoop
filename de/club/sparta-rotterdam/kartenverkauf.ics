@@ -1,0 +1,44 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Football Ticket Scout//NL
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Kartenverkauf Sparta Rotterdam
+X-WR-TIMEZONE:Europe/Amsterdam
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:sparta-2027-01-30-clubkaart-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20261223T100000Z
+DTEND:20261223T101500Z
+SUMMARY:Kartenverkauf Sparta Rotterdam – Telstar: Inhaber der (Dauer-)Ver
+ einskarte
+DESCRIPTION:Inhaber der (Dauer-)Vereinskarte. Sparta Rotterdam – Telstar 
+ (Eredivisie\, Samstag 30 Januar 2027 um 16:30). https://footballticketscou
+ t.com/de/club/sparta-rotterdam/
+URL:https://footballticketscout.com/de/club/sparta-rotterdam/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kartenverkauf Sparta Rotterdam – Telstar: Inhaber der (Dauer-
+ )Vereinskarte
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sparta-2027-01-30-vrij-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20261223T100000Z
+DTEND:20261223T101500Z
+SUMMARY:Kartenverkauf Sparta Rotterdam – Telstar: Freier Verkauf
+DESCRIPTION:Freier Verkauf. Sparta Rotterdam – Telstar (Eredivisie\, Sams
+ tag 30 Januar 2027 um 16:30). https://footballticketscout.com/de/club/spar
+ ta-rotterdam/
+URL:https://footballticketscout.com/de/club/sparta-rotterdam/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kartenverkauf Sparta Rotterdam – Telstar: Freier Verkauf
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

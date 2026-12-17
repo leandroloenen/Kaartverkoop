@@ -1,0 +1,44 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Football Ticket Scout//NL
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Kartenverkauf Middlesbrough
+X-WR-TIMEZONE:Europe/Amsterdam
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:middlesbrough-2026-12-29-vrij-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20261217T100000Z
+DTEND:20261217T101500Z
+SUMMARY:Kartenverkauf Middlesbrough – Bolton Wanderers: Freier Verkauf
+DESCRIPTION:Freier Verkauf. Middlesbrough – Bolton Wanderers (Championshi
+ p\, Dienstag 29 Dezember 2026 um 20:45). https://footballticketscout.com/d
+ e/club/middlesbrough/
+URL:https://footballticketscout.com/de/club/middlesbrough/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kartenverkauf Middlesbrough – Bolton Wanderers: Freier Verkau
+ f
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:middlesbrough-2027-01-01-vrij-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20261217T100000Z
+DTEND:20261217T101500Z
+SUMMARY:Kartenverkauf Middlesbrough – Preston North End: Freier Verkauf
+DESCRIPTION:Freier Verkauf. Middlesbrough – Preston North End (Championsh
+ ip\, Freitag 1 Januar 2027 um 16:00). https://footballticketscout.com/de/c
+ lub/middlesbrough/
+URL:https://footballticketscout.com/de/club/middlesbrough/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kartenverkauf Middlesbrough – Preston North End: Freier Verka
+ uf
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

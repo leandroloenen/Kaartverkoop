@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Football Ticket Scout//NL
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Kartenverkauf Feyenoord
+X-WR-TIMEZONE:Europe/Amsterdam
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:feyenoord-2027-01-27-seizoen-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:Kartenverkauf Feyenoord – RB Leipzig: Dauerkarteninhaber (SCC)
+DESCRIPTION:Dauerkarteninhaber (SCC). Feyenoord – RB Leipzig (Champions L
+ eague\, Mittwoch 27 Januar 2027 um 21:00). https://footballticketscout.com
+ /de/club/feyenoord/
+URL:https://footballticketscout.com/de/club/feyenoord/
+END:VEVENT
+END:VCALENDAR

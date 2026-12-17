@@ -1,0 +1,64 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Football Ticket Scout//NL
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Venta de entradas Nottingham Forest
+X-WR-TIMEZONE:Europe/Amsterdam
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:forest-2027-01-24-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20261221T100000Z
+DTEND:20261221T101500Z
+SUMMARY:Venta de entradas Nottingham Forest – AFC Bournemouth: MyForest P
+ ro socios
+DESCRIPTION:MyForest Pro socios. Nottingham Forest – AFC Bournemouth (Pre
+ mier League\, domingo 24 enero 2027 a las 15:00). https://footballticketsc
+ out.com/es/club/nottingham-forest/
+URL:https://footballticketscout.com/es/club/nottingham-forest/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Venta de entradas Nottingham Forest – AFC Bournemouth: MyFore
+ st Pro socios
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:forest-2027-01-24-lid-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20261222T100000Z
+DTEND:20261222T101500Z
+SUMMARY:Venta de entradas Nottingham Forest – AFC Bournemouth: MyForest P
+ lus socios
+DESCRIPTION:MyForest Plus socios. Nottingham Forest – AFC Bournemouth (Pr
+ emier League\, domingo 24 enero 2027 a las 15:00). https://footballtickets
+ cout.com/es/club/nottingham-forest/
+URL:https://footballticketscout.com/es/club/nottingham-forest/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Venta de entradas Nottingham Forest – AFC Bournemouth: MyFore
+ st Plus socios
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:forest-2027-01-24-lid-2@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20261223T100000Z
+DTEND:20261223T101500Z
+SUMMARY:Venta de entradas Nottingham Forest – AFC Bournemouth: MyForest C
+ ore socios\, Junior Reds\, International Reds
+DESCRIPTION:MyForest Core socios\, Junior Reds\, International Reds. Nottin
+ gham Forest – AFC Bournemouth (Premier League\, domingo 24 enero 2027 a 
+ las 15:00). https://footballticketscout.com/es/club/nottingham-forest/
+URL:https://footballticketscout.com/es/club/nottingham-forest/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Venta de entradas Nottingham Forest – AFC Bournemouth: MyFore
+ st Core socios\, Junior Reds\, International Reds
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

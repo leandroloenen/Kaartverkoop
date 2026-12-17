@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Football Ticket Scout//NL
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Kartenverkauf RB Leipzig
+X-WR-TIMEZONE:Europe/Amsterdam
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:leipzig-2027-02-13-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:Kartenverkauf RB Leipzig – Bayer 04 Leverkusen: Vorverkauf (Zielg
+ ruppe nicht angegeben)
+DESCRIPTION:Vorverkauf (Zielgruppe nicht angegeben). RB Leipzig – Bayer 0
+ 4 Leverkusen (Bundesliga\, Samstag 13 Februar 2027). https://footballticke
+ tscout.com/de/club/rb-leipzig/
+URL:https://footballticketscout.com/de/club/rb-leipzig/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Football Ticket Scout//NL
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Venta de entradas 1. FSV Mainz 05
+X-WR-TIMEZONE:Europe/Amsterdam
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:mainz-2026-12-19-vrij-2@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20261217T090000Z
+DTEND:20261217T091500Z
+SUMMARY:Venta de entradas 1. FSV Mainz 05 – 1. FC Köln: Freier Verkauf (
+ max. 4 entradas)
+DESCRIPTION:Freier Verkauf (max. 4 entradas). 1. FSV Mainz 05 – 1. FC Kö
+ ln (Bundesliga\, sábado 19 diciembre 2026 a las 15:30). https://footballt
+ icketscout.com/es/club/1-fsv-mainz-05/
+URL:https://footballticketscout.com/es/club/1-fsv-mainz-05/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Venta de entradas 1. FSV Mainz 05 – 1. FC Köln: Freier Verka
+ uf (max. 4 entradas)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

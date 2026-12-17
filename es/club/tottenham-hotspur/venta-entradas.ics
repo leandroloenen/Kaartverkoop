@@ -1,0 +1,226 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Football Ticket Scout//NL
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Venta de entradas Tottenham Hotspur
+X-WR-TIMEZONE:Europe/Amsterdam
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:tottenham-2027-02-27-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270118T100000Z
+DTEND:20270118T101500Z
+SUMMARY:Venta de entradas Tottenham Hotspur – Liverpool: One Hotspur+ (so
+ cios) - 10.00 hora del Reino Unido
+DESCRIPTION:One Hotspur+ (socios) - 10.00 hora del Reino Unido. Tottenham H
+ otspur – Liverpool (Premier League\, sábado 27 febrero 2027 a las 16:00
+ ). https://footballticketscout.com/es/club/tottenham-hotspur/
+URL:https://footballticketscout.com/es/club/tottenham-hotspur/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Venta de entradas Tottenham Hotspur – Liverpool: One Hotspur+
+  (socios) - 10.00 hora del Reino Unido
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tottenham-2027-02-27-lid-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270119T100000Z
+DTEND:20270119T101500Z
+SUMMARY:Venta de entradas Tottenham Hotspur – Liverpool: One Hotspur (soc
+ ios) - 10.00 hora del Reino Unido
+DESCRIPTION:One Hotspur (socios) - 10.00 hora del Reino Unido. Tottenham Ho
+ tspur – Liverpool (Premier League\, sábado 27 febrero 2027 a las 16:00)
+ . https://footballticketscout.com/es/club/tottenham-hotspur/
+URL:https://footballticketscout.com/es/club/tottenham-hotspur/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Venta de entradas Tottenham Hotspur – Liverpool: One Hotspur 
+ (socios) - 10.00 hora del Reino Unido
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tottenham-2027-03-13-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270118T100000Z
+DTEND:20270118T101500Z
+SUMMARY:Venta de entradas Tottenham Hotspur – Nottingham Forest: One Hots
+ pur+ (socios) - 10.00 hora del Reino Unido
+DESCRIPTION:One Hotspur+ (socios) - 10.00 hora del Reino Unido. Tottenham H
+ otspur – Nottingham Forest (Premier League\, sábado 13 marzo 2027 a las
+  16:00). https://footballticketscout.com/es/club/tottenham-hotspur/
+URL:https://footballticketscout.com/es/club/tottenham-hotspur/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Venta de entradas Tottenham Hotspur – Nottingham Forest: One 
+ Hotspur+ (socios) - 10.00 hora del Reino Unido
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tottenham-2027-03-13-lid-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270119T100000Z
+DTEND:20270119T101500Z
+SUMMARY:Venta de entradas Tottenham Hotspur – Nottingham Forest: One Hots
+ pur (socios) - 10.00 hora del Reino Unido
+DESCRIPTION:One Hotspur (socios) - 10.00 hora del Reino Unido. Tottenham Ho
+ tspur – Nottingham Forest (Premier League\, sábado 13 marzo 2027 a las 
+ 16:00). https://footballticketscout.com/es/club/tottenham-hotspur/
+URL:https://footballticketscout.com/es/club/tottenham-hotspur/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Venta de entradas Tottenham Hotspur – Nottingham Forest: One 
+ Hotspur (socios) - 10.00 hora del Reino Unido
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tottenham-2027-04-10-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270118T100000Z
+DTEND:20270118T101500Z
+SUMMARY:Venta de entradas Tottenham Hotspur – Brentford: One Hotspur+ (so
+ cios) - 10.00 hora del Reino Unido
+DESCRIPTION:One Hotspur+ (socios) - 10.00 hora del Reino Unido. Tottenham H
+ otspur – Brentford (Premier League\, sábado 10 abril 2027 a las 15:00).
+  https://footballticketscout.com/es/club/tottenham-hotspur/
+URL:https://footballticketscout.com/es/club/tottenham-hotspur/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Venta de entradas Tottenham Hotspur – Brentford: One Hotspur+
+  (socios) - 10.00 hora del Reino Unido
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tottenham-2027-04-10-lid-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270119T100000Z
+DTEND:20270119T101500Z
+SUMMARY:Venta de entradas Tottenham Hotspur – Brentford: One Hotspur (soc
+ ios) - 10.00 hora del Reino Unido
+DESCRIPTION:One Hotspur (socios) - 10.00 hora del Reino Unido. Tottenham Ho
+ tspur – Brentford (Premier League\, sábado 10 abril 2027 a las 15:00). 
+ https://footballticketscout.com/es/club/tottenham-hotspur/
+URL:https://footballticketscout.com/es/club/tottenham-hotspur/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Venta de entradas Tottenham Hotspur – Brentford: One Hotspur 
+ (socios) - 10.00 hora del Reino Unido
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tottenham-2027-04-24-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270308T100000Z
+DTEND:20270308T101500Z
+SUMMARY:Venta de entradas Tottenham Hotspur – Hull City: One Hotspur+ (so
+ cios) - 10.00 hora del Reino Unido
+DESCRIPTION:One Hotspur+ (socios) - 10.00 hora del Reino Unido. Tottenham H
+ otspur – Hull City (Premier League\, sábado 24 abril 2027 a las 15:00).
+  https://footballticketscout.com/es/club/tottenham-hotspur/
+URL:https://footballticketscout.com/es/club/tottenham-hotspur/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Venta de entradas Tottenham Hotspur – Hull City: One Hotspur+
+  (socios) - 10.00 hora del Reino Unido
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tottenham-2027-04-24-lid-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270309T100000Z
+DTEND:20270309T101500Z
+SUMMARY:Venta de entradas Tottenham Hotspur – Hull City: One Hotspur (soc
+ ios) - 10.00 hora del Reino Unido
+DESCRIPTION:One Hotspur (socios) - 10.00 hora del Reino Unido. Tottenham Ho
+ tspur – Hull City (Premier League\, sábado 24 abril 2027 a las 15:00). 
+ https://footballticketscout.com/es/club/tottenham-hotspur/
+URL:https://footballticketscout.com/es/club/tottenham-hotspur/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Venta de entradas Tottenham Hotspur – Hull City: One Hotspur 
+ (socios) - 10.00 hora del Reino Unido
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tottenham-2027-05-08-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270308T100000Z
+DTEND:20270308T101500Z
+SUMMARY:Venta de entradas Tottenham Hotspur – Chelsea: One Hotspur+ (soci
+ os) - 10.00 hora del Reino Unido
+DESCRIPTION:One Hotspur+ (socios) - 10.00 hora del Reino Unido. Tottenham H
+ otspur – Chelsea (Premier League\, sábado 8 mayo 2027 a las 15:00). htt
+ ps://footballticketscout.com/es/club/tottenham-hotspur/
+URL:https://footballticketscout.com/es/club/tottenham-hotspur/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Venta de entradas Tottenham Hotspur – Chelsea: One Hotspur+ (
+ socios) - 10.00 hora del Reino Unido
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tottenham-2027-05-08-lid-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270309T100000Z
+DTEND:20270309T101500Z
+SUMMARY:Venta de entradas Tottenham Hotspur – Chelsea: One Hotspur (socio
+ s) - 10.00 hora del Reino Unido
+DESCRIPTION:One Hotspur (socios) - 10.00 hora del Reino Unido. Tottenham Ho
+ tspur – Chelsea (Premier League\, sábado 8 mayo 2027 a las 15:00). http
+ s://footballticketscout.com/es/club/tottenham-hotspur/
+URL:https://footballticketscout.com/es/club/tottenham-hotspur/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Venta de entradas Tottenham Hotspur – Chelsea: One Hotspur (s
+ ocios) - 10.00 hora del Reino Unido
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tottenham-2027-05-23-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270308T100000Z
+DTEND:20270308T101500Z
+SUMMARY:Venta de entradas Tottenham Hotspur – Manchester United: One Hots
+ pur+ (socios) - 10.00 hora del Reino Unido
+DESCRIPTION:One Hotspur+ (socios) - 10.00 hora del Reino Unido. Tottenham H
+ otspur – Manchester United (Premier League\, domingo 23 mayo 2027 a las 
+ 15:00). https://footballticketscout.com/es/club/tottenham-hotspur/
+URL:https://footballticketscout.com/es/club/tottenham-hotspur/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Venta de entradas Tottenham Hotspur – Manchester United: One 
+ Hotspur+ (socios) - 10.00 hora del Reino Unido
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tottenham-2027-05-23-lid-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270309T100000Z
+DTEND:20270309T101500Z
+SUMMARY:Venta de entradas Tottenham Hotspur – Manchester United: One Hots
+ pur (socios) - 10.00 hora del Reino Unido
+DESCRIPTION:One Hotspur (socios) - 10.00 hora del Reino Unido. Tottenham Ho
+ tspur – Manchester United (Premier League\, domingo 23 mayo 2027 a las 1
+ 5:00). https://footballticketscout.com/es/club/tottenham-hotspur/
+URL:https://footballticketscout.com/es/club/tottenham-hotspur/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Venta de entradas Tottenham Hotspur – Manchester United: One 
+ Hotspur (socios) - 10.00 hora del Reino Unido
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

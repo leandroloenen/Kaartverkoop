@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Football Ticket Scout//NL
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Kartenverkauf Norwich City
+X-WR-TIMEZONE:Europe/Amsterdam
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:norwich-2027-01-10-vrij-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20261221T113000Z
+DTEND:20261221T114500Z
+SUMMARY:Kartenverkauf Norwich City – Derby County: Freier Verkauf
+DESCRIPTION:Freier Verkauf. Norwich City – Derby County (FA Cup\, Sonntag
+  10 Januar 2027 um 15:30). https://footballticketscout.com/de/club/norwich
+ -city/
+URL:https://footballticketscout.com/de/club/norwich-city/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kartenverkauf Norwich City – Derby County: Freier Verkauf
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

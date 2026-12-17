@@ -1,0 +1,739 @@
+[
+ {
+  "k": "crystal-palace",
+  "naam": "Crystal Palace",
+  "tegen": "Tottenham Hotspur",
+  "comp": "Premier League",
+  "aftrap": "2027-01-23",
+  "stadion": "Selhurst Park",
+  "stad": "Londres",
+  "moment": "2026-12-14",
+  "label": "Gold Members y titulares de Season Ticket+ (prioridad)",
+  "waarom": [
+   "Derbi de la ciudad: los dos clubes son de Londres.",
+   "Se juega en Selhurst Park (Londres)."
+  ]
+ },
+ {
+  "k": "everton",
+  "naam": "Everton",
+  "tegen": "Aston Villa",
+  "comp": "Premier League",
+  "aftrap": "2027-01-06",
+  "stadion": "Hill Dickinson Stadium",
+  "stad": "Liverpool",
+  "moment": "2026-12-14",
+  "label": "Forever Blue+ socios: ballot",
+  "waarom": [
+   "Se juega en Hill Dickinson Stadium (Liverpool)."
+  ]
+ },
+ {
+  "k": "mainz",
+  "naam": "1. FSV Mainz 05",
+  "tegen": "TSG 1899 Hoffenheim",
+  "comp": "Bundesliga",
+  "aftrap": "2027-01-12T20:30",
+  "stadion": "Mewa Arena",
+  "stad": "Mainz",
+  "moment": "2026-12-14T10:00",
+  "label": "Freier Verkauf (max. 10 entradas)",
+  "waarom": [
+   "Disponible sin ser socio (venta general).",
+   "Se juega en Mewa Arena (Mainz)."
+  ]
+ },
+ {
+  "k": "sheffield-united",
+  "naam": "Sheffield United",
+  "tegen": "Bristol City",
+  "comp": "Championship",
+  "aftrap": "2027-01-16T16:00",
+  "stadion": "Bramall Lane",
+  "stad": "Sheffield",
+  "moment": "2026-12-14T10:00",
+  "label": "Socios",
+  "waarom": [
+   "Disponible sin ser socio (venta general).",
+   "Se juega en Bramall Lane (Sheffield)."
+  ]
+ },
+ {
+  "k": "fulham",
+  "naam": "Fulham",
+  "tegen": "Tottenham Hotspur",
+  "comp": "Premier League",
+  "aftrap": "2027-01-06T20:30",
+  "stadion": "Craven Cottage",
+  "stad": "Londres",
+  "moment": "2026-12-14T10:30",
+  "label": "Supporters with booking history",
+  "waarom": [
+   "Derbi de la ciudad: los dos clubes son de Londres.",
+   "Se puede combinar con Arsenal - Brentford en Londres el martes 5 enero.",
+   "Disponible sin ser socio (venta general).",
+   "Se juega en Craven Cottage (Londres)."
+  ]
+ },
+ {
+  "k": "werder-bremen",
+  "naam": "Werder Bremen",
+  "tegen": "FC Köln",
+  "comp": "Bundesliga",
+  "aftrap": "2027-02-05",
+  "stadion": "Weserstadion",
+  "stad": "Bremen",
+  "moment": "2026-12-14T10:30",
+  "label": "Se abre el plazo de pedido para socios",
+  "waarom": [
+   "Se juega en Weserstadion (Bremen)."
+  ]
+ },
+ {
+  "k": "acf-fiorentina",
+  "naam": "ACF Fiorentina",
+  "tegen": "Bologna",
+  "comp": "Serie A",
+  "aftrap": "2026-12-20",
+  "stadion": "Stadio Artemio Franchi",
+  "stad": "Florencia",
+  "moment": "2026-12-14T12:00",
+  "label": "Venta general (InViola-kaart niet nodig)",
+  "waarom": [
+   "Disponible sin ser socio (venta general).",
+   "Se juega en Stadio Artemio Franchi (Florencia)."
+  ]
+ },
+ {
+  "k": "leeds",
+  "naam": "Leeds United",
+  "tegen": "Manchester City",
+  "comp": "Premier League",
+  "aftrap": "2027-01-06T21:15",
+  "stadion": "Elland Road",
+  "stad": "Leeds",
+  "moment": "2026-12-14T14:00",
+  "label": "Fase 1: My Leeds Priority socios (first come, first served)",
+  "waarom": [
+   "Se juega en Elland Road (Leeds)."
+  ]
+ },
+ {
+  "k": "brentford",
+  "naam": "Brentford",
+  "tegen": "Hull City",
+  "comp": "Fa Cup",
+  "aftrap": "2027-01-10T15:30",
+  "stadion": "Gtech Community Stadium",
+  "stad": "Londres",
+  "moment": "2026-12-14T16:00",
+  "label": "Abonados reserved seat",
+  "waarom": [
+   "Disponible sin ser socio (venta general).",
+   "Se juega en Gtech Community Stadium (Londres)."
+  ]
+ },
+ {
+  "k": "brentford",
+  "naam": "Brentford",
+  "tegen": "Hull City",
+  "comp": "Fa Cup",
+  "aftrap": "2027-01-10T15:30",
+  "stadion": "Gtech Community Stadium",
+  "stad": "Londres",
+  "moment": "2026-12-14T16:00",
+  "label": "Premium seat holders complimentary seat",
+  "waarom": [
+   "Disponible sin ser socio (venta general).",
+   "Se juega en Gtech Community Stadium (Londres)."
+  ]
+ },
+ {
+  "k": "twente",
+  "naam": "FC Twente",
+  "tegen": "SC Cambuur",
+  "comp": "Eredivisie",
+  "aftrap": "2027-01-31T14:30",
+  "stadion": "Grolsch Veste",
+  "stad": "Enschede",
+  "moment": "2026-12-15T09:00",
+  "label": "Titulares de carnet del club (de temporada)",
+  "waarom": [
+   "Se juega en Grolsch Veste (Enschede)."
+  ]
+ },
+ {
+  "k": "preston",
+  "naam": "Preston North End",
+  "tegen": "West Ham United",
+  "comp": "FA Cup",
+  "aftrap": "2027-01-10T15:30",
+  "stadion": "Deepdale",
+  "stad": "Preston",
+  "moment": "2026-12-15T10:00",
+  "label": "Abonados (plekken gereserveerd)",
+  "waarom": [
+   "Eliminatoria de copa: el ganador pasa, así que es todo o nada.",
+   "Disponible sin ser socio (venta general).",
+   "Se juega en Deepdale (Preston)."
+  ]
+ },
+ {
+  "k": "fulham",
+  "naam": "Fulham",
+  "tegen": "Tottenham Hotspur",
+  "comp": "Premier League",
+  "aftrap": "2027-01-06T20:30",
+  "stadion": "Craven Cottage",
+  "stad": "Londres",
+  "moment": "2026-12-15T10:30",
+  "label": "Venta general",
+  "waarom": [
+   "Derbi de la ciudad: los dos clubes son de Londres.",
+   "Se puede combinar con Arsenal - Brentford en Londres el martes 5 enero.",
+   "Disponible sin ser socio (venta general).",
+   "Se juega en Craven Cottage (Londres)."
+  ]
+ },
+ {
+  "k": "hull-city",
+  "naam": "Hull City",
+  "tegen": "Arsenal",
+  "comp": "Premier League",
+  "aftrap": "2027-01-16T16:00",
+  "stadion": "MKM Stadium",
+  "stad": "Hull",
+  "moment": "2026-12-15T10:30",
+  "label": "Socios and supporters with purchase history (max. 2 entradas)",
+  "waarom": [
+   "Se juega en MKM Stadium (Hull)."
+  ]
+ },
+ {
+  "k": "southampton",
+  "naam": "Southampton",
+  "tegen": "Millwall",
+  "comp": "FA Cup",
+  "aftrap": "2027-01-08T20:30",
+  "stadion": "St Mary's Stadium",
+  "stad": "Southampton",
+  "moment": "2026-12-15T10:30",
+  "label": "Abonados",
+  "waarom": [
+   "Eliminatoria de copa: el ganador pasa, así que es todo o nada.",
+   "Disponible sin ser socio (venta general).",
+   "Se juega en St Mary's Stadium (Southampton)."
+  ]
+ },
+ {
+  "k": "leeds",
+  "naam": "Leeds United",
+  "tegen": "Manchester City",
+  "comp": "Premier League",
+  "aftrap": "2027-01-06T21:15",
+  "stadion": "Elland Road",
+  "stad": "Leeds",
+  "moment": "2026-12-15T11:00",
+  "label": "Fase 2: ballot opens for socios who bought 11+ home games last season",
+  "waarom": [
+   "Se juega en Elland Road (Leeds)."
+  ]
+ },
+ {
+  "k": "sporting",
+  "naam": "Sporting CP",
+  "tegen": "Cd Santa Clara",
+  "comp": "Primeira Liga",
+  "aftrap": "2027-01-02T21:30",
+  "stadion": "Estádio José Alvalade",
+  "stad": "Lisboa",
+  "moment": "2026-12-15T12:00",
+  "label": "Early Lion: socios met korting (op volgorde van lidmaatschapsduur)",
+  "waarom": [
+   "Disponible sin ser socio (venta general).",
+   "Se juega en Estádio José Alvalade (Lisboa)."
+  ]
+ },
+ {
+  "k": "ipswich-town",
+  "naam": "Ipswich Town",
+  "tegen": "Hull City",
+  "comp": "Premier League",
+  "aftrap": "2027-01-23T16:00",
+  "stadion": "Portman Road",
+  "stad": "Ipswich",
+  "moment": "2026-12-15T13:00",
+  "label": "Socios' ballot: applications open",
+  "waarom": [
+   "Se juega en Portman Road (Ipswich)."
+  ]
+ },
+ {
+  "k": "brentford",
+  "naam": "Brentford",
+  "tegen": "Hull City",
+  "comp": "Fa Cup",
+  "aftrap": "2027-01-10T15:30",
+  "stadion": "Gtech Community Stadium",
+  "stad": "Londres",
+  "moment": "2026-12-15T15:00",
+  "label": "All socios, abonados & premium seat holders (up to six tickets per account)",
+  "waarom": [
+   "Disponible sin ser socio (venta general).",
+   "Se juega en Gtech Community Stadium (Londres)."
+  ]
+ },
+ {
+  "k": "sunderland",
+  "naam": "Sunderland",
+  "tegen": "Coventry City",
+  "comp": "Premier League",
+  "aftrap": "2027-01-24T15:00",
+  "stadion": "Stadium of Light",
+  "stad": "Sunderland",
+  "moment": "2026-12-15T16:00",
+  "label": "Socios' ballot: applications open",
+  "waarom": [
+   "Disponible sin ser socio (venta general).",
+   "Se juega en Stadium of Light (Sunderland)."
+  ]
+ },
+ {
+  "k": "sunderland",
+  "naam": "Sunderland",
+  "tegen": "Levski Sofia",
+  "comp": "Europa League",
+  "aftrap": "2027-01-28T21:00",
+  "stadion": "Stadium of Light",
+  "stad": "Sunderland",
+  "moment": "2026-12-15T16:00",
+  "label": "Socios' ballot: applications open",
+  "waarom": [
+   "Noche europea en Stadium of Light.",
+   "Disponible sin ser socio (venta general).",
+   "Se juega en Stadium of Light (Sunderland)."
+  ]
+ },
+ {
+  "k": "us-sassuolo",
+  "naam": "US Sassuolo",
+  "tegen": "Parma",
+  "comp": "Serie A",
+  "aftrap": "2026-12-19T15:00",
+  "stadion": "Mapei Stadium",
+  "stad": "Reggio Emilia",
+  "moment": "2026-12-15T16:00",
+  "label": "Verkoop (vrije prijs; Tribuna Sud alleen met SassuoloCard)",
+  "waarom": [
+   "Disponible sin ser socio (venta general).",
+   "Se juega en Mapei Stadium (Reggio Emilia)."
+  ]
+ },
+ {
+  "k": "utrecht",
+  "naam": "FC Utrecht",
+  "tegen": "FC Twente",
+  "comp": "Eredivisie",
+  "aftrap": "2027-01-17T12:15",
+  "stadion": "Stadion Galgenwaard",
+  "stad": "Utrecht",
+  "moment": "2026-12-16T09:30",
+  "label": "Titulares de carnet del club (de temporada)",
+  "waarom": [
+   "Se juega en Stadion Galgenwaard (Utrecht)."
+  ]
+ },
+ {
+  "k": "groningen",
+  "naam": "FC Groningen",
+  "tegen": "Go Ahead Eagles",
+  "comp": "Eredivisie",
+  "aftrap": "2027-01-10T16:45",
+  "stadion": "Euroborg",
+  "stad": "Groninga",
+  "moment": "2026-12-16T10:00",
+  "label": "Venta general",
+  "waarom": [
+   "Disponible sin ser socio (venta general).",
+   "Se juega en Euroborg (Groninga)."
+  ]
+ },
+ {
+  "k": "norwich",
+  "naam": "Norwich City",
+  "tegen": "Derby County",
+  "comp": "FA Cup",
+  "aftrap": "2027-01-10T15:30",
+  "stadion": "Carrow Road",
+  "stad": "Norwich",
+  "moment": "2026-12-16T10:30",
+  "label": "Abonados",
+  "waarom": [
+   "Eliminatoria de copa: el ganador pasa, así que es todo o nada.",
+   "Disponible sin ser socio (venta general).",
+   "Se juega en Carrow Road (Norwich)."
+  ]
+ },
+ {
+  "k": "birmingham",
+  "naam": "Birmingham City",
+  "tegen": "Lincoln City",
+  "comp": "Championship",
+  "aftrap": "2027-01-23T13:30",
+  "stadion": "St Andrew's",
+  "stad": "Birmingham",
+  "moment": "2026-12-16T11:00",
+  "label": "Abonados",
+  "waarom": [
+   "Disponible sin ser socio (venta general).",
+   "Se juega en St Andrew's (Birmingham)."
+  ]
+ },
+ {
+  "k": "bvb",
+  "naam": "Borussia Dortmund",
+  "tegen": "AEK Athens",
+  "comp": "Champions League",
+  "aftrap": "2027-01-27T21:00",
+  "stadion": "Signal Iduna Park",
+  "stad": "Dortmund",
+  "moment": "2026-12-16T12:00",
+  "label": "Vrije preventa (BVB-Fan) (max. 6 entradas)",
+  "waarom": [
+   "Noche europea en Signal Iduna Park.",
+   "En este club suele ser difícil conseguir entradas: no esperes.",
+   "Se juega en Signal Iduna Park (Dortmund)."
+  ]
+ },
+ {
+  "k": "sporting",
+  "naam": "Sporting CP",
+  "tegen": "Cd Santa Clara",
+  "comp": "Primeira Liga",
+  "aftrap": "2027-01-02T21:30",
+  "stadion": "Estádio José Alvalade",
+  "stad": "Lisboa",
+  "moment": "2026-12-16T12:00",
+  "label": "Venta general (reguliere prijs)",
+  "waarom": [
+   "Disponible sin ser socio (venta general).",
+   "Se juega en Estádio José Alvalade (Lisboa)."
+  ]
+ },
+ {
+  "k": "excelsior",
+  "naam": "Excelsior",
+  "tegen": "Feyenoord",
+  "comp": "Eredivisie",
+  "aftrap": "2027-01-16T18:45",
+  "stadion": "Van Donge & De Roo Stadion",
+  "stad": "Róterdam",
+  "moment": "2026-12-16T12:59",
+  "label": "Titulares de carnet del club (de temporada)",
+  "waarom": [
+   "Derbi de la ciudad: los dos clubes son de Róterdam.",
+   "Se juega en Van Donge & De Roo Stadion (Róterdam)."
+  ]
+ },
+ {
+  "k": "brentford",
+  "naam": "Brentford",
+  "tegen": "Hull City",
+  "comp": "Fa Cup",
+  "aftrap": "2027-01-10T15:30",
+  "stadion": "Gtech Community Stadium",
+  "stad": "Londres",
+  "moment": "2026-12-16T15:00",
+  "label": "Venta general (up to six tickets per account)",
+  "waarom": [
+   "Disponible sin ser socio (venta general).",
+   "Se juega en Gtech Community Stadium (Londres)."
+  ]
+ },
+ {
+  "k": "crystal-palace",
+  "naam": "Crystal Palace",
+  "tegen": "Tottenham Hotspur",
+  "comp": "Premier League",
+  "aftrap": "2027-01-23",
+  "stadion": "Selhurst Park",
+  "stad": "Londres",
+  "moment": "2026-12-17",
+  "label": "Otros socios y abonados",
+  "waarom": [
+   "Derbi de la ciudad: los dos clubes son de Londres.",
+   "Se juega en Selhurst Park (Londres)."
+  ]
+ },
+ {
+  "k": "mainz",
+  "naam": "1. FSV Mainz 05",
+  "tegen": "1. FC Köln",
+  "comp": "Bundesliga",
+  "aftrap": "2026-12-19T15:30",
+  "stadion": "Mewa Arena",
+  "stad": "Mainz",
+  "moment": "2026-12-17T10:00",
+  "label": "Freier Verkauf (max. 4 entradas)",
+  "waarom": [
+   "Disponible sin ser socio (venta general).",
+   "Se juega en Mewa Arena (Mainz)."
+  ]
+ },
+ {
+  "k": "hsv",
+  "naam": "Hamburger SV",
+  "tegen": "FC Augsburg",
+  "comp": "Bundesliga",
+  "aftrap": "2027-01-16T15:30",
+  "stadion": "Volksparkstadion",
+  "stad": "Hamburg",
+  "moment": "2026-12-17T10:00",
+  "label": "Venta general",
+  "waarom": [
+   "Disponible sin ser socio (venta general).",
+   "Se juega en Volksparkstadion (Hamburg)."
+  ]
+ },
+ {
+  "k": "sheffield-united",
+  "naam": "Sheffield United",
+  "tegen": "Bristol City",
+  "comp": "Championship",
+  "aftrap": "2027-01-16T16:00",
+  "stadion": "Bramall Lane",
+  "stad": "Sheffield",
+  "moment": "2026-12-17T10:00",
+  "label": "Venta general",
+  "waarom": [
+   "Disponible sin ser socio (venta general).",
+   "Se juega en Bramall Lane (Sheffield)."
+  ]
+ },
+ {
+  "k": "millwall",
+  "naam": "Millwall",
+  "tegen": "West Bromwich Albion",
+  "comp": "Championship",
+  "aftrap": "2027-01-30T16:00",
+  "stadion": "The Den",
+  "stad": "Londres",
+  "moment": "2026-12-17T10:30",
+  "label": "Socios",
+  "waarom": [
+   "Se puede combinar con Tottenham Hotspur - Sunderland en Londres el domingo 31 enero.",
+   "Disponible sin ser socio (venta general).",
+   "Se juega en The Den (Londres)."
+  ]
+ },
+ {
+  "k": "millwall",
+  "naam": "Millwall",
+  "tegen": "Birmingham City",
+  "comp": "Championship",
+  "aftrap": "2027-01-26T20:45",
+  "stadion": "The Den",
+  "stad": "Londres",
+  "moment": "2026-12-17T10:30",
+  "label": "Socios",
+  "waarom": [
+   "Se puede combinar con West Ham United - Cardiff City en Londres el miércoles 27 enero.",
+   "Disponible sin ser socio (venta general).",
+   "Se juega en The Den (Londres)."
+  ]
+ },
+ {
+  "k": "leeds",
+  "naam": "Leeds United",
+  "tegen": "Manchester City",
+  "comp": "Premier League",
+  "aftrap": "2027-01-06T21:15",
+  "stadion": "Elland Road",
+  "stad": "Leeds",
+  "moment": "2026-12-17T11:00",
+  "label": "Fase 3: ballot opens for all socios",
+  "waarom": [
+   "Se juega en Elland Road (Leeds)."
+  ]
+ },
+ {
+  "k": "middlesbrough",
+  "naam": "Middlesbrough",
+  "tegen": "Bolton Wanderers",
+  "comp": "Championship",
+  "aftrap": "2026-12-29T20:45",
+  "stadion": "Riverside Stadium",
+  "stad": "Middlesbrough",
+  "moment": "2026-12-17T11:00",
+  "label": "Venta general",
+  "waarom": [
+   "Disponible sin ser socio (venta general).",
+   "Se juega en Riverside Stadium (Middlesbrough)."
+  ]
+ },
+ {
+  "k": "middlesbrough",
+  "naam": "Middlesbrough",
+  "tegen": "Preston North End",
+  "comp": "Championship",
+  "aftrap": "2027-01-01T16:00",
+  "stadion": "Riverside Stadium",
+  "stad": "Middlesbrough",
+  "moment": "2026-12-17T11:00",
+  "label": "Venta general",
+  "waarom": [
+   "Disponible sin ser socio (venta general).",
+   "Se juega en Riverside Stadium (Middlesbrough)."
+  ]
+ },
+ {
+  "k": "brentford",
+  "naam": "Brentford",
+  "tegen": "Brighton And Hove Albion",
+  "comp": "Premier League",
+  "aftrap": "2027-01-18T21:00",
+  "stadion": "Gtech Community Stadium",
+  "stad": "Londres",
+  "moment": "2026-12-17T15:00",
+  "label": "All my bees socios (+2 extra tickets)",
+  "waarom": [
+   "Se puede combinar con Tottenham Hotspur - Leeds United en Londres el domingo 17 enero.",
+   "Se juega en Gtech Community Stadium (Londres)."
+  ]
+ },
+ {
+  "k": "everton",
+  "naam": "Everton",
+  "tegen": "Aston Villa",
+  "comp": "Premier League",
+  "aftrap": "2027-01-06",
+  "stadion": "Hill Dickinson Stadium",
+  "stad": "Liverpool",
+  "moment": "2026-12-18",
+  "label": "Forever Blue socios: sale window",
+  "waarom": [
+   "Se juega en Hill Dickinson Stadium (Liverpool)."
+  ]
+ },
+ {
+  "k": "ipswich-town",
+  "naam": "Ipswich Town",
+  "tegen": "Hull City",
+  "comp": "Premier League",
+  "aftrap": "2027-01-23T16:00",
+  "stadion": "Portman Road",
+  "stad": "Ipswich",
+  "moment": "2026-12-18",
+  "label": "Ballot: results and purchase window open",
+  "waarom": [
+   "Se juega en Portman Road (Ipswich)."
+  ]
+ },
+ {
+  "k": "southampton",
+  "naam": "Southampton",
+  "tegen": "Millwall",
+  "comp": "FA Cup",
+  "aftrap": "2027-01-08T20:30",
+  "stadion": "St Mary's Stadium",
+  "stad": "Southampton",
+  "moment": "2026-12-18T10:30",
+  "label": "Socios",
+  "waarom": [
+   "Eliminatoria de copa: el ganador pasa, así que es todo o nada.",
+   "Disponible sin ser socio (venta general).",
+   "Se juega en St Mary's Stadium (Southampton)."
+  ]
+ },
+ {
+  "k": "birmingham",
+  "naam": "Birmingham City",
+  "tegen": "Lincoln City",
+  "comp": "Championship",
+  "aftrap": "2027-01-23T13:30",
+  "stadion": "St Andrew's",
+  "stad": "Birmingham",
+  "moment": "2026-12-18T11:00",
+  "label": "Venta general",
+  "waarom": [
+   "Disponible sin ser socio (venta general).",
+   "Se juega en St Andrew's (Birmingham)."
+  ]
+ },
+ {
+  "k": "heerenveen",
+  "naam": "SC Heerenveen",
+  "tegen": "Sparta Rotterdam",
+  "comp": "Eredivisie",
+  "aftrap": "2027-01-15T20:00",
+  "stadion": "Abe Lenstra Stadion",
+  "stad": "Heerenveen",
+  "moment": "2026-12-18T13:00",
+  "label": "Empieza la venta (público no indicado)",
+  "waarom": [
+   "Disponible sin ser socio (venta general).",
+   "Se juega en Abe Lenstra Stadion (Heerenveen)."
+  ]
+ },
+ {
+  "k": "sunderland",
+  "naam": "Sunderland",
+  "tegen": "Coventry City",
+  "comp": "Premier League",
+  "aftrap": "2027-01-24T15:00",
+  "stadion": "Stadium of Light",
+  "stad": "Sunderland",
+  "moment": "2026-12-18T13:00",
+  "label": "Ballot: results and purchase window open",
+  "waarom": [
+   "Disponible sin ser socio (venta general).",
+   "Se juega en Stadium of Light (Sunderland)."
+  ]
+ },
+ {
+  "k": "southampton",
+  "naam": "Southampton",
+  "tegen": "Millwall",
+  "comp": "FA Cup",
+  "aftrap": "2027-01-08T20:30",
+  "stadion": "St Mary's Stadium",
+  "stad": "Southampton",
+  "moment": "2026-12-18T15:30",
+  "label": "Abonados (extra tickets)",
+  "waarom": [
+   "Eliminatoria de copa: el ganador pasa, así que es todo o nada.",
+   "Disponible sin ser socio (venta general).",
+   "Se juega en St Mary's Stadium (Southampton)."
+  ]
+ },
+ {
+  "k": "benfica",
+  "naam": "SL Benfica",
+  "tegen": "Sporting CP",
+  "comp": "Primeira Liga",
+  "aftrap": "2026-12-29T21:45",
+  "stadion": "Estádio da Luz",
+  "stad": "Lisboa",
+  "moment": "2026-12-18T16:00",
+  "label": "Registered supporters",
+  "waarom": [
+   "Derbi de la ciudad: los dos clubes son de Lisboa.",
+   "Se juega en Estádio da Luz (Lisboa)."
+  ]
+ },
+ {
+  "k": "acf-fiorentina",
+  "naam": "ACF Fiorentina",
+  "tegen": "Bologna",
+  "comp": "Serie A",
+  "aftrap": "2026-12-20",
+  "stadion": "Stadio Artemio Franchi",
+  "stad": "Florencia",
+  "moment": "2026-12-20T09:00",
+  "label": "Matchday (matchday price)",
+  "waarom": [
+   "Disponible sin ser socio (venta general).",
+   "Se juega en Stadio Artemio Franchi (Florencia)."
+  ]
+ }
+]

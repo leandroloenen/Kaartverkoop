@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Football Ticket Scout//NL
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Venta de entradas ACF Fiorentina
+X-WR-TIMEZONE:Europe/Amsterdam
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:acf-fiorentina-2026-12-20-vrij-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20261220T080000Z
+DTEND:20261220T081500Z
+SUMMARY:Venta de entradas ACF Fiorentina – Bologna: Matchday (matchday pr
+ ice)
+DESCRIPTION:Matchday (matchday price). ACF Fiorentina – Bologna (Serie A\
+ , domingo 20 diciembre 2026). https://footballticketscout.com/es/club/acf-
+ fiorentina/
+URL:https://footballticketscout.com/es/club/acf-fiorentina/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Venta de entradas ACF Fiorentina – Bologna: Matchday (matchda
+ y price)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

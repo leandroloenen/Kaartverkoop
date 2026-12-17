@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Football Ticket Scout//NL
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Kartenverkauf SC Telstar
+X-WR-TIMEZONE:Europe/Amsterdam
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:telstar-2027-01-16-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Kartenverkauf SC Telstar – N.E.C Nijmegen: Mitglieder (supporters
+ vereniging)
+DESCRIPTION:Mitglieder (supportersvereniging). SC Telstar – N.E.C Nijmege
+ n (Eredivisie\, Samstag 16 Januar 2027 um 16:30). https://footballticketsc
+ out.com/de/club/sc-telstar/
+URL:https://footballticketscout.com/de/club/sc-telstar/
+END:VEVENT
+END:VCALENDAR

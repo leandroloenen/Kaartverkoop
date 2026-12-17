@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Football Ticket Scout//NL
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Venta de entradas Feyenoord
+X-WR-TIMEZONE:Europe/Amsterdam
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:feyenoord-2027-01-27-seizoen-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:Venta de entradas Feyenoord – RB Leipzig: Abonados (SCC)
+DESCRIPTION:Abonados (SCC). Feyenoord – RB Leipzig (Champions League\, mi
+ ércoles 27 enero 2027 a las 21:00). https://footballticketscout.com/es/cl
+ ub/feyenoord/
+URL:https://footballticketscout.com/es/club/feyenoord/
+END:VEVENT
+END:VCALENDAR

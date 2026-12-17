@@ -8,22 +8,6 @@ X-WR-TIMEZONE:Europe/Amsterdam
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:groningen-2027-01-10-vrij-1@footballticketscout.com
-DTSTAMP:20260101T000000Z
-DTSTART:20261216T090000Z
-DTEND:20261216T091500Z
-SUMMARY:Kaartverkoop FC Groningen – Go Ahead Eagles: Vrije verkoop
-DESCRIPTION:Vrije verkoop. FC Groningen – Go Ahead Eagles (Eredivisie\, z
- ondag 10 januari 2027 om 16:45). https://footballticketscout.com/club/fc-g
- roningen/
-URL:https://footballticketscout.com/club/fc-groningen/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Kaartverkoop FC Groningen – Go Ahead Eagles: Vrije verkoop
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:groningen-2027-01-31-clubkaart-0@footballticketscout.com
 DTSTAMP:20260101T000000Z
 DTSTART:20261230T090000Z

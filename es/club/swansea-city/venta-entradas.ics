@@ -1,0 +1,586 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Football Ticket Scout//NL
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Venta de entradas Swansea City
+X-WR-TIMEZONE:Europe/Amsterdam
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:swansea-2027-01-01-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271201T100000Z
+DTEND:20271201T101500Z
+SUMMARY:Venta de entradas Swansea City – Charlton Athletic: Socios (Jack 
+ Army+\, Jack Army en International)
+DESCRIPTION:Socios (Jack Army+\, Jack Army en International). Swansea City 
+ – Charlton Athletic (Championship\, viernes 1 enero 2027 a las 16:00). h
+ ttps://footballticketscout.com/es/club/swansea-city/
+URL:https://footballticketscout.com/es/club/swansea-city/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Venta de entradas Swansea City – Charlton Athletic: Socios (J
+ ack Army+\, Jack Army en International)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:swansea-2027-01-01-seizoen-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271204T100000Z
+DTEND:20271204T101500Z
+SUMMARY:Venta de entradas Swansea City – Charlton Athletic: Abonados (ext
+ ra tickets)
+DESCRIPTION:Abonados (extra tickets). Swansea City – Charlton Athletic (C
+ hampionship\, viernes 1 enero 2027 a las 16:00). https://footballticketsco
+ ut.com/es/club/swansea-city/
+URL:https://footballticketscout.com/es/club/swansea-city/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Venta de entradas Swansea City – Charlton Athletic: Abonados 
+ (extra tickets)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:swansea-2027-01-01-vrij-2@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271208T100000Z
+DTEND:20271208T101500Z
+SUMMARY:Venta de entradas Swansea City – Charlton Athletic: Venta general
+DESCRIPTION:Venta general. Swansea City – Charlton Athletic (Championship
+ \, viernes 1 enero 2027 a las 16:00). https://footballticketscout.com/es/c
+ lub/swansea-city/
+URL:https://footballticketscout.com/es/club/swansea-city/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Venta de entradas Swansea City – Charlton Athletic: Venta gen
+ eral
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:swansea-2027-01-27-seizoen-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270101T100000Z
+DTEND:20270101T101500Z
+SUMMARY:Venta de entradas Swansea City – Portsmouth: Abonados (extra tick
+ ets)
+DESCRIPTION:Abonados (extra tickets). Swansea City – Portsmouth (Champion
+ ship\, miércoles 27 enero 2027 a las 21:00). https://footballticketscout.
+ com/es/club/swansea-city/
+URL:https://footballticketscout.com/es/club/swansea-city/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Venta de entradas Swansea City – Portsmouth: Abonados (extra 
+ tickets)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:swansea-2027-01-27-vrij-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270105T100000Z
+DTEND:20270105T101500Z
+SUMMARY:Venta de entradas Swansea City – Portsmouth: Venta general
+DESCRIPTION:Venta general. Swansea City – Portsmouth (Championship\, mié
+ rcoles 27 enero 2027 a las 21:00). https://footballticketscout.com/es/club
+ /swansea-city/
+URL:https://footballticketscout.com/es/club/swansea-city/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Venta de entradas Swansea City – Portsmouth: Venta general
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:swansea-2027-01-27-lid-2@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271229T100000Z
+DTEND:20271229T101500Z
+SUMMARY:Venta de entradas Swansea City – Portsmouth: Socios (Jack Army+\,
+  Jack Army en International)
+DESCRIPTION:Socios (Jack Army+\, Jack Army en International). Swansea City 
+ – Portsmouth (Championship\, miércoles 27 enero 2027 a las 21:00). http
+ s://footballticketscout.com/es/club/swansea-city/
+URL:https://footballticketscout.com/es/club/swansea-city/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Venta de entradas Swansea City – Portsmouth: Socios (Jack Arm
+ y+\, Jack Army en International)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:swansea-2027-01-30-seizoen-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270101T100000Z
+DTEND:20270101T101500Z
+SUMMARY:Venta de entradas Swansea City – Birmingham City: Abonados (extra
+  tickets)
+DESCRIPTION:Abonados (extra tickets). Swansea City – Birmingham City (Cha
+ mpionship\, sábado 30 enero 2027 a las 13:30). https://footballticketscou
+ t.com/es/club/swansea-city/
+URL:https://footballticketscout.com/es/club/swansea-city/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Venta de entradas Swansea City – Birmingham City: Abonados (e
+ xtra tickets)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:swansea-2027-01-30-vrij-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270105T100000Z
+DTEND:20270105T101500Z
+SUMMARY:Venta de entradas Swansea City – Birmingham City: Venta general
+DESCRIPTION:Venta general. Swansea City – Birmingham City (Championship\,
+  sábado 30 enero 2027 a las 13:30). https://footballticketscout.com/es/cl
+ ub/swansea-city/
+URL:https://footballticketscout.com/es/club/swansea-city/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Venta de entradas Swansea City – Birmingham City: Venta gener
+ al
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:swansea-2027-01-30-lid-2@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271229T100000Z
+DTEND:20271229T101500Z
+SUMMARY:Venta de entradas Swansea City – Birmingham City: Socios (Jack Ar
+ my+\, Jack Army en International)
+DESCRIPTION:Socios (Jack Army+\, Jack Army en International). Swansea City 
+ – Birmingham City (Championship\, sábado 30 enero 2027 a las 13:30). ht
+ tps://footballticketscout.com/es/club/swansea-city/
+URL:https://footballticketscout.com/es/club/swansea-city/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Venta de entradas Swansea City – Birmingham City: Socios (Jac
+ k Army+\, Jack Army en International)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:swansea-2027-02-17-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270119T100000Z
+DTEND:20270119T101500Z
+SUMMARY:Venta de entradas Swansea City – Millwall: Socios (Jack Army+\, J
+ ack Army en International)
+DESCRIPTION:Socios (Jack Army+\, Jack Army en International). Swansea City 
+ – Millwall (Championship\, miércoles 17 febrero 2027 a las 20:45). http
+ s://footballticketscout.com/es/club/swansea-city/
+URL:https://footballticketscout.com/es/club/swansea-city/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Venta de entradas Swansea City – Millwall: Socios (Jack Army+
+ \, Jack Army en International)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:swansea-2027-02-17-seizoen-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270122T100000Z
+DTEND:20270122T101500Z
+SUMMARY:Venta de entradas Swansea City – Millwall: Abonados (extra ticket
+ s)
+DESCRIPTION:Abonados (extra tickets). Swansea City – Millwall (Championsh
+ ip\, miércoles 17 febrero 2027 a las 20:45). https://footballticketscout.
+ com/es/club/swansea-city/
+URL:https://footballticketscout.com/es/club/swansea-city/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Venta de entradas Swansea City – Millwall: Abonados (extra ti
+ ckets)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:swansea-2027-02-17-vrij-2@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270126T100000Z
+DTEND:20270126T101500Z
+SUMMARY:Venta de entradas Swansea City – Millwall: Venta general
+DESCRIPTION:Venta general. Swansea City – Millwall (Championship\, miérc
+ oles 17 febrero 2027 a las 20:45). https://footballticketscout.com/es/club
+ /swansea-city/
+URL:https://footballticketscout.com/es/club/swansea-city/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Venta de entradas Swansea City – Millwall: Venta general
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:swansea-2027-02-20-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270119T100000Z
+DTEND:20270119T101500Z
+SUMMARY:Venta de entradas Swansea City – Lincoln City: Socios (Jack Army+
+ \, Jack Army en International)
+DESCRIPTION:Socios (Jack Army+\, Jack Army en International). Swansea City 
+ – Lincoln City (Championship\, sábado 20 febrero 2027 a las 16:00). htt
+ ps://footballticketscout.com/es/club/swansea-city/
+URL:https://footballticketscout.com/es/club/swansea-city/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Venta de entradas Swansea City – Lincoln City: Socios (Jack A
+ rmy+\, Jack Army en International)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:swansea-2027-02-20-seizoen-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270122T100000Z
+DTEND:20270122T101500Z
+SUMMARY:Venta de entradas Swansea City – Lincoln City: Abonados (extra ti
+ ckets)
+DESCRIPTION:Abonados (extra tickets). Swansea City – Lincoln City (Champi
+ onship\, sábado 20 febrero 2027 a las 16:00). https://footballticketscout
+ .com/es/club/swansea-city/
+URL:https://footballticketscout.com/es/club/swansea-city/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Venta de entradas Swansea City – Lincoln City: Abonados (extr
+ a tickets)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:swansea-2027-02-20-vrij-2@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270126T100000Z
+DTEND:20270126T101500Z
+SUMMARY:Venta de entradas Swansea City – Lincoln City: Venta general
+DESCRIPTION:Venta general. Swansea City – Lincoln City (Championship\, s
+ ábado 20 febrero 2027 a las 16:00). https://footballticketscout.com/es/cl
+ ub/swansea-city/
+URL:https://footballticketscout.com/es/club/swansea-city/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Venta de entradas Swansea City – Lincoln City: Venta general
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:swansea-2027-03-06-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270202T100000Z
+DTEND:20270202T101500Z
+SUMMARY:Venta de entradas Swansea City – Stoke City: Socios (Jack Army+\,
+  Jack Army en International)
+DESCRIPTION:Socios (Jack Army+\, Jack Army en International). Swansea City 
+ – Stoke City (Championship\, sábado 6 marzo 2027 a las 16:00). https://
+ footballticketscout.com/es/club/swansea-city/
+URL:https://footballticketscout.com/es/club/swansea-city/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Venta de entradas Swansea City – Stoke City: Socios (Jack Arm
+ y+\, Jack Army en International)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:swansea-2027-03-06-seizoen-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270205T100000Z
+DTEND:20270205T101500Z
+SUMMARY:Venta de entradas Swansea City – Stoke City: Abonados (extra tick
+ ets)
+DESCRIPTION:Abonados (extra tickets). Swansea City – Stoke City (Champion
+ ship\, sábado 6 marzo 2027 a las 16:00). https://footballticketscout.com/
+ es/club/swansea-city/
+URL:https://footballticketscout.com/es/club/swansea-city/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Venta de entradas Swansea City – Stoke City: Abonados (extra 
+ tickets)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:swansea-2027-03-06-vrij-2@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270209T100000Z
+DTEND:20270209T101500Z
+SUMMARY:Venta de entradas Swansea City – Stoke City: Venta general
+DESCRIPTION:Venta general. Swansea City – Stoke City (Championship\, sáb
+ ado 6 marzo 2027 a las 16:00). https://footballticketscout.com/es/club/swa
+ nsea-city/
+URL:https://footballticketscout.com/es/club/swansea-city/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Venta de entradas Swansea City – Stoke City: Venta general
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:swansea-2027-03-16-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270216T100000Z
+DTEND:20270216T101500Z
+SUMMARY:Venta de entradas Swansea City – Bristol City: Socios (Jack Army+
+ \, Jack Army en International)
+DESCRIPTION:Socios (Jack Army+\, Jack Army en International). Swansea City 
+ – Bristol City (Championship\, martes 16 marzo 2027 a las 20:45). https:
+ //footballticketscout.com/es/club/swansea-city/
+URL:https://footballticketscout.com/es/club/swansea-city/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Venta de entradas Swansea City – Bristol City: Socios (Jack A
+ rmy+\, Jack Army en International)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:swansea-2027-03-16-seizoen-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270219T100000Z
+DTEND:20270219T101500Z
+SUMMARY:Venta de entradas Swansea City – Bristol City: Abonados (extra ti
+ ckets)
+DESCRIPTION:Abonados (extra tickets). Swansea City – Bristol City (Champi
+ onship\, martes 16 marzo 2027 a las 20:45). https://footballticketscout.co
+ m/es/club/swansea-city/
+URL:https://footballticketscout.com/es/club/swansea-city/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Venta de entradas Swansea City – Bristol City: Abonados (extr
+ a tickets)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:swansea-2027-03-16-vrij-2@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270223T100000Z
+DTEND:20270223T101500Z
+SUMMARY:Venta de entradas Swansea City – Bristol City: Venta general
+DESCRIPTION:Venta general. Swansea City – Bristol City (Championship\, ma
+ rtes 16 marzo 2027 a las 20:45). https://footballticketscout.com/es/club/s
+ wansea-city/
+URL:https://footballticketscout.com/es/club/swansea-city/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Venta de entradas Swansea City – Bristol City: Venta general
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:swansea-2027-03-20-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270216T100000Z
+DTEND:20270216T101500Z
+SUMMARY:Venta de entradas Swansea City – Wolverhampton Wanderers: Socios 
+ (Jack Army+\, Jack Army en International)
+DESCRIPTION:Socios (Jack Army+\, Jack Army en International). Swansea City 
+ – Wolverhampton Wanderers (Championship\, sábado 20 marzo 2027 a las 16
+ :00). https://footballticketscout.com/es/club/swansea-city/
+URL:https://footballticketscout.com/es/club/swansea-city/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Venta de entradas Swansea City – Wolverhampton Wanderers: Soc
+ ios (Jack Army+\, Jack Army en International)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:swansea-2027-03-20-seizoen-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270219T100000Z
+DTEND:20270219T101500Z
+SUMMARY:Venta de entradas Swansea City – Wolverhampton Wanderers: Abonado
+ s (extra tickets)
+DESCRIPTION:Abonados (extra tickets). Swansea City – Wolverhampton Wander
+ ers (Championship\, sábado 20 marzo 2027 a las 16:00). https://footballti
+ cketscout.com/es/club/swansea-city/
+URL:https://footballticketscout.com/es/club/swansea-city/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Venta de entradas Swansea City – Wolverhampton Wanderers: Abo
+ nados (extra tickets)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:swansea-2027-03-20-vrij-2@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270223T100000Z
+DTEND:20270223T101500Z
+SUMMARY:Venta de entradas Swansea City – Wolverhampton Wanderers: Venta g
+ eneral
+DESCRIPTION:Venta general. Swansea City – Wolverhampton Wanderers (Champi
+ onship\, sábado 20 marzo 2027 a las 16:00). https://footballticketscout.c
+ om/es/club/swansea-city/
+URL:https://footballticketscout.com/es/club/swansea-city/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Venta de entradas Swansea City – Wolverhampton Wanderers: Ven
+ ta general
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:swansea-2027-04-06-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270309T100000Z
+DTEND:20270309T101500Z
+SUMMARY:Venta de entradas Swansea City – Southampton: Socios (Jack Army+\
+ , Jack Army en International)
+DESCRIPTION:Socios (Jack Army+\, Jack Army en International). Swansea City 
+ – Southampton (Championship\, martes 6 abril 2027 a las 20:45). https://
+ footballticketscout.com/es/club/swansea-city/
+URL:https://footballticketscout.com/es/club/swansea-city/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Venta de entradas Swansea City – Southampton: Socios (Jack Ar
+ my+\, Jack Army en International)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:swansea-2027-04-06-seizoen-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270312T100000Z
+DTEND:20270312T101500Z
+SUMMARY:Venta de entradas Swansea City – Southampton: Abonados (extra tic
+ kets)
+DESCRIPTION:Abonados (extra tickets). Swansea City – Southampton (Champio
+ nship\, martes 6 abril 2027 a las 20:45). https://footballticketscout.com/
+ es/club/swansea-city/
+URL:https://footballticketscout.com/es/club/swansea-city/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Venta de entradas Swansea City – Southampton: Abonados (extra
+  tickets)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:swansea-2027-04-06-vrij-2@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270316T100000Z
+DTEND:20270316T101500Z
+SUMMARY:Venta de entradas Swansea City – Southampton: Venta general
+DESCRIPTION:Venta general. Swansea City – Southampton (Championship\, mar
+ tes 6 abril 2027 a las 20:45). https://footballticketscout.com/es/club/swa
+ nsea-city/
+URL:https://footballticketscout.com/es/club/swansea-city/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Venta de entradas Swansea City – Southampton: Venta general
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:swansea-2027-04-17-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270316T100000Z
+DTEND:20270316T101500Z
+SUMMARY:Venta de entradas Swansea City – Derby County: Socios (Jack Army+
+ \, Jack Army en International)
+DESCRIPTION:Socios (Jack Army+\, Jack Army en International). Swansea City 
+ – Derby County (Championship\, sábado 17 abril 2027 a las 16:00). https
+ ://footballticketscout.com/es/club/swansea-city/
+URL:https://footballticketscout.com/es/club/swansea-city/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Venta de entradas Swansea City – Derby County: Socios (Jack A
+ rmy+\, Jack Army en International)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:swansea-2027-04-17-seizoen-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270319T100000Z
+DTEND:20270319T101500Z
+SUMMARY:Venta de entradas Swansea City – Derby County: Abonados (extra ti
+ ckets)
+DESCRIPTION:Abonados (extra tickets). Swansea City – Derby County (Champi
+ onship\, sábado 17 abril 2027 a las 16:00). https://footballticketscout.c
+ om/es/club/swansea-city/
+URL:https://footballticketscout.com/es/club/swansea-city/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Venta de entradas Swansea City – Derby County: Abonados (extr
+ a tickets)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:swansea-2027-04-17-vrij-2@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270323T100000Z
+DTEND:20270323T101500Z
+SUMMARY:Venta de entradas Swansea City – Derby County: Venta general
+DESCRIPTION:Venta general. Swansea City – Derby County (Championship\, s
+ ábado 17 abril 2027 a las 16:00). https://footballticketscout.com/es/club
+ /swansea-city/
+URL:https://footballticketscout.com/es/club/swansea-city/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Venta de entradas Swansea City – Derby County: Venta general
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:swansea-2027-05-01-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270330T090000Z
+DTEND:20270330T091500Z
+SUMMARY:Venta de entradas Swansea City – Middlesbrough: Socios (Jack Army
+ +\, Jack Army en International)
+DESCRIPTION:Socios (Jack Army+\, Jack Army en International). Swansea City 
+ – Middlesbrough (Championship\, sábado 1 mayo 2027 a las 13:30). https:
+ //footballticketscout.com/es/club/swansea-city/
+URL:https://footballticketscout.com/es/club/swansea-city/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Venta de entradas Swansea City – Middlesbrough: Socios (Jack 
+ Army+\, Jack Army en International)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:swansea-2027-05-01-seizoen-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270402T090000Z
+DTEND:20270402T091500Z
+SUMMARY:Venta de entradas Swansea City – Middlesbrough: Abonados (extra t
+ ickets)
+DESCRIPTION:Abonados (extra tickets). Swansea City – Middlesbrough (Champ
+ ionship\, sábado 1 mayo 2027 a las 13:30). https://footballticketscout.co
+ m/es/club/swansea-city/
+URL:https://footballticketscout.com/es/club/swansea-city/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Venta de entradas Swansea City – Middlesbrough: Abonados (ext
+ ra tickets)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:swansea-2027-05-01-vrij-2@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270406T090000Z
+DTEND:20270406T091500Z
+SUMMARY:Venta de entradas Swansea City – Middlesbrough: Venta general
+DESCRIPTION:Venta general. Swansea City – Middlesbrough (Championship\, s
+ ábado 1 mayo 2027 a las 13:30). https://footballticketscout.com/es/club/s
+ wansea-city/
+URL:https://footballticketscout.com/es/club/swansea-city/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Venta de entradas Swansea City – Middlesbrough: Venta general
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

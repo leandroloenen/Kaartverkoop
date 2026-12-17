@@ -1,0 +1,43 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Football Ticket Scout//NL
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Venta de entradas FC Groningen
+X-WR-TIMEZONE:Europe/Amsterdam
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:groningen-2027-01-31-clubkaart-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20261230T090000Z
+DTEND:20261230T091500Z
+SUMMARY:Venta de entradas FC Groningen – N.E.C.: Titulares de carnet del 
+ club (de temporada)\, 2 por titular
+DESCRIPTION:Titulares de carnet del club (de temporada)\, 2 por titular. FC
+  Groningen – N.E.C. (Eredivisie\, domingo 31 enero 2027). https://footba
+ llticketscout.com/es/club/fc-groningen/
+URL:https://footballticketscout.com/es/club/fc-groningen/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Venta de entradas FC Groningen – N.E.C.: Titulares de carnet 
+ del club (de temporada)\, 2 por titular
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:groningen-2027-01-31-vrij-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270106T090000Z
+DTEND:20270106T091500Z
+SUMMARY:Venta de entradas FC Groningen – N.E.C.: Venta general
+DESCRIPTION:Venta general. FC Groningen – N.E.C. (Eredivisie\, domingo 31
+  enero 2027). https://footballticketscout.com/es/club/fc-groningen/
+URL:https://footballticketscout.com/es/club/fc-groningen/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Venta de entradas FC Groningen – N.E.C.: Venta general
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

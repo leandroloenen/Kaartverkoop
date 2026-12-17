@@ -1,0 +1,112 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Football Ticket Scout//NL
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Kartenverkauf Sunderland
+X-WR-TIMEZONE:Europe/Amsterdam
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:sunderland-2027-01-24-lid-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20261218T120000Z
+DTEND:20261218T121500Z
+SUMMARY:Kartenverkauf Sunderland – Coventry City: Ballot: results and pur
+ chase window open
+DESCRIPTION:Ballot: results and purchase window open. Sunderland – Covent
+ ry City (Premier League\, Sonntag 24 Januar 2027 um 15:00). https://footba
+ llticketscout.com/de/club/sunderland/
+URL:https://footballticketscout.com/de/club/sunderland/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kartenverkauf Sunderland – Coventry City: Ballot: results and
+  purchase window open
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sunderland-2027-01-24-vrij-2@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20261222T150000Z
+DTEND:20261222T151500Z
+SUMMARY:Kartenverkauf Sunderland – Coventry City: Freier Verkauf
+DESCRIPTION:Freier Verkauf. Sunderland – Coventry City (Premier League\, 
+ Sonntag 24 Januar 2027 um 15:00). https://footballticketscout.com/de/club/
+ sunderland/
+URL:https://footballticketscout.com/de/club/sunderland/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kartenverkauf Sunderland – Coventry City: Freier Verkauf
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sunderland-2027-01-28-vrij-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270108T150000Z
+DTEND:20270108T151500Z
+SUMMARY:Kartenverkauf Sunderland – Levski Sofia: Freier Verkauf
+DESCRIPTION:Freier Verkauf. Sunderland – Levski Sofia (Europa League\, Do
+ nnerstag 28 Januar 2027 um 21:00). https://footballticketscout.com/de/club
+ /sunderland/
+URL:https://footballticketscout.com/de/club/sunderland/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kartenverkauf Sunderland – Levski Sofia: Freier Verkauf
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sunderland-2027-02-06-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20261229T150000Z
+DTEND:20261229T151500Z
+SUMMARY:Kartenverkauf Sunderland – Aston Villa: Mitglieder' ballot: appli
+ cations open
+DESCRIPTION:Mitglieder' ballot: applications open. Sunderland – Aston Vil
+ la (Premier League\, Samstag 6 Februar 2027 um 16:00). https://footballtic
+ ketscout.com/de/club/sunderland/
+URL:https://footballticketscout.com/de/club/sunderland/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kartenverkauf Sunderland – Aston Villa: Mitglieder' ballot: a
+ pplications open
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sunderland-2027-02-06-lid-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270104T120000Z
+DTEND:20270104T121500Z
+SUMMARY:Kartenverkauf Sunderland – Aston Villa: Ballot: results and purch
+ ase window open
+DESCRIPTION:Ballot: results and purchase window open. Sunderland – Aston 
+ Villa (Premier League\, Samstag 6 Februar 2027 um 16:00). https://football
+ ticketscout.com/de/club/sunderland/
+URL:https://footballticketscout.com/de/club/sunderland/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kartenverkauf Sunderland – Aston Villa: Ballot: results and p
+ urchase window open
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sunderland-2027-02-06-vrij-2@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270107T150000Z
+DTEND:20270107T151500Z
+SUMMARY:Kartenverkauf Sunderland – Aston Villa: Freier Verkauf
+DESCRIPTION:Freier Verkauf. Sunderland – Aston Villa (Premier League\, Sa
+ mstag 6 Februar 2027 um 16:00). https://footballticketscout.com/de/club/su
+ nderland/
+URL:https://footballticketscout.com/de/club/sunderland/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kartenverkauf Sunderland – Aston Villa: Freier Verkauf
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

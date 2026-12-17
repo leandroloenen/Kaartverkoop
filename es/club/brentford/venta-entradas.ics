@@ -1,0 +1,64 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Football Ticket Scout//NL
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Venta de entradas Brentford
+X-WR-TIMEZONE:Europe/Amsterdam
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:brentford-2027-01-10-vrij-3@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20261216T140000Z
+DTEND:20261216T141500Z
+SUMMARY:Venta de entradas Brentford – Hull City: Venta general (up to six
+  tickets per account)
+DESCRIPTION:Venta general (up to six tickets per account). Brentford – Hu
+ ll City (Fa Cup\, domingo 10 enero 2027 a las 15:30). https://footballtick
+ etscout.com/es/club/brentford/
+URL:https://footballticketscout.com/es/club/brentford/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Venta de entradas Brentford – Hull City: Venta general (up to
+  six tickets per account)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:brentford-2027-01-18-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20261217T140000Z
+DTEND:20261217T141500Z
+SUMMARY:Venta de entradas Brentford – Brighton And Hove Albion: All my be
+ es socios (+2 extra tickets)
+DESCRIPTION:All my bees socios (+2 extra tickets). Brentford – Brighton A
+ nd Hove Albion (Premier League\, lunes 18 enero 2027 a las 21:00). https:/
+ /footballticketscout.com/es/club/brentford/
+URL:https://footballticketscout.com/es/club/brentford/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Venta de entradas Brentford – Brighton And Hove Albion: All m
+ y bees socios (+2 extra tickets)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:brentford-2027-01-18-seizoen-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270115T140000Z
+DTEND:20270115T141500Z
+SUMMARY:Venta de entradas Brentford – Brighton And Hove Albion: Abonados 
+ (+2 extra tickets)
+DESCRIPTION:Abonados (+2 extra tickets). Brentford – Brighton And Hove Al
+ bion (Premier League\, lunes 18 enero 2027 a las 21:00). https://footballt
+ icketscout.com/es/club/brentford/
+URL:https://footballticketscout.com/es/club/brentford/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Venta de entradas Brentford – Brighton And Hove Albion: Abona
+ dos (+2 extra tickets)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

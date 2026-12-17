@@ -1,0 +1,244 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Football Ticket Scout//NL
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Kartenverkauf Werder Bremen
+X-WR-TIMEZONE:Europe/Amsterdam
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:werder-bremen-2027-02-05-lid-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20261221T093000Z
+DTEND:20261221T094500Z
+SUMMARY:Kartenverkauf Werder Bremen – FC Köln: Bestellzeitraum für Mitg
+ lieder endet
+DESCRIPTION:Bestellzeitraum für Mitglieder endet. Werder Bremen – FC Kö
+ ln (Bundesliga\, Freitag 5 Februar 2027). https://footballticketscout.com/
+ de/club/werder-bremen/
+URL:https://footballticketscout.com/de/club/werder-bremen/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kartenverkauf Werder Bremen – FC Köln: Bestellzeitraum für 
+ Mitglieder endet
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:werder-bremen-2027-02-19-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270111T093000Z
+DTEND:20270111T094500Z
+SUMMARY:Kartenverkauf Werder Bremen – Borussia Dortmund: Bestellzeitraum 
+ für Mitglieder beginnt
+DESCRIPTION:Bestellzeitraum für Mitglieder beginnt. Werder Bremen – Boru
+ ssia Dortmund (Bundesliga\, Freitag 19 Februar 2027). https://footballtick
+ etscout.com/de/club/werder-bremen/
+URL:https://footballticketscout.com/de/club/werder-bremen/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kartenverkauf Werder Bremen – Borussia Dortmund: Bestellzeitr
+ aum für Mitglieder beginnt
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:werder-bremen-2027-02-19-lid-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270118T093000Z
+DTEND:20270118T094500Z
+SUMMARY:Kartenverkauf Werder Bremen – Borussia Dortmund: Bestellzeitraum 
+ für Mitglieder endet
+DESCRIPTION:Bestellzeitraum für Mitglieder endet. Werder Bremen – Boruss
+ ia Dortmund (Bundesliga\, Freitag 19 Februar 2027). https://footballticket
+ scout.com/de/club/werder-bremen/
+URL:https://footballticketscout.com/de/club/werder-bremen/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kartenverkauf Werder Bremen – Borussia Dortmund: Bestellzeitr
+ aum für Mitglieder endet
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:werder-bremen-2027-03-02-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270118T093000Z
+DTEND:20270118T094500Z
+SUMMARY:Kartenverkauf Werder Bremen – 1. FSV Mainz 05: Bestellzeitraum f
+ ür Mitglieder beginnt
+DESCRIPTION:Bestellzeitraum für Mitglieder beginnt. Werder Bremen – 1. F
+ SV Mainz 05 (Bundesliga\, Dienstag 2 März 2027). https://footballticketsc
+ out.com/de/club/werder-bremen/
+URL:https://footballticketscout.com/de/club/werder-bremen/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kartenverkauf Werder Bremen – 1. FSV Mainz 05: Bestellzeitrau
+ m für Mitglieder beginnt
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:werder-bremen-2027-03-02-lid-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270125T093000Z
+DTEND:20270125T094500Z
+SUMMARY:Kartenverkauf Werder Bremen – 1. FSV Mainz 05: Bestellzeitraum f
+ ür Mitglieder endet
+DESCRIPTION:Bestellzeitraum für Mitglieder endet. Werder Bremen – 1. FSV
+  Mainz 05 (Bundesliga\, Dienstag 2 März 2027). https://footballticketscou
+ t.com/de/club/werder-bremen/
+URL:https://footballticketscout.com/de/club/werder-bremen/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kartenverkauf Werder Bremen – 1. FSV Mainz 05: Bestellzeitrau
+ m für Mitglieder endet
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:werder-bremen-2027-03-12-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270125T093000Z
+DTEND:20270125T094500Z
+SUMMARY:Kartenverkauf Werder Bremen – VfB Stuttgart: Bestellzeitraum für
+  Mitglieder beginnt
+DESCRIPTION:Bestellzeitraum für Mitglieder beginnt. Werder Bremen – VfB 
+ Stuttgart (Bundesliga\, Freitag 12 März 2027). https://footballticketscou
+ t.com/de/club/werder-bremen/
+URL:https://footballticketscout.com/de/club/werder-bremen/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kartenverkauf Werder Bremen – VfB Stuttgart: Bestellzeitraum 
+ für Mitglieder beginnt
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:werder-bremen-2027-03-12-lid-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270201T093000Z
+DTEND:20270201T094500Z
+SUMMARY:Kartenverkauf Werder Bremen – VfB Stuttgart: Bestellzeitraum für
+  Mitglieder endet
+DESCRIPTION:Bestellzeitraum für Mitglieder endet. Werder Bremen – VfB St
+ uttgart (Bundesliga\, Freitag 12 März 2027). https://footballticketscout.
+ com/de/club/werder-bremen/
+URL:https://footballticketscout.com/de/club/werder-bremen/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kartenverkauf Werder Bremen – VfB Stuttgart: Bestellzeitraum 
+ für Mitglieder endet
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:werder-bremen-2027-04-09-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270208T093000Z
+DTEND:20270208T094500Z
+SUMMARY:Kartenverkauf Werder Bremen – Eintracht Frankfurt: Bestellzeitrau
+ m für Mitglieder beginnt
+DESCRIPTION:Bestellzeitraum für Mitglieder beginnt. Werder Bremen – Eint
+ racht Frankfurt (Bundesliga\, Freitag 9 April 2027). https://footballticke
+ tscout.com/de/club/werder-bremen/
+URL:https://footballticketscout.com/de/club/werder-bremen/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kartenverkauf Werder Bremen – Eintracht Frankfurt: Bestellzei
+ traum für Mitglieder beginnt
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:werder-bremen-2027-04-09-lid-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270215T093000Z
+DTEND:20270215T094500Z
+SUMMARY:Kartenverkauf Werder Bremen – Eintracht Frankfurt: Bestellzeitrau
+ m für Mitglieder endet
+DESCRIPTION:Bestellzeitraum für Mitglieder endet. Werder Bremen – Eintra
+ cht Frankfurt (Bundesliga\, Freitag 9 April 2027). https://footballtickets
+ cout.com/de/club/werder-bremen/
+URL:https://footballticketscout.com/de/club/werder-bremen/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kartenverkauf Werder Bremen – Eintracht Frankfurt: Bestellzei
+ traum für Mitglieder endet
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:werder-bremen-2027-04-23-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270222T093000Z
+DTEND:20270222T094500Z
+SUMMARY:Kartenverkauf Werder Bremen – FC Bayern München: Bestellzeitraum
+  für Mitglieder beginnt
+DESCRIPTION:Bestellzeitraum für Mitglieder beginnt. Werder Bremen – FC B
+ ayern München (Bundesliga\, Freitag 23 April 2027). https://footballticke
+ tscout.com/de/club/werder-bremen/
+URL:https://footballticketscout.com/de/club/werder-bremen/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kartenverkauf Werder Bremen – FC Bayern München: Bestellzeit
+ raum für Mitglieder beginnt
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:werder-bremen-2027-04-23-lid-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270301T093000Z
+DTEND:20270301T094500Z
+SUMMARY:Kartenverkauf Werder Bremen – FC Bayern München: Bestellzeitraum
+  für Mitglieder endet
+DESCRIPTION:Bestellzeitraum für Mitglieder endet. Werder Bremen – FC Bay
+ ern München (Bundesliga\, Freitag 23 April 2027). https://footballtickets
+ cout.com/de/club/werder-bremen/
+URL:https://footballticketscout.com/de/club/werder-bremen/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kartenverkauf Werder Bremen – FC Bayern München: Bestellzeit
+ raum für Mitglieder endet
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:werder-bremen-2027-05-14-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270308T093000Z
+DTEND:20270308T094500Z
+SUMMARY:Kartenverkauf Werder Bremen – FC Schalke 04: Bestellzeitraum für
+  Mitglieder beginnt
+DESCRIPTION:Bestellzeitraum für Mitglieder beginnt. Werder Bremen – FC S
+ chalke 04 (Bundesliga\, Freitag 14 Mai 2027). https://footballticketscout.
+ com/de/club/werder-bremen/
+URL:https://footballticketscout.com/de/club/werder-bremen/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kartenverkauf Werder Bremen – FC Schalke 04: Bestellzeitraum 
+ für Mitglieder beginnt
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:werder-bremen-2027-05-14-lid-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270315T093000Z
+DTEND:20270315T094500Z
+SUMMARY:Kartenverkauf Werder Bremen – FC Schalke 04: Bestellzeitraum für
+  Mitglieder endet
+DESCRIPTION:Bestellzeitraum für Mitglieder endet. Werder Bremen – FC Sch
+ alke 04 (Bundesliga\, Freitag 14 Mai 2027). https://footballticketscout.co
+ m/de/club/werder-bremen/
+URL:https://footballticketscout.com/de/club/werder-bremen/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kartenverkauf Werder Bremen – FC Schalke 04: Bestellzeitraum 
+ für Mitglieder endet
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

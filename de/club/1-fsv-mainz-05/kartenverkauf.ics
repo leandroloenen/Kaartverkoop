@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Football Ticket Scout//NL
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Kartenverkauf 1. FSV Mainz 05
+X-WR-TIMEZONE:Europe/Amsterdam
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:mainz-2026-12-19-vrij-2@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20261217T090000Z
+DTEND:20261217T091500Z
+SUMMARY:Kartenverkauf 1. FSV Mainz 05 – 1. FC Köln: Freier Verkauf (max.
+  4 Karten)
+DESCRIPTION:Freier Verkauf (max. 4 Karten). 1. FSV Mainz 05 – 1. FC Köln
+  (Bundesliga\, Samstag 19 Dezember 2026 um 15:30). https://footballtickets
+ cout.com/de/club/1-fsv-mainz-05/
+URL:https://footballticketscout.com/de/club/1-fsv-mainz-05/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kartenverkauf 1. FSV Mainz 05 – 1. FC Köln: Freier Verkauf (
+ max. 4 Karten)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

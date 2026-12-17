@@ -49,12 +49,13 @@
   "tegen": "Bristol City",
   "comp": "Championship",
   "aftrap": "2027-01-16T16:00",
-  "stadion": "",
-  "stad": "",
+  "stadion": "Bramall Lane",
+  "stad": "Sheffield",
   "moment": "2026-12-14T10:00",
   "label": "Leden",
   "waarom": [
-   "Ook zonder lidmaatschap te koop (vrije verkoop)."
+   "Ook zonder lidmaatschap te koop (vrije verkoop).",
+   "Gespeeld in Bramall Lane (Sheffield)."
   ]
  },
  {
@@ -196,13 +197,14 @@
   "tegen": "West Ham United",
   "comp": "FA Cup",
   "aftrap": "2027-01-10T15:30",
-  "stadion": "",
-  "stad": "",
+  "stadion": "Deepdale",
+  "stad": "Preston",
   "moment": "2026-12-15T10:00",
   "label": "Seizoenkaarthouders (plekken gereserveerd)",
   "waarom": [
    "Bekerwedstrijd: de winnaar gaat door, dus het is alles of niets.",
-   "Ook zonder lidmaatschap te koop (vrije verkoop)."
+   "Ook zonder lidmaatschap te koop (vrije verkoop).",
+   "Gespeeld in Deepdale (Preston)."
   ]
  },
  {
@@ -242,13 +244,14 @@
   "tegen": "Millwall",
   "comp": "FA Cup",
   "aftrap": "2027-01-08T20:30",
-  "stadion": "",
-  "stad": "",
+  "stadion": "St Mary's Stadium",
+  "stad": "Southampton",
   "moment": "2026-12-15T10:30",
   "label": "Seizoenkaarthouders",
   "waarom": [
    "Bekerwedstrijd: de winnaar gaat door, dus het is alles of niets.",
-   "Ook zonder lidmaatschap te koop (vrije verkoop)."
+   "Ook zonder lidmaatschap te koop (vrije verkoop).",
+   "Gespeeld in St Mary's Stadium (Southampton)."
   ]
  },
  {
@@ -419,13 +422,14 @@
   "tegen": "Derby County",
   "comp": "FA Cup",
   "aftrap": "2027-01-10T15:30",
-  "stadion": "",
-  "stad": "",
+  "stadion": "Carrow Road",
+  "stad": "Norwich",
   "moment": "2026-12-16T10:30",
   "label": "Seizoenkaarthouders",
   "waarom": [
    "Bekerwedstrijd: de winnaar gaat door, dus het is alles of niets.",
-   "Ook zonder lidmaatschap te koop (vrije verkoop)."
+   "Ook zonder lidmaatschap te koop (vrije verkoop).",
+   "Gespeeld in Carrow Road (Norwich)."
   ]
  },
  {
@@ -434,12 +438,13 @@
   "tegen": "Lincoln City",
   "comp": "Championship",
   "aftrap": "2027-01-23T13:30",
-  "stadion": "",
-  "stad": "",
+  "stadion": "St Andrew's",
+  "stad": "Birmingham",
   "moment": "2026-12-16T11:00",
   "label": "Seizoenkaarthouders",
   "waarom": [
-   "Ook zonder lidmaatschap te koop (vrije verkoop)."
+   "Ook zonder lidmaatschap te koop (vrije verkoop).",
+   "Gespeeld in St Andrew's (Birmingham)."
   ]
  },
  {
@@ -549,6 +554,21 @@
   ]
  },
  {
+  "k": "mainz",
+  "naam": "1. FSV Mainz 05",
+  "tegen": "1. FC Köln",
+  "comp": "Bundesliga",
+  "aftrap": "2026-12-19T15:30",
+  "stadion": "Mewa Arena",
+  "stad": "Mainz",
+  "moment": "2026-12-17T10:00",
+  "label": "Freier Verkauf (max. 4 tickets)",
+  "waarom": [
+   "Ook zonder lidmaatschap te koop (vrije verkoop).",
+   "Gespeeld in Mewa Arena (Mainz)."
+  ]
+ },
+ {
   "k": "hsv",
   "naam": "Hamburger SV",
   "tegen": "FC Augsburg",
@@ -569,12 +589,13 @@
   "tegen": "Bristol City",
   "comp": "Championship",
   "aftrap": "2027-01-16T16:00",
-  "stadion": "",
-  "stad": "",
+  "stadion": "Bramall Lane",
+  "stad": "Sheffield",
   "moment": "2026-12-17T10:00",
   "label": "Vrije verkoop",
   "waarom": [
-   "Ook zonder lidmaatschap te koop (vrije verkoop)."
+   "Ook zonder lidmaatschap te koop (vrije verkoop).",
+   "Gespeeld in Bramall Lane (Sheffield)."
   ]
  },
  {
@@ -583,12 +604,14 @@
   "tegen": "West Bromwich Albion",
   "comp": "Championship",
   "aftrap": "2027-01-30T16:00",
-  "stadion": "",
-  "stad": "",
+  "stadion": "The Den",
+  "stad": "Londen",
   "moment": "2026-12-17T10:30",
   "label": "Leden",
   "waarom": [
-   "Ook zonder lidmaatschap te koop (vrije verkoop)."
+   "Te combineren met Tottenham Hotspur - Sunderland in Londen op zondag 31 januari.",
+   "Ook zonder lidmaatschap te koop (vrije verkoop).",
+   "Gespeeld in The Den (Londen)."
   ]
  },
  {
@@ -597,12 +620,14 @@
   "tegen": "Birmingham City",
   "comp": "Championship",
   "aftrap": "2027-01-26T20:45",
-  "stadion": "",
-  "stad": "",
+  "stadion": "The Den",
+  "stad": "Londen",
   "moment": "2026-12-17T10:30",
   "label": "Leden",
   "waarom": [
-   "Ook zonder lidmaatschap te koop (vrije verkoop)."
+   "Te combineren met West Ham United - Cardiff City in Londen op woensdag 27 januari.",
+   "Ook zonder lidmaatschap te koop (vrije verkoop).",
+   "Gespeeld in The Den (Londen)."
   ]
  },
  {
@@ -639,12 +664,13 @@
   "tegen": "Bolton Wanderers",
   "comp": "Championship",
   "aftrap": "2026-12-29T20:45",
-  "stadion": "",
-  "stad": "",
+  "stadion": "Riverside Stadium",
+  "stad": "Middlesbrough",
   "moment": "2026-12-17T11:00",
   "label": "Vrije verkoop",
   "waarom": [
-   "Ook zonder lidmaatschap te koop (vrije verkoop)."
+   "Ook zonder lidmaatschap te koop (vrije verkoop).",
+   "Gespeeld in Riverside Stadium (Middlesbrough)."
   ]
  },
  {
@@ -653,12 +679,28 @@
   "tegen": "Preston North End",
   "comp": "Championship",
   "aftrap": "2027-01-01T16:00",
-  "stadion": "",
-  "stad": "",
+  "stadion": "Riverside Stadium",
+  "stad": "Middlesbrough",
   "moment": "2026-12-17T11:00",
   "label": "Vrije verkoop",
   "waarom": [
-   "Ook zonder lidmaatschap te koop (vrije verkoop)."
+   "Ook zonder lidmaatschap te koop (vrije verkoop).",
+   "Gespeeld in Riverside Stadium (Middlesbrough)."
+  ]
+ },
+ {
+  "k": "brentford",
+  "naam": "Brentford",
+  "tegen": "Brighton And Hove Albion",
+  "comp": "Premier League",
+  "aftrap": "2027-01-18T21:00",
+  "stadion": "Gtech Community Stadium",
+  "stad": "Londen",
+  "moment": "2026-12-17T15:00",
+  "label": "All my bees members (+2 extra tickets)",
+  "waarom": [
+   "Te combineren met Tottenham Hotspur - Leeds United in Londen op zondag 17 januari.",
+   "Gespeeld in Gtech Community Stadium (Londen)."
   ]
  },
  {
@@ -695,13 +737,14 @@
   "tegen": "Millwall",
   "comp": "FA Cup",
   "aftrap": "2027-01-08T20:30",
-  "stadion": "",
-  "stad": "",
+  "stadion": "St Mary's Stadium",
+  "stad": "Southampton",
   "moment": "2026-12-18T10:30",
   "label": "Leden",
   "waarom": [
    "Bekerwedstrijd: de winnaar gaat door, dus het is alles of niets.",
-   "Ook zonder lidmaatschap te koop (vrije verkoop)."
+   "Ook zonder lidmaatschap te koop (vrije verkoop).",
+   "Gespeeld in St Mary's Stadium (Southampton)."
   ]
  },
  {
@@ -710,12 +753,13 @@
   "tegen": "Lincoln City",
   "comp": "Championship",
   "aftrap": "2027-01-23T13:30",
-  "stadion": "",
-  "stad": "",
+  "stadion": "St Andrew's",
+  "stad": "Birmingham",
   "moment": "2026-12-18T11:00",
   "label": "Vrije verkoop",
   "waarom": [
-   "Ook zonder lidmaatschap te koop (vrije verkoop)."
+   "Ook zonder lidmaatschap te koop (vrije verkoop).",
+   "Gespeeld in St Andrew's (Birmingham)."
   ]
  },
  {
@@ -754,13 +798,29 @@
   "tegen": "Millwall",
   "comp": "FA Cup",
   "aftrap": "2027-01-08T20:30",
-  "stadion": "",
-  "stad": "",
+  "stadion": "St Mary's Stadium",
+  "stad": "Southampton",
   "moment": "2026-12-18T15:30",
   "label": "Seizoenkaarthouders (extra tickets)",
   "waarom": [
    "Bekerwedstrijd: de winnaar gaat door, dus het is alles of niets.",
-   "Ook zonder lidmaatschap te koop (vrije verkoop)."
+   "Ook zonder lidmaatschap te koop (vrije verkoop).",
+   "Gespeeld in St Mary's Stadium (Southampton)."
+  ]
+ },
+ {
+  "k": "benfica",
+  "naam": "SL Benfica",
+  "tegen": "Sporting CP",
+  "comp": "Primeira Liga",
+  "aftrap": "2026-12-29T21:45",
+  "stadion": "Estádio da Luz",
+  "stad": "Lissabon",
+  "moment": "2026-12-18T16:00",
+  "label": "Geregistreerde supporters",
+  "waarom": [
+   "Stadsderby: beide clubs komen uit Lissabon.",
+   "Gespeeld in Estádio da Luz (Lissabon)."
   ]
  },
  {

@@ -7,4 +7,58 @@ X-WR-CALNAME:Ticket sales Nottingham Forest
 X-WR-TIMEZONE:Europe/Amsterdam
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:forest-2027-01-24-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20261221T100000Z
+DTEND:20261221T101500Z
+SUMMARY:Ticket sale Nottingham Forest – AFC Bournemouth: MyForest Pro mem
+ bers
+DESCRIPTION:MyForest Pro members. Nottingham Forest – AFC Bournemouth (Pr
+ emier League\, Sunday 24 January 2027 at 15:00). https://footballticketsco
+ ut.com/en/club/nottingham-forest/
+URL:https://footballticketscout.com/en/club/nottingham-forest/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ticket sale Nottingham Forest – AFC Bournemouth: MyForest Pro
+  members
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:forest-2027-01-24-lid-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20261222T100000Z
+DTEND:20261222T101500Z
+SUMMARY:Ticket sale Nottingham Forest – AFC Bournemouth: MyForest Plus me
+ mbers
+DESCRIPTION:MyForest Plus members. Nottingham Forest – AFC Bournemouth (P
+ remier League\, Sunday 24 January 2027 at 15:00). https://footballticketsc
+ out.com/en/club/nottingham-forest/
+URL:https://footballticketscout.com/en/club/nottingham-forest/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ticket sale Nottingham Forest – AFC Bournemouth: MyForest Plu
+ s members
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:forest-2027-01-24-lid-2@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20261223T100000Z
+DTEND:20261223T101500Z
+SUMMARY:Ticket sale Nottingham Forest – AFC Bournemouth: MyForest Core me
+ mbers\, Junior Reds\, International Reds
+DESCRIPTION:MyForest Core members\, Junior Reds\, International Reds. Notti
+ ngham Forest – AFC Bournemouth (Premier League\, Sunday 24 January 2027 
+ at 15:00). https://footballticketscout.com/en/club/nottingham-forest/
+URL:https://footballticketscout.com/en/club/nottingham-forest/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ticket sale Nottingham Forest – AFC Bournemouth: MyForest Cor
+ e members\, Junior Reds\, International Reds
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
 END:VCALENDAR

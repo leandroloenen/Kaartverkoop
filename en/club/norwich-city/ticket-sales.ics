@@ -8,23 +8,6 @@ X-WR-TIMEZONE:Europe/Amsterdam
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:norwich-2027-01-10-seizoen-0@footballticketscout.com
-DTSTAMP:20260101T000000Z
-DTSTART:20261216T093000Z
-DTEND:20261216T094500Z
-SUMMARY:Ticket sale Norwich City – Derby County: Season ticket holders
-DESCRIPTION:Season ticket holders. Norwich City – Derby County (FA Cup\, 
- Sunday 10 January 2027 at 15:30). https://footballticketscout.com/en/club/
- norwich-city/
-URL:https://footballticketscout.com/en/club/norwich-city/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Ticket sale Norwich City – Derby County: Season ticket holder
- s
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:norwich-2027-01-10-vrij-1@footballticketscout.com
 DTSTAMP:20260101T000000Z
 DTSTART:20261221T113000Z

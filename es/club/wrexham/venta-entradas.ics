@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Football Ticket Scout//NL
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Venta de entradas Wrexham
+X-WR-TIMEZONE:Europe/Amsterdam
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:wrexham-2027-01-09-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20261222T120000Z
+DTEND:20261222T121500Z
+SUMMARY:Venta de entradas Wrexham – Watford: Socios
+DESCRIPTION:Socios. Wrexham – Watford (FA Cup\, sábado 9 enero 2027 a la
+ s 18:15). https://footballticketscout.com/es/club/wrexham/
+URL:https://footballticketscout.com/es/club/wrexham/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Venta de entradas Wrexham – Watford: Socios
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wrexham-2027-01-09-vrij-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270104T100000Z
+DTEND:20270104T101500Z
+SUMMARY:Venta de entradas Wrexham – Watford: Venta general
+DESCRIPTION:Venta general. Wrexham – Watford (FA Cup\, sábado 9 enero 20
+ 27 a las 18:15). https://footballticketscout.com/es/club/wrexham/
+URL:https://footballticketscout.com/es/club/wrexham/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Venta de entradas Wrexham – Watford: Venta general
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

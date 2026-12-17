@@ -8,22 +8,6 @@ X-WR-TIMEZONE:Europe/Amsterdam
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:norwich-2027-01-10-seizoen-0@footballticketscout.com
-DTSTAMP:20260101T000000Z
-DTSTART:20261216T093000Z
-DTEND:20261216T094500Z
-SUMMARY:Kaartverkoop Norwich City – Derby County: Seizoenkaarthouders
-DESCRIPTION:Seizoenkaarthouders. Norwich City – Derby County (FA Cup\, zo
- ndag 10 januari 2027 om 15:30). https://footballticketscout.com/club/norwi
- ch-city/
-URL:https://footballticketscout.com/club/norwich-city/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Kaartverkoop Norwich City – Derby County: Seizoenkaarthouders
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:norwich-2027-01-10-vrij-1@footballticketscout.com
 DTSTAMP:20260101T000000Z
 DTSTART:20261221T113000Z
