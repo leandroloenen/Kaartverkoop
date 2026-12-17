@@ -51,7 +51,7 @@
   "fouten_op_rij": 0,
   "laatste_fout": "",
   "laatste_ok": "",
-  "leeg_op_rij": 2,
+  "leeg_op_rij": 3,
   "max_n": 0,
   "n": 0
  },
@@ -107,7 +107,7 @@
   "fouten_op_rij": 0,
   "laatste_fout": "",
   "laatste_ok": "",
-  "leeg_op_rij": 4,
+  "leeg_op_rij": 5,
   "max_n": 0,
   "n": 0
  },
@@ -147,7 +147,7 @@
   "fouten_op_rij": 0,
   "laatste_fout": "",
   "laatste_ok": "",
-  "leeg_op_rij": 4,
+  "leeg_op_rij": 5,
   "max_n": 0,
   "n": 0
  },
@@ -196,8 +196,8 @@
   "laatste_fout": "",
   "laatste_ok": "2026-12-17",
   "leeg_op_rij": 0,
-  "max_n": 1,
-  "n": 1
+  "max_n": 2,
+  "n": 2
  },
  "chelsea": {
   "fouten_op_rij": 0,
@@ -285,7 +285,7 @@
   "laatste_ok": "2026-12-17",
   "leeg_op_rij": 0,
   "max_n": 3,
-  "n": 2
+  "n": 3
  },
  "fortuna": {
   "fouten_op_rij": 0,
@@ -323,7 +323,7 @@
   "fouten_op_rij": 0,
   "laatste_fout": "",
   "laatste_ok": "",
-  "leeg_op_rij": 20,
+  "leeg_op_rij": 21,
   "max_n": 0,
   "n": 0
  },
@@ -339,7 +339,7 @@
   "fouten_op_rij": 0,
   "laatste_fout": "",
   "laatste_ok": "",
-  "leeg_op_rij": 20,
+  "leeg_op_rij": 21,
   "max_n": 0,
   "n": 0
  },
@@ -387,7 +387,7 @@
   "fouten_op_rij": 0,
   "laatste_fout": "",
   "laatste_ok": "2026-12-16",
-  "leeg_op_rij": 2,
+  "leeg_op_rij": 3,
   "max_n": 13,
   "n": 0
  },
@@ -643,7 +643,7 @@
   "fouten_op_rij": 0,
   "laatste_fout": "",
   "laatste_ok": "2026-12-12",
-  "leeg_op_rij": 9,
+  "leeg_op_rij": 10,
   "max_n": 1,
   "n": 0
  },
@@ -676,8 +676,8 @@
   "laatste_fout": "",
   "laatste_ok": "2026-12-17",
   "leeg_op_rij": 0,
-  "max_n": 2,
-  "n": 2
+  "max_n": 3,
+  "n": 3
  },
  "southampton": {
   "fouten_op_rij": 0,
@@ -707,7 +707,7 @@
   "fouten_op_rij": 0,
   "laatste_fout": "",
   "laatste_ok": "",
-  "leeg_op_rij": 20,
+  "leeg_op_rij": 21,
   "max_n": 0,
   "n": 0
  },
@@ -779,7 +779,7 @@
   "fouten_op_rij": 0,
   "laatste_fout": "",
   "laatste_ok": "",
-  "leeg_op_rij": 20,
+  "leeg_op_rij": 21,
   "max_n": 0,
   "n": 0
  },
@@ -787,7 +787,7 @@
   "fouten_op_rij": 0,
   "laatste_fout": "",
   "laatste_ok": "",
-  "leeg_op_rij": 20,
+  "leeg_op_rij": 21,
   "max_n": 0,
   "n": 0
  },

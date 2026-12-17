@@ -4602,6 +4602,34 @@
   },
   {
    "club": "forest",
+   "tegen": "AFC Bournemouth",
+   "comp": "Premier League",
+   "aftrap": "2027-01-24T15:00",
+   "fases": [
+    [
+     "lid",
+     "2026-12-21T11:00",
+     "MyForest Pro-leden"
+    ],
+    [
+     "lid",
+     "2026-12-22T11:00",
+     "MyForest Plus-leden"
+    ],
+    [
+     "lid",
+     "2026-12-23T11:00",
+     "MyForest Core-leden, Junior Reds, International Reds"
+    ]
+   ],
+   "nu": false,
+   "info": false,
+   "noot": "Kaarten zijn er alleen voor MyForest-leden. De hoogste lidmaatschappen kunnen als eerste kopen.",
+   "bron": "https://www.nottinghamforest.co.uk/news/2026/december/17/ticket-details---afc-bournemouth--h-/",
+   "auto": true
+  },
+  {
+   "club": "forest",
    "tegen": "Fulham",
    "comp": "Premier League",
    "aftrap": "2027-01-02T16:00",
@@ -8711,6 +8739,18 @@
   },
   {
    "club": "charlton",
+   "tegen": "Wolverhampton Wanderers",
+   "comp": "Championship",
+   "aftrap": "2027-02-06T13:30",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "",
+   "bron": "https://www.cafc.co.uk/news/ticketing-information-wolves-and-burnley",
+   "auto": true
+  },
+  {
+   "club": "charlton",
    "tegen": "Southampton",
    "comp": "Championship",
    "aftrap": "2026-12-26T16:00",
@@ -8856,6 +8896,29 @@
    "info": false,
    "noot": "",
    "bron": "https://www.bcfc.com/pages/en/media-article/ticket-details-birmingham-city-v-west-ham-united",
+   "auto": true
+  },
+  {
+   "club": "sheffield-united",
+   "tegen": "Preston North End",
+   "comp": "Championship",
+   "aftrap": "2027-01-26T20:45",
+   "fases": [
+    [
+     "lid",
+     "2026-12-21T10:00",
+     "Leden"
+    ],
+    [
+     "vrij",
+     "2026-12-23T10:00",
+     "Vrije verkoop"
+    ]
+   ],
+   "nu": false,
+   "info": false,
+   "noot": "",
+   "bron": "https://www.sufc.co.uk/news/2026/december/17/preston-home-tickets/",
    "auto": true
   },
   {
@@ -10156,18 +10219,6 @@
    "fx": true
   },
   {
-   "club": "forest",
-   "tegen": "AFC Bournemouth",
-   "comp": "Premier League",
-   "aftrap": "2027-01-24T15:00",
-   "fases": [],
-   "nu": false,
-   "info": true,
-   "noot": "Verkoopinfo volgt: de club heeft de kaartverkoop voor deze wedstrijd nog niet bekendgemaakt.",
-   "bron": "",
-   "fx": true
-  },
-  {
    "club": "manutd",
    "tegen": "Liverpool",
    "comp": "Premier League",
@@ -11128,18 +11179,6 @@
    "fx": true
   },
   {
-   "club": "sheffield-united",
-   "tegen": "Preston North End",
-   "comp": "Championship",
-   "aftrap": "2027-01-26",
-   "fases": [],
-   "nu": false,
-   "info": true,
-   "noot": "Verkoopinfo volgt: de club heeft de kaartverkoop voor deze wedstrijd nog niet bekendgemaakt. Aanvangstijd nog niet bevestigd.",
-   "bron": "",
-   "fx": true
-  },
-  {
    "club": "southampton",
    "tegen": "West Bromwich Albion",
    "comp": "Championship",
@@ -11322,18 +11361,6 @@
   {
    "club": "watford",
    "tegen": "Sheffield United",
-   "comp": "Championship",
-   "aftrap": "2027-02-06",
-   "fases": [],
-   "nu": false,
-   "info": true,
-   "noot": "Verkoopinfo volgt: de club heeft de kaartverkoop voor deze wedstrijd nog niet bekendgemaakt. Aanvangstijd nog niet bevestigd.",
-   "bron": "",
-   "fx": true
-  },
-  {
-   "club": "charlton",
-   "tegen": "Wolverhampton Wanderers",
    "comp": "Championship",
    "aftrap": "2027-02-06",
    "fases": [],
