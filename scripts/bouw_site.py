@@ -1230,7 +1230,7 @@ def laad_tips(taal):
             beschrijving = re.sub(r"[*_`]|\[(.*?)\]\(.*?\)", lambda m_: m_.group(1) or "", " ".join(alinea.split()))
             if len(beschrijving) > 155:
                 beschrijving = beschrijving[:152].rsplit(" ", 1)[0] + "..."
-        lijst.append({"stem": pad.stem, "slug": meta.get("slug") or slug(re.sub(r"^\d+-", "", pad.stem)), "titel": titel,
+        lijst.append({"stem": pad.stem, "sleutel": re.sub(r"-(en|es|de)$", "", pad.stem), "slug": meta.get("slug") or slug(re.sub(r"^\d+-", "", pad.stem)), "titel": titel,
                       "beschrijving": beschrijving, "volgorde": volgorde, "tekst": tekst})
     uniek = {}
     for t in lijst:  # twee bestanden met dezelfde slug: het bestand met -en in de naam wint (handig bij het uploaden van Engelse versies)
@@ -1961,7 +1961,7 @@ def bouw_taal(taal, data, tips, index_bron, vandaag, bijgewerkt):
 
     # ---------- tips voor het kopen van kaarten
     mijn_tips = tips[taal]
-    stems_ander = {t_: {x["stem"]: x["slug"] for x in tips[t_]} for t_ in TALEN if t_ != taal}
+    stems_ander = {t_: {x["sleutel"]: x["slug"] for x in tips[t_]} for t_ in TALEN if t_ != taal}
     if mijn_tips:
         def tips_nav(prefix, huidig=""):
             return (f'<h2>{tr("tips_meer")}</h2><ul>' + "".join(f'<li><a href="{prefix}tips/{x["slug"]}/">{e(x["titel"])}</a></li>' for x in mijn_tips if x["slug"] != huidig) + "</ul>")
@@ -1970,7 +1970,7 @@ def bouw_taal(taal, data, tips, index_bron, vandaag, bijgewerkt):
         schrijf("tips/", pagina(tr("tips_titel", site=sitenaam), tr("tips_beschr"), "tips/", intro, "", "", "tips", alt_pad={t_: "tips/" for t_ in TALEN if t_ != taal and tips[t_]} or None))
         for x in mijn_tips:
             pad = f"tips/{x['slug']}/"
-            alt = {t_: f"tips/{stems_ander[t_][x['stem']]}/" for t_ in stems_ander if x["stem"] in stems_ander[t_]} or None
+            alt = {t_: f"tips/{stems_ander[t_][x['sleutel']]}/" for t_ in stems_ander if x["sleutel"] in stems_ander[t_]} or None
             inhoud = f"<h1>{e(x['titel'])}</h1>" + ontlink_clubs(mini_markdown(x["tekst"]), set(slugs.values()), "/club/" if taal == "nl" else f"/{taal}/club/")
             schrijf(pad, pagina(f"{x['titel']} | {sitenaam}", x["beschrijving"], pad, inhoud, "", tips_nav("../../", x["slug"]), "tips", alt_pad=alt))
 
