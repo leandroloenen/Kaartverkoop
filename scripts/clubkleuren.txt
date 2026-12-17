@@ -102,3 +102,29 @@ manutd | vlak | da291c
 union-sg | vlak | ffd400
 ssc-napoli | vlak | 12a0d7
 udinese-calcio | streep | 111111 ffffff
+# Championship en Athletic
+athletic | streep | ee2523 fff
+birmingham | vlak | 0d3fb5
+blackburn | helften | 0d5fb0 fff
+bolton | helften | fff 1a2c5b
+bristol-city | vlak | e21a22
+burnley | helften | 6c1d45 99d6ea
+cardiff | vlak | 0070b5
+charlton | vlak | d4021d
+derby | helften | fff 111111
+lincoln-city | streep | d2122e fff
+middlesbrough | vlak | e2001a
+millwall | vlak | 001d5e
+norwich | helften | ffed00 00a650
+portsmouth | vlak | 001489
+preston | helften | fff 1a2c5b
+qpr | hoepel | 1d5ba4 fff
+sheffield-united | streep | ee2737 fff
+southampton | streep | d71920 fff
+stoke | streep | e03a3e fff
+swansea | helften | fff 111111
+watford | helften | fbee23 111111
+west-brom | streep | 122f67 fff
+west-ham | helften | 7a263a 1bb1e7
+wolves | helften | fdb913 111111
+wrexham | vlak | d71920
