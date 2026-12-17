@@ -704,3 +704,9 @@ def _maak(sleutel, naam, land, lijstnaam, standaard, haal, behoud):
 
 
 ALLE = [_maak(*c) for c in CLUBS]
+
+# Door een eerdere versie foutief gelezen wedstrijden (vrouwenelftal van Birmingham); die houden we niet vast.
+for _m in ALLE:
+    if _m.CLUB == "birmingham":
+        _m.NEGEER = [("Nottingham Forest Women", "2026-12-16"), ("Nottingham Forest", "2026-12-20"),
+                     ("Nottingham Forest", "2027-01-10"), ("Arsenal", "2027-02-07")]
