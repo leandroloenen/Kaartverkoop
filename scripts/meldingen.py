@@ -22,7 +22,7 @@ def fmt(iso, taal):
     d = datetime.datetime.fromisoformat(iso if len(iso) > 10 else iso + "T00:00")
     uit = f"{DAGEN[taal][d.weekday()]} {d.day} {MAANDEN[taal][d.month - 1]} {d.year}"
     if len(iso) > 10:
-        uit += f" {'at' if taal == 'en' else 'om'} {d:%H:%M}"
+        uit += f" {'at' if taal == 'en' else 'om'} {d:%H:%M} {'(Dutch time)' if taal == 'en' else '(Nederlandse tijd)'}"
     return uit
 
 
