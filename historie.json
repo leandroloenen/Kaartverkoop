@@ -1286,6 +1286,24 @@
 "fases": [],
 "tegen": "Norwich City"
 },
+"charlton|2026-12-26|Southampton": {
+"aftrap": "2026-12-26T16:00",
+"club": "charlton",
+"comp": "Championship",
+"eerst_gezien": "2026-12-18",
+"eerst_nu": "2026-12-18",
+"fases": [],
+"tegen": "Southampton"
+},
+"charlton|2027-02-06|Wolverhampton Wanderers": {
+"aftrap": "2027-02-06T13:30",
+"club": "charlton",
+"comp": "Championship",
+"eerst_gezien": "2026-12-18",
+"eerst_nu": "2026-12-18",
+"fases": [],
+"tegen": "Wolverhampton Wanderers"
+},
 "chelsea|2026-12-05|Liverpool": {
 "aftrap": "2026-12-05T13:30",
 "club": "chelsea",
@@ -2566,12 +2584,30 @@
 "fases": [],
 "tegen": "1. FSV Mainz 05"
 },
+"frankfurt|2027-02-06|1. FSV Mainz 05": {
+"aftrap": "2027-02-06T15:30",
+"club": "frankfurt",
+"comp": "Bundesliga",
+"eerst_gezien": "2026-12-18",
+"eerst_nu": "2026-12-18",
+"fases": [],
+"tegen": "1. FSV Mainz 05"
+},
 "frankfurt|2027-02-19|RB Leipzig": {
 "aftrap": "2027-02-19",
 "club": "frankfurt",
 "comp": "Bundesliga",
 "eerst_gezien": "2026-12-03",
 "eerst_nu": "2026-11-26",
+"fases": [],
+"tegen": "RB Leipzig"
+},
+"frankfurt|2027-02-20|RB Leipzig": {
+"aftrap": "2027-02-20T18:30",
+"club": "frankfurt",
+"comp": "Bundesliga",
+"eerst_gezien": "2026-12-18",
+"eerst_nu": "2026-12-18",
 "fases": [],
 "tegen": "RB Leipzig"
 },
@@ -2601,6 +2637,33 @@
 "eerst_nu": "2026-12-04",
 "fases": [],
 "tegen": "VfB Stuttgart"
+},
+"frankfurt|2027-04-16|Borussia Mönchengladbach": {
+"aftrap": "2027-04-16",
+"club": "frankfurt",
+"comp": "Bundesliga",
+"eerst_gezien": "2026-12-18",
+"eerst_nu": "2026-12-18",
+"fases": [],
+"tegen": "Borussia Mönchengladbach"
+},
+"frankfurt|2027-04-23|Bayer 04 Leverkusen": {
+"aftrap": "2027-04-23",
+"club": "frankfurt",
+"comp": "Bundesliga",
+"eerst_gezien": "2026-12-18",
+"eerst_nu": "2026-12-18",
+"fases": [],
+"tegen": "Bayer 04 Leverkusen"
+},
+"frankfurt|2027-05-14|SV Elversberg": {
+"aftrap": "2027-05-14",
+"club": "frankfurt",
+"comp": "Bundesliga",
+"eerst_gezien": "2026-12-18",
+"eerst_nu": "2026-12-18",
+"fases": [],
+"tegen": "SV Elversberg"
 },
 "freiburg|2026-12-05|TSG Hoffenheim": {
 "aftrap": "2026-12-05T14:30",
@@ -3076,6 +3139,21 @@
 ],
 "tegen": "Go Ahead Eagles"
 },
+"heerenveen|2027-01-13|N.E.C.": {
+"aftrap": "2027-01-13T20:00",
+"club": "heerenveen",
+"comp": "KNVB Beker",
+"eerst_gezien": "2026-12-18",
+"eerst_nu": null,
+"fases": [
+[
+"seizoen",
+"2026-12-23T09:00",
+"Seizoenkaarthouders (SCC)"
+]
+],
+"tegen": "N.E.C."
+},
 "heerenveen|2027-01-15|Sparta Rotterdam": {
 "aftrap": "2027-01-15T20:00",
 "club": "heerenveen",
@@ -3089,6 +3167,15 @@
 "Start verkoop (doelgroep niet vermeld)"
 ]
 ],
+"tegen": "Sparta Rotterdam"
+},
+"heerenveen|2027-01-16|Sparta Rotterdam": {
+"aftrap": "2027-01-16T20:00",
+"club": "heerenveen",
+"comp": "Eredivisie",
+"eerst_gezien": "2026-12-18",
+"eerst_nu": "2026-12-18",
+"fases": [],
 "tegen": "Sparta Rotterdam"
 },
 "heerenveen|2027-01-31|Ajax": {
@@ -3908,7 +3995,7 @@
 "tegen": "FC Shakhtar Donetsk"
 },
 "leipzig|2027-01-30|SV Werder Bremen": {
-"aftrap": "2027-01-30",
+"aftrap": "2027-01-30T15:30",
 "club": "leipzig",
 "comp": "Bundesliga",
 "eerst_gezien": "2026-12-03",
@@ -3917,7 +4004,7 @@
 "tegen": "SV Werder Bremen"
 },
 "leipzig|2027-02-13|Bayer 04 Leverkusen": {
-"aftrap": "2027-02-13",
+"aftrap": "2027-02-13T15:30",
 "club": "leipzig",
 "comp": "Bundesliga",
 "eerst_gezien": "2026-12-03",
@@ -6698,6 +6785,15 @@
 "fases": [],
 "tegen": "Kairat Almaty"
 },
+"twente|2026-12-20|AZ VR": {
+"aftrap": "2026-12-20T12:15",
+"club": "twente",
+"comp": "Eredivisie",
+"eerst_gezien": "2026-12-18",
+"eerst_nu": "2026-12-18",
+"fases": [],
+"tegen": "AZ VR"
+},
 "twente|2027-01-08|Fortuna Sittard": {
 "aftrap": "2027-01-08T20:00",
 "club": "twente",
@@ -6712,6 +6808,15 @@
 ]
 ],
 "tegen": "Fortuna Sittard"
+},
+"twente|2027-01-17|ADO Den Haag VR": {
+"aftrap": "2027-01-17T16:45",
+"club": "twente",
+"comp": "Eredivisie",
+"eerst_gezien": "2026-12-18",
+"eerst_nu": "2026-12-18",
+"fases": [],
+"tegen": "ADO Den Haag VR"
 },
 "twente|2027-01-23|SC Heerenveen": {
 "aftrap": "2027-01-23T20:00",
@@ -6747,6 +6852,24 @@
 ]
 ],
 "tegen": "SC Cambuur"
+},
+"twente|2027-02-14|PEC Zwolle VR": {
+"aftrap": "2027-02-14T16:45",
+"club": "twente",
+"comp": "Eredivisie",
+"eerst_gezien": "2026-12-18",
+"eerst_nu": "2026-12-18",
+"fases": [],
+"tegen": "PEC Zwolle VR"
+},
+"twente|2027-02-17|Ajax VR": {
+"aftrap": "2027-02-17T17:45",
+"club": "twente",
+"comp": "Eredivisie",
+"eerst_gezien": "2026-12-18",
+"eerst_nu": "2026-12-18",
+"fases": [],
+"tegen": "Ajax VR"
 },
 "union-sg|2026-12-04|Westerlo": {
 "aftrap": "2026-12-04T21:00",

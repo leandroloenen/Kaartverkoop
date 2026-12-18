@@ -550,6 +550,19 @@
   ]
  },
  {
+  "k": "twente",
+  "naam": "FC Twente",
+  "tegen": "AZ VR",
+  "comp": "Eredivisie",
+  "aftrap": "2026-12-20T12:15",
+  "stadion": "Grolsch Veste",
+  "stad": "Enschede",
+  "status": "Karten im Verkauf",
+  "waarom": [
+   "Gespielt im Grolsch Veste (Enschede)."
+  ]
+ },
+ {
   "k": "nec",
   "naam": "N.E.C.",
   "tegen": "ADO Den Haag",

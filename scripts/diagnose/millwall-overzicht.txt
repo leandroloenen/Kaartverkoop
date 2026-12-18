@@ -12,16 +12,16 @@ https://www.millwallfc.co.uk/news
 https://www.millwallfc.co.uk/matches
 https://www.millwallfc.co.uk/teams
 https://www.millwallfc.co.uk/videos
-https://www.millwallfc.co.uk/news/2026/december/17/alex-neil-previews-south-london-derby/
-https://www.millwallfc.co.uk/news/2026/december/17/casper-chats-charlton/
-https://www.millwallfc.co.uk/news/2026/december/17/albert-s-story/
 https://www.millwallfc.co.uk/news/2026/december/17/millwall-to-host-2026-27-jimmy-s-day-v-charlton-athletic/
+https://www.millwallfc.co.uk/news/2026/december/17/alex-neil-previews-south-london-derby/
+https://www.millwallfc.co.uk/news/2026/december/17/albert-s-story/
 https://www.millwallfc.co.uk/news/2026/december/17/millwall-v-charlton---what-s-going-on/
+https://www.millwallfc.co.uk/news/2026/december/18/matchday-operations---charlton-athletic/
+https://www.millwallfc.co.uk/news/2026/december/17/casper-chats-charlton/
 https://www.millwallfc.co.uk/news/2026/december/16/lions-stars-spread-festive-cheer-at-lewisham-hospital/
 https://www.millwallfc.co.uk/news/2026/december/16/under-21s-derby-in-photos/
 https://www.millwallfc.co.uk/news/2026/december/15/robinson-delighted-with-charlton-victory/
 https://www.millwallfc.co.uk/news/2026/december/15/under-21s-hit-charlton-for-four/
-https://www.millwallfc.co.uk/news/2026/december/15/lions-back--one-in-every-corner--campaign-from-red-sky-foundation/
 https://www.errea.com/
 https://twitter.com/GroupWiggett
 https://www.fxdcapital.com/
@@ -43,7 +43,7 @@ https://bit.ly/4kgPan9
 hoofdpagina: 302 https://www.millwallfc.co.uk/news server=AmazonS3 cf-ray=nee inhoud=text/html; charset=utf-8
 eindadres: https://www.millwallfc.co.uk/news/
 titel: News - Millwall FC
-lengte html: 279870 tekens; frames: 7
+lengte html: 279830 tekens; frames: 7
 xhr/fetch: 200 GET https://cdn-cookieyes.com/common/iab-gvl-v3.json (application/json)
 xhr/fetch: 200 GET https://cdn-cookieyes.com/client_data/4b503660ca5026c41598a8e58810c140/VoCqwZO6.json (application/json)
 xhr/fetch: 200 GET https://cdn-cookieyes.com/client_data/4b503660ca5026c41598a8e58810c140/config/WpsPQv8S.json (application/json)
@@ -51,24 +51,24 @@ xhr/fetch: 200 GET https://cdn-cookieyes.com/client_data/4b503660ca5026c41598a8e
 xhr/fetch: 200 GET https://cdn-cookieyes.com/client_data/4b503660ca5026c41598a8e58810c140/audit-table/ISODMQOX.json (application/json)
 xhr/fetch: 200 GET https://web.gc.millwallfcservices.co.uk/v2/location (application/json)
 xhr/fetch: 200 GET https://page-templates.cms.web.gc.millwallfcservices.co.uk/v2/news-listing (application/json)
-xhr/fetch: 200 GET https://www.millwallfc.co.uk/_nuxt/builds/meta/a258436f-901a-4be8-aa71-90a612028671.json (application/json)
-xhr/fetch: 200 GET https://www.millwallfc.co.uk/news/_payload.json?_b=a258436f-901a-4be8-aa71-90a612028671 (application/json)
-xhr/fetch: 200 GET https://news.cms.web.gc.millwallfcservices.co.uk/v1/categories?pageSize=100 (application/json)
-xhr/fetch: 200 GET https://promo-overlays.cms.web.gc.millwallfcservices.co.uk/v1/promo-overlays/?channel=Web (application/json)
+xhr/fetch: 200 GET https://news.cms.web.gc.millwallfcservices.co.uk/v2/search?page.size=12&page.number=1&sort=featuredOrder%3Aasc&q=(featured%3A1) (application/json)
 xhr/fetch: 200 GET https://sponsors.cms.web.gc.millwallfcservices.co.uk/v1/footersponsors?pageSize=10 (application/json)
 xhr/fetch: 200 GET https://sponsors.cms.web.gc.millwallfcservices.co.uk/v1/sections/sponsors?sectionID=newsListing_Web (application/json)
-xhr/fetch: 200 POST https://m.stripe.com/6 (application/json;charset=utf-8)
+xhr/fetch: 200 GET https://news.cms.web.gc.millwallfcservices.co.uk/v2/search?page.size=12&page.number=1&sort=featuredOrder%3Aasc&q=(featured%3A1) (application/json)
 xhr/fetch: 200 GET https://pages.cms.web.gc.millwallfcservices.co.uk/v2/?page.size=200 (application/json)
-xhr/fetch: 200 GET https://news.cms.web.gc.millwallfcservices.co.uk/v2/search?page.size=12&page.number=1&sort=featuredOrder%3Aasc&q=(featured%3A1) (application/json)
-xhr/fetch: 200 GET https://www.millwallfc.co.uk/teams/_payload.json?_b=a258436f-901a-4be8-aa71-90a612028671 (application/json)
-xhr/fetch: 200 GET https://advertising.cms.web.gc.millwallfcservices.co.uk/v2/slots/news_page_slot?includeAllAdverts=true (application/json)
-xhr/fetch: 200 GET https://www.millwallfc.co.uk/matches/_payload.json?_b=a258436f-901a-4be8-aa71-90a612028671 (text/html)
-xhr/fetch: 200 GET https://news.cms.web.gc.millwallfcservices.co.uk/v2/search?page.size=12&page.number=1&sort=featuredOrder%3Aasc&q=(featured%3A1) (application/json)
+xhr/fetch: 200 POST https://m.stripe.com/6 (application/json;charset=utf-8)
+xhr/fetch: 200 GET https://www.millwallfc.co.uk/_nuxt/builds/meta/a258436f-901a-4be8-aa71-90a612028671.json (application/json)
+xhr/fetch: 200 GET https://www.millwallfc.co.uk/news/_payload.json?_b=a258436f-901a-4be8-aa71-90a612028671 (application/json)
+xhr/fetch: 200 GET https://promo-overlays.cms.web.gc.millwallfcservices.co.uk/v1/promo-overlays/?channel=Web (application/json)
 xhr/fetch: 200 GET https://www.millwallfc.co.uk/_payload.json?_b=a258436f-901a-4be8-aa71-90a612028671 (application/json)
+xhr/fetch: 200 GET https://www.millwallfc.co.uk/teams/_payload.json?_b=a258436f-901a-4be8-aa71-90a612028671 (application/json)
+xhr/fetch: 200 GET https://www.millwallfc.co.uk/matches/_payload.json?_b=a258436f-901a-4be8-aa71-90a612028671 (text/html)
+xhr/fetch: 200 GET https://news.cms.web.gc.millwallfcservices.co.uk/v1/categories?pageSize=100 (application/json)
+xhr/fetch: 200 GET https://advertising.cms.web.gc.millwallfcservices.co.uk/v2/slots/news_page_slot?includeAllAdverts=true (application/json)
 xhr/fetch: 200 GET https://news.cms.web.gc.millwallfcservices.co.uk/v2/search?page.size=10&page.number=1&sort=publishedDateTime%3Adesc (application/json)
 console-fout: Hydration completed but contains mismatches.
 console-fout: requestStorageAccess: Permission denied.
-console-fout: requestStorageAccess: Permission denied.
 console-fout: Failed to initialize parser
+console-fout: requestStorageAccess: Permission denied.
 console-fout: [NUXT_E7002]
 begin html: <!DOCTYPE html><html style="--header-offset: 0px;"><head><link rel="canonical" href="/news/"><script id="SEOSchema" type="application/ld+json">[{"@context":"https://schema.org","@type":"WebPage","name":"Millwall FC","author":"Millwall FC","url":"https://www.millwallfc.co.uk/news/","mainEntityOfPage":"https://www.millwallfc.co.uk/news/","description":"The official home of Millwall Football Club","creator":{"@type":"SportsTeam","name":"Millwall FC","sport":"Football"}},{"@context":"https://schema.

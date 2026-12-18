@@ -7,22 +7,4 @@ X-WR-CALNAME:Kaartverkoop Leeds United
 X-WR-TIMEZONE:Europe/Amsterdam
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
-BEGIN:VEVENT
-UID:leeds-2027-01-06-lid-2@footballticketscout.com
-DTSTAMP:20260101T000000Z
-DTSTART:20261217T100000Z
-DTEND:20261217T101500Z
-SUMMARY:Kaartverkoop Leeds United – Manchester City: Fase 3: loting opent
-  voor alle leden
-DESCRIPTION:Fase 3: loting opent voor alle leden. Leeds United – Manchest
- er City (Premier League\, woensdag 6 januari 2027 om 21:15). https://footb
- allticketscout.com/club/leeds-united/
-URL:https://footballticketscout.com/club/leeds-united/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Kaartverkoop Leeds United – Manchester City: Fase 3: loting o
- pent voor alle leden
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
 END:VCALENDAR

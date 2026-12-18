@@ -1518,6 +1518,29 @@
    "auto": true
   },
   {
+   "club": "preston",
+   "tegen": "West Ham United",
+   "comp": "FA Cup",
+   "aftrap": "2027-01-10T15:30",
+   "fases": [
+    [
+     "seizoen",
+     "2026-12-15T10:00",
+     "Seizoenkaarthouders (plekken gereserveerd)"
+    ],
+    [
+     "vrij",
+     "2026-12-23T10:00",
+     "Vrije verkoop"
+    ]
+   ],
+   "nu": false,
+   "info": false,
+   "noot": "",
+   "bron": "https://www.pnefc.net/news/2026/december/14/tickets---west-ham-united--fa-cup-third-round-/",
+   "auto": true
+  },
+  {
    "club": "nec",
    "tegen": "ADO Den Haag",
    "comp": "Eredivisie",
@@ -1532,7 +1555,7 @@
    "nu": false,
    "info": false,
    "noot": "",
-   "bron": "https://tickets.nec-nijmegen.nl/verkoop/N.E.C.---ADO-Den-Haag-VriendenLoterij-Eredivisie-2026---2027",
+   "bron": "",
    "auto": true,
    "eerst_nu": "2026-11-30"
   },
@@ -1803,21 +1826,34 @@
   },
   {
    "club": "heerenveen",
-   "tegen": "Sparta Rotterdam",
-   "comp": "Eredivisie",
-   "aftrap": "2027-01-15T20:00",
+   "tegen": "N.E.C.",
+   "comp": "KNVB Beker",
+   "aftrap": "2027-01-13T20:00",
    "fases": [
     [
-     "vrij",
-     "2026-12-18T13:00",
-     "Start verkoop (doelgroep niet vermeld)"
+     "seizoen",
+     "2026-12-23T09:00",
+     "Seizoenkaarthouders (SCC)"
     ]
    ],
    "nu": false,
-   "info": true,
-   "noot": "Verkoopmomenten nog niet bekendgemaakt.",
+   "info": false,
+   "noot": "",
    "bron": "",
    "auto": true
+  },
+  {
+   "club": "heerenveen",
+   "tegen": "Sparta Rotterdam",
+   "comp": "Eredivisie",
+   "aftrap": "2027-01-16T20:00",
+   "fases": [],
+   "nu": true,
+   "info": false,
+   "noot": "Nu in de verkoop; startmoment onbekend.",
+   "bron": "",
+   "auto": true,
+   "eerst_nu": "2026-12-18"
   },
   {
    "club": "heerenveen",
@@ -1855,6 +1891,18 @@
    "bron": "https://tickets.cambuur.nl/verkoop/SC-Cambuur---FC-Groningen-Eredivisie",
    "auto": true,
    "eerst_nu": "2026-12-01"
+  },
+  {
+   "club": "cambuur",
+   "tegen": "vpv Purmersteijn",
+   "comp": "KNVB Beker",
+   "aftrap": "2027-01-13T20:00",
+   "fases": [],
+   "nu": false,
+   "info": false,
+   "noot": "",
+   "bron": "",
+   "auto": true
   },
   {
    "club": "fortuna",
@@ -1921,7 +1969,7 @@
    "nu": true,
    "info": false,
    "noot": "Nu in de verkoop; startmoment onbekend.",
-   "bron": "",
+   "bron": "https://ticketshop.willem-ii.nl/verkoop/Willem-II---Ajax-VriendenLoterij-Eredivisie",
    "auto": true,
    "eerst_nu": "2026-12-07"
   },
@@ -1940,60 +1988,55 @@
   },
   {
    "club": "twente",
-   "tegen": "Fortuna Sittard",
+   "tegen": "AZ VR",
    "comp": "Eredivisie",
-   "aftrap": "2027-01-08T20:00",
-   "fases": [
-    [
-     "clubkaart",
-     "2026-12-01T09:00",
-     "(Seizoen)clubkaarthouders"
-    ]
-   ],
+   "aftrap": "2026-12-20T12:15",
+   "fases": [],
    "nu": true,
    "info": false,
    "noot": "Nu in de verkoop; startmoment onbekend.",
-   "bron": "https://kaartverkoop.fctwente.nl/verkoop/FC-Twente---Fortuna-Sittard-VriendenLoterij-Eredivisie",
+   "bron": "",
    "auto": true,
-   "eerst_nu": "2026-12-01"
+   "eerst_nu": "2026-12-18"
   },
   {
    "club": "twente",
-   "tegen": "SC Heerenveen",
+   "tegen": "ADO Den Haag VR",
    "comp": "Eredivisie",
-   "aftrap": "2027-01-23T20:00",
-   "fases": [
-    [
-     "clubkaart",
-     "2026-12-08T09:00",
-     "(Seizoen)clubkaarthouders"
-    ]
-   ],
+   "aftrap": "2027-01-17T16:45",
+   "fases": [],
    "nu": true,
    "info": false,
    "noot": "Nu in de verkoop; startmoment onbekend.",
-   "bron": "https://kaartverkoop.fctwente.nl/verkoop/FC-Twente---sc-Heerenveen-VriendenLoterij-Eredivisie",
+   "bron": "",
    "auto": true,
-   "eerst_nu": "2026-12-08"
+   "eerst_nu": "2026-12-18"
   },
   {
    "club": "twente",
-   "tegen": "SC Cambuur",
+   "tegen": "PEC Zwolle VR",
    "comp": "Eredivisie",
-   "aftrap": "2027-01-31T14:30",
-   "fases": [
-    [
-     "clubkaart",
-     "2026-12-15T09:00",
-     "(Seizoen)clubkaarthouders"
-    ]
-   ],
+   "aftrap": "2027-02-14T16:45",
+   "fases": [],
    "nu": true,
    "info": false,
    "noot": "Nu in de verkoop; startmoment onbekend.",
-   "bron": "https://kaartverkoop.fctwente.nl/verkoop/FC-Twente---SC-Cambuur-VriendenLoterij-Eredivisie",
+   "bron": "",
    "auto": true,
-   "eerst_nu": "2026-12-15"
+   "eerst_nu": "2026-12-18"
+  },
+  {
+   "club": "twente",
+   "tegen": "Ajax VR",
+   "comp": "Eredivisie",
+   "aftrap": "2027-02-17T17:45",
+   "fases": [],
+   "nu": true,
+   "info": false,
+   "noot": "Nu in de verkoop; startmoment onbekend.",
+   "bron": "",
+   "auto": true,
+   "eerst_nu": "2026-12-18"
   },
   {
    "club": "telstar",
@@ -2681,6 +2724,18 @@
    "bron": "https://www.az.nl/wedstrijden/tickets",
    "auto": true,
    "eerst_nu": "2026-12-11"
+  },
+  {
+   "club": "az",
+   "tegen": "FC Utrecht",
+   "comp": "KNVB Beker",
+   "aftrap": "2027-01-12T21:00",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Nog niet in de verkoop.",
+   "bron": "https://www.az.nl/wedstrijden/tickets",
+   "auto": true
   },
   {
    "club": "az",
@@ -3941,7 +3996,7 @@
    "club": "leipzig",
    "tegen": "SV Werder Bremen",
    "comp": "Bundesliga",
-   "aftrap": "2027-01-30",
+   "aftrap": "2027-01-30T15:30",
    "fases": [],
    "nu": true,
    "info": false,
@@ -3954,7 +4009,7 @@
    "club": "leipzig",
    "tegen": "Bayer 04 Leverkusen",
    "comp": "Bundesliga",
-   "aftrap": "2027-02-13",
+   "aftrap": "2027-02-13T15:30",
    "fases": [
     [
      "lid",
@@ -4238,27 +4293,27 @@
    "club": "frankfurt",
    "tegen": "1. FSV Mainz 05",
    "comp": "Bundesliga",
-   "aftrap": "2027-02-05",
+   "aftrap": "2027-02-06T15:30",
    "fases": [],
    "nu": true,
    "info": false,
    "noot": "Verkoop is open (startmoment niet getoond).",
    "bron": "https://stores.eintracht.de/tickets/profis/",
    "auto": true,
-   "eerst_nu": "2026-11-26"
+   "eerst_nu": "2026-12-18"
   },
   {
    "club": "frankfurt",
    "tegen": "RB Leipzig",
    "comp": "Bundesliga",
-   "aftrap": "2027-02-19",
+   "aftrap": "2027-02-20T18:30",
    "fases": [],
    "nu": true,
    "info": false,
    "noot": "Verkoop is open (startmoment niet getoond).",
    "bron": "https://stores.eintracht.de/tickets/profis/",
    "auto": true,
-   "eerst_nu": "2026-11-26"
+   "eerst_nu": "2026-12-18"
   },
   {
    "club": "frankfurt",
@@ -4305,11 +4360,12 @@
    "comp": "Bundesliga",
    "aftrap": "2027-04-16",
    "fases": [],
-   "nu": false,
-   "info": true,
-   "noot": "Nog niet in de verkoop.",
+   "nu": true,
+   "info": false,
+   "noot": "Verkoop is open (startmoment niet getoond).",
    "bron": "https://stores.eintracht.de/tickets/profis/",
-   "auto": true
+   "auto": true,
+   "eerst_nu": "2026-12-18"
   },
   {
    "club": "frankfurt",
@@ -4317,11 +4373,12 @@
    "comp": "Bundesliga",
    "aftrap": "2027-04-23",
    "fases": [],
-   "nu": false,
-   "info": true,
-   "noot": "Nog niet in de verkoop.",
+   "nu": true,
+   "info": false,
+   "noot": "Verkoop is open (startmoment niet getoond).",
    "bron": "https://stores.eintracht.de/tickets/profis/",
-   "auto": true
+   "auto": true,
+   "eerst_nu": "2026-12-18"
   },
   {
    "club": "frankfurt",
@@ -4329,11 +4386,12 @@
    "comp": "Bundesliga",
    "aftrap": "2027-05-14",
    "fases": [],
-   "nu": false,
-   "info": true,
-   "noot": "Nog niet in de verkoop.",
+   "nu": true,
+   "info": false,
+   "noot": "Verkoop is open (startmoment niet getoond).",
    "bron": "https://stores.eintracht.de/tickets/profis/",
-   "auto": true
+   "auto": true,
+   "eerst_nu": "2026-12-18"
   },
   {
    "club": "milan",
@@ -6161,7 +6219,7 @@
    "club": "stpauli",
    "tegen": "Holstein Kiel",
    "comp": "2. Bundesliga",
-   "aftrap": "2027-01-30",
+   "aftrap": "2027-01-30T20:30",
    "fases": [],
    "nu": false,
    "info": true,
@@ -6173,7 +6231,7 @@
    "club": "stpauli",
    "tegen": "Arminia Bielefeld",
    "comp": "2. Bundesliga",
-   "aftrap": "2027-02-13",
+   "aftrap": "2027-02-13T20:30",
    "fases": [],
    "nu": false,
    "info": true,
@@ -6373,11 +6431,11 @@
    "club": "koeln",
    "tegen": "VfB Stuttgart",
    "comp": "Bundesliga",
-   "aftrap": "2027-01-30",
+   "aftrap": "2027-01-31T19:30",
    "fases": [],
    "nu": false,
    "info": true,
-   "noot": "Dag en tijd van de wedstrijd zijn nog niet bekend.",
+   "noot": "",
    "bron": "https://fc.de/mannschaften/maenner/spielplan",
    "auto": true
   },
@@ -6385,11 +6443,11 @@
    "club": "koeln",
    "tegen": "Hamburger SV",
    "comp": "Bundesliga",
-   "aftrap": "2027-02-13",
+   "aftrap": "2027-02-13T18:30",
    "fases": [],
    "nu": false,
    "info": true,
-   "noot": "Dag en tijd van de wedstrijd zijn nog niet bekend.",
+   "noot": "",
    "bron": "https://fc.de/mannschaften/maenner/spielplan",
    "auto": true
   },
@@ -8863,11 +8921,12 @@
    "comp": "Championship",
    "aftrap": "2027-02-06T13:30",
    "fases": [],
-   "nu": false,
-   "info": true,
+   "nu": true,
+   "info": false,
    "noot": "",
    "bron": "https://www.cafc.co.uk/news/ticketing-information-wolves-and-burnley",
-   "auto": true
+   "auto": true,
+   "eerst_nu": "2026-12-18"
   },
   {
    "club": "charlton",
@@ -8875,11 +8934,12 @@
    "comp": "Championship",
    "aftrap": "2026-12-26T16:00",
    "fases": [],
-   "nu": false,
-   "info": true,
+   "nu": true,
+   "info": false,
    "noot": "",
    "bron": "https://www.cafc.co.uk/news/ticketing-information-southampton-fixture",
-   "auto": true
+   "auto": true,
+   "eerst_nu": "2026-12-18"
   },
   {
    "club": "derby",
@@ -10055,29 +10115,6 @@
    "info": false,
    "noot": "",
    "bron": "https://www.watfordfc.com/news/2026/november/27/home-tickets-norwich-sheffield-united/",
-   "auto": true
-  },
-  {
-   "club": "preston",
-   "tegen": "West Ham United",
-   "comp": "FA Cup",
-   "aftrap": "2027-01-10T15:30",
-   "fases": [
-    [
-     "seizoen",
-     "2026-12-15T10:00",
-     "Seizoenkaarthouders (plekken gereserveerd)"
-    ],
-    [
-     "vrij",
-     "2026-12-23T10:00",
-     "Vrije verkoop"
-    ]
-   ],
-   "nu": false,
-   "info": false,
-   "noot": "",
-   "bron": "https://www.pnefc.net/news/2026/december/14/tickets---west-ham-united--fa-cup-third-round-/",
    "auto": true
   },
   {
@@ -12124,35 +12161,11 @@
    "club": "mainz",
    "tegen": "Hamburger SV",
    "comp": "Bundesliga",
-   "aftrap": "2027-01-30",
+   "aftrap": "2027-01-30T15:30",
    "fases": [],
    "nu": false,
    "info": true,
-   "noot": "Verkoopinfo volgt: de club heeft de kaartverkoop voor deze wedstrijd nog niet bekendgemaakt. Aanvangstijd nog niet bevestigd.",
-   "bron": "",
-   "fx": true
-  },
-  {
-   "club": "union",
-   "tegen": "Bayer Leverkusen",
-   "comp": "Bundesliga",
-   "aftrap": "2027-01-30",
-   "fases": [],
-   "nu": false,
-   "info": true,
-   "noot": "Verkoopinfo volgt: de club heeft de kaartverkoop voor deze wedstrijd nog niet bekendgemaakt. Aanvangstijd nog niet bevestigd.",
-   "bron": "",
-   "fx": true
-  },
-  {
-   "club": "bvb",
-   "tegen": "TSG Hoffenheim",
-   "comp": "Bundesliga",
-   "aftrap": "2027-01-30",
-   "fases": [],
-   "nu": false,
-   "info": true,
-   "noot": "Verkoopinfo volgt: de club heeft de kaartverkoop voor deze wedstrijd nog niet bekendgemaakt. Aanvangstijd nog niet bevestigd.",
+   "noot": "Verkoopinfo volgt: de club heeft de kaartverkoop voor deze wedstrijd nog niet bekendgemaakt.",
    "bron": "",
    "fx": true
   },
@@ -12160,11 +12173,35 @@
    "club": "bayern",
    "tegen": "Schalke 04",
    "comp": "Bundesliga",
-   "aftrap": "2027-01-30",
+   "aftrap": "2027-01-30T18:30",
    "fases": [],
    "nu": false,
    "info": true,
-   "noot": "Verkoopinfo volgt: de club heeft de kaartverkoop voor deze wedstrijd nog niet bekendgemaakt. Aanvangstijd nog niet bevestigd.",
+   "noot": "Verkoopinfo volgt: de club heeft de kaartverkoop voor deze wedstrijd nog niet bekendgemaakt.",
+   "bron": "",
+   "fx": true
+  },
+  {
+   "club": "union",
+   "tegen": "Bayer Leverkusen",
+   "comp": "Bundesliga",
+   "aftrap": "2027-01-31T15:30",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Verkoopinfo volgt: de club heeft de kaartverkoop voor deze wedstrijd nog niet bekendgemaakt.",
+   "bron": "",
+   "fx": true
+  },
+  {
+   "club": "bvb",
+   "tegen": "TSG Hoffenheim",
+   "comp": "Bundesliga",
+   "aftrap": "2027-01-31T17:30",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Verkoopinfo volgt: de club heeft de kaartverkoop voor deze wedstrijd nog niet bekendgemaakt.",
    "bron": "",
    "fx": true
   },
@@ -13225,6 +13262,18 @@
    "fx": true
   },
   {
+   "club": "twente",
+   "tegen": "Fortuna Sittard",
+   "comp": "Eredivisie",
+   "aftrap": "2027-01-08T20:00",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Verkoopinfo volgt: de club heeft de kaartverkoop voor deze wedstrijd nog niet bekendgemaakt.",
+   "bron": "",
+   "fx": true
+  },
+  {
    "club": "gae",
    "tegen": "AZ",
    "comp": "Eredivisie",
@@ -13273,6 +13322,18 @@
    "fx": true
   },
   {
+   "club": "twente",
+   "tegen": "SC Heerenveen",
+   "comp": "Eredivisie",
+   "aftrap": "2027-01-23T20:00",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Verkoopinfo volgt: de club heeft de kaartverkoop voor deze wedstrijd nog niet bekendgemaakt.",
+   "bron": "",
+   "fx": true
+  },
+  {
    "club": "psv",
    "tegen": "ADO Den Haag",
    "comp": "Eredivisie",
@@ -13301,6 +13362,18 @@
    "tegen": "Excelsior",
    "comp": "Eredivisie",
    "aftrap": "2027-01-29T20:00",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Verkoopinfo volgt: de club heeft de kaartverkoop voor deze wedstrijd nog niet bekendgemaakt.",
+   "bron": "",
+   "fx": true
+  },
+  {
+   "club": "twente",
+   "tegen": "SC Cambuur",
+   "comp": "Eredivisie",
+   "aftrap": "2027-01-31T14:30",
    "fases": [],
    "nu": false,
    "info": true,
@@ -14403,6 +14476,12 @@
    "min": 45,
    "max": 46
   },
+  "heerenveen": {
+   "n": 1,
+   "mediaan": 29,
+   "min": 29,
+   "max": 29
+  },
   "cambuur": {
    "n": 1,
    "mediaan": 19,
@@ -14428,10 +14507,10 @@
    "max": 54
   },
   "twente": {
-   "n": 3,
-   "mediaan": 46,
-   "min": 38,
-   "max": 47
+   "n": 4,
+   "mediaan": 58,
+   "min": 2,
+   "max": 61
   },
   "telstar": {
    "n": 1,
@@ -14536,10 +14615,10 @@
    "max": 55
   },
   "frankfurt": {
-   "n": 6,
-   "mediaan": 88,
-   "min": 59,
-   "max": 119
+   "n": 9,
+   "mediaan": 98,
+   "min": 50,
+   "max": 147
   },
   "milan": {
    "n": 1,
@@ -14618,6 +14697,12 @@
    "mediaan": 73,
    "min": 38,
    "max": 87
+  },
+  "charlton": {
+   "n": 2,
+   "mediaan": 50,
+   "min": 8,
+   "max": 50
   }
  }
 }

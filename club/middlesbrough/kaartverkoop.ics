@@ -7,36 +7,4 @@ X-WR-CALNAME:Kaartverkoop Middlesbrough
 X-WR-TIMEZONE:Europe/Amsterdam
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
-BEGIN:VEVENT
-UID:middlesbrough-2026-12-29-vrij-0@footballticketscout.com
-DTSTAMP:20260101T000000Z
-DTSTART:20261217T100000Z
-DTEND:20261217T101500Z
-SUMMARY:Kaartverkoop Middlesbrough – Bolton Wanderers: Vrije verkoop
-DESCRIPTION:Vrije verkoop. Middlesbrough – Bolton Wanderers (Championship
- \, dinsdag 29 december 2026 om 20:45). https://footballticketscout.com/clu
- b/middlesbrough/
-URL:https://footballticketscout.com/club/middlesbrough/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Kaartverkoop Middlesbrough – Bolton Wanderers: Vrije verkoop
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:middlesbrough-2027-01-01-vrij-0@footballticketscout.com
-DTSTAMP:20260101T000000Z
-DTSTART:20261217T100000Z
-DTEND:20261217T101500Z
-SUMMARY:Kaartverkoop Middlesbrough – Preston North End: Vrije verkoop
-DESCRIPTION:Vrije verkoop. Middlesbrough – Preston North End (Championshi
- p\, vrijdag 1 januari 2027 om 16:00). https://footballticketscout.com/club
- /middlesbrough/
-URL:https://footballticketscout.com/club/middlesbrough/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Kaartverkoop Middlesbrough – Preston North End: Vrije verkoop
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
 END:VCALENDAR

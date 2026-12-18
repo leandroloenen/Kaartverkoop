@@ -8,21 +8,6 @@ X-WR-TIMEZONE:Europe/Amsterdam
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:millwall-2027-01-26-lid-0@footballticketscout.com
-DTSTAMP:20260101T000000Z
-DTSTART:20261217T093000Z
-DTEND:20261217T094500Z
-SUMMARY:Venta de entradas Millwall – Birmingham City: Socios
-DESCRIPTION:Socios. Millwall – Birmingham City (Championship\, martes 26 
- enero 2027 a las 20:45). https://footballticketscout.com/es/club/millwall/
-URL:https://footballticketscout.com/es/club/millwall/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Venta de entradas Millwall – Birmingham City: Socios
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:millwall-2027-01-26-vrij-1@footballticketscout.com
 DTSTAMP:20260101T000000Z
 DTSTART:20261222T093000Z
@@ -35,22 +20,6 @@ URL:https://footballticketscout.com/es/club/millwall/
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Venta de entradas Millwall – Birmingham City: Venta general
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:millwall-2027-01-30-lid-0@footballticketscout.com
-DTSTAMP:20260101T000000Z
-DTSTART:20261217T093000Z
-DTEND:20261217T094500Z
-SUMMARY:Venta de entradas Millwall – West Bromwich Albion: Socios
-DESCRIPTION:Socios. Millwall – West Bromwich Albion (Championship\, sába
- do 30 enero 2027 a las 16:00). https://footballticketscout.com/es/club/mil
- lwall/
-URL:https://footballticketscout.com/es/club/millwall/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Venta de entradas Millwall – West Bromwich Albion: Socios
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT

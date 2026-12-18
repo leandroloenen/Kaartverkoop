@@ -8,20 +8,19 @@ X-WR-TIMEZONE:Europe/Amsterdam
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:heerenveen-2027-01-15-vrij-0@footballticketscout.com
+UID:heerenveen-2027-01-13-seizoen-0@footballticketscout.com
 DTSTAMP:20260101T000000Z
-DTSTART:20261218T120000Z
-DTEND:20261218T121500Z
-SUMMARY:Kartenverkauf SC Heerenveen – Sparta Rotterdam: Verkaufsstart (Zi
- elgruppe nicht angegeben)
-DESCRIPTION:Verkaufsstart (Zielgruppe nicht angegeben). SC Heerenveen – S
- parta Rotterdam (Eredivisie\, Freitag 15 Januar 2027 um 20:00). https://fo
- otballticketscout.com/de/club/sc-heerenveen/
+DTSTART:20261223T080000Z
+DTEND:20261223T081500Z
+SUMMARY:Kartenverkauf SC Heerenveen – N.E.C.: Dauerkarteninhaber (SCC)
+DESCRIPTION:Dauerkarteninhaber (SCC). SC Heerenveen – N.E.C. (KNVB Beker\
+ , Mittwoch 13 Januar 2027 um 20:00). https://footballticketscout.com/de/cl
+ ub/sc-heerenveen/
 URL:https://footballticketscout.com/de/club/sc-heerenveen/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Kartenverkauf SC Heerenveen – Sparta Rotterdam: Verkaufsstart
-  (Zielgruppe nicht angegeben)
+DESCRIPTION:Kartenverkauf SC Heerenveen – N.E.C.: Dauerkarteninhaber (SCC
+ )
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT

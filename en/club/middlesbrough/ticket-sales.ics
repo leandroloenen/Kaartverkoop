@@ -7,36 +7,4 @@ X-WR-CALNAME:Ticket sales Middlesbrough
 X-WR-TIMEZONE:Europe/Amsterdam
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
-BEGIN:VEVENT
-UID:middlesbrough-2026-12-29-vrij-0@footballticketscout.com
-DTSTAMP:20260101T000000Z
-DTSTART:20261217T100000Z
-DTEND:20261217T101500Z
-SUMMARY:Ticket sale Middlesbrough – Bolton Wanderers: General sale
-DESCRIPTION:General sale. Middlesbrough – Bolton Wanderers (Championship\
- , Tuesday 29 December 2026 at 20:45). https://footballticketscout.com/en/c
- lub/middlesbrough/
-URL:https://footballticketscout.com/en/club/middlesbrough/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Ticket sale Middlesbrough – Bolton Wanderers: General sale
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:middlesbrough-2027-01-01-vrij-0@footballticketscout.com
-DTSTAMP:20260101T000000Z
-DTSTART:20261217T100000Z
-DTEND:20261217T101500Z
-SUMMARY:Ticket sale Middlesbrough – Preston North End: General sale
-DESCRIPTION:General sale. Middlesbrough – Preston North End (Championship
- \, Friday 1 January 2027 at 16:00). https://footballticketscout.com/en/clu
- b/middlesbrough/
-URL:https://footballticketscout.com/en/club/middlesbrough/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Ticket sale Middlesbrough – Preston North End: General sale
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
 END:VCALENDAR

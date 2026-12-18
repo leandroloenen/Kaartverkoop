@@ -8,23 +8,6 @@ X-WR-TIMEZONE:Europe/Amsterdam
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:sheffield-united-2027-01-16-vrij-1@footballticketscout.com
-DTSTAMP:20260101T000000Z
-DTSTART:20261217T090000Z
-DTEND:20261217T091500Z
-SUMMARY:Venta de entradas Sheffield United – Bristol City: Venta general
-DESCRIPTION:Venta general. Sheffield United – Bristol City (Championship\
- , sábado 16 enero 2027 a las 16:00). https://footballticketscout.com/es/c
- lub/sheffield-united/
-URL:https://footballticketscout.com/es/club/sheffield-united/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Venta de entradas Sheffield United – Bristol City: Venta gene
- ral
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:sheffield-united-2027-01-26-lid-0@footballticketscout.com
 DTSTAMP:20260101T000000Z
 DTSTART:20261221T090000Z

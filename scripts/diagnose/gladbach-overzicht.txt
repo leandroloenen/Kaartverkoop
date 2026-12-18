@@ -5,7 +5,7 @@ aantal links op de pagina: 83
 https://www.borussia.de/news#content
 https://www.borussia.de/news#footer
 https://shop.borussia.de/
-https://www.ticket-onlineshop.com/ols/borussia-tickets/?emid=6442794d80fbc8c3dc0791b5&emid=6b24e9deb2b1726250971c24
+https://www.ticket-onlineshop.com/ols/borussia-tickets/?emid=6442794d80fbc8c3dc0791b5&emid=6b251775b2b1726250ab9d9f
 https://www.borussia.de/mitgliedschaft
 https://www.borussia.de/erleben
 https://www.borussia.de/news
@@ -42,12 +42,12 @@ https://www.reuter.de/
 https://www.ista.com/de/borussia/?utm_medium=display_io&utm_source=bmg&utm_campaign=2026_bmg_awareness_puls_energie_sichtbar&utm_content=borussia_de_website_logo
 https://www.puma.com/
 https://www.sonepar.de/
-https://www.borussia.de/news/borussia-uebergibt-spendenscheck-in-hoehe-von-36-500-euro
-https://www.borussia.de/news/honorat-alles-in-dieses-spiel-werfen
-https://www.borussia.de/news/u23-borussia-verlaengert-mit-koukkumaeki
-https://buchen.ihr-nordseeurlaub.de/Nordsee/Ostfriesland/Norddeich/FW.FohlenKoje
-https://www.borussia.de/news/borussia-zu-besuch-in-der-kinderklinik-des-elisabeth-krankenhauses
-https://www.borussia.de/news/borussia-bereitet-kindern-einen-besonderen-adventsnachmittag
+https://www.borussia.de/news/derby-steigt-sonntags-bundesliga-spieltage-19-bis-22-terminiert
+https://www.borussia.de/news/jetzt-zur-ticket-verlosung-fuer-svebmg-anmelden
+https://www.borussia.de/news/frauen-wollen-das-jahr-erfolgreich-abschliessen
+https://cutt.ly/urLJQmm7
+https://www.borussia.de/news/neues-fohlen-echo-erscheint-2
+https://www.borussia.de/news/fohlen-podcast-weekly-42-gute-alte-tradition-beim-last-matchday-before-christmas
 https://policies.google.com/privacy
 https://policies.google.com/terms
 https://www.borussia.de/datenschutzerklaerung
@@ -70,7 +70,7 @@ https://borussia.whizzla.com/
 https://www.borussia.de/impressum
 https://www.borussia.de/widerrufsbelehrung
 https://www.borussia.de/agb
-https://www.ticket-onlineshop.com/ols/borussia-tickets/de/heim/channel/shop/index/agb?back=true&emid=64ff2c2b54413015b10821f9&_gl=1*1rb104q*_ga*MTYxNzU0OTY3OC4xNjk1Nzk3Njg4*_ga_9Z8N8KRZDH*MTcxODk5MDM0NC4xNjcuMS4xNzE4OTkyNzY4LjAuMC4w&emid=6b24e9deb2b1726250971c24
+https://www.ticket-onlineshop.com/ols/borussia-tickets/de/heim/channel/shop/index/agb?back=true&emid=64ff2c2b54413015b10821f9&_gl=1*1rb104q*_ga*MTYxNzU0OTY3OC4xNjk1Nzk3Njg4*_ga_9Z8N8KRZDH*MTcxODk5MDM0NC4xNjcuMS4xNzE4OTkyNzY4LjAuMC4w&emid=6b251775b2b1726250ab9d9f
 https://www.borussia.de/#cmpscreen
 https://www.bundesliga.com/de/bundesliga
 http://www.ecaeurope.com/
@@ -79,31 +79,31 @@ http://www.ecaeurope.com/
 hoofdpagina: 200 https://www.borussia.de/news server=- cf-ray=nee inhoud=text/html; charset=utf-8
 eindadres: https://www.borussia.de/news
 titel: News | Borussia Mönchengladbach
-lengte html: 126654 tekens; frames: 9
-xhr/fetch: 200 GET https://dev.visualwebsiteoptimizer.com/j.php?a=989619&u=https%3A%2F%2Fwww.borussia.de%2Fnews&vn=2.2&ph=1&st=714.7999999998137&x=true (application/javascript; charse)
-xhr/fetch: 200 POST https://www.borussia.de/graphql (application/json; charset=utf-)
+lengte html: 126709 tekens; frames: 9
+xhr/fetch: 200 GET https://dev.visualwebsiteoptimizer.com/j.php?a=989619&u=https%3A%2F%2Fwww.borussia.de%2Fnews&vn=2.2&ph=1&st=652.5999999998603&x=true (application/javascript; charse)
 xhr/fetch: 200 POST https://www.borussia.de/graphql (application/json; charset=utf-)
 xhr/fetch: 200 POST https://www.borussia.de/graphql (application/json; charset=utf-)
 xhr/fetch: 200 POST https://www.borussia.de/graphql (application/json; charset=utf-)
 xhr/fetch: 200 GET https://www.borussia.de/api/auth/session (application/json)
+xhr/fetch: 200 POST https://www.borussia.de/graphql (application/json; charset=utf-)
 xhr/fetch: 200 GET https://www.borussia.de/api/redirects?pagination[pageSize]=100 (application/json; charset=utf-)
 xhr/fetch: 200 POST https://www.borussia.de/graphql (application/json; charset=utf-)
 xhr/fetch: 200 POST https://www.borussia.de/graphql (application/json; charset=utf-)
 xhr/fetch: 200 POST https://www.borussia.de/graphql (application/json; charset=utf-)
 xhr/fetch: 200 POST https://www.borussia.de/graphql (application/json; charset=utf-)
-xhr/fetch: 200 POST https://www.borussia.de/graphql (application/json; charset=utf-)
 xhr/fetch: 200 GET https://www.borussia.de/?_rsc=ZT0-uqATtlNBUI5v (text/x-component)
+xhr/fetch: 200 POST https://www.borussia.de/graphql (application/json; charset=utf-)
 xhr/fetch: 200 GET https://www.borussia.de/api/auth/session (application/json)
-xhr/fetch: 204 POST https://ad.doubleclick.net/ccm/s/collect?auid=1760147956.1797581278&gtm=45He6cg1v9176788466za200zd9176788466xeaxf1&fmt=8 (-)
-xhr/fetch: 200 POST https://www.google.com/ccm/collect?rcb=15&frm=0&apvc=1&ae=g&auid=1760147956.1797581278&dt=News%20%7C%20Borussia%20M%C3%B6nchengladbach&en=pa (-)
 xhr/fetch: 200 POST https://www.borussia.de/graphql (application/json; charset=utf-)
 xhr/fetch: 200 POST https://www.borussia.de/graphql (application/json; charset=utf-)
+xhr/fetch: 200 POST https://www.google.com/ccm/collect?rcb=19&frm=0&apvc=1&ae=g&auid=1117786184.1797592949&dt=News%20%7C%20Borussia%20M%C3%B6nchengladbach&en=pa (-)
+xhr/fetch: 204 POST https://ad.doubleclick.net/ccm/s/collect?auid=1117786184.1797592949&gtm=45He6cg1v9176788466za200zd9176788466xeaxf1&fmt=8 (-)
 xhr/fetch: 200 GET https://www.borussia.de/?_rsc=FlMgHlqNLWRsmRi_ (text/x-component)
 xhr/fetch: 200 POST https://www.borussia.de/graphql (application/json; charset=utf-)
 xhr/fetch: 200 POST https://www.borussia.de/graphql (application/json; charset=utf-)
 xhr/fetch: 200 POST https://www.borussia.de/graphql (application/json; charset=utf-)
-xhr/fetch: 204 POST https://i.clarity.ms/collect (-)
-xhr/fetch: 204 POST https://i.clarity.ms/collect (-)
-xhr/fetch: 200 GET https://www.borussia.de/news/u23-borussia-verlaengert-mit-koukkumaeki?_rsc=ZT0-uqATtlNBUI5v (text/x-component)
+xhr/fetch: 204 POST https://o.clarity.ms/collect (-)
+xhr/fetch: 204 POST https://o.clarity.ms/collect (-)
+xhr/fetch: 200 GET https://www.borussia.de/news/derby-steigt-sonntags-bundesliga-spieltage-19-bis-22-terminiert?_rsc=ZT0-uqATtlNBUI5v (text/x-component)
 console-fout: requestStorageAccess: Permission denied.
-begin html: <!DOCTYPE html><html lang="de"><head><style class="vjs-styles-defaults">       .video-js {         width: 300px;         height: 150px;       }        .vjs-fluid:not(.vjs-audio-only-mode) {         padding-top: 56.25%       }     </style><meta http-equiv="origin-trial" content="A7vZI3v+Gz7JfuRolKNM4Aff6zaGuT7X0mf3wtoZTnKv6497cVMnhy03KDqX7kBz/q/iidW7srW31oQbBt4VhgoAAACUeyJvcmlnaW4iOiJodHRwczovL3d3dy5nb29nbGUuY29tOjQ0MyIsImZlYXR1cmUiOiJEaXNhYmxlVGhpcmRQYXJ0eVN0b3JhZ2VQYXJ0aXRpb25pbmczIiwiZXhwaXJ5I
+begin html: <!DOCTYPE html><html lang="de"><head><meta http-equiv="origin-trial" content="A7vZI3v+Gz7JfuRolKNM4Aff6zaGuT7X0mf3wtoZTnKv6497cVMnhy03KDqX7kBz/q/iidW7srW31oQbBt4VhgoAAACUeyJvcmlnaW4iOiJodHRwczovL3d3dy5nb29nbGUuY29tOjQ0MyIsImZlYXR1cmUiOiJEaXNhYmxlVGhpcmRQYXJ0eVN0b3JhZ2VQYXJ0aXRpb25pbmczIiwiZXhwaXJ5IjoxNzU3OTgwODAwLCJpc1N1YmRvbWFpbiI6dHJ1ZSwiaXNUaGlyZFBhcnR5Ijp0cnVlfQ=="><style class="vjs-styles-defaults">       .video-js {         width: 300px;         height: 150px;       }        .vjs-fluid:not
