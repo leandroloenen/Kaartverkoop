@@ -226,6 +226,21 @@
   ]
  },
  {
+  "k": "birmingham",
+  "naam": "Birmingham City",
+  "tegen": "West Ham United Live On Blues+",
+  "comp": "Championship",
+  "aftrap": "2027-01-10T15:00",
+  "stadion": "St Andrew's",
+  "stad": "Birmingham",
+  "moment": "2026-12-15T11:00",
+  "label": "Dauerkarteninhaber",
+  "waarom": [
+   "Ohne Mitgliedschaft erhältlich (freier Verkauf).",
+   "Gespielt im St Andrew's (Birmingham)."
+  ]
+ },
+ {
   "k": "leeds",
   "naam": "Leeds United",
   "tegen": "Manchester City",
@@ -451,6 +466,21 @@
   ]
  },
  {
+  "k": "brentford",
+  "naam": "Brentford",
+  "tegen": "Newcastle United",
+  "comp": "Premier League",
+  "aftrap": "2026-12-19T13:30",
+  "stadion": "Gtech Community Stadium",
+  "stad": "London",
+  "moment": "2026-12-16T15:00",
+  "label": "All Dauerkarteninhaber (+1 extra)",
+  "waarom": [
+   "Lässt sich verbinden mit Arsenal - Manchester United in London am Sonntag 20 Dezember.",
+   "Gespielt im Gtech Community Stadium (London)."
+  ]
+ },
+ {
   "k": "crystal-palace",
   "naam": "Crystal Palace",
   "tegen": "Tottenham Hotspur",
@@ -540,6 +570,21 @@
    "Lässt sich verbinden mit West Ham United - Cardiff City in London am Mittwoch 27 Januar.",
    "Ohne Mitgliedschaft erhältlich (freier Verkauf).",
    "Gespielt im The Den (London)."
+  ]
+ },
+ {
+  "k": "birmingham",
+  "naam": "Birmingham City",
+  "tegen": "West Ham United Live On Blues+",
+  "comp": "Championship",
+  "aftrap": "2027-01-10T15:00",
+  "stadion": "St Andrew's",
+  "stad": "Birmingham",
+  "moment": "2026-12-17T11:00",
+  "label": "Freier Verkauf",
+  "waarom": [
+   "Ohne Mitgliedschaft erhältlich (freier Verkauf).",
+   "Gespielt im St Andrew's (Birmingham)."
   ]
  },
  {
@@ -658,6 +703,21 @@
   "waarom": [
    "Ohne Mitgliedschaft erhältlich (freier Verkauf).",
    "Gespielt im St Andrew's (Birmingham)."
+  ]
+ },
+ {
+  "k": "lazio",
+  "naam": "SS Lazio",
+  "tegen": "Inter",
+  "comp": "Serie A",
+  "aftrap": "2027-01-06T19:45",
+  "stadion": "Stadio Olimpico",
+  "stad": "Rom",
+  "moment": "2026-12-18T12:00",
+  "label": "Freier Verkauf",
+  "waarom": [
+   "Ohne Mitgliedschaft erhältlich (freier Verkauf).",
+   "Gespielt im Stadio Olimpico (Rom)."
   ]
  },
  {

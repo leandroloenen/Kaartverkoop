@@ -1,6 +1,6 @@
 ADRES: https://www.acffiorentina.com/en/news
 patroon: /en/news/info-biglietti-fiorentina-vs-[a-z0-9-]+$
-aantal links op de pagina: 256
+aantal links op de pagina: 251
 
 https://www.acffiorentina.com/en/centenario
 https://www.acffiorentina.com/en/viola-park-efcba4463b517f137f62c85ae31dd127
@@ -48,46 +48,42 @@ https://www.acffiorentina.com/en
 https://www.acffiorentina.com/en/news#
 https://www.acffiorentina.com/en/faq
 https://www.acffiorentina.com/en/authentication/login
+https://wa.me/?text=RiGioca%20la%20Storia:%20Fiorentina%E2%80%99s%20Centenary%20told%20by%20its%20affiliates%20https://www.acffiorentina.com/en/news/rigioca-la-storia-il-centenario-raccontato-dalle-affiliate-171226
+http://twitter.com/share?url=https://www.acffiorentina.com/en/news/rigioca-la-storia-il-centenario-raccontato-dalle-affiliate-171226
+https://www.facebook.com/sharer/sharer.php?u=https://www.acffiorentina.com/en/news/rigioca-la-storia-il-centenario-raccontato-dalle-affiliate-171226
+https://www.acffiorentina.com/en/news/rigioca-la-storia-il-centenario-raccontato-dalle-affiliate-171226
+https://wa.me/?text=Vanoli%20discusses%20cup%20win%20over%20Napoli%20%20https://www.acffiorentina.com/en/news/mister-vanoli-dopo-il-napoli-171226
+http://twitter.com/share?url=https://www.acffiorentina.com/en/news/mister-vanoli-dopo-il-napoli-171226
+https://www.facebook.com/sharer/sharer.php?u=https://www.acffiorentina.com/en/news/mister-vanoli-dopo-il-napoli-171226
+https://www.acffiorentina.com/en/news/mister-vanoli-dopo-il-napoli-171226
+https://wa.me/?text=Dragusin%20hails%20confidence-boosting%20cup%20win%20https://www.acffiorentina.com/en/news/dragusin-dopo-il-napoli
+http://twitter.com/share?url=https://www.acffiorentina.com/en/news/dragusin-dopo-il-napoli
+https://www.facebook.com/sharer/sharer.php?u=https://www.acffiorentina.com/en/news/dragusin-dopo-il-napoli
+https://www.acffiorentina.com/en/news/dragusin-dopo-il-napoli
+https://wa.me/?text=Highlights:%20Napoli%201-1%20Fiorentina%20(4-5%20on%20penalties)%20https://www.acffiorentina.com/en/news/highlights-napoli-fiorentina-1-1-(5-6-d-c-r-)
+http://twitter.com/share?url=https://www.acffiorentina.com/en/news/highlights-napoli-fiorentina-1-1-(5-6-d-c-r-)
+https://www.facebook.com/sharer/sharer.php?u=https://www.acffiorentina.com/en/news/highlights-napoli-fiorentina-1-1-(5-6-d-c-r-)
+https://www.acffiorentina.com/en/news/highlights-napoli-fiorentina-1-1-(5-6-d-c-r-)
+https://wa.me/?text=Viola%20beat%20Napoli%20to%20reach%20Coppa%20quarters!%20https://www.acffiorentina.com/en/news/napoli-fiorentina-coppa-italia-161226
+http://twitter.com/share?url=https://www.acffiorentina.com/en/news/napoli-fiorentina-coppa-italia-161226
+https://www.facebook.com/sharer/sharer.php?u=https://www.acffiorentina.com/en/news/napoli-fiorentina-coppa-italia-161226
+https://www.acffiorentina.com/en/news/napoli-fiorentina-coppa-italia-161226
+https://wa.me/?text=Primavera%20highlights:%20Fiorentina%201-1%20Bologna%20https://www.acffiorentina.com/en/news/highlights-primavera-fiorentina-bologna-161226
+http://twitter.com/share?url=https://www.acffiorentina.com/en/news/highlights-primavera-fiorentina-bologna-161226
+https://www.facebook.com/sharer/sharer.php?u=https://www.acffiorentina.com/en/news/highlights-primavera-fiorentina-bologna-161226
+https://www.acffiorentina.com/en/news/highlights-primavera-fiorentina-bologna-161226
+https://wa.me/?text=Kick-off%20times%20for%20Serie%20A%20Matchdays%2020-21%20https://www.acffiorentina.com/en/news/anticipi-e-posticipi-20a-e-21a-giornata-seria-a-151226
+http://twitter.com/share?url=https://www.acffiorentina.com/en/news/anticipi-e-posticipi-20a-e-21a-giornata-seria-a-151226
+https://www.facebook.com/sharer/sharer.php?u=https://www.acffiorentina.com/en/news/anticipi-e-posticipi-20a-e-21a-giornata-seria-a-151226
+https://www.acffiorentina.com/en/news/anticipi-e-posticipi-20a-e-21a-giornata-seria-a-151226
+https://wa.me/?text=Squad%20for%20Napoli%20v%20Fiorentina%20%20https://www.acffiorentina.com/en/news/convocati-151226
+http://twitter.com/share?url=https://www.acffiorentina.com/en/news/convocati-151226
+https://www.facebook.com/sharer/sharer.php?u=https://www.acffiorentina.com/en/news/convocati-151226
+https://www.acffiorentina.com/en/news/convocati-151226
 https://wa.me/?text=Italian%20football%20elected%20Adriano%20Galliani%20President:%20Fiorentina%27s%20statement%20https://www.acffiorentina.com/en/news/elezione-figc-nota-fiorentina
 http://twitter.com/share?url=https://www.acffiorentina.com/en/news/elezione-figc-nota-fiorentina
 https://www.facebook.com/sharer/sharer.php?u=https://www.acffiorentina.com/en/news/elezione-figc-nota-fiorentina
 https://www.acffiorentina.com/en/news/elezione-figc-nota-fiorentina
-https://wa.me/?text=Tickets%20for%20Fiorentina%20v%20Bologna%20on%20general%20sale%20https://www.acffiorentina.com/en/news/info-biglietti-fiorentina-vs-bologna-09126
-http://twitter.com/share?url=https://www.acffiorentina.com/en/news/info-biglietti-fiorentina-vs-bologna-09126
-https://www.facebook.com/sharer/sharer.php?u=https://www.acffiorentina.com/en/news/info-biglietti-fiorentina-vs-bologna-09126
-https://www.acffiorentina.com/en/news/info-biglietti-fiorentina-vs-bologna-09126
-https://wa.me/?text=Highlights:%20Parma%201-0%20Fiorentina%20https://www.acffiorentina.com/en/news/highlights-parma-fiorentina-0-1-131226
-http://twitter.com/share?url=https://www.acffiorentina.com/en/news/highlights-parma-fiorentina-0-1-131226
-https://www.facebook.com/sharer/sharer.php?u=https://www.acffiorentina.com/en/news/highlights-parma-fiorentina-0-1-131226
-https://www.acffiorentina.com/en/news/highlights-parma-fiorentina-0-1-131226
-https://wa.me/?text=De%20Gea%20analyzes%20Parma%20reverse%20https://www.acffiorentina.com/en/news/de-gea-dopo-il-parma-131226
-http://twitter.com/share?url=https://www.acffiorentina.com/en/news/de-gea-dopo-il-parma-131226
-https://www.facebook.com/sharer/sharer.php?u=https://www.acffiorentina.com/en/news/de-gea-dopo-il-parma-131226
-https://www.acffiorentina.com/en/news/de-gea-dopo-il-parma-131226
-https://wa.me/?text=Vanoli%20on%20Parma%20defeat%20https://www.acffiorentina.com/en/news/mister-vanoli-dopo-il-parma-131226
-http://twitter.com/share?url=https://www.acffiorentina.com/en/news/mister-vanoli-dopo-il-parma-131226
-https://www.facebook.com/sharer/sharer.php?u=https://www.acffiorentina.com/en/news/mister-vanoli-dopo-il-parma-131226
-https://www.acffiorentina.com/en/news/mister-vanoli-dopo-il-parma-131226
-https://wa.me/?text=Federico%20Croci%20wins%20U17%20World%20Cup%20with%20Italy%20https://www.acffiorentina.com/en/news/croci-mondiale-u17-qatar-italia-spagna-131226
-http://twitter.com/share?url=https://www.acffiorentina.com/en/news/croci-mondiale-u17-qatar-italia-spagna-131226
-https://www.facebook.com/sharer/sharer.php?u=https://www.acffiorentina.com/en/news/croci-mondiale-u17-qatar-italia-spagna-131226
-https://www.acffiorentina.com/en/news/croci-mondiale-u17-qatar-italia-spagna-131226
-https://wa.me/?text=Parma%201-0%20Fiorentina%20https://www.acffiorentina.com/en/news/parma-fiorentina-diretta-cronaca-serie-a
-http://twitter.com/share?url=https://www.acffiorentina.com/en/news/parma-fiorentina-diretta-cronaca-serie-a
-https://www.facebook.com/sharer/sharer.php?u=https://www.acffiorentina.com/en/news/parma-fiorentina-diretta-cronaca-serie-a
-https://www.acffiorentina.com/en/news/parma-fiorentina-diretta-cronaca-serie-a
-https://wa.me/?text=Primavera%20highlights:%20Lazio%201-2%20Fiorentina%20https://www.acffiorentina.com/en/news/highlights-primavera-lazio-fiorentina-1-2-131226
-http://twitter.com/share?url=https://www.acffiorentina.com/en/news/highlights-primavera-lazio-fiorentina-1-2-131226
-https://www.facebook.com/sharer/sharer.php?u=https://www.acffiorentina.com/en/news/highlights-primavera-lazio-fiorentina-1-2-131226
-https://www.acffiorentina.com/en/news/highlights-primavera-lazio-fiorentina-1-2-131226
-https://wa.me/?text=Squad%20for%20Parma%20v%20Fiorentina%20https://www.acffiorentina.com/en/news/convocati-121226
-http://twitter.com/share?url=https://www.acffiorentina.com/en/news/convocati-121226
-https://www.facebook.com/sharer/sharer.php?u=https://www.acffiorentina.com/en/news/convocati-121226
-https://www.acffiorentina.com/en/news/convocati-121226
-https://wa.me/?text=Viola%20Women%20beaten%202-0%20by%20Milan%20%20https://www.acffiorentina.com/en/news/12-12-26-match-report-milan-fw-2-0
-http://twitter.com/share?url=https://www.acffiorentina.com/en/news/12-12-26-match-report-milan-fw-2-0
-https://www.facebook.com/sharer/sharer.php?u=https://www.acffiorentina.com/en/news/12-12-26-match-report-milan-fw-2-0
-https://www.acffiorentina.com/en/news/12-12-26-match-report-milan-fw-2-0
 https://www.joma-sport.com/it_IT/
 https://www.estra.it/
 https://www.bet365scores.it/
@@ -111,27 +107,28 @@ https://www.iubenda.com/privacy-policy/77265022/cookie-policy
 hoofdpagina: 200 https://www.acffiorentina.com/en/news server=Kestrel cf-ray=nee inhoud=text/html; charset=utf-8
 eindadres: https://www.acffiorentina.com/en/news
 titel: ACF Fiorentina | News
-lengte html: 235997 tekens; frames: 2
-xhr/fetch: 200 POST https://pagead2.googlesyndication.com/ccm/collect?rcb=17&frm=0&apvc=1&ae=g&en=page_view&dl=https%3A%2F%2Fwww.acffiorentina.com%2Fen%2Fnews&s (-)
-xhr/fetch: 200 GET https://maps.googleapis.com/maps/api/mapsjs/gen_204?csp_test=true (application/json; charset=UTF-)
+lengte html: 240377 tekens; frames: 2
+xhr/fetch: 200 POST https://pagead2.googlesyndication.com/ccm/collect?rcb=14&frm=0&apvc=1&ae=g&en=page_view&dl=https%3A%2F%2Fwww.acffiorentina.com%2Fen%2Fnews&s (-)
 xhr/fetch: 200 POST https://www.acffiorentina.com/kentico.activities/kenticoactivitylogger/log (text/plain)
 xhr/fetch: 200 GET https://cdn.plyr.io/3.7.8/plyr.svg (image/svg+xml)
 xhr/fetch: 200 GET https://cdn.plyr.io/3.7.8/plyr.svg (image/svg+xml)
 xhr/fetch: 200 GET https://cdn.plyr.io/3.7.8/plyr.svg (image/svg+xml)
 xhr/fetch: 200 GET https://cdn.plyr.io/3.7.8/plyr.svg (image/svg+xml)
-xhr/fetch: 200 POST https://pagead2.googlesyndication.com/ccm/collect?rcb=6&frm=0&apvc=0&tid=AW-10865403917&en=page_view&dl=https%3A%2F%2Fwww.acffiorentina.com% (-)
-xhr/fetch: 204 POST https://www.google-analytics.com/g/collect?v=2&tid=G-EKC655Q48G&gtm=45je6cb1v888750198za20ozb889289021zd889289021xf1&_p=1797332995740&gcs=G1 (text/plain)
+xhr/fetch: 200 GET https://cdn.plyr.io/3.7.8/plyr.svg (image/svg+xml)
+xhr/fetch: 200 GET https://maps.googleapis.com/maps/api/mapsjs/gen_204?csp_test=true (application/json; charset=UTF-)
+xhr/fetch: 204 POST https://www.google-analytics.com/g/collect?v=2&tid=G-EKC655Q48G&gtm=45je6cg1v888750198za20ozb889289021zd889289021xf1&_p=1797581590864&gcs=G1 (text/plain)
+xhr/fetch: 200 POST https://pagead2.googlesyndication.com/ccm/collect?rcb=16&frm=0&apvc=0&tid=AW-10865403917&en=page_view&dl=https%3A%2F%2Fwww.acffiorentina.com (-)
 xhr/fetch: 204 POST https://idb.iubenda.com/csdata?db=hits1 (-)
-xhr/fetch: 204 POST https://www.google-analytics.com/g/collect?v=2&tid=G-EKC655Q48G&gtm=45je6cb1v888750198z8889289021za20gzb889289021zd889289021xf1&_p=179733299 (text/plain)
-xhr/fetch: 204 POST https://www.google-analytics.com/g/collect?v=2&tid=G-EKC655Q48G&gtm=45je6cb1v888750198za20gzb889289021zd889289021xf1&_p=1797332995740&gcs=G1 (text/plain)
-mislukt: https://acffiorentina-cdn.thron.com/static/THEQB1_DE_GEA_DOPO_PARMA_FUORI_722900.mp4?xseo= -> net::ERR_ABORTED
-mislukt: https://acffiorentina-cdn.thron.com/static/NGLBIF_Vanoli_post_Parma_AM41QP.mp4?xseo= -> net::ERR_ABORTED
-mislukt: https://acffiorentina-cdn.thron.com/static/49VQYB_HL_14a_Primavera_Lazio-ACF_1-2__Jallow__autogol_A44MSR.mp4?xseo= -> net::ERR_ABORTED
-mislukt: https://acffiorentina-cdn.thron.com/static/THEQB1_DE_GEA_DOPO_PARMA_FUORI_722900.mp4?xseo= -> net::ERR_ABORTED
-mislukt: https://acffiorentina-cdn.thron.com/static/49VQYB_HL_14a_Primavera_Lazio-ACF_1-2__Jallow__autogol_A44MSR.mp4?xseo= -> net::ERR_ABORTED
-mislukt: https://acffiorentina-cdn.thron.com/static/NGLBIF_Vanoli_post_Parma_AM41QP.mp4?xseo= -> net::ERR_ABORTED
-mislukt: https://acffiorentina-cdn.thron.com/static/WZMCQS_Highlights_Parma_-_Fiorentina_1MKS0X.mp4?xseo= -> net::ERR_ABORTED
-mislukt: https://acffiorentina-cdn.thron.com/static/WZMCQS_Highlights_Parma_-_Fiorentina_1MKS0X.mp4?xseo= -> net::ERR_ABORTED
-mislukt: https://acffiorentina-cdn.thron.com/static/49VQYB_HL_14a_Primavera_Lazio-ACF_1-2__Jallow__autogol_A44MSR.mp4?xseo= -> net::ERR_ABORTED
-mislukt: https://acffiorentina-cdn.thron.com/static/WZMCQS_Highlights_Parma_-_Fiorentina_1MKS0X.mp4?xseo= -> net::ERR_ABORTED
+xhr/fetch: 204 POST https://www.google-analytics.com/g/collect?v=2&tid=G-EKC655Q48G&gtm=45je6cg1v888750198z8889289021za20gzb889289021zd889289021xf1&_p=179758159 (text/plain)
+xhr/fetch: 204 POST https://www.google-analytics.com/g/collect?v=2&tid=G-EKC655Q48G&gtm=45je6cg1v888750198za20gzb889289021zd889289021xf1&_p=1797581590864&gcs=G1 (text/plain)
+mislukt: https://acffiorentina-cdn.thron.com/static/X6XEIL_dragusin_dopo_napoli_coppa_ENAHTJ.mp4?xseo= -> net::ERR_ABORTED
+mislukt: https://acffiorentina-cdn.thron.com/static/B9RIWO_RiGioca_la_Storia_V2_RCF8FV.mp4?xseo= -> net::ERR_ABORTED
+mislukt: https://acffiorentina-cdn.thron.com/static/SD3HMB_HL_15a_Primavera_Fiorentina-Bologna_1-1__Egharevba_0RE35E.mp4?xseo= -> net::ERR_ABORTED
+mislukt: https://acffiorentina-cdn.thron.com/static/B9RIWO_RiGioca_la_Storia_V2_RCF8FV.mp4?xseo= -> net::ERR_ABORTED
+mislukt: https://acffiorentina-cdn.thron.com/static/JRJZHG_Vanoli_post_Napoli_G1BZ3D.mp4?xseo= -> net::ERR_ABORTED
+mislukt: https://acffiorentina-cdn.thron.com/static/OU1LR2_Coppa_Italia_Highlights_Napoli_-_Fiorentina_1DJ0AY.mp4?xseo= -> net::ERR_ABORTED
+mislukt: https://acffiorentina-cdn.thron.com/static/X6XEIL_dragusin_dopo_napoli_coppa_ENAHTJ.mp4?xseo= -> net::ERR_ABORTED
+mislukt: https://acffiorentina-cdn.thron.com/static/JRJZHG_Vanoli_post_Napoli_G1BZ3D.mp4?xseo= -> net::ERR_ABORTED
+mislukt: https://acffiorentina-cdn.thron.com/static/OU1LR2_Coppa_Italia_Highlights_Napoli_-_Fiorentina_1DJ0AY.mp4?xseo= -> net::ERR_ABORTED
+mislukt: https://acffiorentina-cdn.thron.com/static/SD3HMB_HL_15a_Primavera_Fiorentina-Bologna_1-1__Egharevba_0RE35E.mp4?xseo= -> net::ERR_ABORTED
 begin html: <!DOCTYPE html><html lang="en" data-bs-theme="dark"><head>     <meta charset="utf-8">     <meta name="viewport" content="width=device-width, initial-scale=1">     <meta http-equiv="x-ua-compatible" content="ie=edge">     <meta name="referrer" content="always">      <title>ACF Fiorentina | News</title>          <meta name="description" content="News ACF Fiorentina: stay updated on all the latest news, matches, results, events and updates from the Viola world.">         <meta property="og:descript

@@ -8,18 +8,6 @@ X-WR-TIMEZONE:Europe/Amsterdam
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:crystal-palace-2027-01-23-lid-1@footballticketscout.com
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261217
-DTEND;VALUE=DATE:20261218
-SUMMARY:Venta de entradas Crystal Palace – Tottenham Hotspur: Otros socio
- s y abonados
-DESCRIPTION:Otros socios y abonados. Crystal Palace – Tottenham Hotspur (
- Premier League\, sábado 23 enero 2027). https://footballticketscout.com/e
- s/club/crystal-palace/
-URL:https://footballticketscout.com/es/club/crystal-palace/
-END:VEVENT
-BEGIN:VEVENT
 UID:crystal-palace-2027-01-23-lid-2@footballticketscout.com
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20261222

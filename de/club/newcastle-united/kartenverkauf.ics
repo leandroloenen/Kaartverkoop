@@ -7,4 +7,56 @@ X-WR-CALNAME:Kartenverkauf Newcastle United
 X-WR-TIMEZONE:Europe/Amsterdam
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:newcastle-2027-01-16-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20261221T100000Z
+DTEND:20261221T101500Z
+SUMMARY:Kartenverkauf Newcastle United – Fulham: Mags Mitglied sale
+DESCRIPTION:Mags Mitglied sale. Newcastle United – Fulham (Premier League
+ \, Samstag 16 Januar 2027 um 16:00). https://footballticketscout.com/de/cl
+ ub/newcastle-united/
+URL:https://footballticketscout.com/de/club/newcastle-united/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kartenverkauf Newcastle United – Fulham: Mags Mitglied sale
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:newcastle-2027-01-30-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270104T120000Z
+DTEND:20270104T121500Z
+SUMMARY:Kartenverkauf Newcastle United – Brighton & Hove Albion: Mags Mit
+ glied ballot (entry opens)
+DESCRIPTION:Mags Mitglied ballot (entry opens). Newcastle United – Bright
+ on & Hove Albion (Premier League\, Samstag 30 Januar 2027 um 16:00). https
+ ://footballticketscout.com/de/club/newcastle-united/
+URL:https://footballticketscout.com/de/club/newcastle-united/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kartenverkauf Newcastle United – Brighton & Hove Albion: Mags
+  Mitglied ballot (entry opens)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:newcastle-2027-01-30-lid-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270111T100000Z
+DTEND:20270111T101500Z
+SUMMARY:Kartenverkauf Newcastle United – Brighton & Hove Albion: Mags Mit
+ glied sale
+DESCRIPTION:Mags Mitglied sale. Newcastle United – Brighton & Hove Albion
+  (Premier League\, Samstag 30 Januar 2027 um 16:00). https://footballticke
+ tscout.com/de/club/newcastle-united/
+URL:https://footballticketscout.com/de/club/newcastle-united/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kartenverkauf Newcastle United – Brighton & Hove Albion: Mags
+  Mitglied sale
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
 END:VCALENDAR

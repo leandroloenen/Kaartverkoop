@@ -1,6 +1,6 @@
 ADRES: https://www.ga-eagles.nl/category/eerste-selectie/
 patroon: kaartverkoopinformatie-go-ahead-eagles-
-aantal links op de pagina: 203
+aantal links op de pagina: 204
 
 https://www.cookiebot.com/en/what-is-behind-powered-by-cookiebot/?utm_source=banner_cb&utm_medium=referral&utm_content=v2
 https://www.ga-eagles.nl/eerste-selectie/#
@@ -21,6 +21,7 @@ https://www.ga-eagles.nl/
 https://gaeagles.tmtickets.nl/
 http://shop.ga-eagles.nl/
 https://mijn.ga-eagles.nl/oauth/authorize?response_type=code&state=&prompt=consent&client_id=4&scope=openid%20email%20profile&redirect_uri=https://www.ga-eagles.nl
+https://verbouwing.ga-eagles.nl/
 https://www.ga-eagles.nl/eerste-selectie/
 https://www.ga-eagles.nl/eerste-selectie-spelers/
 https://www.ga-eagles.nl/eerste-selectie-staf/
@@ -101,8 +102,16 @@ https://www.ga-eagles.nl/disclaimer/
 hoofdpagina: 301 https://www.ga-eagles.nl/category/eerste-selectie/ server=cloudflare cf-ray=ja inhoud=text/html; charset=UTF-8
 eindadres: https://www.ga-eagles.nl/eerste-selectie/
 titel: Eerste Selectie - Go Ahead Eagles
-lengte html: 151650 tekens; frames: 3
+lengte html: 150601 tekens; frames: 3
 xhr/fetch: 200 GET https://consentcdn.cookiebot.eu/consentconfig/16559856-6305-4d7c-8ac8-050f49321409/settings.json (application/json)
-xhr/fetch: 204 POST https://www.google-analytics.com/g/collect?v=2&tid=G-M5NKHE17B7&gtm=45je6cf1v890201025za20ozb849713464zd849713464xf1&_p=1797506637369&gcs=G1 (text/plain)
+xhr/fetch: 204 POST https://www.google-analytics.com/g/collect?v=2&tid=G-M5NKHE17B7&gtm=45je6cg1v890201025za20ozb849713464zd849713464xf1&_p=1797581344586&gcs=G1 (text/plain)
 xhr/fetch: 204 POST https://www.ga-eagles.nl/cdn-cgi/rum? (text/plain)
+mislukt: https://storage.googleapis.com/ga-eagles-media/wp-content/uploads/Footer-App-Store.svg -> net::ERR_BLOCKED_BY_ORB
+mislukt: https://storage.googleapis.com/ga-eagles-media/wp-content/uploads/header_linkedin.svg -> net::ERR_BLOCKED_BY_ORB
+mislukt: https://storage.googleapis.com/ga-eagles-media/wp-content/uploads/Footer-google-play-3.svg -> net::ERR_BLOCKED_BY_ORB
+console-fout: Failed to load resource: the server responded with a status of 404 ()
+console-fout: Failed to load resource: the server responded with a status of 404 ()
+console-fout: Failed to load resource: the server responded with a status of 404 ()
+console-fout: Failed to load resource: the server responded with a status of 404 ()
+console-fout: Failed to load resource: the server responded with a status of 404 ()
 begin html: <!DOCTYPE html><html lang="nl-NL"><head> 	<meta charset="UTF-8"> 	<meta name="viewport" content="width=device-width, initial-scale=1"> 	<link rel="profile" href="https://gmpg.org/xfn/11"> 		<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">  	<!-- This site is optimized with the Yoast SEO plugin v29.1 - https://yoast.com/product/yoast-seo-wordpress/ --> 	<title>Eerste Selectie - Go Ahead Eagles</title> <link data-rocket-prefetch="" href="h

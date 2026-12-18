@@ -8,18 +8,6 @@ X-WR-TIMEZONE:Europe/Amsterdam
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:crystal-palace-2027-01-23-lid-1@footballticketscout.com
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261217
-DTEND;VALUE=DATE:20261218
-SUMMARY:Ticket sale Crystal Palace – Tottenham Hotspur: Other members and
-  season ticket holders
-DESCRIPTION:Other members and season ticket holders. Crystal Palace – Tot
- tenham Hotspur (Premier League\, Saturday 23 January 2027). https://footba
- llticketscout.com/en/club/crystal-palace/
-URL:https://footballticketscout.com/en/club/crystal-palace/
-END:VEVENT
-BEGIN:VEVENT
 UID:crystal-palace-2027-01-23-lid-2@footballticketscout.com
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20261222

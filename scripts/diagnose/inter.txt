@@ -1,14 +1,360 @@
 ADRES: https://www.inter.it/en/tickets
 
 Funzionalità di accessibilità disponibili: premi Alt+0 per aprire
- 
-WEBSITE 
-UNDER 
-MAINTENANCE
-We are currently performing scheduled maintenance to improve our services. Our website will be back online shortly.
+NEWS
+NEWS
+All news
+Team
+Club
+Tickets and stadium
+Inter Women
+Under 23
+Youth sector
+Sustainability
+Community
+History
+Partner
+Inter Club
+Inter Academy
+SEASON
+SEASON
+Teams
+Fixtures, Table, Results
+Inter Women
+Inter U23
+Youth Sector
+Inter Calendar
+Matchday programme
+CLUB
+CLUB
+Org. chart
+Generali Stadium
+Hall of Fame
+Investors
+Code of ethics & Organizational Models
+Work with us
+Transparency
+Contact
+Honours
+Inter Club
+Inter Academy
+INTER TV
+MADE OF INTER
+INTERISTA
+SHOP
+TICKETS
+TICKETS
+Buy
+Tickets
+Hospitality
+U23 Tickets
+Season Pass
+Away matches
+Ticket Management
+Season pass resale
+Change owner
+Siamo Noi Card
+Info & Services
+Stadium
+Parking
+Media and accreditations
+Persone con disabilità
+FAQ
+LOGIN
+TICKETS
 
-Italian version
-All partners
+Are you looking for
+
+HOSPITALITY
+TICKET GIFT CARD
+SIAMO NOI CARD
+U23 TICKETS
+
+HIGHLIGHTED MATCH
+
+Sun 10 Jan 2027
+
+19:45
+
+"G.Meazza" Milano
+
+INTER
+
+VS
+
+JUVENTUS
+
+BUY TICKETS
+BUY HOSPITALITY TICKETS
+See prices
+
+Match details
+
+Match starts in
+
+23D
+11H
+39M
+22S
+
+TICKET GIFT CARD
+
+Regala l’emozione di San Siro nerazzurro: scegli tu l'importo della Gift Card, a partire da 10 Euro.
+
+ACQUISTA ORA
+Month
+January
+February
+March
+April
+May
+Competition
+Coppa Italia Frecciarossa
+Serie A ENILIVE
+UEFA Champions League
+
+JANUARY
+
+Sun 3 Jan 2027
+
+11:30
+
+"G.Meazza" Milano
+
+INTER
+
+VS
+
+SASSUOLO
+
+BUY TICKETS
+BUY HOSPITALITY TICKETS
+See prices
+
+Match details
+
+Match starts in
+
+16D
+3H
+24M
+22S
+
+Tue 19 Jan 2027
+
+20:00
+
+"G.Meazza" Milano
+
+INTER
+
+VS
+
+LIVERPOOL FC
+
+BUY TICKETS
+BUY HOSPITALITY TICKETS
+See prices
+
+Match details
+
+Sat 23 Jan 2027
+
+17:00
+
+"G.Meazza" Milano
+
+INTER
+
+VS
+
+VENEZIA
+
+BUY TICKETS
+BUY HOSPITALITY TICKETS
+See prices
+
+Match details
+
+FEBRUARY
+
+Wed 3 Feb 2027
+
+20:00
+
+"G.Meazza" Milano
+
+INTER
+
+VS
+
+BOLOGNA
+
+BUY TICKETS
+BUY HOSPITALITY TICKETS
+
+Match details
+
+Fixture to be confirmed
+Sun 7 Feb 2027
+
+14:00
+
+"G.Meazza" Milano
+
+INTER
+
+VS
+
+CAGLIARI
+
+BUY TICKETS
+BUY HOSPITALITY TICKETS
+See prices
+
+Match details
+
+Fixture to be confirmed
+Sun 14 Feb 2027
+
+14:00
+
+"G.Meazza" Milano
+
+INTER
+
+VS
+
+AC MILAN
+
+BUY TICKETS
+BUY HOSPITALITY TICKETS
+
+Match details
+
+Fixture to be confirmed
+Sun 28 Feb 2027
+
+14:00
+
+"G.Meazza" Milano
+
+INTER
+
+VS
+
+ATALANTA
+
+BUY TICKETS
+BUY HOSPITALITY TICKETS
+
+Match details
+
+Fixture to be confirmed
+
+MARCH
+
+Sun 21 Mar 2027
+
+14:00
+
+"G.Meazza" Milano
+
+INTER
+
+VS
+
+FROSINONE
+
+BUY TICKETS
+BUY HOSPITALITY TICKETS
+
+Match details
+
+Fixture to be confirmed
+
+APRIL
+
+Sun 11 Apr 2027
+
+13:00
+
+"G.Meazza" Milano
+
+INTER
+
+VS
+
+ROMA
+
+BUY TICKETS
+BUY HOSPITALITY TICKETS
+
+Match details
+
+Fixture to be confirmed
+Sun 25 Apr 2027
+
+13:00
+
+"G.Meazza" Milano
+
+INTER
+
+VS
+
+BOLOGNA
+
+BUY TICKETS
+BUY HOSPITALITY TICKETS
+
+Match details
+
+Fixture to be confirmed
+
+MAY
+
+Sun 9 May 2027
+
+13:00
+
+"G.Meazza" Milano
+
+INTER
+
+VS
+
+LECCE
+
+BUY TICKETS
+BUY HOSPITALITY TICKETS
+
+Match details
+
+Fixture to be confirmed
+Sun 23 May 2027
+
+13:00
+
+"G.Meazza" Milano
+
+INTER
+
+VS
+
+LAZIO
+
+BUY TICKETS
+BUY HOSPITALITY TICKETS
+
+Match details
+
+Fixture to be confirmed
+TICKET GIFT CARD
+
+Regala l’emozione di San Siro nerazzurro: scegli tu l'importo della Gift Card, a partire da 10 Euro.
+
+ACQUISTA ORA
 FORZA 
 INTER
 NEWS
@@ -65,40 +411,40 @@ Cookie Center
 
 Copyright © 1995 — 2026 F.C. Internazionale Milano P.IVA 04231750151
 ----- NETWERKDIAGNOSE -----
-hoofdpagina: 302 https://www.inter.it/en/tickets server=cloudflare cf-ray=ja inhoud=text/html; charset=UTF-8
-eindadres: https://www.inter.it/en/courtesy-page
-titel: Courtesy Page | Inter.it
-lengte html: 391751 tekens; frames: 2
-xhr/fetch: 200 GET https://www.inter.it/api/geo-location (application/json; charset=utf-)
-xhr/fetch: 404 GET https://www.inter.it/api/celebration-banner?locale=en (application/json; charset=utf-)
+hoofdpagina: 200 https://www.inter.it/en/tickets server=cloudflare cf-ray=ja inhoud=text/html; charset=utf-8
+eindadres: https://www.inter.it/en/tickets
+titel: TICKETS | Inter.it
+lengte html: 689678 tekens; frames: 4
 xhr/fetch: 200 POST https://graphql.contentful.com/content/v1/spaces/fylj32av9tk5/environments/master (application/json; charset=utf-)
-xhr/fetch: 200 HEAD https://www.inter.it/_next/data/pCvrRRlcPQ8R3VZ6au-_Y/en/courtesy-page.json?slug=courtesy-page (application/json; charset=utf-)
-xhr/fetch: 200 POST https://www.inter.it/gtg/gs/ccm/collect?rcb=16&frm=0&apvc=1&ae=g&en=page_view&dl=https%3A%2F%2Fwww.inter.it%2Fen%2Fcourtesy-page&scrsrc=www. (text/plain)
-xhr/fetch: 200 GET https://www.inter.it/_next/data/pCvrRRlcPQ8R3VZ6au-_Y/en.json (application/json; charset=utf-)
-xhr/fetch: 200 POST https://www.inter.it/gtg/gs/ccm/collect?rcb=16&frm=0&apvc=0&ae=g&en=page_view&dl=https%3A%2F%2Fwww.inter.it%2Fen%2Fcourtesy-page&scrsrc=www. (text/plain)
-xhr/fetch: 200 POST https://www.inter.it/gtg/gs/ccm/collect?rcb=1&frm=0&apvc=0&tid=AW-945552996&en=page_view&dl=https%3A%2F%2Fwww.inter.it%2Fen%2Fcourtesy-page& (text/plain)
-xhr/fetch: 200 GET https://www.inter.it/_next/data/pCvrRRlcPQ8R3VZ6au-_Y/it/courtesy-page.json (application/json; charset=utf-)
-xhr/fetch: 200 POST https://www.inter.it/gtg/gs/ccm/collect?rcb=1&frm=0&apvc=0&tid=DC-12719904&en=page_view&dl=https%3A%2F%2Fwww.inter.it%2Fen%2Fcourtesy-page&s (text/plain)
-xhr/fetch: 200 POST https://www.inter.it/gtg/gs/ccm/collect?rcb=8&frm=0&apvc=0&tid=AW-605923035&en=page_view&dl=https%3A%2F%2Fwww.inter.it%2Fen%2Fcourtesy-page& (text/plain)
-xhr/fetch: 200 POST https://www.inter.it/gtg/gs/ccm/collect?rcb=8&frm=0&apvc=0&ae=g&tid=AW-605923035&dl=https%3A%2F%2Fwww.inter.it%2Fen%2Fcourtesy-page&scrsrc=w (text/plain)
-xhr/fetch: 204 POST https://www.inter.it/gtg/ga/g/c?v=2&tid=G-WQTJBQ4LXH&gtm=45g92e6cf1v868804924za20szb71251277zd71251277xf4&_p=1797506435098&gcs=G100&gcd=13p3 (text/plain)
-xhr/fetch: 204 POST https://www.inter.it/gtg/ga/g/c?v=2&tid=G-J12R2HK48L&gtm=45g92e6cf1v889765864za20szb71251277zd71251277xf4&_p=1797506435098&gcs=G100&gcd=13p3 (text/plain)
-xhr/fetch: 204 POST https://www.inter.it/gtg/gs/measurement/conversion?random=1797506435624&cv=11&tid=G-J12R2HK48L&fst=1797506435624&fmt=8&en=session_start&gtm= (text/html; charset=UTF-8)
-xhr/fetch: 200 GET https://embeds.acswapp.com/accessibility/check?d=aHR0cHM6Ly93d3cuaW50ZXIuaXQ%3D (application/json; charset=utf-)
-xhr/fetch: 200 GET https://embeds.acswapp.com/accessibility/config.json?d=aHR0cHM6Ly93d3cuaW50ZXIuaXQ%3D (application/json; charset=utf-)
-xhr/fetch: 200 GET https://embeds.acswapp.com/i18n/it.json (application/json)
+xhr/fetch: 200 GET https://www.inter.it/api/geo-location (application/json; charset=utf-)
+xhr/fetch: 200 POST https://www.inter.it/gtg/gs/ccm/collect?rcb=10&frm=0&apvc=1&ae=g&en=page_view&dl=https%3A%2F%2Fwww.inter.it%2Fen%2Ftickets&scrsrc=www.inter. (text/plain)
+xhr/fetch: 204 POST https://www.inter.it/gtg/ga/g/c?v=2&tid=G-WQTJBQ4LXH&gtm=45g92e6cg1v868804924za20szb71251277zd71251277xf4&_p=1797581130865&gcs=G100&gcd=13p3 (text/plain)
+xhr/fetch: 204 POST https://www.inter.it/gtg/gs/measurement/conversion?random=1797581131093&cv=11&tid=G-J12R2HK48L&fst=1797581131093&fmt=8&en=session_start&gtm= (text/html; charset=UTF-8)
+xhr/fetch: 204 POST https://www.inter.it/gtg/ga/g/c?v=2&tid=G-J12R2HK48L&gtm=45g92e6cg1v889765864za20szb71251277zd71251277xf4&_p=1797581130865&gcs=G100&gcd=13p3 (text/plain)
+xhr/fetch: 200 POST https://www.inter.it/gtg/gs/ccm/collect?rcb=10&frm=0&apvc=0&tid=AW-605923035&en=page_view&dl=https%3A%2F%2Fwww.inter.it%2Fen%2Ftickets&scrsr (text/plain)
+xhr/fetch: 200 POST https://www.inter.it/gtg/gs/ccm/collect?rcb=10&frm=0&apvc=0&ae=g&tid=AW-605923035&dl=https%3A%2F%2Fwww.inter.it%2Fen%2Ftickets&scrsrc=www.in (text/plain)
+xhr/fetch: 200 POST https://www.inter.it/gtg/gs/ccm/collect?rcb=15&frm=0&apvc=0&tid=AW-945552996&en=page_view&dl=https%3A%2F%2Fwww.inter.it%2Fen%2Ftickets&scrsr (text/plain)
+xhr/fetch: 200 POST https://www.inter.it/gtg/gs/ccm/collect?rcb=15&frm=0&apvc=0&tid=DC-12719904&en=page_view&dl=https%3A%2F%2Fwww.inter.it%2Fen%2Ftickets&scrsrc (text/plain)
+xhr/fetch: 200 GET https://www.inter.it/_next/data/6XDG-CCK2CE7Wie2Dm2Mj/en/made-of-inter.json (application/json; charset=utf-)
+xhr/fetch: 200 GET https://www.inter.it/_next/data/6XDG-CCK2CE7Wie2Dm2Mj/en/news.json (application/json; charset=utf-)
+xhr/fetch: 200 GET https://www.inter.it/_next/data/6XDG-CCK2CE7Wie2Dm2Mj/en.json (application/json; charset=utf-)
+xhr/fetch: 200 GET https://www.inter.it/_next/data/6XDG-CCK2CE7Wie2Dm2Mj/en.json?slug=en (application/json; charset=utf-)
+xhr/fetch: 404 GET https://www.inter.it/_next/data/6XDG-CCK2CE7Wie2Dm2Mj/en/tickets/ticketgiftcard.json (-)
+xhr/fetch: 200 GET https://www.inter.it/_next/data/6XDG-CCK2CE7Wie2Dm2Mj/en/inter-tv.json (-)
 xhr/fetch: 200 GET https://v1.api.service.cmp.usercentrics.eu/latest/core/GGXcI-OHiXbvaQ (application/json; charset=utf-)
+xhr/fetch: 200 GET https://embeds.acswapp.com/accessibility/check?d=aHR0cHM6Ly93d3cuaW50ZXIuaXQ%3D (application/json; charset=utf-)
 xhr/fetch: 200 GET https://v1.api.service.cmp.usercentrics.eu/latest/1/cmp/en/GDPR/GGXcI-OHiXbvaQ/51.3.118/51.3.118?isOutsideRegion=true (application/json; charset=utf-)
+xhr/fetch: 200 GET https://embeds.acswapp.com/accessibility/config.json?d=aHR0cHM6Ly93d3cuaW50ZXIuaXQ%3D (application/json; charset=utf-)
+xhr/fetch: 200 GET https://api.talkdeskapp.com/2019-11/pas/livechats?touchpoint_value=ba95e439352642b18afd0806b6e5b693&sdk_version=v2 (application/json)
+xhr/fetch: 200 GET https://embeds.acswapp.com/i18n/it.json (application/json)
 xhr/fetch: 201 POST https://consent-api.service.consent.usercentrics.eu/consent/uw/3 (text/html)
-xhr/fetch: 200 GET https://www.inter.it/_next/data/pCvrRRlcPQ8R3VZ6au-_Y/en/inter-tv.json (application/json; charset=utf-)
-xhr/fetch: 200 GET https://www.inter.it/_next/data/pCvrRRlcPQ8R3VZ6au-_Y/en/news.json (application/json; charset=utf-)
-xhr/fetch: 200 GET https://www.inter.it/_next/data/pCvrRRlcPQ8R3VZ6au-_Y/en/teams.json (application/json; charset=utf-)
-xhr/fetch: 200 GET https://www.inter.it/_next/data/pCvrRRlcPQ8R3VZ6au-_Y/en/inter-club.json (application/json; charset=utf-)
+xhr/fetch: 200 GET https://talkdeskchatsdk.talkdeskapp.com/v2/widget/2.0.75/locales/en-US.json (application/json)
+xhr/fetch: 200 GET https://talkdeskchatsdk.talkdeskapp.com/v2/widget/2.0.75/locales/en-US.json (application/json)
 mislukt: https://open.http.mp.streamamg.com/p/3001560/sp/300156000/embedIframeJs/uiconf_id/30030997/partner_id/3001560 -> net::ERR_NAME_NOT_RESOLVED
 mislukt: https://portal.allyable.com/aweb?license=ff17b643d254459498e6c58bf88b023a -> net::ERR_ABORTED
-console-fout: Failed to load resource: the server responded with a status of 404 ()
 console-fout: Failed to load resource: net::ERR_NAME_NOT_RESOLVED
+console-fout: Failed to load resource: the server responded with a status of 404 ()
 console-fout: Failed to load resource: the server responded with a status of 401 ()
 console-fout: Refused to execute script from 'https://portal.allyable.com/aweb?license=ff17b643d254459498e6c58bf88b023a' because its MIME type ('') is not executabl
 console-fout: Failed to load resource: the server responded with a status of 404 ()
-begin html: <!DOCTYPE html><html lang="en" data-theme="light" style="color-scheme: light; --vh: 7.2px;" data-acw-pointer="fine" data-acw-page-filters=""><div id="acw_wrapper_masks" class="acw_wrapper notranslate" style="display: block !important; opacity: 1 !important;"></div><head><script type="text/javascript" async="" src="https://www.googletagmanager.com/gtm.js?id=GTM-WDHKX9&amp;gtg_health=1"></script><script type="text/javascript" async="" src="/gtg/YhNvgM3Cnns0d1PlV0QqtQvwYxvy7fBnyoirgKA8jPq-u7qZ"></s
+begin html: <!DOCTYPE html><html lang="en" data-theme="light" data-acw-pointer="fine" style="color-scheme: light; --vh: 7.2px;" data-acw-page-filters=""><div id="acw_wrapper_masks" class="acw_wrapper notranslate" style="display: block !important; opacity: 1 !important;"></div><head><script async="" src="https://www.googletagmanager.com/gtm.js?id=GTM-WDHKX9&amp;gtm_auth=&amp;gtm_preview=&amp;gtm_cookies_win=x"></script><script>       (function(w,d,s,l,i){w[l]=w[l]||[];         w[l].push({'gtm.start': new Dat

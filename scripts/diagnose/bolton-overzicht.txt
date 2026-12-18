@@ -109,31 +109,31 @@ https://www.bwfc.co.uk/official-membership
 https://www.bwfc.co.uk/stadium-tours
 https://www.bwfc.co.uk/more-bwfc
 https://www.bwitc.org.uk/
+https://www.bwfc.co.uk/news/wanderers-women-unity-test-awaits-after-west-didsbury-comeback
+https://www.bwfc.co.uk/news/final-whistle-christmas-delivery-deadline-extended-fri-12-noon
+https://www.bwfc.co.uk/news/ring-new-year-abba-tribute-casino-royale
+https://www.bwfc.co.uk/news/santas-coming-bolton-wanderers-breakfast
 https://www.bwfc.co.uk/news/players-and-staff-spread-christmas-cheer-across-bolton
-https://www.bwfc.co.uk/news/final-whistle-christmas-delivery-24-hours-order
 https://www.bwfc.co.uk/news/ticket-information-watford
 https://www.bwfc.co.uk/news/tickets-boxing-day-full-house-beckons-cant-make-it-list-your-seat
 https://www.bwfc.co.uk/news/u21s-report-huddersfield-town-3-wanderers-1
-https://www.bwfc.co.uk/news/santas-coming-bolton-wanderers-breakfast
 https://www.bwfc.co.uk/news/u21s-preview-huddersfield-town-v-wanderers
 https://www.bwfc.co.uk/news/ticket-details-and-kick-time-confirmed-burnley-fa-cup-fixture
 https://www.bwfc.co.uk/news/report-west-didsbury-chorlton-2-wanderers-women-5
 https://www.bwfc.co.uk/news/fa-youth-cup-report-wanderers-0-tottenham-hotspur-1
 https://www.bwfc.co.uk/news/destinology-player-match-wrexham-h-0
-https://www.bwfc.co.uk/news/fa-youth-cup-preview-wanderers-v-tottenham-hotspur
-https://www.bwfc.co.uk/news/stephenson-we-belong-here
 
 ----- NETWERKDIAGNOSE -----
 hoofdpagina: 202 https://www.bwfc.co.uk/news server=CloudFront cf-ray=nee inhoud=text/html; charset=UTF-8
 eindadres: https://www.bwfc.co.uk/news
 titel: Latest News | Bolton Wanderers FC
-lengte html: 178707 tekens; frames: 1
-xhr/fetch: 200 GET https://52a957b26354.4e6f25ae.us-east-2.token.awswaf.com/52a957b26354/68183f61efe7/6dfd342dbb61/inputs?client=browser&v=20261217 (application/json)
+lengte html: 178656 tekens; frames: 1
+xhr/fetch: 200 GET https://52a957b26354.4e6f25ae.us-east-2.token.awswaf.com/52a957b26354/68183f61efe7/6dfd342dbb61/inputs?client=browser&v=20261218 (application/json)
 xhr/fetch: 200 POST https://52a957b26354.4e6f25ae.us-east-2.token.awswaf.com/52a957b26354/68183f61efe7/6dfd342dbb61/mp_verify?region=us-east-2 (application/json)
-xhr/fetch: 200 GET https://pagead2.googlesyndication.com/gampad/ads?pvsid=1910882348671792&correlator=4036316728421472&eid=122882399%2C122882442&etm=180&output (text/plain; charset=UTF-8)
-xhr/fetch: 204 POST https://www.google-analytics.com/g/collect?v=2&tid=G-0LZTERDHRP&gtm=45je6cf1v9122437353za20ozb9133711675zd9133711675xf1&_p=1797507306259&gcd (text/plain)
-xhr/fetch: 204 POST https://www.google-analytics.com/g/collect?v=2&tid=G-XWC08E6JBN&gtm=45je6cf1v9122437353za20ozb9133711675zd9133711675xf1&_p=1797507306259&gcd (text/plain)
-xhr/fetch: 200 GET https://ep1.adtrafficquality.google/getconfig/sodar?sv=200&tid=gpt&tv=m202612100101&st=env&sjk=1910882348671792 (application/json; charset=UTF-)
-xhr/fetch: 200 GET https://pagead2.googlesyndication.com/gampad/ads?pvsid=1910882348671792&correlator=4036316728421472&eid=122882399%2C122882442&etm=180&output (text/plain; charset=UTF-8)
+xhr/fetch: 200 GET https://pagead2.googlesyndication.com/gampad/ads?pvsid=7027084686538024&correlator=2460987310063961&eid=95410730%2C122882550%2C31088080&etm= (text/plain; charset=UTF-8)
+xhr/fetch: 204 POST https://www.google-analytics.com/g/collect?v=2&tid=G-XWC08E6JBN&gtm=45je6cg1v9122437353za20ozb9133711675zd9133711675xf1&_p=1797581872698&gcd (text/plain)
+xhr/fetch: 204 POST https://www.google-analytics.com/g/collect?v=2&tid=G-0LZTERDHRP&gtm=45je6cg1v9122437353za20ozb9133711675zd9133711675xf1&_p=1797581872698&gcd (text/plain)
+xhr/fetch: 200 GET https://ep1.adtrafficquality.google/getconfig/sodar?sv=200&tid=gpt&tv=m202612100101&st=env&sjk=7027084686538024 (application/json; charset=UTF-)
+xhr/fetch: 200 GET https://pagead2.googlesyndication.com/gampad/ads?pvsid=7027084686538024&correlator=2460987310063961&eid=95410730%2C122882550%2C31088080&etm= (text/plain; charset=UTF-8)
 mislukt: https://www.google.com/url?q=https://widget.set1.io/index.js&source=gmail-imap&ust=1772014477000000&usg=AOvVaw29r3K4O5_r -> net::ERR_BLOCKED_BY_ORB
-begin html: <!DOCTYPE html><html lang="en" dir="ltr" prefix="og: https://ogp.me/ns#" class=" js"><head>     <meta charset="utf-8"> <script type="text/javascript" async="" src="https://www.googletagmanager.com/gtag/js?id=G-0LZTERDHRP&amp;cx=c&amp;gtm=4e6cf1"></script><script async="" src="https://www.googletagmanager.com/gtm.js?id=GTM-W3MC9CP"></script><script async="" src="https://api.clubcast.co.uk/analytics/cda.js?id=bol"></script><script async="async" src="https://pagead2.googlesyndication.com/tag/js/gpt
+begin html: <!DOCTYPE html><html lang="en" dir="ltr" prefix="og: https://ogp.me/ns#" class=" js"><head>     <meta charset="utf-8"> <script type="text/javascript" async="" src="https://www.googletagmanager.com/gtag/js?id=G-0LZTERDHRP&amp;cx=c&amp;gtm=4e6cg1"></script><script async="" src="https://www.googletagmanager.com/gtm.js?id=GTM-W3MC9CP"></script><script async="" src="https://api.clubcast.co.uk/analytics/cda.js?id=bol"></script><script async="async" src="https://pagead2.googlesyndication.com/tag/js/gpt

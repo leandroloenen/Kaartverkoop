@@ -7,4 +7,19 @@ X-WR-CALNAME:Ticket sales SS Lazio
 X-WR-TIMEZONE:Europe/Amsterdam
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:lazio-2027-01-06-vrij-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20261218T110000Z
+DTEND:20261218T111500Z
+SUMMARY:Ticket sale SS Lazio – Inter: General sale
+DESCRIPTION:General sale. SS Lazio – Inter (Serie A\, Wednesday 6 January
+  2027 at 19:45). https://footballticketscout.com/en/club/ss-lazio/
+URL:https://footballticketscout.com/en/club/ss-lazio/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ticket sale SS Lazio – Inter: General sale
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
 END:VCALENDAR

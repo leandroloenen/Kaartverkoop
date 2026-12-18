@@ -7,4 +7,56 @@ X-WR-CALNAME:Venta de entradas Newcastle United
 X-WR-TIMEZONE:Europe/Amsterdam
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:newcastle-2027-01-16-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20261221T100000Z
+DTEND:20261221T101500Z
+SUMMARY:Venta de entradas Newcastle United – Fulham: Mags Socio sale
+DESCRIPTION:Mags Socio sale. Newcastle United – Fulham (Premier League\, 
+ sábado 16 enero 2027 a las 16:00). https://footballticketscout.com/es/clu
+ b/newcastle-united/
+URL:https://footballticketscout.com/es/club/newcastle-united/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Venta de entradas Newcastle United – Fulham: Mags Socio sale
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:newcastle-2027-01-30-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270104T120000Z
+DTEND:20270104T121500Z
+SUMMARY:Venta de entradas Newcastle United – Brighton & Hove Albion: Mags
+  Socio ballot (entry opens)
+DESCRIPTION:Mags Socio ballot (entry opens). Newcastle United – Brighton 
+ & Hove Albion (Premier League\, sábado 30 enero 2027 a las 16:00). https:
+ //footballticketscout.com/es/club/newcastle-united/
+URL:https://footballticketscout.com/es/club/newcastle-united/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Venta de entradas Newcastle United – Brighton & Hove Albion: 
+ Mags Socio ballot (entry opens)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:newcastle-2027-01-30-lid-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270111T100000Z
+DTEND:20270111T101500Z
+SUMMARY:Venta de entradas Newcastle United – Brighton & Hove Albion: Mags
+  Socio sale
+DESCRIPTION:Mags Socio sale. Newcastle United – Brighton & Hove Albion (P
+ remier League\, sábado 30 enero 2027 a las 16:00). https://footballticket
+ scout.com/es/club/newcastle-united/
+URL:https://footballticketscout.com/es/club/newcastle-united/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Venta de entradas Newcastle United – Brighton & Hove Albion: 
+ Mags Socio sale
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
 END:VCALENDAR

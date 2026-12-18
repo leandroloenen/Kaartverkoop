@@ -7,20 +7,4 @@ X-WR-CALNAME:Kaartverkoop Excelsior
 X-WR-TIMEZONE:Europe/Amsterdam
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
-BEGIN:VEVENT
-UID:excelsior-2027-01-16-clubkaart-0@footballticketscout.com
-DTSTAMP:20260101T000000Z
-DTSTART:20261216T115900Z
-DTEND:20261216T121400Z
-SUMMARY:Kaartverkoop Excelsior – Feyenoord: (Seizoen)clubkaarthouders
-DESCRIPTION:(Seizoen)clubkaarthouders. Excelsior – Feyenoord (Eredivisie\
- , zaterdag 16 januari 2027 om 18:45). https://footballticketscout.com/club
- /excelsior/
-URL:https://footballticketscout.com/club/excelsior/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Kaartverkoop Excelsior – Feyenoord: (Seizoen)clubkaarthouders
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
 END:VCALENDAR

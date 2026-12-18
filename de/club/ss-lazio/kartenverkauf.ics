@@ -7,4 +7,19 @@ X-WR-CALNAME:Kartenverkauf SS Lazio
 X-WR-TIMEZONE:Europe/Amsterdam
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:lazio-2027-01-06-vrij-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20261218T110000Z
+DTEND:20261218T111500Z
+SUMMARY:Kartenverkauf SS Lazio – Inter: Freier Verkauf
+DESCRIPTION:Freier Verkauf. SS Lazio – Inter (Serie A\, Mittwoch 6 Januar
+  2027 um 19:45). https://footballticketscout.com/de/club/ss-lazio/
+URL:https://footballticketscout.com/de/club/ss-lazio/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kartenverkauf SS Lazio – Inter: Freier Verkauf
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
 END:VCALENDAR

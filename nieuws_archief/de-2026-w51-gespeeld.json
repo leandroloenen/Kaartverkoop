@@ -557,7 +557,7 @@
   "aftrap": "2026-12-20T12:15",
   "stadion": "Stadion De Goffert",
   "stad": "Nimwegen",
-  "status": "Karten im Verkauf",
+  "status": "Verkauf hat begonnen",
   "waarom": [
    "Gespielt im Stadion De Goffert (Nimwegen)."
   ]
@@ -629,6 +629,20 @@
   "status": "Verkauf hat begonnen",
   "waarom": [
    "Gespielt im Europa-Park Stadion (Freiburg)."
+  ]
+ },
+ {
+  "k": "birmingham",
+  "naam": "Birmingham City",
+  "tegen": "West Ham United Live On Blues+",
+  "comp": "Championship",
+  "aftrap": "2026-12-20T15:00",
+  "stadion": "St Andrew's",
+  "stad": "Birmingham",
+  "status": "Verkauf hat begonnen",
+  "waarom": [
+   "Ohne Mitgliedschaft erhältlich (freier Verkauf).",
+   "Gespielt im St Andrew's (Birmingham)."
   ]
  },
  {
@@ -733,7 +747,7 @@
   "stad": "London",
   "status": "Verkaufsinfo folgt",
   "waarom": [
-   "Lässt sich verbinden mit Brentford - Newcastle United in London am Samstag 19 Dezember.",
+   "Lässt sich verbinden mit Millwall - Charlton Athletic in London am Samstag 19 Dezember.",
    "Gespielt im Emirates Stadium (London)."
   ]
  },

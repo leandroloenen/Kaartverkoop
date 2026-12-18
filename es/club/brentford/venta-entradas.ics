@@ -8,24 +8,6 @@ X-WR-TIMEZONE:Europe/Amsterdam
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:brentford-2027-01-10-vrij-3@footballticketscout.com
-DTSTAMP:20260101T000000Z
-DTSTART:20261216T140000Z
-DTEND:20261216T141500Z
-SUMMARY:Venta de entradas Brentford – Hull City: Venta general (up to six
-  tickets per account)
-DESCRIPTION:Venta general (up to six tickets per account). Brentford – Hu
- ll City (Fa Cup\, domingo 10 enero 2027 a las 15:30). https://footballtick
- etscout.com/es/club/brentford/
-URL:https://footballticketscout.com/es/club/brentford/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Venta de entradas Brentford – Hull City: Venta general (up to
-  six tickets per account)
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:brentford-2027-01-18-lid-0@footballticketscout.com
 DTSTAMP:20260101T000000Z
 DTSTART:20261217T140000Z

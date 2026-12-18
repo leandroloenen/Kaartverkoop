@@ -38,9 +38,9 @@ AFM Radio
 FC St. Pauli TV
 VIVA St. Pauli
 
-24 Millerntore
+Trinkwasser verschenken
 
-Klick!
+Jetzt spenden
 
 Teams
 Forwärts
@@ -67,9 +67,9 @@ Team
 Instagram
 VBL Club Championship
 
-24 Millerntore
+Trinkwasser verschenken
 
-Klick!
+Jetzt spenden
 
 Fans
 Forwärts
@@ -77,9 +77,9 @@ Fanladen
 Fanräume
 Fanclubs
 
-24 Millerntore
+Trinkwasser verschenken
 
-Klick!
+Jetzt spenden
 
 Tickets
 Forwärts
@@ -104,9 +104,9 @@ Inklusionstickets
 Familienkarten
 Schoßkarten
 
-24 Millerntore
+Trinkwasser verschenken
 
-Klick!
+Jetzt spenden
 
 Fußball
 Forwärts
@@ -335,6 +335,22 @@ Themen aus der Gemeinschaft
 
 VEREIN
 
+VEREIN
+
+18. Dezember 2026
+
+Das geht am Wochenende
+
+FUSSBALL
+
+PROFIS
+
+17. Dezember 2026
+
+„Wir wollen Fußball spielen, weil wir von unserer Qualität überzeugt sind“
+
+VEREIN
+
 NACHHALTIGKEIT
 
 17. Dezember 2026
@@ -364,22 +380,6 @@ PROFIS
 16. Dezember 2026
 
 Gegnercheck Hertha BSC: ein neuer Rekord und viele Spitzenwerte
-
-FUSSBALL
-
-NACHWUCHS
-
-15. Dezember 2026
-
-Gruppeneinteilung für Meisterrunde der DFB-Nachwuchsligen steht fest
-
-VEREIN
-
-VEREIN
-
-15. Dezember 2026
-
-In der Winterpause: Öffnungszeiten und Erreichbarkeit beim FC St. Pauli
 
 RABAUKEN
 
@@ -493,6 +493,7 @@ Cookie Einstellungen
 hoofdpagina: 200 https://www.fcstpauli.com/fu%C3%9Fball/tickets/heimspiele server=- cf-ray=nee inhoud=text/html; charset=utf-8
 eindadres: https://www.fcstpauli.com/fu%C3%9Fball/tickets/heimspiele
 titel: FC St. Pauli | Heimspiele
-lengte html: 832645 tekens; frames: 11
-xhr/fetch: geen
-begin html: <!DOCTYPE html><html lang="de" class=" customelements eventlistener queryselector svg mutationobserver svgfilters classlist rgba cssanimations boxshadow csstransitions"><head><meta charset="utf-8"><style data-styles="">unidy-login{visibility:hidden}.hydrated{visibility:inherit}</style><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="preload" as="image" href="https://api.fcstpauli.com/uploads/images/_150xAUTO_crop_center-center_80_none/fcsp-logo.svg?v=1797345306"><li
+lengte html: 833773 tekens; frames: 11
+xhr/fetch: 204 POST https://www.google-analytics.com/g/collect?v=2&tid=G-16HMMTLJSC&gtm=45je6cg1v868623197z8810652099za20gzb810652099zd810652099xf1&_p=179758125 (text/plain)
+xhr/fetch: 204 POST https://www.google-analytics.com/g/collect?v=2&tid=G-16HMMTLJSC&gtm=45je6cg1v868623197z8810652099za20gzb810652099zd810652099xf1&_p=179758125 (text/plain)
+begin html: <!DOCTYPE html><html lang="de" class=" customelements eventlistener queryselector svg mutationobserver svgfilters classlist rgba cssanimations boxshadow csstransitions"><head><meta charset="utf-8"><style data-styles="">unidy-login{visibility:hidden}.hydrated{visibility:inherit}</style><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="preload" as="image" href="https://api.fcstpauli.com/uploads/images/_150xAUTO_crop_center-center_80_none/fcsp-logo.svg?v=1797531844"><li

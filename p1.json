@@ -168,6 +168,10 @@
    "camref": "1110l3vRQ2",
    "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fbundesliga%2Ffc-bayern-munich-vs-fc-augsburg"
   },
+  "bayern|2027-03-03": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fbundesliga%2Ffc-bayern-munich-vs-sport-club-freiburg"
+  },
   "betis|2027-01-04": {
    "camref": "1110l3vRQ2",
    "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fla-liga%2Freal-betis-vs-alaves"
@@ -267,6 +271,10 @@
   "chelsea|2027-02-20": {
    "camref": "1110l3vRQ2",
    "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fpremier-league%2Fchelsea-vs-ipswich-town"
+  },
+  "crystal-palace|2026-12-27": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fpremier-league%2Fcrystal-palace-vs-arsenal"
   },
   "crystal-palace|2026-12-30": {
    "camref": "1110l3vRQ2",
@@ -431,6 +439,10 @@
   "gladbach|2027-02-20": {
    "camref": "1110l3vRQ2",
    "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fbundesliga%2Fborussia-monchengladbach-vs-fc-koln"
+  },
+  "gladbach|2027-03-03": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fbundesliga%2Fborussia-monchengladbach-vs-stuttgart"
   },
   "inter|2027-01-03": {
    "camref": "1110l3vRQ2",
@@ -1044,10 +1056,6 @@
    "camref": "1110l3vRQ2",
    "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fprimeira-liga%2Fsporting-cp-vs-fc-famalicao"
   },
-  "sunderland|2026-12-20": {
-   "camref": "1110l3vRQ2",
-   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fpremier-league%2Fsunderland-vs-crystal-palace"
-  },
   "sunderland|2027-01-02": {
    "camref": "1110l3vRQ2",
    "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fpremier-league%2Fsunderland-vs-hull-city"
@@ -1075,10 +1083,6 @@
   "tottenham|2026-12-26": {
    "camref": "1110l3vRQ2",
    "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fpremier-league%2Ftottenham-hotspur-vs-bournemouth-fc"
-  },
-  "tottenham|2026-12-29": {
-   "camref": "1110l3vRQ2",
-   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fpremier-league%2Ftottenham-hotspur-vs-brighton-and-hove-albion"
   },
   "tottenham|2027-01-17": {
    "camref": "1110l3vRQ2",
@@ -1350,6 +1354,10 @@
    "camref": "1110l3vRQ2",
    "dest": "https%3A%2F%2Fwww.p1travel.com%2Fnl%2Ffootball%2Fbundesliga%2Ffc-bayern-munich-vs-fc-augsburg"
   },
+  "bayern|2027-03-03": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fnl%2Ffootball%2Fbundesliga%2Ffc-bayern-munich-vs-sport-club-freiburg"
+  },
   "betis|2027-01-04": {
    "camref": "1110l3vRQ2",
    "dest": "https%3A%2F%2Fwww.p1travel.com%2Fnl%2Ffootball%2Fla-liga%2Freal-betis-vs-alaves"
@@ -1449,6 +1457,10 @@
   "chelsea|2027-02-20": {
    "camref": "1110l3vRQ2",
    "dest": "https%3A%2F%2Fwww.p1travel.com%2Fnl%2Ffootball%2Fpremier-league%2Fchelsea-vs-ipswich-town"
+  },
+  "crystal-palace|2026-12-27": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fnl%2Ffootball%2Fpremier-league%2Fcrystal-palace-vs-arsenal"
   },
   "crystal-palace|2026-12-30": {
    "camref": "1110l3vRQ2",
@@ -1613,6 +1625,10 @@
   "gladbach|2027-02-20": {
    "camref": "1110l3vRQ2",
    "dest": "https%3A%2F%2Fwww.p1travel.com%2Fnl%2Ffootball%2Fbundesliga%2Fborussia-monchengladbach-vs-fc-koln"
+  },
+  "gladbach|2027-03-03": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fnl%2Ffootball%2Fbundesliga%2Fborussia-monchengladbach-vs-stuttgart"
   },
   "inter|2027-01-03": {
    "camref": "1110l3vRQ2",
@@ -2242,10 +2258,6 @@
    "camref": "1110l3vRQ2",
    "dest": "https%3A%2F%2Fwww.p1travel.com%2Fnl%2Ffootball%2Fprimeira-liga%2Fsporting-cp-vs-fc-famalicao"
   },
-  "sunderland|2026-12-20": {
-   "camref": "1110l3vRQ2",
-   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fnl%2Ffootball%2Fpremier-league%2Fsunderland-vs-crystal-palace"
-  },
   "sunderland|2027-01-02": {
    "camref": "1110l3vRQ2",
    "dest": "https%3A%2F%2Fwww.p1travel.com%2Fnl%2Ffootball%2Fpremier-league%2Fsunderland-vs-hull-city"
@@ -2273,10 +2285,6 @@
   "tottenham|2026-12-26": {
    "camref": "1110l3vRQ2",
    "dest": "https%3A%2F%2Fwww.p1travel.com%2Fnl%2Ffootball%2Fpremier-league%2Ftottenham-hotspur-vs-bournemouth-fc"
-  },
-  "tottenham|2026-12-29": {
-   "camref": "1110l3vRQ2",
-   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fnl%2Ffootball%2Fpremier-league%2Ftottenham-hotspur-vs-brighton-and-hove-albion"
   },
   "tottenham|2027-01-17": {
    "camref": "1110l3vRQ2",

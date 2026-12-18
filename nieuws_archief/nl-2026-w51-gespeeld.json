@@ -686,7 +686,7 @@
   "aftrap": "2026-12-20T12:15",
   "stadion": "Stadion De Goffert",
   "stad": "Nijmegen",
-  "status": "Kaartverkoop is open",
+  "status": "Verkoop is gestart",
   "waarom": [
    "Gespeeld in Stadion De Goffert (Nijmegen)."
   ]
@@ -784,6 +784,20 @@
   "status": "Verkoop is gestart",
   "waarom": [
    "Ook zonder lidmaatschap te koop (vrije verkoop)."
+  ]
+ },
+ {
+  "k": "birmingham",
+  "naam": "Birmingham City",
+  "tegen": "West Ham United Live On Blues+",
+  "comp": "Championship",
+  "aftrap": "2026-12-20T15:00",
+  "stadion": "St Andrew's",
+  "stad": "Birmingham",
+  "status": "Verkoop is gestart",
+  "waarom": [
+   "Ook zonder lidmaatschap te koop (vrije verkoop).",
+   "Gespeeld in St Andrew's (Birmingham)."
   ]
  },
  {
@@ -888,7 +902,7 @@
   "stad": "Londen",
   "status": "Verkoopinfo volgt",
   "waarom": [
-   "Te combineren met Brentford - Newcastle United in Londen op zaterdag 19 december.",
+   "Te combineren met Millwall - Charlton Athletic in Londen op zaterdag 19 december.",
    "Gespeeld in Emirates Stadium (Londen)."
   ]
  },

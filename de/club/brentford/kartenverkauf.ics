@@ -8,24 +8,6 @@ X-WR-TIMEZONE:Europe/Amsterdam
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:brentford-2027-01-10-vrij-3@footballticketscout.com
-DTSTAMP:20260101T000000Z
-DTSTART:20261216T140000Z
-DTEND:20261216T141500Z
-SUMMARY:Kartenverkauf Brentford – Hull City: Freier Verkauf (up to six ti
- ckets per account)
-DESCRIPTION:Freier Verkauf (up to six tickets per account). Brentford – H
- ull City (Fa Cup\, Sonntag 10 Januar 2027 um 15:30). https://footballticke
- tscout.com/de/club/brentford/
-URL:https://footballticketscout.com/de/club/brentford/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Kartenverkauf Brentford – Hull City: Freier Verkauf (up to si
- x tickets per account)
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:brentford-2027-01-18-lid-0@footballticketscout.com
 DTSTAMP:20260101T000000Z
 DTSTART:20261217T140000Z

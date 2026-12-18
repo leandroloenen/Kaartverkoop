@@ -36,12 +36,12 @@ https://cagliaricalcio.com/en/tickets/stadium/
 https://cagliaricalcio.com/en/tickets/supporter-liaison-officer/
 https://store.cagliaricalcio.com/en
 https://www.cagliari1920.com/en
+https://cagliaricalcio.com/en/news/possession-drills-and-small-sided-games-2/
 https://cagliaricalcio.com/en/news/open-letter-to-cagliari-supporters-and-to-the-people-of-sardinia/
 https://cagliaricalcio.com/en/news/preparing-for-torino/
 https://cagliaricalcio.com/en/news/ownership-transition-completed-financial-statements-approved-and-new-board-of-directors-appointed/
 https://cagliaricalcio.com/en/news/serie-a-enilive-2026-27-fixture-dates-and-kick-off-times/
 https://cagliaricalcio.com/en/news/back-to-training-at-the-crai-sport-center/
-https://cagliaricalcio.com/en/news/primavera-1-cagliari-u20-defeated-in-genoa/
 https://cagliaricalcio.com/en/news_cat/interviews/
 https://cagliaricalcio.com/en/news_cat/news-archive/
 https://www.pontedilegnotonale.com/it/
@@ -82,16 +82,16 @@ mailto:info@cagliaricalcio.com
 hoofdpagina: 200 https://cagliaricalcio.com/en/news/ server=- cf-ray=nee inhoud=text/html; charset=UTF-8
 eindadres: https://cagliaricalcio.com/en/news/
 titel: News - Cagliari
-lengte html: 365042 tekens; frames: 1
+lengte html: 365004 tekens; frames: 1
 xhr/fetch: 200 GET https://run.tncid.app/3605693a-4f2b-4fd7-8ffa-49311953e7b1/config.js (application/javascript; charse)
-xhr/fetch: 200 POST https://run.tncid.app/bd/pv (application/json)
 xhr/fetch: 204 POST https://idb.iubenda.com/csdata?db=hits1 (-)
+xhr/fetch: 200 POST https://run.tncid.app/bd/pv (application/json)
 xhr/fetch: 200 POST https://cagliaricalcio.com/wp-content/themes/cagliari-theme/AJAX/ajax-geoip.php (text/html; charset=UTF-8)
 xhr/fetch: 200 POST https://cagliaricalcio.com/wp-content/themes/cagliari-theme/AJAX/ajax-geoip.php (text/html; charset=UTF-8)
 xhr/fetch: 200 POST https://cagliaricalcio.com/wp-content/themes/cagliari-theme/AJAX/ajax-geoip.php (text/html; charset=UTF-8)
 xhr/fetch: 200 GET https://itabul.com/list/itabul-sites.php (text/plain; charset=UTF-8)
 xhr/fetch: 200 GET https://itabul.com/list/itabul-license-data.php?domain=cagliaricalcio.com (application/json)
 xhr/fetch: 200 GET https://itabul.com/list/itabul-license-data.php?domain=cagliaricalcio.com (application/json)
-xhr/fetch: 204 POST https://www.google-analytics.com/g/collect?v=2&tid=G-Z8XTSX8NMY&gtm=45je6cf1v9175544156za20ozb9301157266zd9301157266xf1&_p=1797506449113&gcs (text/plain)
+xhr/fetch: 204 POST https://www.google-analytics.com/g/collect?v=2&tid=G-Z8XTSX8NMY&gtm=45je6cg1v9175544156za20ozb9301157266zd9301157266xf1&_p=1797581145733&gcs (text/plain)
 xhr/fetch: 200 POST https://itabul.com/api/widget-live-score.php (application/json; charset=utf-)
-begin html: <!DOCTYPE html><html lang="en-US" class="lenis lenis-smooth"><head>  <script async="" src="https://cs.iubenda.com/cookie-solution/confs/js/83079530.js"></script><script src="https://cdn.iubenda.com/cookie_solution/iubenda_cs/1.111.1/core-en.js" charset="UTF-8"></script><script type="text/javascript" async="" src="https://run.tncid.app/tnc.min.js?providerId=3605693a-4f2b-4fd7-8ffa-49311953e7b1&amp;global=__tnc&amp;autostart=false&amp;id_name=tncid"></script><script type="text/javascript" async=""
+begin html: <!DOCTYPE html><html lang="en-US" class="lenis lenis-smooth"><head>  <script async="" src="https://cs.iubenda.com/cookie-solution/confs/js/83079530.js"></script><script src="https://cdn.iubenda.com/cookie_solution/iubenda_cs/1.112.0/core-en.js" charset="UTF-8"></script><script type="text/javascript" async="" src="https://run.tncid.app/tnc.min.js?providerId=3605693a-4f2b-4fd7-8ffa-49311953e7b1&amp;global=__tnc&amp;autostart=false&amp;id_name=tncid"></script><script type="text/javascript" async=""

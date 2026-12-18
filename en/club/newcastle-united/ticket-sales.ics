@@ -7,4 +7,56 @@ X-WR-CALNAME:Ticket sales Newcastle United
 X-WR-TIMEZONE:Europe/Amsterdam
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:newcastle-2027-01-16-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20261221T100000Z
+DTEND:20261221T101500Z
+SUMMARY:Ticket sale Newcastle United – Fulham: Mags Member sale
+DESCRIPTION:Mags Member sale. Newcastle United – Fulham (Premier League\,
+  Saturday 16 January 2027 at 16:00). https://footballticketscout.com/en/cl
+ ub/newcastle-united/
+URL:https://footballticketscout.com/en/club/newcastle-united/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ticket sale Newcastle United – Fulham: Mags Member sale
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:newcastle-2027-01-30-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270104T120000Z
+DTEND:20270104T121500Z
+SUMMARY:Ticket sale Newcastle United – Brighton & Hove Albion: Mags Membe
+ r ballot (entry opens)
+DESCRIPTION:Mags Member ballot (entry opens). Newcastle United – Brighton
+  & Hove Albion (Premier League\, Saturday 30 January 2027 at 16:00). https
+ ://footballticketscout.com/en/club/newcastle-united/
+URL:https://footballticketscout.com/en/club/newcastle-united/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ticket sale Newcastle United – Brighton & Hove Albion: Mags M
+ ember ballot (entry opens)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:newcastle-2027-01-30-lid-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270111T100000Z
+DTEND:20270111T101500Z
+SUMMARY:Ticket sale Newcastle United – Brighton & Hove Albion: Mags Membe
+ r sale
+DESCRIPTION:Mags Member sale. Newcastle United – Brighton & Hove Albion (
+ Premier League\, Saturday 30 January 2027 at 16:00). https://footballticke
+ tscout.com/en/club/newcastle-united/
+URL:https://footballticketscout.com/en/club/newcastle-united/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ticket sale Newcastle United – Brighton & Hove Albion: Mags M
+ ember sale
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
 END:VCALENDAR

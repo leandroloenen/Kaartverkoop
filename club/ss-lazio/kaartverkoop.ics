@@ -7,4 +7,19 @@ X-WR-CALNAME:Kaartverkoop SS Lazio
 X-WR-TIMEZONE:Europe/Amsterdam
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:lazio-2027-01-06-vrij-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20261218T110000Z
+DTEND:20261218T111500Z
+SUMMARY:Kaartverkoop SS Lazio – Inter: Vrije verkoop
+DESCRIPTION:Vrije verkoop. SS Lazio – Inter (Serie A\, woensdag 6 januari
+  2027 om 19:45). https://footballticketscout.com/club/ss-lazio/
+URL:https://footballticketscout.com/club/ss-lazio/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop SS Lazio – Inter: Vrije verkoop
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
 END:VCALENDAR

@@ -8,6 +8,22 @@ X-WR-TIMEZONE:Europe/Amsterdam
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
+UID:wolves-2027-01-08-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20261222T090000Z
+DTEND:20261222T091500Z
+SUMMARY:Ticket sale Wolverhampton Wanderers – Everton: Members
+DESCRIPTION:Members. Wolverhampton Wanderers – Everton (Championship\, Fr
+ iday 8 January 2027 at 20:30). https://footballticketscout.com/en/club/wol
+ verhampton-wanderers/
+URL:https://footballticketscout.com/en/club/wolverhampton-wanderers/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ticket sale Wolverhampton Wanderers – Everton: Members
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:wolves-2027-01-16-lid-0@footballticketscout.com
 DTSTAMP:20260101T000000Z
 DTSTART:20261222T090000Z

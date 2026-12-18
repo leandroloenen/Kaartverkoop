@@ -7,22 +7,4 @@ X-WR-CALNAME:Kartenverkauf Excelsior
 X-WR-TIMEZONE:Europe/Amsterdam
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
-BEGIN:VEVENT
-UID:excelsior-2027-01-16-clubkaart-0@footballticketscout.com
-DTSTAMP:20260101T000000Z
-DTSTART:20261216T115900Z
-DTEND:20261216T121400Z
-SUMMARY:Kartenverkauf Excelsior – Feyenoord: Inhaber der (Dauer-)Vereinsk
- arte
-DESCRIPTION:Inhaber der (Dauer-)Vereinskarte. Excelsior – Feyenoord (Ered
- ivisie\, Samstag 16 Januar 2027 um 18:45). https://footballticketscout.com
- /de/club/excelsior/
-URL:https://footballticketscout.com/de/club/excelsior/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Kartenverkauf Excelsior – Feyenoord: Inhaber der (Dauer-)Vere
- inskarte
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
 END:VCALENDAR

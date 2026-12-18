@@ -8,18 +8,6 @@ X-WR-TIMEZONE:Europe/Amsterdam
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:crystal-palace-2027-01-23-lid-1@footballticketscout.com
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261217
-DTEND;VALUE=DATE:20261218
-SUMMARY:Kartenverkauf Crystal Palace – Tottenham Hotspur: Übrige Mitglie
- der und Dauerkarteninhaber
-DESCRIPTION:Übrige Mitglieder und Dauerkarteninhaber. Crystal Palace – T
- ottenham Hotspur (Premier League\, Samstag 23 Januar 2027). https://footba
- llticketscout.com/de/club/crystal-palace/
-URL:https://footballticketscout.com/de/club/crystal-palace/
-END:VEVENT
-BEGIN:VEVENT
 UID:crystal-palace-2027-01-23-lid-2@footballticketscout.com
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20261222
