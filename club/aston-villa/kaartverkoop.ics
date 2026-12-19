@@ -7,4 +7,22 @@ X-WR-CALNAME:Kaartverkoop Aston Villa
 X-WR-TIMEZONE:Europe/Amsterdam
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:aston-villa-2027-01-16-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20261221T093000Z
+DTEND:20261221T094500Z
+SUMMARY:Kaartverkoop Aston Villa – Manchester United: Leden (volwassenen 
+ en junioren)
+DESCRIPTION:Leden (volwassenen en junioren). Aston Villa – Manchester Uni
+ ted (Premier League\, zaterdag 16 januari 2027 om 18:30). https://football
+ ticketscout.com/club/aston-villa/
+URL:https://footballticketscout.com/club/aston-villa/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop Aston Villa – Manchester United: Leden (volwasse
+ nen en junioren)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
 END:VCALENDAR

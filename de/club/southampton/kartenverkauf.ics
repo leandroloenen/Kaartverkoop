@@ -8,21 +8,6 @@ X-WR-TIMEZONE:Europe/Amsterdam
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:southampton-2027-01-08-lid-1@footballticketscout.com
-DTSTAMP:20260101T000000Z
-DTSTART:20261218T093000Z
-DTEND:20261218T094500Z
-SUMMARY:Kartenverkauf Southampton – Millwall: Mitglieder
-DESCRIPTION:Mitglieder. Southampton – Millwall (FA Cup\, Freitag 8 Januar
-  2027 um 20:30). https://footballticketscout.com/de/club/southampton/
-URL:https://footballticketscout.com/de/club/southampton/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Kartenverkauf Southampton – Millwall: Mitglieder
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:southampton-2027-01-08-seizoen-2@footballticketscout.com
 DTSTAMP:20260101T000000Z
 DTSTART:20261218T143000Z

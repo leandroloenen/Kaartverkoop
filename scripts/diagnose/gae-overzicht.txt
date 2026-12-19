@@ -63,6 +63,7 @@ https://www.ga-eagles.nl/sociaal-maatschappelijk-samenwerkingen/
 https://www.ga-eagles.nl/sociaal-maatschappelijk-bijzonder-verzoek/
 https://www.ga-eagles.nl/informatie/
 https://www.ga-eagles.nl/contact/
+https://www.ga-eagles.nl/vooruitblik-go-ahead-eagles-ajax-4/
 https://www.ga-eagles.nl/kaartverkoop-bekerwedstrijd-go-ahead-eagles-nac-breda/
 https://www.ga-eagles.nl/go-ahead-eagles-onderuit-in-heerenveen-3-0/
 https://www.ga-eagles.nl/vooruitblik-sc-heerenveen-go-ahead-eagles-4/
@@ -72,10 +73,9 @@ https://www.ga-eagles.nl/derby-van-het-oosten-is-een-prooi-voor-go-ahead-eagles-
 https://www.ga-eagles.nl/go-ahead-eagles-loot-nac-breda-in-achtste-finale-eurojackpot-knvb-beker/
 https://www.ga-eagles.nl/vooruitblik-go-ahead-eagles-fc-twente-5/
 https://www.ga-eagles.nl/go-ahead-eagles-overwintert-in-bekertoernooi-na-3-0-zege-op-top-oss/
-https://www.ga-eagles.nl/vooruitblik-go-ahead-eagles-top-oss-2/
 https://www.ga-eagles.nl/eerste-selectie/page/2/
 https://www.ga-eagles.nl/eerste-selectie/page/3/
-https://www.ga-eagles.nl/eerste-selectie/page/302/
+https://www.ga-eagles.nl/eerste-selectie/page/303/
 https://play.google.com/store/apps/details?id=com.gae.app&hl=nl&gl=US
 https://apps.apple.com/nl/app/go-ahead-eagles/id1466842225
 https://www.ga-eagles.nl/nieuwsbrief/
@@ -102,8 +102,8 @@ https://www.ga-eagles.nl/disclaimer/
 hoofdpagina: 301 https://www.ga-eagles.nl/category/eerste-selectie/ server=cloudflare cf-ray=ja inhoud=text/html; charset=UTF-8
 eindadres: https://www.ga-eagles.nl/eerste-selectie/
 titel: Eerste Selectie - Go Ahead Eagles
-lengte html: 151652 tekens; frames: 3
+lengte html: 151010 tekens; frames: 3
 xhr/fetch: 200 GET https://consentcdn.cookiebot.eu/consentconfig/16559856-6305-4d7c-8ac8-050f49321409/settings.json (application/json)
-xhr/fetch: 204 POST https://www.google-analytics.com/g/collect?v=2&tid=G-M5NKHE17B7&gtm=45je6cg1v890201025za20ozb849713464zd849713464xf1&_p=1797592994897&gcs=G1 (text/plain)
+xhr/fetch: 204 POST https://www.google-analytics.com/g/collect?v=2&tid=G-M5NKHE17B7&gtm=45je6cg1v890201025za20ozb849713464zd849713464xf1&_p=1797677493557&gcs=G1 (text/plain)
 xhr/fetch: 204 POST https://www.ga-eagles.nl/cdn-cgi/rum? (text/plain)
 begin html: <!DOCTYPE html><html lang="nl-NL"><head> 	<meta charset="UTF-8"> 	<meta name="viewport" content="width=device-width, initial-scale=1"> 	<link rel="profile" href="https://gmpg.org/xfn/11"> 		<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">  	<!-- This site is optimized with the Yoast SEO plugin v29.1 - https://yoast.com/product/yoast-seo-wordpress/ --> 	<title>Eerste Selectie - Go Ahead Eagles</title> <link data-rocket-prefetch="" href="h

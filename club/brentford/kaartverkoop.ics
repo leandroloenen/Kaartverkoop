@@ -8,24 +8,6 @@ X-WR-TIMEZONE:Europe/Amsterdam
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:brentford-2027-01-18-lid-0@footballticketscout.com
-DTSTAMP:20260101T000000Z
-DTSTART:20261217T140000Z
-DTEND:20261217T141500Z
-SUMMARY:Kaartverkoop Brentford – Brighton And Hove Albion: All my bees me
- mbers (+2 extra tickets)
-DESCRIPTION:All my bees members (+2 extra tickets). Brentford – Brighton 
- And Hove Albion (Premier League\, maandag 18 januari 2027 om 21:00). https
- ://footballticketscout.com/club/brentford/
-URL:https://footballticketscout.com/club/brentford/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Kaartverkoop Brentford – Brighton And Hove Albion: All my bee
- s members (+2 extra tickets)
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:brentford-2027-01-18-seizoen-1@footballticketscout.com
 DTSTAMP:20260101T000000Z
 DTSTART:20270115T140000Z

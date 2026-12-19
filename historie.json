@@ -372,6 +372,21 @@
 ],
 "tegen": "Liverpool"
 },
+"aston-villa|2027-01-16|Manchester United": {
+"aftrap": "2027-01-16T18:30",
+"club": "aston-villa",
+"comp": "Premier League",
+"eerst_gezien": "2026-12-19",
+"eerst_nu": null,
+"fases": [
+[
+"lid",
+"2026-12-21T10:30",
+"Leden (volwassenen en junioren)"
+]
+],
+"tegen": "Manchester United"
+},
 "az|2026-12-05|PSV": {
 "aftrap": "2026-12-05T20:00",
 "club": "az",
@@ -1249,6 +1264,15 @@
 ]
 ],
 "tegen": "FC Groningen"
+},
+"cambuur|2027-01-13|vpv Purmersteijn": {
+"aftrap": "2027-01-13T20:00",
+"club": "cambuur",
+"comp": "KNVB Beker",
+"eerst_gezien": "2026-12-19",
+"eerst_nu": "2026-12-19",
+"fases": [],
+"tegen": "vpv Purmersteijn"
 },
 "cardiff|2026-12-26|Millwall": {
 "aftrap": "2026-12-26T16:00",
@@ -2773,6 +2797,15 @@
 "Mitglieder-Vorverkauf (regulär)"
 ]
 ],
+"tegen": "SC Paderborn"
+},
+"freiburg|2027-01-30|SC Paderborn": {
+"aftrap": "2027-01-30T14:30",
+"club": "freiburg",
+"comp": "Bundesliga",
+"eerst_gezien": "2026-12-19",
+"eerst_nu": "2026-12-19",
+"fases": [],
 "tegen": "SC Paderborn"
 },
 "fulham|2026-12-26|Brighton & Hove Albion": {
@@ -4536,6 +4569,15 @@
 "eerst_nu": null,
 "fases": [],
 "tegen": "Anderlecht"
+},
+"marseille|2027-01-28|Rsc Anderlecht": {
+"aftrap": "2027-01-28T21:00",
+"club": "marseille",
+"comp": "Europa League",
+"eerst_gezien": "2026-12-19",
+"eerst_nu": "2026-12-19",
+"fases": [],
+"tegen": "Rsc Anderlecht"
 },
 "marseille|2027-01-31|Troyes": {
 "aftrap": "2027-01-31T17:15",

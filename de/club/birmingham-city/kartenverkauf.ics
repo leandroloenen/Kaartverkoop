@@ -7,20 +7,4 @@ X-WR-CALNAME:Kartenverkauf Birmingham City
 X-WR-TIMEZONE:Europe/Amsterdam
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
-BEGIN:VEVENT
-UID:birmingham-2027-01-23-vrij-1@footballticketscout.com
-DTSTAMP:20260101T000000Z
-DTSTART:20261218T100000Z
-DTEND:20261218T101500Z
-SUMMARY:Kartenverkauf Birmingham City – Lincoln City: Freier Verkauf
-DESCRIPTION:Freier Verkauf. Birmingham City – Lincoln City (Championship\
- , Samstag 23 Januar 2027 um 13:30). https://footballticketscout.com/de/clu
- b/birmingham-city/
-URL:https://footballticketscout.com/de/club/birmingham-city/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Kartenverkauf Birmingham City – Lincoln City: Freier Verkauf
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
 END:VCALENDAR

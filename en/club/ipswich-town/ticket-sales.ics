@@ -8,18 +8,6 @@ X-WR-TIMEZONE:Europe/Amsterdam
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:ipswich-town-2027-01-23-lid-1@footballticketscout.com
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261219
-SUMMARY:Ticket sale Ipswich Town – Hull City: Ballot: results and purchas
- e window open
-DESCRIPTION:Ballot: results and purchase window open. Ipswich Town – Hull
-  City (Premier League\, Saturday 23 January 2027 at 16:00). https://footba
- llticketscout.com/en/club/ipswich-town/
-URL:https://footballticketscout.com/en/club/ipswich-town/
-END:VEVENT
-BEGIN:VEVENT
 UID:ipswich-town-2027-01-23-lid-2@footballticketscout.com
 DTSTAMP:20260101T000000Z
 DTSTART:20261221T100000Z

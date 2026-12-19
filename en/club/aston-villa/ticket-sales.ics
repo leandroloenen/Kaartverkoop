@@ -7,4 +7,22 @@ X-WR-CALNAME:Ticket sales Aston Villa
 X-WR-TIMEZONE:Europe/Amsterdam
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:aston-villa-2027-01-16-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20261221T093000Z
+DTEND:20261221T094500Z
+SUMMARY:Ticket sale Aston Villa – Manchester United: Members (adults and 
+ juniors)
+DESCRIPTION:Members (adults and juniors). Aston Villa – Manchester United
+  (Premier League\, Saturday 16 January 2027 at 18:30). https://footballtic
+ ketscout.com/en/club/aston-villa/
+URL:https://footballticketscout.com/en/club/aston-villa/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ticket sale Aston Villa – Manchester United: Members (adults 
+ and juniors)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
 END:VCALENDAR

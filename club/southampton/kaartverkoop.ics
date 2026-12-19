@@ -8,21 +8,6 @@ X-WR-TIMEZONE:Europe/Amsterdam
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:southampton-2027-01-08-lid-1@footballticketscout.com
-DTSTAMP:20260101T000000Z
-DTSTART:20261218T093000Z
-DTEND:20261218T094500Z
-SUMMARY:Kaartverkoop Southampton – Millwall: Leden
-DESCRIPTION:Leden. Southampton – Millwall (FA Cup\, vrijdag 8 januari 202
- 7 om 20:30). https://footballticketscout.com/club/southampton/
-URL:https://footballticketscout.com/club/southampton/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Kaartverkoop Southampton – Millwall: Leden
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:southampton-2027-01-08-seizoen-2@footballticketscout.com
 DTSTAMP:20260101T000000Z
 DTSTART:20261218T143000Z

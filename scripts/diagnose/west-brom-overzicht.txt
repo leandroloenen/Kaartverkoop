@@ -1,0 +1,140 @@
+ADRES: https://www.wba.co.uk/news
+patroon: /news/home-ticket-details-[a-z0-9-]+
+aantal links op de pagina: 257
+
+https://www.wba.co.uk/news#lanuchRecite
+https://www.wba.co.uk/news#main-content
+https://www.wba.co.uk/
+https://www.wba.co.uk/news
+https://www.wba.co.uk/news?category=1723
+https://www.wba.co.uk/news?category=1717
+https://www.wba.co.uk/news?category=1894&field_tags_target_id=All
+https://www.wba.co.uk/news?category=1895&field_tags_target_id=All
+https://www.wba.co.uk/news?category=All&field_tags_target_id=2013
+https://www.wba.co.uk/news?category=1722
+https://www.wba.co.uk/news?category=1720
+https://www.wba.co.uk/news?category=1721
+https://www.wba.co.uk/wba-tv
+https://www.wba.co.uk/wba-tv/wba-tv-matchday-packages
+https://www.wba.co.uk/video/packages
+https://www.wba.co.uk/tickets/albion-official-ticket-exchange-platform/wba-tv
+https://www.wba.co.uk/video/search
+https://www.wba.co.uk/video/section?feed=b26a928f-871b-411b-9005-b47e485370a7&section=c643f836-e068-40fa-a1f4-0c7c816584c8
+https://www.wba.co.uk/video/section?feed=c75d86f2-5bff-47ea-9509-b8de5d98494b&section=8c0a4653-709a-4e6f-9922-ea9d766226f4
+https://www.wba.co.uk/video/section?feed=c75d86f2-5bff-47ea-9509-b8de5d98494b&section=846daf68-9f49-4b99-b409-5d94a4ea1881
+https://www.wba.co.uk/video/section?feed=c75d86f2-5bff-47ea-9509-b8de5d98494b&section=c770ee8c-959b-40df-8c24-da399cc273ab
+https://login.wba.co.uk/
+https://www.wba.co.uk/fans/matchdays-more/my-albion-single-sign-accounts
+https://www.wba.co.uk/wbatv-terms-conditions
+https://www.wba.co.uk/tickets
+https://tickets.wba.co.uk/secured/content
+https://www.wba.co.uk/season-tickets
+https://www.wba.co.uk/tickets/match-ticket-prices
+https://www.wba.co.uk/hospitality
+https://www.wba.co.uk/club/opening-hours
+https://tickets.wba.co.uk/account
+https://www.wba.co.uk/tickets/202526-season-tickets/wba-tickets-onthego-app
+https://www.wba.co.uk/events
+https://www.wba.co.uk/events/christmas-parties
+https://www.wba.co.uk/hospitality/match-match-hospitality
+https://www.wba.co.uk/hospitality/match-match-hospitality/millichip
+https://www.wba.co.uk/hospitality/match-match-hospitality/richardson
+https://www.wba.co.uk/hospitality/match-match-hospitality/executive-box
+https://www.wba.co.uk/hospitality/match-sponsorships
+https://www.wba.co.uk/match-match-hospitality-package-grades
+https://hospitality.wba.co.uk/
+https://www.wba.co.uk/hospitality/202627-seasonal-hospitality
+https://www.wba.co.uk/hospitality/darren-moore
+https://www.wba.co.uk/hospitality/tony-brown
+https://www.wba.co.uk/hospitality/millichip
+https://www.wba.co.uk/hospitality/derek-kevan
+https://www.wba.co.uk/hospitality/Graham-Williams
+https://www.wba.co.uk/hospitality/richardson
+https://www.wba.co.uk/hospitality/pennington
+https://www.wba.co.uk/hospitality/bassett-bar
+https://www.wba.co.uk/hospitality/executive-boxes
+https://www.wba.co.uk/albion-foundation/about-us/contact-us
+https://www.wba.co.uk/form/contact
+https://www.wba.co.uk/hospitality/hospitality-faqs
+https://shop.wba.co.uk/
+https://shop.wba.co.uk/kit/home-kit/
+https://shop.wba.co.uk/kit/away-kit/
+https://shop.wba.co.uk/kit/third-kit/
+https://shop.wba.co.uk/kit/goalkeeper-kit/
+https://shop.wba.co.uk/training/trainingwear/
+https://shop.wba.co.uk/collections/featured/peppa-pig-sonic/
+https://shop.wba.co.uk/collections/featured/summer-shop
+https://shop.wba.co.uk/collections/featured/wba-retro-range
+https://shop.wba.co.uk/collections/featured/wba-x-new-era
+https://shop.wba.co.uk/gifts-souvenirs/souvenirs/
+https://shop.wba.co.uk/gifts-souvenirs/souvenirs/mugs-and-glasswear/
+https://shop.wba.co.uk/gifts-souvenirs/gifts/personalised-product/
+https://shop.wba.co.uk/gifts-souvenirs/equipment/
+https://shop.wba.co.uk/gifts-souvenirs/gifts/toys-mascot/
+https://www.wba.co.uk/players/1053
+https://www.wba.co.uk/fixture/list/1053
+https://www.wba.co.uk/fixture/result/1053
+https://www.wba.co.uk/table/1053
+https://www.wba.co.uk/staff/backroom
+https://www.wba.co.uk/fixture/list/1255
+https://www.wba.co.uk/fixture/result/1255
+https://wnl.thefa.com/clubs/west-bromwich-albion?tab=table
+https://www.wba.co.uk/players/1255
+https://www.wba.co.uk/fixture/list/970
+https://www.wba.co.uk/fixture/result/970
+https://www.wba.co.uk/players/970
+https://www.wba.co.uk/fixture/list/969
+https://www.wba.co.uk/fixture/result/969
+https://www.wba.co.uk/players/969
+https://www.wba.co.uk/fans
+https://www.wba.co.uk/fans/albion-family
+https://www.wba.co.uk/fans/junior-fans
+https://www.wba.co.uk/fans/matchdays-more
+https://www.wba.co.uk/fans/disabled-supporters
+https://www.wba.co.uk/fans/matchdays-more/new-albion
+https://www.wba.co.uk/matchday-announcements
+https://www.wba.co.uk/fans/matchdays-more/celebrations
+https://www.wba.co.uk/fans/matchdays-more/memorials
+https://www.wba.co.uk/fans/reporting-abuse
+https://www.wba.co.uk/club
+https://www.wba.co.uk/club/vacancies
+https://www.wba.co.uk/club/club-directory
+https://www.wba.co.uk/club/albion-cares
+https://www.wba.co.uk/club/baggies-pastures-green
+https://www.wba.co.uk/sponsorships/club-partners
+https://www.wba.co.uk/club/about-us/club-policies
+https://www.wba.co.uk/club/company-ownership-details
+https://www.wba.co.uk/club/fan-advisory-board
+https://www.wba.co.uk/club/find-us
+https://www.wba.co.uk/club/frequently-asked-questions
+https://www.wba.co.uk/club/ground-regulations
+https://www.wba.co.uk/club/history
+https://www.wba.co.uk/club/baggies-safe
+https://www.wba.co.uk/events/conference-events/conferences
+https://www.wba.co.uk/events/conference-events/meetings
+https://www.wba.co.uk/events/conference-events/banquets-dinners
+https://www.wba.co.uk/events/conference-events/exhibitions
+https://www.wba.co.uk/events/weddings-0
+https://www.wba.co.uk/events/asian-wedding-packages
+https://www.wba.co.uk/events/conference-events/proms
+https://www.wba.co.uk/events/conference-events/celebration-life
+https://www.wba.co.uk/events/conference-events/day-delegate-rate
+https://www.wba.co.uk/events/private-events
+https://www.wba.co.uk/events/stadiumtours
+https://www.wba.co.uk/events/hawthorns-stadium-tours/stadium-tour-and-lunch
+
+----- NETWERKDIAGNOSE -----
+hoofdpagina: 202 https://www.wba.co.uk/news server=CloudFront cf-ray=nee inhoud=text/html; charset=UTF-8
+eindadres: https://www.wba.co.uk/news
+titel: Latest News | West Bromwich Albion
+lengte html: 289964 tekens; frames: 1
+xhr/fetch: 200 GET https://52a957b26354.4e6f25ae.us-east-2.token.awswaf.com/52a957b26354/68183f61efe7/45a6591380b1/inputs?client=browser&v=20261219 (application/json)
+xhr/fetch: 200 POST https://52a957b26354.4e6f25ae.us-east-2.token.awswaf.com/52a957b26354/68183f61efe7/45a6591380b1/mp_verify?region=us-east-2 (application/json)
+xhr/fetch: 200 GET https://pagead2.googlesyndication.com/gampad/ads?pvsid=4990552829930108&correlator=1496843550862146&eid=95410288%2C122882400%2C95413126%2C95 (text/plain; charset=UTF-8)
+xhr/fetch: 200 GET https://pagead2.googlesyndication.com/gampad/ads?pvsid=4990552829930108&correlator=1496843550862146&eid=95410288%2C122882400%2C95413126%2C95 (text/plain; charset=UTF-8)
+xhr/fetch: 200 GET https://pagead2.googlesyndication.com/gampad/ads?pvsid=4990552829930108&correlator=1496843550862146&eid=95410288%2C122882400%2C95413126%2C95 (text/plain; charset=UTF-8)
+xhr/fetch: 200 GET https://pagead2.googlesyndication.com/gampad/ads?pvsid=4990552829930108&correlator=1496843550862146&eid=95410288%2C122882400%2C95413126%2C95 (text/plain; charset=UTF-8)
+xhr/fetch: 200 GET https://pagead2.googlesyndication.com/gampad/ads?pvsid=4990552829930108&correlator=1496843550862146&eid=95410288%2C122882400%2C95413126%2C95 (text/plain; charset=UTF-8)
+xhr/fetch: 200 GET https://pagead2.googlesyndication.com/gampad/ads?pvsid=4990552829930108&correlator=1496843550862146&eid=95410288%2C122882400%2C95413126%2C95 (text/plain; charset=UTF-8)
+xhr/fetch: 200 GET https://ep1.adtrafficquality.google/getconfig/sodar?sv=200&tid=gpt&tv=m202612100101&st=env&sjk=4990552829930108 (application/json; charset=UTF-)
+begin html: <!DOCTYPE html><html lang="en" dir="ltr" prefix="og: https://ogp.me/ns#" class=" js"><head>     <meta charset="utf-8"> <script async="" src="https://api.clubcast.co.uk/analytics/cda.js?id=wba"></script><script async="async" src="https://pagead2.googlesyndication.com/tag/js/gpt.js"></script> <script type="text/javascript">window.ClubcastRegistry = window.ClubcastRegistry || [];</script> <meta name="apple-itunes-app" content="app-id=1418116854"> <script type="text/javascript">(function(w,d,s,l,i){
