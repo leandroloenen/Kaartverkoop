@@ -124,17 +124,15 @@ https://www.wba.co.uk/events/stadiumtours
 https://www.wba.co.uk/events/hawthorns-stadium-tours/stadium-tour-and-lunch
 
 ----- NETWERKDIAGNOSE -----
-hoofdpagina: 202 https://www.wba.co.uk/news server=CloudFront cf-ray=nee inhoud=text/html; charset=UTF-8
+hoofdpagina: 200 https://www.wba.co.uk/news server=nginx cf-ray=nee inhoud=text/html; charset=utf-8
 eindadres: https://www.wba.co.uk/news
 titel: Latest News | West Bromwich Albion
-lengte html: 289964 tekens; frames: 1
-xhr/fetch: 200 GET https://52a957b26354.4e6f25ae.us-east-2.token.awswaf.com/52a957b26354/68183f61efe7/45a6591380b1/inputs?client=browser&v=20261219 (application/json)
-xhr/fetch: 200 POST https://52a957b26354.4e6f25ae.us-east-2.token.awswaf.com/52a957b26354/68183f61efe7/45a6591380b1/mp_verify?region=us-east-2 (application/json)
-xhr/fetch: 200 GET https://pagead2.googlesyndication.com/gampad/ads?pvsid=4990552829930108&correlator=1496843550862146&eid=95410288%2C122882400%2C95413126%2C95 (text/plain; charset=UTF-8)
-xhr/fetch: 200 GET https://pagead2.googlesyndication.com/gampad/ads?pvsid=4990552829930108&correlator=1496843550862146&eid=95410288%2C122882400%2C95413126%2C95 (text/plain; charset=UTF-8)
-xhr/fetch: 200 GET https://pagead2.googlesyndication.com/gampad/ads?pvsid=4990552829930108&correlator=1496843550862146&eid=95410288%2C122882400%2C95413126%2C95 (text/plain; charset=UTF-8)
-xhr/fetch: 200 GET https://pagead2.googlesyndication.com/gampad/ads?pvsid=4990552829930108&correlator=1496843550862146&eid=95410288%2C122882400%2C95413126%2C95 (text/plain; charset=UTF-8)
-xhr/fetch: 200 GET https://pagead2.googlesyndication.com/gampad/ads?pvsid=4990552829930108&correlator=1496843550862146&eid=95410288%2C122882400%2C95413126%2C95 (text/plain; charset=UTF-8)
-xhr/fetch: 200 GET https://pagead2.googlesyndication.com/gampad/ads?pvsid=4990552829930108&correlator=1496843550862146&eid=95410288%2C122882400%2C95413126%2C95 (text/plain; charset=UTF-8)
-xhr/fetch: 200 GET https://ep1.adtrafficquality.google/getconfig/sodar?sv=200&tid=gpt&tv=m202612100101&st=env&sjk=4990552829930108 (application/json; charset=UTF-)
+lengte html: 289839 tekens; frames: 1
+xhr/fetch: 200 GET https://pagead2.googlesyndication.com/gampad/ads?pvsid=3359106193145935&correlator=2324036820712711&eid=122882442&etm=900&output=ldjh&gdfp_r (text/plain; charset=UTF-8)
+xhr/fetch: 200 GET https://pagead2.googlesyndication.com/gampad/ads?pvsid=3359106193145935&correlator=2324036820712711&eid=122882442&etm=900&output=ldjh&gdfp_r (text/plain; charset=UTF-8)
+xhr/fetch: 200 GET https://pagead2.googlesyndication.com/gampad/ads?pvsid=3359106193145935&correlator=2324036820712711&eid=122882442&etm=900&output=ldjh&gdfp_r (text/plain; charset=UTF-8)
+xhr/fetch: 200 GET https://pagead2.googlesyndication.com/gampad/ads?pvsid=3359106193145935&correlator=2324036820712711&eid=122882442&etm=900&output=ldjh&gdfp_r (text/plain; charset=UTF-8)
+xhr/fetch: 200 GET https://pagead2.googlesyndication.com/gampad/ads?pvsid=3359106193145935&correlator=2324036820712711&eid=122882442&etm=900&output=ldjh&gdfp_r (text/plain; charset=UTF-8)
+xhr/fetch: 200 GET https://pagead2.googlesyndication.com/gampad/ads?pvsid=3359106193145935&correlator=2324036820712711&eid=122882442&etm=900&output=ldjh&gdfp_r (text/plain; charset=UTF-8)
+xhr/fetch: 200 GET https://ep1.adtrafficquality.google/getconfig/sodar?sv=200&tid=gpt&tv=m202612100101&st=env&sjk=3359106193145935 (application/json; charset=UTF-)
 begin html: <!DOCTYPE html><html lang="en" dir="ltr" prefix="og: https://ogp.me/ns#" class=" js"><head>     <meta charset="utf-8"> <script async="" src="https://api.clubcast.co.uk/analytics/cda.js?id=wba"></script><script async="async" src="https://pagead2.googlesyndication.com/tag/js/gpt.js"></script> <script type="text/javascript">window.ClubcastRegistry = window.ClubcastRegistry || [];</script> <meta name="apple-itunes-app" content="app-id=1418116854"> <script type="text/javascript">(function(w,d,s,l,i){

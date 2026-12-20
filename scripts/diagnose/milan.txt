@@ -1,0 +1,230 @@
+ADRES: https://www.acmilan.com/it/stagione/active/calendario/completo
+
+vai al contenuto principale
+News
+Biglietteria
+Stagione
+Squadre
+Club
+Altro
+
+Shop
+
+Biglietti
+
+ricerca
+Mymilan
+Calendario
+Classifiche
+CALENDARIO E RISULTATI
+Schedule team filter
+PRIMA SQUADRA MASCHILE
+PRIMA SQUADRA FEMMINILE
+MILAN FUTURO
+PRIMAVERA MASCHILE
+Tutte le competizioni
+2026/27
+PROSSIME PARTITE
+AWAY
+sab. 2 gen - U-Power Stadium
+Serie A - Giornata 17
+Monza
+20:45
+Milan
+13
+Giorni
+08
+Ore
+55
+Minuti
+26
+Secondi
+HOME
+mar. 5 gen - Stadio San Siro
+Serie A - Giornata 18
+Milan
+20:45
+Fiorentina
+16
+Giorni
+08
+Ore
+55
+Minuti
+26
+Secondi
+ACQUISTA BIGLIETTI
+Schedule month filter
+TUTTI
+AGOSTO
+SETTEMBRE
+OTTOBRE
+NOVEMBRE
+DICEMBRE
+GENNAIO
+FEBBRAIO
+MARZO
+APRILE
+MAGGIO
+dom.6 dic - 20:45 GMT+1
+Serie A - Giornata 14
+Stadio San Siro
+MILAN
+HOME
+1
+0
+FINITA
+PARMA
+
+MATCH CENTER
+
+gio.10 dic - 21:00 GMT+1
+UEFA Europa League - Giornata 6
+Stadio San Siro
+MILAN
+HOME
+3
+0
+FINITA
+SUNDERLAND FC
+
+MATCH CENTER
+
+dom.13 dic - 20:45 GMT+1
+Serie A - Giornata 15
+Stadio Maradona
+NAPOLI
+AWAY
+1
+1
+FINITA
+MILAN
+
+MATCH CENTER
+
+sab.19 dic - 18:00 GMT+1
+Serie A - Giornata 16
+Stadio San Siro
+MILAN
+HOME
+1
+1
+FINITA
+COMO
+
+MATCH CENTER
+
+I nostri partner
+NEWS
+News
+Video
+Fotogallery
+BIGLIETTERIA
+Biglietti Partite Maschile
+Club 1899 Premium Hospitality
+Cambio Nominativo
+CRN Card
+Abbonamenti
+Museo Mondo Milan
+Biglietti Partite Femminile
+Biglietti Partite Milan Futuro
+Accrediti
+Tifosi con disabilità
+Striscioni
+STAGIONE
+Calendario
+ - Prima Squadra Maschile
+ - Prima Squadra Femminile
+ - Milan Futuro
+ - Primavera Maschile
+Classifiche
+ - Prima Squadra Maschile
+ - Prima Squadra Femminile
+ - Milan Futuro
+ - Primavera Maschile
+SQUADRE
+Prima Squadra Maschile
+Prima Squadra Femminile
+Milan Futuro
+Primavera Maschile
+Primavera Femminile
+Settore Giovanile
+CLUB
+Storia
+Palmarès
+Le Sedi
+Generali Stadium
+La Società
+Organigramma
+I Nostri Partner
+Casa Milan
+Sostenibilità
+Fondazione Milan
+MilanLab
+SHOP
+Store Online
+Maglie all'asta
+AC Milan Flagship Store Via Dante
+AC Milan Store San Babila
+AC Milan Store Casa Milan
+AC Milan Store Malpensa T1
+AC Milan Store San Siro
+FAN
+MyMilan
+App Ufficiale
+Fan Engagement
+Emirates MVP Del Mese
+Milan TV
+Dipartimento SLO
+FAQ
+ACADEMY
+Milan Academy
+Milan Academy Italia
+Milan Academy Internazionali
+Milan Camp
+AC Milan Academy Experience Elite
+Milan X-Perience
+Contatti
+Note Legali E Utilizzo
+Privacy
+Gestisci Cookie
+Brand Protection
+Accessibilità Digitale
+
+Copyright © 2026 ACMilan.com. Tutti i diritti riservati. Non duplicare o ridistribuire in nessuna forma.
+Partita IVA: 01073200154
+Licenza SIAE 5330/I/5051
+
+Questo sito utilizza cookie tecnici e di prestazione anonimi, sempre attivi per garantire il funzionamento del sito e misurarne le prestazioni; cookie di profilazione anche di terza parte, e altri strumenti di tracciamento per permettere a Milan e i suoi partner di misurare le performance del sito e inviarvi sia pubblicità non personalizzata sia personalizzata sulla base dei vostri interessi. Per accettare i cookie di profilazione e gli altri strumenti di tracciamento, clicca su «Accetta tutti i cookie», per selezionarli, clicca su «Personalizza cookie» o per rifiutarli, clicca su «X». Per maggiori informazioni, ti invitiamo a leggere la nostra Cookie Policy
+PERSONALIZZA COOKIE ACCETTA TUTTI I COOKIE
+----- NETWERKDIAGNOSE -----
+hoofdpagina: 200 https://www.acmilan.com/it/stagione/active/calendario/completo server=Vercel cf-ray=nee inhoud=text/html; charset=utf-8
+eindadres: https://www.acmilan.com/it/stagione/active/calendario/completo
+titel: Calendario e risultati AC Milan 2026/27
+lengte html: 807792 tekens; frames: 7
+xhr/fetch: 200 GET https://cdn.cookielaw.org/consent/84866ec5-bc64-4c22-af96-7b593b68fe4d/84866ec5-bc64-4c22-af96-7b593b68fe4d.json (application/json)
+xhr/fetch: 200 GET https://geolocation.onetrust.com/cookieconsentpub/v1/geo/location (application/json)
+xhr/fetch: 200 GET https://cdn.cookielaw.org/consent/84866ec5-bc64-4c22-af96-7b593b68fe4d/01975e5a-9948-7531-8340-61195e64e966/it.json (application/json)
+xhr/fetch: 200 GET https://cdn.cookielaw.org/scripttemplates/202611.1.0/assets/otFlat.json (application/json)
+xhr/fetch: 200 GET https://cdn.cookielaw.org/scripttemplates/202611.1.0/assets/v2/otPcCenter.json (application/json)
+xhr/fetch: 200 GET https://cdn.cookielaw.org/scripttemplates/202611.1.0/assets/otCommonStyles.css (text/css)
+xhr/fetch: 200 GET https://www.acmilan.com/api/auth/session (application/json)
+xhr/fetch: 200 GET https://www.acmilan.com/it?_rsc=MM3angpH1Hpwz4kJ (text/x-component)
+xhr/fetch: 200 GET https://www.acmilan.com/it/stagione/2026/classifiche/serie-a?_rsc=MM3angpH1Hpwz4kJ (text/x-component)
+xhr/fetch: 200 GET https://www.acmilan.com/it/stagione/attiva/calendario/completo?_rsc=MM3angpH1Hpwz4kJ (text/x-component)
+xhr/fetch: 200 GET https://www.acmilan.com/api/auth/session (application/json)
+xhr/fetch: 200 GET https://www.acmilan.com/it?_rsc=8kNo35Px-Tv0Ow9s (text/x-component)
+xhr/fetch: 200 GET https://www.acmilan.com/it?_rsc=2fNjkwB5JwyfgnOj (text/x-component)
+xhr/fetch: 200 GET https://www.acmilan.com/it/stagione/2026/classifiche/serie-a?_rsc=2fNjkwB5JwyfgnOj (text/x-component)
+xhr/fetch: 200 GET https://www.acmilan.com/it/stagione/attiva/calendario/completo?_rsc=2fNjkwB5JwyfgnOj (text/x-component)
+xhr/fetch: 200 GET https://www.acmilan.com/it/stagione/2026/classifiche/serie-a?_rsc=PeZVITLKwzVfOXqf (text/x-component)
+xhr/fetch: 204 HEAD https://analytics.google.com/g/collect?a=adblocker_check (text/plain)
+xhr/fetch: 200 GET https://www.acmilan.com/it/stagione/2026/classifiche/serie-a?_rsc=ko__P57kXV-haPaf (text/x-component)
+xhr/fetch: 200 GET https://www.acmilan.com/it/stagione/attiva/calendario/completo?_rsc=PeZVITLKwzVfOXqf (text/x-component)
+xhr/fetch: 200 GET https://www.acmilan.com/it/stagione/2026/classifiche/serie-a?_rsc=o9fQaWeRLehP-8gu (text/x-component)
+xhr/fetch: 200 GET https://www.acmilan.com/it/stagione/attiva/calendario/completo?_rsc=ko__P57kXV-haPaf (text/x-component)
+xhr/fetch: 200 GET https://www.acmilan.com/it?_rsc=xv62kfI5DZ238xgk (text/x-component)
+xhr/fetch: 200 POST https://pagead2.googlesyndication.com/ccm/collect?rcb=14&frm=0&apvc=1&ae=g&en=page_view&dl=https%3A%2F%2Fwww.acmilan.com%2Fit%2Fstagione%2Fa (-)
+xhr/fetch: 200 POST https://pagead2.googlesyndication.com/ccm/collect?rcb=1&frm=0&apvc=0&ae=g&tid=AW-745333108&dl=https%3A%2F%2Fwww.acmilan.com%2Fit%2Fstagione% (-)
+xhr/fetch: 204 POST https://www.google-analytics.com/g/collect?v=2&tid=G-KT8LG9F4FQ&gtm=45je6cg1v9130080123za20szb72365475zd72365475xf3&_p=1797763766871&gcs=G10 (text/plain)
+begin html: <!DOCTYPE html><html lang="it" class="milanpulse_578869a8-module__pAloSa__variable googlesansflex_93f3fd69-module__vWk8XW__variable antialiased" data-scroll-behavior="smooth"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="stylesheet" href="/_next/static/chunks/0ohgx187bku8f.css?dpl=dpl_6YiGpGUEkqoLQkat2yacV9daiy8v" data-precedence="next"><link rel="stylesheet" href="/_next/static/chunks/0lk5-lwidbloi.css?dpl=dpl_6YiGpGUEkqoLQkat2yacV9da

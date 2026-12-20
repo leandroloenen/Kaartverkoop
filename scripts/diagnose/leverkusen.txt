@@ -8,13 +8,6 @@ MATCHDAY GUIDE
 STADIUM EQUIPMENT
  HOME TICKETS
  
-DECEMBER 2026
-In pre-sale for members
-14. SPIELTAG
-BAYER 04 VS. EINTRACHT FRANKFURT
-Saturday 19.12.26
-15:30
-TICKETS
 JANUARY 2027
 There are currently no more tickets available
 Tickets from the Ticket Exchange become available here on a regular basis
@@ -29,7 +22,8 @@ BAYER 04 VS. FC SALZBURG
 Thursday 21.01.27
 21:00
 TICKETS
-On general sale
+With code 04ADVENT
+Get 30% off tickets!
 18. SPIELTAG
 BAYER 04 VS. SV 07 ELVERSBERG
 Sunday 24.01.27
@@ -37,7 +31,6 @@ Sunday 24.01.27
 TICKETS
 FEBRUARY 2027
 On general sale
-Not scheduled yet
 20. SPIELTAG
 BAYER 04 VS. FC AUGSBURG
 Saturday 06.02.27
@@ -47,8 +40,8 @@ On general sale
 Mitglieder-Spieltag
 22. SPIELTAG
 BAYER 04 VS. 1. FSV MAINZ 05
-Saturday 20.02.27
-15:30
+Sunday 21.02.27
+19:30
 TICKETS
 MARCH 2027
 On general sale
@@ -195,20 +188,22 @@ PAYMENT
 hoofdpagina: 302 https://www.bayer04.de/en-us/shop/tickets/home-matches server=- cf-ray=nee inhoud=text/html
 eindadres: https://www.bayer04.de/en-us/shop/tickets/home-matches
 titel: Home matches | Bayer 04 Leverkusen Fanshop | Bayer 04 Leverkusen Fanshop
-lengte html: 168516 tekens; frames: 1
+lengte html: 161179 tekens; frames: 1
 xhr/fetch: 200 POST https://www.bayer04.de/shop/api/v1/cart-pimcore (application/json)
-xhr/fetch: 200 GET https://api.usercentrics.eu/settings/GBUfjS3d1/latest/languages.json (application/json)
-xhr/fetch: 200 GET https://api.usercentrics.eu/settings/GBUfjS3d1/latest/en.json (application/json)
-xhr/fetch: 200 GET https://werkself-web-api-prod-cached.b04itpg.de/api/metadata/menu/shop (application/json; charset=utf-)
 xhr/fetch: 200 GET https://www.bayer04.de/en-us/shop/api/translations (application/json)
+xhr/fetch: 200 GET https://werkself-web-api-prod-cached.b04itpg.de/api/metadata/menu/shop (application/json; charset=utf-)
 xhr/fetch: 200 GET https://www.bayer04.de/en-us/shop/user (application/json)
-xhr/fetch: 200 GET https://api.usercentrics.eu/translations/translations-en.json (application/json)
-xhr/fetch: 200 GET https://www.bayer04.de/en-us/shop/cart/list (application/json)
-xhr/fetch: 200 GET https://api.visionai.link/search/api/shops/d4dcdab7-4eec-4cbc-b449-846159cf865d/sales_channels/online_shop/config (application/json)
+xhr/fetch: 200 GET https://api.usercentrics.eu/settings/GBUfjS3d1/latest/languages.json (application/json)
 xhr/fetch: 200 GET https://www.bayer04.de/shop/api/v1/menu (application/json)
 xhr/fetch: 200 HEAD https://b04-ep-media-prod.azureedge.net/pickerimages/20250515_Webseite_Flyout-Menue_Hintergrund_729799_XL.jpg (image/jpeg)
-xhr/fetch: 201 POST https://consent-api.service.consent.usercentrics.eu/consent/uw/3 (text/html)
+xhr/fetch: 200 GET https://www.bayer04.de/en-us/shop/cart/list (application/json)
+xhr/fetch: 200 GET https://api.visionai.link/search/api/shops/d4dcdab7-4eec-4cbc-b449-846159cf865d/sales_channels/online_shop/config (application/json)
+xhr/fetch: 200 GET https://api.usercentrics.eu/settings/GBUfjS3d1/latest/en.json (application/json)
 xhr/fetch: 200 POST https://www.bayer04.de/shop/api/v1/cart-pimcore (application/json)
+xhr/fetch: 200 GET https://api.usercentrics.eu/translations/translations-en.json (application/json)
 xhr/fetch: 200 GET https://api.visionai.link/search/api/shops/d4dcdab7-4eec-4cbc-b449-846159cf865d/sales_channels/online_shop/translations (application/json)
 xhr/fetch: 200 POST https://api.visionai.link/search/api/shops/d4dcdab7-4eec-4cbc-b449-846159cf865d/sales_channels/online_shop/products/search?language=en-US&cu (application/json)
+xhr/fetch: 201 POST https://consent-api.service.consent.usercentrics.eu/consent/uw/3 (text/html)
+mislukt: https://responder.wt-safetag.com/resp/api/get/969665527401678?url=https%3A%2F%2Fwww.bayer04.de%2F&v=5 -> net::ERR_ABORTED
+console-fout: Failed to load resource: the server responded with a status of 404 (Not Found)
 begin html: <!DOCTYPE html><html lang="en" class=" no-touchevents" style="--header-height: 99px; --section-menu-height: 56.65625px; --scrollbar-width: 0px;"><head>     <meta charset="UTF-8">     <title itemprop="name">Home matches | Bayer 04 Leverkusen Fanshop | Bayer 04 Leverkusen Fanshop</title>      <meta name="description" content="">      <meta name="robots" content="noindex,follow">                                                         <link rel="alternate" hreflang="de-DE" href="https://www.bayer04

@@ -372,10 +372,6 @@
    "camref": "1110l3vRQ2",
    "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fpremier-league%2Feverton-vs-arsenal"
   },
-  "feyenoord|2026-12-20": {
-   "camref": "1110l3vRQ2",
-   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Feredivisie%2Ffeyenoord-vs-fc-twente"
-  },
   "feyenoord|2027-01-10": {
    "camref": "1110l3vRQ2",
    "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Feredivisie%2Ffeyenoord-vs-psv"
@@ -572,7 +568,7 @@
    "camref": "1110l3vRQ2",
    "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fbundesliga%2Fbayer-04-leverkusen-vs-fc-augsburg"
   },
-  "leverkusen|2027-02-20": {
+  "leverkusen|2027-02-21": {
    "camref": "1110l3vRQ2",
    "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fbundesliga%2Fbayer-04-leverkusen-vs-1-fsv-mainz-05"
   },
@@ -627,10 +623,6 @@
   "lyon|2027-02-27": {
    "camref": "1110l3vRQ2",
    "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fligue-1%2Folympique-lyonnais-vs-toulouse"
-  },
-  "mancity|2026-12-19": {
-   "camref": "1110l3vRQ2",
-   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fpremier-league%2Fmanchester-city-vs-hull-city"
   },
   "mancity|2027-01-03": {
    "camref": "1110l3vRQ2",
@@ -707,10 +699,6 @@
   "manutd|2027-02-27": {
    "camref": "1110l3vRQ2",
    "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fpremier-league%2Fmanchester-united-vs-arsenal"
-  },
-  "milan|2026-12-19": {
-   "camref": "1110l3vRQ2",
-   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fserie-a%2Fac-milan-vs-como-1907"
   },
   "milan|2027-01-05": {
    "camref": "1110l3vRQ2",
@@ -888,10 +876,6 @@
    "camref": "1110l3vRQ2",
    "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fla-liga%2Frcd-espanyol-vs-alaves"
   },
-  "real-madrid|2027-01-03": {
-   "camref": "1110l3vRQ2",
-   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fla-liga%2Freal-madrid-vs-getafe"
-  },
   "real-madrid|2027-01-09": {
    "camref": "1110l3vRQ2",
    "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fla-liga%2Freal-madrid-vs-levante"
@@ -999,10 +983,6 @@
   "sevilla|2027-05-23": {
    "camref": "1110l3vRQ2",
    "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fla-liga%2Fsevilla-vs-getafe"
-  },
-  "southampton|2026-12-19": {
-   "camref": "1110l3vRQ2",
-   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fchampionship%2Fsouthampton-vs-blackburn-rovers"
   },
   "southampton|2026-12-29": {
    "camref": "1110l3vRQ2",
@@ -1558,10 +1538,6 @@
    "camref": "1110l3vRQ2",
    "dest": "https%3A%2F%2Fwww.p1travel.com%2Fnl%2Ffootball%2Fpremier-league%2Feverton-vs-arsenal"
   },
-  "feyenoord|2026-12-20": {
-   "camref": "1110l3vRQ2",
-   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fnl%2Ffootball%2Feredivisie%2Ffeyenoord-vs-fc-twente"
-  },
   "feyenoord|2027-01-10": {
    "camref": "1110l3vRQ2",
    "dest": "https%3A%2F%2Fwww.p1travel.com%2Fnl%2Ffootball%2Feredivisie%2Ffeyenoord-vs-psv"
@@ -1758,7 +1734,7 @@
    "camref": "1110l3vRQ2",
    "dest": "https%3A%2F%2Fwww.p1travel.com%2Fnl%2Ffootball%2Fbundesliga%2Fbayer-04-leverkusen-vs-fc-augsburg"
   },
-  "leverkusen|2027-02-20": {
+  "leverkusen|2027-02-21": {
    "camref": "1110l3vRQ2",
    "dest": "https%3A%2F%2Fwww.p1travel.com%2Fnl%2Ffootball%2Fbundesliga%2Fbayer-04-leverkusen-vs-1-fsv-mainz-05"
   },
@@ -1829,10 +1805,6 @@
   "lyon|2027-02-27": {
    "camref": "1110l3vRQ2",
    "dest": "https%3A%2F%2Fwww.p1travel.com%2Fnl%2Ffootball%2Fligue-1%2Folympique-lyonnais-vs-toulouse"
-  },
-  "mancity|2026-12-19": {
-   "camref": "1110l3vRQ2",
-   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fnl%2Ffootball%2Fpremier-league%2Fmanchester-city-vs-hull-city"
   },
   "mancity|2027-01-03": {
    "camref": "1110l3vRQ2",
@@ -1909,10 +1881,6 @@
   "manutd|2027-02-27": {
    "camref": "1110l3vRQ2",
    "dest": "https%3A%2F%2Fwww.p1travel.com%2Fnl%2Ffootball%2Fpremier-league%2Fmanchester-united-vs-arsenal"
-  },
-  "milan|2026-12-19": {
-   "camref": "1110l3vRQ2",
-   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fnl%2Ffootball%2Fserie-a%2Fac-milan-vs-como-1907"
   },
   "milan|2027-01-05": {
    "camref": "1110l3vRQ2",
@@ -2090,10 +2058,6 @@
    "camref": "1110l3vRQ2",
    "dest": "https%3A%2F%2Fwww.p1travel.com%2Fnl%2Ffootball%2Fla-liga%2Frcd-espanyol-vs-alaves"
   },
-  "real-madrid|2027-01-03": {
-   "camref": "1110l3vRQ2",
-   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fnl%2Ffootball%2Fla-liga%2Freal-madrid-vs-getafe"
-  },
   "real-madrid|2027-01-09": {
    "camref": "1110l3vRQ2",
    "dest": "https%3A%2F%2Fwww.p1travel.com%2Fnl%2Ffootball%2Fla-liga%2Freal-madrid-vs-levante"
@@ -2201,10 +2165,6 @@
   "sevilla|2027-05-23": {
    "camref": "1110l3vRQ2",
    "dest": "https%3A%2F%2Fwww.p1travel.com%2Fnl%2Ffootball%2Fla-liga%2Fsevilla-vs-getafe"
-  },
-  "southampton|2026-12-19": {
-   "camref": "1110l3vRQ2",
-   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fnl%2Ffootball%2Fchampionship%2Fsouthampton-vs-blackburn-rovers"
   },
   "southampton|2026-12-29": {
    "camref": "1110l3vRQ2",

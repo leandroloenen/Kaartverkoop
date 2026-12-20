@@ -11,18 +11,18 @@ Visit our Youtube channel
 hoofdpagina: 307 https://www.mancity.com/tickets/mens server=- cf-ray=nee inhoud=-
 eindadres: https://www.mancity.com/tickets/mens
 titel: Even geduld...
-lengte html: 911980 tekens; frames: 2
-xhr/fetch: 200 POST https://www.mancity.com/cdn-cgi/challenge-platform/h/g/fo/1206313211:1797495032:vw7U2-s3eTTz5HBQ2G9Vf017CJG-C_9jQ-xXd0pLDYY/a6b499d42a4d3746 (text/plain; charset=UTF-8)
-xhr/fetch: 200 POST https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/fo/18924114:1797495035:UMUqSnChcsiZ5AOn0oV9GX-BNqwDR5uCpaAwV8qxP2g/a6b499d6 (text/plain; charset=UTF-8)
-xhr/fetch: 401 GET https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/pat/a6b499d688407ea2/1797496595218/60aea444dd6b45cfa8af14ebd0803fec48664f43 (text/plain; charset=utf-8)
-xhr/fetch: 200 POST https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/fo/18924114:1797495035:UMUqSnChcsiZ5AOn0oV9GX-BNqwDR5uCpaAwV8qxP2g/a6b499d6 (text/plain; charset=UTF-8)
+lengte html: 911977 tekens; frames: 2
+xhr/fetch: 200 POST https://www.mancity.com/cdn-cgi/challenge-platform/h/g/fo/469506577:1797761420:mue4pEGQxiWYf4QyF9UKbeRI9uGjmEwp9ozTRLDy1RA/a6ce0fb8db601687/ (text/plain; charset=UTF-8)
+xhr/fetch: 200 POST https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/fo/1541630070:1797761423:PR-1bC270Exj8A9YBxWEuOPIHXkyvSTAFmrOCelSIxM/a6ce0f (text/plain; charset=UTF-8)
+xhr/fetch: 401 GET https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/pat/a6ce0fbb2ff6ef73/1797763568371/5e253e19e9673b10521cd8a7ca2c640472debba0 (text/plain; charset=utf-8)
+xhr/fetch: 200 POST https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/fo/1541630070:1797761423:PR-1bC270Exj8A9YBxWEuOPIHXkyvSTAFmrOCelSIxM/a6ce0f (text/plain; charset=UTF-8)
+mislukt: https://www.mancity.com/matchday/_next/static/css/e71bd57e99410d95.css -> net::ERR_ABORTED
 mislukt: https://www.mancity.com/matchday/_next/static/css/9b692fd3af306ce3.css -> net::ERR_ABORTED
 mislukt: https://www.mancity.com/matchday/_next/static/css/b18a37fed508637c.css -> net::ERR_ABORTED
-mislukt: https://www.mancity.com/matchday/_next/static/css/e71bd57e99410d95.css -> net::ERR_ABORTED
-mislukt: https://brunhild.challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/i/a6b499d688407ea2/CqhA8w4FZEgtWeIukEuFvbRFkU4 -> net::ERR_NAME_NOT_RESOLVED
+mislukt: https://brunhild.challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/i/a6ce0fbb2ff6ef73/CuGg9jgE2oPdSKUBnibRCi1LcKT -> net::ERR_NAME_NOT_RESOLVED
 console-fout: Failed to load resource: the server responded with a status of 403 ()
+console-fout: Refused to apply style from 'https://www.mancity.com/matchday/_next/static/css/e71bd57e99410d95.css' because its MIME type ('text/html') is not a supp
 console-fout: Refused to apply style from 'https://www.mancity.com/matchday/_next/static/css/9b692fd3af306ce3.css' because its MIME type ('text/html') is not a supp
 console-fout: Refused to apply style from 'https://www.mancity.com/matchday/_next/static/css/b18a37fed508637c.css' because its MIME type ('text/html') is not a supp
-console-fout: Refused to apply style from 'https://www.mancity.com/matchday/_next/static/css/e71bd57e99410d95.css' because its MIME type ('text/html') is not a supp
 console-fout: %c%d font-size:0;color:transparent NaN
 begin html: <!DOCTYPE html><html lang="nl-nl" dir="ltr"><head><meta name="viewport" content="width=device-width"><meta charset="utf-8"><link rel="icon" type="image/png" sizes="192x192" href="/images/icons/android-icon-192x192.png"><link rel="icon" type="image/png" sizes="512x512" href="/images/icons/android-icon-512x512.png"><link rel="icon" type="image/png" sizes="32x32" href="/images/icons/favicon-32x32.png"><link rel="icon" type="image/png" sizes="96x96" href="/images/icons/favicon-96x96.png"><link rel="

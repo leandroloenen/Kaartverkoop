@@ -387,6 +387,31 @@
 ],
 "tegen": "Manchester United"
 },
+"aston-villa|2027-01-19|Borussia Dortmund": {
+"aftrap": "2027-01-19T21:00",
+"club": "aston-villa",
+"comp": "Champions League",
+"eerst_gezien": "2026-12-20",
+"eerst_nu": null,
+"fases": [
+[
+"seizoen",
+"2026-12-21T10:30",
+"Seizoenkaarthouders"
+],
+[
+"lid",
+"2026-12-23T10:30",
+"Leden (volwassenen en junioren)"
+],
+[
+"lid",
+"2026-12-24T10:30",
+"Leden (volwassenen en junioren)"
+]
+],
+"tegen": "Borussia Dortmund"
+},
 "az|2026-12-05|PSV": {
 "aftrap": "2026-12-05T20:00",
 "club": "az",
@@ -2487,6 +2512,46 @@
 ],
 "tegen": "Everton"
 },
+"forest|2026-12-20|Hull City": {
+"aftrap": "2026-12-20T15:00",
+"club": "forest",
+"comp": "Premier League",
+"eerst_gezien": "2026-12-20",
+"eerst_nu": null,
+"fases": [
+[
+"lid",
+"2026-12-07T11:00",
+"MyForest Pro-leden"
+],
+[
+"lid",
+"2026-12-08T11:00",
+"MyForest Plus-leden"
+],
+[
+"lid",
+"2026-12-09T11:00",
+"MyForest Core-leden, Junior Reds, International Reds"
+],
+[
+"lid",
+"2026-12-09T15:00",
+"Loting voor leden: aanvragen openen"
+],
+[
+"lid",
+"2026-12-10T17:00",
+"Loting: uitslag en aankoopvenster opent"
+],
+[
+"lid",
+"2026-12-11T11:00",
+"Tweede verkoop (leden)"
+]
+],
+"tegen": "Hull City"
+},
 "forest|2027-01-02|Fulham": {
 "aftrap": "2027-01-02T16:00",
 "club": "forest",
@@ -4174,6 +4239,15 @@
 ],
 "tegen": "1. FSV Mainz 05"
 },
+"leverkusen|2027-02-21|1. FSV Mainz 05": {
+"aftrap": "2027-02-21T19:30",
+"club": "leverkusen",
+"comp": "Bundesliga",
+"eerst_gezien": "2026-12-20",
+"eerst_nu": "2026-12-20",
+"fases": [],
+"tegen": "1. FSV Mainz 05"
+},
 "leverkusen|2027-03-03|TSG 1899 Hoffenheim": {
 "aftrap": "2027-03-03T19:30",
 "club": "leverkusen",
@@ -4351,7 +4425,7 @@
 "tegen": "Marseille"
 },
 "lyon|2026-12-20|AS Nancy Lorraine": {
-"aftrap": "2026-12-20T13:45",
+"aftrap": "2026-12-20T14:45",
 "club": "lyon",
 "comp": "Coupe de France",
 "eerst_gezien": "2026-12-10",
@@ -4360,7 +4434,7 @@
 "tegen": "AS Nancy Lorraine"
 },
 "lyon|2027-01-17|Lorient": {
-"aftrap": "2027-01-17T19:45",
+"aftrap": "2027-01-17T20:45",
 "club": "lyon",
 "comp": "Ligue 1",
 "eerst_gezien": "2026-12-03",
@@ -4369,13 +4443,22 @@
 "tegen": "Lorient"
 },
 "lyon|2027-01-28|Bayer Leverkusen": {
-"aftrap": "2027-01-28T20:00",
+"aftrap": "2027-01-28T21:00",
 "club": "lyon",
 "comp": "Europa League",
 "eerst_gezien": "2026-12-03",
 "eerst_nu": "2026-11-30",
 "fases": [],
 "tegen": "Bayer Leverkusen"
+},
+"lyon|2027-01-31|Lille": {
+"aftrap": "2027-01-31T20:45",
+"club": "lyon",
+"comp": "Ligue 1",
+"eerst_gezien": "2026-12-20",
+"eerst_nu": "2026-12-20",
+"fases": [],
+"tegen": "Lille"
 },
 "mainz|2026-12-13|SC Freiburg": {
 "aftrap": "2026-12-13T15:30",

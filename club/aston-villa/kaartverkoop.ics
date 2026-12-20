@@ -25,4 +25,75 @@ DESCRIPTION:Kaartverkoop Aston Villa – Manchester United: Leden (volwasse
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
+BEGIN:VEVENT
+UID:aston-villa-2027-01-19-seizoen-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20261221T093000Z
+DTEND:20261221T094500Z
+SUMMARY:Kaartverkoop Aston Villa – Borussia Dortmund: Seizoenkaarthouders
+DESCRIPTION:Seizoenkaarthouders. Aston Villa – Borussia Dortmund (Champio
+ ns League\, dinsdag 19 januari 2027 om 21:00). https://footballticketscout
+ .com/club/aston-villa/
+URL:https://footballticketscout.com/club/aston-villa/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop Aston Villa – Borussia Dortmund: Seizoenkaarthou
+ ders
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:aston-villa-2027-01-19-lid-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20261223T093000Z
+DTEND:20261223T094500Z
+SUMMARY:Kaartverkoop Aston Villa – Borussia Dortmund: Leden (volwassenen 
+ en junioren)
+DESCRIPTION:Leden (volwassenen en junioren). Aston Villa – Borussia Dortm
+ und (Champions League\, dinsdag 19 januari 2027 om 21:00). https://footbal
+ lticketscout.com/club/aston-villa/
+URL:https://footballticketscout.com/club/aston-villa/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop Aston Villa – Borussia Dortmund: Leden (volwasse
+ nen en junioren)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:aston-villa-2027-01-19-lid-2@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20261223T093000Z
+DTEND:20261223T094500Z
+SUMMARY:Kaartverkoop Aston Villa – Borussia Dortmund: Leden (volwassenen 
+ en junioren)
+DESCRIPTION:Leden (volwassenen en junioren). Aston Villa – Borussia Dortm
+ und (Champions League\, dinsdag 19 januari 2027 om 21:00). https://footbal
+ lticketscout.com/club/aston-villa/
+URL:https://footballticketscout.com/club/aston-villa/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop Aston Villa – Borussia Dortmund: Leden (volwasse
+ nen en junioren)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:aston-villa-2027-01-19-lid-3@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20261224T093000Z
+DTEND:20261224T094500Z
+SUMMARY:Kaartverkoop Aston Villa – Borussia Dortmund: Leden (volwassenen 
+ en junioren)
+DESCRIPTION:Leden (volwassenen en junioren). Aston Villa – Borussia Dortm
+ und (Champions League\, dinsdag 19 januari 2027 om 21:00). https://footbal
+ lticketscout.com/club/aston-villa/
+URL:https://footballticketscout.com/club/aston-villa/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop Aston Villa – Borussia Dortmund: Leden (volwasse
+ nen en junioren)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
 END:VCALENDAR

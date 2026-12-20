@@ -100,6 +100,7 @@ https://www.udinese.it/news/club
 https://www.udinese.it/news/magazine
 https://www.udinese.it/Apps/WebObjects/Udinese.woa/wa/viewNewslist?id=64322&lang=eng
 https://www.udinese.it/Apps/WebObjects/Udinese.woa/wa/viewNewslist?id=86884&lang=eng
+https://www.udinese.it/Apps/WebObjects/Udinese.woa/wa/viewSection?id=94292&lang=eng
 https://www.udinese.it/news/squad/zanetti-this-team-cant-be-bottom
 https://www.udinese.it/Apps/WebObjects/Udinese.woa/wa/viewSection?id=94251&lang=eng
 https://www.udinese.it/news/squad/kick-off-times-confirmed-for-matchdays-20-21
@@ -121,22 +122,21 @@ https://www.udinese.it/news/squad/medical-report-keinan-davis-and-alessandro-zan
 https://www.udinese.it/news/squad/zanetti-we-have-to-give-our-all-against-a-great-team
 https://www.udinese.it/news/squad/jakub-piotrowski-update
 https://www.udinese.it/news/squad/abisso-to-oversee-juventus-v-udinese
-https://www.udinese.it/news/club/udinese-records-net-profit-for-second-consecutive-year-1.5-million-116.5-million-in-equity
 
 ----- NETWERKDIAGNOSE -----
 hoofdpagina: 200 https://www.udinese.it/eng/news server=nginx cf-ray=nee inhoud=text/html; charset=UTF-8
 eindadres: https://www.udinese.it/eng/news
 titel: News < Udinese
-lengte html: 572538 tekens; frames: 3
-xhr/fetch: 204 POST https://www.google-analytics.com/g/collect?v=2&tid=G-K2ECMCJBFQ&gtm=45je6cg1v894627690za208zb842847548zd842847548xf1&_p=1797677736617&gcd=13 (text/plain)
-xhr/fetch: 200 GET https://www.udinese.it/ipstack (application/json)
-xhr/fetch: 200 GET https://cdn.iubenda.com/cs/tcf/gac-vendors.json (application/json)
-xhr/fetch: 200 POST https://www.google-analytics.com/j/collect?v=1&_v=j102&aip=1&a=2032675876&t=pageview&_s=1&dl=https%3A%2F%2Fwww.udinese.it%2Feng%2Fnews&ul=en (text/plain)
+lengte html: 572430 tekens; frames: 3
+xhr/fetch: 204 POST https://www.google-analytics.com/g/collect?v=2&tid=G-K2ECMCJBFQ&gtm=45je6ch0h2v894627690za208zb842847548zd842847548xf1&_p=1797764787094&gcd= (text/plain)
+xhr/fetch: 204 POST https://www.google-analytics.com/g/collect?v=2&tid=G-3MZX5Z0BXR&gtm=45je6cg1v891163900za20ozb842847548zd842847548xf1&_p=1797764787094&gcd=13 (text/plain)
+xhr/fetch: 200 POST https://www.google-analytics.com/j/collect?v=1&_v=j102&aip=1&a=1771171050&t=pageview&_s=1&dl=https%3A%2F%2Fwww.udinese.it%2Feng%2Fnews&ul=en (text/plain)
 xhr/fetch: 200 GET https://cdn.iubenda.com/cs/tcf/v3-versioned/vendorlist.190.json (application/json)
-xhr/fetch: 200 POST https://www.google.com/ccm/collect?rcb=17&frm=0&apvc=1&ae=g&auid=1571582233.1797677737&dt=News%20%3C%20Udinese&en=page_view&dl=https%3A%2F%2 (-)
-xhr/fetch: 204 POST https://ad.doubleclick.net/ccm/s/collect?auid=1571582233.1797677737&gtm=45He6cg1v842847548za200zd842847548xeaxf1&fmt=8 (-)
-xhr/fetch: 204 POST https://www.google-analytics.com/g/collect?v=2&tid=G-3MZX5Z0BXR&gtm=45je6cg1v891163900za20ozb842847548zd842847548xf1&_p=1797677736617&gcd=13 (text/plain)
-xhr/fetch: 204 POST https://analytics.google.com/g/collect?v=2&tid=G-X4R1L4NCEL&gtm=45je6cg1v9134477174za20gxf1&_p=1797677736617&_gaz=1&gcd=13l3l3l3l2l1&npa=0&d (text/plain)
+xhr/fetch: 200 POST https://www.google.com/ccm/collect?rcb=0&frm=0&apvc=1&ae=g&auid=1555114747.1797764787&dt=News%20%3C%20Udinese&en=page_view&dl=https%3A%2F%2F (-)
+xhr/fetch: 204 POST https://ad.doubleclick.net/ccm/s/collect?auid=1555114747.1797764787&gtm=45He6cg1v842847548za200zd842847548xeaxf1&fmt=8 (-)
+xhr/fetch: 200 GET https://cdn.iubenda.com/cs/tcf/gac-vendors.json (application/json)
+xhr/fetch: 204 POST https://analytics.google.com/g/collect?v=2&tid=G-X4R1L4NCEL&gtm=45je6cg1v9134477174za20gxf1&_p=1797764787094&_gaz=1&gcd=13l3l3l3l2l1&npa=0&d (text/plain)
+xhr/fetch: 200 GET https://www.udinese.it/ipstack (application/json)
 xhr/fetch: 204 POST https://idb.iubenda.com/csdata?db=hits1 (-)
 mislukt: https://secure.widget.cloud.opta.net/subscriptions/v3_94aa92241e6cd67756035c3be3b8e12b.json -> net::ERR_BLOCKED_BY_ORB
 begin html: <!DOCTYPE html><html lang="en" class="flexbox flexboxlegacy no-flexboxtweener tablesaw-enhanced"><head>     <meta charset="utf-8">     <meta http-equiv="X-UA-Compatible" content="IE=edge">     <title>News &lt; Udinese</title>   <meta name="keywords">     <meta name="viewport" content="width=device-width, initial-scale=1">     <meta name="format-detection" content="telephone=no">     <link href="https://www.udinese.it/favicon.ico" rel="shortcut icon">     <link href="https://fonts.googleapis.com/

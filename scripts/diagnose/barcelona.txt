@@ -1,0 +1,12 @@
+ADRES: https://www.fcbarcelona.com/en/tickets/football
+
+Your IP address is currently unable to access this resource
+[Error Code: FwM-RG-abusedb]
+----- NETWERKDIAGNOSE -----
+hoofdpagina: 401 https://www.fcbarcelona.com/en/tickets/football server=CloudFront cf-ray=nee inhoud=text/html
+eindadres: https://www.fcbarcelona.com/en/tickets/football
+titel: Access Denied
+lengte html: 1221 tekens; frames: 1
+xhr/fetch: geen
+console-fout: Failed to load resource: the server responded with a status of 401 ()
+begin html: <!DOCTYPE html><html lang="en"><head>     <meta charset="UTF-8">     <meta name="viewport" content="width=device-width, initial-scale=1.0">     <title>Access Denied</title>     <style>         body {             font-family: Arial, sans-serif;             display: flex;             align-items: center;             justify-content: center;             height: 100vh;             margin: 0;             background-color: #f2f2f2;             color: #333;         }          .error-container {        

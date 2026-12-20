@@ -659,7 +659,7 @@
   "aftrap": "2026-12-20",
   "stadion": "Stadio Artemio Franchi",
   "stad": "Florence",
-  "status": "Sale starts l|2026-12-20T09:00:00+01:00Sunday 20 December 2026 at 09:00",
+  "status": "Sale has started",
   "waarom": [
    "Available without a membership (general sale).",
    "Played at Stadio Artemio Franchi (Florence)."
@@ -754,7 +754,6 @@
   "stad": "Rotterdam",
   "status": "Sale has started",
   "waarom": [
-   "Can be combined with Excelsior - AZ in Rotterdam on Saturday 19 December.",
    "Available without a membership (general sale).",
    "Played at Kuip (Rotterdam)."
   ]
@@ -784,6 +783,20 @@
   "status": "Sale has started",
   "waarom": [
    "Played at Europa-Park Stadion (Freiburg)."
+  ]
+ },
+ {
+  "k": "lyon",
+  "naam": "Olympique Lyon",
+  "tegen": "AS Nancy Lorraine",
+  "comp": "Coupe de France",
+  "aftrap": "2026-12-20T14:45",
+  "stadion": "Groupama Stadium",
+  "stad": "Lyon",
+  "status": "Tickets on sale",
+  "waarom": [
+   "Cup tie: the winner goes through, so it is all or nothing.",
+   "Played at Groupama Stadium (Lyon)."
   ]
  },
  {
@@ -835,6 +848,19 @@
   "stadion": "City Ground",
   "stad": "Nottingham",
   "status": "Sale info to follow",
+  "waarom": [
+   "Played at City Ground (Nottingham)."
+  ]
+ },
+ {
+  "k": "forest",
+  "naam": "Nottingham Forest",
+  "tegen": "Hull City",
+  "comp": "Premier League",
+  "aftrap": "2026-12-20T15:00",
+  "stadion": "City Ground",
+  "stad": "Nottingham",
+  "status": "Sale has started",
   "waarom": [
    "Played at City Ground (Nottingham)."
   ]
@@ -915,7 +941,7 @@
   "stad": "Londen",
   "status": "Sale info to follow",
   "waarom": [
-   "Can be combined with Millwall - Charlton Athletic in Londen on Saturday 19 December.",
+   "Can be combined with Chelsea - Aston Villa in Londen on Monday 21 December.",
    "Played at Emirates Stadium (Londen)."
   ]
  },

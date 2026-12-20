@@ -25,4 +25,76 @@ DESCRIPTION:Ticket sale Aston Villa – Manchester United: Members (adults
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
+BEGIN:VEVENT
+UID:aston-villa-2027-01-19-seizoen-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20261221T093000Z
+DTEND:20261221T094500Z
+SUMMARY:Ticket sale Aston Villa – Borussia Dortmund: Season ticket holder
+ s
+DESCRIPTION:Season ticket holders. Aston Villa – Borussia Dortmund (Champ
+ ions League\, Tuesday 19 January 2027 at 21:00). https://footballticketsco
+ ut.com/en/club/aston-villa/
+URL:https://footballticketscout.com/en/club/aston-villa/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ticket sale Aston Villa – Borussia Dortmund: Season ticket ho
+ lders
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:aston-villa-2027-01-19-lid-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20261223T093000Z
+DTEND:20261223T094500Z
+SUMMARY:Ticket sale Aston Villa – Borussia Dortmund: Members (adults and 
+ juniors)
+DESCRIPTION:Members (adults and juniors). Aston Villa – Borussia Dortmund
+  (Champions League\, Tuesday 19 January 2027 at 21:00). https://footballti
+ cketscout.com/en/club/aston-villa/
+URL:https://footballticketscout.com/en/club/aston-villa/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ticket sale Aston Villa – Borussia Dortmund: Members (adults 
+ and juniors)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:aston-villa-2027-01-19-lid-2@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20261223T093000Z
+DTEND:20261223T094500Z
+SUMMARY:Ticket sale Aston Villa – Borussia Dortmund: Members (adults and 
+ juniors)
+DESCRIPTION:Members (adults and juniors). Aston Villa – Borussia Dortmund
+  (Champions League\, Tuesday 19 January 2027 at 21:00). https://footballti
+ cketscout.com/en/club/aston-villa/
+URL:https://footballticketscout.com/en/club/aston-villa/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ticket sale Aston Villa – Borussia Dortmund: Members (adults 
+ and juniors)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:aston-villa-2027-01-19-lid-3@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20261224T093000Z
+DTEND:20261224T094500Z
+SUMMARY:Ticket sale Aston Villa – Borussia Dortmund: Members (adults and 
+ juniors)
+DESCRIPTION:Members (adults and juniors). Aston Villa – Borussia Dortmund
+  (Champions League\, Tuesday 19 January 2027 at 21:00). https://footballti
+ cketscout.com/en/club/aston-villa/
+URL:https://footballticketscout.com/en/club/aston-villa/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ticket sale Aston Villa – Borussia Dortmund: Members (adults 
+ and juniors)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
 END:VCALENDAR

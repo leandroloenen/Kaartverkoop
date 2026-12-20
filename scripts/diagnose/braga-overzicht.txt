@@ -17,18 +17,18 @@ https://www.youtube.com/user/1921scbraga
 https://scbraga.pt/en/ticketing
 https://scbraga.pt/en/matches
 https://scbraga.pt/en/news
-https://scbraga.pt/en/news/joao-gil:-%22a-equipa-esta-unida%22
-https://scbraga.pt/en/news/vanessa-silva:-%22o-apoio-da-legiao-faz-toda-a-diferenca-%22
-https://scbraga.pt/en/news/andre-marques:-%22temos-de-ter-personalidade%22
-https://scbraga.pt/en/news/goncalo-pereira:-%22vamos-dar-tudo-para-conquistar-a-vitoria%22
-https://scbraga.pt/en/news/leonor-goncalves-conquista-ouro-na-karate-one-youth-league
-https://scbraga.pt/en/news/sc-braga-b-procura-defender-a-lideranca-na-rececao-ao-celoricense
-https://scbraga.pt/en/news/ana-rute:-%22estamos-motivadas-e-preparadas-para-dar-o-nosso-melhor-e-seguir-em-frente-na-competicao%22
-https://scbraga.pt/en/news/-sc-braga-defronta-o-vitoria-sc-nos-oitavos-de-final-da-taca-de-portugal
-https://scbraga.pt/en/news/guilherme-moraes:-%22vamos-dar-tudo-dentro-de-campo-para-honrar-o-simbolo-que-trazemos-ao-peito%22
-https://scbraga.pt/en/news/-sub-16-conhecem-o-calendario-do-apuramento-de-campeao-da-ii-divisao-do-campeonato-nacional
-https://scbraga.pt/en/news/sofia-moreira:-%22queremos-dar-continuidade-aos-resultados-positivos%22-
-https://scbraga.pt/en/news/juliana-braga:-%22-queremos-chegar-o-mais-longe-possivel-na-competicao%22
+https://scbraga.pt/en/news/gverreiras-fecham-o-ano-com-triunfo-no-derbi-do-minho
+https://scbraga.pt/en/news/joel-rocha:-%22queremos-dar-uma-resposta-a-altura%22
+https://scbraga.pt/en/news/azul-benitez:-%22temos-de-voltar-a-acreditar-nas-nossas-capacidades-impor-o-nosso-jogo-e-lutar-pela-vitoria%22
+https://scbraga.pt/en/news/idrissa-dahaba:-%22queremos-mostrar-a-nossa-identidade-e-provar-do-que-somos-capazes%22
+https://scbraga.pt/en/news/gverreiros-impoem-a-sua-lei-e-assinam-vitoria-categorica
+https://scbraga.pt/en/news/susana-carvalheira:-%22queremos-conquistar-mais-uma-vitoria%22
+https://scbraga.pt/en/news/gui-barbosa:-%22ser-jogador-do-braga-e-entrar-em-qualquer-campo-pronto-a-lutar-pelos-tres-pontos%22
+https://scbraga.pt/en/news/geraldo-diogo:-%22vamos-com-a-nossa-identidade%22
+https://scbraga.pt/en/news/sc-braga-defronta-o-scu-torreense-na-4.a-eliminatoria-da-taca-de-portugal
+https://scbraga.pt/en/news/sc-braga-defronta-o-cdr-os-vinhais-na-4.a-eliminatoria-da-taca-de-portugal
+https://scbraga.pt/en/news/gverreiras-recebem-scu-torreense-na-5.a-eliminatoria-da-taca-de-portugal
+https://scbraga.pt/en/news/victor-panov:-%22temos-de-impor-o-nosso-jogo%22
 https://www.solverde.pt/casino
 https://eu.puma.com/
 https://amco.pt/
@@ -54,36 +54,36 @@ https://scbraga.pt/cookies-settings
 hoofdpagina: 200 https://scbraga.pt/en/news server=cloudflare cf-ray=ja inhoud=text/html; charset=utf-8
 eindadres: https://scbraga.pt/en/news
 titel: Latest news | SC Braga
-lengte html: 121757 tekens; frames: 5
-xhr/fetch: 200 POST https://scbraga.pt/cdn-cgi/challenge-platform/h/b/precursor/9bc446e81c12/0.5792895894506518:1797104174:DaQTePHuOrwTsW4PSG7czymJWItgBPMsFaGJx (application/json; charset=UTF-)
-xhr/fetch: 404 GET https://assets.scbraga.pt/8.7/locales/en-GB/events.json (text/html)
-xhr/fetch: 404 GET https://assets.scbraga.pt/8.7/locales/en-GB/ui_common.json (text/html)
-xhr/fetch: 404 GET https://assets.scbraga.pt/8.7/locales/en-GB/ticketing_event.json (text/html)
-xhr/fetch: 404 GET https://assets.scbraga.pt/8.7/locales/en-GB/ticketing_common.json (text/html)
-xhr/fetch: 404 GET https://assets.scbraga.pt/8.7/locales/en-GB/common.json (text/html)
-xhr/fetch: 404 GET https://assets.scbraga.pt/8.7/locales/en-GB/auth_common.json (text/html)
-xhr/fetch: 404 GET https://assets.scbraga.pt/8.7/locales/en-GB/subscriptions.json (text/html)
-xhr/fetch: 404 GET https://assets.scbraga.pt/8.7/locales/en-GB/auth.json (text/html)
-xhr/fetch: 404 GET https://assets.scbraga.pt/8.7/locales/en-GB/ticketing_accessibility.json (text/html)
-xhr/fetch: 404 GET https://assets.scbraga.pt/8.7/locales/en-GB/profile.json (text/html)
-xhr/fetch: 204 POST https://www.google-analytics.com/g/collect?v=2&tid=G-XZ5MVNRTZE&gtm=45He6c91v9257857408za208zd9257857408xf1&_p=1797109062132&gcs=G100&gcd=13 (text/plain)
-xhr/fetch: 204 POST https://www.google-analytics.com/g/collect?v=2&tid=G-XZ5MVNRTZE&gtm=45He6c91v9257857408za208zd9257857408xf1&_p=1797109062132&gcs=G100&gcd=13 (text/plain)
-xhr/fetch: 404 GET https://assets.scbraga.pt/8.7/locales/en-GB/payment_common.json (text/html)
-xhr/fetch: 200 GET https://assets.scbraga.pt/8.7/locales/en/ui_common.json (application/json)
-xhr/fetch: 200 GET https://assets.scbraga.pt/8.7/locales/en/events.json (application/json)
-xhr/fetch: 404 GET https://assets.scbraga.pt/8.7/locales/en-GB/ticketing_booking.json (text/html)
-xhr/fetch: 200 GET https://assets.scbraga.pt/8.7/locales/en/auth.json (application/json)
-xhr/fetch: 200 GET https://assets.scbraga.pt/8.7/locales/en/subscriptions.json (application/json)
-xhr/fetch: 200 GET https://assets.scbraga.pt/8.7/locales/en/common.json (application/json)
-xhr/fetch: 200 GET https://assets.scbraga.pt/8.7/locales/en/profile.json (application/json)
-xhr/fetch: 404 GET https://assets.scbraga.pt/8.7/locales/en-GB/currency_common.json (text/html)
-xhr/fetch: 404 GET https://assets.scbraga.pt/8.7/locales/en-GB/subscription_common.json (text/html)
-xhr/fetch: 200 GET https://ep1.adtrafficquality.google/getconfig/sodar?sv=200&tid=gda&tv=r20261210&st=env&sjk=7404354052900977 (application/json; charset=UTF-)
+lengte html: 121628 tekens; frames: 5
+xhr/fetch: 200 POST https://scbraga.pt/cdn-cgi/challenge-platform/h/g/precursor/17ee31ac63b7/0.06147306682607179:1797761429:rLxbFEF5eKeMJbXqIoAOHXXMUE0AgiwhFx8m (application/json; charset=UTF-)
+xhr/fetch: 204 POST https://www.google-analytics.com/g/collect?v=2&tid=G-XZ5MVNRTZE&gtm=45He6cg1v9257857408za208zd9257857408xf1&_p=1797764973146&gcs=G100&gcd=13 (text/plain)
+xhr/fetch: 204 POST https://www.google-analytics.com/g/collect?v=2&tid=G-XZ5MVNRTZE&gtm=45He6cg1v9257857408za208zd9257857408xf1&_p=1797764973146&gcs=G100&gcd=13 (text/plain)
+xhr/fetch: 404 GET https://assets.scbraga.pt/8.9/locales/en-GB/common.json (text/html)
+xhr/fetch: 404 GET https://assets.scbraga.pt/8.9/locales/en-GB/ui_common.json (text/html)
+xhr/fetch: 404 GET https://assets.scbraga.pt/8.9/locales/en-GB/ticketing_event.json (text/html)
+xhr/fetch: 404 GET https://assets.scbraga.pt/8.9/locales/en-GB/events.json (text/html)
+xhr/fetch: 404 GET https://assets.scbraga.pt/8.9/locales/en-GB/auth_common.json (text/html)
+xhr/fetch: 404 GET https://assets.scbraga.pt/8.9/locales/en-GB/ticketing_common.json (text/html)
+xhr/fetch: 404 GET https://assets.scbraga.pt/8.9/locales/en-GB/auth.json (text/html)
+xhr/fetch: 404 GET https://assets.scbraga.pt/8.9/locales/en-GB/profile.json (text/html)
+xhr/fetch: 404 GET https://assets.scbraga.pt/8.9/locales/en-GB/subscriptions.json (text/html)
+xhr/fetch: 404 GET https://assets.scbraga.pt/8.9/locales/en-GB/ticketing_accessibility.json (text/html)
 xhr/fetch: 200 GET https://bragaprd.api.useinsider.com/api/info/116.24?pa=shopping-trigger& (application/javascript; charse)
+xhr/fetch: 200 GET https://ep1.adtrafficquality.google/getconfig/sodar?sv=200&tid=gda&tv=r20261217&st=env&sjk=8571322369313490 (application/json; charset=UTF-)
+xhr/fetch: 200 GET https://segment.api.useinsider.com/v4/segments/1797764973345bd86b124bb.5b38b678?partnerid=10015082&fields=15deb9bf6d87e264c854ef9837322387,1 (application/json)
+xhr/fetch: 200 GET https://locationv2.api.useinsider.com/?v=2&pId=10015082& (application/json)
+xhr/fetch: 404 GET https://assets.scbraga.pt/8.9/locales/en-GB/subscription_common.json (text/html)
+xhr/fetch: 404 GET https://assets.scbraga.pt/8.9/locales/en-GB/payment_common.json (text/html)
+xhr/fetch: 200 GET https://assets.scbraga.pt/8.9/locales/en/auth.json (application/json)
+xhr/fetch: 404 GET https://assets.scbraga.pt/8.9/locales/en-GB/currency_common.json (text/html)
+xhr/fetch: 200 GET https://assets.scbraga.pt/8.9/locales/en/common.json (application/json)
+xhr/fetch: 404 GET https://assets.scbraga.pt/8.9/locales/en-GB/ticketing_booking.json (text/html)
+xhr/fetch: 200 GET https://assets.scbraga.pt/8.9/locales/en/profile.json (application/json)
+xhr/fetch: 200 GET https://assets.scbraga.pt/8.9/locales/en/subscriptions.json (application/json)
 mislukt: https://log.api.useinsider.com/v2/collect?p=eyJyZWYiOiJodHRwczovL3NjYnJhZ2EucHQvZW4vbmV3cyIsInJlZmVyZXIiOiJodHRwczovL3Nj -> net::ERR_BLOCKED_BY_ORB
 console-fout: Failed to load resource: the server responded with a status of 404 ()
 console-fout: Failed to load resource: the server responded with a status of 404 ()
 console-fout: Failed to load resource: the server responded with a status of 404 ()
 console-fout: Failed to load resource: the server responded with a status of 404 ()
 console-fout: Failed to load resource: the server responded with a status of 404 ()
-begin html: <!DOCTYPE html><html lang="en" dir="ltr" translate="no"><head><script src="https://pagead2.googlesyndication.com/pagead/managed/js/adsense/m202612090101/show_ads_impl.js?bust=122882509" fetchpriority="high"></script><script async="" src="https://www.googletagmanager.com/gtm.js?id=GTM-TK7RK7T3"></script><script type="text/javascript" id="GTM-TK7RK7T3">(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':                     new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s
+begin html: <!DOCTYPE html><html lang="en" dir="ltr" translate="no"><head><script src="https://pagead2.googlesyndication.com/pagead/managed/js/adsense/m202612100101/show_ads_impl.js" fetchpriority="high"></script><script async="" src="https://www.googletagmanager.com/gtm.js?id=GTM-TK7RK7T3"></script><script type="text/javascript" id="GTM-TK7RK7T3">(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':                     new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],          

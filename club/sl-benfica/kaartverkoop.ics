@@ -7,21 +7,4 @@ X-WR-CALNAME:Kaartverkoop SL Benfica
 X-WR-TIMEZONE:Europe/Amsterdam
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
-BEGIN:VEVENT
-UID:benfica-2026-12-29-clubkaart-0@footballticketscout.com
-DTSTAMP:20260101T000000Z
-DTSTART:20261218T150000Z
-DTEND:20261218T151500Z
-SUMMARY:Kaartverkoop SL Benfica – Sporting CP: Geregistreerde supporters
-DESCRIPTION:Geregistreerde supporters. SL Benfica – Sporting CP (Primeira
-  Liga\, dinsdag 29 december 2026 om 21:45). https://footballticketscout.co
- m/club/sl-benfica/
-URL:https://footballticketscout.com/club/sl-benfica/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Kaartverkoop SL Benfica – Sporting CP: Geregistreerde support
- ers
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
 END:VCALENDAR

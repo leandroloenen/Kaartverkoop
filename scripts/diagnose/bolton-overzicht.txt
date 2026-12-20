@@ -11,7 +11,7 @@ https://www.boltonstadiumhotel.co.uk/
 https://www.bwfc.co.uk/user/login
 https://www.bwfc.co.uk/user/register
 https://www.bwfc.co.uk/user/password
-https://www.bwfc.co.uk/fixture/view/12271
+https://www.bwfc.co.uk/fixture/view/12259
 https://www.bwfc.co.uk/fixture/list/68
 https://www.bwfc.co.uk/table/68
 https://www.bwfc.co.uk/fixture/list/4
@@ -109,6 +109,8 @@ https://www.bwfc.co.uk/official-membership
 https://www.bwfc.co.uk/stadium-tours
 https://www.bwfc.co.uk/more-bwfc
 https://www.bwitc.org.uk/
+https://www.bwfc.co.uk/news/match-report-watford-3-2-wanderers
+https://www.bwfc.co.uk/news/team-news-watford-v-wanderers
 https://www.bwfc.co.uk/news/wanderers-women-fixture-postponed
 https://www.bwfc.co.uk/news/training-gallery-hard-work-continues-ahead-trip-watford
 https://www.bwfc.co.uk/news/lottery-results-wc-14122026
@@ -120,20 +122,16 @@ https://www.bwfc.co.uk/news/remember-2026-our-wanderers-family
 https://www.bwfc.co.uk/news/final-whistle-christmas-delivery-deadline-extended-fri-12-noon
 https://www.bwfc.co.uk/news/wanderers-women-unity-test-awaits-after-west-didsbury-comeback
 https://www.bwfc.co.uk/news/ring-new-year-abba-tribute-casino-royale
-https://www.bwfc.co.uk/news/santas-coming-bolton-wanderers-breakfast
-https://www.bwfc.co.uk/news/players-and-staff-spread-christmas-cheer-across-bolton
 
 ----- NETWERKDIAGNOSE -----
-hoofdpagina: 202 https://www.bwfc.co.uk/news server=CloudFront cf-ray=nee inhoud=text/html; charset=UTF-8
+hoofdpagina: 200 https://www.bwfc.co.uk/news server=nginx cf-ray=nee inhoud=text/html; charset=utf-8
 eindadres: https://www.bwfc.co.uk/news
 titel: Latest News | Bolton Wanderers FC
-lengte html: 178485 tekens; frames: 1
-xhr/fetch: 200 GET https://52a957b26354.4e6f25ae.us-east-2.token.awswaf.com/52a957b26354/68183f61efe7/6dfd342dbb61/inputs?client=browser&v=20261219 (application/json)
-xhr/fetch: 200 POST https://52a957b26354.4e6f25ae.us-east-2.token.awswaf.com/52a957b26354/68183f61efe7/6dfd342dbb61/mp_verify?region=us-east-2 (application/json)
-xhr/fetch: 200 GET https://pagead2.googlesyndication.com/gampad/ads?pvsid=179729397450671&correlator=2335751539895377&eid=122882400%2C122882551%2C122881324&etm (text/plain; charset=UTF-8)
-xhr/fetch: 204 POST https://www.google-analytics.com/g/collect?v=2&tid=G-XWC08E6JBN&gtm=45je6cg1v9122437353za20ozb9133711675zd9133711675xf1&_p=1797677981705&gcd (text/plain)
-xhr/fetch: 204 POST https://www.google-analytics.com/g/collect?v=2&tid=G-0LZTERDHRP&gtm=45je6cg1v9122437353za20ozb9133711675zd9133711675xf1&_p=1797677981705&gcd (text/plain)
-xhr/fetch: 200 GET https://ep1.adtrafficquality.google/getconfig/sodar?sv=200&tid=gpt&tv=m202612100101&st=env&sjk=179729397450671 (application/json; charset=UTF-)
-xhr/fetch: 200 GET https://pagead2.googlesyndication.com/gampad/ads?pvsid=179729397450671&correlator=2335751539895377&eid=122882400%2C122882551%2C122881324&etm (text/plain; charset=UTF-8)
+lengte html: 178550 tekens; frames: 1
+xhr/fetch: 200 GET https://pagead2.googlesyndication.com/gampad/ads?pvsid=8063563947557353&correlator=3503314730224488&eid=122882399%2C122882442%2C122882490&et (text/plain; charset=UTF-8)
+xhr/fetch: 204 POST https://www.google-analytics.com/g/collect?v=2&tid=G-0LZTERDHRP&gtm=45je6cg1v9122437353za20ozb9133711675zd9133711675xf1&_p=1797765046055&gcd (text/plain)
+xhr/fetch: 204 POST https://www.google-analytics.com/g/collect?v=2&tid=G-XWC08E6JBN&gtm=45je6cg1v9122437353za20ozb9133711675zd9133711675xf1&_p=1797765046055&gcd (text/plain)
+xhr/fetch: 200 GET https://ep1.adtrafficquality.google/getconfig/sodar?sv=200&tid=gpt&tv=m202612100101&st=env&sjk=8063563947557353 (application/json; charset=UTF-)
+xhr/fetch: 200 GET https://pagead2.googlesyndication.com/gampad/ads?pvsid=8063563947557353&correlator=3503314730224488&eid=122882399%2C122882442%2C122882490&et (text/plain; charset=UTF-8)
 mislukt: https://www.google.com/url?q=https://widget.set1.io/index.js&source=gmail-imap&ust=1772014477000000&usg=AOvVaw29r3K4O5_r -> net::ERR_BLOCKED_BY_ORB
 begin html: <!DOCTYPE html><html lang="en" dir="ltr" prefix="og: https://ogp.me/ns#" class=" js"><head>     <meta charset="utf-8"> <script type="text/javascript" async="" src="https://www.googletagmanager.com/gtag/js?id=G-0LZTERDHRP&amp;cx=c&amp;gtm=4e6cg1"></script><script async="" src="https://www.googletagmanager.com/gtm.js?id=GTM-W3MC9CP"></script><script async="" src="https://api.clubcast.co.uk/analytics/cda.js?id=bol"></script><script async="async" src="https://pagead2.googlesyndication.com/tag/js/gpt

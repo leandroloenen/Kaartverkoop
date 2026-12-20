@@ -295,18 +295,19 @@ Definições de cookies REJEITAR TODOS OS COOKIES ACEITAR TODOS OS COOKIES
 hoofdpagina: 200 https://www.slbenfica.pt/en-us/loja/bilhetes/futebol-modalidades server=- cf-ray=nee inhoud=text/html; charset=utf-8
 eindadres: https://www.slbenfica.pt/en-us/loja/bilhetes/futebol-modalidades
 titel: Football and Other Sports Tickets - SL Benfica - SL Benfica
-lengte html: 668801 tekens; frames: 4
+lengte html: 668799 tekens; frames: 4
 xhr/fetch: 200 GET https://cdn.cookielaw.org/consent/3d38830a-0290-4e60-9bf5-7c1c44cfdac9/3d38830a-0290-4e60-9bf5-7c1c44cfdac9.json (application/json)
 xhr/fetch: 200 GET https://geolocation.onetrust.com/cookieconsentpub/v1/geo/location (application/json)
+xhr/fetch: 200 POST https://pagead2.googlesyndication.com/ccm/collect?rcb=7&frm=0&apvc=1&ae=g&en=page_view&dl=https%3A%2F%2Fwww.slbenfica.pt%2Fen-us%2Floja%2Fbi (-)
 xhr/fetch: 200 GET https://cdn.cookielaw.org/consent/3d38830a-0290-4e60-9bf5-7c1c44cfdac9/3f227c0f-6bd2-42d9-9537-b82fa32b7b39/pt.json (application/json)
 xhr/fetch: 200 GET https://cdn.cookielaw.org/scripttemplates/6.20.0/assets/otFlat.json (application/json)
 xhr/fetch: 200 GET https://cdn.cookielaw.org/scripttemplates/6.20.0/assets/v2/otPcCenter.json (application/json)
-xhr/fetch: 200 POST https://pagead2.googlesyndication.com/ccm/collect?rcb=5&frm=0&apvc=1&ae=g&en=page_view&dl=https%3A%2F%2Fwww.slbenfica.pt%2Fen-us%2Floja%2Fbi (-)
-xhr/fetch: 204 POST https://l.clarity.ms/collect (-)
 xhr/fetch: 200 GET https://maps.googleapis.com/maps/api/mapsjs/gen_204?csp_test=true (application/json; charset=UTF-)
+xhr/fetch: 204 POST https://i.clarity.ms/collect (-)
+xhr/fetch: 204 POST https://i.clarity.ms/collect (-)
 xhr/fetch: 200 POST https://dc.services.visualstudio.com/v2/track (application/json; charset=utf-)
-xhr/fetch: 204 POST https://www.google-analytics.com/g/collect?v=2&tid=G-SM8ESL7FXF&gtm=45je6cg1v9123326026za20ozb79495038zd79495038xf1&_p=1797677789263&gcs=G10 (text/plain)
-xhr/fetch: 204 POST https://l.clarity.ms/collect (-)
+xhr/fetch: 204 POST https://www.google-analytics.com/g/collect?v=2&tid=G-SM8ESL7FXF&gtm=45je6cg1v9123326026za20ozb79495038zd79495038xf1&_p=1797764845366&gcs=G10 (text/plain)
 xhr/fetch: 200 POST https://www.slbenfica.pt/api/sitecore/PublicityBanner/IncrementBannerViewClick (application/json; charset=utf-)
-xhr/fetch: 204 POST https://l.clarity.ms/collect (-)
+xhr/fetch: 204 POST https://i.clarity.ms/collect (-)
+xhr/fetch: 204 POST https://i.clarity.ms/collect (-)
 begin html: <!DOCTYPE html><html lang="en" class=" no-touchevents" style="--contactsPaddingTop: NaNpx; --contactsMarginTop: NaNpx;"><head>     <meta charset="utf-8">     <meta name="viewport" content="width=device-width, initial-scale=1.0">     <meta http-equiv="Content-Security-Policy" content="upgrade-insecure-requests">            <link rel="canonical" href="https://www.slbenfica.pt/en-us/loja/bilhetes/futebol-modalidades">           <title>Football and Other Sports Tickets - SL Benfica - SL Benfica</tit
