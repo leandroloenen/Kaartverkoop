@@ -75,8 +75,8 @@ https://www.superbock.pt/
 hoofdpagina: 200 https://sporting.pt/noticias server=cloudflare cf-ray=ja inhoud=text/html; charset=utf-8
 eindadres: https://sporting.pt/noticias
 titel: Notícias - Sporting CP
-lengte html: 257079 tekens; frames: 2
-xhr/fetch: 200 POST https://sporting.pt/cdn-cgi/challenge-platform/h/g/jsd/oneshot/17ee31ac63b7/0.40541121030366234:1797761429:vQ5FgoV4TuRYsToUxHZ53odZJPDNJDPYM (text/plain; charset=UTF-8)
+lengte html: 256822 tekens; frames: 2
+xhr/fetch: 200 POST https://sporting.pt/cdn-cgi/challenge-platform/h/g/jsd/oneshot/17ee31ac63b7/0.9701629349699953:1797855039:2PEJLRz0306GxcmHWGbsBrqqUIwKzsOQ7d (text/plain; charset=UTF-8)
 xhr/fetch: 202 POST https://sporting.pt/__l5e/trackevents (application/json)
 xhr/fetch: 200 GET https://sporting.pt/_serverFn/9d02a7a7194323d5842681d68f41736421747505d409fc598f4070439b49f9d9 (application/json)
 begin html: <!DOCTYPE html><html lang="pt-PT" class="js has-cursor"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400..900&amp;display=swap" data-precedence="default"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@24,400,0,0&amp;display=block" data-precedence="default"><link rel="stylesheet" href="/a

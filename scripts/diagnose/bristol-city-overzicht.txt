@@ -127,29 +127,46 @@ https://www.bcfc.co.uk/foundation-news/pupils-visit-ashton-gate-in-anti-bullying
 hoofdpagina: 200 https://www.bcfc.co.uk/news/ server=nginx cf-ray=nee inhoud=text/html; charset=UTF-8
 eindadres: https://www.bcfc.co.uk/news/
 titel: NEWS - Bristol City FC
-lengte html: 412242 tekens; frames: 2
-xhr/fetch: 200 POST https://pagead2.googlesyndication.com/ccm/collect?rcb=8&frm=0&apvc=1&ae=g&en=page_view&dl=https%3A%2F%2Fwww.bcfc.co.uk%2Fnews&scrsrc=www.goo (-)
-xhr/fetch: 204 POST https://www.google-analytics.com/g/collect?v=2&tid=G-7GWFQRY9YY&gtm=45je6cg1v9123157244za20ozb76754462zd76754462xf1&_p=1797765096956&gcs=G10 (text/plain)
-xhr/fetch: 204 POST https://px.ads.linkedin.com/wa/?medium=fetch&fmt=g (-)
+lengte html: 411928 tekens; frames: 7
+xhr/fetch: 200 GET https://securepubads.g.doubleclick.net/gampad/ads?pvsid=6400588560671794&correlator=441706644581171&eid=95408119%2C95410288%2C122882438%2C12 (text/plain; charset=UTF-8)
+xhr/fetch: 200 GET https://securepubads.g.doubleclick.net/gampad/ads?pvsid=6400588560671794&correlator=441706644581171&eid=95408119%2C95410288%2C122882438%2C12 (text/plain; charset=UTF-8)
+xhr/fetch: 200 GET https://securepubads.g.doubleclick.net/pcs/view?xai=AKAOjsuZvWD-lyQMpZAD8PD_LSJzMl4hmiaUXREuhj1tt140u5PPje03w-o8EGx_omIaHuRWagSM0sdGnsVnvCng (image/gif)
+xhr/fetch: 200 GET https://securepubads.g.doubleclick.net/pcs/view?xai=AKAOjstW9lqNdEP5AuVlzrngQ_a0J8ZV8uaCQUYX5RNMGmuRcJ_0OlMu6wgTezsXZrlmz6q_qHkEirrubR4QrVO3 (image/gif)
+xhr/fetch: 204 GET https://pagead2.googlesyndication.com/pagead/gen_204?id=av-js&type=colleague-executed&name=4 (image/gif)
+xhr/fetch: 204 GET https://pagead2.googlesyndication.com/pagead/gen_204?id=av-js&type=reach&proto=CAlgAWgD (image/gif)
+xhr/fetch: 204 GET https://pagead2.googlesyndication.com/pagead/gen_204?id=av-js&type=fle-fetch-start2 (image/gif)
+xhr/fetch: 200 GET https://securepubads.g.doubleclick.net/pcs/view?xai=AKAOjsudnTPM-BbCzUGuXrqh1JgxPi8qrVtVNQLP93U5y48JRwS5aCH3ierLiQqKGOuV5R-qPhHXAoevR5deRA0b (image/gif)
+xhr/fetch: 200 GET https://securepubads.g.doubleclick.net/pcs/view?xai=AKAOjss2S8dKf0jrmCiejgvCBsr0c9d1qCpu6DpXWTNb6JypJCKdV46jdmw-4kSEYBKWtp5IA48SHyRlgrsLBwMD (image/gif)
+xhr/fetch: 204 GET https://pagead2.googlesyndication.com/pagead/gen_204?id=av-js&type=colleague-executed&name=4 (image/gif)
+xhr/fetch: 204 GET https://pagead2.googlesyndication.com/pagead/gen_204?id=av-js&type=reach&proto=CAlgAWgD (image/gif)
+xhr/fetch: 204 GET https://pagead2.googlesyndication.com/pagead/gen_204?id=av-js&type=fle-fetch-start2 (image/gif)
+xhr/fetch: 200 POST https://pagead2.googlesyndication.com/ccm/collect?rcb=19&frm=0&apvc=1&ae=g&en=page_view&dl=https%3A%2F%2Fwww.bcfc.co.uk%2Fnews&scrsrc=www.go (-)
+xhr/fetch: 204 POST https://www.google-analytics.com/g/collect?v=2&tid=G-7GWFQRY9YY&gtm=45je6cg1v9123157244za20ozb76754462zd76754462xf1&_p=1797859122429&gcs=G10 (text/plain)
+xhr/fetch: 200 POST https://l.clarity.ms/collect (text/plain; charset=utf-8)
 xhr/fetch: 204 POST https://idb.iubenda.com/csdata?db=hits1 (-)
-xhr/fetch: 200 POST https://mpc-pilot-2-s6uit34pua-ue.a.run.app/events?cee=no (application/json)
-xhr/fetch: 200 POST https://k.clarity.ms/collect (text/plain; charset=utf-8)
-xhr/fetch: 204 POST https://www.google-analytics.com/g/collect?v=2&tid=G-7GWFQRY9YY&gtm=45je6cg1v9123157244z876754462za20gzb76754462zd76754462xf1&_p=17977650969 (text/plain)
-xhr/fetch: 204 POST https://k.clarity.ms/collect (-)
-xhr/fetch: 204 POST https://k.clarity.ms/collect (-)
+xhr/fetch: 204 POST https://l.clarity.ms/collect (-)
+xhr/fetch: 204 POST https://px.ads.linkedin.com/wa/?medium=fetch&fmt=g (-)
+xhr/fetch: 200 GET https://pagead2.googlesyndication.com/pcs/activeview?xai=AKAOjssCb_AcTI9bA9DpuwM8SAXzStz9yz0iVxfXc1_PYDbtBqG70MaSX4uwjEKjn9Tr0_jPTLVQ-dKHq5B (image/gif)
+xhr/fetch: 200 GET https://ep1.adtrafficquality.google/getconfig/sodar?sv=200&tid=gpt&tv=m202612100101&st=env&sjk=6400588560671794 (application/json; charset=UTF-)
+xhr/fetch: 204 POST https://l.clarity.ms/collect (-)
+xhr/fetch: 204 POST https://l.clarity.ms/collect (-)
+xhr/fetch: 204 POST https://www.google-analytics.com/g/collect?v=2&tid=G-7GWFQRY9YY&gtm=45je6cg1v9123157244z876754462za20gzb76754462zd76754462xf1&_p=17978591224 (text/plain)
+xhr/fetch: 204 POST https://l.clarity.ms/collect (-)
 mislukt: https://bristolcitypayments.streamamg.com/_resx/js/stream-payments.js?ver=2026.12.10 -> net::ERR_NAME_NOT_RESOLVED
-mislukt: https://open.http.mp.streamamg.com/p/3000034/sp/300003400/embedIframeJs/uiconf_id/30031552/partner_id/3000034?ver=2026.1 -> net::ERR_NAME_NOT_RESOLVED
 mislukt: https://cdn.userway.org/widget.js -> net::ERR_ABORTED
+mislukt: https://open.http.mp.streamamg.com/p/3000034/sp/300003400/embedIframeJs/uiconf_id/30031552/partner_id/3000034?ver=2026.1 -> net::ERR_NAME_NOT_RESOLVED
 mislukt: https://www.bcfc.co.uk/wp-content/uploads/2026/12/Mega-Menu-%E2%80%93-1-1.png -> net::ERR_ABORTED
-mislukt: https://www.bcfc.co.uk/wp-content/uploads/2026/12/20260706_NewScholarsTesting_RT267-855x570.jpg -> net::ERR_ABORTED
-mislukt: https://www.bcfc.co.uk/wp-content/uploads/2025/12/20251207_BristolCitySheffUWomen_RT0066-2-855x570.jpg -> net::ERR_ABORTED
 mislukt: https://www.bcfc.co.uk/wp-content/uploads/2026/05/GOTS-NOMINEE-WEB-1-1013x570.png -> net::ERR_ABORTED
 mislukt: https://www.bcfc.co.uk/wp-content/uploads/2026/12/3737-1013x570.png -> net::ERR_ABORTED
 mislukt: https://www.bcfc.co.uk/wp-content/uploads/2026/12/EFLKidsCupQrt_0-21-855x570.png -> net::ERR_ABORTED
-mislukt: https://www.bcfc.co.uk/wp-content/uploads/2026/12/ShowRacismTheRedCard-855x570.jpg -> net::ERR_ABORTED
-console-fout: Failed to load resource: net::ERR_NAME_NOT_RESOLVED
+mislukt: https://www.bcfc.co.uk/wp-content/uploads/2025/11/AntiBullingWeek_0-7-855x570.png -> net::ERR_ABORTED
+mislukt: https://www.bcfc.co.uk/wp-content/uploads/2026/12/1-1013x570.png -> net::ERR_ABORTED
+mislukt: https://251e5b626c50fcae6eb6492f00ab80a4.safeframe.googlesyndication.com/safeframe/1-0-46/html/container.html -> net::ERR_ABORTED
 console-fout: Failed to load resource: net::ERR_NAME_NOT_RESOLVED
 console-fout: Failed to load resource: the server responded with a status of 403 ()
 console-fout: Failed to load resource: net::ERR_NAME_NOT_RESOLVED
 console-fout: [GPT] Error in googletag.defineSlot: Cannot create slot /196880958/BIGLEADER. Div element "Big-Leader_block-advert-block_c2946d364840702fa6765ef21bb38
-begin html: <!DOCTYPE html><html lang="en-ZA"><head><script type="text/javascript" async="" src="https://analytics.tiktok.com/i18n/pixel/static/identify_14b81ed9.js"></script><script type="text/javascript" async="" src="https://analytics.tiktok.com/i18n/pixel/static/main.MWNmOTJiZGY5OQ.js" data-id="D51SPCBC77U2LK24DF50"></script><script async="" src="https://scripts.clarity.ms/0.8.78/clarity.js"></script><script type="text/javascript" async="" src="https://www.googletagmanager.com/gtag/destination?id=DC-114
+console-fout: Exception in queued GPT command TypeError: Cannot read properties of null (reading 'defineSizeMapping')
+    at https://www.bcfc.co.uk/news/:3145:45
+  
+begin html: <!DOCTYPE html><html lang="en-ZA"><head><script type="text/javascript" async="" src="https://analytics.tiktok.com/i18n/pixel/static/identify_14b81ed9.js"></script><script type="text/javascript" async="" src="https://analytics.tiktok.com/i18n/pixel/static/main.MWNmOTJiZGY5OQ.js" data-id="D51SPCBC77U2LK24DF50"></script><script type="text/javascript" async="" src="https://www.googletagmanager.com/gtag/destination?id=DC-11438907&amp;cx=c&amp;gtm=4e6cg1"></script><script type="text/javascript" async=

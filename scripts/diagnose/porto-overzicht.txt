@@ -1,6 +1,6 @@
 ADRES: https://www.fcporto.pt/pt/noticias
 patroon: /pt/noticias/\d{8}-pt-(?:bilhetes-a-venda-|bilhetes-para-[a-z0-9-]*a-venda[a-z0-9-]*|nova-tranche-de-bilhetes[a-z0-9-]*|[a-z0-9-]*novos-bilhetes)[a-z0-9-]*
-aantal links op de pagina: 63
+aantal links op de pagina: 60
 
 https://www.fcporto.pt/pt
 https://www.fcporto.pt/pt/pesquisa
@@ -15,18 +15,17 @@ https://www.fcporto.pt/pt/revista
 https://www.fcporto.pt/pt/multimedia
 https://casas.fcporto.pt/
 https://www.fcporto.pt/pt/feedback
-https://www.fcporto.pt/pt/noticias/20261219-pt-eduardo-ferreira-renova-ate-2031
 https://www.fcporto.pt/pt/pesquisa?n=1
-https://www.fcporto.pt/pt/noticias/20261219-pt-continuar-a-representar-o-fc-porto-e-uma-honra-muito-grande
-https://www.fcporto.pt/pt/noticias/20261218-pt-alberto-costa-eleito-o-melhor-jovem-da-liga-em-outubro-e-novembro
-https://www.fcporto.pt/pt/noticias/20261219-pt-fizemos-um-excelente-jogo-nos-dois-lados-do-campo
-https://www.fcporto.pt/pt/noticias/20261219-pt-lideranca-segura-com-mais-uma-vitoria-caseira
-https://www.fcporto.pt/pt/noticias/20261219-pt-goleada-em-coruche-a-caminho-dos-16-avos-da-taca-de-hoquei
-https://www.fcporto.pt/pt/noticias/20261219-pt-temos-de-entrar-com-toda-a-seriedade-que-nos-e-exigida
-https://www.fcporto.pt/pt/noticias/20261219-pt-queremos-terminar-o-ano-da-melhor-maneira
-https://www.fcporto.pt/pt/noticias/20261219-pt-sub-17-empatam-em-pacos-de-ferreira
-https://www.fcporto.pt/pt/noticias/20261219-pt-queremos-terminar-o-ano-100-vitoriosos
-https://www.fcporto.pt/pt/noticias/20261219-pt-o-nosso-objetivo-e-ganhar-o-maximo-de-jogos-possivel
+https://www.fcporto.pt/pt/noticias/20261221-pt-antevisao-fc-famalicao-fc-porto
+https://www.fcporto.pt/pt/noticias/20261220-pt-comunicado
+https://www.fcporto.pt/pt/noticias/20261220-pt-as-margens-sao-cada-vez-mais-curtas-nao-podemos-distrair-nos
+https://www.fcporto.pt/pt/noticias/20261221-pt-agenda-da-semana
+https://www.fcporto.pt/pt/noticias/20261220-pt-nove-golos-e-tres-pontos-para-o-futsal-em-esposende
+https://www.fcporto.pt/pt/noticias/20261220-pt-margem-maxima-a-fechar-o-ano
+https://www.fcporto.pt/pt/noticias/20261220-pt-reta-final-da-preparacao-para-a-15-a-jornada-da-liga
+https://www.fcporto.pt/pt/noticias/20261220-pt-17-em-17-antes-de-2027
+https://www.fcporto.pt/pt/noticias/20261220-pt-de-volta-ao-miniestadio-a-pensar-no-sporting-b
+https://www.fcporto.pt/pt/noticias/20261220-pt-os-jogadores-estao-focados-em-ajudar-o-fc-porto
 https://www.facebook.com/FCPorto
 https://www.instagram.com/fcporto/
 https://twitter.com/FCPorto
@@ -45,16 +44,16 @@ https://www.fcporto.pt/pt/acreditacoes
 hoofdpagina: 200 https://www.fcporto.pt/pt/noticias server=cloudflare cf-ray=ja inhoud=text/html; charset=utf-8
 eindadres: https://www.fcporto.pt/pt/noticias
 titel: FC Porto - Notícias
-lengte html: 416098 tekens; frames: 4
-xhr/fetch: 200 POST https://www.google-analytics.com/j/collect?v=1&_v=j102&a=91860156&t=pageview&_s=1&dl=https%3A%2F%2Fwww.fcporto.pt%2Fpt%2Fnoticias&ul=en-gb&d (text/plain)
-xhr/fetch: 204 POST https://analytics.google.com/g/collect?v=2&tid=G-T5DCM09DCZ&gtm=45je6ch0h2v9125817282za20gxf1&_p=1797765005151&_gaz=1&gcd=13l3l3l3l2l1&npa=0 (text/plain)
-xhr/fetch: 200 POST https://www.fcporto.pt/cdn-cgi/challenge-platform/h/g/precursor/17ee31ac63b7/0.06147306682607179:1797761429:rLxbFEF5eKeMJbXqIoAOHXXMUE0Agiwh (application/json; charset=UTF-)
-xhr/fetch: 200 GET https://connect.facebook.net/app_config/json/510215085792813/ (application/json; charset=utf-)
+lengte html: 390158 tekens; frames: 4
+xhr/fetch: 200 POST https://www.google-analytics.com/j/collect?v=1&_v=j102&a=1863474085&t=pageview&_s=1&dl=https%3A%2F%2Fwww.fcporto.pt%2Fpt%2Fnoticias&ul=en-gb (text/plain)
 xhr/fetch: 200 POST https://www.googleapis.com/identitytoolkit/v3/relyingparty/signupNewUser?key=AIzaSyDYEGs1z3GMow626bIZuqfxHwA-aj21Asg (application/json; charset=UTF-)
 xhr/fetch: 200 POST https://www.googleapis.com/identitytoolkit/v3/relyingparty/getAccountInfo?key=AIzaSyDYEGs1z3GMow626bIZuqfxHwA-aj21Asg (application/json; charset=UTF-)
-xhr/fetch: 200 GET https://api.app.fcporto.pt/v2/seasons?locale=pt&bundle=pt.thingpink.web.fcporto&platform=5 (application/json; charset=UTF-)
-xhr/fetch: 200 GET https://api.app.fcporto.pt/v2/content-categories?locale=pt&bundle=pt.thingpink.web.fcporto&platform=5 (application/json; charset=UTF-)
+xhr/fetch: 204 POST https://analytics.google.com/g/collect?v=2&tid=G-T5DCM09DCZ&gtm=45je6cg1v9125817282za20gxf1&_p=1797858969032&_gaz=1&gcd=13l3l3l3l2l1&npa=0&d (text/plain)
+xhr/fetch: 200 POST https://www.fcporto.pt/cdn-cgi/challenge-platform/h/g/precursor/17ee31ac63b7/0.25545364570989326:1797855039:cBcuV4wSVAuGkW7Xr_tDjvfS8HKN-gr6 (application/json; charset=UTF-)
+xhr/fetch: 200 GET https://connect.facebook.net/app_config/json/510215085792813/ (application/json; charset=utf-)
 xhr/fetch: 200 GET https://api.app.fcporto.pt/v2/news?visibility[website]=1&locale=pt&fields=slug,message,category&category=&season=&bundle=pt.thingpink.web.fc (application/json; charset=UTF-)
+xhr/fetch: 200 GET https://api.app.fcporto.pt/v2/content-categories?locale=pt&bundle=pt.thingpink.web.fcporto&platform=5 (application/json; charset=UTF-)
 xhr/fetch: 200 GET https://api.app.fcporto.pt/v2/containerSections/2?fields=slug,media,category,target,blocks&locale=pt&bundle=pt.thingpink.web.fcporto&platfor (application/json; charset=UTF-)
+xhr/fetch: 200 GET https://api.app.fcporto.pt/v2/seasons?locale=pt&bundle=pt.thingpink.web.fcporto&platform=5 (application/json; charset=UTF-)
 console-fout: requestStorageAccess: Permission denied.
 begin html: <!DOCTYPE html><html lang="pt" amp="" data-react-helmet="lang,amp"><head><meta http-equiv="origin-trial" content="A7vZI3v+Gz7JfuRolKNM4Aff6zaGuT7X0mf3wtoZTnKv6497cVMnhy03KDqX7kBz/q/iidW7srW31oQbBt4VhgoAAACUeyJvcmlnaW4iOiJodHRwczovL3d3dy5nb29nbGUuY29tOjQ0MyIsImZlYXR1cmUiOiJEaXNhYmxlVGhpcmRQYXJ0eVN0b3JhZ2VQYXJ0aXRpb25pbmczIiwiZXhwaXJ5IjoxNzU3OTgwODAwLCJpc1N1YmRvbWFpbiI6dHJ1ZSwiaXNUaGlyZFBhcnR5Ijp0cnVlfQ==">     <meta charset="UTF-8">     <link async="" defer="" rel="stylesheet" type="text/css" hre

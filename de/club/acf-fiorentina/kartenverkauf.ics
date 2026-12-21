@@ -7,21 +7,4 @@ X-WR-CALNAME:Kartenverkauf ACF Fiorentina
 X-WR-TIMEZONE:Europe/Amsterdam
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
-BEGIN:VEVENT
-UID:acf-fiorentina-2026-12-20-vrij-1@footballticketscout.com
-DTSTAMP:20260101T000000Z
-DTSTART:20261220T080000Z
-DTEND:20261220T081500Z
-SUMMARY:Kartenverkauf ACF Fiorentina – Bologna: Matchday (matchday price)
-DESCRIPTION:Matchday (matchday price). ACF Fiorentina – Bologna (Serie A\
- , Sonntag 20 Dezember 2026). https://footballticketscout.com/de/club/acf-f
- iorentina/
-URL:https://footballticketscout.com/de/club/acf-fiorentina/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Kartenverkauf ACF Fiorentina – Bologna: Matchday (matchday pr
- ice)
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
 END:VCALENDAR

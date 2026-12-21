@@ -97,18 +97,18 @@ https://www.dcfcmegastore.co.uk/en/?_s=bm-FI-PSC-DCFC-TopNavButton
 https://www.dcfc.co.uk/customer/login
 https://www.dcfc.co.uk/page/academy
 https://www.dcfc.co.uk/page/pride-park-stadium
+https://www.dcfc.co.uk/news/2026/12/stadium-christmas-opening-hours
+https://www.dcfc.co.uk/news/2026/12/report-huddersfield-town-women-vs-derby-county-women-202627
+https://www.dcfc.co.uk/news/2026/12/derby-debrief-lincoln-city-h
+https://www.dcfc.co.uk/news/2026/12/highlights-derby-county-vs-lincoln-city-19-12-2026
 https://www.dcfc.co.uk/news/2026/12/post-match-john-eustace-lincoln-city-h
+https://www.dcfc.co.uk/news/2026/12/post-match-player-interview-lincoln-city-h
 https://www.dcfc.co.uk/news/2026/12/report-derby-county-vs-lincoln-city-202627
 https://www.dcfc.co.uk/news/2026/12/team-news-derby-county-vs-lincoln-city-202627
 https://www.dcfc.co.uk/news/2026/12/academy-djedje-joins-worcester-city-on-youth-loan
 https://www.dcfc.co.uk/news/2026/12/pre-match-john-eustace-lincoln-city-h
 https://www.dcfc.co.uk/news/2026/12/report-sunderland-u18-vs-derby-county-u18
 https://www.dcfc.co.uk/news/2026/12/pre-match-jacob-widell-zetterstroem-lincoln-city-h
-https://www.dcfc.co.uk/news/2026/12/ramstv-live-lincoln-city-h
-https://www.dcfc.co.uk/news/2026/12/fans-guide-lincoln-city-h-202627
-https://www.dcfc.co.uk/news/2026/12/retail-christmas-delivery-information
-https://www.dcfc.co.uk/news/2026/12/competition-win-a-console-bundle-from-loaded
-https://www.dcfc.co.uk/news/2026/12/highlights-derby-county-u21-vs-fulham-u21-202627
 http://www.dcfc.co.uk/news?page=2
 https://www.dcfc.co.uk/customer/register
 https://urbanzoo.io/
@@ -127,10 +127,10 @@ https://outfox.energy/
 hoofdpagina: 200 https://www.dcfc.co.uk/news server=cloudflare cf-ray=ja inhoud=text/html; charset=utf-8
 eindadres: https://www.dcfc.co.uk/news
 titel: Latest News - Derby County
-lengte html: 125285 tekens; frames: 2
+lengte html: 126840 tekens; frames: 2
 xhr/fetch: 200 GET https://settings.luckyorange.net/?u=https%3A%2F%2Fwww.dcfc.co.uk%2Fnews&s=188864 (application/json)
-xhr/fetch: 204 POST https://www.google-analytics.com/g/collect?v=2&tid=G-Y4P7QQLGM2&gtm=45je6cg1v9103822968za20ozb9104303114zd9104303114xf1&_p=1797765132012&gcd (text/plain)
-xhr/fetch: 204 POST https://www.google-analytics.com/g/collect?v=2&tid=G-K2ECMCJBFQ&gtm=45je6cg1v894627690za208zb9104303114zd9104303114xf1&_p=1797765132012&gcd= (text/plain)
+xhr/fetch: 204 POST https://www.google-analytics.com/g/collect?v=2&tid=G-Y4P7QQLGM2&gtm=45je6cg1v9103822968za20ozb9104303114zd9104303114xf1&_p=1797859160450&gcd (text/plain)
 xhr/fetch: 200 GET https://www.dcfc.co.uk/api/render?actions%5B0%5D%5Bmethod%5D=account-bar&actions%5B0%5D%5Bcallback%5D=renderAccountBar&actions%5B0%5D%5Bguid (application/json)
-xhr/fetch: 204 POST https://www.google-analytics.com/g/collect?v=2&tid=G-SQ24F7Q7YW&gtm=45je6cg1v889735285za200zb9104303114zd9104303114xf1&_p=1797765132012&gcd= (text/plain)
+xhr/fetch: 204 POST https://www.google-analytics.com/g/collect?v=2&tid=G-K2ECMCJBFQ&gtm=45je6cg1v894627690za208zb9104303114zd9104303114xf1&_p=1797859160450&gcd= (text/plain)
+xhr/fetch: 204 POST https://www.google-analytics.com/g/collect?v=2&tid=G-SQ24F7Q7YW&gtm=45je6cg1v889735285za200zb9104303114zd9104303114xf1&_p=1797859160450&gcd= (text/plain)
 begin html: <!DOCTYPE html><html lang="en" xmlns:esro="https://tickets.dcfc.co.uk/"><head><meta charset="utf-8"><meta http-equiv="X-UA-Compatible" content="IE=Edge"><title>                     Latest News          - Derby County     </title><meta name="author" content=""><meta name="description" content="Our Blog"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="google-site-verification" content="Fp_8-VCPAME3Klew_Fh_AdWbOvS480B3n1eibhKIS4c"><meta name="facebook-domain-verifica

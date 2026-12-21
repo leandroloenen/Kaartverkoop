@@ -99,28 +99,27 @@ Accessibility
 Ninguna parte de esta página puede ser reproducida sin el permiso del Valencia CF © 2026 Valencia CF.
 Powered by Lobo
 
+ LIVE BROADCAST
 Al hacer clic en “Aceptar todas las cookies”, usted acepta que las cookies se guarden en su dispositivo para mejorar la navegación del sitio, analizar el uso del mismo, y colaborar con nuestros estudios para marketing.Aviso de cookies
 Configuración de cookies Rechazarlas todas Aceptar todas las cookies
 ----- NETWERKDIAGNOSE -----
 hoofdpagina: 200 https://www.valenciacf.com/tickets server=Wafly/1.5 cf-ray=nee inhoud=text/html; charset=UTF-8
 eindadres: https://www.valenciacf.com/tickets
 titel: Tickets - Valencia CF
-lengte html: 654170 tekens; frames: 4
+lengte html: 670202 tekens; frames: 4
 xhr/fetch: 200 GET https://cookie-cdn.cookiepro.com/consent/f3302da3-e44f-475d-b384-b90496239fa6/f3302da3-e44f-475d-b384-b90496239fa6.json (application/x-javascript)
 xhr/fetch: 200 GET https://geolocation.onetrust.com/cookieconsentpub/v1/geo/location (application/json)
+xhr/fetch: 200 GET https://ekr.zdassets.com/compose/adc86fd3-ebc9-41b7-a07f-07ec9f51e4d3 (application/json; charset=utf-)
 xhr/fetch: 200 GET https://cookie-cdn.cookiepro.com/consent/f3302da3-e44f-475d-b384-b90496239fa6/b99a2d50-dd04-4abc-841d-b038042dc6af/es.json (application/x-javascript)
-xhr/fetch: 204 POST https://www.google-analytics.com/g/collect?v=2&tid=G-T8J05XNK1T&gtm=45je6cg1v9104663729z8811140870za20gzb811140870zd811140870xf1&_p=17977635 (text/plain)
 xhr/fetch: 200 GET https://cookie-cdn.cookiepro.com/scripttemplates/202311.1.0/assets/v2/otPcCenter.json (application/json)
 xhr/fetch: 200 GET https://cookie-cdn.cookiepro.com/scripttemplates/202311.1.0/assets/otFlat.json (application/json)
-xhr/fetch: 204 POST https://www.google-analytics.com/g/collect?v=2&tid=G-T8J05XNK1T&gtm=45je6cg1v9104663729za20ozb811140870zd811140870xf1&_p=1797763556592&gcs=G (text/plain)
-xhr/fetch: 204 POST https://www.google-analytics.com/g/collect?v=2&tid=G-GDCLSBSKZE&gtm=45je6cg1v879712355za20ozb811140870zd811140870xf1&_p=1797763556592&gcs=G1 (text/plain)
 xhr/fetch: 200 GET https://cookie-cdn.cookiepro.com/scripttemplates/202311.1.0/assets/otCookieSettingsButton.json (application/json)
 xhr/fetch: 200 GET https://cookie-cdn.cookiepro.com/scripttemplates/202311.1.0/assets/otCommonStyles.css (text/css)
-xhr/fetch: 200 GET https://ekr.zdassets.com/compose/adc86fd3-ebc9-41b7-a07f-07ec9f51e4d3 (application/json; charset=utf-)
+xhr/fetch: 204 POST https://www.google-analytics.com/g/collect?v=2&tid=G-GDCLSBSKZE&gtm=45je6cg1v879712355za20ozb811140870zd811140870xf1&_p=1797857527562&gcs=G1 (text/plain)
+xhr/fetch: 204 POST https://www.google-analytics.com/g/collect?v=2&tid=G-T8J05XNK1T&gtm=45je6cg1v9104663729z8811140870za20gzb811140870zd811140870xf1&_p=17978575 (text/plain)
 xhr/fetch: 200 GET https://cookie-cdn.cookiepro.com/logos/static/ot_guard_logo.svg (image/svg+xml)
 xhr/fetch: 200 GET https://geoip-js.com/geoip/v2.1/country/me?referrer=https%3A%2F%2Fwww.valenciacf.com (application/vnd.maxmind.com-co)
 xhr/fetch: 200 GET https://vcfsupport.zendesk.com/embeddable/config (application/json; charset=utf-)
 xhr/fetch: 200 POST https://vcfsupport.zendesk.com/frontendevents/pv?client=1B752747-577B-429A-A0E0-83861AF69088 (-)
-xhr/fetch: 204 POST https://www.google-analytics.com/g/collect?v=2&tid=G-T8J05XNK1T&gtm=45je6cg1v9104663729za20gzb811140870zd811140870xf1&_p=1797763556592&gcs=G (text/plain)
-xhr/fetch: 204 POST https://www.google-analytics.com/g/collect?v=2&tid=G-GDCLSBSKZE&gtm=45je6cg1v879712355za20gzb811140870zd811140870xf1&_p=1797763556592&gcs=G1 (text/plain)
+xhr/fetch: 204 POST https://www.google-analytics.com/g/collect?v=2&tid=G-T8J05XNK1T&gtm=45je6cg1v9104663729za20ozb811140870zd811140870xf1&_p=1797857527562&gcs=G (text/plain)
 begin html: <!DOCTYPE html><html lang="en"><head><style class="vjs-styles-defaults">       .video-js {         width: 300px;         height: 150px;       }        .vjs-fluid:not(.vjs-audio-only-mode) {         padding-top: 56.25%       }     </style>     <meta charset="utf-8">     <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">              <!-- Google Tag Manager -->     <script type="text/javascript" async="" src="https://www.googletagmanager.com/gtag/js?id=G-GDCLSBSKZE&amp;cx=c&amp;gtm=4e6

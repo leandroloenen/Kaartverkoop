@@ -1,0 +1,106 @@
+ADRES: https://www.sufc.co.uk/news
+patroon: /news/\d{4}/[a-z]+/\d+/[a-z0-9-]*-home-tickets/
+aantal links op de pagina: 80
+
+https://www.sufc.co.uk/
+https://tickets.sufc.co.uk/
+https://www.sufc.co.uk/hospitality
+http://store.sufc.co.uk/?_s=bm-FI-PSC-Blades-ShopNavDesktop
+https://www.sufc.co.uk/tickets-and-memberships/membership
+https://www.sufc.co.uk/fans/app
+https://www.sufc.co.uk/news
+https://www.sufc.co.uk/matches
+https://www.sufc.co.uk/videos
+https://www.sufc.co.uk/fans
+https://www.sufc.co.uk/women
+https://www.sufc.co.uk/tickets-and-memberships/stadium-tours
+https://www.sufc.co.uk/teams
+https://www.adidas.co.uk/
+https://www.sufc.co.uk/news/2026/december/20/women-2-4-sunderland-report/
+https://www.sufc.co.uk/news/2026/december/19/wednesday-0-2-under18s-report/
+https://www.sufc.co.uk/news/2026/december/19/superdrawlotto-winners/
+https://www.sufc.co.uk/news/2026/december/18/westbrom-2-0-blades-video/
+https://www.efl.com/commercial-partners/sky-bet/
+https://www.sufc.co.uk/news/2026/december/18/westbrom-reaction/
+https://www.sufc.co.uk/news/2026/december/18/westbrom-2-0-blades-report/
+https://www.sufc.co.uk/news/2026/december/18/sutv-live-west-brom-away/
+https://www.sufc.co.uk/news/2026/december/18/westbrom-preview/
+https://www.sufc.co.uk/news/2026/december/18/peck-gotm/
+https://www.sufc.co.uk/news/2026/december/17/injury-update/
+https://www.midnite.com/
+https://www.village-hotels.co.uk/
+https://no.co/
+https://andysmanclub.co.uk/
+https://www.tcsukltd.com/
+https://heb-group.com/
+https://www.steelphalt.com/
+https://www.spreadex.com/financials
+https://firehousefitness.co.uk/
+https://www.mascotworkwear.com/en
+https://abroofingsolutions.co.uk/
+https://www.molsoncoors.com/
+https://www.cisdi.co.uk/
+https://sufc-community.com/
+https://thinkpinders.com/
+https://www.lucozade.com/brands/sport
+https://go.nordvpn.net/aff_c?offer_id=439&aff_id=150709&url_id=34138&aff_sub=Web
+https://www.josephbathrooms.co.uk/
+https://www.c-delectrical.co.uk/
+https://www.greenpiling.co.uk/
+https://www.aquavolt.co.uk/
+https://www.sheffieldtravelpharmacy.co.uk/
+https://www.matchwornshirt.com/
+https://www.balfourcarpets.com/
+https://www.nestle.co.uk/en-gb
+https://www.kellanova.com/us/en/home.html
+https://www.pukkapies.co.uk/
+https://www.sufc.co.uk/news/
+https://b-fresh.co.uk/product-category/shop-all
+https://nixbiosensors.com/
+https://asi1.ai/ai/sheffield-united-fc
+https://www.facebook.com/SheffieldUnited
+https://twitter.com/SheffieldUnited
+https://www.instagram.com/SheffieldUnited/
+https://www.youtube.com/SheffieldUnited
+https://www.tiktok.com/@sheffieldunited?lang=en
+https://www.sufc.co.uk/club/policies/privacy-policy/
+https://www.sufc.co.uk/fans/disabled-supporters-information/access-statement
+https://www.sufc.co.uk/club/policies/cookies-policy
+https://www.sufc.co.uk/club/policies/equality-statement
+https://www.sufc.co.uk/club/contact-us
+https://tickets.sufc.co.uk/en-GB/events/2026-27%20sheffield%20united%20v%20middlesbrough/2026-12-26_12.30/bramall%20lane?culture=en-GB&hallmap=&utm_source=WEB_OVERLAY&utm_medium=WEBSITE&utm_campaign=26_27_MIDDLESBROUGH_TICKETS_ON_SALE_WEB_OVERLAY
+
+----- NETWERKDIAGNOSE -----
+hoofdpagina: 302 https://www.sufc.co.uk/news server=AmazonS3 cf-ray=nee inhoud=text/html; charset=utf-8
+eindadres: https://www.sufc.co.uk/news/
+titel: News
+lengte html: 234548 tekens; frames: 6
+xhr/fetch: 204 POST https://analytics.google.com/g/collect?v=2&tid=G-B80M2Q1F22&gtm=45je6cg1v877343513za20ozb9123322575zd9123322575xf1&_p=1797859254347&_gaz=1&g (text/plain)
+xhr/fetch: 200 GET https://web.gc.sufcservices.co.uk/v2/location (application/json)
+xhr/fetch: 404 POST https://r1.trackedweb.net/ddgtag-event/track (application/problem+json; char)
+xhr/fetch: 200 GET https://page-templates.cms.web.gc.sufcservices.co.uk/v2/news-listing (application/json)
+xhr/fetch: 200 GET https://promo-overlays.cms.web.gc.sufcservices.co.uk/v1/promo-overlays/?channel=Web (application/json)
+xhr/fetch: 200 POST https://m.stripe.com/6 (application/json;charset=utf-8)
+xhr/fetch: 200 GET https://news.cms.web.gc.sufcservices.co.uk/v1/categories?pageSize=100 (application/json)
+xhr/fetch: 200 GET https://www.sufc.co.uk/_nuxt/builds/meta/a6e8ffeb-2518-48c1-b409-a0093540a3f5.json (application/json)
+xhr/fetch: 200 GET https://www.sufc.co.uk/news/_payload.json?_b=a6e8ffeb-2518-48c1-b409-a0093540a3f5 (application/json)
+xhr/fetch: 200 GET https://news.cms.web.gc.sufcservices.co.uk/v2/search?page.size=12&page.number=1&sort=featuredOrder%3Aasc&q=(featured%3A1) (application/json)
+xhr/fetch: 200 GET https://pages.cms.web.gc.sufcservices.co.uk/v2/?page.size=200 (application/json)
+xhr/fetch: 200 GET https://sponsors.cms.web.gc.sufcservices.co.uk/v1/footersponsors?pageSize=10 (application/json)
+xhr/fetch: 200 GET https://sponsors.cms.web.gc.sufcservices.co.uk/v1/sections/sponsors?sectionID=newsListing_Web (application/json)
+xhr/fetch: 200 GET https://www.sufc.co.uk/teams/_payload.json?_b=a6e8ffeb-2518-48c1-b409-a0093540a3f5 (application/json)
+xhr/fetch: 200 GET https://www.sufc.co.uk/matches/_payload.json?_b=a6e8ffeb-2518-48c1-b409-a0093540a3f5 (text/html)
+xhr/fetch: 200 GET https://news.cms.web.gc.sufcservices.co.uk/v2/search?page.size=12&page.number=1&sort=featuredOrder%3Aasc&q=(featured%3A1) (application/json)
+xhr/fetch: 200 GET https://www.sufc.co.uk/_payload.json?_b=a6e8ffeb-2518-48c1-b409-a0093540a3f5 (application/json)
+xhr/fetch: 200 GET https://advertising.cms.web.gc.sufcservices.co.uk/v2/slots/news_page_slot?includeAllAdverts=true (application/json)
+xhr/fetch: 200 GET https://news.cms.web.gc.sufcservices.co.uk/v2/search?page.size=10&page.number=1&sort=publishedDateTime%3Adesc (application/json)
+xhr/fetch: 200 GET https://advertising.cms.web.gc.sufcservices.co.uk/v2/slots/news_page_slot?includeAllAdverts=true (application/json)
+xhr/fetch: 200 GET https://advertising.cms.web.gc.sufcservices.co.uk/v2/slots/news_page_slot?includeAllAdverts=true (application/json)
+xhr/fetch: 404 POST https://r1.trackedweb.net/ddgtag-event/track (application/problem+json; char)
+xhr/fetch: 404 POST https://r1.trackedweb.net/ddgtag-event/track (application/problem+json; char)
+console-fout: requestStorageAccess: Permission denied.
+console-fout: Hydration completed but contains mismatches.
+console-fout: Failed to load resource: the server responded with a status of 404 ()
+console-fout: {"type":"https://tools.ietf.org/html/rfc9110#section-15.5.5","title":"Not Found","status":404,"traceId":"00-866aed456ff2eb84428cdd736956d279-51c32d66e
+console-fout: An unknown error occurred {pageType: 0, url: https://www.sufc.co.uk/news/, title: News}
+begin html: <!DOCTYPE html><html style="--header-offset: 0px;"><head><link rel="canonical" href="/news/"><script id="SEOSchema" type="application/ld+json">[{"@context":"https://schema.org","@type":"WebPage","name":"","author":"Sheffield United FC","url":"https://www.sufc.co.uk/news/","mainEntityOfPage":"https://www.sufc.co.uk/news/","description":"The home of Sheffield United FC video! ","creator":{"@type":"SportsTeam","name":"Sheffield United FC","sport":"Football"}},{"@context":"https://schema.org","@type

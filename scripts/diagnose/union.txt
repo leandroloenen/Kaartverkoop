@@ -21,18 +21,8 @@ BUNDESLIGA
 TSG 1899 Hoffenheim
  20.12.2026 - 20.12.2027
  Stadion An der Alten Försterei, Berlin 
-Ticketzweitmarkt
-max. 2 Tickets pro Mitglied
-Tickets kaufen
+Tickets
 BUNDESLIGA AUSWÄRTS
-SV Werder Bremen
--
-1. FC Union Berlin
- So. 10.01.2027  15:30
- Weserstadion, Bremen 
-ausschließlich Mitgliederverkauf bis 21.12. | 09:00 Uhr
-max. 4 Tickets pro Mitglied
-Tickets kaufen
 Borussia Mönchengladbach
 -
 1. FC Union Berlin
@@ -71,28 +61,28 @@ ZAHLWEISEN
 © 2026 SAP SE
 ----- NETWERKDIAGNOSE -----
 hoofdpagina: 200 https://www.tickets.union-zeughaus.de/shop?wes=empty_session_1&language=1&shopid=1&nextstate=2&lpShortcutId=13 server=- cf-ray=nee inhoud=text/html; charset=utf-8
-eindadres: https://www.tickets.union-zeughaus.de/shop?wes=135510231&shopid=1&nextstate=2&lpShortcutId=13
+eindadres: https://www.tickets.union-zeughaus.de/shop?wes=34858ade1&shopid=1&nextstate=2&lpShortcutId=13
 titel: Veranstaltungskalender | 1. FC Union Berlin - Ticketshop
-lengte html: 58827 tekens; frames: 1
-xhr/fetch: 200 GET https://pixels.spotify.com/v1/config/15437d1543c64f49bbfc4aceecd27507 (application/json)
-xhr/fetch: 200 POST https://pixels.spotify.com/v1/ingest (application/json)
+lengte html: 53861 tekens; frames: 1
 xhr/fetch: 200 GET https://v1.api.service.cmp.usercentrics.eu/latest/core/dgZy1HEJChEfKk (application/json; charset=utf-)
 xhr/fetch: 200 GET https://v1.api.service.cmp.usercentrics.eu/latest/1/cmp/de/GDPR/dgZy1HEJChEfKk/10.1.28/10.1.28?isOutsideRegion=true (application/json; charset=utf-)
-xhr/fetch: 200 POST https://www.google.com/ccm/collect?rcb=7&frm=0&apvc=1&auid=396089713.1797763503&dt=1.%20FC%20Union%20Berlin%20-%20Ticketshop&tid=AW-87811767 (-)
-xhr/fetch: 204 POST https://ad.doubleclick.net/ccm/s/collect?auid=396089713.1797763503&gtm=45be6cg1v9181630563za20ozb889779205zd889779205xecxf1&fmt=8 (-)
-xhr/fetch: 200 POST https://www.google.com/rmkt/collect/878117674/?random=1797763502624&cv=11&fst=1797763502624&fmt=8&bg=ffffff&guid=ON&async=1&en=gtag.config&g (-)
+xhr/fetch: 200 GET https://pixels.spotify.com/v1/config/15437d1543c64f49bbfc4aceecd27507 (application/json)
+xhr/fetch: 200 POST https://pixels.spotify.com/v1/ingest (application/json)
+xhr/fetch: 204 POST https://ad.doubleclick.net/ccm/s/collect?auid=1487804494.1797857466&gtm=45be6cg1v9181630563za20ozb889779205zd889779205xecxf1&fmt=8 (-)
+xhr/fetch: 200 POST https://www.google.com/ccm/collect?rcb=17&frm=0&apvc=1&auid=1487804494.1797857466&dt=1.%20FC%20Union%20Berlin%20-%20Ticketshop&tid=AW-878117 (-)
+xhr/fetch: 200 POST https://www.google.com/rmkt/collect/878117674/?random=1797857465646&cv=11&fst=1797857465646&fmt=8&bg=ffffff&guid=ON&async=1&en=gtag.config&g (-)
+xhr/fetch: 201 POST https://consent-api.service.consent.usercentrics.eu/consent/uw/3 (text/html)
 xhr/fetch: 200 GET https://fast.a.klaviyo.com/custom-fonts/api/v1/company-fonts/onsite?company_id=Yz6CXU (application/json; charset=utf-)
 xhr/fetch: 200 GET https://static-forms.klaviyo.com/forms/api/v7/Yz6CXU/full-forms (application/json)
 xhr/fetch: 201 POST https://consent-api.service.consent.usercentrics.eu/consent/uw/3 (text/html)
-xhr/fetch: 204 POST https://analytics.google.com/g/collect?v=2&tid=G-Z72X9S62YX&gtm=45je6cg1v889785575za20ozb889779205zd889779205xf1&_p=1797763501721&_gaz=1&gcs (text/plain)
-xhr/fetch: 201 POST https://consent-api.service.consent.usercentrics.eu/consent/uw/3 (text/html)
+xhr/fetch: 204 POST https://analytics.google.com/g/collect?v=2&tid=G-Z72X9S62YX&gtm=45je6cg1v889785575za20ozb889779205zd889779205xf1&_p=1797857464836&_gaz=1&gcs (text/plain)
 xhr/fetch: 200 GET https://v1.api.service.cmp.usercentrics.eu/latest/core/dgZy1HEJChEfKk (application/json; charset=utf-)
 xhr/fetch: 200 GET https://v1.api.service.cmp.usercentrics.eu/latest/1/cmp/de/GDPR/dgZy1HEJChEfKk/10.1.28/10.1.28?isOutsideRegion=true (application/json; charset=utf-)
 xhr/fetch: 200 GET https://pixels.spotify.com/v1/config/15437d1543c64f49bbfc4aceecd27507 (application/json)
-xhr/fetch: 200 POST https://www.google.com/ccm/collect?rcb=15&frm=0&apvc=1&auid=396089713.1797763503&dt=Veranstaltungskalender%20%7C%201.%20FC%20Union%20Berlin% (-)
-xhr/fetch: 200 POST https://www.google.com/rmkt/collect/878117674/?random=1797763515377&cv=11&fst=1797763515377&fmt=8&bg=ffffff&guid=ON&async=1&en=gtag.config&g (-)
+xhr/fetch: 200 POST https://www.google.com/ccm/collect?rcb=15&frm=0&apvc=1&auid=1487804494.1797857466&dt=Veranstaltungskalender%20%7C%201.%20FC%20Union%20Berlin (-)
+xhr/fetch: 200 POST https://www.google.com/rmkt/collect/878117674/?random=1797857478384&cv=11&fst=1797857478384&fmt=8&bg=ffffff&guid=ON&async=1&en=gtag.config&g (-)
 xhr/fetch: 200 POST https://pixels.spotify.com/v1/ingest (application/json)
 xhr/fetch: 200 POST https://graphql.usercentrics.eu/graphql (application/json; charset=utf-)
-xhr/fetch: 204 POST https://analytics.google.com/g/collect?v=2&tid=G-Z72X9S62YX&gtm=45je6cg1v889785575za20ozb889779205zd889779205xf1&_p=1797763515245&gcs=G111&g (text/plain)
+xhr/fetch: 204 POST https://analytics.google.com/g/collect?v=2&tid=G-Z72X9S62YX&gtm=45je6cg1v889785575za20ozb889779205zd889779205xf1&_p=1797857478229&gcs=G111&g (text/plain)
 console-fout: Klaviyo Back in Stock: Unsupported platform: undefined {component: back-in-stock, operation: initialize, requestedPlatform: undefined, detectedPlatfor
 begin html: <!DOCTYPE html><html data-version-major="2607" data-version-full="2607 rev. 20" lang="de" data-lang-full="de-DE" data-momentjs-locale="de" data-shop-type="facelift" data-bs-theme="light" class="font-size-16" data-shortcut="13"><head style=""><meta name="ui5-shared-resources" content="">   <meta charset="utf-8">   <meta http-equiv="X-UA-Compatible" content="IE=edge">   <meta name="viewport" content="width=device-width, initial-scale=1">   <link rel="icon" href="/ticket-logos/images/6a22d5a5df041.

@@ -17,16 +17,16 @@ https://www.eticketing.co.uk/qpr/?utm_source=Website&utm_medium=Website_Button&u
 https://shop.qpr.co.uk/?utm_source=Website&utm_medium=Website_Button&utm_campaign=Online_Shop
 https://www.qpr.co.uk/live?_gl=1%2ajd3f1h%2a_ga%2aMTc1NTYwNjA1NC4xNzI4NDYyMTQ3%2a_ga_PXPD0676FN%2aczE3NTEyOTMwMDkkbzgkZzAkdDE3NTEyOTMwMDkkajYwJGwwJGgw
 https://www.qpr.co.uk/qpr-app
+https://www.qpr.co.uk/news/2026/december/21/dulwich-pictures/
+https://www.qpr.co.uk/news/2026/december/21/wotw/
+https://www.qpr.co.uk/news/2026/december/20/dulwich-hamlet-report/
+https://www.qpr.co.uk/news/2026/december/20/full-90-wrexham/
 https://www.qpr.co.uk/news/2026/december/19/wrexham-pictures/
+https://www.qpr.co.uk/news/2026/december/19/highlights-wrexham/
 https://www.qpr.co.uk/news/2026/december/19/julien-wrexham-away/
 https://www.qpr.co.uk/news/2026/december/19/wrexham-report/
 https://www.qpr.co.uk/news/2026/december/19/team-news-wrexham/
 https://www.qpr.co.uk/news/2026/december/18/tickets-sold-wrexham/
-https://www.qpr.co.uk/news/2026/december/18/ross-bennet-previews-dulwich-hamlet/
-https://www.qpr.co.uk/news/2026/december/18/wrexham-qprplus/
-https://www.qpr.co.uk/news/2026/december/18/festive-opening-hours/
-https://www.qpr.co.uk/news/2026/december/18/wrexham-prep/
-https://www.qpr.co.uk/news/2026/december/18/chanukah-candles-return-to-loftus-road-for-second-year/
 https://mrq.com/
 https://www.errea.com/uk_en/
 https://www.cubefunder.com/
@@ -74,7 +74,7 @@ https://www.eticketing.co.uk/qpr/Memberships/List?utm_source=Website&utm_medium=
 hoofdpagina: 302 https://www.qpr.co.uk/news server=AmazonS3 cf-ray=nee inhoud=text/html; charset=utf-8
 eindadres: https://www.qpr.co.uk/news/
 titel: News
-lengte html: 288409 tekens; frames: 8
+lengte html: 288188 tekens; frames: 7
 xhr/fetch: 200 GET https://cdn-cookieyes.com/common/iab-gvl-v3.json (application/json)
 xhr/fetch: 200 GET https://cdn-cookieyes.com/client_data/8cc1b64117d69df6edc729ff43d7aa81/y2y2M3Ep.json (application/json)
 xhr/fetch: 200 GET https://cdn-cookieyes.com/client_data/8cc1b64117d69df6edc729ff43d7aa81/config/amvSOg9r.json (application/json)
@@ -82,27 +82,26 @@ xhr/fetch: 200 GET https://cdn-cookieyes.com/client_data/8cc1b64117d69df6edc729f
 xhr/fetch: 200 GET https://cdn-cookieyes.com/client_data/8cc1b64117d69df6edc729ff43d7aa81/audit-table/MNDaHwIE.json (application/json)
 xhr/fetch: 200 GET https://web.gc.qprfcservices.co.uk/v2/location (application/json)
 xhr/fetch: 200 GET https://page-templates.cms.web.gc.qprfcservices.co.uk/v2/news-listing (application/json)
-xhr/fetch: 200 GET https://sponsors.cms.web.gc.qprfcservices.co.uk/v1/footersponsors?pageSize=10 (application/json)
-xhr/fetch: 200 GET https://www.qpr.co.uk/_nuxt/builds/meta/036d457c-8234-4acc-a110-f4f462558632.json (application/json)
-xhr/fetch: 200 GET https://www.qpr.co.uk/news/_payload.json?_b=036d457c-8234-4acc-a110-f4f462558632 (application/json)
-xhr/fetch: 200 GET https://news.cms.web.gc.qprfcservices.co.uk/v1/categories?pageSize=100 (application/json)
-xhr/fetch: 200 GET https://www.qpr.co.uk/matches/_payload.json?_b=036d457c-8234-4acc-a110-f4f462558632 (text/html)
-xhr/fetch: 200 GET https://pages.cms.web.gc.qprfcservices.co.uk/v2/?page.size=200 (application/json)
-xhr/fetch: 200 GET https://promo-overlays.cms.web.gc.qprfcservices.co.uk/v1/promo-overlays/?channel=Web (application/json)
-xhr/fetch: 200 GET https://advertising.cms.web.gc.qprfcservices.co.uk/v2/slots/news_page_slot?includeAllAdverts=true (application/json)
-xhr/fetch: 200 GET https://www.qpr.co.uk/_payload.json?_b=036d457c-8234-4acc-a110-f4f462558632 (application/json)
-xhr/fetch: 200 GET https://www.qpr.co.uk/teams/_payload.json?_b=036d457c-8234-4acc-a110-f4f462558632 (application/json)
 xhr/fetch: 200 POST https://m.stripe.com/6 (application/json;charset=utf-8)
+xhr/fetch: 200 GET https://www.qpr.co.uk/_nuxt/builds/meta/c90faa3f-7d40-4011-8453-2a7ff4a2b030.json (application/json)
+xhr/fetch: 200 GET https://www.qpr.co.uk/news/_payload.json?_b=c90faa3f-7d40-4011-8453-2a7ff4a2b030 (application/json)
+xhr/fetch: 200 GET https://pages.cms.web.gc.qprfcservices.co.uk/v2/?page.size=200 (application/json)
+xhr/fetch: 200 GET https://news.cms.web.gc.qprfcservices.co.uk/v1/categories?pageSize=100 (application/json)
+xhr/fetch: 200 GET https://sponsors.cms.web.gc.qprfcservices.co.uk/v1/footersponsors?pageSize=10 (application/json)
+xhr/fetch: 200 GET https://www.qpr.co.uk/teams/_payload.json?_b=c90faa3f-7d40-4011-8453-2a7ff4a2b030 (application/json)
+xhr/fetch: 200 GET https://promo-overlays.cms.web.gc.qprfcservices.co.uk/v1/promo-overlays/?channel=Web (application/json)
+xhr/fetch: 200 GET https://www.qpr.co.uk/_payload.json?_b=c90faa3f-7d40-4011-8453-2a7ff4a2b030 (application/json)
+xhr/fetch: 200 GET https://www.qpr.co.uk/matches/_payload.json?_b=c90faa3f-7d40-4011-8453-2a7ff4a2b030 (text/html)
+xhr/fetch: 200 GET https://advertising.cms.web.gc.qprfcservices.co.uk/v2/slots/news_page_slot?includeAllAdverts=true (application/json)
 xhr/fetch: 200 GET https://news.cms.web.gc.qprfcservices.co.uk/v2/search?page.size=10&page.number=1&sort=publishedDateTime%3Adesc (application/json)
-xhr/fetch: 200 GET https://fantasy.efl.com/json/fantasy/loco/en.json (application/json)
-xhr/fetch: 401 GET https://fantasy.efl.com/api/en/user (application/json)
-xhr/fetch: 200 GET https://fantasy.efl.com/json/fantasy/squads.json (application/json)
-xhr/fetch: 200 GET https://fantasy.efl.com/json/fantasy/players.json (application/json)
-xhr/fetch: 200 GET https://fantasy.efl.com/json/fantasy/rounds.json (application/json)
-xhr/fetch: 200 GET https://www.qpr.co.uk/_payload.json?_b=036d457c-8234-4acc-a110-f4f462558632 (application/json)
+xhr/fetch: 200 GET https://www.qpr.co.uk/_payload.json?_b=c90faa3f-7d40-4011-8453-2a7ff4a2b030 (application/json)
+xhr/fetch: 200 GET https://www.qpr.co.uk/news/_payload.json?_b=c90faa3f-7d40-4011-8453-2a7ff4a2b030 (application/json)
+xhr/fetch: 200 GET https://www.qpr.co.uk/matches/_payload.json?_b=c90faa3f-7d40-4011-8453-2a7ff4a2b030 (text/html)
+xhr/fetch: 200 GET https://www.qpr.co.uk/teams/_payload.json?_b=c90faa3f-7d40-4011-8453-2a7ff4a2b030 (application/json)
+mislukt: https://fantasy.efl.com/json/fantasy/loco/en.json -> net::ERR_ABORTED
+console-fout: requestStorageAccess: Permission denied.
 console-fout: Hydration completed but contains mismatches.
 console-fout: requestStorageAccess: Permission denied.
 console-fout: Failed to initialize parser
 console-fout: [NUXT_E7002]
-console-fout: requestStorageAccess: Permission denied.
 begin html: <!DOCTYPE html><html style="--header-offset: 76px;"><head><link rel="canonical" href="/news/"><script id="SEOSchema" type="application/ld+json">[{"@context":"https://schema.org","@type":"WebPage","name":"","author":"Queens Park Rangers FC","url":"https://www.qpr.co.uk/news/","mainEntityOfPage":"https://www.qpr.co.uk/news/","description":"Official website of Queens Park Rangers for the latest news from Loftus Road","creator":{"@type":"SportsTeam","name":"Queens Park Rangers FC","sport":"Football"

@@ -84,10 +84,6 @@
    "camref": "1110l3vRQ2",
    "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fpremier-league%2Faston-villa-vs-chelsea"
   },
-  "athletic|2026-12-21": {
-   "camref": "1110l3vRQ2",
-   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fla-liga%2Fathletic-bilbao-vs-real-betis"
-  },
   "athletic|2027-01-10": {
    "camref": "1110l3vRQ2",
    "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fla-liga%2Fathletic-bilbao-vs-villarreal"
@@ -171,10 +167,6 @@
   "bayern|2027-03-03": {
    "camref": "1110l3vRQ2",
    "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fbundesliga%2Ffc-bayern-munich-vs-sport-club-freiburg"
-  },
-  "betis|2027-01-04": {
-   "camref": "1110l3vRQ2",
-   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fla-liga%2Freal-betis-vs-alaves"
   },
   "betis|2027-01-17": {
    "camref": "1110l3vRQ2",
@@ -392,6 +384,10 @@
    "camref": "1110l3vRQ2",
    "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Feredivisie%2Ffeyenoord-vs-telstar"
   },
+  "feyenoord|2027-03-06": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Feredivisie%2Ffeyenoord-vs-sc-heerenveen"
+  },
   "fulham|2026-12-26": {
    "camref": "1110l3vRQ2",
    "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fpremier-league%2Ffulham-vs-brighton-and-hove-albion"
@@ -603,10 +599,6 @@
   "liverpool|2027-03-03": {
    "camref": "1110l3vRQ2",
    "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fpremier-league%2Fliverpool-vs-aston-villa"
-  },
-  "lyon|2026-12-20": {
-   "camref": "1110l3vRQ2",
-   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fcoupe-de-france%2Folympique-lyonnais-vs-as-nancy-lorraine"
   },
   "lyon|2027-01-17": {
    "camref": "1110l3vRQ2",
@@ -895,10 +887,6 @@
   "real-madrid|2027-02-28": {
    "camref": "1110l3vRQ2",
    "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fla-liga%2Freal-madrid-vs-valencia"
-  },
-  "roma|2027-01-02": {
-   "camref": "1110l3vRQ2",
-   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fserie-a%2Fas-roma-vs-frosinone"
   },
   "roma|2027-01-09": {
    "camref": "1110l3vRQ2",
@@ -1250,10 +1238,6 @@
    "camref": "1110l3vRQ2",
    "dest": "https%3A%2F%2Fwww.p1travel.com%2Fnl%2Ffootball%2Fpremier-league%2Faston-villa-vs-chelsea"
   },
-  "athletic|2026-12-21": {
-   "camref": "1110l3vRQ2",
-   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fnl%2Ffootball%2Fla-liga%2Fathletic-bilbao-vs-real-betis"
-  },
   "athletic|2027-01-10": {
    "camref": "1110l3vRQ2",
    "dest": "https%3A%2F%2Fwww.p1travel.com%2Fnl%2Ffootball%2Fla-liga%2Fathletic-bilbao-vs-villarreal"
@@ -1337,10 +1321,6 @@
   "bayern|2027-03-03": {
    "camref": "1110l3vRQ2",
    "dest": "https%3A%2F%2Fwww.p1travel.com%2Fnl%2Ffootball%2Fbundesliga%2Ffc-bayern-munich-vs-sport-club-freiburg"
-  },
-  "betis|2027-01-04": {
-   "camref": "1110l3vRQ2",
-   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fnl%2Ffootball%2Fla-liga%2Freal-betis-vs-alaves"
   },
   "betis|2027-01-17": {
    "camref": "1110l3vRQ2",
@@ -1557,6 +1537,10 @@
   "feyenoord|2027-02-20": {
    "camref": "1110l3vRQ2",
    "dest": "https%3A%2F%2Fwww.p1travel.com%2Fnl%2Ffootball%2Feredivisie%2Ffeyenoord-vs-telstar"
+  },
+  "feyenoord|2027-03-06": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fnl%2Ffootball%2Feredivisie%2Ffeyenoord-vs-sc-heerenveen"
   },
   "fulham|2026-12-26": {
    "camref": "1110l3vRQ2",
@@ -1781,10 +1765,6 @@
   "liverpool|2027-03-03": {
    "camref": "1110l3vRQ2",
    "dest": "https%3A%2F%2Fwww.p1travel.com%2Fnl%2Ffootball%2Fpremier-league%2Fliverpool-vs-aston-villa"
-  },
-  "lyon|2026-12-20": {
-   "camref": "1110l3vRQ2",
-   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fnl%2Ffootball%2Fcoupe-de-france%2Folympique-lyonnais-vs-as-nancy-lorraine"
   },
   "lyon|2027-01-17": {
    "camref": "1110l3vRQ2",
@@ -2077,10 +2057,6 @@
   "real-madrid|2027-02-28": {
    "camref": "1110l3vRQ2",
    "dest": "https%3A%2F%2Fwww.p1travel.com%2Fnl%2Ffootball%2Fla-liga%2Freal-madrid-vs-valencia"
-  },
-  "roma|2027-01-02": {
-   "camref": "1110l3vRQ2",
-   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fnl%2Ffootball%2Fserie-a%2Fas-roma-vs-frosinone"
   },
   "roma|2027-01-09": {
    "camref": "1110l3vRQ2",

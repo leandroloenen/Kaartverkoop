@@ -1,0 +1,388 @@
+[
+ {
+  "k": "sheffield-united",
+  "naam": "Sheffield United",
+  "tegen": "Preston North End",
+  "comp": "Championship",
+  "aftrap": "2027-01-26T20:45",
+  "stadion": "Bramall Lane",
+  "stad": "Sheffield",
+  "moment": "2026-12-21T10:00",
+  "label": "Members",
+  "waarom": [
+   "Available without a membership (general sale).",
+   "Played at Bramall Lane (Sheffield)."
+  ]
+ },
+ {
+  "k": "aston-villa",
+  "naam": "Aston Villa",
+  "tegen": "Borussia Dortmund",
+  "comp": "Champions League",
+  "aftrap": "2027-01-19T21:00",
+  "stadion": "Villa Park",
+  "stad": "Birmingham",
+  "moment": "2026-12-21T10:30",
+  "label": "Season ticket holders",
+  "waarom": [
+   "European night at Villa Park.",
+   "Played at Villa Park (Birmingham)."
+  ]
+ },
+ {
+  "k": "aston-villa",
+  "naam": "Aston Villa",
+  "tegen": "Manchester United",
+  "comp": "Premier League",
+  "aftrap": "2027-01-16T18:30",
+  "stadion": "Villa Park",
+  "stad": "Birmingham",
+  "moment": "2026-12-21T10:30",
+  "label": "Members (adults and juniors)",
+  "waarom": [
+   "Played at Villa Park (Birmingham)."
+  ]
+ },
+ {
+  "k": "southampton",
+  "naam": "Southampton",
+  "tegen": "Millwall",
+  "comp": "FA Cup",
+  "aftrap": "2027-01-08T20:30",
+  "stadion": "St Mary's Stadium",
+  "stad": "Southampton",
+  "moment": "2026-12-21T10:30",
+  "label": "General sale",
+  "waarom": [
+   "Cup tie: the winner goes through, so it is all or nothing.",
+   "Available without a membership (general sale).",
+   "Played at St Mary's Stadium (Southampton)."
+  ]
+ },
+ {
+  "k": "werder-bremen",
+  "naam": "Werder Bremen",
+  "tegen": "FC Köln",
+  "comp": "Bundesliga",
+  "aftrap": "2027-02-05",
+  "stadion": "Weserstadion",
+  "stad": "Bremen",
+  "moment": "2026-12-21T10:30",
+  "label": "Members' ordering period closes",
+  "waarom": [
+   "Played at Weserstadion (Bremen)."
+  ]
+ },
+ {
+  "k": "ipswich-town",
+  "naam": "Ipswich Town",
+  "tegen": "Hull City",
+  "comp": "Premier League",
+  "aftrap": "2027-01-23T16:00",
+  "stadion": "Portman Road",
+  "stad": "Ipswich",
+  "moment": "2026-12-21T11:00",
+  "label": "Second sale (members)",
+  "waarom": [
+   "Played at Portman Road (Ipswich)."
+  ]
+ },
+ {
+  "k": "newcastle",
+  "naam": "Newcastle United",
+  "tegen": "Fulham",
+  "comp": "Premier League",
+  "aftrap": "2027-01-16T16:00",
+  "stadion": "St James' Park",
+  "stad": "Newcastle upon Tyne",
+  "moment": "2026-12-21T11:00",
+  "label": "Mags Member sale",
+  "waarom": [
+   "Played at St James' Park (Newcastle upon Tyne)."
+  ]
+ },
+ {
+  "k": "forest",
+  "naam": "Nottingham Forest",
+  "tegen": "AFC Bournemouth",
+  "comp": "Premier League",
+  "aftrap": "2027-01-24T15:00",
+  "stadion": "City Ground",
+  "stad": "Nottingham",
+  "moment": "2026-12-21T11:00",
+  "label": "MyForest Pro members",
+  "waarom": [
+   "Played at City Ground (Nottingham)."
+  ]
+ },
+ {
+  "k": "nec",
+  "naam": "N.E.C.",
+  "tegen": "SC Cambuur",
+  "comp": "Eredivisie",
+  "aftrap": "2027-01-10T12:15",
+  "stadion": "Stadion De Goffert",
+  "stad": "Nijmegen",
+  "moment": "2026-12-21T12:00",
+  "label": "(Season) club card holders",
+  "waarom": [
+   "Played at Stadion De Goffert (Nijmegen)."
+  ]
+ },
+ {
+  "k": "norwich",
+  "naam": "Norwich City",
+  "tegen": "Derby County",
+  "comp": "FA Cup",
+  "aftrap": "2027-01-10T15:30",
+  "stadion": "Carrow Road",
+  "stad": "Norwich",
+  "moment": "2026-12-21T12:30",
+  "label": "General sale",
+  "waarom": [
+   "Cup tie: the winner goes through, so it is all or nothing.",
+   "Available without a membership (general sale).",
+   "Played at Carrow Road (Norwich)."
+  ]
+ },
+ {
+  "k": "crystal-palace",
+  "naam": "Crystal Palace",
+  "tegen": "Tottenham Hotspur",
+  "comp": "Premier League",
+  "aftrap": "2027-01-23",
+  "stadion": "Selhurst Park",
+  "stad": "Londen",
+  "moment": "2026-12-22",
+  "label": "Guest tickets for members and season ticket holders",
+  "waarom": [
+   "City derby: both clubs are from Londen.",
+   "Played at Selhurst Park (Londen)."
+  ]
+ },
+ {
+  "k": "wolves",
+  "naam": "Wolverhampton Wanderers",
+  "tegen": "Everton",
+  "comp": "Championship",
+  "aftrap": "2027-01-08T20:30",
+  "stadion": "Molineux",
+  "stad": "Wolverhampton",
+  "moment": "2026-12-22T10:00",
+  "label": "Members",
+  "waarom": [
+   "Played at Molineux (Wolverhampton)."
+  ]
+ },
+ {
+  "k": "wolves",
+  "naam": "Wolverhampton Wanderers",
+  "tegen": "Burnley",
+  "comp": "Championship",
+  "aftrap": "2027-01-16T13:30",
+  "stadion": "Molineux",
+  "stad": "Wolverhampton",
+  "moment": "2026-12-22T10:00",
+  "label": "Members",
+  "waarom": [
+   "Played at Molineux (Wolverhampton)."
+  ]
+ },
+ {
+  "k": "millwall",
+  "naam": "Millwall",
+  "tegen": "West Bromwich Albion",
+  "comp": "Championship",
+  "aftrap": "2027-01-30T16:00",
+  "stadion": "The Den",
+  "stad": "Londen",
+  "moment": "2026-12-22T10:30",
+  "label": "General sale",
+  "waarom": [
+   "Can be combined with Tottenham Hotspur - Sunderland in Londen on Sunday 31 January.",
+   "Available without a membership (general sale).",
+   "Played at The Den (Londen)."
+  ]
+ },
+ {
+  "k": "millwall",
+  "naam": "Millwall",
+  "tegen": "Birmingham City",
+  "comp": "Championship",
+  "aftrap": "2027-01-26T20:45",
+  "stadion": "The Den",
+  "stad": "Londen",
+  "moment": "2026-12-22T10:30",
+  "label": "General sale",
+  "waarom": [
+   "Can be combined with West Ham United - Cardiff City in Londen on Wednesday 27 January.",
+   "Available without a membership (general sale).",
+   "Played at The Den (Londen)."
+  ]
+ },
+ {
+  "k": "forest",
+  "naam": "Nottingham Forest",
+  "tegen": "AFC Bournemouth",
+  "comp": "Premier League",
+  "aftrap": "2027-01-24T15:00",
+  "stadion": "City Ground",
+  "stad": "Nottingham",
+  "moment": "2026-12-22T11:00",
+  "label": "MyForest Plus members",
+  "waarom": [
+   "Played at City Ground (Nottingham)."
+  ]
+ },
+ {
+  "k": "wrexham",
+  "naam": "Wrexham",
+  "tegen": "Watford",
+  "comp": "FA Cup",
+  "aftrap": "2027-01-09T18:15",
+  "stadion": "Racecourse Ground",
+  "stad": "Wrexham",
+  "moment": "2026-12-22T13:00",
+  "label": "Members",
+  "waarom": [
+   "Cup tie: the winner goes through, so it is all or nothing.",
+   "Available without a membership (general sale).",
+   "Played at Racecourse Ground (Wrexham)."
+  ]
+ },
+ {
+  "k": "sunderland",
+  "naam": "Sunderland",
+  "tegen": "Coventry City",
+  "comp": "Premier League",
+  "aftrap": "2027-01-24T15:00",
+  "stadion": "Stadium of Light",
+  "stad": "Sunderland",
+  "moment": "2026-12-22T16:00",
+  "label": "General sale",
+  "waarom": [
+   "Available without a membership (general sale).",
+   "Played at Stadium of Light (Sunderland)."
+  ]
+ },
+ {
+  "k": "heerenveen",
+  "naam": "SC Heerenveen",
+  "tegen": "N.E.C.",
+  "comp": "KNVB Beker",
+  "aftrap": "2027-01-13T20:00",
+  "stadion": "Abe Lenstra Stadion",
+  "stad": "Heerenveen",
+  "moment": "2026-12-23T09:00",
+  "label": "Season ticket holders (SCC)",
+  "waarom": [
+   "Cup tie: the winner goes through, so it is all or nothing.",
+   "Played at Abe Lenstra Stadion (Heerenveen)."
+  ]
+ },
+ {
+  "k": "preston",
+  "naam": "Preston North End",
+  "tegen": "West Ham United",
+  "comp": "FA Cup",
+  "aftrap": "2027-01-10T15:30",
+  "stadion": "Deepdale",
+  "stad": "Preston",
+  "moment": "2026-12-23T10:00",
+  "label": "General sale",
+  "waarom": [
+   "Cup tie: the winner goes through, so it is all or nothing.",
+   "Available without a membership (general sale).",
+   "Played at Deepdale (Preston)."
+  ]
+ },
+ {
+  "k": "sheffield-united",
+  "naam": "Sheffield United",
+  "tegen": "Preston North End",
+  "comp": "Championship",
+  "aftrap": "2027-01-26T20:45",
+  "stadion": "Bramall Lane",
+  "stad": "Sheffield",
+  "moment": "2026-12-23T10:00",
+  "label": "General sale",
+  "waarom": [
+   "Available without a membership (general sale).",
+   "Played at Bramall Lane (Sheffield)."
+  ]
+ },
+ {
+  "k": "forest",
+  "naam": "Nottingham Forest",
+  "tegen": "AFC Bournemouth",
+  "comp": "Premier League",
+  "aftrap": "2027-01-24T15:00",
+  "stadion": "City Ground",
+  "stad": "Nottingham",
+  "moment": "2026-12-23T11:00",
+  "label": "MyForest Core members, Junior Reds, International Reds",
+  "waarom": [
+   "Played at City Ground (Nottingham)."
+  ]
+ },
+ {
+  "k": "sparta",
+  "naam": "Sparta Rotterdam",
+  "tegen": "Telstar",
+  "comp": "Eredivisie",
+  "aftrap": "2027-01-30T16:30",
+  "stadion": "Sparta Stadion Het Kasteel",
+  "stad": "Rotterdam",
+  "moment": "2026-12-23T11:00",
+  "label": "(Season) club card holders",
+  "waarom": [
+   "Available without a membership (general sale).",
+   "Played at Sparta Stadion Het Kasteel (Rotterdam)."
+  ]
+ },
+ {
+  "k": "sparta",
+  "naam": "Sparta Rotterdam",
+  "tegen": "Telstar",
+  "comp": "Eredivisie",
+  "aftrap": "2027-01-30T16:30",
+  "stadion": "Sparta Stadion Het Kasteel",
+  "stad": "Rotterdam",
+  "moment": "2026-12-23T11:00",
+  "label": "General sale",
+  "waarom": [
+   "Available without a membership (general sale).",
+   "Played at Sparta Stadion Het Kasteel (Rotterdam)."
+  ]
+ },
+ {
+  "k": "excelsior",
+  "naam": "Excelsior",
+  "tegen": "Fortuna Sittard",
+  "comp": "Eredivisie",
+  "aftrap": "2027-01-22T20:00",
+  "stadion": "Van Donge & De Roo Stadion",
+  "stad": "Rotterdam",
+  "moment": "2026-12-23T12:59",
+  "label": "(Season) club card holders",
+  "waarom": [
+   "Can be combined with Feyenoord - PEC Zwolle in Rotterdam on Saturday 23 January.",
+   "Played at Van Donge & De Roo Stadion (Rotterdam)."
+  ]
+ },
+ {
+  "k": "aston-villa",
+  "naam": "Aston Villa",
+  "tegen": "Borussia Dortmund",
+  "comp": "Champions League",
+  "aftrap": "2027-01-19T21:00",
+  "stadion": "Villa Park",
+  "stad": "Birmingham",
+  "moment": "2026-12-24T10:30",
+  "label": "Members (adults and juniors)",
+  "waarom": [
+   "European night at Villa Park.",
+   "Played at Villa Park (Birmingham)."
+  ]
+ }
+]

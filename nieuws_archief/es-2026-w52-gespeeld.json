@@ -1,0 +1,363 @@
+[
+ {
+  "k": "athletic",
+  "naam": "Athletic Club",
+  "tegen": "Real Betis",
+  "comp": "La Liga",
+  "aftrap": "2026-12-21T21:00",
+  "stadion": "San Mamés",
+  "stad": "Bilbao",
+  "status": "Información de venta próximamente",
+  "waarom": [
+   "Se juega en San Mamés (Bilbao)."
+  ]
+ },
+ {
+  "k": "chelsea",
+  "naam": "Chelsea",
+  "tegen": "Aston Villa",
+  "comp": "Premier League",
+  "aftrap": "2026-12-21T21:00",
+  "stadion": "Stamford Bridge",
+  "stad": "Londres",
+  "status": "Información de venta próximamente",
+  "waarom": [
+   "Se juega en Stamford Bridge (Londres)."
+  ]
+ },
+ {
+  "k": "braga",
+  "naam": "SC Braga",
+  "tegen": "Académico de Viseu",
+  "comp": "Primeira Liga",
+  "aftrap": "2026-12-22T19:45",
+  "stadion": "Estádio Municipal de Braga",
+  "stad": "Braga",
+  "status": "Información de venta próximamente",
+  "waarom": [
+   "Se juega en Estádio Municipal de Braga (Braga)."
+  ]
+ },
+ {
+  "k": "sporting",
+  "naam": "Sporting CP",
+  "tegen": "Gd Estoril Praia",
+  "comp": "Primeira Liga",
+  "aftrap": "2026-12-22T21:45",
+  "stadion": "Estádio José Alvalade",
+  "stad": "Lisboa",
+  "status": "Entradas a la venta",
+  "waarom": [
+   "Se juega en Estádio José Alvalade (Lisboa)."
+  ]
+ },
+ {
+  "k": "bolton",
+  "naam": "Bolton Wanderers",
+  "tegen": "Burnley",
+  "comp": "Championship",
+  "aftrap": "2026-12-26",
+  "stadion": "Toughsheet Community Stadium",
+  "stad": "Bolton",
+  "status": "Información de venta próximamente",
+  "waarom": [
+   "Se juega en Toughsheet Community Stadium (Bolton)."
+  ]
+ },
+ {
+  "k": "everton",
+  "naam": "Everton",
+  "tegen": "Sunderland",
+  "comp": "Premier League",
+  "aftrap": "2026-12-26",
+  "stadion": "Hill Dickinson Stadium",
+  "stad": "Liverpool",
+  "status": "La venta ha empezado",
+  "waarom": [
+   "Se juega en Hill Dickinson Stadium (Liverpool)."
+  ]
+ },
+ {
+  "k": "portsmouth",
+  "naam": "Portsmouth",
+  "tegen": "Watford",
+  "comp": "Championship",
+  "aftrap": "2026-12-26",
+  "stadion": "Fratton Park",
+  "stad": "Portsmouth",
+  "status": "Información de venta próximamente",
+  "waarom": [
+   "Se juega en Fratton Park (Portsmouth)."
+  ]
+ },
+ {
+  "k": "preston",
+  "naam": "Preston North End",
+  "tegen": "Derby County",
+  "comp": "Championship",
+  "aftrap": "2026-12-26",
+  "stadion": "Deepdale",
+  "stad": "Preston",
+  "status": "Información de venta próximamente",
+  "waarom": [
+   "Se juega en Deepdale (Preston)."
+  ]
+ },
+ {
+  "k": "qpr",
+  "naam": "Queens Park Rangers",
+  "tegen": "Bristol City",
+  "comp": "Championship",
+  "aftrap": "2026-12-26",
+  "stadion": "Loftus Road",
+  "stad": "Londres",
+  "status": "Información de venta próximamente",
+  "waarom": [
+   "Se puede combinar con Crystal Palace - Arsenal en Londres el domingo 27 diciembre.",
+   "Se juega en Loftus Road (Londres)."
+  ]
+ },
+ {
+  "k": "stoke",
+  "naam": "Stoke City",
+  "tegen": "Wrexham",
+  "comp": "Championship",
+  "aftrap": "2026-12-26",
+  "stadion": "bet365 Stadium",
+  "stad": "Stoke-on-Trent",
+  "status": "Información de venta próximamente",
+  "waarom": [
+   "Se juega en bet365 Stadium (Stoke-on-Trent)."
+  ]
+ },
+ {
+  "k": "aston-villa",
+  "naam": "Aston Villa",
+  "tegen": "Leeds United",
+  "comp": "Premier League",
+  "aftrap": "2026-12-26T13:30",
+  "stadion": "Villa Park",
+  "stad": "Birmingham",
+  "status": "La venta ha empezado",
+  "waarom": [
+   "Se juega en Villa Park (Birmingham)."
+  ]
+ },
+ {
+  "k": "sheffield-united",
+  "naam": "Sheffield United",
+  "tegen": "Middlesbrough",
+  "comp": "Championship",
+  "aftrap": "2026-12-26T13:30",
+  "stadion": "Bramall Lane",
+  "stad": "Sheffield",
+  "status": "La venta ha empezado",
+  "waarom": [
+   "Disponible sin ser socio (venta general).",
+   "Se juega en Bramall Lane (Sheffield)."
+  ]
+ },
+ {
+  "k": "blackburn",
+  "naam": "Blackburn Rovers",
+  "tegen": "Birmingham City",
+  "comp": "Championship",
+  "aftrap": "2026-12-26T16:00",
+  "stadion": "Ewood Park",
+  "stad": "Blackburn",
+  "status": "Información de venta próximamente",
+  "waarom": [
+   "Se juega en Ewood Park (Blackburn)."
+  ]
+ },
+ {
+  "k": "cardiff",
+  "naam": "Cardiff City",
+  "tegen": "Millwall",
+  "comp": "Championship",
+  "aftrap": "2026-12-26T16:00",
+  "stadion": "Cardiff City Stadium",
+  "stad": "Cardiff",
+  "status": "Entradas a la venta",
+  "waarom": [
+   "Se juega en Cardiff City Stadium (Cardiff)."
+  ]
+ },
+ {
+  "k": "charlton",
+  "naam": "Charlton Athletic",
+  "tegen": "Southampton",
+  "comp": "Championship",
+  "aftrap": "2026-12-26T16:00",
+  "stadion": "The Valley",
+  "stad": "Londres",
+  "status": "Entradas a la venta",
+  "waarom": [
+   "Se puede combinar con Crystal Palace - Arsenal en Londres el domingo 27 diciembre.",
+   "Se juega en The Valley (Londres)."
+  ]
+ },
+ {
+  "k": "fulham",
+  "naam": "Fulham",
+  "tegen": "Brighton & Hove Albion",
+  "comp": "Premier League",
+  "aftrap": "2026-12-26T16:00",
+  "stadion": "Craven Cottage",
+  "stad": "Londres",
+  "status": "La venta ha empezado",
+  "waarom": [
+   "Se puede combinar con Crystal Palace - Arsenal en Londres el domingo 27 diciembre.",
+   "Disponible sin ser socio (venta general).",
+   "Se juega en Craven Cottage (Londres)."
+  ]
+ },
+ {
+  "k": "ipswich-town",
+  "naam": "Ipswich Town",
+  "tegen": "Brentford",
+  "comp": "Premier League",
+  "aftrap": "2026-12-26T16:00",
+  "stadion": "Portman Road",
+  "stad": "Ipswich",
+  "status": "La venta ha empezado",
+  "waarom": [
+   "Se juega en Portman Road (Ipswich)."
+  ]
+ },
+ {
+  "k": "tottenham",
+  "naam": "Tottenham Hotspur",
+  "tegen": "Bournemouth",
+  "comp": "Premier League",
+  "aftrap": "2026-12-26T16:00",
+  "stadion": "Tottenham Hotspur Stadium",
+  "stad": "Londres",
+  "status": "Entradas a la venta",
+  "waarom": [
+   "Se puede combinar con Crystal Palace - Arsenal en Londres el domingo 27 diciembre.",
+   "Se juega en Tottenham Hotspur Stadium (Londres)."
+  ]
+ },
+ {
+  "k": "west-ham",
+  "naam": "West Ham United",
+  "tegen": "Norwich City",
+  "comp": "Championship",
+  "aftrap": "2026-12-26T16:00",
+  "stadion": "London Stadium",
+  "stad": "Londen",
+  "status": "La venta ha empezado",
+  "waarom": [
+   "Se puede combinar con Crystal Palace - Arsenal en Londen el domingo 27 diciembre.",
+   "Disponible sin ser socio (venta general).",
+   "Se juega en London Stadium (Londen)."
+  ]
+ },
+ {
+  "k": "wolves",
+  "naam": "Wolverhampton Wanderers",
+  "tegen": "Swansea City",
+  "comp": "Championship",
+  "aftrap": "2026-12-26T16:00",
+  "stadion": "Molineux",
+  "stad": "Wolverhampton",
+  "status": "Entradas a la venta",
+  "waarom": [
+   "Se juega en Molineux (Wolverhampton)."
+  ]
+ },
+ {
+  "k": "hull-city",
+  "naam": "Hull City",
+  "tegen": "Liverpool",
+  "comp": "Premier League",
+  "aftrap": "2026-12-26T18:30",
+  "stadion": "MKM Stadium",
+  "stad": "Hull",
+  "status": "Información de venta próximamente",
+  "waarom": [
+   "Se juega en MKM Stadium (Hull)."
+  ]
+ },
+ {
+  "k": "newcastle",
+  "naam": "Newcastle United",
+  "tegen": "Manchester City",
+  "comp": "Premier League",
+  "aftrap": "2026-12-26T21:00",
+  "stadion": "St James' Park",
+  "stad": "Newcastle upon Tyne",
+  "status": "La venta ha empezado",
+  "waarom": [
+   "Se juega en St James' Park (Newcastle upon Tyne)."
+  ]
+ },
+ {
+  "k": "crystal-palace",
+  "naam": "Crystal Palace",
+  "tegen": "Arsenal",
+  "comp": "Premier League",
+  "aftrap": "2026-12-27",
+  "stadion": "Selhurst Park",
+  "stad": "Londres",
+  "status": "La venta ha empezado",
+  "waarom": [
+   "Derbi de la ciudad: los dos clubes son de Londres.",
+   "Se puede combinar con Queens Park Rangers - Bristol City en Londres el sábado 26 diciembre.",
+   "Se juega en Selhurst Park (Londres)."
+  ]
+ },
+ {
+  "k": "anderlecht",
+  "naam": "RSC Anderlecht",
+  "tegen": "Sint-Truiden",
+  "comp": "Jupiler Pro League",
+  "aftrap": "2026-12-27T13:30",
+  "stadion": "Lotto Park",
+  "stad": "Bruselas",
+  "status": "Información de venta próximamente",
+  "waarom": [
+   "Se juega en Lotto Park (Bruselas)."
+  ]
+ },
+ {
+  "k": "coventry",
+  "naam": "Coventry City",
+  "tegen": "Chelsea",
+  "comp": "Premier League",
+  "aftrap": "2026-12-27T15:00",
+  "stadion": "Coventry Building Society Arena",
+  "stad": "Coventry",
+  "status": "La venta ha empezado",
+  "waarom": [
+   "Se juega en Coventry Building Society Arena (Coventry)."
+  ]
+ },
+ {
+  "k": "genk",
+  "naam": "KRC Genk",
+  "tegen": "Lommel SK",
+  "comp": "Jupiler Pro League",
+  "aftrap": "2026-12-27T16:00",
+  "stadion": "Cegeka Arena",
+  "stad": "Genk",
+  "status": "Entradas a la venta",
+  "waarom": [
+   "Se juega en Cegeka Arena (Genk)."
+  ]
+ },
+ {
+  "k": "manutd",
+  "naam": "Manchester United",
+  "tegen": "Nottingham Forest",
+  "comp": "Premier League",
+  "aftrap": "2026-12-27T17:30",
+  "stadion": "Old Trafford",
+  "stad": "Mánchester",
+  "status": "Información de venta próximamente",
+  "waarom": [
+   "Se juega en Old Trafford (Mánchester)."
+  ]
+ }
+]
