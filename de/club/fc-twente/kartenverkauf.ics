@@ -7,4 +7,129 @@ X-WR-CALNAME:Kartenverkauf FC Twente
 X-WR-TIMEZONE:Europe/Amsterdam
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:twente-2027-02-05-clubkaart-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20261223T080000Z
+DTEND:20261223T081500Z
+SUMMARY:Kartenverkauf FC Twente – Sparta Rotterdam: Inhaber der (Dauer-)V
+ ereinskarte
+DESCRIPTION:Inhaber der (Dauer-)Vereinskarte. FC Twente – Sparta Rotterda
+ m (Eredivisie\, Freitag 5 Februar 2027 um 18:45). https://footballticketsc
+ out.com/de/club/fc-twente/
+URL:https://footballticketscout.com/de/club/fc-twente/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kartenverkauf FC Twente – Sparta Rotterdam: Inhaber der (Daue
+ r-)Vereinskarte
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:twente-2027-02-20-clubkaart-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270112T080000Z
+DTEND:20270112T081500Z
+SUMMARY:Kartenverkauf FC Twente – Excelsior Rotterdam: Inhaber der (Dauer
+ -)Vereinskarte
+DESCRIPTION:Inhaber der (Dauer-)Vereinskarte. FC Twente – Excelsior Rotte
+ rdam (Eredivisie\, Samstag 20 Februar 2027 um 20:00). https://footballtick
+ etscout.com/de/club/fc-twente/
+URL:https://footballticketscout.com/de/club/fc-twente/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kartenverkauf FC Twente – Excelsior Rotterdam: Inhaber der (D
+ auer-)Vereinskarte
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:twente-2027-03-06-clubkaart-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270119T080000Z
+DTEND:20270119T081500Z
+SUMMARY:Kartenverkauf FC Twente – AZ: Inhaber der (Dauer-)Vereinskarte
+DESCRIPTION:Inhaber der (Dauer-)Vereinskarte. FC Twente – AZ (Eredivisie\
+ , Samstag 6 März 2027 um 18:45). https://footballticketscout.com/de/club/
+ fc-twente/
+URL:https://footballticketscout.com/de/club/fc-twente/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kartenverkauf FC Twente – AZ: Inhaber der (Dauer-)Vereinskart
+ e
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:twente-2027-03-21-clubkaart-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270209T080000Z
+DTEND:20270209T081500Z
+SUMMARY:Kartenverkauf FC Twente – Go Ahead Eagles: Inhaber der (Dauer-)Ve
+ reinskarte
+DESCRIPTION:Inhaber der (Dauer-)Vereinskarte. FC Twente – Go Ahead Eagles
+  (Eredivisie\, Sonntag 21 März 2027 um 14:30). https://footballticketscou
+ t.com/de/club/fc-twente/
+URL:https://footballticketscout.com/de/club/fc-twente/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kartenverkauf FC Twente – Go Ahead Eagles: Inhaber der (Dauer
+ -)Vereinskarte
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:twente-2027-04-23-clubkaart-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270316T080000Z
+DTEND:20270316T081500Z
+SUMMARY:Kartenverkauf FC Twente – N.E.C.: Inhaber der (Dauer-)Vereinskart
+ e
+DESCRIPTION:Inhaber der (Dauer-)Vereinskarte. FC Twente – N.E.C. (Eredivi
+ sie\, Freitag 23 April 2027 um 20:00). https://footballticketscout.com/de/
+ club/fc-twente/
+URL:https://footballticketscout.com/de/club/fc-twente/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kartenverkauf FC Twente – N.E.C.: Inhaber der (Dauer-)Vereins
+ karte
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:twente-2027-05-09-clubkaart-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270323T080000Z
+DTEND:20270323T081500Z
+SUMMARY:Kartenverkauf FC Twente – FC Groningen: Inhaber der (Dauer-)Verei
+ nskarte
+DESCRIPTION:Inhaber der (Dauer-)Vereinskarte. FC Twente – FC Groningen (E
+ redivisie\, Sonntag 9 Mai 2027 um 16:45). https://footballticketscout.com/
+ de/club/fc-twente/
+URL:https://footballticketscout.com/de/club/fc-twente/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kartenverkauf FC Twente – FC Groningen: Inhaber der (Dauer-)V
+ ereinskarte
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:twente-2027-05-16-clubkaart-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270330T070000Z
+DTEND:20270330T071500Z
+SUMMARY:Kartenverkauf FC Twente – Feyenoord: Inhaber der (Dauer-)Vereinsk
+ arte
+DESCRIPTION:Inhaber der (Dauer-)Vereinskarte. FC Twente – Feyenoord (Ered
+ ivisie\, Sonntag 16 Mai 2027 um 14:30). https://footballticketscout.com/de
+ /club/fc-twente/
+URL:https://footballticketscout.com/de/club/fc-twente/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kartenverkauf FC Twente – Feyenoord: Inhaber der (Dauer-)Vere
+ inskarte
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
 END:VCALENDAR

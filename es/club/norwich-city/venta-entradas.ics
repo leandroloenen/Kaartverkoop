@@ -7,20 +7,4 @@ X-WR-CALNAME:Venta de entradas Norwich City
 X-WR-TIMEZONE:Europe/Amsterdam
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
-BEGIN:VEVENT
-UID:norwich-2027-01-10-vrij-1@footballticketscout.com
-DTSTAMP:20260101T000000Z
-DTSTART:20261221T113000Z
-DTEND:20261221T114500Z
-SUMMARY:Venta de entradas Norwich City – Derby County: Venta general
-DESCRIPTION:Venta general. Norwich City – Derby County (FA Cup\, domingo 
- 10 enero 2027 a las 15:30). https://footballticketscout.com/es/club/norwic
- h-city/
-URL:https://footballticketscout.com/es/club/norwich-city/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Venta de entradas Norwich City – Derby County: Venta general
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
 END:VCALENDAR

@@ -8,22 +8,6 @@ X-WR-TIMEZONE:Europe/Amsterdam
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:nec-2027-01-10-clubkaart-0@footballticketscout.com
-DTSTAMP:20260101T000000Z
-DTSTART:20261221T110000Z
-DTEND:20261221T111500Z
-SUMMARY:Kaartverkoop N.E.C. – SC Cambuur: (Seizoen)clubkaarthouders
-DESCRIPTION:(Seizoen)clubkaarthouders. N.E.C. – SC Cambuur (Eredivisie\, 
- zondag 10 januari 2027 om 12:15). https://footballticketscout.com/club/nec
- /
-URL:https://footballticketscout.com/club/nec/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Kaartverkoop N.E.C. – SC Cambuur: (Seizoen)clubkaarthouders
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:nec-2027-01-24-clubkaart-0@footballticketscout.com
 DTSTAMP:20260101T000000Z
 DTSTART:20270104T110000Z

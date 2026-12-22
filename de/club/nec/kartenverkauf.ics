@@ -8,24 +8,6 @@ X-WR-TIMEZONE:Europe/Amsterdam
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:nec-2027-01-10-clubkaart-0@footballticketscout.com
-DTSTAMP:20260101T000000Z
-DTSTART:20261221T110000Z
-DTEND:20261221T111500Z
-SUMMARY:Kartenverkauf N.E.C. – SC Cambuur: Inhaber der (Dauer-)Vereinskar
- te
-DESCRIPTION:Inhaber der (Dauer-)Vereinskarte. N.E.C. – SC Cambuur (Erediv
- isie\, Sonntag 10 Januar 2027 um 12:15). https://footballticketscout.com/d
- e/club/nec/
-URL:https://footballticketscout.com/de/club/nec/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Kartenverkauf N.E.C. – SC Cambuur: Inhaber der (Dauer-)Verein
- skarte
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:nec-2027-01-24-clubkaart-0@footballticketscout.com
 DTSTAMP:20260101T000000Z
 DTSTART:20270104T110000Z

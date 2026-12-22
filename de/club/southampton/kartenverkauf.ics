@@ -7,19 +7,4 @@ X-WR-CALNAME:Kartenverkauf Southampton
 X-WR-TIMEZONE:Europe/Amsterdam
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
-BEGIN:VEVENT
-UID:southampton-2027-01-08-vrij-3@footballticketscout.com
-DTSTAMP:20260101T000000Z
-DTSTART:20261221T093000Z
-DTEND:20261221T094500Z
-SUMMARY:Kartenverkauf Southampton – Millwall: Freier Verkauf
-DESCRIPTION:Freier Verkauf. Southampton – Millwall (FA Cup\, Freitag 8 Ja
- nuar 2027 um 20:30). https://footballticketscout.com/de/club/southampton/
-URL:https://footballticketscout.com/de/club/southampton/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Kartenverkauf Southampton – Millwall: Freier Verkauf
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
 END:VCALENDAR

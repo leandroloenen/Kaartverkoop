@@ -109,6 +109,8 @@ https://www.bwfc.co.uk/official-membership
 https://www.bwfc.co.uk/stadium-tours
 https://www.bwfc.co.uk/more-bwfc
 https://www.bwitc.org.uk/
+https://www.bwfc.co.uk/news/sold-out-wrexham-0
+https://www.bwfc.co.uk/news/final-whistle-christmas-delivery-final-call-click-and-collect
 https://www.bwfc.co.uk/news/boxing-day-travel-advice-burnley
 https://www.bwfc.co.uk/news/final-chance-join-us-breakfast-santa-tomorrow
 https://www.bwfc.co.uk/news/match-report-watford-3-2-wanderers
@@ -120,20 +122,18 @@ https://www.bwfc.co.uk/news/wanderers-tv-watford-fc-v-wanderers
 https://www.bwfc.co.uk/news/watford-half-time-fan-zone-travelling-wanderers
 https://www.bwfc.co.uk/news/match-preview-watford-v-wanderers
 https://www.bwfc.co.uk/news/ticket-information-wrexham-0
-https://www.bwfc.co.uk/news/remember-2026-our-wanderers-family
-https://www.bwfc.co.uk/news/final-whistle-christmas-delivery-deadline-extended-fri-12-noon
 
 ----- NETWERKDIAGNOSE -----
 hoofdpagina: 202 https://www.bwfc.co.uk/news server=CloudFront cf-ray=nee inhoud=text/html; charset=UTF-8
 eindadres: https://www.bwfc.co.uk/news
 titel: Latest News | Bolton Wanderers FC
-lengte html: 178576 tekens; frames: 1
-xhr/fetch: 200 GET https://52a957b26354.4e6f25ae.us-east-2.token.awswaf.com/52a957b26354/68183f61efe7/6dfd342dbb61/inputs?client=browser&v=20261221 (application/json)
-xhr/fetch: 200 POST https://52a957b26354.4e6f25ae.us-east-2.token.awswaf.com/52a957b26354/68183f61efe7/6dfd342dbb61/mp_verify?region=us-east-2 (application/json)
-xhr/fetch: 200 GET https://pagead2.googlesyndication.com/gampad/ads?pvsid=5699422370097857&correlator=1835149625930831&eid=122882441&etm=987&output=ldjh&gdfp_r (text/plain; charset=UTF-8)
-xhr/fetch: 204 POST https://www.google-analytics.com/g/collect?v=2&tid=G-0LZTERDHRP&gtm=45je6cg1h1v9122437353za20ozb9133711675zd9133711675xf1&_p=1797859073945&g (text/plain)
-xhr/fetch: 204 POST https://www.google-analytics.com/g/collect?v=2&tid=G-XWC08E6JBN&gtm=45je6cg1h1v9122437353za20ozb9133711675zd9133711675xf1&_p=1797859073945&g (text/plain)
-xhr/fetch: 200 GET https://ep1.adtrafficquality.google/getconfig/sodar?sv=200&tid=gpt&tv=m202612100101&st=env&sjk=5699422370097857 (application/json; charset=UTF-)
-xhr/fetch: 200 GET https://pagead2.googlesyndication.com/gampad/ads?pvsid=5699422370097857&correlator=1835149625930831&eid=122882441&etm=987&output=ldjh&gdfp_r (text/plain; charset=UTF-8)
+lengte html: 178945 tekens; frames: 1
+xhr/fetch: 200 GET https://52a957b26354.7e914d11.us-west-1.token.awswaf.com/52a957b26354/68183f61efe7/6dfd342dbb61/inputs?client=browser&v=20261222 (application/json)
+xhr/fetch: 200 POST https://52a957b26354.7e914d11.us-west-1.token.awswaf.com/52a957b26354/68183f61efe7/6dfd342dbb61/mp_verify?region=us-west-1 (application/json)
+xhr/fetch: 204 POST https://www.google-analytics.com/g/collect?v=2&tid=G-0LZTERDHRP&gtm=45je6cg1v9122437353za20ozb9133711675zd9133711675xf1&_p=1797944494099&gcd (text/plain)
+xhr/fetch: 204 POST https://www.google-analytics.com/g/collect?v=2&tid=G-XWC08E6JBN&gtm=45je6cg1v9122437353za20ozb9133711675zd9133711675xf1&_p=1797944494099&gcd (text/plain)
+xhr/fetch: 200 GET https://ep1.adtrafficquality.google/getconfig/sodar?sv=200&tid=gpt&tv=m202612100101&st=env&sjk=8131702987906328 (application/json; charset=UTF-)
+xhr/fetch: 200 GET https://pagead2.googlesyndication.com/gampad/ads?pvsid=8131702987906328&correlator=2005485563938001&eid=122882399%2C122882551%2C95340253%2C9 (text/plain; charset=UTF-8)
+xhr/fetch: 200 GET https://pagead2.googlesyndication.com/gampad/ads?pvsid=8131702987906328&correlator=2005485563938001&eid=122882399%2C122882551%2C95340253%2C9 (text/plain; charset=UTF-8)
 mislukt: https://www.google.com/url?q=https://widget.set1.io/index.js&source=gmail-imap&ust=1772014477000000&usg=AOvVaw29r3K4O5_r -> net::ERR_BLOCKED_BY_ORB
-begin html: <!DOCTYPE html><html lang="en" dir="ltr" prefix="og: https://ogp.me/ns#" class=" js"><head>     <meta charset="utf-8"> <script type="text/javascript" async="" src="https://www.googletagmanager.com/gtag/js?id=G-0LZTERDHRP&amp;cx=c&amp;gtm=4e6cg1h1"></script><script async="" src="https://www.googletagmanager.com/gtm.js?id=GTM-W3MC9CP"></script><script async="" src="https://api.clubcast.co.uk/analytics/cda.js?id=bol"></script><script async="async" src="https://pagead2.googlesyndication.com/tag/js/g
+begin html: <!DOCTYPE html><html lang="en" dir="ltr" prefix="og: https://ogp.me/ns#" class=" js"><head>     <meta charset="utf-8"> <script type="text/javascript" async="" src="https://www.googletagmanager.com/gtag/js?id=G-0LZTERDHRP&amp;cx=c&amp;gtm=4e6cg1"></script><script async="" src="https://www.googletagmanager.com/gtm.js?id=GTM-W3MC9CP"></script><script async="" src="https://api.clubcast.co.uk/analytics/cda.js?id=bol"></script><script async="async" src="https://pagead2.googlesyndication.com/tag/js/gpt

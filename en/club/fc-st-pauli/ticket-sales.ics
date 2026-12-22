@@ -7,4 +7,20 @@ X-WR-CALNAME:Ticket sales FC St. Pauli
 X-WR-TIMEZONE:Europe/Amsterdam
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:stpauli-2027-01-30-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270107T140000Z
+DTEND:20270107T141500Z
+SUMMARY:Ticket sale FC St. Pauli – Holstein Kiel: Members' presale
+DESCRIPTION:Members' presale. FC St. Pauli – Holstein Kiel (2. Bundesliga
+ \, Saturday 30 January 2027 at 20:30). https://footballticketscout.com/en/
+ club/fc-st-pauli/
+URL:https://footballticketscout.com/en/club/fc-st-pauli/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ticket sale FC St. Pauli – Holstein Kiel: Members' presale
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
 END:VCALENDAR

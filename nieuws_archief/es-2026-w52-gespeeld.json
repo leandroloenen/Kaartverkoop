@@ -52,6 +52,19 @@
   ]
  },
  {
+  "k": "sporting",
+  "naam": "Sporting CP",
+  "tegen": "Estoril Praia",
+  "comp": "Primeira Liga",
+  "aftrap": "2026-12-22T21:45",
+  "stadion": "Estádio José Alvalade",
+  "stad": "Lisboa",
+  "status": "Información de venta próximamente",
+  "waarom": [
+   "Se juega en Estádio José Alvalade (Lisboa)."
+  ]
+ },
+ {
   "k": "bolton",
   "naam": "Bolton Wanderers",
   "tegen": "Burnley",

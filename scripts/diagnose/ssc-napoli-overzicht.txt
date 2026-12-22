@@ -9,6 +9,7 @@ https://store.sscnapoli.it/
 https://sscnapoli.it/en/ricerca
 https://sscnapoli.it/en/login
 https://sscnapoli.it/en
+https://sscnapoli.it/en/news/report-allenamento-21-dicembre
 https://sscnapoli.it/en/news/300-in-maglia-azzurra-congratulazioni-a-matteo-politano
 https://sscnapoli.it/en/news/match-report-atalanta-napoli
 https://sscnapoli.it/en/news/i-convocati-per-il-match-contro-latalanta
@@ -34,7 +35,6 @@ https://sscnapoli.it/en/news/report-allenamento-11-dicembre
 https://sscnapoli.it/en/news/report-allenamento-10-dicembre
 https://sscnapoli.it/en/news/serie-a-napoli-milan-arbitra-marcenaro
 https://sscnapoli.it/en/news/scott-mctominay-e-il-player-of-the-month-di-novembre
-https://sscnapoli.it/en/news/report-allenamento-9-dicembre
 https://www.msccrociere.it/
 https://www.armani.com/it-it/ea7/experience/ea7-for-napoli/
 https://www.acquasorgesana.it/
@@ -79,8 +79,6 @@ https://www.iubenda.com/privacy-policy/43030479/legal?an=no&s_ck=false&newmarkup
 hoofdpagina: 200 https://sscnapoli.it/en/news server=Vercel cf-ray=nee inhoud=text/html; charset=utf-8
 eindadres: https://sscnapoli.it/en/news
 titel: Latest news · SSC Napoli
-lengte html: 453216 tekens; frames: 2
-xhr/fetch: 200 GET https://sscnapoli.it/en/login?_rsc=Xjt1WMX6gUiJ1EaB (text/x-component)
-xhr/fetch: 200 GET https://sscnapoli.it/en/login?_rsc=5bA12q59p0aCDsaf (text/x-component)
+lengte html: 456913 tekens; frames: 2
 xhr/fetch: 204 POST https://idb.iubenda.com/csdata?db=hits1 (-)
-begin html: <!DOCTYPE html><html lang="en" class="_0stfDq_variable BYx8eW_variable U1komq_variable duHPra_variable"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="preload" as="image" fetchpriority="high" imagesrcset="/_next/image?url=https%3A%2F%2Fcms.sscnapoli.it%2Fassets%2F8d8d65eb-1c25-42b4-a808-ab8d952088b5%3Fwidth%3D2376%26height%3D1438%26quality%3D90%26fit%3Dcover%26format%3Dwebp&amp;w=828&amp;q=75 828w, /_next/image?url=https%3A%2F%2Fcms.ssc
+begin html: <!DOCTYPE html><html lang="en" class="_0stfDq_variable BYx8eW_variable U1komq_variable duHPra_variable"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="preload" as="image" fetchpriority="high" imagesrcset="/_next/image?url=https%3A%2F%2Fcms.sscnapoli.it%2Fassets%2Ffcd39d62-6e77-4ebd-a29a-9f4094dbe7b6%2Ff.webp%3Fwidth%3D2376%26height%3D1438%26quality%3D90%26fit%3Dcover%26format%3Dwebp&amp;w=828&amp;q=75 828w, /_next/image?url=https%3A%2F%

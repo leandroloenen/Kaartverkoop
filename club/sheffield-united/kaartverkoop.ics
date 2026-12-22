@@ -8,22 +8,6 @@ X-WR-TIMEZONE:Europe/Amsterdam
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:sheffield-united-2027-01-26-lid-0@footballticketscout.com
-DTSTAMP:20260101T000000Z
-DTSTART:20261221T090000Z
-DTEND:20261221T091500Z
-SUMMARY:Kaartverkoop Sheffield United – Preston North End: Leden
-DESCRIPTION:Leden. Sheffield United – Preston North End (Championship\, d
- insdag 26 januari 2027 om 20:45). https://footballticketscout.com/club/she
- ffield-united/
-URL:https://footballticketscout.com/club/sheffield-united/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Kaartverkoop Sheffield United – Preston North End: Leden
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:sheffield-united-2027-01-26-vrij-1@footballticketscout.com
 DTSTAMP:20260101T000000Z
 DTSTART:20261223T090000Z

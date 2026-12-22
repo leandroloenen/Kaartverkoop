@@ -20,11 +20,12 @@ https://www.sufc.co.uk/news/2026/december/20/women-2-4-sunderland-report/
 https://www.sufc.co.uk/news/2026/december/19/wednesday-0-2-under18s-report/
 https://www.sufc.co.uk/news/2026/december/19/superdrawlotto-winners/
 https://www.sufc.co.uk/news/2026/december/18/westbrom-2-0-blades-video/
-https://www.efl.com/commercial-partners/sky-bet/
+https://www.sage.com/en-gb/company/corporate-partnerships/efl/products/?utm_source=otherdisplay&utm_medium=cpm&utm_campaign=2026-27_Always-On-Clubs-July_EFL&utm_content=Always-On-Ads-Clubs_Club-Webpage_EFL
 https://www.sufc.co.uk/news/2026/december/18/westbrom-reaction/
 https://www.sufc.co.uk/news/2026/december/18/westbrom-2-0-blades-report/
 https://www.sufc.co.uk/news/2026/december/18/sutv-live-west-brom-away/
 https://www.sufc.co.uk/news/2026/december/18/westbrom-preview/
+https://www.ea.com/games/ea-sports-fc/fc-27/buy?utm_campaign=fc27_hd_ww_ic_socsp_ltre_fc-27-launch-partner-efl-other&utm_source=linktree&utm_medium=social&cid=92203&ts=1789979161495
 https://www.sufc.co.uk/news/2026/december/18/peck-gotm/
 https://www.sufc.co.uk/news/2026/december/17/injury-update/
 https://www.midnite.com/
@@ -74,33 +75,33 @@ https://tickets.sufc.co.uk/en-GB/events/2026-27%20sheffield%20united%20v%20middl
 hoofdpagina: 302 https://www.sufc.co.uk/news server=AmazonS3 cf-ray=nee inhoud=text/html; charset=utf-8
 eindadres: https://www.sufc.co.uk/news/
 titel: News
-lengte html: 234548 tekens; frames: 6
-xhr/fetch: 204 POST https://analytics.google.com/g/collect?v=2&tid=G-B80M2Q1F22&gtm=45je6cg1v877343513za20ozb9123322575zd9123322575xf1&_p=1797859254347&_gaz=1&g (text/plain)
+lengte html: 221455 tekens; frames: 6
+xhr/fetch: 204 POST https://analytics.google.com/g/collect?v=2&tid=G-B80M2Q1F22&gtm=45je6cg1v877343513za20ozb9123322575zd9123322575xf1&_p=1797944669178&_gaz=1&g (text/plain)
 xhr/fetch: 200 GET https://web.gc.sufcservices.co.uk/v2/location (application/json)
 xhr/fetch: 404 POST https://r1.trackedweb.net/ddgtag-event/track (application/problem+json; char)
 xhr/fetch: 200 GET https://page-templates.cms.web.gc.sufcservices.co.uk/v2/news-listing (application/json)
-xhr/fetch: 200 GET https://promo-overlays.cms.web.gc.sufcservices.co.uk/v1/promo-overlays/?channel=Web (application/json)
 xhr/fetch: 200 POST https://m.stripe.com/6 (application/json;charset=utf-8)
 xhr/fetch: 200 GET https://news.cms.web.gc.sufcservices.co.uk/v1/categories?pageSize=100 (application/json)
-xhr/fetch: 200 GET https://www.sufc.co.uk/_nuxt/builds/meta/a6e8ffeb-2518-48c1-b409-a0093540a3f5.json (application/json)
-xhr/fetch: 200 GET https://www.sufc.co.uk/news/_payload.json?_b=a6e8ffeb-2518-48c1-b409-a0093540a3f5 (application/json)
 xhr/fetch: 200 GET https://news.cms.web.gc.sufcservices.co.uk/v2/search?page.size=12&page.number=1&sort=featuredOrder%3Aasc&q=(featured%3A1) (application/json)
-xhr/fetch: 200 GET https://pages.cms.web.gc.sufcservices.co.uk/v2/?page.size=200 (application/json)
-xhr/fetch: 200 GET https://sponsors.cms.web.gc.sufcservices.co.uk/v1/footersponsors?pageSize=10 (application/json)
+xhr/fetch: 200 GET https://news.cms.web.gc.sufcservices.co.uk/v2/search?page.size=12&page.number=1&sort=featuredOrder%3Aasc&q=(featured%3A1) (application/json)
 xhr/fetch: 200 GET https://sponsors.cms.web.gc.sufcservices.co.uk/v1/sections/sponsors?sectionID=newsListing_Web (application/json)
-xhr/fetch: 200 GET https://www.sufc.co.uk/teams/_payload.json?_b=a6e8ffeb-2518-48c1-b409-a0093540a3f5 (application/json)
-xhr/fetch: 200 GET https://www.sufc.co.uk/matches/_payload.json?_b=a6e8ffeb-2518-48c1-b409-a0093540a3f5 (text/html)
-xhr/fetch: 200 GET https://news.cms.web.gc.sufcservices.co.uk/v2/search?page.size=12&page.number=1&sort=featuredOrder%3Aasc&q=(featured%3A1) (application/json)
-xhr/fetch: 200 GET https://www.sufc.co.uk/_payload.json?_b=a6e8ffeb-2518-48c1-b409-a0093540a3f5 (application/json)
+xhr/fetch: 200 GET https://promo-overlays.cms.web.gc.sufcservices.co.uk/v1/promo-overlays/?channel=Web (application/json)
+xhr/fetch: 200 GET https://sponsors.cms.web.gc.sufcservices.co.uk/v1/footersponsors?pageSize=10 (application/json)
+xhr/fetch: 200 GET https://pages.cms.web.gc.sufcservices.co.uk/v2/?page.size=200 (application/json)
+xhr/fetch: 200 GET https://www.sufc.co.uk/_nuxt/builds/meta/a159f6ad-d909-4586-8e19-6f8e32145f39.json (application/json)
+xhr/fetch: 200 GET https://www.sufc.co.uk/news/_payload.json?_b=a159f6ad-d909-4586-8e19-6f8e32145f39 (application/json)
 xhr/fetch: 200 GET https://advertising.cms.web.gc.sufcservices.co.uk/v2/slots/news_page_slot?includeAllAdverts=true (application/json)
+xhr/fetch: 200 GET https://www.sufc.co.uk/_payload.json?_b=a159f6ad-d909-4586-8e19-6f8e32145f39 (application/json)
+xhr/fetch: 200 GET https://www.sufc.co.uk/teams/_payload.json?_b=a159f6ad-d909-4586-8e19-6f8e32145f39 (application/json)
 xhr/fetch: 200 GET https://news.cms.web.gc.sufcservices.co.uk/v2/search?page.size=10&page.number=1&sort=publishedDateTime%3Adesc (application/json)
 xhr/fetch: 200 GET https://advertising.cms.web.gc.sufcservices.co.uk/v2/slots/news_page_slot?includeAllAdverts=true (application/json)
 xhr/fetch: 200 GET https://advertising.cms.web.gc.sufcservices.co.uk/v2/slots/news_page_slot?includeAllAdverts=true (application/json)
+xhr/fetch: 200 GET https://www.sufc.co.uk/matches/_payload.json?_b=a159f6ad-d909-4586-8e19-6f8e32145f39 (text/html)
 xhr/fetch: 404 POST https://r1.trackedweb.net/ddgtag-event/track (application/problem+json; char)
 xhr/fetch: 404 POST https://r1.trackedweb.net/ddgtag-event/track (application/problem+json; char)
 console-fout: requestStorageAccess: Permission denied.
 console-fout: Hydration completed but contains mismatches.
 console-fout: Failed to load resource: the server responded with a status of 404 ()
-console-fout: {"type":"https://tools.ietf.org/html/rfc9110#section-15.5.5","title":"Not Found","status":404,"traceId":"00-866aed456ff2eb84428cdd736956d279-51c32d66e
+console-fout: {"type":"https://tools.ietf.org/html/rfc9110#section-15.5.5","title":"Not Found","status":404,"traceId":"00-3ffc446c38793ec1a03b3d54fcf670f2-0d6fcb1b0
 console-fout: An unknown error occurred {pageType: 0, url: https://www.sufc.co.uk/news/, title: News}
 begin html: <!DOCTYPE html><html style="--header-offset: 0px;"><head><link rel="canonical" href="/news/"><script id="SEOSchema" type="application/ld+json">[{"@context":"https://schema.org","@type":"WebPage","name":"","author":"Sheffield United FC","url":"https://www.sufc.co.uk/news/","mainEntityOfPage":"https://www.sufc.co.uk/news/","description":"The home of Sheffield United FC video! ","creator":{"@type":"SportsTeam","name":"Sheffield United FC","sport":"Football"}},{"@context":"https://schema.org","@type

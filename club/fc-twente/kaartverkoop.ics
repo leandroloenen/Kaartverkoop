@@ -7,4 +7,123 @@ X-WR-CALNAME:Kaartverkoop FC Twente
 X-WR-TIMEZONE:Europe/Amsterdam
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:twente-2027-02-05-clubkaart-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20261223T080000Z
+DTEND:20261223T081500Z
+SUMMARY:Kaartverkoop FC Twente – Sparta Rotterdam: (Seizoen)clubkaarthoud
+ ers
+DESCRIPTION:(Seizoen)clubkaarthouders. FC Twente – Sparta Rotterdam (Ered
+ ivisie\, vrijdag 5 februari 2027 om 18:45). https://footballticketscout.co
+ m/club/fc-twente/
+URL:https://footballticketscout.com/club/fc-twente/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop FC Twente – Sparta Rotterdam: (Seizoen)clubkaart
+ houders
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:twente-2027-02-20-clubkaart-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270112T080000Z
+DTEND:20270112T081500Z
+SUMMARY:Kaartverkoop FC Twente – Excelsior Rotterdam: (Seizoen)clubkaarth
+ ouders
+DESCRIPTION:(Seizoen)clubkaarthouders. FC Twente – Excelsior Rotterdam (E
+ redivisie\, zaterdag 20 februari 2027 om 20:00). https://footballticketsco
+ ut.com/club/fc-twente/
+URL:https://footballticketscout.com/club/fc-twente/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop FC Twente – Excelsior Rotterdam: (Seizoen)clubka
+ arthouders
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:twente-2027-03-06-clubkaart-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270119T080000Z
+DTEND:20270119T081500Z
+SUMMARY:Kaartverkoop FC Twente – AZ: (Seizoen)clubkaarthouders
+DESCRIPTION:(Seizoen)clubkaarthouders. FC Twente – AZ (Eredivisie\, zater
+ dag 6 maart 2027 om 18:45). https://footballticketscout.com/club/fc-twente
+ /
+URL:https://footballticketscout.com/club/fc-twente/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop FC Twente – AZ: (Seizoen)clubkaarthouders
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:twente-2027-03-21-clubkaart-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270209T080000Z
+DTEND:20270209T081500Z
+SUMMARY:Kaartverkoop FC Twente – Go Ahead Eagles: (Seizoen)clubkaarthoude
+ rs
+DESCRIPTION:(Seizoen)clubkaarthouders. FC Twente – Go Ahead Eagles (Eredi
+ visie\, zondag 21 maart 2027 om 14:30). https://footballticketscout.com/cl
+ ub/fc-twente/
+URL:https://footballticketscout.com/club/fc-twente/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop FC Twente – Go Ahead Eagles: (Seizoen)clubkaarth
+ ouders
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:twente-2027-04-23-clubkaart-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270316T080000Z
+DTEND:20270316T081500Z
+SUMMARY:Kaartverkoop FC Twente – N.E.C.: (Seizoen)clubkaarthouders
+DESCRIPTION:(Seizoen)clubkaarthouders. FC Twente – N.E.C. (Eredivisie\, v
+ rijdag 23 april 2027 om 20:00). https://footballticketscout.com/club/fc-tw
+ ente/
+URL:https://footballticketscout.com/club/fc-twente/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop FC Twente – N.E.C.: (Seizoen)clubkaarthouders
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:twente-2027-05-09-clubkaart-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270323T080000Z
+DTEND:20270323T081500Z
+SUMMARY:Kaartverkoop FC Twente – FC Groningen: (Seizoen)clubkaarthouders
+DESCRIPTION:(Seizoen)clubkaarthouders. FC Twente – FC Groningen (Eredivis
+ ie\, zondag 9 mei 2027 om 16:45). https://footballticketscout.com/club/fc-
+ twente/
+URL:https://footballticketscout.com/club/fc-twente/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop FC Twente – FC Groningen: (Seizoen)clubkaarthoud
+ ers
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:twente-2027-05-16-clubkaart-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270330T070000Z
+DTEND:20270330T071500Z
+SUMMARY:Kaartverkoop FC Twente – Feyenoord: (Seizoen)clubkaarthouders
+DESCRIPTION:(Seizoen)clubkaarthouders. FC Twente – Feyenoord (Eredivisie\
+ , zondag 16 mei 2027 om 14:30). https://footballticketscout.com/club/fc-tw
+ ente/
+URL:https://footballticketscout.com/club/fc-twente/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop FC Twente – Feyenoord: (Seizoen)clubkaarthouders
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
 END:VCALENDAR

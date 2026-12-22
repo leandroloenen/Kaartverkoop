@@ -8,23 +8,6 @@ X-WR-TIMEZONE:Europe/Amsterdam
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:sheffield-united-2027-01-26-lid-0@footballticketscout.com
-DTSTAMP:20260101T000000Z
-DTSTART:20261221T090000Z
-DTEND:20261221T091500Z
-SUMMARY:Venta de entradas Sheffield United – Preston North End: Socios
-DESCRIPTION:Socios. Sheffield United – Preston North End (Championship\, 
- martes 26 enero 2027 a las 20:45). https://footballticketscout.com/es/club
- /sheffield-united/
-URL:https://footballticketscout.com/es/club/sheffield-united/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Venta de entradas Sheffield United – Preston North End: Socio
- s
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:sheffield-united-2027-01-26-vrij-1@footballticketscout.com
 DTSTAMP:20260101T000000Z
 DTSTART:20261223T090000Z

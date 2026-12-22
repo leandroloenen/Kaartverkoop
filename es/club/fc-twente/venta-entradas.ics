@@ -7,4 +7,130 @@ X-WR-CALNAME:Venta de entradas FC Twente
 X-WR-TIMEZONE:Europe/Amsterdam
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:twente-2027-02-05-clubkaart-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20261223T080000Z
+DTEND:20261223T081500Z
+SUMMARY:Venta de entradas FC Twente – Sparta Rotterdam: Titulares de carn
+ et del club (de temporada)
+DESCRIPTION:Titulares de carnet del club (de temporada). FC Twente – Spar
+ ta Rotterdam (Eredivisie\, viernes 5 febrero 2027 a las 18:45). https://fo
+ otballticketscout.com/es/club/fc-twente/
+URL:https://footballticketscout.com/es/club/fc-twente/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Venta de entradas FC Twente – Sparta Rotterdam: Titulares de 
+ carnet del club (de temporada)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:twente-2027-02-20-clubkaart-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270112T080000Z
+DTEND:20270112T081500Z
+SUMMARY:Venta de entradas FC Twente – Excelsior Rotterdam: Titulares de c
+ arnet del club (de temporada)
+DESCRIPTION:Titulares de carnet del club (de temporada). FC Twente – Exce
+ lsior Rotterdam (Eredivisie\, sábado 20 febrero 2027 a las 20:00). https:
+ //footballticketscout.com/es/club/fc-twente/
+URL:https://footballticketscout.com/es/club/fc-twente/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Venta de entradas FC Twente – Excelsior Rotterdam: Titulares 
+ de carnet del club (de temporada)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:twente-2027-03-06-clubkaart-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270119T080000Z
+DTEND:20270119T081500Z
+SUMMARY:Venta de entradas FC Twente – AZ: Titulares de carnet del club (d
+ e temporada)
+DESCRIPTION:Titulares de carnet del club (de temporada). FC Twente – AZ (
+ Eredivisie\, sábado 6 marzo 2027 a las 18:45). https://footballticketscou
+ t.com/es/club/fc-twente/
+URL:https://footballticketscout.com/es/club/fc-twente/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Venta de entradas FC Twente – AZ: Titulares de carnet del clu
+ b (de temporada)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:twente-2027-03-21-clubkaart-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270209T080000Z
+DTEND:20270209T081500Z
+SUMMARY:Venta de entradas FC Twente – Go Ahead Eagles: Titulares de carne
+ t del club (de temporada)
+DESCRIPTION:Titulares de carnet del club (de temporada). FC Twente – Go A
+ head Eagles (Eredivisie\, domingo 21 marzo 2027 a las 14:30). https://foot
+ ballticketscout.com/es/club/fc-twente/
+URL:https://footballticketscout.com/es/club/fc-twente/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Venta de entradas FC Twente – Go Ahead Eagles: Titulares de c
+ arnet del club (de temporada)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:twente-2027-04-23-clubkaart-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270316T080000Z
+DTEND:20270316T081500Z
+SUMMARY:Venta de entradas FC Twente – N.E.C.: Titulares de carnet del clu
+ b (de temporada)
+DESCRIPTION:Titulares de carnet del club (de temporada). FC Twente – N.E.
+ C. (Eredivisie\, viernes 23 abril 2027 a las 20:00). https://footballticke
+ tscout.com/es/club/fc-twente/
+URL:https://footballticketscout.com/es/club/fc-twente/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Venta de entradas FC Twente – N.E.C.: Titulares de carnet del
+  club (de temporada)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:twente-2027-05-09-clubkaart-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270323T080000Z
+DTEND:20270323T081500Z
+SUMMARY:Venta de entradas FC Twente – FC Groningen: Titulares de carnet d
+ el club (de temporada)
+DESCRIPTION:Titulares de carnet del club (de temporada). FC Twente – FC G
+ roningen (Eredivisie\, domingo 9 mayo 2027 a las 16:45). https://footballt
+ icketscout.com/es/club/fc-twente/
+URL:https://footballticketscout.com/es/club/fc-twente/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Venta de entradas FC Twente – FC Groningen: Titulares de carn
+ et del club (de temporada)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:twente-2027-05-16-clubkaart-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270330T070000Z
+DTEND:20270330T071500Z
+SUMMARY:Venta de entradas FC Twente – Feyenoord: Titulares de carnet del 
+ club (de temporada)
+DESCRIPTION:Titulares de carnet del club (de temporada). FC Twente – Feye
+ noord (Eredivisie\, domingo 16 mayo 2027 a las 14:30). https://footballtic
+ ketscout.com/es/club/fc-twente/
+URL:https://footballticketscout.com/es/club/fc-twente/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Venta de entradas FC Twente – Feyenoord: Titulares de carnet 
+ del club (de temporada)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
 END:VCALENDAR

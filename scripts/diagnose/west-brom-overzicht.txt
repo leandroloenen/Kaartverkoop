@@ -127,15 +127,15 @@ https://www.wba.co.uk/events/hawthorns-stadium-tours/stadium-tour-and-lunch
 hoofdpagina: 202 https://www.wba.co.uk/news server=CloudFront cf-ray=nee inhoud=text/html; charset=UTF-8
 eindadres: https://www.wba.co.uk/news
 titel: Latest News | West Bromwich Albion
-lengte html: 289760 tekens; frames: 1
-xhr/fetch: 200 GET https://52a957b26354.9574c627.us-east-1.token.awswaf.com/52a957b26354/68183f61efe7/45a6591380b1/inputs?client=browser (application/json)
-xhr/fetch: 200 POST https://52a957b26354.9574c627.us-east-1.token.awswaf.com/52a957b26354/68183f61efe7/45a6591380b1/mp_verify?region=us-east-1 (application/json)
-xhr/fetch: 200 GET https://securepubads.g.doubleclick.net/pagead/purl_config?url=https%3A%2F%2Fwww.wba.co.uk%2Fnews&puc_types=2%3A4&pppnc=22082689248 (application/json; charset=UTF-)
-xhr/fetch: 200 GET https://pagead2.googlesyndication.com/gampad/ads?pvsid=5767835665657504&correlator=3465827736269486&eid=122882550%2C95413127&etm=641&output= (text/plain; charset=UTF-8)
-xhr/fetch: 200 GET https://pagead2.googlesyndication.com/gampad/ads?pvsid=5767835665657504&correlator=3465827736269486&eid=122882550%2C95413127&etm=641&output= (text/plain; charset=UTF-8)
-xhr/fetch: 200 GET https://pagead2.googlesyndication.com/gampad/ads?pvsid=5767835665657504&correlator=3465827736269486&eid=122882550%2C95413127&etm=641&output= (text/plain; charset=UTF-8)
-xhr/fetch: 200 GET https://pagead2.googlesyndication.com/gampad/ads?pvsid=5767835665657504&correlator=3465827736269486&eid=122882550%2C95413127&etm=641&output= (text/plain; charset=UTF-8)
-xhr/fetch: 200 GET https://pagead2.googlesyndication.com/gampad/ads?pvsid=5767835665657504&correlator=3465827736269486&eid=122882550%2C95413127&etm=641&output= (text/plain; charset=UTF-8)
-xhr/fetch: 200 GET https://pagead2.googlesyndication.com/gampad/ads?pvsid=5767835665657504&correlator=3465827736269486&eid=122882550%2C95413127&etm=641&output= (text/plain; charset=UTF-8)
-xhr/fetch: 200 GET https://ep1.adtrafficquality.google/getconfig/sodar?sv=200&tid=gpt&tv=m202612100101&st=env&sjk=5767835665657504 (application/json; charset=UTF-)
+lengte html: 289828 tekens; frames: 1
+xhr/fetch: 200 GET https://52a957b26354.7e914d11.us-west-1.token.awswaf.com/52a957b26354/68183f61efe7/45a6591380b1/inputs?client=browser&v=20261222 (application/json)
+xhr/fetch: 200 POST https://52a957b26354.7e914d11.us-west-1.token.awswaf.com/52a957b26354/68183f61efe7/45a6591380b1/mp_verify?region=us-west-1 (application/json)
+xhr/fetch: 200 GET https://ep1.adtrafficquality.google/getconfig/sodar?sv=200&tid=gpt&tv=m202612100101&st=env&sjk=7550809657560579 (application/json; charset=UTF-)
+xhr/fetch: 200 GET https://pagead2.googlesyndication.com/gampad/ads?pvsid=7550809657560579&correlator=2096135323480419&eid=122882441%2C122882541%2C95401810&etm (text/plain; charset=UTF-8)
+xhr/fetch: 200 GET https://pagead2.googlesyndication.com/gampad/ads?pvsid=7550809657560579&correlator=2096135323480419&eid=122882441%2C122882541%2C95401810&etm (text/plain; charset=UTF-8)
+xhr/fetch: 200 GET https://pagead2.googlesyndication.com/gampad/ads?pvsid=7550809657560579&correlator=2096135323480419&eid=122882441%2C122882541%2C95401810&etm (text/plain; charset=UTF-8)
+xhr/fetch: 200 GET https://pagead2.googlesyndication.com/gampad/ads?pvsid=7550809657560579&correlator=2096135323480419&eid=122882441%2C122882541%2C95401810&etm (text/plain; charset=UTF-8)
+xhr/fetch: 200 GET https://pagead2.googlesyndication.com/gampad/ads?pvsid=7550809657560579&correlator=2096135323480419&eid=122882441%2C122882541%2C95401810&etm (text/plain; charset=UTF-8)
+xhr/fetch: 200 GET https://pagead2.googlesyndication.com/gampad/ads?pvsid=7550809657560579&correlator=2096135323480419&eid=122882441%2C122882541%2C95401810&etm (text/plain; charset=UTF-8)
+xhr/fetch: 204 POST https://pagead2.googlesyndication.com/pagead/ping?e=5 (image/gif)
 begin html: <!DOCTYPE html><html lang="en" dir="ltr" prefix="og: https://ogp.me/ns#" class=" js"><head>     <meta charset="utf-8"> <script async="" src="https://api.clubcast.co.uk/analytics/cda.js?id=wba"></script><script async="async" src="https://pagead2.googlesyndication.com/tag/js/gpt.js"></script> <script type="text/javascript">window.ClubcastRegistry = window.ClubcastRegistry || [];</script> <meta name="apple-itunes-app" content="app-id=1418116854"> <script type="text/javascript">(function(w,d,s,l,i){

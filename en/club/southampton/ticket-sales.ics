@@ -7,19 +7,4 @@ X-WR-CALNAME:Ticket sales Southampton
 X-WR-TIMEZONE:Europe/Amsterdam
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
-BEGIN:VEVENT
-UID:southampton-2027-01-08-vrij-3@footballticketscout.com
-DTSTAMP:20260101T000000Z
-DTSTART:20261221T093000Z
-DTEND:20261221T094500Z
-SUMMARY:Ticket sale Southampton – Millwall: General sale
-DESCRIPTION:General sale. Southampton – Millwall (FA Cup\, Friday 8 Janua
- ry 2027 at 20:30). https://footballticketscout.com/en/club/southampton/
-URL:https://footballticketscout.com/en/club/southampton/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Ticket sale Southampton – Millwall: General sale
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
 END:VCALENDAR

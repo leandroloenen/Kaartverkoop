@@ -7,4 +7,20 @@ X-WR-CALNAME:Kaartverkoop FC St. Pauli
 X-WR-TIMEZONE:Europe/Amsterdam
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:stpauli-2027-01-30-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270107T140000Z
+DTEND:20270107T141500Z
+SUMMARY:Kaartverkoop FC St. Pauli – Holstein Kiel: Ledenvoorverkoop
+DESCRIPTION:Ledenvoorverkoop. FC St. Pauli – Holstein Kiel (2. Bundesliga
+ \, zaterdag 30 januari 2027 om 20:30). https://footballticketscout.com/clu
+ b/fc-st-pauli/
+URL:https://footballticketscout.com/club/fc-st-pauli/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop FC St. Pauli – Holstein Kiel: Ledenvoorverkoop
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
 END:VCALENDAR

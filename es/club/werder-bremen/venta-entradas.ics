@@ -8,24 +8,6 @@ X-WR-TIMEZONE:Europe/Amsterdam
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:werder-bremen-2027-02-05-lid-1@footballticketscout.com
-DTSTAMP:20260101T000000Z
-DTSTART:20261221T093000Z
-DTEND:20261221T094500Z
-SUMMARY:Venta de entradas Werder Bremen – FC Köln: Se cierra el plazo de
-  pedido para socios
-DESCRIPTION:Se cierra el plazo de pedido para socios. Werder Bremen – FC 
- Köln (Bundesliga\, viernes 5 febrero 2027). https://footballticketscout.c
- om/es/club/werder-bremen/
-URL:https://footballticketscout.com/es/club/werder-bremen/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Venta de entradas Werder Bremen – FC Köln: Se cierra el plaz
- o de pedido para socios
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:werder-bremen-2027-02-19-lid-0@footballticketscout.com
 DTSTAMP:20260101T000000Z
 DTSTART:20270111T093000Z

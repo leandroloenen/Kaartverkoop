@@ -7,4 +7,21 @@ X-WR-CALNAME:Kartenverkauf Blackburn Rovers
 X-WR-TIMEZONE:Europe/Amsterdam
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:blackburn-2027-01-11-vrij-2@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20261223T120000Z
+DTEND:20261223T121500Z
+SUMMARY:Kartenverkauf Blackburn Rovers – Newcastle United: Freier Verkauf
+DESCRIPTION:Freier Verkauf. Blackburn Rovers – Newcastle United (FA Cup\,
+  Montag 11 Januar 2027 um 20:30). https://footballticketscout.com/de/club/
+ blackburn-rovers/
+URL:https://footballticketscout.com/de/club/blackburn-rovers/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kartenverkauf Blackburn Rovers – Newcastle United: Freier Ver
+ kauf
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
 END:VCALENDAR

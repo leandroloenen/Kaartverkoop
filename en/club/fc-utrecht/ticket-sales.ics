@@ -7,4 +7,21 @@ X-WR-CALNAME:Ticket sales FC Utrecht
 X-WR-TIMEZONE:Europe/Amsterdam
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:utrecht-2027-01-29-clubkaart-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20261223T083000Z
+DTEND:20261223T084500Z
+SUMMARY:Ticket sale FC Utrecht – Excelsior: (Season) club card holders
+DESCRIPTION:(Season) club card holders. FC Utrecht – Excelsior (Eredivisi
+ e\, Friday 29 January 2027 at 20:00). https://footballticketscout.com/en/c
+ lub/fc-utrecht/
+URL:https://footballticketscout.com/en/club/fc-utrecht/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ticket sale FC Utrecht – Excelsior: (Season) club card holder
+ s
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
 END:VCALENDAR

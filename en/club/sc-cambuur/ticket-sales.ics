@@ -7,4 +7,22 @@ X-WR-CALNAME:Ticket sales SC Cambuur
 X-WR-TIMEZONE:Europe/Amsterdam
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:cambuur-2027-01-17-vrij-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20261223T120000Z
+DTEND:20261223T121500Z
+SUMMARY:Ticket sale SC Cambuur – Willem II: Sales start (audience not sta
+ ted)
+DESCRIPTION:Sales start (audience not stated). SC Cambuur – Willem II (Er
+ edivisie\, Sunday 17 January 2027 at 16:45). https://footballticketscout.c
+ om/en/club/sc-cambuur/
+URL:https://footballticketscout.com/en/club/sc-cambuur/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ticket sale SC Cambuur – Willem II: Sales start (audience not
+  stated)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
 END:VCALENDAR

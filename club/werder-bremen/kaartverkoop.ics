@@ -8,23 +8,6 @@ X-WR-TIMEZONE:Europe/Amsterdam
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:werder-bremen-2027-02-05-lid-1@footballticketscout.com
-DTSTAMP:20260101T000000Z
-DTSTART:20261221T093000Z
-DTEND:20261221T094500Z
-SUMMARY:Kaartverkoop Werder Bremen – FC Köln: Bestelperiode leden sluit
-DESCRIPTION:Bestelperiode leden sluit. Werder Bremen – FC Köln (Bundesli
- ga\, vrijdag 5 februari 2027). https://footballticketscout.com/club/werder
- -bremen/
-URL:https://footballticketscout.com/club/werder-bremen/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Kaartverkoop Werder Bremen – FC Köln: Bestelperiode leden sl
- uit
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:werder-bremen-2027-02-19-lid-0@footballticketscout.com
 DTSTAMP:20260101T000000Z
 DTSTART:20270111T093000Z

@@ -266,6 +266,20 @@
   ]
  },
  {
+  "k": "twente",
+  "naam": "FC Twente",
+  "tegen": "Sparta Rotterdam",
+  "comp": "Eredivisie",
+  "aftrap": "2027-02-05T18:45",
+  "stadion": "Grolsch Veste",
+  "stad": "Enschede",
+  "moment": "2026-12-23T09:00",
+  "label": "Titulares de carnet del club (de temporada)",
+  "waarom": [
+   "Se juega en Grolsch Veste (Enschede)."
+  ]
+ },
+ {
   "k": "heerenveen",
   "naam": "SC Heerenveen",
   "tegen": "N.E.C.",
@@ -278,6 +292,20 @@
   "waarom": [
    "Eliminatoria de copa: el ganador pasa, así que es todo o nada.",
    "Se juega en Abe Lenstra Stadion (Heerenveen)."
+  ]
+ },
+ {
+  "k": "utrecht",
+  "naam": "FC Utrecht",
+  "tegen": "Excelsior",
+  "comp": "Eredivisie",
+  "aftrap": "2027-01-29T20:00",
+  "stadion": "Stadion Galgenwaard",
+  "stad": "Utrecht",
+  "moment": "2026-12-23T09:30",
+  "label": "Titulares de carnet del club (de temporada)",
+  "waarom": [
+   "Se juega en Stadion Galgenwaard (Utrecht)."
   ]
  },
  {
@@ -368,6 +396,37 @@
   "waarom": [
    "Se puede combinar con Feyenoord - PEC Zwolle en Róterdam el sábado 23 enero.",
    "Se juega en Van Donge & De Roo Stadion (Róterdam)."
+  ]
+ },
+ {
+  "k": "blackburn",
+  "naam": "Blackburn Rovers",
+  "tegen": "Newcastle United",
+  "comp": "FA Cup",
+  "aftrap": "2027-01-11T20:30",
+  "stadion": "Ewood Park",
+  "stad": "Blackburn",
+  "moment": "2026-12-23T13:00",
+  "label": "Venta general",
+  "waarom": [
+   "Eliminatoria de copa: el ganador pasa, así que es todo o nada.",
+   "Disponible sin ser socio (venta general).",
+   "Se juega en Ewood Park (Blackburn)."
+  ]
+ },
+ {
+  "k": "cambuur",
+  "naam": "SC Cambuur",
+  "tegen": "Willem II",
+  "comp": "Eredivisie",
+  "aftrap": "2027-01-17T16:45",
+  "stadion": "Cambuur Stadion",
+  "stad": "Leeuwarden",
+  "moment": "2026-12-23T13:00",
+  "label": "Empieza la venta (público no indicado)",
+  "waarom": [
+   "Disponible sin ser socio (venta general).",
+   "Se juega en Cambuur Stadion (Leeuwarden)."
   ]
  },
  {
