@@ -114,7 +114,8 @@ STANDAARD_GROEP = {"nec": "clubkaart",
                    "heerenveen": "seizoen",  # volgens de gebruiker: seizoenkaarthouders (clubkaarthouders hebben geen aankooprecht)
                    "feyenoord": "seizoen",   # eerste voorrangsperiode: aandeelhouders, certificaat- en seizoenkaarthouders
                    "sparta": "clubkaart",    # alleen SCC/CC-houders, "geen vrije verkoop" (ticketinformatie op de clubsite)
-                   "telstar": "lid"}         # eerste verkoop: leden van de supportersvereniging
+                   "telstar": "lid",         # eerste verkoop: leden van de supportersvereniging
+                   "cambuur": "vrij"}        # volgens de gebruiker: de knop "Verkoop start ..." is vrije verkoop
 _HUIDIG = [None]
 
 
