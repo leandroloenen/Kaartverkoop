@@ -14,11 +14,105 @@ DTSTART:20270104T110000Z
 DTEND:20270104T111500Z
 SUMMARY:Kaartverkoop N.E.C. – Willem II: (Seizoen)clubkaarthouders
 DESCRIPTION:(Seizoen)clubkaarthouders. N.E.C. – Willem II (Eredivisie\, z
- ondag 24 januari 2027 om 14:30). https://footballticketscout.com/club/nec/
+ ondag 24 januari 2027 om 16:45). https://footballticketscout.com/club/nec/
 URL:https://footballticketscout.com/club/nec/
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Kaartverkoop N.E.C. – Willem II: (Seizoen)clubkaarthouders
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:nec-2027-02-09-clubkaart-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270118T110000Z
+DTEND:20270118T111500Z
+SUMMARY:Kaartverkoop N.E.C. – Sparta Rotterdam: (Seizoen)clubkaarthouders
+DESCRIPTION:(Seizoen)clubkaarthouders. N.E.C. – Sparta Rotterdam (Eredivi
+ sie\, dinsdag 9 februari 2027 om 20:00). https://footballticketscout.com/c
+ lub/nec/
+URL:https://footballticketscout.com/club/nec/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop N.E.C. – Sparta Rotterdam: (Seizoen)clubkaarthou
+ ders
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:nec-2027-02-28-clubkaart-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270208T110000Z
+DTEND:20270208T111500Z
+SUMMARY:Kaartverkoop N.E.C. – AZ: (Seizoen)clubkaarthouders
+DESCRIPTION:(Seizoen)clubkaarthouders. N.E.C. – AZ (Eredivisie\, zondag 2
+ 8 februari 2027 om 16:45). https://footballticketscout.com/club/nec/
+URL:https://footballticketscout.com/club/nec/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop N.E.C. – AZ: (Seizoen)clubkaarthouders
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:nec-2027-03-21-clubkaart-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270301T110000Z
+DTEND:20270301T111500Z
+SUMMARY:Kaartverkoop N.E.C. – AJAX: (Seizoen)clubkaarthouders
+DESCRIPTION:(Seizoen)clubkaarthouders. N.E.C. – AJAX (Eredivisie\, zondag
+  21 maart 2027 om 16:45). https://footballticketscout.com/club/nec/
+URL:https://footballticketscout.com/club/nec/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop N.E.C. – AJAX: (Seizoen)clubkaarthouders
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:nec-2027-04-11-clubkaart-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270322T110000Z
+DTEND:20270322T111500Z
+SUMMARY:Kaartverkoop N.E.C. – SC Heerenveen: (Seizoen)clubkaarthouders
+DESCRIPTION:(Seizoen)clubkaarthouders. N.E.C. – SC Heerenveen (Eredivisie
+ \, zondag 11 april 2027 om 14:30). https://footballticketscout.com/club/ne
+ c/
+URL:https://footballticketscout.com/club/nec/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop N.E.C. – SC Heerenveen: (Seizoen)clubkaarthouder
+ s
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:nec-2027-05-01-clubkaart-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270412T100000Z
+DTEND:20270412T101500Z
+SUMMARY:Kaartverkoop N.E.C. – PEC Zwolle: (Seizoen)clubkaarthouders
+DESCRIPTION:(Seizoen)clubkaarthouders. N.E.C. – PEC Zwolle (Eredivisie\, 
+ zaterdag 1 mei 2027 om 21:00). https://footballticketscout.com/club/nec/
+URL:https://footballticketscout.com/club/nec/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop N.E.C. – PEC Zwolle: (Seizoen)clubkaarthouders
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:nec-2027-05-23-clubkaart-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270503T100000Z
+DTEND:20270503T101500Z
+SUMMARY:Kaartverkoop N.E.C. – FC Utrecht: (Seizoen)clubkaarthouders
+DESCRIPTION:(Seizoen)clubkaarthouders. N.E.C. – FC Utrecht (Eredivisie\, 
+ zondag 23 mei 2027 om 14:30). https://footballticketscout.com/club/nec/
+URL:https://footballticketscout.com/club/nec/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop N.E.C. – FC Utrecht: (Seizoen)clubkaarthouders
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT

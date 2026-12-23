@@ -1347,7 +1347,7 @@
 "club": "cambuur",
 "comp": "Eredivisie",
 "eerst_gezien": "2026-12-22",
-"eerst_nu": null,
+"eerst_nu": "2026-12-23",
 "fases": [
 [
 "vrij",
@@ -2354,7 +2354,7 @@
 "club": "excelsior",
 "comp": "Eredivisie",
 "eerst_gezien": "2026-12-21",
-"eerst_nu": null,
+"eerst_nu": "2026-12-23",
 "fases": [
 [
 "clubkaart",
@@ -2508,6 +2508,166 @@
 ]
 ],
 "tegen": "PEC Zwolle"
+},
+"feyenoord|2027-02-13|N.E.C.": {
+"aftrap": "2027-02-13T16:30",
+"club": "feyenoord",
+"comp": "Eredivisie",
+"eerst_gezien": "2026-12-23",
+"eerst_nu": null,
+"fases": [
+[
+"seizoen",
+"2027-01-07",
+"Seizoenkaarthouders (SCC)"
+],
+[
+"seizoen",
+"2027-01-07T10:00",
+"Seizoenkaart-/aandeelhouders (max. 1 ticket)"
+],
+[
+"lid",
+"2027-01-08T10:00",
+"Leden Het Legioen / Junior Kameraadjes (max. 1 ticket)"
+],
+[
+"seizoen",
+"2027-01-08T13:00",
+"Seizoenkaart-/aandeelhouders (max. 3 tickets)"
+],
+[
+"lid",
+"2027-01-08T13:00",
+"Leden Het Legioen / Junior Kameraadjes (max. 4 tickets)"
+],
+[
+"vrij",
+"2027-01-11T13:00",
+"Vrije verkoop (max. 4 tickets)"
+]
+],
+"tegen": "N.E.C."
+},
+"feyenoord|2027-02-20|Telstar": {
+"aftrap": "2027-02-20T18:45",
+"club": "feyenoord",
+"comp": "Eredivisie",
+"eerst_gezien": "2026-12-23",
+"eerst_nu": null,
+"fases": [
+[
+"seizoen",
+"2027-01-07",
+"Seizoenkaarthouders (SCC)"
+],
+[
+"seizoen",
+"2027-01-07T10:00",
+"Seizoenkaart-/aandeelhouders (max. 1 ticket)"
+],
+[
+"lid",
+"2027-01-08T10:00",
+"Leden Het Legioen / Junior Kameraadjes (max. 1 ticket)"
+],
+[
+"seizoen",
+"2027-01-08T13:00",
+"Seizoenkaart-/aandeelhouders (max. 3 tickets)"
+],
+[
+"lid",
+"2027-01-08T13:00",
+"Leden Het Legioen / Junior Kameraadjes (max. 4 tickets)"
+],
+[
+"vrij",
+"2027-01-11T13:00",
+"Vrije verkoop (max. 4 tickets)"
+]
+],
+"tegen": "Telstar"
+},
+"feyenoord|2027-03-06|SC Heerenveen": {
+"aftrap": "2027-03-06T21:00",
+"club": "feyenoord",
+"comp": "Eredivisie",
+"eerst_gezien": "2026-12-23",
+"eerst_nu": null,
+"fases": [
+[
+"seizoen",
+"2027-01-07",
+"Seizoenkaarthouders (SCC)"
+],
+[
+"seizoen",
+"2027-01-07T10:00",
+"Seizoenkaart-/aandeelhouders (max. 1 ticket)"
+],
+[
+"lid",
+"2027-01-08T10:00",
+"Leden Het Legioen / Junior Kameraadjes (max. 1 ticket)"
+],
+[
+"seizoen",
+"2027-01-08T13:00",
+"Seizoenkaart-/aandeelhouders (max. 3 tickets)"
+],
+[
+"lid",
+"2027-01-08T13:00",
+"Leden Het Legioen / Junior Kameraadjes (max. 4 tickets)"
+],
+[
+"vrij",
+"2027-01-11T13:00",
+"Vrije verkoop (max. 4 tickets)"
+]
+],
+"tegen": "SC Heerenveen"
+},
+"feyenoord|2027-03-21|SC Cambuur": {
+"aftrap": "2027-03-21T12:15",
+"club": "feyenoord",
+"comp": "Eredivisie",
+"eerst_gezien": "2026-12-23",
+"eerst_nu": null,
+"fases": [
+[
+"seizoen",
+"2027-01-07",
+"Seizoenkaarthouders (SCC)"
+],
+[
+"seizoen",
+"2027-01-07T10:00",
+"Seizoenkaart-/aandeelhouders (max. 1 ticket)"
+],
+[
+"lid",
+"2027-01-08T10:00",
+"Leden Het Legioen / Junior Kameraadjes (max. 1 ticket)"
+],
+[
+"seizoen",
+"2027-01-08T13:00",
+"Seizoenkaart-/aandeelhouders (max. 3 tickets)"
+],
+[
+"lid",
+"2027-01-08T13:00",
+"Leden Het Legioen / Junior Kameraadjes (max. 4 tickets)"
+],
+[
+"vrij",
+"2027-01-11T13:00",
+"Vrije verkoop (max. 4 tickets)"
+]
+],
+"tegen": "SC Cambuur"
 },
 "forest|2026-11-27|Chelsea": {
 "aftrap": "2026-11-27T21:00",
@@ -3469,6 +3629,15 @@
 "fases": [],
 "tegen": "Ferencvarosi Tc"
 },
+"hoffenheim|2027-02-13|SC Paderborn 07": {
+"aftrap": "2027-02-13T15:30",
+"club": "hoffenheim",
+"comp": "Bundesliga",
+"eerst_gezien": "2026-12-23",
+"eerst_nu": "2026-12-23",
+"fases": [],
+"tegen": "SC Paderborn 07"
+},
 "hsv|2026-12-11|FC Schalke 04": {
 "aftrap": "2026-12-11T20:30",
 "club": "hsv",
@@ -4055,6 +4224,21 @@
 ],
 "tegen": "Inter"
 },
+"lazio|2027-01-16|Bologna": {
+"aftrap": "2027-01-16T17:00",
+"club": "lazio",
+"comp": "Serie A",
+"eerst_gezien": "2026-12-23",
+"eerst_nu": null,
+"fases": [
+[
+"vrij",
+"2026-12-21T12:00",
+"Vrije verkoop"
+]
+],
+"tegen": "Bologna"
+},
 "leeds|2026-12-05|Ipswich Town": {
 "aftrap": "2026-12-05T16:00",
 "club": "leeds",
@@ -4391,6 +4575,15 @@
 "eerst_nu": null,
 "fases": [],
 "tegen": "Strasbourg"
+},
+"lille|2027-01-09|Troyes": {
+"aftrap": "2027-01-09T18:00",
+"club": "lille",
+"comp": "Coupe de France",
+"eerst_gezien": "2026-12-23",
+"eerst_nu": "2026-12-23",
+"fases": [],
+"tegen": "Troyes"
 },
 "lille|2027-01-19|Slovan Bratislava": {
 "aftrap": "2027-01-19T21:00",
@@ -5124,7 +5317,7 @@
 "tegen": "SL Benfica"
 },
 "nec|2027-01-24|Willem II": {
-"aftrap": "2027-01-24T14:30",
+"aftrap": "2027-01-24T16:45",
 "club": "nec",
 "comp": "Eredivisie",
 "eerst_gezien": "2026-12-03",
@@ -5137,6 +5330,96 @@
 ]
 ],
 "tegen": "Willem II"
+},
+"nec|2027-02-09|Sparta Rotterdam": {
+"aftrap": "2027-02-09T20:00",
+"club": "nec",
+"comp": "Eredivisie",
+"eerst_gezien": "2026-12-23",
+"eerst_nu": null,
+"fases": [
+[
+"clubkaart",
+"2027-01-18T12:00",
+"(Seizoen)clubkaarthouders"
+]
+],
+"tegen": "Sparta Rotterdam"
+},
+"nec|2027-02-28|AZ": {
+"aftrap": "2027-02-28T16:45",
+"club": "nec",
+"comp": "Eredivisie",
+"eerst_gezien": "2026-12-23",
+"eerst_nu": null,
+"fases": [
+[
+"clubkaart",
+"2027-02-08T12:00",
+"(Seizoen)clubkaarthouders"
+]
+],
+"tegen": "AZ"
+},
+"nec|2027-03-21|AJAX": {
+"aftrap": "2027-03-21T16:45",
+"club": "nec",
+"comp": "Eredivisie",
+"eerst_gezien": "2026-12-23",
+"eerst_nu": null,
+"fases": [
+[
+"clubkaart",
+"2027-03-01T12:00",
+"(Seizoen)clubkaarthouders"
+]
+],
+"tegen": "AJAX"
+},
+"nec|2027-04-11|SC Heerenveen": {
+"aftrap": "2027-04-11T14:30",
+"club": "nec",
+"comp": "Eredivisie",
+"eerst_gezien": "2026-12-23",
+"eerst_nu": null,
+"fases": [
+[
+"clubkaart",
+"2027-03-22T12:00",
+"(Seizoen)clubkaarthouders"
+]
+],
+"tegen": "SC Heerenveen"
+},
+"nec|2027-05-01|PEC Zwolle": {
+"aftrap": "2027-05-01T21:00",
+"club": "nec",
+"comp": "Eredivisie",
+"eerst_gezien": "2026-12-23",
+"eerst_nu": null,
+"fases": [
+[
+"clubkaart",
+"2027-04-12T12:00",
+"(Seizoen)clubkaarthouders"
+]
+],
+"tegen": "PEC Zwolle"
+},
+"nec|2027-05-23|FC Utrecht": {
+"aftrap": "2027-05-23T14:30",
+"club": "nec",
+"comp": "Eredivisie",
+"eerst_gezien": "2026-12-23",
+"eerst_nu": null,
+"fases": [
+[
+"clubkaart",
+"2027-05-03T12:00",
+"(Seizoen)clubkaarthouders"
+]
+],
+"tegen": "FC Utrecht"
 },
 "newcastle|2026-12-06|Sunderland": {
 "aftrap": "2026-12-06T15:00",
@@ -6021,7 +6304,7 @@
 "club": "sparta",
 "comp": "Eredivisie",
 "eerst_gezien": "2026-12-14",
-"eerst_nu": null,
+"eerst_nu": "2026-12-23",
 "fases": [
 [
 "vrij",
@@ -7140,7 +7423,7 @@
 "club": "twente",
 "comp": "Eredivisie",
 "eerst_gezien": "2026-12-22",
-"eerst_nu": null,
+"eerst_nu": "2026-12-23",
 "fases": [
 [
 "clubkaart",
@@ -7369,7 +7652,7 @@
 "club": "utrecht",
 "comp": "Eredivisie",
 "eerst_gezien": "2026-12-22",
-"eerst_nu": null,
+"eerst_nu": "2026-12-23",
 "fases": [
 [
 "clubkaart",
@@ -7387,6 +7670,15 @@
 "eerst_nu": "2026-11-30",
 "fases": [],
 "tegen": "RCD Espanyol"
+},
+"valencia|2027-01-07|Deportivo Alavés": {
+"aftrap": "2027-01-07T21:00",
+"club": "valencia",
+"comp": "La Liga",
+"eerst_gezien": "2026-12-23",
+"eerst_nu": "2026-12-23",
+"fases": [],
+"tegen": "Deportivo Alavés"
 },
 "valencia|2027-01-10|Málaga CF": {
 "aftrap": "2027-01-10T16:15",
@@ -7799,6 +8091,15 @@
 "eerst_nu": null,
 "fases": [],
 "tegen": "Sheffield United"
+},
+"west-brom|2026-12-29|Preston North End": {
+"aftrap": "2026-12-29T20:45",
+"club": "west-brom",
+"comp": "Championship",
+"eerst_gezien": "2026-12-23",
+"eerst_nu": "2026-12-23",
+"fases": [],
+"tegen": "Preston North End"
 },
 "west-ham|2026-12-26|Norwich City": {
 "aftrap": "2026-12-26T16:00",

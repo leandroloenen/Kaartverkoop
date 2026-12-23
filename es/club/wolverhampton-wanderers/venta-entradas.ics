@@ -8,38 +8,6 @@ X-WR-TIMEZONE:Europe/Amsterdam
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:wolves-2027-01-08-lid-0@footballticketscout.com
-DTSTAMP:20260101T000000Z
-DTSTART:20261222T090000Z
-DTEND:20261222T091500Z
-SUMMARY:Venta de entradas Wolverhampton Wanderers – Everton: Socios
-DESCRIPTION:Socios. Wolverhampton Wanderers – Everton (Championship\, vie
- rnes 8 enero 2027 a las 20:30). https://footballticketscout.com/es/club/wo
- lverhampton-wanderers/
-URL:https://footballticketscout.com/es/club/wolverhampton-wanderers/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Venta de entradas Wolverhampton Wanderers – Everton: Socios
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:wolves-2027-01-16-lid-0@footballticketscout.com
-DTSTAMP:20260101T000000Z
-DTSTART:20261222T090000Z
-DTEND:20261222T091500Z
-SUMMARY:Venta de entradas Wolverhampton Wanderers – Burnley: Socios
-DESCRIPTION:Socios. Wolverhampton Wanderers – Burnley (Championship\, sá
- bado 16 enero 2027 a las 13:30). https://footballticketscout.com/es/club/w
- olverhampton-wanderers/
-URL:https://footballticketscout.com/es/club/wolverhampton-wanderers/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Venta de entradas Wolverhampton Wanderers – Burnley: Socios
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:wolves-2027-01-27-lid-0@footballticketscout.com
 DTSTAMP:20260101T000000Z
 DTSTART:20270105T090000Z

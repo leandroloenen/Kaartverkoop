@@ -15,13 +15,117 @@ DTEND:20270104T111500Z
 SUMMARY:Kartenverkauf N.E.C. – Willem II: Inhaber der (Dauer-)Vereinskart
  e
 DESCRIPTION:Inhaber der (Dauer-)Vereinskarte. N.E.C. – Willem II (Eredivi
- sie\, Sonntag 24 Januar 2027 um 14:30). https://footballticketscout.com/de
+ sie\, Sonntag 24 Januar 2027 um 16:45). https://footballticketscout.com/de
  /club/nec/
 URL:https://footballticketscout.com/de/club/nec/
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Kartenverkauf N.E.C. – Willem II: Inhaber der (Dauer-)Vereins
  karte
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:nec-2027-02-09-clubkaart-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270118T110000Z
+DTEND:20270118T111500Z
+SUMMARY:Kartenverkauf N.E.C. – Sparta Rotterdam: Inhaber der (Dauer-)Vere
+ inskarte
+DESCRIPTION:Inhaber der (Dauer-)Vereinskarte. N.E.C. – Sparta Rotterdam (
+ Eredivisie\, Dienstag 9 Februar 2027 um 20:00). https://footballticketscou
+ t.com/de/club/nec/
+URL:https://footballticketscout.com/de/club/nec/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kartenverkauf N.E.C. – Sparta Rotterdam: Inhaber der (Dauer-)
+ Vereinskarte
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:nec-2027-02-28-clubkaart-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270208T110000Z
+DTEND:20270208T111500Z
+SUMMARY:Kartenverkauf N.E.C. – AZ: Inhaber der (Dauer-)Vereinskarte
+DESCRIPTION:Inhaber der (Dauer-)Vereinskarte. N.E.C. – AZ (Eredivisie\, S
+ onntag 28 Februar 2027 um 16:45). https://footballticketscout.com/de/club/
+ nec/
+URL:https://footballticketscout.com/de/club/nec/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kartenverkauf N.E.C. – AZ: Inhaber der (Dauer-)Vereinskarte
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:nec-2027-03-21-clubkaart-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270301T110000Z
+DTEND:20270301T111500Z
+SUMMARY:Kartenverkauf N.E.C. – AJAX: Inhaber der (Dauer-)Vereinskarte
+DESCRIPTION:Inhaber der (Dauer-)Vereinskarte. N.E.C. – AJAX (Eredivisie\,
+  Sonntag 21 März 2027 um 16:45). https://footballticketscout.com/de/club/
+ nec/
+URL:https://footballticketscout.com/de/club/nec/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kartenverkauf N.E.C. – AJAX: Inhaber der (Dauer-)Vereinskarte
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:nec-2027-04-11-clubkaart-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270322T110000Z
+DTEND:20270322T111500Z
+SUMMARY:Kartenverkauf N.E.C. – SC Heerenveen: Inhaber der (Dauer-)Vereins
+ karte
+DESCRIPTION:Inhaber der (Dauer-)Vereinskarte. N.E.C. – SC Heerenveen (Ere
+ divisie\, Sonntag 11 April 2027 um 14:30). https://footballticketscout.com
+ /de/club/nec/
+URL:https://footballticketscout.com/de/club/nec/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kartenverkauf N.E.C. – SC Heerenveen: Inhaber der (Dauer-)Ver
+ einskarte
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:nec-2027-05-01-clubkaart-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270412T100000Z
+DTEND:20270412T101500Z
+SUMMARY:Kartenverkauf N.E.C. – PEC Zwolle: Inhaber der (Dauer-)Vereinskar
+ te
+DESCRIPTION:Inhaber der (Dauer-)Vereinskarte. N.E.C. – PEC Zwolle (Erediv
+ isie\, Samstag 1 Mai 2027 um 21:00). https://footballticketscout.com/de/cl
+ ub/nec/
+URL:https://footballticketscout.com/de/club/nec/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kartenverkauf N.E.C. – PEC Zwolle: Inhaber der (Dauer-)Verein
+ skarte
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:nec-2027-05-23-clubkaart-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270503T100000Z
+DTEND:20270503T101500Z
+SUMMARY:Kartenverkauf N.E.C. – FC Utrecht: Inhaber der (Dauer-)Vereinskar
+ te
+DESCRIPTION:Inhaber der (Dauer-)Vereinskarte. N.E.C. – FC Utrecht (Erediv
+ isie\, Sonntag 23 Mai 2027 um 14:30). https://footballticketscout.com/de/c
+ lub/nec/
+URL:https://footballticketscout.com/de/club/nec/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kartenverkauf N.E.C. – FC Utrecht: Inhaber der (Dauer-)Verein
+ skarte
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT

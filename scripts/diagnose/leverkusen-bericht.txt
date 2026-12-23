@@ -64,6 +64,18 @@ TRAVEL TO THE GAME TOGETHER WITH 🚘🤝
 Don’t want to drive to the match on your own, or do you still have spare seats in your car? Then use the official Bayer 04 car-share platform, WERKSELFgo! Simply sign up for free using your Bayer 04 account and find the right lift to the match! You can find further details HERE.
 
 RELATED NEWS
+BAYER 04 - 23.12.2026
+CHRISTMAS INTERVIEW WITH MEDINA: ‘SOMETIMES WORDS JUST AREN’T ENOUGH’
+
+Summer, sunshine, swimming and barbecues – that’s more or less what Christmas is like in Facundo Medina’s home country, Argentina. However, the Bayer 04 player has spent the Advent season in Germany for the first time, where festive decorations, Christmas markets and cold winter days are all part of the tradition. But whether in Argentina, Germany or anywhere else – for Medina, who grew up in the poor neighbourhood of Villa Fiorito in Argentina, it’s not the place where he spends the festive season that matters, but rather being together with his family. “Wherever we are, the important thing is spending time together and enjoying a good meal – that simply means everything to me.” In an interview with bayer04.de, the 27-year-old talks about large family gatherings, Christmas memories from his childhood, the roles he takes on during the big celebrations, and why material things are of secondary importance to him.
+
+SHOW MORE
+WOMEN - 22.12.2026
+MONDAY NIGHT AND SATURDAY AFTERNOON HOME GAMES: WOMEN’S MATCHDAYS 16 TO 19 SCHEDULED
+
+The German Football Association (DFB) has finalised the fixtures for four more matchdays in the Google Pixel Women’s Bundesliga. The Werkself have three different kick-off times in February. One of the home matches will be played under floodlights, while the second is on a Saturday afternoon.
+
+SHOW MORE
 WERKSELF-TV - 20.12.2026
 WOMEN: TV-HIGHLIGHTS OF 1-2 LOSS AT MAINZ 05
 
@@ -74,18 +86,6 @@ WOMEN - 20.12.2026
 DEFEAT IN MAINZ: BAYER 04 WOMEN FAIL TO END THE YEAR ON A HIGH NOTE
 
 The Bayer 04 women’s team ended 2026 on a disappointing note. Away to newly-promoted Mainz 05, coach Roberto Pätzold’s team lost 2-1 despite leading 1-0 at half-time. Valentina Mädl’s solitary goal (12’) was not enough to secure a result, as the hosts turned the match around after the break. As a result, the Werkself now trail the third-placed side by six points going into the winter break.
-
-SHOW MORE
-WOMEN - 20.12.2026
-GOALKEEPER VOLL SIDELINED BY ANKLE INJURY
-
-Goalkeeper Charlotte Voll will be unavailable to Bayer 04 Leverkusen in the short term. The 27-year-old sustained a ligament injury to her left ankle during training.
-
-SHOW MORE
-BUNDESLIGA - 20.12.2026
-WERKSELF REVIEW: ‘ENJOY THIS WONDERFUL MOMENT’
-
-The final minute of the year’s last home match had just begun when the Bayer 04 fans in the stands broke into a very special chant: “We are top of the league, say we are top of the league!” echoed through the BayArena. The Werkself are top of the Bundesliga after the 4-1 victory over Eintracht Frankfurt. What initially looked like a fleeting moment soon became reality: Closest rivals Borussia Dortmund lost to RB Leipzig so the Black and Reds will remain at the top of the table throughout the winter break. The Werkself review.
 
 SHOW MORE
 
@@ -124,30 +124,32 @@ Contact
 hoofdpagina: 200 https://www.bayer04.de/en-us/news/bundesliga/tickets-for-the-home-match-against-sv-07-elversberg server=- cf-ray=nee inhoud=text/html;charset=UTF-8
 eindadres: https://www.bayer04.de/en-us/news/bundesliga/tickets-for-the-home-match-against-sv-07-elversberg
 titel: Tickets for the home match against SV 07 Elversberg | Bayer04.de
-lengte html: 145756 tekens; frames: 1
-xhr/fetch: 200 POST https://www.google.com/ccm/collect?rcb=10&frm=0&apvc=1&auid=746858380.1797942747&dt=Tickets%20for%20the%20home%20match%20against%20SV%2007%2 (-)
-xhr/fetch: 200 POST https://www.google.com/rmkt/collect/11217995571/?random=1797942746563&cv=11&fst=1797942746563&fmt=8&bg=ffffff&guid=ON&async=1&en=gtag.config (-)
-xhr/fetch: 204 POST https://ad.doubleclick.net/ccm/s/collect?auid=746858380.1797942747&gtm=45be6cg1v9165828971za208zd9165828971xecxf1&fmt=8 (-)
+lengte html: 146427 tekens; frames: 1
+xhr/fetch: 200 POST https://www.google.com/ccm/collect?rcb=17&frm=0&apvc=1&auid=1629904228.1798027652&dt=Tickets%20for%20the%20home%20match%20against%20SV%2007% (-)
+xhr/fetch: 204 POST https://ad.doubleclick.net/ccm/s/collect?auid=1629904228.1798027652&gtm=45be6ch0h2v9165828971za208zd9165828971xecxf1&fmt=8 (-)
+xhr/fetch: 200 POST https://www.google.com/rmkt/collect/11217995571/?random=1798027652255&cv=11&fst=1798027652255&fmt=8&bg=ffffff&guid=ON&async=1&en=gtag.config (-)
 xhr/fetch: 200 GET https://www.bayer04.de/env.json (application/json; charset=UTF-)
 xhr/fetch: 200 GET https://www.bayer04.de/assets/i18n/de-de.json (application/json; charset=UTF-)
 xhr/fetch: 200 GET https://www.bayer04.de/assets/i18n/en-us.json (application/json; charset=UTF-)
 xhr/fetch: 200 GET https://werkself-web-api-prod-cached.b04itpg.de/api/metadata/translations (text/plain; charset=utf-8)
 xhr/fetch: 200 GET https://werkself-web-api-prod-cached.b04itpg.de/api/metadata/settings?exclude=routes (application/json; charset=utf-)
 xhr/fetch: 200 GET https://werkself-web-api-prod-cached.b04itpg.de/api/metadata/translations (text/plain; charset=utf-8)
-xhr/fetch: 200 GET https://werkself-web-api-prod-cached.b04itpg.de/api/metadata/menu/web (application/json; charset=utf-)
 xhr/fetch: 200 GET https://werkself-web-api-prod-cached.b04itpg.de/api/live_ticker/game_state (application/json; charset=utf-)
-xhr/fetch: 200 GET https://werkself-web-api-prod-cached.b04itpg.de/api/metadata/available_languages (application/json; charset=utf-)
 xhr/fetch: 200 GET https://werkself-web-api-prod-cached.b04itpg.de/api/metadata/entity/byRoute?route=/en-us/news/bundesliga/tickets-for-the-home-match-against- (application/json; charset=utf-)
+xhr/fetch: 200 GET https://werkself-web-api-prod-cached.b04itpg.de/api/metadata/menu/web (application/json; charset=utf-)
+xhr/fetch: 200 GET https://werkself-web-api-prod-cached.b04itpg.de/api/metadata/available_languages (application/json; charset=utf-)
 xhr/fetch: 200 HEAD https://b04-ep-media-prod.azureedge.net/pickerimages/20250515_Webseite_Flyout-Menue_Hintergrund_729799_XL.jpg (image/jpeg)
-xhr/fetch: 200 GET https://api.usercentrics.eu/settings/GBUfjS3d1/latest/languages.json (application/json)
 xhr/fetch: 200 GET https://werkself-web-api-prod-cached.b04itpg.de/api/metadata/entity/byRoute?route=/en-us/news/bundesliga/tickets-for-the-home-match-against- (application/json; charset=utf-)
 xhr/fetch: 200 GET https://werkself-web-api-prod-cached.b04itpg.de/api/matchDays/b98e2b64ffe7461fb068190ffd260711 (application/json; charset=utf-)
+xhr/fetch: 200 GET https://api.usercentrics.eu/settings/GBUfjS3d1/latest/languages.json (application/json)
 xhr/fetch: 200 GET https://werkself-web-api-prod-cached.b04itpg.de/api/metadata/routes/byEntity/66141e898142418fa50aa2b7a888c7e2 (application/json; charset=utf-)
 xhr/fetch: 200 GET https://werkself-web-api-prod-cached.b04itpg.de/api/metadata/seoAndTracking/66141e898142418fa50aa2b7a888c7e2 (application/json; charset=utf-)
-xhr/fetch: 200 GET https://werkself-web-api-prod-cached.b04itpg.de/api/layout/news/66141e898142418fa50aa2b7a888c7e2 (application/json; charset=utf-)
 xhr/fetch: 200 GET https://werkself-web-api-prod-cached.b04itpg.de/api/news/66141e898142418fa50aa2b7a888c7e2 (application/json; charset=utf-)
+xhr/fetch: 200 GET https://werkself-web-api-prod-cached.b04itpg.de/api/layout/news/66141e898142418fa50aa2b7a888c7e2 (application/json; charset=utf-)
 xhr/fetch: 200 POST https://www.bayer04.de/shop/api/v1/cart (application/json)
-xhr/fetch: 200 GET https://api.usercentrics.eu/settings/GBUfjS3d1/latest/en.json (application/json)
 xhr/fetch: 200 GET https://werkself-web-api-prod-cached.b04itpg.de/api/metadata/routes/byEntity/66141e89-8142-418f-a50a-a2b7a888c7e2 (application/json; charset=utf-)
-xhr/fetch: 200 GET https://werkself-web-api-prod-cached.b04itpg.de/api/ads/2d2c1ec9d7b04926bacfdd75843a24ed/all (application/json; charset=utf-)
+xhr/fetch: 200 GET https://api.usercentrics.eu/settings/GBUfjS3d1/latest/en.json (application/json)
+xhr/fetch: 200 GET https://werkself-web-api-prod-cached.b04itpg.de/api/ads/bcbf8a99ee994e7fb97dccedec4a99bd/all (application/json; charset=utf-)
+mislukt: https://responder.wt-safetag.com/resp/api/get/969665527401678?url=https%3A%2F%2Fwww.bayer04.de%2F&v=5 -> net::ERR_ABORTED
+console-fout: Failed to load resource: the server responded with a status of 404 (Not Found)
 begin html: <!DOCTYPE html><html lang="en" translate="no" cdkscrollable="" data-beasties-container=""><head>     <meta charset="utf-8">     <meta name="theme-color" content="#000000">     <title>Tickets for the home match against SV 07 Elversberg | Bayer04.de</title>     <base href="/">     <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=2, viewport-fit=cover">      <link rel="dns-prefetch" href="https://cdn.bayer04.de">     <link rel="dns-prefetch" href="https://app.userce

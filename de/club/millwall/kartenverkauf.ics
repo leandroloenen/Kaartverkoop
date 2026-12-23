@@ -7,36 +7,4 @@ X-WR-CALNAME:Kartenverkauf Millwall
 X-WR-TIMEZONE:Europe/Amsterdam
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
-BEGIN:VEVENT
-UID:millwall-2027-01-26-vrij-1@footballticketscout.com
-DTSTAMP:20260101T000000Z
-DTSTART:20261222T093000Z
-DTEND:20261222T094500Z
-SUMMARY:Kartenverkauf Millwall – Birmingham City: Freier Verkauf
-DESCRIPTION:Freier Verkauf. Millwall – Birmingham City (Championship\, Di
- enstag 26 Januar 2027 um 20:45). https://footballticketscout.com/de/club/m
- illwall/
-URL:https://footballticketscout.com/de/club/millwall/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Kartenverkauf Millwall – Birmingham City: Freier Verkauf
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:millwall-2027-01-30-vrij-1@footballticketscout.com
-DTSTAMP:20260101T000000Z
-DTSTART:20261222T093000Z
-DTEND:20261222T094500Z
-SUMMARY:Kartenverkauf Millwall – West Bromwich Albion: Freier Verkauf
-DESCRIPTION:Freier Verkauf. Millwall – West Bromwich Albion (Championship
- \, Samstag 30 Januar 2027 um 16:00). https://footballticketscout.com/de/cl
- ub/millwall/
-URL:https://footballticketscout.com/de/club/millwall/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Kartenverkauf Millwall – West Bromwich Albion: Freier Verkauf
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
 END:VCALENDAR

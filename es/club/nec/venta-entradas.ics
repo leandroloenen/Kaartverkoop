@@ -15,13 +15,121 @@ DTEND:20270104T111500Z
 SUMMARY:Venta de entradas N.E.C. – Willem II: Titulares de carnet del clu
  b (de temporada)
 DESCRIPTION:Titulares de carnet del club (de temporada). N.E.C. – Willem 
- II (Eredivisie\, domingo 24 enero 2027 a las 14:30). https://footballticke
+ II (Eredivisie\, domingo 24 enero 2027 a las 16:45). https://footballticke
  tscout.com/es/club/nec/
 URL:https://footballticketscout.com/es/club/nec/
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Venta de entradas N.E.C. – Willem II: Titulares de carnet del
   club (de temporada)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:nec-2027-02-09-clubkaart-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270118T110000Z
+DTEND:20270118T111500Z
+SUMMARY:Venta de entradas N.E.C. – Sparta Rotterdam: Titulares de carnet 
+ del club (de temporada)
+DESCRIPTION:Titulares de carnet del club (de temporada). N.E.C. – Sparta 
+ Rotterdam (Eredivisie\, martes 9 febrero 2027 a las 20:00). https://footba
+ llticketscout.com/es/club/nec/
+URL:https://footballticketscout.com/es/club/nec/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Venta de entradas N.E.C. – Sparta Rotterdam: Titulares de car
+ net del club (de temporada)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:nec-2027-02-28-clubkaart-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270208T110000Z
+DTEND:20270208T111500Z
+SUMMARY:Venta de entradas N.E.C. – AZ: Titulares de carnet del club (de t
+ emporada)
+DESCRIPTION:Titulares de carnet del club (de temporada). N.E.C. – AZ (Ere
+ divisie\, domingo 28 febrero 2027 a las 16:45). https://footballticketscou
+ t.com/es/club/nec/
+URL:https://footballticketscout.com/es/club/nec/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Venta de entradas N.E.C. – AZ: Titulares de carnet del club (
+ de temporada)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:nec-2027-03-21-clubkaart-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270301T110000Z
+DTEND:20270301T111500Z
+SUMMARY:Venta de entradas N.E.C. – AJAX: Titulares de carnet del club (de
+  temporada)
+DESCRIPTION:Titulares de carnet del club (de temporada). N.E.C. – AJAX (E
+ redivisie\, domingo 21 marzo 2027 a las 16:45). https://footballticketscou
+ t.com/es/club/nec/
+URL:https://footballticketscout.com/es/club/nec/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Venta de entradas N.E.C. – AJAX: Titulares de carnet del club
+  (de temporada)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:nec-2027-04-11-clubkaart-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270322T110000Z
+DTEND:20270322T111500Z
+SUMMARY:Venta de entradas N.E.C. – SC Heerenveen: Titulares de carnet del
+  club (de temporada)
+DESCRIPTION:Titulares de carnet del club (de temporada). N.E.C. – SC Heer
+ enveen (Eredivisie\, domingo 11 abril 2027 a las 14:30). https://footballt
+ icketscout.com/es/club/nec/
+URL:https://footballticketscout.com/es/club/nec/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Venta de entradas N.E.C. – SC Heerenveen: Titulares de carnet
+  del club (de temporada)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:nec-2027-05-01-clubkaart-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270412T100000Z
+DTEND:20270412T101500Z
+SUMMARY:Venta de entradas N.E.C. – PEC Zwolle: Titulares de carnet del cl
+ ub (de temporada)
+DESCRIPTION:Titulares de carnet del club (de temporada). N.E.C. – PEC Zwo
+ lle (Eredivisie\, sábado 1 mayo 2027 a las 21:00). https://footballticket
+ scout.com/es/club/nec/
+URL:https://footballticketscout.com/es/club/nec/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Venta de entradas N.E.C. – PEC Zwolle: Titulares de carnet de
+ l club (de temporada)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:nec-2027-05-23-clubkaart-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270503T100000Z
+DTEND:20270503T101500Z
+SUMMARY:Venta de entradas N.E.C. – FC Utrecht: Titulares de carnet del cl
+ ub (de temporada)
+DESCRIPTION:Titulares de carnet del club (de temporada). N.E.C. – FC Utre
+ cht (Eredivisie\, domingo 23 mayo 2027 a las 14:30). https://footballticke
+ tscout.com/es/club/nec/
+URL:https://footballticketscout.com/es/club/nec/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Venta de entradas N.E.C. – FC Utrecht: Titulares de carnet de
+ l club (de temporada)
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT

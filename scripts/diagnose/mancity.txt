@@ -11,18 +11,18 @@ Visit our Youtube channel
 hoofdpagina: 307 https://www.mancity.com/tickets/mens server=- cf-ray=nee inhoud=-
 eindadres: https://www.mancity.com/tickets/mens
 titel: Even geduld...
-lengte html: 911977 tekens; frames: 2
-xhr/fetch: 200 POST https://www.mancity.com/cdn-cgi/challenge-platform/h/g/fo/469506577:1797761420:mue4pEGQxiWYf4QyF9UKbeRI9uGjmEwp9ozTRLDy1RA/a6ce0fb8db601687/ (text/plain; charset=UTF-8)
-xhr/fetch: 200 POST https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/fo/1541630070:1797761423:PR-1bC270Exj8A9YBxWEuOPIHXkyvSTAFmrOCelSIxM/a6ce0f (text/plain; charset=UTF-8)
-xhr/fetch: 401 GET https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/pat/a6ce0fbb2ff6ef73/1797763568371/5e253e19e9673b10521cd8a7ca2c640472debba0 (text/plain; charset=utf-8)
-xhr/fetch: 200 POST https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/fo/1541630070:1797761423:PR-1bC270Exj8A9YBxWEuOPIHXkyvSTAFmrOCelSIxM/a6ce0f (text/plain; charset=UTF-8)
-mislukt: https://www.mancity.com/matchday/_next/static/css/e71bd57e99410d95.css -> net::ERR_ABORTED
-mislukt: https://www.mancity.com/matchday/_next/static/css/9b692fd3af306ce3.css -> net::ERR_ABORTED
+lengte html: 911974 tekens; frames: 2
+xhr/fetch: 200 POST https://www.mancity.com/cdn-cgi/challenge-platform/h/g/fo/1894486975:1798024224:Efz24WbKWWmHuVkimwHvgNYk-Oh7Uc3_WXOUxnzzQC4/a6e742601c325332 (text/plain; charset=UTF-8)
+xhr/fetch: 200 POST https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/fo/3686091306:1798024227:O-ljWhu2H4AxOtPM8QP1n4DVfnY-Y85P0RsIk5z7MNA/a6e742 (text/plain; charset=UTF-8)
+xhr/fetch: 401 GET https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/pat/a6e74262f94c302c/1798027787184/dfefc93db361739b747a5d8e6ed26b4a7b3e44c4 (text/plain; charset=utf-8)
+xhr/fetch: 200 POST https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/fo/3686091306:1798024227:O-ljWhu2H4AxOtPM8QP1n4DVfnY-Y85P0RsIk5z7MNA/a6e742 (text/plain; charset=UTF-8)
 mislukt: https://www.mancity.com/matchday/_next/static/css/b18a37fed508637c.css -> net::ERR_ABORTED
-mislukt: https://brunhild.challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/i/a6ce0fbb2ff6ef73/CuGg9jgE2oPdSKUBnibRCi1LcKT -> net::ERR_NAME_NOT_RESOLVED
+mislukt: https://www.mancity.com/matchday/_next/static/css/9b692fd3af306ce3.css -> net::ERR_ABORTED
+mislukt: https://www.mancity.com/matchday/_next/static/css/e71bd57e99410d95.css -> net::ERR_ABORTED
+mislukt: https://brunhild.challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/i/a6e74262f94c302c/CrEXLVyEOrrzgDys8cdVvrchxgj -> net::ERR_NAME_NOT_RESOLVED
 console-fout: Failed to load resource: the server responded with a status of 403 ()
-console-fout: Refused to apply style from 'https://www.mancity.com/matchday/_next/static/css/e71bd57e99410d95.css' because its MIME type ('text/html') is not a supp
-console-fout: Refused to apply style from 'https://www.mancity.com/matchday/_next/static/css/9b692fd3af306ce3.css' because its MIME type ('text/html') is not a supp
 console-fout: Refused to apply style from 'https://www.mancity.com/matchday/_next/static/css/b18a37fed508637c.css' because its MIME type ('text/html') is not a supp
+console-fout: Refused to apply style from 'https://www.mancity.com/matchday/_next/static/css/9b692fd3af306ce3.css' because its MIME type ('text/html') is not a supp
+console-fout: Refused to apply style from 'https://www.mancity.com/matchday/_next/static/css/e71bd57e99410d95.css' because its MIME type ('text/html') is not a supp
 console-fout: %c%d font-size:0;color:transparent NaN
 begin html: <!DOCTYPE html><html lang="nl-nl" dir="ltr"><head><meta name="viewport" content="width=device-width"><meta charset="utf-8"><link rel="icon" type="image/png" sizes="192x192" href="/images/icons/android-icon-192x192.png"><link rel="icon" type="image/png" sizes="512x512" href="/images/icons/android-icon-512x512.png"><link rel="icon" type="image/png" sizes="32x32" href="/images/icons/favicon-32x32.png"><link rel="icon" type="image/png" sizes="96x96" href="/images/icons/favicon-96x96.png"><link rel="

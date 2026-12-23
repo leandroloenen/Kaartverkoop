@@ -7,37 +7,4 @@ X-WR-CALNAME:Venta de entradas Millwall
 X-WR-TIMEZONE:Europe/Amsterdam
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
-BEGIN:VEVENT
-UID:millwall-2027-01-26-vrij-1@footballticketscout.com
-DTSTAMP:20260101T000000Z
-DTSTART:20261222T093000Z
-DTEND:20261222T094500Z
-SUMMARY:Venta de entradas Millwall – Birmingham City: Venta general
-DESCRIPTION:Venta general. Millwall – Birmingham City (Championship\, mar
- tes 26 enero 2027 a las 20:45). https://footballticketscout.com/es/club/mi
- llwall/
-URL:https://footballticketscout.com/es/club/millwall/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Venta de entradas Millwall – Birmingham City: Venta general
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:millwall-2027-01-30-vrij-1@footballticketscout.com
-DTSTAMP:20260101T000000Z
-DTSTART:20261222T093000Z
-DTEND:20261222T094500Z
-SUMMARY:Venta de entradas Millwall – West Bromwich Albion: Venta general
-DESCRIPTION:Venta general. Millwall – West Bromwich Albion (Championship\
- , sábado 30 enero 2027 a las 16:00). https://footballticketscout.com/es/c
- lub/millwall/
-URL:https://footballticketscout.com/es/club/millwall/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Venta de entradas Millwall – West Bromwich Albion: Venta gene
- ral
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
 END:VCALENDAR

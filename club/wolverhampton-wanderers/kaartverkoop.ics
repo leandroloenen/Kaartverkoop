@@ -8,38 +8,6 @@ X-WR-TIMEZONE:Europe/Amsterdam
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:wolves-2027-01-08-lid-0@footballticketscout.com
-DTSTAMP:20260101T000000Z
-DTSTART:20261222T090000Z
-DTEND:20261222T091500Z
-SUMMARY:Kaartverkoop Wolverhampton Wanderers – Everton: Leden
-DESCRIPTION:Leden. Wolverhampton Wanderers – Everton (Championship\, vrij
- dag 8 januari 2027 om 20:30). https://footballticketscout.com/club/wolverh
- ampton-wanderers/
-URL:https://footballticketscout.com/club/wolverhampton-wanderers/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Kaartverkoop Wolverhampton Wanderers – Everton: Leden
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:wolves-2027-01-16-lid-0@footballticketscout.com
-DTSTAMP:20260101T000000Z
-DTSTART:20261222T090000Z
-DTEND:20261222T091500Z
-SUMMARY:Kaartverkoop Wolverhampton Wanderers – Burnley: Leden
-DESCRIPTION:Leden. Wolverhampton Wanderers – Burnley (Championship\, zate
- rdag 16 januari 2027 om 13:30). https://footballticketscout.com/club/wolve
- rhampton-wanderers/
-URL:https://footballticketscout.com/club/wolverhampton-wanderers/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Kaartverkoop Wolverhampton Wanderers – Burnley: Leden
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:wolves-2027-01-27-lid-0@footballticketscout.com
 DTSTAMP:20260101T000000Z
 DTSTART:20270105T090000Z

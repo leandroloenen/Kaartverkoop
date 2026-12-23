@@ -18,4 +18,405 @@ DESCRIPTION:Season ticket holders (SCC). Feyenoord – RB Leipzig (Champion
  t.com/en/club/feyenoord/
 URL:https://footballticketscout.com/en/club/feyenoord/
 END:VEVENT
+BEGIN:VEVENT
+UID:feyenoord-2027-02-13-seizoen-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:Ticket sale Feyenoord – N.E.C.: Season ticket holders (SCC)
+DESCRIPTION:Season ticket holders (SCC). Feyenoord – N.E.C. (Eredivisie\,
+  Saturday 13 February 2027 at 16:30). https://footballticketscout.com/en/c
+ lub/feyenoord/
+URL:https://footballticketscout.com/en/club/feyenoord/
+END:VEVENT
+BEGIN:VEVENT
+UID:feyenoord-2027-02-13-seizoen-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270107T090000Z
+DTEND:20270107T091500Z
+SUMMARY:Ticket sale Feyenoord – N.E.C.: Seizoenkaart-/aandeelhouders (max
+ . 1 ticket)
+DESCRIPTION:Seizoenkaart-/aandeelhouders (max. 1 ticket). Feyenoord – N.E
+ .C. (Eredivisie\, Saturday 13 February 2027 at 16:30). https://footballtic
+ ketscout.com/en/club/feyenoord/
+URL:https://footballticketscout.com/en/club/feyenoord/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ticket sale Feyenoord – N.E.C.: Seizoenkaart-/aandeelhouders 
+ (max. 1 ticket)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:feyenoord-2027-02-13-lid-2@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270108T090000Z
+DTEND:20270108T091500Z
+SUMMARY:Ticket sale Feyenoord – N.E.C.: Members of Het Legioen / Junior K
+ ameraadjes (max. 1 ticket)
+DESCRIPTION:Members of Het Legioen / Junior Kameraadjes (max. 1 ticket). Fe
+ yenoord – N.E.C. (Eredivisie\, Saturday 13 February 2027 at 16:30). http
+ s://footballticketscout.com/en/club/feyenoord/
+URL:https://footballticketscout.com/en/club/feyenoord/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ticket sale Feyenoord – N.E.C.: Members of Het Legioen / Juni
+ or Kameraadjes (max. 1 ticket)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:feyenoord-2027-02-13-seizoen-3@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270108T120000Z
+DTEND:20270108T121500Z
+SUMMARY:Ticket sale Feyenoord – N.E.C.: Seizoenkaart-/aandeelhouders (max
+ . 3 tickets)
+DESCRIPTION:Seizoenkaart-/aandeelhouders (max. 3 tickets). Feyenoord – N.
+ E.C. (Eredivisie\, Saturday 13 February 2027 at 16:30). https://footballti
+ cketscout.com/en/club/feyenoord/
+URL:https://footballticketscout.com/en/club/feyenoord/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ticket sale Feyenoord – N.E.C.: Seizoenkaart-/aandeelhouders 
+ (max. 3 tickets)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:feyenoord-2027-02-13-lid-4@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270108T120000Z
+DTEND:20270108T121500Z
+SUMMARY:Ticket sale Feyenoord – N.E.C.: Members of Het Legioen / Junior K
+ ameraadjes (max. 4 tickets)
+DESCRIPTION:Members of Het Legioen / Junior Kameraadjes (max. 4 tickets). F
+ eyenoord – N.E.C. (Eredivisie\, Saturday 13 February 2027 at 16:30). htt
+ ps://footballticketscout.com/en/club/feyenoord/
+URL:https://footballticketscout.com/en/club/feyenoord/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ticket sale Feyenoord – N.E.C.: Members of Het Legioen / Juni
+ or Kameraadjes (max. 4 tickets)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:feyenoord-2027-02-13-vrij-5@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270111T120000Z
+DTEND:20270111T121500Z
+SUMMARY:Ticket sale Feyenoord – N.E.C.: General sale (max. 4 tickets)
+DESCRIPTION:General sale (max. 4 tickets). Feyenoord – N.E.C. (Eredivisie
+ \, Saturday 13 February 2027 at 16:30). https://footballticketscout.com/en
+ /club/feyenoord/
+URL:https://footballticketscout.com/en/club/feyenoord/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ticket sale Feyenoord – N.E.C.: General sale (max. 4 tickets)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:feyenoord-2027-02-20-seizoen-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:Ticket sale Feyenoord – Telstar: Season ticket holders (SCC)
+DESCRIPTION:Season ticket holders (SCC). Feyenoord – Telstar (Eredivisie\
+ , Saturday 20 February 2027 at 18:45). https://footballticketscout.com/en/
+ club/feyenoord/
+URL:https://footballticketscout.com/en/club/feyenoord/
+END:VEVENT
+BEGIN:VEVENT
+UID:feyenoord-2027-02-20-seizoen-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270107T090000Z
+DTEND:20270107T091500Z
+SUMMARY:Ticket sale Feyenoord – Telstar: Seizoenkaart-/aandeelhouders (ma
+ x. 1 ticket)
+DESCRIPTION:Seizoenkaart-/aandeelhouders (max. 1 ticket). Feyenoord – Tel
+ star (Eredivisie\, Saturday 20 February 2027 at 18:45). https://footballti
+ cketscout.com/en/club/feyenoord/
+URL:https://footballticketscout.com/en/club/feyenoord/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ticket sale Feyenoord – Telstar: Seizoenkaart-/aandeelhouders
+  (max. 1 ticket)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:feyenoord-2027-02-20-lid-2@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270108T090000Z
+DTEND:20270108T091500Z
+SUMMARY:Ticket sale Feyenoord – Telstar: Members of Het Legioen / Junior 
+ Kameraadjes (max. 1 ticket)
+DESCRIPTION:Members of Het Legioen / Junior Kameraadjes (max. 1 ticket). Fe
+ yenoord – Telstar (Eredivisie\, Saturday 20 February 2027 at 18:45). htt
+ ps://footballticketscout.com/en/club/feyenoord/
+URL:https://footballticketscout.com/en/club/feyenoord/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ticket sale Feyenoord – Telstar: Members of Het Legioen / Jun
+ ior Kameraadjes (max. 1 ticket)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:feyenoord-2027-02-20-seizoen-3@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270108T120000Z
+DTEND:20270108T121500Z
+SUMMARY:Ticket sale Feyenoord – Telstar: Seizoenkaart-/aandeelhouders (ma
+ x. 3 tickets)
+DESCRIPTION:Seizoenkaart-/aandeelhouders (max. 3 tickets). Feyenoord – Te
+ lstar (Eredivisie\, Saturday 20 February 2027 at 18:45). https://footballt
+ icketscout.com/en/club/feyenoord/
+URL:https://footballticketscout.com/en/club/feyenoord/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ticket sale Feyenoord – Telstar: Seizoenkaart-/aandeelhouders
+  (max. 3 tickets)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:feyenoord-2027-02-20-lid-4@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270108T120000Z
+DTEND:20270108T121500Z
+SUMMARY:Ticket sale Feyenoord – Telstar: Members of Het Legioen / Junior 
+ Kameraadjes (max. 4 tickets)
+DESCRIPTION:Members of Het Legioen / Junior Kameraadjes (max. 4 tickets). F
+ eyenoord – Telstar (Eredivisie\, Saturday 20 February 2027 at 18:45). ht
+ tps://footballticketscout.com/en/club/feyenoord/
+URL:https://footballticketscout.com/en/club/feyenoord/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ticket sale Feyenoord – Telstar: Members of Het Legioen / Jun
+ ior Kameraadjes (max. 4 tickets)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:feyenoord-2027-02-20-vrij-5@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270111T120000Z
+DTEND:20270111T121500Z
+SUMMARY:Ticket sale Feyenoord – Telstar: General sale (max. 4 tickets)
+DESCRIPTION:General sale (max. 4 tickets). Feyenoord – Telstar (Eredivisi
+ e\, Saturday 20 February 2027 at 18:45). https://footballticketscout.com/e
+ n/club/feyenoord/
+URL:https://footballticketscout.com/en/club/feyenoord/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ticket sale Feyenoord – Telstar: General sale (max. 4 tickets
+ )
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:feyenoord-2027-03-06-seizoen-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:Ticket sale Feyenoord – SC Heerenveen: Season ticket holders (SCC
+ )
+DESCRIPTION:Season ticket holders (SCC). Feyenoord – SC Heerenveen (Eredi
+ visie\, Saturday 6 March 2027 at 21:00). https://footballticketscout.com/e
+ n/club/feyenoord/
+URL:https://footballticketscout.com/en/club/feyenoord/
+END:VEVENT
+BEGIN:VEVENT
+UID:feyenoord-2027-03-06-seizoen-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270107T090000Z
+DTEND:20270107T091500Z
+SUMMARY:Ticket sale Feyenoord – SC Heerenveen: Seizoenkaart-/aandeelhoude
+ rs (max. 1 ticket)
+DESCRIPTION:Seizoenkaart-/aandeelhouders (max. 1 ticket). Feyenoord – SC 
+ Heerenveen (Eredivisie\, Saturday 6 March 2027 at 21:00). https://football
+ ticketscout.com/en/club/feyenoord/
+URL:https://footballticketscout.com/en/club/feyenoord/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ticket sale Feyenoord – SC Heerenveen: Seizoenkaart-/aandeelh
+ ouders (max. 1 ticket)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:feyenoord-2027-03-06-lid-2@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270108T090000Z
+DTEND:20270108T091500Z
+SUMMARY:Ticket sale Feyenoord – SC Heerenveen: Members of Het Legioen / J
+ unior Kameraadjes (max. 1 ticket)
+DESCRIPTION:Members of Het Legioen / Junior Kameraadjes (max. 1 ticket). Fe
+ yenoord – SC Heerenveen (Eredivisie\, Saturday 6 March 2027 at 21:00). h
+ ttps://footballticketscout.com/en/club/feyenoord/
+URL:https://footballticketscout.com/en/club/feyenoord/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ticket sale Feyenoord – SC Heerenveen: Members of Het Legioen
+  / Junior Kameraadjes (max. 1 ticket)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:feyenoord-2027-03-06-seizoen-3@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270108T120000Z
+DTEND:20270108T121500Z
+SUMMARY:Ticket sale Feyenoord – SC Heerenveen: Seizoenkaart-/aandeelhoude
+ rs (max. 3 tickets)
+DESCRIPTION:Seizoenkaart-/aandeelhouders (max. 3 tickets). Feyenoord – SC
+  Heerenveen (Eredivisie\, Saturday 6 March 2027 at 21:00). https://footbal
+ lticketscout.com/en/club/feyenoord/
+URL:https://footballticketscout.com/en/club/feyenoord/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ticket sale Feyenoord – SC Heerenveen: Seizoenkaart-/aandeelh
+ ouders (max. 3 tickets)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:feyenoord-2027-03-06-lid-4@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270108T120000Z
+DTEND:20270108T121500Z
+SUMMARY:Ticket sale Feyenoord – SC Heerenveen: Members of Het Legioen / J
+ unior Kameraadjes (max. 4 tickets)
+DESCRIPTION:Members of Het Legioen / Junior Kameraadjes (max. 4 tickets). F
+ eyenoord – SC Heerenveen (Eredivisie\, Saturday 6 March 2027 at 21:00). 
+ https://footballticketscout.com/en/club/feyenoord/
+URL:https://footballticketscout.com/en/club/feyenoord/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ticket sale Feyenoord – SC Heerenveen: Members of Het Legioen
+  / Junior Kameraadjes (max. 4 tickets)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:feyenoord-2027-03-06-vrij-5@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270111T120000Z
+DTEND:20270111T121500Z
+SUMMARY:Ticket sale Feyenoord – SC Heerenveen: General sale (max. 4 ticke
+ ts)
+DESCRIPTION:General sale (max. 4 tickets). Feyenoord – SC Heerenveen (Ere
+ divisie\, Saturday 6 March 2027 at 21:00). https://footballticketscout.com
+ /en/club/feyenoord/
+URL:https://footballticketscout.com/en/club/feyenoord/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ticket sale Feyenoord – SC Heerenveen: General sale (max. 4 t
+ ickets)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:feyenoord-2027-03-21-seizoen-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:Ticket sale Feyenoord – SC Cambuur: Season ticket holders (SCC)
+DESCRIPTION:Season ticket holders (SCC). Feyenoord – SC Cambuur (Eredivis
+ ie\, Sunday 21 March 2027 at 12:15). https://footballticketscout.com/en/cl
+ ub/feyenoord/
+URL:https://footballticketscout.com/en/club/feyenoord/
+END:VEVENT
+BEGIN:VEVENT
+UID:feyenoord-2027-03-21-seizoen-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270107T090000Z
+DTEND:20270107T091500Z
+SUMMARY:Ticket sale Feyenoord – SC Cambuur: Seizoenkaart-/aandeelhouders 
+ (max. 1 ticket)
+DESCRIPTION:Seizoenkaart-/aandeelhouders (max. 1 ticket). Feyenoord – SC 
+ Cambuur (Eredivisie\, Sunday 21 March 2027 at 12:15). https://footballtick
+ etscout.com/en/club/feyenoord/
+URL:https://footballticketscout.com/en/club/feyenoord/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ticket sale Feyenoord – SC Cambuur: Seizoenkaart-/aandeelhoud
+ ers (max. 1 ticket)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:feyenoord-2027-03-21-lid-2@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270108T090000Z
+DTEND:20270108T091500Z
+SUMMARY:Ticket sale Feyenoord – SC Cambuur: Members of Het Legioen / Juni
+ or Kameraadjes (max. 1 ticket)
+DESCRIPTION:Members of Het Legioen / Junior Kameraadjes (max. 1 ticket). Fe
+ yenoord – SC Cambuur (Eredivisie\, Sunday 21 March 2027 at 12:15). https
+ ://footballticketscout.com/en/club/feyenoord/
+URL:https://footballticketscout.com/en/club/feyenoord/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ticket sale Feyenoord – SC Cambuur: Members of Het Legioen / 
+ Junior Kameraadjes (max. 1 ticket)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:feyenoord-2027-03-21-seizoen-3@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270108T120000Z
+DTEND:20270108T121500Z
+SUMMARY:Ticket sale Feyenoord – SC Cambuur: Seizoenkaart-/aandeelhouders 
+ (max. 3 tickets)
+DESCRIPTION:Seizoenkaart-/aandeelhouders (max. 3 tickets). Feyenoord – SC
+  Cambuur (Eredivisie\, Sunday 21 March 2027 at 12:15). https://footballtic
+ ketscout.com/en/club/feyenoord/
+URL:https://footballticketscout.com/en/club/feyenoord/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ticket sale Feyenoord – SC Cambuur: Seizoenkaart-/aandeelhoud
+ ers (max. 3 tickets)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:feyenoord-2027-03-21-lid-4@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270108T120000Z
+DTEND:20270108T121500Z
+SUMMARY:Ticket sale Feyenoord – SC Cambuur: Members of Het Legioen / Juni
+ or Kameraadjes (max. 4 tickets)
+DESCRIPTION:Members of Het Legioen / Junior Kameraadjes (max. 4 tickets). F
+ eyenoord – SC Cambuur (Eredivisie\, Sunday 21 March 2027 at 12:15). http
+ s://footballticketscout.com/en/club/feyenoord/
+URL:https://footballticketscout.com/en/club/feyenoord/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ticket sale Feyenoord – SC Cambuur: Members of Het Legioen / 
+ Junior Kameraadjes (max. 4 tickets)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:feyenoord-2027-03-21-vrij-5@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270111T120000Z
+DTEND:20270111T121500Z
+SUMMARY:Ticket sale Feyenoord – SC Cambuur: General sale (max. 4 tickets)
+DESCRIPTION:General sale (max. 4 tickets). Feyenoord – SC Cambuur (Erediv
+ isie\, Sunday 21 March 2027 at 12:15). https://footballticketscout.com/en/
+ club/feyenoord/
+URL:https://footballticketscout.com/en/club/feyenoord/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ticket sale Feyenoord – SC Cambuur: General sale (max. 4 tick
+ ets)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
 END:VCALENDAR

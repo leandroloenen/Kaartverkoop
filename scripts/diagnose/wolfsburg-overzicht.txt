@@ -122,18 +122,18 @@ https://www.vfl-wolfsburg.de/allgemeines/cookie-richtlinie/
 hoofdpagina: 200 https://shop.vfl-wolfsburg.de/tickets/maenner/ server=Apache/2.4.58 (Ubuntu) cf-ray=nee inhoud=text/html; charset=UTF-8
 eindadres: https://shop.vfl-wolfsburg.de/tickets/maenner/
 titel: Tickets Männer | Wölfeshop
-lengte html: 526539 tekens; frames: 2
+lengte html: 526537 tekens; frames: 2
+xhr/fetch: 204 GET https://shop.vfl-wolfsburg.de/widgets/checkout/info (-)
 xhr/fetch: 200 GET https://cdn.cookielaw.org/consent/1d920f12-0c05-4829-a22d-ba1fd4f12325/1d920f12-0c05-4829-a22d-ba1fd4f12325.json (application/json)
+xhr/fetch: 200 GET https://shop.vfl-wolfsburg.de/widgets/cbax/analytics/visitors/Navigation;205b41050ac24f61b924b2292e752656;1;1 (text/html; charset=UTF-8)
 xhr/fetch: 200 GET https://geolocation.onetrust.com/cookieconsentpub/v1/geo/location (application/json)
+xhr/fetch: 200 GET https://shop.vfl-wolfsburg.de/widgets/cms/navigation/205b41050ac24f61b924b2292e752656/filter?only-aggregations=1&reduce-aggregations=1&slots (application/json)
 xhr/fetch: 200 GET https://cdn.cookielaw.org/consent/1d920f12-0c05-4829-a22d-ba1fd4f12325/a07ed5ee-516d-4ba0-99f2-fa56abc8b74c/de.json (application/json)
 xhr/fetch: 200 GET https://cdn.cookielaw.org/scripttemplates/6.29.0/assets/otCenterRounded.json (application/json)
 xhr/fetch: 200 GET https://cdn.cookielaw.org/scripttemplates/6.29.0/assets/v2/otPcCenter.json (application/json)
 xhr/fetch: 200 GET https://cdn.cookielaw.org/scripttemplates/6.29.0/assets/otCommonStyles.css (text/css)
-xhr/fetch: 204 GET https://shop.vfl-wolfsburg.de/widgets/checkout/info (-)
-xhr/fetch: 200 GET https://shop.vfl-wolfsburg.de/widgets/cbax/analytics/visitors/Navigation;205b41050ac24f61b924b2292e752656;1;1 (text/html; charset=UTF-8)
-xhr/fetch: 200 GET https://shop.vfl-wolfsburg.de/widgets/cms/navigation/205b41050ac24f61b924b2292e752656/filter?only-aggregations=1&reduce-aggregations=1&slots (application/json)
-xhr/fetch: 200 GET https://trck.vfl-wolfsburg.de/trck/etp/?type=beginCheckout&value=beginCheckout&campaign_id=2&language=en-GB&websessionid=6b2a720da8fd1fdcd36 (application/javascript)
+xhr/fetch: 200 GET https://trck.vfl-wolfsburg.de/trck/etp/?type=beginCheckout&value=beginCheckout&campaign_id=2&language=en-GB&websessionid=6b2bbd7a95553d68dd4 (application/javascript)
+xhr/fetch: 204 POST https://bat.bing.com/p/insights/c/f (-)
 xhr/fetch: 200 GET https://trck.vfl-wolfsburg.de/trck/etp/?type=js_error&value=https%3A%2F%2Fshop.vfl-wolfsburg.de%2Ftickets%2Fmaenner%2F&additional={%22messag (application/javascript)
-xhr/fetch: 204 POST https://bat.bing.com/p/insights/c/k (-)
-xhr/fetch: 204 POST https://bat.bing.com/p/insights/c/k (-)
+xhr/fetch: 204 POST https://bat.bing.com/p/insights/c/f (-)
 begin html: <!DOCTYPE html><html lang="de-DE" itemscope="itemscope" itemtype="https://schema.org/WebPage"><head><script async="" src="https://bat.bing.com/p/insights/s/0.8.78"></script><script async="" src="https://bat.bing.com/p/insights/t/187202609"></script><script type="text/javascript"> if (eaTms.consent.statistics || eaTms.consent.vendors.easyM) {     var ezWebanalyticsGetProduct = tryGetProductData();     ezWebanalyticsGetProduct = encodeObjectValues(ezWebanalyticsGetProduct);          if (ezWebanaly

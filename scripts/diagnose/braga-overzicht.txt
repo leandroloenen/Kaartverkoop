@@ -17,6 +17,10 @@ https://www.youtube.com/user/1921scbraga
 https://scbraga.pt/en/ticketing
 https://scbraga.pt/en/matches
 https://scbraga.pt/en/news
+https://scbraga.pt/en/news/bilhetes-or-cs-maritimo-vs-sc-braga-
+https://scbraga.pt/en/news/sc-braga-bate-academico-de-viseu-fc-e-regressa-aos-triunfos-na-liga
+https://scbraga.pt/en/news/sc-braga-perde-diante-do-estrela-da-amadora
+https://scbraga.pt/en/news/jose-violante-representa-o-sc-braga-na-ibercup-convention-2026
 https://scbraga.pt/en/news/transportes-or-sc-braga-vs-academico-de-viseu-fc
 https://scbraga.pt/en/news/linus-kurts:-%22focados-em-dar-continuidade-a-este-momento%22
 https://scbraga.pt/en/news/franclim-carvalho:-%22adversario-dificil-mas-totalmente-focados-em-vencer%22
@@ -25,10 +29,6 @@ https://scbraga.pt/en/news/sc-braga-conquista-oito-trofeus-no-torneio-de-velocid
 https://scbraga.pt/en/news/mariana-machado-triunfa-pela-quarta-vez-consecutiva-na-sao-silvestre
 https://scbraga.pt/en/news/sc-braga-conquista-terceiro-lugar-feminino-no-campeonato-nacional-de-clubes-da-1.a-divisao
 https://scbraga.pt/en/news/gverreiros-vencem-brito-sc-e-cimentam-lideranca-no-campeonato-de-portugal
-https://scbraga.pt/en/news/gverreiras-dominam-em-vila-do-conde
-https://scbraga.pt/en/news/gverreiros-em-acao-frente-a-italia
-https://scbraga.pt/en/news/sub-19-or-gverreiros-empatam-com-o-fc-porto
-https://scbraga.pt/en/news/ricardo-horta-atinge-a-marca-historica-de-500-jogos-pelo-sc-braga
 https://www.solverde.pt/casino
 https://eu.puma.com/
 https://amco.pt/
@@ -54,32 +54,32 @@ https://scbraga.pt/cookies-settings
 hoofdpagina: 200 https://scbraga.pt/en/news server=cloudflare cf-ray=ja inhoud=text/html; charset=utf-8
 eindadres: https://scbraga.pt/en/news
 titel: Latest news | SC Braga
-lengte html: 121448 tekens; frames: 5
-xhr/fetch: 200 POST https://scbraga.pt/cdn-cgi/challenge-platform/h/g/precursor/17ee31ac63b7/0.3843657545500285:1797941419:IjK-QaQCqutRtQnrlUtVc7OLFjwvNwePT8Pkh (application/json; charset=UTF-)
+lengte html: 121406 tekens; frames: 5
+xhr/fetch: 200 POST https://scbraga.pt/cdn-cgi/challenge-platform/h/g/precursor/17ee31ac63b7/0.6129178211337223:1798027841:mywLCdcWsuvqkHawKDEYfZrDlLSz3qcdXPwoQ (application/json; charset=UTF-)
+xhr/fetch: 204 POST https://www.google-analytics.com/g/collect?v=2&tid=G-XZ5MVNRTZE&gtm=45He6ch0h2v9257857408za208zd9257857408xf1&_p=1798029178519&gcs=G100&gcd= (text/plain)
+xhr/fetch: 204 POST https://www.google-analytics.com/g/collect?v=2&tid=G-XZ5MVNRTZE&gtm=45He6ch0h2v9257857408za208zd9257857408xf1&_p=1798029178519&gcs=G100&gcd= (text/plain)
 xhr/fetch: 404 GET https://assets.scbraga.pt/8.9/locales/en-GB/ticketing_event.json (text/html)
-xhr/fetch: 404 GET https://assets.scbraga.pt/8.9/locales/en-GB/events.json (text/html)
-xhr/fetch: 204 POST https://www.google-analytics.com/g/collect?v=2&tid=G-XZ5MVNRTZE&gtm=45He6cg1v9257857408za208zd9257857408xf1&_p=1797944378891&gcs=G100&gcd=13 (text/plain)
-xhr/fetch: 204 POST https://www.google-analytics.com/g/collect?v=2&tid=G-XZ5MVNRTZE&gtm=45He6cg1v9257857408za208zd9257857408xf1&_p=1797944378891&gcs=G100&gcd=13 (text/plain)
-xhr/fetch: 404 GET https://assets.scbraga.pt/8.9/locales/en-GB/profile.json (text/html)
-xhr/fetch: 404 GET https://assets.scbraga.pt/8.9/locales/en-GB/auth_common.json (text/html)
-xhr/fetch: 404 GET https://assets.scbraga.pt/8.9/locales/en-GB/ticketing_accessibility.json (text/html)
-xhr/fetch: 404 GET https://assets.scbraga.pt/8.9/locales/en-GB/auth.json (text/html)
 xhr/fetch: 404 GET https://assets.scbraga.pt/8.9/locales/en-GB/common.json (text/html)
+xhr/fetch: 404 GET https://assets.scbraga.pt/8.9/locales/en-GB/auth.json (text/html)
+xhr/fetch: 404 GET https://assets.scbraga.pt/8.9/locales/en-GB/auth_common.json (text/html)
+xhr/fetch: 404 GET https://assets.scbraga.pt/8.9/locales/en-GB/events.json (text/html)
+xhr/fetch: 404 GET https://assets.scbraga.pt/8.9/locales/en-GB/subscriptions.json (text/html)
 xhr/fetch: 404 GET https://assets.scbraga.pt/8.9/locales/en-GB/ticketing_common.json (text/html)
 xhr/fetch: 404 GET https://assets.scbraga.pt/8.9/locales/en-GB/ui_common.json (text/html)
-xhr/fetch: 404 GET https://assets.scbraga.pt/8.9/locales/en-GB/subscriptions.json (text/html)
-xhr/fetch: 200 GET https://ep1.adtrafficquality.google/getconfig/sodar?sv=200&tid=gda&tv=r20261217&st=env&sjk=4689760903935108 (application/json; charset=UTF-)
+xhr/fetch: 404 GET https://assets.scbraga.pt/8.9/locales/en-GB/profile.json (text/html)
+xhr/fetch: 404 GET https://assets.scbraga.pt/8.9/locales/en-GB/ticketing_accessibility.json (text/html)
 xhr/fetch: 200 GET https://bragaprd.api.useinsider.com/api/info/116.24?pa=shopping-trigger& (application/javascript; charse)
-xhr/fetch: 404 GET https://assets.scbraga.pt/8.9/locales/en-GB/payment_common.json (text/html)
-xhr/fetch: 200 GET https://assets.scbraga.pt/8.9/locales/en/subscriptions.json (application/json)
-xhr/fetch: 200 GET https://assets.scbraga.pt/8.9/locales/en/ui_common.json (application/json)
-xhr/fetch: 200 GET https://assets.scbraga.pt/8.9/locales/en/common.json (application/json)
+xhr/fetch: 200 GET https://ep1.adtrafficquality.google/getconfig/sodar?sv=200&tid=gda&tv=r20261217&st=env&sjk=2042640774069390 (application/json; charset=UTF-)
+xhr/fetch: 200 GET https://segment.api.useinsider.com/v4/segments/1798029178746a1e6b9b1da.619a9aac?partnerid=10015082&fields=15deb9bf6d87e264c854ef9837322387,1 (application/json)
+xhr/fetch: 200 GET https://locationv2.api.useinsider.com/?v=2&pId=10015082& (application/json)
 xhr/fetch: 404 GET https://assets.scbraga.pt/8.9/locales/en-GB/currency_common.json (text/html)
-xhr/fetch: 200 GET https://assets.scbraga.pt/8.9/locales/en/events.json (application/json)
 xhr/fetch: 404 GET https://assets.scbraga.pt/8.9/locales/en-GB/ticketing_booking.json (text/html)
-xhr/fetch: 200 GET https://assets.scbraga.pt/8.9/locales/en/profile.json (application/json)
+xhr/fetch: 404 GET https://assets.scbraga.pt/8.9/locales/en-GB/payment_common.json (text/html)
 xhr/fetch: 404 GET https://assets.scbraga.pt/8.9/locales/en-GB/subscription_common.json (text/html)
-xhr/fetch: 200 GET https://assets.scbraga.pt/8.9/locales/en/auth.json (application/json)
+xhr/fetch: 200 GET https://assets.scbraga.pt/8.9/locales/en/common.json (application/json)
+xhr/fetch: 200 GET https://assets.scbraga.pt/8.9/locales/en/profile.json (application/json)
+xhr/fetch: 200 GET https://assets.scbraga.pt/8.9/locales/en/subscriptions.json (application/json)
+xhr/fetch: 200 GET https://assets.scbraga.pt/8.9/locales/en/events.json (application/json)
 mislukt: https://log.api.useinsider.com/v2/collect?p=eyJyZWYiOiJodHRwczovL3NjYnJhZ2EucHQvZW4vbmV3cyIsInJlZmVyZXIiOiJodHRwczovL3Nj -> net::ERR_BLOCKED_BY_ORB
 console-fout: Failed to load resource: the server responded with a status of 404 ()
 console-fout: Failed to load resource: the server responded with a status of 404 ()

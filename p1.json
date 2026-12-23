@@ -52,10 +52,6 @@
    "camref": "1110l3vRQ2",
    "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fpremier-league%2Farsenal-vs-crystal-palace"
   },
-  "aston-villa|2026-12-30": {
-   "camref": "1110l3vRQ2",
-   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fpremier-league%2Faston-villa-vs-liverpool"
-  },
   "aston-villa|2027-01-16": {
    "camref": "1110l3vRQ2",
    "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fpremier-league%2Faston-villa-vs-manchester-united"
@@ -360,10 +356,6 @@
    "camref": "1110l3vRQ2",
    "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Feredivisie%2Ffeyenoord-vs-psv"
   },
-  "feyenoord|2027-01-23": {
-   "camref": "1110l3vRQ2",
-   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Feredivisie%2Ffeyenoord-vs-pec-zwolle"
-  },
   "feyenoord|2027-01-27": {
    "camref": "1110l3vRQ2",
    "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fchampions-league%2Ffeyenoord-vs-rb-leipzig"
@@ -379,6 +371,10 @@
   "feyenoord|2027-03-06": {
    "camref": "1110l3vRQ2",
    "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Feredivisie%2Ffeyenoord-vs-sc-heerenveen"
+  },
+  "feyenoord|2027-03-21": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Feredivisie%2Ffeyenoord-vs-sc-cambuur"
   },
   "fulham|2026-12-26": {
    "camref": "1110l3vRQ2",
@@ -447,6 +443,10 @@
   "inter|2027-01-23": {
    "camref": "1110l3vRQ2",
    "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fserie-a%2Ffc-internazionale-milano-vs-venezia"
+  },
+  "inter|2027-02-03": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fcoppa-italia%2Ffc-internazionale-milano-vs-bologna"
   },
   "inter|2027-02-07": {
    "camref": "1110l3vRQ2",
@@ -579,6 +579,10 @@
   "liverpool|2027-01-02": {
    "camref": "1110l3vRQ2",
    "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fpremier-league%2Fliverpool-vs-coventry-city"
+  },
+  "liverpool|2027-01-13": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fcarabao-cup%2Fliverpool-vs-crystal-palace"
   },
   "liverpool|2027-01-16": {
    "camref": "1110l3vRQ2",
@@ -832,10 +836,6 @@
    "camref": "1110l3vRQ2",
    "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fligue-1%2Fparis-saint-germain-vs-toulouse"
   },
-  "rcd-espanyol|2027-01-02": {
-   "camref": "1110l3vRQ2",
-   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fla-liga%2Frcd-espanyol-vs-fc-barcelona"
-  },
   "rcd-espanyol|2027-01-10": {
    "camref": "1110l3vRQ2",
    "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fla-liga%2Frcd-espanyol-vs-real-betis"
@@ -1007,10 +1007,6 @@
   "southampton|2027-03-06": {
    "camref": "1110l3vRQ2",
    "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fchampionship%2Fsouthampton-vs-watford"
-  },
-  "sporting|2026-12-22": {
-   "camref": "1110l3vRQ2",
-   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fprimeira-liga%2Fsporting-cp-vs-estoril-praia"
   },
   "sporting|2027-01-02": {
    "camref": "1110l3vRQ2",
@@ -1221,10 +1217,6 @@
   "arsenal|2027-03-03": {
    "camref": "1110l3vRQ2",
    "dest": "https%3A%2F%2Fwww.p1travel.com%2Fnl%2Ffootball%2Fpremier-league%2Farsenal-vs-crystal-palace"
-  },
-  "aston-villa|2026-12-30": {
-   "camref": "1110l3vRQ2",
-   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fnl%2Ffootball%2Fpremier-league%2Faston-villa-vs-liverpool"
   },
   "aston-villa|2027-01-16": {
    "camref": "1110l3vRQ2",
@@ -1530,10 +1522,6 @@
    "camref": "1110l3vRQ2",
    "dest": "https%3A%2F%2Fwww.p1travel.com%2Fnl%2Ffootball%2Feredivisie%2Ffeyenoord-vs-psv"
   },
-  "feyenoord|2027-01-23": {
-   "camref": "1110l3vRQ2",
-   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fnl%2Ffootball%2Feredivisie%2Ffeyenoord-vs-pec-zwolle"
-  },
   "feyenoord|2027-01-27": {
    "camref": "1110l3vRQ2",
    "dest": "https%3A%2F%2Fwww.p1travel.com%2Fnl%2Ffootball%2Fchampions-league%2Ffeyenoord-vs-rb-leipzig"
@@ -1549,6 +1537,10 @@
   "feyenoord|2027-03-06": {
    "camref": "1110l3vRQ2",
    "dest": "https%3A%2F%2Fwww.p1travel.com%2Fnl%2Ffootball%2Feredivisie%2Ffeyenoord-vs-sc-heerenveen"
+  },
+  "feyenoord|2027-03-21": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fnl%2Ffootball%2Feredivisie%2Ffeyenoord-vs-sc-cambuur"
   },
   "fulham|2026-12-26": {
    "camref": "1110l3vRQ2",
@@ -1617,6 +1609,10 @@
   "inter|2027-01-23": {
    "camref": "1110l3vRQ2",
    "dest": "https%3A%2F%2Fwww.p1travel.com%2Fnl%2Ffootball%2Fserie-a%2Ffc-internazionale-milano-vs-venezia"
+  },
+  "inter|2027-02-03": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fnl%2Ffootball%2Fcoppa-italia%2Ffc-internazionale-milano-vs-bologna"
   },
   "inter|2027-02-07": {
    "camref": "1110l3vRQ2",
@@ -1757,6 +1753,10 @@
   "liverpool|2027-01-02": {
    "camref": "1110l3vRQ2",
    "dest": "https%3A%2F%2Fwww.p1travel.com%2Fnl%2Ffootball%2Fpremier-league%2Fliverpool-vs-coventry-city"
+  },
+  "liverpool|2027-01-13": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fnl%2Ffootball%2Fcarabao-cup%2Fliverpool-vs-crystal-palace"
   },
   "liverpool|2027-01-16": {
    "camref": "1110l3vRQ2",
@@ -2018,10 +2018,6 @@
    "camref": "1110l3vRQ2",
    "dest": "https%3A%2F%2Fwww.p1travel.com%2Fnl%2Ffootball%2Fligue-1%2Fparis-saint-germain-vs-toulouse"
   },
-  "rcd-espanyol|2027-01-02": {
-   "camref": "1110l3vRQ2",
-   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fnl%2Ffootball%2Fla-liga%2Frcd-espanyol-vs-fc-barcelona"
-  },
   "rcd-espanyol|2027-01-10": {
    "camref": "1110l3vRQ2",
    "dest": "https%3A%2F%2Fwww.p1travel.com%2Fnl%2Ffootball%2Fla-liga%2Frcd-espanyol-vs-real-betis"
@@ -2193,10 +2189,6 @@
   "southampton|2027-03-06": {
    "camref": "1110l3vRQ2",
    "dest": "https%3A%2F%2Fwww.p1travel.com%2Fnl%2Ffootball%2Fchampionship%2Fsouthampton-vs-watford"
-  },
-  "sporting|2026-12-22": {
-   "camref": "1110l3vRQ2",
-   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fnl%2Ffootball%2Fprimeira-liga%2Fsporting-cp-vs-estoril-praia"
   },
   "sporting|2027-01-02": {
    "camref": "1110l3vRQ2",

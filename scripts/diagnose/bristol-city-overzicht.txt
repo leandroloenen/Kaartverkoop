@@ -83,15 +83,18 @@ https://exactatech.com/
 https://goskippy.com/
 https://www.nuffieldhealth.com/hospitals/bristol
 https://www.thatcherscider.co.uk/
+https://www.bcfc.co.uk/gallery/
+https://www.bcfc.co.uk/gallery/gallery-under-21s-visit-julian-trust-night-shelter/
+https://www.bcfc.co.uk/news/
+https://www.bcfc.co.uk/news/5-junior-tickets-for-stoke/
+https://www.bcfc.co.uk/city-men-news/a-message-to-supporters/
 https://www.bcfc.co.uk/ticket-information/no-pay-on-the-day-at-qpr-2/
 https://www.bcfc.co.uk/match-reports/
 https://www.bcfc.co.uk/match-reports/report-bristol-city-1-4-cardiff-city/
 https://www.bcfc.co.uk/match-reports/report-bristol-city-u21-1-1-cardiff-city-u21-2/
-https://www.bcfc.co.uk/gallery/
 https://www.bcfc.co.uk/gallery/gallery-christmas-signing-session/
 https://www.bcfc.co.uk/ticket-information/sheffield-united-tickets-set-for-priority-sale/
 https://www.bcfc.co.uk/city-men-news/preview-cardiff-city-h-4/
-https://www.bcfc.co.uk/fan-engagement/
 https://www.bcfc.co.uk/fan-engagement/whats-on-cardiff-city-2/
 https://www.bcfc.co.uk/fan-engagement/important-travel-information-cardiff-city/
 https://www.bcfc.co.uk/fan-engagement/city-make-annual-chsw-visit/
@@ -99,15 +102,11 @@ https://www.bcfc.co.uk/gallery/gallery-chsw-visit-2/
 https://www.bcfc.co.uk/gallery/gallery-knight-attends-utilita-kids-cup-final/
 https://www.bcfc.co.uk/city-men-news/smith-to-receive-legacy-cap/
 https://www.bcfc.co.uk/fan-engagement/meet-the-players-at-late-night-shopping/
-https://www.bcfc.co.uk/fan-engagement/gibson-yah-delivers-meals-to-homeless/
-https://www.bcfc.co.uk/gallery/gallery-gibson-yah-makes-food-donation/
-https://www.bcfc.co.uk/fan-engagement/festive-fun-for-severnside-derby/
 https://www.bcfc.co.uk/academy-news
 https://www.bcfc.co.uk/academy-news/williams-joins-yate-town-on-loan/
 https://www.bcfc.co.uk/academy-news/academy-duo-join-brislington-on-loan/
 https://www.bcfc.co.uk/academy-news/sainsbury-joins-evesham-united-on-loan/
 https://www.bcfc.co.uk/academy-news/kalkowski-joins-bristol-manor-farm-on-loan/
-https://www.bcfc.co.uk/academy-news/chick-joins-shepton-mallet-on-loan/
 https://www.bcfc.co.uk/city-women-news
 https://www.bcfc.co.uk/city-women-news/city-women-season-tickets-on-sale/
 https://www.bcfc.co.uk/city-women-news/city-women-season-tickets-set-for-sale/
@@ -118,6 +117,7 @@ https://www.bcfc.co.uk/city-women-news/city-women-confirm-trio-of-departures/
 https://www.bcfc.co.uk/news/two-city-players-shortlisted-for-awards/
 https://www.bcfc.co.uk/news/two-city-players-shortlisted-for-awards-2/
 https://www.bcfc.co.uk/foundation-news
+https://www.bcfc.co.uk/foundation-news/robins-lotto-winners-week-38-2026/
 https://www.bcfc.co.uk/foundation-news/robins-lotto-winners-week-37-2026/
 https://www.bcfc.co.uk/foundation-news/2026-efl-utilita-kids-cup-quarter-final-gallery/
 https://www.bcfc.co.uk/foundation-news/pupils-team-up-against-racism/
@@ -127,26 +127,33 @@ https://www.bcfc.co.uk/foundation-news/pupils-visit-ashton-gate-in-anti-bullying
 hoofdpagina: 200 https://www.bcfc.co.uk/news/ server=nginx cf-ray=nee inhoud=text/html; charset=UTF-8
 eindadres: https://www.bcfc.co.uk/news/
 titel: NEWS - Bristol City FC
-lengte html: 413450 tekens; frames: 2
-xhr/fetch: 200 POST https://pagead2.googlesyndication.com/ccm/collect?rcb=18&frm=0&apvc=1&ae=g&en=page_view&dl=https%3A%2F%2Fwww.bcfc.co.uk%2Fnews&scrsrc=www.go (-)
-xhr/fetch: 204 POST https://www.google-analytics.com/g/collect?v=2&tid=G-7GWFQRY9YY&gtm=45je6cg1v9123157244za20ozb76754462zd76754462xf1&_p=1797944547246&gcs=G10 (text/plain)
+lengte html: 418069 tekens; frames: 3
+xhr/fetch: 200 POST https://pagead2.googlesyndication.com/ccm/collect?rcb=13&frm=0&apvc=1&ae=g&en=page_view&dl=https%3A%2F%2Fwww.bcfc.co.uk%2Fnews&scrsrc=www.go (-)
+xhr/fetch: 200 POST https://api-ro.userway.org/api/v1/tunings/OcOHsebtTs (application/json; charset=utf-)
+xhr/fetch: 200 GET https://cdn.userway.org/widgetapp/2026-12-22-16-36-25/locales/en-US.json (application/json)
+xhr/fetch: 204 POST https://www.google-analytics.com/g/collect?v=2&tid=G-7GWFQRY9YY&gtm=45je6cg1h1v9123157244za20ozb76754462zd76754462xf1&_p=1798029322200&gcs=G (text/plain)
 xhr/fetch: 204 POST https://idb.iubenda.com/csdata?db=hits1 (-)
-xhr/fetch: 200 POST https://a.clarity.ms/collect (text/plain; charset=utf-8)
 xhr/fetch: 204 POST https://px.ads.linkedin.com/wa/?medium=fetch&fmt=g (-)
-xhr/fetch: 204 POST https://a.clarity.ms/collect (-)
-xhr/fetch: 204 POST https://a.clarity.ms/collect (-)
-xhr/fetch: 204 POST https://www.google-analytics.com/g/collect?v=2&tid=G-7GWFQRY9YY&gtm=45je6cg1v9123157244za20gzb76754462zd76754462xf1&_p=1797944547246&gcs=G10 (text/plain)
+xhr/fetch: 200 POST https://u.clarity.ms/collect (text/plain; charset=utf-8)
+xhr/fetch: 204 POST https://u.clarity.ms/collect (-)
+xhr/fetch: 204 POST https://u.clarity.ms/collect (-)
+xhr/fetch: 204 POST https://www.google-analytics.com/g/collect?v=2&tid=G-7GWFQRY9YY&gtm=45je6cg1h1v9123157244za20gzb76754462zd76754462xf1&_p=1798029322200&gcs=G (text/plain)
 mislukt: https://bristolcitypayments.streamamg.com/_resx/js/stream-payments.js?ver=2026.12.10 -> net::ERR_NAME_NOT_RESOLVED
-mislukt: https://cdn.userway.org/widget.js -> net::ERR_ABORTED
 mislukt: https://open.http.mp.streamamg.com/p/3000034/sp/300003400/embedIframeJs/uiconf_id/30031552/partner_id/3000034?ver=2026.1 -> net::ERR_NAME_NOT_RESOLVED
-mislukt: https://www.bcfc.co.uk/wp-content/uploads/2023/12/GoSkippy_WhiteRGB_300PPI-410x112.png -> net::ERR_ABORTED
-mislukt: https://www.bcfc.co.uk/wp-content/uploads/2024/07/Nuffield-Health-In-Bowl-e1719828603636-410x165.png -> net::ERR_ABORTED
+mislukt: https://www.bcfc.co.uk/wp-content/uploads/2026/12/Mega-Menu-%E2%80%93-1-1.png -> net::ERR_ABORTED
+mislukt: https://www.bcfc.co.uk/wp-content/uploads/2026/05/GOTS-NOMINEE-WEB-1-1013x570.png -> net::ERR_ABORTED
+mislukt: https://www.bcfc.co.uk/wp-content/uploads/2026/12/Robins-Lotto-Winners-1013x570.png -> net::ERR_ABORTED
+mislukt: https://www.bcfc.co.uk/wp-content/uploads/2026/12/3737-1013x570.png -> net::ERR_ABORTED
+mislukt: https://www.bcfc.co.uk/wp-content/uploads/2026/12/EFLKidsCupQrt_0-21-855x570.png -> net::ERR_ABORTED
+mislukt: https://www.bcfc.co.uk/wp-content/uploads/2025/11/AntiBullingWeek_0-7-855x570.png -> net::ERR_ABORTED
 mislukt: https://cmp.quantcast.com/choice/62UPZWqnvp1r_/www.bcfc.co.uk/choice.js?tag_version=V2 -> net::ERR_NAME_NOT_RESOLVED
+mislukt: https://connect.facebook.net//log/error?p=pixel&sl=2&v=2.9.451&e=%5BMeta%20pixel%5D%20Bot%20traffic%20detected%20and%20b -> net::ERR_BLOCKED_BY_ORB
 console-fout: Failed to load resource: net::ERR_NAME_NOT_RESOLVED
-console-fout: Failed to load resource: the server responded with a status of 403 ()
 console-fout: Failed to load resource: net::ERR_NAME_NOT_RESOLVED
 console-fout: [GPT] Error in googletag.defineSlot: Cannot create slot /196880958/BIGLEADER. Div element "Big-Leader_block-advert-block_c2946d364840702fa6765ef21bb38
 console-fout: Exception in queued GPT command TypeError: Cannot read properties of null (reading 'defineSizeMapping')
-    at https://www.bcfc.co.uk/news/:3145:45
+    at https://www.bcfc.co.uk/news/:3149:45
   
-begin html: <!DOCTYPE html><html lang="en-ZA"><head><script type="text/javascript" async="" src="https://analytics.tiktok.com/i18n/pixel/static/identify_acc0a459.js"></script><script type="text/javascript" async="" src="https://analytics.tiktok.com/i18n/pixel/static/main.MWRmN2RiOGY1OQ.js" data-id="D51SPCBC77U2LK24DF50"></script><script type="text/javascript" async="" src="https://www.googletagmanager.com/gtag/destination?id=DC-11438907&amp;cx=c&amp;gtm=4e6cg1"></script><script async="" src="https://scripts
+console-fout: [GPT] Exception in googletag.cmd function: TypeError: Cannot read properties of null (reading 'defineSizeMapping').
+https://goo.gle/gpt-message#30
+begin html: <!DOCTYPE html><html lang="en-ZA" data-uw-w-loader=""><head><script type="text/javascript" async="" src="https://analytics.tiktok.com/i18n/pixel/static/identify_acc0a459.js"></script><script type="text/javascript" async="" src="https://analytics.tiktok.com/i18n/pixel/static/main.MWRmN2RiOGY1OQ.js" data-id="D51SPCBC77U2LK24DF50"></script><script type="text/javascript" async="" src="https://www.googletagmanager.com/gtag/destination?id=DC-11438907&amp;cx=c&amp;gtm=4e6cg1h1"></script><script async="

@@ -1,4 +1,12 @@
 ADRES: https://www.az.nl/wedstrijden/tickets
 
 The request is blocked.
-20261204T131552Z-165649489d9gc7l8hC1BL193bc00000032ng000000003hvm
+20261223T120802Z-159c9f4f86b844mqhC1YVRwwq4000000022000000000cud8
+----- NETWERKDIAGNOSE -----
+hoofdpagina: 403 https://www.az.nl/wedstrijden/tickets server=- cf-ray=nee inhoud=text/html
+eindadres: https://www.az.nl/wedstrijden/tickets
+titel: Service unavailable
+lengte html: 1479 tekens; frames: 1
+xhr/fetch: geen
+console-fout: Failed to load resource: the server responded with a status of 403 ()
+begin html: <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd"><html xmlns="http://www.w3.org/1999/xhtml"><head>     <meta content="text/html; charset=utf-8" http-equiv="content-type">     <style type="text/css">         body {             font-family: Arial;             margin-left: 40px;         }          img {             border: 0 none;         }          #content {             margin-left: auto;             margin-right: auto       
