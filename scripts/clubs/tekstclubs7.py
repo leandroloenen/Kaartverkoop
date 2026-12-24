@@ -351,8 +351,8 @@ def haal_como(pagina, test, sleutel="como"):
     if (test and not testmap) or not uit:
         return uit
     try:
-        paginas = t.haal_paginas("https://comofootball.com/en/fixtures-and-results/", r"/match-detail/como-vs-[a-z0-9-]+/?$", 14, testmap,
-                                 tekst_patroon=r"como-vs-[a-z0-9-]+?-[a-z]{3}-\d{1,2}-\d{4}", tekst_basis="https://comofootball.com/match-detail/")  # de lijst komt uit een achtergrondverzoek (api/fixtures)
+        paginas = t.haal_paginas("https://comofootball.com/en/fixtures-and-results/", r"/match-detail/como-vs-[a-z0-9-]+-(?:%d|%d)/?$" % (datetime.now().year, datetime.now().year + 1), 14, testmap,
+                                 tekst_patroon=r"como-vs-[a-z0-9-]+?-[a-z]{3}-\d{1,2}-(?:%d|%d)" % (datetime.now().year, datetime.now().year + 1), tekst_basis="https://comofootball.com/match-detail/")  # de lijst komt uit een achtergrondverzoek (api/fixtures)
     except Exception as e:  # noqa: BLE001
         print(f"    let op (como): wedstrijdpagina's overgeslagen: {str(e).splitlines()[0][:120]}")
         return uit
