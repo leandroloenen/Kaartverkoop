@@ -605,7 +605,7 @@ def haal_wrexham(pagina, test, sleutel="wrexham"):
 
 
 # ---------------------------------------------------------------- Derby ('TICKETS: X (H)', 'Match Date' en 'Competition')
-DE_TITEL = re.compile(r"^TICKETS:\s*(.+?)\s*\(H\)\s*$", re.M)
+DE_TITEL = re.compile(r"^TICKETS:\s*(.+?)\s*\(H\)[^\n]*$", re.M)
 DE_DATUM = re.compile(r"(\d{1,2})" + ORD + r"\s+(" + MND + r")\s+(\d{4}),?\s*(\d{1,2})(?:[.:](\d{2}))?\s*(am|pm)", re.I)
 
 
@@ -627,7 +627,7 @@ def parse_derby(tekst, club="derby", bron=""):
 
 
 def haal_derby(pagina, test, sleutel="derby"):
-    return _lees(sleutel, pagina, r"/news/\d{4}/\d+/tickets-[a-z0-9-]+-h$", parse_derby, "DERBY")
+    return _lees(sleutel, pagina, r"/news/\d{4}/\d+/tickets-[a-z0-9-]+-h(?:-\d+)?$", parse_derby, "DERBY")
 
 
 # ---------------------------------------------------------------- Charlton ('... home fixture against X on Saturday, December 26th (3pm GMT) ...')
