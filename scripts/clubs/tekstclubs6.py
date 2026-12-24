@@ -194,8 +194,9 @@ def parse_parma(tekst, club="parma", bron=""):
 # Parma: een bericht per thuiswedstrijd ("serie-a-enilive-parma-torino-info-prevendita-biglietti") met de start van de verkoop
 PA_ART_WED = re.compile(r"partita Parma\s*[-–]\s*([A-Za-zÀ-ÿ .'’]+?),[^()]*\(\w+\s+(\d{1,2})\s+([a-zà]+),\s*ore\s+(\d{1,2}):(\d{2})\)", re.I)
 PA_ART_DATUM = re.compile(r"^Parma,\s+\d{1,2}\s+[a-zà]+\s+(\d{4})", re.I | re.M)
-PA_ART_START = re.compile(r"\bDa\s+(?:\w+\s+)?(\d{1,2})\s+([a-zà]+)(?:\s+(?:alle\s+)?ore\s+(\d{1,2})[:.](\d{2}))?,?\s+la vendita dei biglietti", re.I)
+PA_ART_START = re.compile(r"\bDa\s+(?:\w+\s+)?(\d{1,2})\s+([a-zà]+)(?:,?\s+(?:a partire\s+)?(?:dalle\s+|alle\s+)?ore\s+(\d{1,2})[:.](\d{2}))?,?\s+la vendita dei biglietti", re.I)
 PA_ART_START2 = re.compile(r"vendita dei biglietti[^.]{0,200}?(?:è cominciata|è iniziata|parte|partirà)\s+(?:\w+\s+)?(\d{1,2})\s+([a-zà]+)(?:\s+(?:alle\s+)?ore\s+(\d{1,2})[:.](\d{2}))?", re.I)
+PA_ART_FASE = re.compile(r"FASE\s*(\d)\s*\|\s*[“\"]?([^\n”\"]+?)[”\"]?\s*\n+\s*Dalle ore (\d{1,2})[:.](\d{2})(?:\s+alle ore \d{1,2}[:.]\d{2})?\s+di\s+\w+\s+(\d{1,2})\s+([a-zà]+)", re.I)
 PA_ART_ORA = re.compile(r"(?:dalle|alle)\s+ore\s+(\d{1,2})[:.](\d{2})", re.I)
 
 
@@ -217,6 +218,24 @@ def parse_parma_artikel(tekst):
         start = f"{jaar_s:04d}-{ms:02d}-{int(st.group(1)):02d}"
     else:
         start = f"{jaar_s:04d}-{ms:02d}-{int(st.group(1)):02d}T{uur:02d}:{mi:02d}"
+    fases = []
+    for f in PA_ART_FASE.finditer(tekst):  # bericht met meerdere fases (abbonati, Tardini Card, bankklanten, vrije verkoop)
+        mf = MAANDEN_IT.get(f.group(6).lower())
+        if not mf:
+            continue
+        jf = aftrap.year if mf <= mw else aftrap.year - 1
+        mom = f"{jf:04d}-{mf:02d}-{int(f.group(5)):02d}T{int(f.group(3)):02d}:{f.group(4)}"
+        naam = f.group(2).upper()
+        if "LIBERA" in naam:
+            fases.append(["vrij", mom, "Vrije verkoop (Vivaticket)"])
+        elif "ABBONATI" in naam:
+            fases.append(["seizoen", mom, "Seizoenkaarthouders (abbonati)"])
+        elif "TARDINI" in naam:
+            fases.append(["clubkaart", mom, "Tardini Card-houders (geen seizoenkaart)"])
+        elif "CR" in naam and "AGRICOLE" in naam:
+            fases.append(["lid", mom, "Klanten van Crédit Agricole (via de bank-app)"])
+    if fases:
+        return t.mooie_naam(w.group(1).strip()), aftrap.strftime("%Y-%m-%d"), fases
     return t.mooie_naam(w.group(1).strip()), aftrap.strftime("%Y-%m-%d"), [["vrij", start, "Vrije verkoop (Vivaticket)"]]
 
 
