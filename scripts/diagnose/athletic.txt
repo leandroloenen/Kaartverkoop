@@ -5,22 +5,22 @@ Beveiliging wordt geverifieerd
 
 Deze website gebruikt een beveiligingsservice om zich te beschermen tegen schadelijke bots. Deze pagina wordt weergegeven terwijl de website controleert of u geen bot bent.
 
-Ray ID: a6e76fb8eda6c895
+Ray ID: a6efbaea2a25b642
 Prestaties en beveiliging door Cloudflare
 Privacy
 ----- NETWERKDIAGNOSE -----
 hoofdpagina: 307 https://www.athletic-club.eus/club-athletic/noticias/2026/11/26/club-athletic-entradas-para-el-athletic-club-real-betis- server=- cf-ray=nee inhoud=-
 eindadres: https://www.athletic-club.eus/club-athletic/noticias/2026/11/26/club-athletic-entradas-para-el-athletic-club-real-betis-j17-laliga/
 titel: Even geduld...
-lengte html: 45554 tekens; frames: 2
-xhr/fetch: 200 POST https://www.athletic-club.eus/cdn-cgi/challenge-platform/h/g/fo/360596948:1798027835:QLz9vUjH1YFnqlQxVkckCYlKg99DSVM4Zdy0z7xbrD4/a6e76fb8eda (text/plain; charset=UTF-8)
-xhr/fetch: 200 POST https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/fo/347271440:1798027837:k--egs1HnVDFFw9qxss5aBL0IrPfYx54l_QiMh-yH5A/a6e76fb (text/plain; charset=UTF-8)
-xhr/fetch: 401 GET https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/pat/a6e76fbaf99a2095/1798029644425/277ec0d9a63356d6e32703a341ca86352a6e1e1c (text/plain; charset=utf-8)
-xhr/fetch: 200 POST https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/fo/347271440:1798027837:k--egs1HnVDFFw9qxss5aBL0IrPfYx54l_QiMh-yH5A/a6e76fb (text/plain; charset=UTF-8)
-mislukt: https://brunhild.challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/i/a6e76fbaf99a2095/CiPFWUNBNXQvXRwYcmQGfcTpE_Y -> net::ERR_NAME_NOT_RESOLVED
+lengte html: 45556 tekens; frames: 2
+xhr/fetch: 200 POST https://www.athletic-club.eus/cdn-cgi/challenge-platform/h/g/fo/4089891709:1798114212:HqTimInCBmIr_RWA2aS8OY45P4E36XAzH2xGHucaW6s/a6efbaea2a (text/plain; charset=UTF-8)
+xhr/fetch: 200 POST https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/fo/3516061464:1798114215:3Q03-i3kXkq8wKMFCXduhHndvawi5IESEUUcwKItMLE/a6efba (text/plain; charset=UTF-8)
+xhr/fetch: 401 GET https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/pat/a6efbaec4abee5c0/1798116610424/08b0c2a6b608088d80682dbbabb3bc3898caa3c6 (text/plain; charset=utf-8)
+xhr/fetch: 200 POST https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/fo/3516061464:1798114215:3Q03-i3kXkq8wKMFCXduhHndvawi5IESEUUcwKItMLE/a6efba (text/plain; charset=UTF-8)
+mislukt: https://brunhild.challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/i/a6efbaec4abee5c0/CpABq8uLDCZS-WwAGrafcrEwkOP -> net::ERR_NAME_NOT_RESOLVED
 console-fout: Failed to load resource: the server responded with a status of 403 ()
 console-fout: Failed to load resource: the server responded with a status of 403 ()
 console-fout: %c%d font-size:0;color:transparent NaN
 console-fout: %c%d font-size:0;color:transparent NaN
 console-fout: %c%o font-size:0;color:transparent {}
-begin html: <!DOCTYPE html><html lang="nl-nl" dir="ltr"><head><title>Even geduld...</title><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><meta http-equiv="X-UA-Compatible" content="IE=Edge"><meta name="robots" content="noindex,nofollow"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="content-security-policy" content="default-src 'none'; script-src 'nonce-j7K5aJaijOLwK0CmwPTuCB' 'unsafe-eval' https://challenges.cloudflare.com; script-src-attr 'none'; 
+begin html: <!DOCTYPE html><html lang="nl-nl" dir="ltr"><head><title>Even geduld...</title><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><meta http-equiv="X-UA-Compatible" content="IE=Edge"><meta name="robots" content="noindex,nofollow"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="content-security-policy" content="default-src 'none'; script-src 'nonce-EHrSUogWpopcCfwo7zWSHV' 'unsafe-eval' https://challenges.cloudflare.com; script-src-attr 'none'; 

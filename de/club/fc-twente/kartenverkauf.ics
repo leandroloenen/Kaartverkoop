@@ -8,24 +8,6 @@ X-WR-TIMEZONE:Europe/Amsterdam
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:twente-2027-02-05-clubkaart-0@footballticketscout.com
-DTSTAMP:20260101T000000Z
-DTSTART:20261223T080000Z
-DTEND:20261223T081500Z
-SUMMARY:Kartenverkauf FC Twente – Sparta Rotterdam: Inhaber der (Dauer-)V
- ereinskarte
-DESCRIPTION:Inhaber der (Dauer-)Vereinskarte. FC Twente – Sparta Rotterda
- m (Eredivisie\, Freitag 5 Februar 2027 um 18:45). https://footballticketsc
- out.com/de/club/fc-twente/
-URL:https://footballticketscout.com/de/club/fc-twente/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Kartenverkauf FC Twente – Sparta Rotterdam: Inhaber der (Daue
- r-)Vereinskarte
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:twente-2027-02-20-clubkaart-0@footballticketscout.com
 DTSTAMP:20260101T000000Z
 DTSTART:20270112T080000Z

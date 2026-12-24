@@ -8,23 +8,6 @@ X-WR-TIMEZONE:Europe/Amsterdam
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:heerenveen-2027-01-13-seizoen-0@footballticketscout.com
-DTSTAMP:20260101T000000Z
-DTSTART:20261223T080000Z
-DTEND:20261223T081500Z
-SUMMARY:Kaartverkoop SC Heerenveen – N.E.C.: Seizoenkaarthouders (SCC)
-DESCRIPTION:Seizoenkaarthouders (SCC). SC Heerenveen – N.E.C. (KNVB Beker
- \, woensdag 13 januari 2027 om 20:00). https://footballticketscout.com/clu
- b/sc-heerenveen/
-URL:https://footballticketscout.com/club/sc-heerenveen/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Kaartverkoop SC Heerenveen – N.E.C.: Seizoenkaarthouders (SCC
- )
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:heerenveen-2027-01-31-seizoen-0@footballticketscout.com
 DTSTAMP:20260101T000000Z
 DTSTART:20270108T120000Z

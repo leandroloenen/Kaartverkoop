@@ -25,4 +25,21 @@ DESCRIPTION:Kartenverkauf Hamburger SV – Borussia Dortmund: Mitglieder-Vo
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
+BEGIN:VEVENT
+UID:hsv-2027-02-06-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270105T090000Z
+DTEND:20270105T091500Z
+SUMMARY:Kartenverkauf Hamburger SV – RB Leipzig: Mitglieder-Vorverkauf
+DESCRIPTION:Mitglieder-Vorverkauf. Hamburger SV – RB Leipzig (Bundesliga\
+ , Samstag 6 Februar 2027 um 18:30). https://footballticketscout.com/de/clu
+ b/hamburger-sv/
+URL:https://footballticketscout.com/de/club/hamburger-sv/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kartenverkauf Hamburger SV – RB Leipzig: Mitglieder-Vorverkau
+ f
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
 END:VCALENDAR

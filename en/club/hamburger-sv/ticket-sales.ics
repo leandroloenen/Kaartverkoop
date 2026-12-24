@@ -24,4 +24,20 @@ DESCRIPTION:Ticket sale Hamburger SV – Borussia Dortmund: Members' presal
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
+BEGIN:VEVENT
+UID:hsv-2027-02-06-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270105T090000Z
+DTEND:20270105T091500Z
+SUMMARY:Ticket sale Hamburger SV – RB Leipzig: Members' presale
+DESCRIPTION:Members' presale. Hamburger SV – RB Leipzig (Bundesliga\, Sat
+ urday 6 February 2027 at 18:30). https://footballticketscout.com/en/club/h
+ amburger-sv/
+URL:https://footballticketscout.com/en/club/hamburger-sv/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ticket sale Hamburger SV – RB Leipzig: Members' presale
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
 END:VCALENDAR

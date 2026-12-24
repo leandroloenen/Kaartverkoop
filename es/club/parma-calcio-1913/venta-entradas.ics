@@ -7,4 +7,58 @@ X-WR-CALNAME:Venta de entradas Parma Calcio 1913
 X-WR-TIMEZONE:Europe/Amsterdam
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:parma-2027-01-15-clubkaart-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20261231T100000Z
+DTEND:20261231T101500Z
+SUMMARY:Venta de entradas Parma Calcio 1913 – Internazionale: Tardini Car
+ d holders (non-abonados)
+DESCRIPTION:Tardini Card holders (non-abonados). Parma Calcio 1913 – Inte
+ rnazionale (Serie A\, viernes 15 enero 2027 a las 18:30). https://football
+ ticketscout.com/es/club/parma-calcio-1913/
+URL:https://footballticketscout.com/es/club/parma-calcio-1913/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Venta de entradas Parma Calcio 1913 – Internazionale: Tardini
+  Card holders (non-abonados)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:parma-2027-01-15-lid-2@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270107T100000Z
+DTEND:20270107T101500Z
+SUMMARY:Venta de entradas Parma Calcio 1913 – Internazionale: Klanten van
+  Crédit Agricole (via de bank-app)
+DESCRIPTION:Klanten van Crédit Agricole (via de bank-app). Parma Calcio 19
+ 13 – Internazionale (Serie A\, viernes 15 enero 2027 a las 18:30). https
+ ://footballticketscout.com/es/club/parma-calcio-1913/
+URL:https://footballticketscout.com/es/club/parma-calcio-1913/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Venta de entradas Parma Calcio 1913 – Internazionale: Klanten
+  van Crédit Agricole (via de bank-app)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:parma-2027-01-15-vrij-3@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270108T100000Z
+DTEND:20270108T101500Z
+SUMMARY:Venta de entradas Parma Calcio 1913 – Internazionale: Venta gener
+ al (Vivaticket)
+DESCRIPTION:Venta general (Vivaticket). Parma Calcio 1913 – Internazional
+ e (Serie A\, viernes 15 enero 2027 a las 18:30). https://footballticketsco
+ ut.com/es/club/parma-calcio-1913/
+URL:https://footballticketscout.com/es/club/parma-calcio-1913/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Venta de entradas Parma Calcio 1913 – Internazionale: Venta g
+ eneral (Vivaticket)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
 END:VCALENDAR

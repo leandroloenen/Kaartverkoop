@@ -8,22 +8,6 @@ X-WR-TIMEZONE:Europe/Amsterdam
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:sunderland-2027-01-24-vrij-2@footballticketscout.com
-DTSTAMP:20260101T000000Z
-DTSTART:20261222T150000Z
-DTEND:20261222T151500Z
-SUMMARY:Kaartverkoop Sunderland – Coventry City: Vrije verkoop
-DESCRIPTION:Vrije verkoop. Sunderland – Coventry City (Premier League\, z
- ondag 24 januari 2027 om 15:00). https://footballticketscout.com/club/sund
- erland/
-URL:https://footballticketscout.com/club/sunderland/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Kaartverkoop Sunderland – Coventry City: Vrije verkoop
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:sunderland-2027-01-28-vrij-1@footballticketscout.com
 DTSTAMP:20260101T000000Z
 DTSTART:20270108T150000Z

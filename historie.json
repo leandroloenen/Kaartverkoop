@@ -2037,6 +2037,15 @@
 "fases": [],
 "tegen": "Lincoln City"
 },
+"derby|2026-12-29|Sheffield United": {
+"aftrap": "2026-12-29T20:45",
+"club": "derby",
+"comp": "Championship",
+"eerst_gezien": "2026-12-24",
+"eerst_nu": "2026-12-24",
+"fases": [],
+"tegen": "Sheffield United"
+},
 "elche|2026-12-11|Sevilla FC": {
 "aftrap": "2026-12-11T21:00",
 "club": "elche",
@@ -3707,6 +3716,21 @@
 ]
 ],
 "tegen": "Borussia Dortmund"
+},
+"hsv|2027-02-06|RB Leipzig": {
+"aftrap": "2027-02-06T18:30",
+"club": "hsv",
+"comp": "Bundesliga",
+"eerst_gezien": "2026-12-24",
+"eerst_nu": null,
+"fases": [
+[
+"lid",
+"2027-01-05T10:00",
+"Ledenvoorverkoop"
+]
+],
+"tegen": "RB Leipzig"
 },
 "hull-city|2026-12-14|Home Mkm Stadium Hull City 2 Tottenham Hotspur 0 Spurs Are Coming To The Mkm Stadium! The Tigers Are Set For Another Huge Premier League Occasion As Tottenham Hotspur Head To East Yorkshire On Monday 14 December, With Hull City Ready To Take On The North London Side Under The Lights At The Mkm Stadium. Tickets For The Fixture Will Go On Sale From Tuesday 3 November At 9:30Am, With The Match Designated As A Category A Fixture. Supporters Looking To Get Behind Sergej Jakirović'S Side Can Secure Their Seats, With Tickets Exclusively Available To Supporters Who Hold A 2026/27 Membership, Or Those Who Purchased Tickets For Any Hull City": {
 "aftrap": "2026-12-14T21:00",
@@ -5614,6 +5638,51 @@
 "fases": [],
 "tegen": "Villarreal CF"
 },
+"parma|2027-01-10|Venezia": {
+"aftrap": "2027-01-10T15:00",
+"club": "parma",
+"comp": "Serie A",
+"eerst_gezien": "2026-12-24",
+"eerst_nu": null,
+"fases": [
+[
+"vrij",
+"2026-12-22T11:00",
+"Vrije verkoop (Vivaticket)"
+]
+],
+"tegen": "Venezia"
+},
+"parma|2027-01-15|Internazionale": {
+"aftrap": "2027-01-15T18:30",
+"club": "parma",
+"comp": "Serie A",
+"eerst_gezien": "2026-12-24",
+"eerst_nu": null,
+"fases": [
+[
+"seizoen",
+"2026-12-23T11:00",
+"Seizoenkaarthouders (abbonati)"
+],
+[
+"clubkaart",
+"2026-12-31T11:00",
+"Tardini Card-houders (geen seizoenkaart)"
+],
+[
+"lid",
+"2027-01-07T11:00",
+"Klanten van Crédit Agricole (via de bank-app)"
+],
+[
+"vrij",
+"2027-01-08T11:00",
+"Vrije verkoop (Vivaticket)"
+]
+],
+"tegen": "Internazionale"
+},
 "pec|2026-12-12|Excelsior": {
 "aftrap": "2026-12-12T21:00",
 "club": "pec",
@@ -6345,6 +6414,15 @@
 "eerst_nu": "2026-12-10",
 "fases": [],
 "tegen": "Gd Estoril Praia"
+},
+"sporting|2026-12-30|Cd Santa Clara": {
+"aftrap": "2026-12-30T21:30",
+"club": "sporting",
+"comp": "Primeira Liga",
+"eerst_gezien": "2026-12-24",
+"eerst_nu": "2026-12-24",
+"fases": [],
+"tegen": "Cd Santa Clara"
 },
 "sporting|2027-01-02|Cd Santa Clara": {
 "aftrap": "2027-01-02T21:30",
@@ -7783,6 +7861,15 @@
 "eerst_nu": "2026-12-04",
 "fases": [],
 "tegen": "Deportivo Alavés"
+},
+"villarreal|2027-01-27|Manchester United": {
+"aftrap": "2027-01-27T21:00",
+"club": "villarreal",
+"comp": "Champions League",
+"eerst_gezien": "2026-12-24",
+"eerst_nu": "2026-12-24",
+"fases": [],
+"tegen": "Manchester United"
 },
 "villarreal|2027-01-31|Racing": {
 "aftrap": "2027-01-31",

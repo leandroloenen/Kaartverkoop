@@ -9,15 +9,15 @@ https://www.cloudflare.com/privacypolicy/
 hoofdpagina: 307 https://www.athletic-club.eus/club-athletic/noticias server=- cf-ray=nee inhoud=-
 eindadres: https://www.athletic-club.eus/club-athletic/noticias
 titel: Just a moment...
-lengte html: 45196 tekens; frames: 2
-xhr/fetch: 200 POST https://www.athletic-club.eus/cdn-cgi/challenge-platform/h/g/fo/360596948:1798027835:QLz9vUjH1YFnqlQxVkckCYlKg99DSVM4Zdy0z7xbrD4/a6e76f419e4 (text/plain; charset=UTF-8)
-xhr/fetch: 200 POST https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/fo/347271440:1798027837:k--egs1HnVDFFw9qxss5aBL0IrPfYx54l_QiMh-yH5A/a6e76f4 (text/plain; charset=UTF-8)
-xhr/fetch: 401 GET https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/pat/a6e76f44198d5ed8/1798029625416/41b556530b231c80a37071ec82a9dc8607e1e844 (text/plain; charset=utf-8)
-xhr/fetch: 200 POST https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/fo/347271440:1798027837:k--egs1HnVDFFw9qxss5aBL0IrPfYx54l_QiMh-yH5A/a6e76f4 (text/plain; charset=UTF-8)
-mislukt: https://brunhild.challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/i/a6e76f44198d5ed8/CuKhCdBigUugZiZ8LsaMF9q_-cx -> net::ERR_NAME_NOT_RESOLVED
+lengte html: 45209 tekens; frames: 2
+xhr/fetch: 200 POST https://www.athletic-club.eus/cdn-cgi/challenge-platform/h/g/fo/4089891709:1798114212:HqTimInCBmIr_RWA2aS8OY45P4E36XAzH2xGHucaW6s/a6efba730b (text/plain; charset=UTF-8)
+xhr/fetch: 200 POST https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/fo/3516061464:1798114215:3Q03-i3kXkq8wKMFCXduhHndvawi5IESEUUcwKItMLE/a6efba (text/plain; charset=UTF-8)
+xhr/fetch: 401 GET https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/pat/a6efba758e520ba9/1798116591224/a29d4a95ae7642d62deaa7c3947e3e6d9b442d39 (text/plain; charset=utf-8)
+xhr/fetch: 200 POST https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/fo/3516061464:1798114215:3Q03-i3kXkq8wKMFCXduhHndvawi5IESEUUcwKItMLE/a6efba (text/plain; charset=UTF-8)
+mislukt: https://brunhild.challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/i/a6efba758e520ba9/CmKN3Teanw8WlFJiZ2IZmylCntb -> net::ERR_NAME_NOT_RESOLVED
 console-fout: Failed to load resource: the server responded with a status of 403 ()
 console-fout: Failed to load resource: the server responded with a status of 403 ()
 console-fout: %c%d font-size:0;color:transparent NaN
 console-fout: %c%d font-size:0;color:transparent NaN
 console-fout: %c%o font-size:0;color:transparent {}
-begin html: <!DOCTYPE html><html lang="en-us" dir="ltr"><head><title>Just a moment...</title><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><meta http-equiv="X-UA-Compatible" content="IE=Edge"><meta name="robots" content="noindex,nofollow"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="content-security-policy" content="default-src 'none'; script-src 'nonce-BeKakoec7wwpU5YoaswnZf' 'unsafe-eval' https://challenges.cloudflare.com; script-src-attr 'none'
+begin html: <!DOCTYPE html><html lang="en-us" dir="ltr"><head><title>Just a moment...</title><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><meta http-equiv="X-UA-Compatible" content="IE=Edge"><meta name="robots" content="noindex,nofollow"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="content-security-policy" content="default-src 'none'; script-src 'nonce-qOSzptddabizSiOIPjVg0M' 'unsafe-eval' https://challenges.cloudflare.com; script-src-attr 'none'

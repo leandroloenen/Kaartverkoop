@@ -7,22 +7,4 @@ X-WR-CALNAME:Kartenverkauf Nottingham Forest
 X-WR-TIMEZONE:Europe/Amsterdam
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
-BEGIN:VEVENT
-UID:forest-2027-01-24-lid-2@footballticketscout.com
-DTSTAMP:20260101T000000Z
-DTSTART:20261223T100000Z
-DTEND:20261223T101500Z
-SUMMARY:Kartenverkauf Nottingham Forest – AFC Bournemouth: MyForest Core 
- Mitglieder\, Junior Reds\, International Reds
-DESCRIPTION:MyForest Core Mitglieder\, Junior Reds\, International Reds. No
- ttingham Forest – AFC Bournemouth (Premier League\, Sonntag 24 Januar 20
- 27 um 15:00). https://footballticketscout.com/de/club/nottingham-forest/
-URL:https://footballticketscout.com/de/club/nottingham-forest/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Kartenverkauf Nottingham Forest – AFC Bournemouth: MyForest C
- ore Mitglieder\, Junior Reds\, International Reds
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
 END:VCALENDAR

@@ -8,24 +8,6 @@ X-WR-TIMEZONE:Europe/Amsterdam
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:twente-2027-02-05-clubkaart-0@footballticketscout.com
-DTSTAMP:20260101T000000Z
-DTSTART:20261223T080000Z
-DTEND:20261223T081500Z
-SUMMARY:Ticket sale FC Twente – Sparta Rotterdam: (Season) club card hold
- ers
-DESCRIPTION:(Season) club card holders. FC Twente – Sparta Rotterdam (Ere
- divisie\, Friday 5 February 2027 at 18:45). https://footballticketscout.co
- m/en/club/fc-twente/
-URL:https://footballticketscout.com/en/club/fc-twente/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Ticket sale FC Twente – Sparta Rotterdam: (Season) club card 
- holders
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:twente-2027-02-20-clubkaart-0@footballticketscout.com
 DTSTAMP:20260101T000000Z
 DTSTART:20270112T080000Z

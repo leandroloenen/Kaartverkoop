@@ -24,4 +24,20 @@ DESCRIPTION:Kaartverkoop Hamburger SV – Borussia Dortmund: Ledenvoorverko
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
+BEGIN:VEVENT
+UID:hsv-2027-02-06-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270105T090000Z
+DTEND:20270105T091500Z
+SUMMARY:Kaartverkoop Hamburger SV – RB Leipzig: Ledenvoorverkoop
+DESCRIPTION:Ledenvoorverkoop. Hamburger SV – RB Leipzig (Bundesliga\, zat
+ erdag 6 februari 2027 om 18:30). https://footballticketscout.com/club/hamb
+ urger-sv/
+URL:https://footballticketscout.com/club/hamburger-sv/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop Hamburger SV – RB Leipzig: Ledenvoorverkoop
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
 END:VCALENDAR

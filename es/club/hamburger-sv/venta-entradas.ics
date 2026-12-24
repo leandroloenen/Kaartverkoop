@@ -25,4 +25,21 @@ DESCRIPTION:Venta de entradas Hamburger SV – Borussia Dortmund: Preventa
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
+BEGIN:VEVENT
+UID:hsv-2027-02-06-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270105T090000Z
+DTEND:20270105T091500Z
+SUMMARY:Venta de entradas Hamburger SV – RB Leipzig: Preventa para socios
+DESCRIPTION:Preventa para socios. Hamburger SV – RB Leipzig (Bundesliga\,
+  sábado 6 febrero 2027 a las 18:30). https://footballticketscout.com/es/c
+ lub/hamburger-sv/
+URL:https://footballticketscout.com/es/club/hamburger-sv/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Venta de entradas Hamburger SV – RB Leipzig: Preventa para so
+ cios
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
 END:VCALENDAR

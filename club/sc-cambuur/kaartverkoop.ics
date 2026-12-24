@@ -7,22 +7,4 @@ X-WR-CALNAME:Kaartverkoop SC Cambuur
 X-WR-TIMEZONE:Europe/Amsterdam
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
-BEGIN:VEVENT
-UID:cambuur-2027-01-17-vrij-0@footballticketscout.com
-DTSTAMP:20260101T000000Z
-DTSTART:20261223T120000Z
-DTEND:20261223T121500Z
-SUMMARY:Kaartverkoop SC Cambuur – Willem II: Start verkoop (doelgroep nie
- t vermeld)
-DESCRIPTION:Start verkoop (doelgroep niet vermeld). SC Cambuur – Willem I
- I (Eredivisie\, zondag 17 januari 2027 om 16:45). https://footballticketsc
- out.com/club/sc-cambuur/
-URL:https://footballticketscout.com/club/sc-cambuur/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Kaartverkoop SC Cambuur – Willem II: Start verkoop (doelgroep
-  niet vermeld)
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
 END:VCALENDAR

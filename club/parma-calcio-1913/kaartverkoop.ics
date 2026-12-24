@@ -7,4 +7,58 @@ X-WR-CALNAME:Kaartverkoop Parma Calcio 1913
 X-WR-TIMEZONE:Europe/Amsterdam
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:parma-2027-01-15-clubkaart-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20261231T100000Z
+DTEND:20261231T101500Z
+SUMMARY:Kaartverkoop Parma Calcio 1913 – Internazionale: Tardini Card-hou
+ ders (geen seizoenkaart)
+DESCRIPTION:Tardini Card-houders (geen seizoenkaart). Parma Calcio 1913 –
+  Internazionale (Serie A\, vrijdag 15 januari 2027 om 18:30). https://foot
+ ballticketscout.com/club/parma-calcio-1913/
+URL:https://footballticketscout.com/club/parma-calcio-1913/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop Parma Calcio 1913 – Internazionale: Tardini Card
+ -houders (geen seizoenkaart)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:parma-2027-01-15-lid-2@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270107T100000Z
+DTEND:20270107T101500Z
+SUMMARY:Kaartverkoop Parma Calcio 1913 – Internazionale: Klanten van Cré
+ dit Agricole (via de bank-app)
+DESCRIPTION:Klanten van Crédit Agricole (via de bank-app). Parma Calcio 19
+ 13 – Internazionale (Serie A\, vrijdag 15 januari 2027 om 18:30). https:
+ //footballticketscout.com/club/parma-calcio-1913/
+URL:https://footballticketscout.com/club/parma-calcio-1913/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop Parma Calcio 1913 – Internazionale: Klanten van 
+ Crédit Agricole (via de bank-app)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:parma-2027-01-15-vrij-3@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270108T100000Z
+DTEND:20270108T101500Z
+SUMMARY:Kaartverkoop Parma Calcio 1913 – Internazionale: Vrije verkoop (V
+ ivaticket)
+DESCRIPTION:Vrije verkoop (Vivaticket). Parma Calcio 1913 – Internazional
+ e (Serie A\, vrijdag 15 januari 2027 om 18:30). https://footballticketscou
+ t.com/club/parma-calcio-1913/
+URL:https://footballticketscout.com/club/parma-calcio-1913/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop Parma Calcio 1913 – Internazionale: Vrije verkoo
+ p (Vivaticket)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
 END:VCALENDAR

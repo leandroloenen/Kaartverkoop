@@ -7,20 +7,4 @@ X-WR-CALNAME:Ticket sales Blackburn Rovers
 X-WR-TIMEZONE:Europe/Amsterdam
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
-BEGIN:VEVENT
-UID:blackburn-2027-01-11-vrij-1@footballticketscout.com
-DTSTAMP:20260101T000000Z
-DTSTART:20261223T120000Z
-DTEND:20261223T121500Z
-SUMMARY:Ticket sale Blackburn Rovers – Newcastle United: General sale
-DESCRIPTION:General sale. Blackburn Rovers – Newcastle United (FA Cup\, M
- onday 11 January 2027 at 20:30). https://footballticketscout.com/en/club/b
- lackburn-rovers/
-URL:https://footballticketscout.com/en/club/blackburn-rovers/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Ticket sale Blackburn Rovers – Newcastle United: General sale
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
 END:VCALENDAR

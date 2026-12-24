@@ -8,22 +8,6 @@ X-WR-TIMEZONE:Europe/Amsterdam
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:sunderland-2027-01-24-vrij-2@footballticketscout.com
-DTSTAMP:20260101T000000Z
-DTSTART:20261222T150000Z
-DTEND:20261222T151500Z
-SUMMARY:Kartenverkauf Sunderland – Coventry City: Freier Verkauf
-DESCRIPTION:Freier Verkauf. Sunderland – Coventry City (Premier League\, 
- Sonntag 24 Januar 2027 um 15:00). https://footballticketscout.com/de/club/
- sunderland/
-URL:https://footballticketscout.com/de/club/sunderland/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Kartenverkauf Sunderland – Coventry City: Freier Verkauf
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:sunderland-2027-01-28-vrij-1@footballticketscout.com
 DTSTAMP:20260101T000000Z
 DTSTART:20270108T150000Z

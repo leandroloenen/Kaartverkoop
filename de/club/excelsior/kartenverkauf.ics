@@ -7,22 +7,4 @@ X-WR-CALNAME:Kartenverkauf Excelsior
 X-WR-TIMEZONE:Europe/Amsterdam
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
-BEGIN:VEVENT
-UID:excelsior-2027-01-22-clubkaart-0@footballticketscout.com
-DTSTAMP:20260101T000000Z
-DTSTART:20261223T115900Z
-DTEND:20261223T121400Z
-SUMMARY:Kartenverkauf Excelsior – Fortuna Sittard: Inhaber der (Dauer-)Ve
- reinskarte
-DESCRIPTION:Inhaber der (Dauer-)Vereinskarte. Excelsior – Fortuna Sittard
-  (Eredivisie\, Freitag 22 Januar 2027 um 20:00). https://footballticketsco
- ut.com/de/club/excelsior/
-URL:https://footballticketscout.com/de/club/excelsior/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Kartenverkauf Excelsior – Fortuna Sittard: Inhaber der (Dauer
- -)Vereinskarte
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
 END:VCALENDAR

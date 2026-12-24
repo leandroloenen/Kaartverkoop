@@ -7,38 +7,4 @@ X-WR-CALNAME:Ticket sales Sparta Rotterdam
 X-WR-TIMEZONE:Europe/Amsterdam
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
-BEGIN:VEVENT
-UID:sparta-2027-01-30-clubkaart-0@footballticketscout.com
-DTSTAMP:20260101T000000Z
-DTSTART:20261223T100000Z
-DTEND:20261223T101500Z
-SUMMARY:Ticket sale Sparta Rotterdam – Telstar: (Season) club card holder
- s
-DESCRIPTION:(Season) club card holders. Sparta Rotterdam – Telstar (Eredi
- visie\, Saturday 30 January 2027 at 16:30). https://footballticketscout.co
- m/en/club/sparta-rotterdam/
-URL:https://footballticketscout.com/en/club/sparta-rotterdam/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Ticket sale Sparta Rotterdam – Telstar: (Season) club card ho
- lders
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sparta-2027-01-30-vrij-1@footballticketscout.com
-DTSTAMP:20260101T000000Z
-DTSTART:20261223T100000Z
-DTEND:20261223T101500Z
-SUMMARY:Ticket sale Sparta Rotterdam – Telstar: General sale
-DESCRIPTION:General sale. Sparta Rotterdam – Telstar (Eredivisie\, Saturd
- ay 30 January 2027 at 16:30). https://footballticketscout.com/en/club/spar
- ta-rotterdam/
-URL:https://footballticketscout.com/en/club/sparta-rotterdam/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Ticket sale Sparta Rotterdam – Telstar: General sale
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
 END:VCALENDAR

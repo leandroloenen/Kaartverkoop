@@ -7,22 +7,4 @@ X-WR-CALNAME:Kartenverkauf Sheffield United
 X-WR-TIMEZONE:Europe/Amsterdam
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
-BEGIN:VEVENT
-UID:sheffield-united-2027-01-26-vrij-1@footballticketscout.com
-DTSTAMP:20260101T000000Z
-DTSTART:20261223T090000Z
-DTEND:20261223T091500Z
-SUMMARY:Kartenverkauf Sheffield United – Preston North End: Freier Verkau
- f
-DESCRIPTION:Freier Verkauf. Sheffield United – Preston North End (Champio
- nship\, Dienstag 26 Januar 2027 um 20:45). https://footballticketscout.com
- /de/club/sheffield-united/
-URL:https://footballticketscout.com/de/club/sheffield-united/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Kartenverkauf Sheffield United – Preston North End: Freier Ve
- rkauf
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
 END:VCALENDAR

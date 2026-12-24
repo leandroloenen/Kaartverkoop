@@ -7,4 +7,58 @@ X-WR-CALNAME:Kartenverkauf Parma Calcio 1913
 X-WR-TIMEZONE:Europe/Amsterdam
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:parma-2027-01-15-clubkaart-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20261231T100000Z
+DTEND:20261231T101500Z
+SUMMARY:Kartenverkauf Parma Calcio 1913 – Internazionale: Tardini Card ho
+ lders (non-Dauerkarteninhaber)
+DESCRIPTION:Tardini Card holders (non-Dauerkarteninhaber). Parma Calcio 191
+ 3 – Internazionale (Serie A\, Freitag 15 Januar 2027 um 18:30). https://
+ footballticketscout.com/de/club/parma-calcio-1913/
+URL:https://footballticketscout.com/de/club/parma-calcio-1913/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kartenverkauf Parma Calcio 1913 – Internazionale: Tardini Car
+ d holders (non-Dauerkarteninhaber)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:parma-2027-01-15-lid-2@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270107T100000Z
+DTEND:20270107T101500Z
+SUMMARY:Kartenverkauf Parma Calcio 1913 – Internazionale: Klanten van Cr
+ édit Agricole (via de bank-app)
+DESCRIPTION:Klanten van Crédit Agricole (via de bank-app). Parma Calcio 19
+ 13 – Internazionale (Serie A\, Freitag 15 Januar 2027 um 18:30). https:/
+ /footballticketscout.com/de/club/parma-calcio-1913/
+URL:https://footballticketscout.com/de/club/parma-calcio-1913/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kartenverkauf Parma Calcio 1913 – Internazionale: Klanten van
+  Crédit Agricole (via de bank-app)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:parma-2027-01-15-vrij-3@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270108T100000Z
+DTEND:20270108T101500Z
+SUMMARY:Kartenverkauf Parma Calcio 1913 – Internazionale: Freier Verkauf 
+ (Vivaticket)
+DESCRIPTION:Freier Verkauf (Vivaticket). Parma Calcio 1913 – Internaziona
+ le (Serie A\, Freitag 15 Januar 2027 um 18:30). https://footballticketscou
+ t.com/de/club/parma-calcio-1913/
+URL:https://footballticketscout.com/de/club/parma-calcio-1913/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kartenverkauf Parma Calcio 1913 – Internazionale: Freier Verk
+ auf (Vivaticket)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
 END:VCALENDAR

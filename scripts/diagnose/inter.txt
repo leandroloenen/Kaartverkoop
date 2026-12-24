@@ -92,10 +92,10 @@ Match details
 
 Match starts in
 
-18D
+17D
 7H
-22M
-29S
+12M
+47S
 
 TICKET GIFT CARD
 
@@ -135,10 +135,10 @@ Match details
 
 Match starts in
 
-10D
-23H
-7M
-29S
+9D
+22H
+57M
+47S
 
 Tue 19 Jan 2027
 
@@ -414,37 +414,37 @@ Copyright © 1995 — 2026 F.C. Internazionale Milano P.IVA 04231750151
 hoofdpagina: 200 https://www.inter.it/en/tickets server=cloudflare cf-ray=ja inhoud=text/html; charset=utf-8
 eindadres: https://www.inter.it/en/tickets
 titel: TICKETS | Inter.it
-lengte html: 686656 tekens; frames: 4
+lengte html: 645751 tekens; frames: 2
 xhr/fetch: 200 POST https://graphql.contentful.com/content/v1/spaces/fylj32av9tk5/environments/master (application/json; charset=utf-)
 xhr/fetch: 200 GET https://www.inter.it/api/geo-location (application/json; charset=utf-)
-xhr/fetch: 200 POST https://www.inter.it/gtg/gs/ccm/collect?rcb=4&frm=0&apvc=1&ae=g&en=page_view&dl=https%3A%2F%2Fwww.inter.it%2Fen%2Ftickets&scrsrc=www.inter.i (text/plain)
-xhr/fetch: 200 POST https://www.inter.it/gtg/gs/ccm/collect?rcb=11&frm=0&apvc=0&ae=g&tid=AW-605923035&dl=https%3A%2F%2Fwww.inter.it%2Fen%2Ftickets&scrsrc=www.in (text/plain)
-xhr/fetch: 200 POST https://www.inter.it/gtg/gs/ccm/collect?rcb=11&frm=0&apvc=0&tid=AW-605923035&en=page_view&dl=https%3A%2F%2Fwww.inter.it%2Fen%2Ftickets&scrsr (text/plain)
-xhr/fetch: 200 POST https://www.inter.it/gtg/gs/ccm/collect?rcb=8&frm=0&apvc=0&tid=AW-945552996&en=page_view&dl=https%3A%2F%2Fwww.inter.it%2Fen%2Ftickets&scrsrc (text/plain)
-xhr/fetch: 404 GET https://www.inter.it/_next/data/8I5o238bRrvNKxKxZNEB5/en/tickets/ticketgiftcard.json (-)
-xhr/fetch: 200 POST https://www.inter.it/gtg/gs/ccm/collect?rcb=8&frm=0&apvc=0&tid=DC-12719904&en=page_view&dl=https%3A%2F%2Fwww.inter.it%2Fen%2Ftickets&scrsrc= (text/plain)
-xhr/fetch: 200 GET https://www.inter.it/_next/data/8I5o238bRrvNKxKxZNEB5/en.json?slug=en (application/json; charset=utf-)
-xhr/fetch: 200 GET https://www.inter.it/_next/data/8I5o238bRrvNKxKxZNEB5/en.json (application/json; charset=utf-)
-xhr/fetch: 200 GET https://www.inter.it/_next/data/8I5o238bRrvNKxKxZNEB5/en/made-of-inter.json (application/json; charset=utf-)
-xhr/fetch: 200 GET https://www.inter.it/_next/data/8I5o238bRrvNKxKxZNEB5/en/news.json (application/json; charset=utf-)
-xhr/fetch: 204 POST https://www.inter.it/gtg/ga/g/c?v=2&tid=G-WQTJBQ4LXH&gtm=45g92e6ch0h2v868804924za20szb71251277zd71251277xf4&_p=1798028544581&gcs=G100&gcd=13 (text/plain)
-xhr/fetch: 200 GET https://www.inter.it/_next/data/8I5o238bRrvNKxKxZNEB5/en/inter-tv.json (-)
-xhr/fetch: 204 POST https://www.inter.it/gtg/ga/g/c?v=2&tid=G-J12R2HK48L&gtm=45g92e6ch0h2v889765864za20szb71251277zd71251277xf4&_p=1798028544581&gcs=G100&gcd=13 (text/plain)
-xhr/fetch: 204 POST https://www.inter.it/gtg/gs/measurement/conversion?random=1798028544983&cv=11&tid=G-J12R2HK48L&fst=1798028544983&fmt=8&en=session_start&gtm= (text/html; charset=UTF-8)
+xhr/fetch: 200 POST https://www.inter.it/gtg/gs/ccm/collect?rcb=13&frm=0&apvc=1&ae=g&en=page_view&dl=https%3A%2F%2Fwww.inter.it%2Fen%2Ftickets&scrsrc=www.inter. (text/plain)
 xhr/fetch: 200 GET https://embeds.acswapp.com/accessibility/check?d=aHR0cHM6Ly93d3cuaW50ZXIuaXQ%3D (application/json; charset=utf-)
 xhr/fetch: 200 GET https://embeds.acswapp.com/accessibility/config.json?d=aHR0cHM6Ly93d3cuaW50ZXIuaXQ%3D (application/json; charset=utf-)
+xhr/fetch: 404 GET https://www.inter.it/_next/data/8I5o238bRrvNKxKxZNEB5/en/tickets/ticketgiftcard.json (-)
+xhr/fetch: 200 GET https://www.inter.it/_next/data/8I5o238bRrvNKxKxZNEB5/en/news.json (application/json; charset=utf-)
+xhr/fetch: 200 POST https://www.inter.it/gtg/gs/ccm/collect?rcb=4&frm=0&apvc=0&ae=g&tid=AW-605923035&dl=https%3A%2F%2Fwww.inter.it%2Fen%2Ftickets&scrsrc=www.int (text/plain)
+xhr/fetch: 200 POST https://www.inter.it/gtg/gs/ccm/collect?rcb=4&frm=0&apvc=0&tid=AW-605923035&en=page_view&dl=https%3A%2F%2Fwww.inter.it%2Fen%2Ftickets&scrsrc (text/plain)
+xhr/fetch: 200 GET https://www.inter.it/_next/data/8I5o238bRrvNKxKxZNEB5/en.json (application/json; charset=utf-)
+xhr/fetch: 200 GET https://www.inter.it/_next/data/8I5o238bRrvNKxKxZNEB5/en/inter-tv.json (-)
+xhr/fetch: 200 POST https://www.inter.it/gtg/gs/ccm/collect?rcb=7&frm=0&apvc=0&tid=DC-12719904&en=page_view&dl=https%3A%2F%2Fwww.inter.it%2Fen%2Ftickets&scrsrc= (text/plain)
+xhr/fetch: 200 GET https://www.inter.it/_next/data/8I5o238bRrvNKxKxZNEB5/en.json?slug=en (application/json; charset=utf-)
+xhr/fetch: 200 POST https://www.inter.it/gtg/gs/ccm/collect?rcb=7&frm=0&apvc=0&tid=AW-945552996&en=page_view&dl=https%3A%2F%2Fwww.inter.it%2Fen%2Ftickets&scrsrc (text/plain)
 xhr/fetch: 200 GET https://embeds.acswapp.com/i18n/it.json (application/json)
+xhr/fetch: 200 GET https://api.talkdeskapp.com/2019-11/pas/livechats?touchpoint_value=ba95e439352642b18afd0806b6e5b693&sdk_version=v2 (application/json)
+xhr/fetch: 204 POST https://www.inter.it/gtg/gs/measurement/conversion?random=1798115526865&cv=11&tid=G-J12R2HK48L&fst=1798115526865&fmt=8&en=session_start&gtm= (text/html; charset=UTF-8)
+xhr/fetch: 204 POST https://www.inter.it/gtg/ga/g/c?v=2&tid=G-J12R2HK48L&gtm=45g92e6cg1v889765864za20szb71251277zd71251277xf4&_p=1798115526429&gcs=G100&gcd=13p3 (text/plain)
+xhr/fetch: 204 POST https://www.inter.it/gtg/ga/g/c?v=2&tid=G-WQTJBQ4LXH&gtm=45g92e6cg1v868804924za20szb71251277zd71251277xf4&_p=1798115526429&gcs=G100&gcd=13p3 (text/plain)
 xhr/fetch: 200 GET https://v1.api.service.cmp.usercentrics.eu/latest/core/GGXcI-OHiXbvaQ (application/json; charset=utf-)
 xhr/fetch: 200 GET https://v1.api.service.cmp.usercentrics.eu/latest/1/cmp/en/GDPR/GGXcI-OHiXbvaQ/51.3.118/51.3.118?isOutsideRegion=true (application/json; charset=utf-)
-xhr/fetch: 200 GET https://api.talkdeskapp.com/2019-11/pas/livechats?touchpoint_value=ba95e439352642b18afd0806b6e5b693&sdk_version=v2 (application/json)
-xhr/fetch: 200 GET https://talkdeskchatsdk.talkdeskapp.com/v2/widget/2.0.75/locales/en-US.json (application/json)
-xhr/fetch: 200 GET https://talkdeskchatsdk.talkdeskapp.com/v2/widget/2.0.75/locales/en-US.json (application/json)
+xhr/fetch: 200 GET https://www.inter.it/_next/data/8I5o238bRrvNKxKxZNEB5/en/made-of-inter.json (application/json; charset=utf-)
 xhr/fetch: 201 POST https://consent-api.service.consent.usercentrics.eu/consent/uw/3 (text/html)
+xhr/fetch: 200 GET https://www.inter.it/_next/data/8I5o238bRrvNKxKxZNEB5/en/inter-club.json (application/json; charset=utf-)
+xhr/fetch: 200 GET https://www.inter.it/_next/data/8I5o238bRrvNKxKxZNEB5/en/teams.json (application/json; charset=utf-)
 mislukt: https://open.http.mp.streamamg.com/p/3001560/sp/300156000/embedIframeJs/uiconf_id/30030997/partner_id/3001560 -> net::ERR_NAME_NOT_RESOLVED
 mislukt: https://portal.allyable.com/aweb?license=ff17b643d254459498e6c58bf88b023a -> net::ERR_ABORTED
 console-fout: Failed to load resource: net::ERR_NAME_NOT_RESOLVED
+console-fout: Failed to load resource: the server responded with a status of 404 ()
 console-fout: Failed to load resource: the server responded with a status of 401 ()
 console-fout: Refused to execute script from 'https://portal.allyable.com/aweb?license=ff17b643d254459498e6c58bf88b023a' because its MIME type ('') is not executabl
 console-fout: Failed to load resource: the server responded with a status of 404 ()
-console-fout: Failed to load resource: the server responded with a status of 404 ()
-begin html: <!DOCTYPE html><html lang="en" data-theme="light" data-acw-pointer="fine" style="color-scheme: light; --vh: 7.2px;" data-acw-page-filters=""><div id="acw_wrapper_masks" class="acw_wrapper notranslate" style="display: block !important; opacity: 1 !important;"></div><head><script type="text/javascript" async="" src="https://www.googletagmanager.com/gtm.js?id=GTM-WDHKX9&amp;gtg_health=1"></script><script type="text/javascript" async="" src="/gtg/YhNvgM3Cnns0d1PlV0QqtQvwYxvy7fBnyoirgKA8jPqwujjbupk">
+begin html: <!DOCTYPE html><html lang="en" data-theme="light" data-acw-pointer="fine" style="color-scheme: light; --vh: 7.2px;" data-acw-page-filters=""><div id="acw_wrapper_masks" class="acw_wrapper notranslate" style="display: block !important; opacity: 1 !important;"></div><head><script type="text/javascript" async="" src="https://www.googletagmanager.com/gtm.js?id=GTM-WDHKX9&amp;gtg_health=1"></script><script type="text/javascript" async="" src="/gtg/YhNvgM3Cnns0d1PlV0QqtQvwYxvy7fBnyoirgKA8jPq_u7qZ"></s

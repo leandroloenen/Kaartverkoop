@@ -7,22 +7,4 @@ X-WR-CALNAME:Venta de entradas Excelsior
 X-WR-TIMEZONE:Europe/Amsterdam
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
-BEGIN:VEVENT
-UID:excelsior-2027-01-22-clubkaart-0@footballticketscout.com
-DTSTAMP:20260101T000000Z
-DTSTART:20261223T115900Z
-DTEND:20261223T121400Z
-SUMMARY:Venta de entradas Excelsior – Fortuna Sittard: Titulares de carne
- t del club (de temporada)
-DESCRIPTION:Titulares de carnet del club (de temporada). Excelsior – Fort
- una Sittard (Eredivisie\, viernes 22 enero 2027 a las 20:00). https://foot
- ballticketscout.com/es/club/excelsior/
-URL:https://footballticketscout.com/es/club/excelsior/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Venta de entradas Excelsior – Fortuna Sittard: Titulares de c
- arnet del club (de temporada)
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
 END:VCALENDAR

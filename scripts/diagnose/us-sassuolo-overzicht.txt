@@ -110,9 +110,9 @@ https://www.sassuolocalcio.it/privacy-policy/
 https://www.sassuolocalcio.it/cookie-policy/
 
 ----- NETWERKDIAGNOSE -----
-hoofdpagina: 200 https://www.sassuolocalcio.it/biglietteria/news-info/ server=nginx cf-ray=nee inhoud=text/html; charset=UTF-8
+hoofdpagina: 200 https://www.sassuolocalcio.it/biglietteria/news-info/ server=cloudflare cf-ray=ja inhoud=text/html; charset=UTF-8
 eindadres: https://www.sassuolocalcio.it/biglietteria/news-info/
 titel: News & Info - U.S. Sassuolo Calcio
-lengte html: 333928 tekens; frames: 3
+lengte html: 333878 tekens; frames: 3
 xhr/fetch: 200 GET https://consentcdn.cookiebot.com/consentconfig/bcdade4e-9979-4a05-811e-c602d44660c0/settings.json (application/json)
 begin html: <!DOCTYPE html><html lang="it-IT" class="js supports no-touchevents no-forcetouch objectfit object-fit cssanimations no-cssgridlegacy cssgrid cssfilters csstransforms csstransforms3d csstransitions mobile-false not-iOS" style="--the7-vh: 7.2px;"><!--<![endif]--><head> 	<meta charset="UTF-8"> 				<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=0"> 				<link rel="profile" href="https://gmpg.org/xfn/11"> 	<script type="text/javascript" charset="UTF

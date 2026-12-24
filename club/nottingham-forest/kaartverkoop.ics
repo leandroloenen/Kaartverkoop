@@ -7,22 +7,4 @@ X-WR-CALNAME:Kaartverkoop Nottingham Forest
 X-WR-TIMEZONE:Europe/Amsterdam
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
-BEGIN:VEVENT
-UID:forest-2027-01-24-lid-2@footballticketscout.com
-DTSTAMP:20260101T000000Z
-DTSTART:20261223T100000Z
-DTEND:20261223T101500Z
-SUMMARY:Kaartverkoop Nottingham Forest – AFC Bournemouth: MyForest Core-l
- eden\, Junior Reds\, International Reds
-DESCRIPTION:MyForest Core-leden\, Junior Reds\, International Reds. Notting
- ham Forest – AFC Bournemouth (Premier League\, zondag 24 januari 2027 om
-  15:00). https://footballticketscout.com/club/nottingham-forest/
-URL:https://footballticketscout.com/club/nottingham-forest/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Kaartverkoop Nottingham Forest – AFC Bournemouth: MyForest Co
- re-leden\, Junior Reds\, International Reds
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
 END:VCALENDAR

@@ -36,12 +36,12 @@ https://cagliaricalcio.com/en/tickets/stadium/
 https://cagliaricalcio.com/en/tickets/supporter-liaison-officer/
 https://store.cagliaricalcio.com/en
 https://www.cagliari1920.com/en
+https://cagliaricalcio.com/en/news/athletic-training/
 https://cagliaricalcio.com/en/news/a-rossoblu-christmas-for-the-children-at-brotzu-hospital/
 https://cagliaricalcio.com/en/news/working-on-strength/
 https://cagliaricalcio.com/en/news/the-passing-of-tonino-congiu/
 https://cagliaricalcio.com/en/news/youth-sector-weekend-results-54/
 https://cagliaricalcio.com/en/news/cagliari-women-u15-fifth-at-manlio-selis/
-https://cagliaricalcio.com/en/news/primavera-1-cagliari-lecce-1-1/
 https://cagliaricalcio.com/en/news_cat/interviews/
 https://cagliaricalcio.com/en/news_cat/news-archive/
 https://www.pontedilegnotonale.com/it/
@@ -68,7 +68,7 @@ https://open.spotify.com/user/cagliaricalcio
 https://apps.apple.com/it/app/cagliari-calcio/id441230439
 https://play.google.com/store/apps/details?id=com.cagliaricalcioapp.net
 https://app.cagliaricalcio.com/
-https://www.iubenda.com/privacy-policy/83996303
+https://cagliaricalcio.com/privacy-policy/
 https://www.iubenda.com/privacy-policy/83996303/cookie-policy
 https://cagliaricalcio.com/en/news/#
 https://www.awdagency.com/
@@ -78,12 +78,12 @@ https://www.iubenda.com/privacy-policy/83079530/cookie-policy
 hoofdpagina: 200 https://cagliaricalcio.com/en/news/ server=- cf-ray=nee inhoud=text/html; charset=UTF-8
 eindadres: https://cagliaricalcio.com/en/news/
 titel: News - Cagliari
-lengte html: 317133 tekens; frames: 2
+lengte html: 317006 tekens; frames: 2
 xhr/fetch: 200 GET https://cdn.iubenda.com/cs/tcf/v3-versioned/vendorlist.190.json (application/json)
 xhr/fetch: 204 POST https://idb.iubenda.com/csdata?db=hits1 (-)
 xhr/fetch: 200 POST https://cagliaricalcio.com/wp-content/themes/cagliari-theme/AJAX/ajax-geoip.php (text/html; charset=UTF-8)
 xhr/fetch: 200 POST https://cagliaricalcio.com/wp-content/themes/cagliari-theme/AJAX/ajax-geoip.php (text/html; charset=UTF-8)
 xhr/fetch: 200 POST https://cagliaricalcio.com/wp-content/themes/cagliari-theme/AJAX/ajax-geoip.php (text/html; charset=UTF-8)
-xhr/fetch: 204 POST https://www.google-analytics.com/g/collect?v=2&tid=G-Z8XTSX8NMY&gtm=45je6cg1v9175544156za20ozb9301157266zd9301157266xf1&_p=1798028560669&gcs (text/plain)
+xhr/fetch: 204 POST https://www.google-analytics.com/g/collect?v=2&tid=G-Z8XTSX8NMY&gtm=45je6ch0h2v9175544156za20ozb9301157266zd9301157266xf1&_p=1798115541701&g (text/plain)
 mislukt: https://itabul.com/js/itabul-loader.js -> net::ERR_BLOCKED_BY_ORB
-begin html: <!DOCTYPE html><html lang="en-US" class="lenis lenis-smooth"><head>  <script async="" src="https://cs.iubenda.com/cookie-solution/confs/js/83079530.js"></script><script src="https://cdn.iubenda.com/cookie_solution/iubenda_cs/1.112.0/core-en.js" charset="UTF-8"></script><script type="text/javascript" async="" src="https://www.googletagmanager.com/gtag/js?id=G-Z8XTSX8NMY&amp;cx=c&amp;gtm=4e6cg1"></script><script type="text/javascript" async="" src="https://cdn.iubenda.com/cs/iubenda_cs.js"></scrip
+begin html: <!DOCTYPE html><html lang="en-US" class="lenis lenis-smooth"><head>  <script async="" src="https://cs.iubenda.com/cookie-solution/confs/js/83079530.js"></script><script src="https://cdn.iubenda.com/cookie_solution/iubenda_cs/1.112.0/core-en.js" charset="UTF-8"></script><script type="text/javascript" async="" src="https://www.googletagmanager.com/gtag/js?id=G-Z8XTSX8NMY&amp;cx=c&amp;gtm=4e6ch0h2"></script><script type="text/javascript" async="" src="https://cdn.iubenda.com/cs/iubenda_cs.js"></scr
