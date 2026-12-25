@@ -1,11 +1,11 @@
 ADRES: https://www.borussia.de/news
 patroon: /news/[a-z0-9-]*ticket
-aantal links op de pagina: 83
+aantal links op de pagina: 82
 
 https://www.borussia.de/news#content
 https://www.borussia.de/news#footer
 https://shop.borussia.de/
-https://www.ticket-onlineshop.com/ols/borussia-tickets/?emid=6442794d80fbc8c3dc0791b5&emid=6b2d115bbed89a685354d82f
+https://www.ticket-onlineshop.com/ols/borussia-tickets/?emid=6442794d80fbc8c3dc0791b5&emid=6b2e5f9ebed89a68537538d0
 https://www.borussia.de/mitgliedschaft
 https://www.borussia.de/erleben
 https://www.borussia.de/news
@@ -35,7 +35,6 @@ https://www.borussia.de/nachhaltigkeit
 https://www.borussia.de/partner
 https://www.borussia.de/andere-sportarten
 https://www.borussia.de/jobs
-https://www.borussia.de/adventskalender?utm_source=borussia-de&utm_medium=website&utm_campaign=de_b2c_tra_bild_news-kachel_45_tar_mar_digitaler-adventskalender_2627_dez
 https://shop.borussia.de/de-de/p/digitale-geschenkkarte-weihnachten-10-150euro-5347?utm_source=borussia-de&utm_medium=website&utm_campaign=de_b2c_tra_bild_news-kachel_45_tar_mer_last-minute_2627_dez
 https://www.borussia.de/
 https://www.reuter.de/
@@ -43,11 +42,11 @@ https://www.ista.com/de/borussia/?utm_medium=display_io&utm_source=bmg&utm_campa
 https://www.puma.com/
 https://www.sonepar.de/
 https://www.borussia.de/news/borussia-wuenscht-frohe-weihnachten
-https://www.borussia.de/news/mohya-ist-borussias-spieler-des-monats-dezember-1
 https://www.borussia.de/news/geaenderte-oeffnungszeiten-ueber-weihnachten-und-neujahr
-https://cutt.ly/urLJQmm7
+https://www.borussia.de/news/mohya-ist-borussias-spieler-des-monats-dezember-1
+https://www.borussia.de/private-events?utm_source=borussia-de&utm_medium=website&utm_campaign=de_b2c_tra_bild_banner_tar_eve_teens-geburtstage_2627#teens
 https://www.borussia.de/news/mathieu-nguefack-unterschreibt-profivertrag
-https://www.ista.com/de/borussia/?utm_medium=display_io&utm_source=bmg_channels&utm_campaign=2026_bmg_awareness_puls_energie_sichtbar&utm_content=website_app_banner_energie_sichtbar
+https://shop.borussia.de/de-de/dart?utm_source=borussia-de&utm_medium=website&utm_campaign=de_b2c_tra_bild_news-kachel_45_tar_mer_darts_2627_dez
 https://www.borussia.de/news/borussias-spieler-des-monats-dezember-gesucht
 https://policies.google.com/privacy
 https://policies.google.com/terms
@@ -71,7 +70,7 @@ https://borussia.whizzla.com/
 https://www.borussia.de/impressum
 https://www.borussia.de/widerrufsbelehrung
 https://www.borussia.de/agb
-https://www.ticket-onlineshop.com/ols/borussia-tickets/de/heim/channel/shop/index/agb?back=true&emid=64ff2c2b54413015b10821f9&_gl=1*1rb104q*_ga*MTYxNzU0OTY3OC4xNjk1Nzk3Njg4*_ga_9Z8N8KRZDH*MTcxODk5MDM0NC4xNjcuMS4xNzE4OTkyNzY4LjAuMC4w&emid=6b2d115bbed89a685354d82f
+https://www.ticket-onlineshop.com/ols/borussia-tickets/de/heim/channel/shop/index/agb?back=true&emid=64ff2c2b54413015b10821f9&_gl=1*1rb104q*_ga*MTYxNzU0OTY3OC4xNjk1Nzk3Njg4*_ga_9Z8N8KRZDH*MTcxODk5MDM0NC4xNjcuMS4xNzE4OTkyNzY4LjAuMC4w&emid=6b2e5f9ebed89a68537538d0
 https://www.borussia.de/#cmpscreen
 https://www.bundesliga.com/de/bundesliga
 http://www.ecaeurope.com/
@@ -80,16 +79,14 @@ http://www.ecaeurope.com/
 hoofdpagina: 200 https://www.borussia.de/news server=- cf-ray=nee inhoud=text/html; charset=utf-8
 eindadres: https://www.borussia.de/news
 titel: News | Borussia Mönchengladbach
-lengte html: 127195 tekens; frames: 9
-xhr/fetch: 200 GET https://dev.visualwebsiteoptimizer.com/j.php?a=989619&u=https%3A%2F%2Fwww.borussia.de%2Fnews&vn=2.2&ph=1&st=766.3000000000466&x=true (application/javascript; charse)
-xhr/fetch: 200 POST https://www.google.com/ccm/collect?rcb=18&frm=0&apvc=1&ae=g&auid=804698788.1798115674&dt=News%20%7C%20Borussia%20M%C3%B6nchengladbach&en=pag (-)
-xhr/fetch: 204 POST https://ad.doubleclick.net/ccm/s/collect?auid=804698788.1798115674&gtm=45He6cg1v9176788466za200zd9176788466xeaxf1&fmt=8 (-)
-xhr/fetch: 200 POST https://www.borussia.de/graphql (application/json; charset=utf-)
+lengte html: 126365 tekens; frames: 8
+xhr/fetch: 200 GET https://dev.visualwebsiteoptimizer.com/j.php?a=989619&u=https%3A%2F%2Fwww.borussia.de%2Fnews&vn=2.2&ph=1&st=966.8000000000466&x=true (application/javascript; charse)
 xhr/fetch: 200 POST https://www.borussia.de/graphql (application/json; charset=utf-)
 xhr/fetch: 200 POST https://www.borussia.de/graphql (application/json; charset=utf-)
 xhr/fetch: 200 POST https://www.borussia.de/graphql (application/json; charset=utf-)
 xhr/fetch: 200 GET https://www.borussia.de/api/auth/session (application/json)
 xhr/fetch: 200 GET https://www.borussia.de/api/redirects?pagination[pageSize]=100 (application/json; charset=utf-)
+xhr/fetch: 200 POST https://www.borussia.de/graphql (application/json; charset=utf-)
 xhr/fetch: 200 POST https://www.borussia.de/graphql (application/json; charset=utf-)
 xhr/fetch: 200 POST https://www.borussia.de/graphql (application/json; charset=utf-)
 xhr/fetch: 200 POST https://www.borussia.de/graphql (application/json; charset=utf-)
@@ -102,9 +99,12 @@ xhr/fetch: 200 POST https://www.borussia.de/graphql (application/json; charset=u
 xhr/fetch: 200 POST https://www.borussia.de/graphql (application/json; charset=utf-)
 xhr/fetch: 200 POST https://www.borussia.de/graphql (application/json; charset=utf-)
 xhr/fetch: 200 GET https://www.borussia.de/?_rsc=ZT0-uqATtlNBUI5v (text/x-component)
+xhr/fetch: 204 POST https://ad.doubleclick.net/ccm/s/collect?auid=1648598098.1798201246&gtm=45He6cg1h1v9176788466za200zd9176788466xeaxf1&fmt=8 (-)
+xhr/fetch: 200 POST https://www.google.com/ccm/collect?rcb=17&frm=0&apvc=1&ae=g&auid=1648598098.1798201246&dt=News%20%7C%20Borussia%20M%C3%B6nchengladbach&en=pa (-)
 xhr/fetch: 200 GET https://www.borussia.de/?_rsc=FlMgHlqNLWRsmRi_ (text/x-component)
+xhr/fetch: 204 POST https://e.clarity.ms/collect (-)
+xhr/fetch: 204 POST https://e.clarity.ms/collect (-)
 xhr/fetch: 200 GET https://www.borussia.de/news/borussia-wuenscht-frohe-weihnachten?_rsc=ZT0-uqATtlNBUI5v (text/x-component)
-xhr/fetch: 200 GET https://www.borussia.de/news/mohya-ist-borussias-spieler-des-monats-dezember-1?_rsc=ZT0-uqATtlNBUI5v (text/x-component)
-xhr/fetch: 200 GET https://www.borussia.de/news/geaenderte-oeffnungszeiten-ueber-weihnachten-und-neujahr?_rsc=ZT0-uqATtlNBUI5v (text/x-component)
+console-fout: requestStorageAccess: Permission denied.
 console-fout: requestStorageAccess: Permission denied.
 begin html: <!DOCTYPE html><html lang="de"><head><meta http-equiv="origin-trial" content="A7vZI3v+Gz7JfuRolKNM4Aff6zaGuT7X0mf3wtoZTnKv6497cVMnhy03KDqX7kBz/q/iidW7srW31oQbBt4VhgoAAACUeyJvcmlnaW4iOiJodHRwczovL3d3dy5nb29nbGUuY29tOjQ0MyIsImZlYXR1cmUiOiJEaXNhYmxlVGhpcmRQYXJ0eVN0b3JhZ2VQYXJ0aXRpb25pbmczIiwiZXhwaXJ5IjoxNzU3OTgwODAwLCJpc1N1YmRvbWFpbiI6dHJ1ZSwiaXNUaGlyZFBhcnR5Ijp0cnVlfQ=="><style class="vjs-styles-defaults">       .video-js {         width: 300px;         height: 150px;       }        .vjs-fluid:not

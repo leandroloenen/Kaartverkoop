@@ -17,12 +17,12 @@ https://www.pnefc.net/news/2026/december/24/watch---lee-nicholls-looks-ahead-to-
 https://www.pnefc.net/news/2026/december/24/match-preview---derby--h-/
 https://www.pnefc.net/news/2026/december/23/watch---pictionary-christmas-challenge-/
 https://www.pnefc.net/news/2026/december/23/watch---graham-alexander-previews-boxing-day-clash/
+https://www.pnefc.net/news/2026/december/25/read-alfie-devine-s-exclusive-one-and-only-interview/
+https://www.pnefc.net/news/2026/december/25/inmemorium-2026/
+https://www.pnefc.net/news/2026/december/24/---inside-euxton--building-up-to-boxing-day/
 https://www.pnefc.net/news/2026/december/23/Alexander---We-re-Looking-Forward-to-Boxing-Day--/
 https://www.pnefc.net/news/2026/december/23/christmas-quiz/
 https://www.pnefc.net/news/2026/december/23/matchday-guide---Derby--h-/
-https://www.pnefc.net/news/2026/december/22/extended-interview---improving-the-pathway/
-https://www.pnefc.net/news/2026/december/22/gallery---prepping-for-boxing-day-clash/
-https://www.pnefc.net/news/2026/december/21/watch---the-lads-take-on-secret-santa-/
 https://www.tiktok.com/@thespudbrothers
 https://castore.com/
 https://uk.sodexo.com/industry/sodexo-live.html
@@ -58,33 +58,33 @@ https://www.onetrust.com/solutions/consent-and-preferences/
 hoofdpagina: 302 https://www.pnefc.net/news server=AmazonS3 cf-ray=nee inhoud=text/html; charset=utf-8
 eindadres: https://www.pnefc.net/news/
 titel: News - Preston North End FC
-lengte html: 303403 tekens; frames: 10
+lengte html: 303340 tekens; frames: 10
 xhr/fetch: 200 GET https://cdn-ukwest.onetrust.com/consent/234f4b57-28fa-4475-8b29-b27bb0608667/234f4b57-28fa-4475-8b29-b27bb0608667.json (application/x-javascript)
 xhr/fetch: 200 GET https://geolocation.onetrust.com/cookieconsentpub/v1/geo/location (application/json)
 xhr/fetch: 200 GET https://cdn-ukwest.onetrust.com/consent/234f4b57-28fa-4475-8b29-b27bb0608667/018df97b-308e-76d6-bc64-8708e3be6571/en.json (application/x-javascript)
-xhr/fetch: 200 GET https://cdn-ukwest.onetrust.com/scripttemplates/202611.1.0/assets/otPcCenter.json (application/json)
 xhr/fetch: 200 GET https://cdn-ukwest.onetrust.com/scripttemplates/202611.1.0/assets/otCenterRounded.json (application/json)
 xhr/fetch: 200 GET https://cdn-ukwest.onetrust.com/scripttemplates/202611.1.0/assets/otCommonStyles.css (text/css)
-xhr/fetch: 204 POST https://analytics.google.com/g/collect?v=2&tid=G-B86TZSWGJZ&gtm=45je6cg1v9182061670za20ozb9182059318zd9182059318xf1&_p=1798116549244&_gaz=1& (text/plain)
-xhr/fetch: 200 GET https://euc-widget.freshworks.com/widgets/80000009922.json?randomId=0.5299650026183265 (application/json)
-xhr/fetch: 200 GET https://euc-widget.freshworks.com/widgetBase/locales/en.json (application/json)
+xhr/fetch: 200 GET https://cdn-ukwest.onetrust.com/scripttemplates/202611.1.0/assets/otPcCenter.json (application/json)
 xhr/fetch: 200 GET https://web.gc.prestonnorthendfcservices.co.uk/v2/location (application/json)
+xhr/fetch: 204 POST https://analytics.google.com/g/collect?v=2&tid=G-B86TZSWGJZ&gtm=45je6cg1h1v9182061670za20ozb9182059318zd9182059318xf1&_p=1798202167009&_gaz= (text/plain)
+xhr/fetch: 200 GET https://euc-widget.freshworks.com/widgets/80000009922.json?randomId=0.9530831168917405 (application/json)
+xhr/fetch: 200 GET https://euc-widget.freshworks.com/widgetBase/locales/en.json (application/json)
 xhr/fetch: 200 POST https://m.stripe.com/6 (application/json;charset=utf-8)
 xhr/fetch: 200 GET https://page-templates.cms.web.gc.prestonnorthendfcservices.co.uk/v2/news-listing (application/json)
-xhr/fetch: 200 GET https://sponsors.cms.web.gc.prestonnorthendfcservices.co.uk/v1/footersponsors?pageSize=10 (application/json)
-xhr/fetch: 200 GET https://sponsors.cms.web.gc.prestonnorthendfcservices.co.uk/v1/sections/sponsors?sectionID=newsListing_Web (application/json)
-xhr/fetch: 200 GET https://news.cms.web.gc.prestonnorthendfcservices.co.uk/v1/categories?pageSize=100 (application/json)
-xhr/fetch: 200 GET https://pages.cms.web.gc.prestonnorthendfcservices.co.uk/v2/?page.size=200 (application/json)
 xhr/fetch: 200 GET https://promo-overlays.cms.web.gc.prestonnorthendfcservices.co.uk/v1/promo-overlays/?channel=Web (application/json)
 xhr/fetch: 200 GET https://news.cms.web.gc.prestonnorthendfcservices.co.uk/v2/search?page.size=12&page.number=1&sort=featuredOrder%3Aasc&q=(featured%3A1) (application/json)
-xhr/fetch: 200 GET https://www.pnefc.net/_nuxt/builds/meta/10715332-6275-4f4f-b8b7-0a16baa7d69c.json (application/json)
-xhr/fetch: 200 GET https://www.pnefc.net/news/_payload.json?_b=10715332-6275-4f4f-b8b7-0a16baa7d69c (application/json)
+xhr/fetch: 200 GET https://www.pnefc.net/_nuxt/builds/meta/2d4f4662-cd3b-455e-ab84-21302049b756.json (application/json)
+xhr/fetch: 200 GET https://www.pnefc.net/news/_payload.json?_b=2d4f4662-cd3b-455e-ab84-21302049b756 (application/json)
+xhr/fetch: 200 GET https://sponsors.cms.web.gc.prestonnorthendfcservices.co.uk/v1/footersponsors?pageSize=10 (application/json)
 xhr/fetch: 200 GET https://news.cms.web.gc.prestonnorthendfcservices.co.uk/v2/search?page.size=12&page.number=1&sort=featuredOrder%3Aasc&q=(featured%3A1) (application/json)
-xhr/fetch: 200 GET https://www.pnefc.net/matches/_payload.json?_b=10715332-6275-4f4f-b8b7-0a16baa7d69c (text/html)
-xhr/fetch: 200 GET https://www.pnefc.net/_payload.json?_b=10715332-6275-4f4f-b8b7-0a16baa7d69c (application/json)
-xhr/fetch: 200 GET https://www.pnefc.net/teams/_payload.json?_b=10715332-6275-4f4f-b8b7-0a16baa7d69c (application/json)
+xhr/fetch: 200 GET https://pages.cms.web.gc.prestonnorthendfcservices.co.uk/v2/?page.size=200 (application/json)
+xhr/fetch: 200 GET https://sponsors.cms.web.gc.prestonnorthendfcservices.co.uk/v1/sections/sponsors?sectionID=newsListing_Web (application/json)
+xhr/fetch: 200 GET https://www.pnefc.net/teams/_payload.json?_b=2d4f4662-cd3b-455e-ab84-21302049b756 (application/json)
+xhr/fetch: 200 GET https://www.pnefc.net/matches/_payload.json?_b=2d4f4662-cd3b-455e-ab84-21302049b756 (text/html)
+xhr/fetch: 200 GET https://www.pnefc.net/_payload.json?_b=2d4f4662-cd3b-455e-ab84-21302049b756 (application/json)
+xhr/fetch: 200 GET https://news.cms.web.gc.prestonnorthendfcservices.co.uk/v1/categories?pageSize=100 (application/json)
 xhr/fetch: 200 GET https://advertising.cms.web.gc.prestonnorthendfcservices.co.uk/v2/slots/news_page_slot?includeAllAdverts=true (application/json)
-mislukt: https://fantasy.efl.com/json/fantasy/loco/en.json -> net::ERR_ABORTED
+mislukt: https://fantasy.efl.com/widgets/fantasy/PNE -> net::ERR_ABORTED
 console-fout: requestStorageAccess: Permission denied.
 console-fout: Hydration completed but contains mismatches.
 console-fout: requestStorageAccess: Permission denied.

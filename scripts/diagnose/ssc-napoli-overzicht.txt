@@ -79,6 +79,6 @@ https://www.iubenda.com/privacy-policy/43030479/legal?an=no&s_ck=false&newmarkup
 hoofdpagina: 200 https://sscnapoli.it/en/news server=Vercel cf-ray=nee inhoud=text/html; charset=utf-8
 eindadres: https://sscnapoli.it/en/news
 titel: Latest news · SSC Napoli
-lengte html: 456673 tekens; frames: 2
+lengte html: 456440 tekens; frames: 2
 xhr/fetch: 204 POST https://idb.iubenda.com/csdata?db=hits1 (-)
 begin html: <!DOCTYPE html><html lang="en" class="_0stfDq_variable BYx8eW_variable U1komq_variable duHPra_variable"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="preload" as="image" fetchpriority="high" imagesrcset="/_next/image?url=https%3A%2F%2Fcms.sscnapoli.it%2Fassets%2Fc1f80944-b51c-469d-b1be-0abf3b081c48%2Ff.webp%3Fwidth%3D2376%26height%3D1438%26quality%3D90%26fit%3Dcover%26format%3Dwebp&amp;w=828&amp;q=75 828w, /_next/image?url=https%3A%2F%

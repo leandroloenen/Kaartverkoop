@@ -7,22 +7,4 @@ X-WR-CALNAME:Kartenverkauf Aston Villa
 X-WR-TIMEZONE:Europe/Amsterdam
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
-BEGIN:VEVENT
-UID:aston-villa-2027-01-19-lid-1@footballticketscout.com
-DTSTAMP:20260101T000000Z
-DTSTART:20261224T093000Z
-DTEND:20261224T094500Z
-SUMMARY:Kartenverkauf Aston Villa – Borussia Dortmund: Mitglieder (adults
-  and juniors)
-DESCRIPTION:Mitglieder (adults and juniors). Aston Villa – Borussia Dortm
- und (Champions League\, Dienstag 19 Januar 2027 um 21:00). https://footbal
- lticketscout.com/de/club/aston-villa/
-URL:https://footballticketscout.com/de/club/aston-villa/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Kartenverkauf Aston Villa – Borussia Dortmund: Mitglieder (ad
- ults and juniors)
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
 END:VCALENDAR

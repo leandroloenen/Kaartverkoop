@@ -4943,7 +4943,7 @@
 "tegen": "Arsenal"
 },
 "mancity|2027-02-20|Newcastle United": {
-"aftrap": "2027-02-20T16:00",
+"aftrap": "2027-02-20T18:30",
 "club": "mancity",
 "comp": "Premier League",
 "eerst_gezien": "2026-12-03",
@@ -6429,7 +6429,7 @@
 "club": "sporting",
 "comp": "Primeira Liga",
 "eerst_gezien": "2026-12-15",
-"eerst_nu": "2026-12-15",
+"eerst_nu": "2026-12-25",
 "fases": [
 [
 "lid",
@@ -7291,7 +7291,7 @@
 "tegen": "Sunderland"
 },
 "tottenham|2027-02-10|Manchester City": {
-"aftrap": "2027-02-10T21:00",
+"aftrap": "2027-02-10T21:15",
 "club": "tottenham",
 "comp": "Premier League",
 "eerst_gezien": "2026-12-03",
@@ -7300,7 +7300,7 @@
 "tegen": "Manchester City"
 },
 "tottenham|2027-02-27|Liverpool": {
-"aftrap": "2027-02-27T16:00",
+"aftrap": "2027-02-27T18:30",
 "club": "tottenham",
 "comp": "Premier League",
 "eerst_gezien": "2026-12-03",

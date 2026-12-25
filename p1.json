@@ -628,6 +628,10 @@
    "camref": "1110l3vRQ2",
    "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fpremier-league%2Fmanchester-city-vs-arsenal"
   },
+  "mancity|2027-02-04": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fcarabao-cup%2Fmanchester-city-vs-everton"
+  },
   "mancity|2027-02-20": {
    "camref": "1110l3vRQ2",
    "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fpremier-league%2Fmanchester-city-vs-newcastle-united"
@@ -655,10 +659,6 @@
   "mancity|2027-05-23": {
    "camref": "1110l3vRQ2",
    "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fpremier-league%2Fmanchester-city-vs-aston-villa"
-  },
-  "manutd|2026-12-27": {
-   "camref": "1110l3vRQ2",
-   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fpremier-league%2Fmanchester-united-vs-nottingham-forest"
   },
   "manutd|2026-12-30": {
    "camref": "1110l3vRQ2",
@@ -975,10 +975,6 @@
   "sevilla|2027-05-23": {
    "camref": "1110l3vRQ2",
    "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fla-liga%2Fsevilla-vs-getafe"
-  },
-  "southampton|2026-12-29": {
-   "camref": "1110l3vRQ2",
-   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fchampionship%2Fsouthampton-vs-west-ham-united"
   },
   "southampton|2027-01-01": {
    "camref": "1110l3vRQ2",
@@ -1806,6 +1802,10 @@
    "camref": "1110l3vRQ2",
    "dest": "https%3A%2F%2Fwww.p1travel.com%2Fnl%2Ffootball%2Fpremier-league%2Fmanchester-city-vs-arsenal"
   },
+  "mancity|2027-02-04": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fnl%2Ffootball%2Fcarabao-cup%2Fmanchester-city-vs-everton"
+  },
   "mancity|2027-02-20": {
    "camref": "1110l3vRQ2",
    "dest": "https%3A%2F%2Fwww.p1travel.com%2Fnl%2Ffootball%2Fpremier-league%2Fmanchester-city-vs-newcastle-united"
@@ -1833,10 +1833,6 @@
   "mancity|2027-05-23": {
    "camref": "1110l3vRQ2",
    "dest": "https%3A%2F%2Fwww.p1travel.com%2Fnl%2Ffootball%2Fpremier-league%2Fmanchester-city-vs-aston-villa"
-  },
-  "manutd|2026-12-27": {
-   "camref": "1110l3vRQ2",
-   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fnl%2Ffootball%2Fpremier-league%2Fmanchester-united-vs-nottingham-forest"
   },
   "manutd|2026-12-30": {
    "camref": "1110l3vRQ2",
@@ -2153,10 +2149,6 @@
   "sevilla|2027-05-23": {
    "camref": "1110l3vRQ2",
    "dest": "https%3A%2F%2Fwww.p1travel.com%2Fnl%2Ffootball%2Fla-liga%2Fsevilla-vs-getafe"
-  },
-  "southampton|2026-12-29": {
-   "camref": "1110l3vRQ2",
-   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fnl%2Ffootball%2Fchampionship%2Fsouthampton-vs-west-ham-united"
   },
   "southampton|2027-01-01": {
    "camref": "1110l3vRQ2",

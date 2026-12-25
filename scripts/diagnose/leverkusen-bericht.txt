@@ -70,6 +70,12 @@ CHRISTMAS INTERVIEW WITH MEDINA: ‘SOMETIMES WORDS JUST AREN’T ENOUGH’
 Summer, sunshine, swimming and barbecues – that’s more or less what Christmas is like in Facundo Medina’s home country, Argentina. However, the Bayer 04 player has spent the Advent season in Germany for the first time, where festive decorations, Christmas markets and cold winter days are all part of the tradition. But whether in Argentina, Germany or anywhere else – for Medina, who grew up in the poor neighbourhood of Villa Fiorito in Argentina, it’s not the place where he spends the festive season that matters, but rather being together with his family. “Wherever we are, the important thing is spending time together and enjoying a good meal – that simply means everything to me.” In an interview with bayer04.de, the 27-year-old talks about large family gatherings, Christmas memories from his childhood, the roles he takes on during the big celebrations, and why material things are of secondary importance to him.
 
 SHOW MORE
+BAYER 04 - 22.12.2026
+LOAN WATCH: ARTHUR AND ONYEKA IMPRESS IN THE BUNDESLIGA – STEPANOV REPLACES ORANJE LEGEND
+
+Over the past six months, twelve Bayer 04 players have been on loan both at home and abroad. Arthur and Francis Onyeka have quickly established themselves as regulars in the Bundesliga, while Luca Erlein and Farid Alfa-Ruprecht have been racking up playing time for teams in Bundesliga 2. Meanwhile, players such as Artem Stepanov, Ernest Poku, Jeanuel Belocian and Jeremiah Mensah have been playing abroad.
+
+SHOW MORE
 WOMEN - 22.12.2026
 MONDAY NIGHT AND SATURDAY AFTERNOON HOME GAMES: WOMEN’S MATCHDAYS 16 TO 19 SCHEDULED
 
@@ -80,12 +86,6 @@ BAYER 04 - 22.12.2026
 OERMANN JOINS VFL WOLFSBURG ON LOAN
 
 Bayer 04 have loaned defender Tim Oermann to Bundesliga 2 club VfL Wolfsburg. The 23-year-old defender joins the Lower Saxony-based side – currently third in the table – on loan until the end of the current 2026/27 season with the option to buy. Oermann’s contract at Leverkusen runs to 30 June 2029.
-
-SHOW MORE
-WERKSELF-TV - 20.12.2026
-WOMEN: TV-HIGHLIGHTS OF 1-2 LOSS AT MAINZ 05
-
-Werkself-TV shows the highlights of Bayer 04 Women's 1-2 loss at Mainz 05 on Matchday 13 of the 2026/27 Google Pixel Women's Bundesliga.
 
 SHOW MORE
 
@@ -121,34 +121,34 @@ Accessibility
 |
 Contact
 ----- NETWERKDIAGNOSE -----
-hoofdpagina: 200 https://www.bayer04.de/en-us/news/bundesliga/tickets-for-the-home-match-against-sv-07-elversberg server=- cf-ray=nee inhoud=text/html;charset=UTF-8
+hoofdpagina: 200 https://www.bayer04.de/en-us/news/bundesliga/tickets-for-the-home-match-against-sv-07-elversberg server=- cf-ray=nee inhoud=text/html; charset=utf-8
 eindadres: https://www.bayer04.de/en-us/news/bundesliga/tickets-for-the-home-match-against-sv-07-elversberg
 titel: Tickets for the home match against SV 07 Elversberg | Bayer04.de
-lengte html: 146142 tekens; frames: 1
-xhr/fetch: 204 POST https://ad.doubleclick.net/ccm/s/collect?auid=899958551.1798114636&gtm=45be6cg1v9165828971za208zd9165828971xecxf1&fmt=8 (-)
-xhr/fetch: 200 POST https://www.google.com/ccm/collect?rcb=7&frm=0&apvc=1&auid=899958551.1798114636&dt=Tickets%20for%20the%20home%20match%20against%20SV%2007%20 (-)
-xhr/fetch: 200 POST https://www.google.com/rmkt/collect/11217995571/?random=1798114635717&cv=11&fst=1798114635717&fmt=8&bg=ffffff&guid=ON&async=1&en=gtag.config (-)
+lengte html: 144878 tekens; frames: 1
+xhr/fetch: 200 POST https://www.google.com/ccm/collect?rcb=12&frm=0&apvc=1&auid=647509133.1798200198&dt=Tickets%20for%20the%20home%20match%20against%20SV%2007%2 (-)
+xhr/fetch: 204 POST https://ad.doubleclick.net/ccm/s/collect?auid=647509133.1798200198&gtm=45be6cg1h1v9165828971za208zd9165828971xecxf1&fmt=8 (-)
+xhr/fetch: 200 POST https://www.google.com/rmkt/collect/11217995571/?random=1798200197902&cv=11&fst=1798200197902&fmt=8&bg=ffffff&guid=ON&async=1&en=gtag.config (-)
 xhr/fetch: 200 GET https://www.bayer04.de/env.json (application/json; charset=UTF-)
 xhr/fetch: 200 GET https://www.bayer04.de/assets/i18n/de-de.json (application/json; charset=UTF-)
-xhr/fetch: 200 GET https://www.bayer04.de/assets/i18n/en-us.json (application/json; charset=UTF-)
 xhr/fetch: 200 GET https://werkself-web-api-prod-cached.b04itpg.de/api/metadata/translations (text/plain; charset=utf-8)
+xhr/fetch: 200 GET https://www.bayer04.de/assets/i18n/en-us.json (application/json; charset=UTF-)
 xhr/fetch: 200 GET https://werkself-web-api-prod-cached.b04itpg.de/api/metadata/settings?exclude=routes (application/json; charset=utf-)
 xhr/fetch: 200 GET https://werkself-web-api-prod-cached.b04itpg.de/api/metadata/translations (text/plain; charset=utf-8)
-xhr/fetch: 200 GET https://werkself-web-api-prod-cached.b04itpg.de/api/metadata/menu/web (application/json; charset=utf-)
 xhr/fetch: 200 GET https://werkself-web-api-prod-cached.b04itpg.de/api/live_ticker/game_state (application/json; charset=utf-)
+xhr/fetch: 200 GET https://werkself-web-api-prod-cached.b04itpg.de/api/metadata/menu/web (application/json; charset=utf-)
 xhr/fetch: 200 GET https://werkself-web-api-prod-cached.b04itpg.de/api/metadata/available_languages (application/json; charset=utf-)
 xhr/fetch: 200 GET https://werkself-web-api-prod-cached.b04itpg.de/api/metadata/entity/byRoute?route=/en-us/news/bundesliga/tickets-for-the-home-match-against- (application/json; charset=utf-)
-xhr/fetch: 200 GET https://api.usercentrics.eu/settings/GBUfjS3d1/latest/languages.json (application/json)
 xhr/fetch: 200 HEAD https://b04-ep-media-prod.azureedge.net/pickerimages/20250515_Webseite_Flyout-Menue_Hintergrund_729799_XL.jpg (image/jpeg)
+xhr/fetch: 200 GET https://api.usercentrics.eu/settings/GBUfjS3d1/latest/languages.json (application/json)
 xhr/fetch: 200 GET https://werkself-web-api-prod-cached.b04itpg.de/api/matchDays/2e8fc5a17ace4a4b8cd52aa121d331b6 (application/json; charset=utf-)
 xhr/fetch: 200 GET https://werkself-web-api-prod-cached.b04itpg.de/api/metadata/entity/byRoute?route=/en-us/news/bundesliga/tickets-for-the-home-match-against- (application/json; charset=utf-)
 xhr/fetch: 200 POST https://www.bayer04.de/shop/api/v1/cart (application/json)
-xhr/fetch: 200 GET https://werkself-web-api-prod-cached.b04itpg.de/api/metadata/seoAndTracking/66141e898142418fa50aa2b7a888c7e2 (application/json; charset=utf-)
 xhr/fetch: 200 GET https://werkself-web-api-prod-cached.b04itpg.de/api/metadata/routes/byEntity/66141e898142418fa50aa2b7a888c7e2 (application/json; charset=utf-)
-xhr/fetch: 200 GET https://werkself-web-api-prod-cached.b04itpg.de/api/layout/news/66141e898142418fa50aa2b7a888c7e2 (application/json; charset=utf-)
+xhr/fetch: 200 GET https://werkself-web-api-prod-cached.b04itpg.de/api/metadata/seoAndTracking/66141e898142418fa50aa2b7a888c7e2 (application/json; charset=utf-)
 xhr/fetch: 200 GET https://werkself-web-api-prod-cached.b04itpg.de/api/news/66141e898142418fa50aa2b7a888c7e2 (application/json; charset=utf-)
 xhr/fetch: 200 GET https://api.usercentrics.eu/settings/GBUfjS3d1/latest/en.json (application/json)
 xhr/fetch: 200 GET https://werkself-web-api-prod-cached.b04itpg.de/api/metadata/routes/byEntity/66141e89-8142-418f-a50a-a2b7a888c7e2 (application/json; charset=utf-)
+xhr/fetch: 200 GET https://werkself-web-api-prod-cached.b04itpg.de/api/layout/news/66141e898142418fa50aa2b7a888c7e2 (application/json; charset=utf-)
 xhr/fetch: 200 GET https://api.usercentrics.eu/translations/translations-en.json (application/json)
 mislukt: https://responder.wt-safetag.com/resp/api/get/969665527401678?url=https%3A%2F%2Fwww.bayer04.de%2F&v=5 -> net::ERR_ABORTED
 console-fout: Failed to load resource: the server responded with a status of 404 (Not Found)

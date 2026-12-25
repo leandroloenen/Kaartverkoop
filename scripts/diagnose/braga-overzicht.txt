@@ -18,6 +18,8 @@ https://scbraga.pt/en/ticketing
 https://scbraga.pt/en/matches
 https://scbraga.pt/en/news
 https://scbraga.pt/stadium
+https://scbraga.pt/en/news/arvore-dos-sonhos-or-sc-braga
+https://scbraga.pt/en/news/sub-17-conhecem-calendario-da-fase-de-campeao
 https://scbraga.pt/en/news/mensagem-de-natal-or-antonio-salvador
 https://scbraga.pt/en/news/training-like-a-pro-reuniu-atletas-em-tres-dias-de-aprendizagem-e-experiencias
 https://scbraga.pt/en/news/forum-de-socios-do-sc-braga-reuniu-pela-segunda-vez
@@ -28,8 +30,6 @@ https://scbraga.pt/en/news/sc-braga-perde-diante-do-estrela-da-amadora
 https://scbraga.pt/en/news/jose-violante-representa-o-sc-braga-na-ibercup-convention-2026
 https://scbraga.pt/en/news/transportes-or-sc-braga-vs-academico-de-viseu-fc
 https://scbraga.pt/en/news/linus-kurts:-%22focados-em-dar-continuidade-a-este-momento%22
-https://scbraga.pt/en/news/franclim-carvalho:-%22adversario-dificil-mas-totalmente-focados-em-vencer%22
-https://scbraga.pt/en/news/natacao-do-sc-braga-conquista-37-podios-no-torregri-cadetes-2026
 https://www.solverde.pt/casino
 https://eu.puma.com/
 https://amco.pt/
@@ -55,32 +55,32 @@ https://scbraga.pt/cookies-settings
 hoofdpagina: 200 https://scbraga.pt/en/news server=cloudflare cf-ray=ja inhoud=text/html; charset=utf-8
 eindadres: https://scbraga.pt/en/news
 titel: Latest news | SC Braga
-lengte html: 111383 tekens; frames: 1
-xhr/fetch: 200 POST https://scbraga.pt/cdn-cgi/challenge-platform/h/g/precursor/17ee31ac63b7/0.39926349291177166:1798114221:QGEH2FM_XF7ODDR-8Ir_d7kxw5VxJpiGY4ch (application/json; charset=UTF-)
-xhr/fetch: 204 POST https://www.google-analytics.com/g/collect?v=2&tid=G-XZ5MVNRTZE&gtm=45He6cg1h1v9257857408za208zd9257857408xf1&_p=1798116149411&gcs=G100&gcd= (text/plain)
-xhr/fetch: 204 POST https://www.google-analytics.com/g/collect?v=2&tid=G-XZ5MVNRTZE&gtm=45He6cg1h1v9257857408za208zd9257857408xf1&_p=1798116149411&gcs=G100&gcd= (text/plain)
+lengte html: 111293 tekens; frames: 1
+xhr/fetch: 200 POST https://scbraga.pt/cdn-cgi/challenge-platform/h/g/precursor/17ee31ac63b7/0.768242809764831:1798200626:zX2Q_rwTnnY7bCr_wo53__jV3R1TLrI-eOGPtH (application/json; charset=UTF-)
+xhr/fetch: 404 GET https://assets.scbraga.pt/8.9/locales/en-GB/auth.json (text/html)
+xhr/fetch: 404 GET https://assets.scbraga.pt/8.9/locales/en-GB/ticketing_accessibility.json (text/html)
+xhr/fetch: 404 GET https://assets.scbraga.pt/8.9/locales/en-GB/profile.json (text/html)
 xhr/fetch: 404 GET https://assets.scbraga.pt/8.9/locales/en-GB/auth_common.json (text/html)
+xhr/fetch: 404 GET https://assets.scbraga.pt/8.9/locales/en-GB/common.json (text/html)
 xhr/fetch: 404 GET https://assets.scbraga.pt/8.9/locales/en-GB/events.json (text/html)
 xhr/fetch: 404 GET https://assets.scbraga.pt/8.9/locales/en-GB/subscriptions.json (text/html)
 xhr/fetch: 404 GET https://assets.scbraga.pt/8.9/locales/en-GB/ui_common.json (text/html)
-xhr/fetch: 404 GET https://assets.scbraga.pt/8.9/locales/en-GB/ticketing_common.json (text/html)
 xhr/fetch: 404 GET https://assets.scbraga.pt/8.9/locales/en-GB/ticketing_event.json (text/html)
-xhr/fetch: 404 GET https://assets.scbraga.pt/8.9/locales/en-GB/common.json (text/html)
-xhr/fetch: 404 GET https://assets.scbraga.pt/8.9/locales/en-GB/profile.json (text/html)
-xhr/fetch: 404 GET https://assets.scbraga.pt/8.9/locales/en-GB/auth.json (text/html)
-xhr/fetch: 404 GET https://assets.scbraga.pt/8.9/locales/en-GB/ticketing_accessibility.json (text/html)
+xhr/fetch: 404 GET https://assets.scbraga.pt/8.9/locales/en-GB/ticketing_common.json (text/html)
+xhr/fetch: 204 POST https://www.google-analytics.com/g/collect?v=2&tid=G-XZ5MVNRTZE&gtm=45He6cg1v9257857408za208zd9257857408xf1&_p=1798201735509&gcs=G100&gcd=13 (text/plain)
+xhr/fetch: 204 POST https://www.google-analytics.com/g/collect?v=2&tid=G-XZ5MVNRTZE&gtm=45He6cg1v9257857408za208zd9257857408xf1&_p=1798201735509&gcs=G100&gcd=13 (text/plain)
 xhr/fetch: 404 GET https://assets.scbraga.pt/8.9/locales/en-GB/ticketing_booking.json (text/html)
-xhr/fetch: 200 GET https://assets.scbraga.pt/8.9/locales/en/auth.json (application/json)
-xhr/fetch: 200 GET https://assets.scbraga.pt/8.9/locales/en/events.json (application/json)
+xhr/fetch: 200 GET https://assets.scbraga.pt/8.9/locales/en/common.json (application/json)
 xhr/fetch: 404 GET https://assets.scbraga.pt/8.9/locales/en-GB/currency_common.json (text/html)
+xhr/fetch: 200 GET https://assets.scbraga.pt/8.9/locales/en/auth.json (application/json)
+xhr/fetch: 404 GET https://assets.scbraga.pt/8.9/locales/en-GB/subscription_common.json (text/html)
+xhr/fetch: 200 GET https://assets.scbraga.pt/8.9/locales/en/ui_common.json (application/json)
 xhr/fetch: 404 GET https://assets.scbraga.pt/8.9/locales/en-GB/payment_common.json (text/html)
 xhr/fetch: 200 GET https://assets.scbraga.pt/8.9/locales/en/profile.json (application/json)
-xhr/fetch: 404 GET https://assets.scbraga.pt/8.9/locales/en-GB/subscription_common.json (text/html)
 xhr/fetch: 200 GET https://assets.scbraga.pt/8.9/locales/en/subscriptions.json (application/json)
-xhr/fetch: 200 GET https://assets.scbraga.pt/8.9/locales/en/ui_common.json (application/json)
-xhr/fetch: 200 GET https://assets.scbraga.pt/8.9/locales/en/common.json (application/json)
+xhr/fetch: 200 GET https://assets.scbraga.pt/8.9/locales/en/events.json (application/json)
+xhr/fetch: 200 GET https://assets.scbraga.pt/8.9/locales/en/auth_common.json (application/json)
 xhr/fetch: 200 GET https://assets.scbraga.pt/8.9/locales/en/ticketing_common.json (application/json)
-xhr/fetch: 200 GET https://assets.scbraga.pt/8.9/locales/en/subscription_common.json (application/json)
 console-fout: Failed to load resource: the server responded with a status of 404 ()
 console-fout: Failed to load resource: the server responded with a status of 404 ()
 console-fout: Failed to load resource: the server responded with a status of 404 ()
