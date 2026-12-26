@@ -82,7 +82,7 @@ mailto:info@cagliaricalcio.com
 hoofdpagina: 200 https://cagliaricalcio.com/en/news/ server=- cf-ray=nee inhoud=text/html; charset=UTF-8
 eindadres: https://cagliaricalcio.com/en/news/
 titel: News - Cagliari
-lengte html: 366244 tekens; frames: 2
+lengte html: 366197 tekens; frames: 2
 xhr/fetch: 200 GET https://cdn.iubenda.com/cs/tcf/v3-versioned/vendorlist.190.json (application/json)
 xhr/fetch: 204 POST https://idb.iubenda.com/csdata?db=hits1 (-)
 xhr/fetch: 200 POST https://cagliaricalcio.com/wp-content/themes/cagliari-theme/AJAX/ajax-geoip.php (text/html; charset=UTF-8)
@@ -90,7 +90,7 @@ xhr/fetch: 200 POST https://cagliaricalcio.com/wp-content/themes/cagliari-theme/
 xhr/fetch: 200 GET https://itabul.com/list/itabul-sites.php (text/plain; charset=UTF-8)
 xhr/fetch: 200 GET https://itabul.com/list/itabul-license-data.php?domain=cagliaricalcio.com (application/json)
 xhr/fetch: 200 GET https://itabul.com/list/itabul-license-data.php?domain=cagliaricalcio.com (application/json)
+xhr/fetch: 204 POST https://www.google-analytics.com/g/collect?v=2&tid=G-Z8XTSX8NMY&gtm=45je6cg1v9175544156za20ozb9301157266zd9301157266xf1&_p=1798285692287&gcs (text/plain)
 xhr/fetch: 200 POST https://cagliaricalcio.com/wp-content/themes/cagliari-theme/AJAX/ajax-geoip.php (text/html; charset=UTF-8)
-xhr/fetch: 204 POST https://www.google-analytics.com/g/collect?v=2&tid=G-Z8XTSX8NMY&gtm=45je6cg1v9175544156za20ozb9301157266zd9301157266xf1&_p=1798201104538&gcs (text/plain)
 xhr/fetch: 200 POST https://itabul.com/api/widget-live-score.php (application/json; charset=utf-)
 begin html: <!DOCTYPE html><html lang="en-US" class="lenis lenis-smooth"><head>  <script async="" src="https://cs.iubenda.com/cookie-solution/confs/js/83079530.js"></script><script src="https://cdn.iubenda.com/cookie_solution/iubenda_cs/1.112.0/core-en.js" charset="UTF-8"></script><script type="text/javascript" async="" src="https://www.googletagmanager.com/gtag/js?id=G-Z8XTSX8NMY&amp;cx=c&amp;gtm=4e6cg1"></script><script type="text/javascript" async="" src="https://cdn.iubenda.com/cs/iubenda_cs.js"></scrip

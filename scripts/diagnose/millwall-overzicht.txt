@@ -1,6 +1,6 @@
 ADRES: https://www.millwallfc.co.uk/news
 patroon: /news/\d{4}/[a-z]+/\d+/tickets---[a-z0-9-]+/
-aantal links op de pagina: 45
+aantal links op de pagina: 46
 
 https://www.cookieyes.com/product/cookie-consent/?ref=cypbcyb&utm_source=cookie-banner&utm_medium=fl-branding
 https://www.cookieyes.com/product/cookie-consent/?ref=cypbcyb&utm_source=cookie-banner&utm_medium=sl-branding
@@ -37,38 +37,39 @@ https://www.millwallfc.co.uk/club-information/safeguarding
 https://www.millwallfc.co.uk/company-details
 https://www.millwallfc.co.uk/contact-us
 https://images.gc.millwallfcservices.co.uk/7ad2c500-d9d9-11f1-8282-bfa93685db21.pdf
-https://bit.ly/4kgPan9
+https://www.millwallfc.co.uk/matches/first-team/2026/g2647516
+https://www.eticketing.co.uk/millwallfc/Events?preFilter=3&preFilterName=Away%20Games
 
 ----- NETWERKDIAGNOSE -----
 hoofdpagina: 302 https://www.millwallfc.co.uk/news server=AmazonS3 cf-ray=nee inhoud=text/html; charset=utf-8
 eindadres: https://www.millwallfc.co.uk/news/
 titel: News - Millwall FC
-lengte html: 280280 tekens; frames: 7
+lengte html: 291926 tekens; frames: 7
 xhr/fetch: 200 GET https://cdn-cookieyes.com/common/iab-gvl-v3.json (application/json)
 xhr/fetch: 200 GET https://cdn-cookieyes.com/client_data/4b503660ca5026c41598a8e58810c140/VoCqwZO6.json (application/json)
 xhr/fetch: 200 GET https://cdn-cookieyes.com/client_data/4b503660ca5026c41598a8e58810c140/config/WpsPQv8S.json (application/json)
 xhr/fetch: 200 GET https://cdn-cookieyes.com/client_data/4b503660ca5026c41598a8e58810c140/translations/icSE-2U6.json (application/json)
 xhr/fetch: 200 GET https://cdn-cookieyes.com/client_data/4b503660ca5026c41598a8e58810c140/audit-table/ISODMQOX.json (application/json)
 xhr/fetch: 200 GET https://web.gc.millwallfcservices.co.uk/v2/location (application/json)
-xhr/fetch: 200 POST https://m.stripe.com/6 (application/json;charset=utf-8)
 xhr/fetch: 200 GET https://page-templates.cms.web.gc.millwallfcservices.co.uk/v2/news-listing (application/json)
-xhr/fetch: 200 GET https://pages.cms.web.gc.millwallfcservices.co.uk/v2/?page.size=200 (application/json)
-xhr/fetch: 200 GET https://www.millwallfc.co.uk/_nuxt/builds/meta/3b734dae-9fde-4345-84ab-97453c8fe817.json (application/json)
-xhr/fetch: 200 GET https://www.millwallfc.co.uk/news/_payload.json?_b=3b734dae-9fde-4345-84ab-97453c8fe817 (application/json)
-xhr/fetch: 200 GET https://promo-overlays.cms.web.gc.millwallfcservices.co.uk/v1/promo-overlays/?channel=Web (application/json)
-xhr/fetch: 200 GET https://www.millwallfc.co.uk/teams/_payload.json?_b=3b734dae-9fde-4345-84ab-97453c8fe817 (application/json)
-xhr/fetch: 200 GET https://sponsors.cms.web.gc.millwallfcservices.co.uk/v1/footersponsors?pageSize=10 (application/json)
-xhr/fetch: 200 GET https://www.millwallfc.co.uk/_payload.json?_b=3b734dae-9fde-4345-84ab-97453c8fe817 (application/json)
+xhr/fetch: 200 POST https://m.stripe.com/6 (application/json;charset=utf-8)
+xhr/fetch: 200 GET https://www.millwallfc.co.uk/_nuxt/builds/meta/4e258fc5-5db7-411b-9164-4978395aa743.json (application/json)
+xhr/fetch: 200 GET https://www.millwallfc.co.uk/news/_payload.json?_b=4e258fc5-5db7-411b-9164-4978395aa743 (application/json)
+xhr/fetch: 200 GET https://www.millwallfc.co.uk/_payload.json?_b=4e258fc5-5db7-411b-9164-4978395aa743 (application/json)
+xhr/fetch: 200 GET https://www.millwallfc.co.uk/teams/_payload.json?_b=4e258fc5-5db7-411b-9164-4978395aa743 (application/json)
 xhr/fetch: 200 GET https://news.cms.web.gc.millwallfcservices.co.uk/v2/search?page.size=12&page.number=1&sort=featuredOrder%3Aasc&q=(featured%3A1) (application/json)
+xhr/fetch: 200 GET https://news.cms.web.gc.millwallfcservices.co.uk/v1/categories?pageSize=100 (application/json)
+xhr/fetch: 200 GET https://matches.football.web.gc.millwallfcservices.co.uk/v2/matches/2026/t103/g2647516?countryCode=US (application/json)
+xhr/fetch: 200 GET https://www.millwallfc.co.uk/matches/_payload.json?_b=4e258fc5-5db7-411b-9164-4978395aa743 (text/html)
+xhr/fetch: 200 GET https://sponsors.cms.web.gc.millwallfcservices.co.uk/v1/footersponsors?pageSize=10 (application/json)
 xhr/fetch: 200 GET https://sponsors.cms.web.gc.millwallfcservices.co.uk/v1/sections/sponsors?sectionID=newsListing_Web (application/json)
 xhr/fetch: 200 GET https://news.cms.web.gc.millwallfcservices.co.uk/v2/search?page.size=12&page.number=1&sort=featuredOrder%3Aasc&q=(featured%3A1) (application/json)
-xhr/fetch: 200 GET https://www.millwallfc.co.uk/matches/_payload.json?_b=3b734dae-9fde-4345-84ab-97453c8fe817 (text/html)
-xhr/fetch: 200 GET https://news.cms.web.gc.millwallfcservices.co.uk/v1/categories?pageSize=100 (application/json)
+xhr/fetch: 200 GET https://pages.cms.web.gc.millwallfcservices.co.uk/v2/?page.size=200 (application/json)
 xhr/fetch: 200 GET https://advertising.cms.web.gc.millwallfcservices.co.uk/v2/slots/news_page_slot?includeAllAdverts=true (application/json)
 xhr/fetch: 200 GET https://news.cms.web.gc.millwallfcservices.co.uk/v2/search?page.size=10&page.number=1&sort=publishedDateTime%3Adesc (application/json)
 console-fout: requestStorageAccess: Permission denied.
-console-fout: requestStorageAccess: Permission denied.
 console-fout: Hydration completed but contains mismatches.
+console-fout: requestStorageAccess: Permission denied.
 console-fout: Failed to initialize parser
 console-fout: [NUXT_E7002]
 begin html: <!DOCTYPE html><html style="--header-offset: 0px;"><head><link rel="canonical" href="/news/"><script id="SEOSchema" type="application/ld+json">[{"@context":"https://schema.org","@type":"WebPage","name":"Millwall FC","author":"Millwall FC","url":"https://www.millwallfc.co.uk/news/","mainEntityOfPage":"https://www.millwallfc.co.uk/news/","description":"The official home of Millwall Football Club","creator":{"@type":"SportsTeam","name":"Millwall FC","sport":"Football"}},{"@context":"https://schema.

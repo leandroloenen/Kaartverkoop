@@ -9,7 +9,7 @@ https://www.bayer04.de/en-us/news/bayer04/easier-access-to-home-matches-match-ti
 https://b04-ep-media-prod.azureedge.net/pickerdocuments/20260505_Bayer04-ATGB-DinA4-2026_882421_original.pdf
 https://werkselfgo.bayer04.de/
 https://bayer0401.webtrekk.net/969665527401678/re.pl?t=https%3A%2F%2Fwww.monsterenergy.com%2Fde-de%2Fenergy-drinks%2Fmonster-energy%2Fzero-sugar-monster-energy%2F%0A%0A&c=Marketing%3A%20Banner%20Medium%20Rectangle%20Monster%20Zero%20Sugar%2014032024%0A
-https://www.bayer04.de/en-us/shop/jerseys-co/home-jersey?wt_mc=webseite.news_de.heimtrikot_2026_27.sidetower.ad
+https://www.bayer04.de/en-us/shop/jerseys-co/away-jersey?wt_mc=webseite.news_en.auswaertstrikot_2026_27.sidetower.ad
 https://www.bayer04.de/en-us/news/bayer04/christmas-interview-with-medina-sometimes-words-just-arent-enough
 https://www.bayer04.de/en-us/news/bayer04/loan-watch-arthur-and-onyeka-impress-in-the-bundesliga-stepanov-replaces-oranje-legend
 https://www.bayer04.de/en-us/news/women/monday-night-and-saturday-afternoon-home-games-womens-matchdays-16-to-19-scheduled
@@ -56,35 +56,35 @@ https://www.bayer04.de/en-us/page/data-privacy-statement
 https://www.bayer04.de/en-us/page/digital-accessibility
 
 ----- NETWERKDIAGNOSE -----
-hoofdpagina: 200 https://www.bayer04.de/en-us/news/bundesliga/tickets-for-the-home-match-against-sv-07-elversberg server=- cf-ray=nee inhoud=text/html; charset=utf-8
+hoofdpagina: 200 https://www.bayer04.de/en-us/news/bundesliga/tickets-for-the-home-match-against-sv-07-elversberg server=- cf-ray=nee inhoud=text/html;charset=UTF-8
 eindadres: https://www.bayer04.de/en-us/news/bundesliga/tickets-for-the-home-match-against-sv-07-elversberg
 titel: Tickets for the home match against SV 07 Elversberg | Bayer04.de
-lengte html: 144878 tekens; frames: 1
-xhr/fetch: 200 POST https://www.google.com/ccm/collect?rcb=12&frm=0&apvc=1&auid=647509133.1798200198&dt=Tickets%20for%20the%20home%20match%20against%20SV%2007%2 (-)
-xhr/fetch: 204 POST https://ad.doubleclick.net/ccm/s/collect?auid=647509133.1798200198&gtm=45be6cg1h1v9165828971za208zd9165828971xecxf1&fmt=8 (-)
-xhr/fetch: 200 POST https://www.google.com/rmkt/collect/11217995571/?random=1798200197902&cv=11&fst=1798200197902&fmt=8&bg=ffffff&guid=ON&async=1&en=gtag.config (-)
+lengte html: 144919 tekens; frames: 1
 xhr/fetch: 200 GET https://www.bayer04.de/env.json (application/json; charset=UTF-)
+xhr/fetch: 200 POST https://www.google.com/ccm/collect?rcb=1&frm=0&apvc=1&auid=1181656921.1798284829&dt=Tickets%20for%20the%20home%20match%20against%20SV%2007%2 (-)
+xhr/fetch: 204 POST https://ad.doubleclick.net/ccm/s/collect?auid=1181656921.1798284829&gtm=45be6ch0h2v9165828971za208zd9165828971xecxf1&fmt=8 (-)
+xhr/fetch: 200 POST https://www.google.com/rmkt/collect/11217995571/?random=1798284828909&cv=11&fst=1798284828909&fmt=8&bg=ffffff&guid=ON&async=1&en=gtag.config (-)
 xhr/fetch: 200 GET https://www.bayer04.de/assets/i18n/de-de.json (application/json; charset=UTF-)
-xhr/fetch: 200 GET https://werkself-web-api-prod-cached.b04itpg.de/api/metadata/translations (text/plain; charset=utf-8)
 xhr/fetch: 200 GET https://www.bayer04.de/assets/i18n/en-us.json (application/json; charset=UTF-)
 xhr/fetch: 200 GET https://werkself-web-api-prod-cached.b04itpg.de/api/metadata/settings?exclude=routes (application/json; charset=utf-)
+xhr/fetch: 200 GET https://werkself-web-api-prod-cached.b04itpg.de/api/metadata/translations (text/plain; charset=utf-8)
 xhr/fetch: 200 GET https://werkself-web-api-prod-cached.b04itpg.de/api/metadata/translations (text/plain; charset=utf-8)
 xhr/fetch: 200 GET https://werkself-web-api-prod-cached.b04itpg.de/api/live_ticker/game_state (application/json; charset=utf-)
 xhr/fetch: 200 GET https://werkself-web-api-prod-cached.b04itpg.de/api/metadata/menu/web (application/json; charset=utf-)
 xhr/fetch: 200 GET https://werkself-web-api-prod-cached.b04itpg.de/api/metadata/available_languages (application/json; charset=utf-)
 xhr/fetch: 200 GET https://werkself-web-api-prod-cached.b04itpg.de/api/metadata/entity/byRoute?route=/en-us/news/bundesliga/tickets-for-the-home-match-against- (application/json; charset=utf-)
 xhr/fetch: 200 HEAD https://b04-ep-media-prod.azureedge.net/pickerimages/20250515_Webseite_Flyout-Menue_Hintergrund_729799_XL.jpg (image/jpeg)
-xhr/fetch: 200 GET https://api.usercentrics.eu/settings/GBUfjS3d1/latest/languages.json (application/json)
-xhr/fetch: 200 GET https://werkself-web-api-prod-cached.b04itpg.de/api/matchDays/2e8fc5a17ace4a4b8cd52aa121d331b6 (application/json; charset=utf-)
 xhr/fetch: 200 GET https://werkself-web-api-prod-cached.b04itpg.de/api/metadata/entity/byRoute?route=/en-us/news/bundesliga/tickets-for-the-home-match-against- (application/json; charset=utf-)
-xhr/fetch: 200 POST https://www.bayer04.de/shop/api/v1/cart (application/json)
+xhr/fetch: 200 GET https://werkself-web-api-prod-cached.b04itpg.de/api/matchDays/2e8fc5a17ace4a4b8cd52aa121d331b6 (application/json; charset=utf-)
+xhr/fetch: 200 GET https://api.usercentrics.eu/settings/GBUfjS3d1/latest/languages.json (application/json)
 xhr/fetch: 200 GET https://werkself-web-api-prod-cached.b04itpg.de/api/metadata/routes/byEntity/66141e898142418fa50aa2b7a888c7e2 (application/json; charset=utf-)
 xhr/fetch: 200 GET https://werkself-web-api-prod-cached.b04itpg.de/api/metadata/seoAndTracking/66141e898142418fa50aa2b7a888c7e2 (application/json; charset=utf-)
 xhr/fetch: 200 GET https://werkself-web-api-prod-cached.b04itpg.de/api/news/66141e898142418fa50aa2b7a888c7e2 (application/json; charset=utf-)
-xhr/fetch: 200 GET https://api.usercentrics.eu/settings/GBUfjS3d1/latest/en.json (application/json)
-xhr/fetch: 200 GET https://werkself-web-api-prod-cached.b04itpg.de/api/metadata/routes/byEntity/66141e89-8142-418f-a50a-a2b7a888c7e2 (application/json; charset=utf-)
 xhr/fetch: 200 GET https://werkself-web-api-prod-cached.b04itpg.de/api/layout/news/66141e898142418fa50aa2b7a888c7e2 (application/json; charset=utf-)
-xhr/fetch: 200 GET https://api.usercentrics.eu/translations/translations-en.json (application/json)
+xhr/fetch: 200 POST https://www.bayer04.de/shop/api/v1/cart (application/json)
+xhr/fetch: 200 GET https://werkself-web-api-prod-cached.b04itpg.de/api/metadata/routes/byEntity/66141e89-8142-418f-a50a-a2b7a888c7e2 (application/json; charset=utf-)
+xhr/fetch: 200 GET https://api.usercentrics.eu/settings/GBUfjS3d1/latest/en.json (application/json)
+xhr/fetch: 200 GET https://werkself-web-api-prod-cached.b04itpg.de/api/ads/bcbf8a99ee994e7fb97dccedec4a99bd/all (application/json; charset=utf-)
 mislukt: https://responder.wt-safetag.com/resp/api/get/969665527401678?url=https%3A%2F%2Fwww.bayer04.de%2F&v=5 -> net::ERR_ABORTED
 console-fout: Failed to load resource: the server responded with a status of 404 (Not Found)
 begin html: <!DOCTYPE html><html lang="en" translate="no" cdkscrollable="" data-beasties-container=""><head>     <meta charset="utf-8">     <meta name="theme-color" content="#000000">     <title>Tickets for the home match against SV 07 Elversberg | Bayer04.de</title>     <base href="/">     <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=2, viewport-fit=cover">      <link rel="dns-prefetch" href="https://cdn.bayer04.de">     <link rel="dns-prefetch" href="https://app.userce

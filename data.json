@@ -2363,7 +2363,7 @@
    "nu": true,
    "info": false,
    "noot": "Nu in de verkoop; startmoment onbekend.",
-   "bron": "",
+   "bron": "https://ticketshop.willem-ii.nl/verkoop/Willem-II---Ajax-VriendenLoterij-Eredivisie",
    "auto": true,
    "eerst_nu": "2026-12-07"
   },
@@ -3917,18 +3917,6 @@
   },
   {
    "club": "tottenham",
-   "tegen": "Bournemouth",
-   "comp": "Premier League",
-   "aftrap": "2026-12-26T16:00",
-   "fases": [],
-   "nu": true,
-   "info": false,
-   "noot": "",
-   "bron": "https://www.tottenhamhotspur.com/tickets/mens-home-tickets",
-   "auto": true
-  },
-  {
-   "club": "tottenham",
    "tegen": "Brighton and Hove Albion",
    "comp": "Premier League",
    "aftrap": "2026-12-29T20:30",
@@ -5296,6 +5284,30 @@
    "info": false,
    "noot": "De verkoop gaat per niveau van thuispunten (loyaliteitspunten).",
    "bron": "https://www.afcb.co.uk/news/2026/november/23/ticket-points-drop-information-aston-villa-h/",
+   "auto": true
+  },
+  {
+   "club": "coventry",
+   "tegen": "Everton",
+   "comp": "Premier League",
+   "aftrap": "2027-01-16T13:30",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Kaarten zijn er eerst alleen voor leden.",
+   "bron": "https://www.ccfc.co.uk/news/2026/december/22/everton-leeds-h-fixtures-ticket-details-revealed/",
+   "auto": true
+  },
+  {
+   "club": "coventry",
+   "tegen": "Which Is Also Our Memorial Fixture, And Leeds",
+   "comp": "Premier League",
+   "aftrap": "2027-01-31T15:00",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Kaarten zijn er eerst alleen voor leden.",
+   "bron": "https://www.ccfc.co.uk/news/2026/december/22/everton-leeds-h-fixtures-ticket-details-revealed/",
    "auto": true
   },
   {
@@ -7336,6 +7348,29 @@
   },
   {
    "club": "aston-villa",
+   "tegen": "More Info",
+   "comp": "Premier League",
+   "aftrap": "2026-12-26T13:30",
+   "fases": [
+    [
+     "lid",
+     "2026-11-09T10:30",
+     "Leden (volwassenen en junioren)"
+    ],
+    [
+     "vrij",
+     "2026-11-23T10:30",
+     "Vrije verkoop"
+    ]
+   ],
+   "nu": false,
+   "info": false,
+   "noot": "Eerst alleen voor leden; de club verwacht dat de kaarten voor leden snel uitverkocht zijn.",
+   "bron": "https://www.avfc.co.uk/news/2026/november/06/ticketing-crystal-palace-home-ticket-details-26-27/",
+   "auto": true
+  },
+  {
+   "club": "aston-villa",
    "tegen": "Leeds United",
    "comp": "Premier League",
    "aftrap": "2026-12-26T13:30",
@@ -8834,7 +8869,7 @@
    "club": "lyon",
    "tegen": "Lorient",
    "comp": "Ligue 1",
-   "aftrap": "2027-01-17T19:45",
+   "aftrap": "2027-01-17T20:45",
    "fases": [],
    "nu": true,
    "info": false,
@@ -8847,7 +8882,7 @@
    "club": "lyon",
    "tegen": "Bayer Leverkusen",
    "comp": "Europa League",
-   "aftrap": "2027-01-28T20:00",
+   "aftrap": "2027-01-28T21:00",
    "fases": [],
    "nu": true,
    "info": false,
@@ -8855,6 +8890,19 @@
    "bron": "https://billetterie.ol.fr/",
    "auto": true,
    "eerst_nu": "2026-11-30"
+  },
+  {
+   "club": "lyon",
+   "tegen": "Lille",
+   "comp": "Ligue 1",
+   "aftrap": "2027-01-31T20:45",
+   "fases": [],
+   "nu": true,
+   "info": false,
+   "noot": "Verkoop is open (startmoment niet getoond).",
+   "bron": "https://billetterie.ol.fr/",
+   "auto": true,
+   "eerst_nu": "2026-12-26"
   },
   {
    "club": "sporting",
@@ -10303,6 +10351,18 @@
    "auto": true
   },
   {
+   "club": "tottenham",
+   "tegen": "AFC Bournemouth",
+   "comp": "Premier League",
+   "aftrap": "2026-12-26T16:00",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Verkoopinfo volgt: de club heeft de kaartverkoop voor deze wedstrijd nog niet bekendgemaakt.",
+   "bron": "",
+   "fx": true
+  },
+  {
    "club": "hull-city",
    "tegen": "Liverpool",
    "comp": "Premier League",
@@ -10391,18 +10451,6 @@
    "tegen": "Newcastle United",
    "comp": "Premier League",
    "aftrap": "2027-01-07T21:00",
-   "fases": [],
-   "nu": false,
-   "info": true,
-   "noot": "Verkoopinfo volgt: de club heeft de kaartverkoop voor deze wedstrijd nog niet bekendgemaakt.",
-   "bron": "",
-   "fx": true
-  },
-  {
-   "club": "coventry",
-   "tegen": "Everton",
-   "comp": "Premier League",
-   "aftrap": "2027-01-16T13:30",
    "fases": [],
    "nu": false,
    "info": true,
@@ -10509,18 +10557,6 @@
   {
    "club": "hull-city",
    "tegen": "Crystal Palace",
-   "comp": "Premier League",
-   "aftrap": "2027-01-31T15:00",
-   "fases": [],
-   "nu": false,
-   "info": true,
-   "noot": "Verkoopinfo volgt: de club heeft de kaartverkoop voor deze wedstrijd nog niet bekendgemaakt.",
-   "bron": "",
-   "fx": true
-  },
-  {
-   "club": "coventry",
-   "tegen": "Leeds United",
    "comp": "Premier League",
    "aftrap": "2027-01-31T15:00",
    "fases": [],
@@ -13543,18 +13579,6 @@
    "fx": true
   },
   {
-   "club": "lyon",
-   "tegen": "Lille OSC",
-   "comp": "Ligue 1",
-   "aftrap": "2027-01-31T20:45",
-   "fases": [],
-   "nu": false,
-   "info": true,
-   "noot": "Verkoopinfo volgt: de club heeft de kaartverkoop voor deze wedstrijd nog niet bekendgemaakt.",
-   "bron": "",
-   "fx": true
-  },
-  {
    "club": "marseille",
    "tegen": "Angers SCO",
    "comp": "Ligue 1",
@@ -14719,7 +14743,7 @@
    ]
   ]
  },
- "bijgewerkt": "2026-12-25",
+ "bijgewerkt": "2026-12-26",
  "SCHATTING": {
   "union": {
    "n": 1,
@@ -14944,9 +14968,9 @@
    "max": 67
   },
   "lyon": {
-   "n": 2,
-   "mediaan": 59,
-   "min": 48,
+   "n": 3,
+   "mediaan": 48,
+   "min": 36,
    "max": 59
   },
   "sporting": {

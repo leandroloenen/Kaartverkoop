@@ -31,13 +31,13 @@ Serie A - Giornata 17
 Monza
 20:45
 Milan
-08
-Giorni
 07
+Giorni
+08
 Ore
-35
+05
 Minuti
-55
+19
 Secondi
 INFORMAZIONI
 HOME
@@ -46,13 +46,13 @@ Serie A - Giornata 18
 Milan
 20:45
 Fiorentina
-11
+10
 Giorni
-07
+08
 Ore
-35
+05
 Minuti
-55
+19
 Secondi
 ACQUISTA BIGLIETTI
 Schedule month filter
@@ -205,27 +205,27 @@ titel: Calendario e risultati AC Milan 2026/27
 lengte html: 809942 tekens; frames: 7
 xhr/fetch: 200 GET https://cdn.cookielaw.org/consent/84866ec5-bc64-4c22-af96-7b593b68fe4d/84866ec5-bc64-4c22-af96-7b593b68fe4d.json (application/json)
 xhr/fetch: 200 GET https://geolocation.onetrust.com/cookieconsentpub/v1/geo/location (application/json)
+xhr/fetch: 200 GET https://securepubads.g.doubleclick.net/pagead/purl_config?url=https%3A%2F%2Fwww.acmilan.com%2Fit%2Fstagione%2Factive%2Fcalendario%2Fcompleto (application/json; charset=UTF-)
 xhr/fetch: 200 GET https://www.acmilan.com/api/auth/session (application/json)
 xhr/fetch: 200 GET https://cdn.cookielaw.org/consent/84866ec5-bc64-4c22-af96-7b593b68fe4d/01975e5a-9948-7531-8340-61195e64e966/it.json (application/json)
-xhr/fetch: 200 GET https://cdn.cookielaw.org/scripttemplates/202611.1.0/assets/v2/otPcCenter.json (application/json)
-xhr/fetch: 200 GET https://cdn.cookielaw.org/scripttemplates/202611.1.0/assets/otFlat.json (application/json)
-xhr/fetch: 200 GET https://cdn.cookielaw.org/scripttemplates/202611.1.0/assets/otCommonStyles.css (text/css)
-xhr/fetch: 200 GET https://www.acmilan.com/api/auth/session (application/json)
 xhr/fetch: 200 GET https://www.acmilan.com/it/stagione/attiva/calendario/completo?_rsc=MM3angpH1Hpwz4kJ (text/x-component)
 xhr/fetch: 200 GET https://www.acmilan.com/it/stagione/2026/classifiche/serie-a?_rsc=MM3angpH1Hpwz4kJ (text/x-component)
 xhr/fetch: 200 GET https://www.acmilan.com/it?_rsc=MM3angpH1Hpwz4kJ (text/x-component)
-xhr/fetch: 200 GET https://cdn.cookielaw.org/logos/static/ot_guard_logo.svg (image/svg+xml)
+xhr/fetch: 200 GET https://cdn.cookielaw.org/scripttemplates/202611.1.0/assets/v2/otPcCenter.json (application/json)
+xhr/fetch: 200 GET https://www.acmilan.com/api/auth/session (application/json)
+xhr/fetch: 200 GET https://cdn.cookielaw.org/scripttemplates/202611.1.0/assets/otFlat.json (application/json)
+xhr/fetch: 200 GET https://cdn.cookielaw.org/scripttemplates/202611.1.0/assets/otCommonStyles.css (text/css)
 xhr/fetch: 200 GET https://www.acmilan.com/it/stagione/2026/classifiche/serie-a?_rsc=2fNjkwB5JwyfgnOj (text/x-component)
 xhr/fetch: 200 GET https://www.acmilan.com/it/stagione/attiva/calendario/completo?_rsc=2fNjkwB5JwyfgnOj (text/x-component)
-xhr/fetch: 200 GET https://www.acmilan.com/it/stagione/attiva/calendario/completo?_rsc=8kNo35Px-Tv0Ow9s (text/x-component)
-xhr/fetch: 200 GET https://www.acmilan.com/it/stagione/2026/classifiche/serie-a?_rsc=o9fQaWeRLehP-8gu (text/x-component)
-xhr/fetch: 200 GET https://www.acmilan.com/it/stagione/attiva/calendario/completo?_rsc=PeZVITLKwzVfOXqf (text/x-component)
 xhr/fetch: 200 GET https://www.acmilan.com/it/stagione/2026/classifiche/serie-a?_rsc=PeZVITLKwzVfOXqf (text/x-component)
 xhr/fetch: 200 GET https://www.acmilan.com/it/stagione/2026/classifiche/serie-a?_rsc=ko__P57kXV-haPaf (text/x-component)
+xhr/fetch: 200 GET https://www.acmilan.com/it/stagione/attiva/calendario/completo?_rsc=8kNo35Px-Tv0Ow9s (text/x-component)
+xhr/fetch: 200 GET https://www.acmilan.com/it/stagione/attiva/calendario/completo?_rsc=PeZVITLKwzVfOXqf (text/x-component)
+xhr/fetch: 200 GET https://www.acmilan.com/it/stagione/2026/classifiche/serie-a?_rsc=o9fQaWeRLehP-8gu (text/x-component)
+xhr/fetch: 200 GET https://cdn.cookielaw.org/logos/static/ot_guard_logo.svg (image/svg+xml)
 xhr/fetch: 200 GET https://www.acmilan.com/it/stagione/attiva/calendario/completo?_rsc=ko__P57kXV-haPaf (text/x-component)
-xhr/fetch: 200 GET https://securepubads.g.doubleclick.net/gampad/ads?pvsid=4934017300004018&correlator=1226439570162393&eid=95413968%2C122880507%2C122882490%2C (text/plain; charset=UTF-8)
-xhr/fetch: 204 HEAD https://analytics.google.com/g/collect?a=adblocker_check (text/plain)
-xhr/fetch: 200 GET https://securepubads.g.doubleclick.net/pcs/view?xai=AKAOjsui7h04FaVzHwfi_Eu80ysLTtsbQX7PAdcTeFfW5wmjVbmCJB4QvBctptC5aEQjUg3wep7e7LdlEdLG2OK0 (image/gif)
-xhr/fetch: 200 GET https://securepubads.g.doubleclick.net/pcs/view?xai=AKAOjsvve_KRUTyArRwt1hHAF00FmEszBeJcibB1olHfE7D3vPkvkZ22dBk1qCh-sSM6gEeJT_mxsWy_zXfMcoGd (image/gif)
-xhr/fetch: 204 GET https://pagead2.googlesyndication.com/pagead/gen_204?id=av-js&type=fle-fetch-start2 (image/gif)
+xhr/fetch: 200 GET https://www.acmilan.com/it?_rsc=2fNjkwB5JwyfgnOj (text/x-component)
+xhr/fetch: 200 GET https://www.acmilan.com/it?_rsc=xv62kfI5DZ238xgk (text/x-component)
+xhr/fetch: 200 GET https://www.acmilan.com/it/aggiungi-al-calendario?_rsc=MM3angpH1Hpwz4kJ (text/x-component)
+xhr/fetch: 200 GET https://securepubads.g.doubleclick.net/gampad/ads?pvsid=5427941223337193&correlator=1559108681057847&eid=95403397%2C122882438%2C95413127%2C9 (text/plain; charset=UTF-8)
 begin html: <!DOCTYPE html><html lang="it" class="milanpulse_578869a8-module__pAloSa__variable googlesansflex_93f3fd69-module__vWk8XW__variable antialiased" data-scroll-behavior="smooth"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="stylesheet" href="/_next/static/chunks/0ohgx187bku8f.css?dpl=dpl_Dwh1boXxpty2vvZMpsFv2h2EunDX" data-precedence="next"><link rel="stylesheet" href="/_next/static/chunks/0.-u1tyn08oqe.css?dpl=dpl_Dwh1boXxpty2vvZMpsFv2h2E

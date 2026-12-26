@@ -157,6 +157,20 @@
   ]
  },
  {
+  "k": "aston-villa",
+  "naam": "Aston Villa",
+  "tegen": "More Info",
+  "comp": "Premier League",
+  "aftrap": "2026-12-26T13:30",
+  "stadion": "Villa Park",
+  "stad": "Birmingham",
+  "status": "La venta ha empezado",
+  "waarom": [
+   "Disponible sin ser socio (venta general).",
+   "Se juega en Villa Park (Birmingham)."
+  ]
+ },
+ {
   "k": "sheffield-united",
   "naam": "Sheffield United",
   "tegen": "Middlesbrough",
@@ -247,6 +261,20 @@
   "stadion": "Tottenham Hotspur Stadium",
   "stad": "Londres",
   "status": "Entradas a la venta",
+  "waarom": [
+   "Se puede combinar con Crystal Palace - Arsenal en Londres el domingo 27 diciembre.",
+   "Se juega en Tottenham Hotspur Stadium (Londres)."
+  ]
+ },
+ {
+  "k": "tottenham",
+  "naam": "Tottenham Hotspur",
+  "tegen": "AFC Bournemouth",
+  "comp": "Premier League",
+  "aftrap": "2026-12-26T16:00",
+  "stadion": "Tottenham Hotspur Stadium",
+  "stad": "Londres",
+  "status": "Información de venta próximamente",
   "waarom": [
    "Se puede combinar con Crystal Palace - Arsenal en Londres el domingo 27 diciembre.",
    "Se juega en Tottenham Hotspur Stadium (Londres)."

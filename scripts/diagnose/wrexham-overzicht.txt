@@ -17,6 +17,7 @@ https://www.wrexhamafc.co.uk/tickets
 https://www.wrexhamafc.co.uk/videos
 https://www.wrexhamafc.co.uk/the-club
 https://www.wrexhamafc.co.uk/wrexham-afc-foundation
+https://www.wrexhamafc.co.uk/news/2026/december/26/Jacques-Ekomie-We-want-to-keep-our-standards-/
 https://www.wrexhamafc.co.uk/news/2026/december/24/2026-27-video-half-season-passes-now-on-sale/
 https://www.wrexhamafc.co.uk/news/2026/december/24/phil-parkinson---it-s-what-christmas-football-is-all-about-/
 https://www.wrexhamafc.co.uk/news/2026/december/24/first-team-players-spread-christmas-cheer-at-foundation-community-day/
@@ -26,7 +27,6 @@ https://www.wrexhamafc.co.uk/news/2026/december/23/our-gift-a-ball-campaign-brin
 https://www.wrexhamafc.co.uk/news/2026/december/23/wrexham-afc-launches-its-2025-26-impact-report/
 https://www.wrexhamafc.co.uk/news/2026/december/23/evan-lewis---there-is-hopefully-a-lot-to-come-from-me-/
 https://www.wrexhamafc.co.uk/news/2026/december/23/Wrexham-AFC-vs-Watford-tickets-now-on-sale-to-Members/
-https://www.wrexhamafc.co.uk/news/2026/december/22/club-legends-visit-nightingale-house-hospice/
 https://www.firefox.com/
 https://www.macron.com/uk
 https://www.nexplayground.com/
@@ -57,36 +57,36 @@ https://www.wrexhamafc.co.uk/terms-of-use
 https://www.wrexhamafc.co.uk/privacy-policy
 https://www.wrexhamafc.co.uk/accessibility
 https://www.wrexhamafc.co.uk/company-details
-https://www.wrexhamafc.co.uk/news/
+https://www.wrexhamafc.co.uk/matches/mens-team/2026/g2647523
 
 ----- NETWERKDIAGNOSE -----
 hoofdpagina: 302 https://www.wrexhamafc.co.uk/news server=AmazonS3 cf-ray=nee inhoud=text/html; charset=utf-8
 eindadres: https://www.wrexhamafc.co.uk/news/
 titel: News - Wrexham AFC
-lengte html: 276062 tekens; frames: 7
+lengte html: 286574 tekens; frames: 7
 xhr/fetch: 200 GET https://cdn-cookieyes.com/common/iab-gvl-v3.json (application/json)
-xhr/fetch: 200 GET https://api.usestoryteller.com/api/app/settings/settings/default?ClientPlatform=Web&ClientVersion=10.13.16&x-storyteller-api-key=9d2724ee-11 (application/json; charset=utf-)
 xhr/fetch: 200 GET https://cdn-cookieyes.com/client_data/7554c8aeea9144455f034ba0cee81a5d/iNI-FV2_.json (application/json)
 xhr/fetch: 200 GET https://cdn-cookieyes.com/client_data/7554c8aeea9144455f034ba0cee81a5d/config/XifuT_gb.json (application/json)
+xhr/fetch: 200 GET https://api.usestoryteller.com/api/app/settings/settings/default?ClientPlatform=Web&ClientVersion=10.13.16&x-storyteller-api-key=9d2724ee-11 (application/json; charset=utf-)
 xhr/fetch: 200 GET https://cdn-cookieyes.com/client_data/7554c8aeea9144455f034ba0cee81a5d/translations/R6HHZkCT.json (application/json)
 xhr/fetch: 200 GET https://cdn-cookieyes.com/client_data/7554c8aeea9144455f034ba0cee81a5d/audit-table/IfI5igcT.json (application/json)
 xhr/fetch: 200 GET https://web.gc.wrexhamafcservices.co.uk/v2/location (application/json)
-xhr/fetch: 200 POST https://m.stripe.com/6 (application/json;charset=utf-8)
 xhr/fetch: 200 GET https://page-templates.cms.web.gc.wrexhamafcservices.co.uk/v2/news-listing (application/json)
-xhr/fetch: 200 GET https://www.wrexhamafc.co.uk/_nuxt/builds/meta/ada04a0c-f799-425e-a2c9-1ca07f11f678.json (application/json)
-xhr/fetch: 200 GET https://www.wrexhamafc.co.uk/news/_payload.json?_b=ada04a0c-f799-425e-a2c9-1ca07f11f678 (application/json)
-xhr/fetch: 200 GET https://sponsors.cms.web.gc.wrexhamafcservices.co.uk/v1/footersponsors?pageSize=10 (application/json)
-xhr/fetch: 200 GET https://promo-overlays.cms.web.gc.wrexhamafcservices.co.uk/v1/promo-overlays/?channel=Web (application/json)
+xhr/fetch: 200 GET https://www.wrexhamafc.co.uk/_nuxt/builds/meta/6df2ee03-000a-499a-88e9-e82d21fb6421.json (application/json)
+xhr/fetch: 200 GET https://www.wrexhamafc.co.uk/news/_payload.json?_b=6df2ee03-000a-499a-88e9-e82d21fb6421 (application/json)
+xhr/fetch: 200 POST https://m.stripe.com/6 (application/json;charset=utf-8)
 xhr/fetch: 200 GET https://news.cms.web.gc.wrexhamafcservices.co.uk/v1/categories?pageSize=100 (application/json)
-xhr/fetch: 200 GET https://www.wrexhamafc.co.uk/teams/_payload.json?_b=ada04a0c-f799-425e-a2c9-1ca07f11f678 (application/json)
-xhr/fetch: 200 GET https://www.wrexhamafc.co.uk/matches/_payload.json?_b=ada04a0c-f799-425e-a2c9-1ca07f11f678 (text/html)
+xhr/fetch: 200 GET https://www.wrexhamafc.co.uk/_payload.json?_b=6df2ee03-000a-499a-88e9-e82d21fb6421 (application/json)
+xhr/fetch: 200 GET https://www.wrexhamafc.co.uk/teams/_payload.json?_b=6df2ee03-000a-499a-88e9-e82d21fb6421 (application/json)
+xhr/fetch: 200 GET https://sponsors.cms.web.gc.wrexhamafcservices.co.uk/v1/footersponsors?pageSize=10 (application/json)
+xhr/fetch: 200 GET https://www.wrexhamafc.co.uk/matches/_payload.json?_b=6df2ee03-000a-499a-88e9-e82d21fb6421 (text/html)
+xhr/fetch: 200 GET https://matches.football.web.gc.wrexhamafcservices.co.uk/v2/matches/2026/t109/g2647523?countryCode=US (application/json)
 xhr/fetch: 200 GET https://pages.cms.web.gc.wrexhamafcservices.co.uk/v2/?page.size=200 (application/json)
-xhr/fetch: 200 GET https://www.wrexhamafc.co.uk/_payload.json?_b=ada04a0c-f799-425e-a2c9-1ca07f11f678 (application/json)
 xhr/fetch: 200 GET https://advertising.cms.web.gc.wrexhamafcservices.co.uk/v2/slots/news_page_slot?includeAllAdverts=true (application/json)
 xhr/fetch: 200 GET https://news.cms.web.gc.wrexhamafcservices.co.uk/v2/search?page.size=10&page.number=1&sort=publishedDateTime%3Adesc (application/json)
 console-fout: requestStorageAccess: Permission denied.
-console-fout: requestStorageAccess: Permission denied.
 console-fout: Hydration completed but contains mismatches.
+console-fout: requestStorageAccess: Permission denied.
 console-fout: Failed to initialize parser
 console-fout: [NUXT_E7002]
 begin html: <!DOCTYPE html><html style="--header-offset: 0px;"><head><link rel="canonical" href="/news/"><script id="SEOSchema" type="application/ld+json">[{"@context":"https://schema.org","@type":"WebPage","name":"Wrexham AFC","author":"Wrexham AFC","url":"https://www.wrexhamafc.co.uk/news/","mainEntityOfPage":"https://www.wrexhamafc.co.uk/news/","description":"The Official website of Wrexham AFC","creator":{"@type":"SportsTeam","name":"Wrexham AFC","sport":"Football"}},{"@context":"https://schema.org","@t
