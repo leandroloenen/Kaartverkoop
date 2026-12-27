@@ -962,7 +962,7 @@
 "club": "blackburn",
 "comp": "FA Cup",
 "eerst_gezien": "2026-12-22",
-"eerst_nu": null,
+"eerst_nu": "2026-12-27",
 "fases": [
 [
 "seizoen",
@@ -981,6 +981,15 @@
 ]
 ],
 "tegen": "Newcastle United"
+},
+"blackburn|2027-01-16|West Bromwich Albion": {
+"aftrap": "2027-01-16T16:00",
+"club": "blackburn",
+"comp": "Championship",
+"eerst_gezien": "2026-12-27",
+"eerst_nu": "2026-12-27",
+"fases": [],
+"tegen": "West Bromwich Albion"
 },
 "bournemouth|2026-12-19|Coventry City": {
 "aftrap": "2026-12-19T16:00",
@@ -7657,6 +7666,15 @@
 "fases": [],
 "tegen": "Club Brugge"
 },
+"union-sg|2027-01-16|La Louvière": {
+"aftrap": "2027-01-16T18:15",
+"club": "union-sg",
+"comp": "Jupiler Pro League",
+"eerst_gezien": "2026-12-27",
+"eerst_nu": "2026-12-27",
+"fases": [],
+"tegen": "La Louvière"
+},
 "union|2026-11-20|Bayer Leverkusen": {
 "aftrap": "2026-11-20T18:30",
 "club": "union",
@@ -8207,6 +8225,15 @@
 "eerst_nu": "2026-12-23",
 "fases": [],
 "tegen": "Preston North End"
+},
+"west-brom|2027-01-01|Stoke City": {
+"aftrap": "2027-01-01T16:00",
+"club": "west-brom",
+"comp": "Championship",
+"eerst_gezien": "2026-12-27",
+"eerst_nu": "2026-12-27",
+"fases": [],
+"tegen": "Stoke City"
 },
 "west-ham|2026-12-26|Norwich City": {
 "aftrap": "2026-12-26T16:00",

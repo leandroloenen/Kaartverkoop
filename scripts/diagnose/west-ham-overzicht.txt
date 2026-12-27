@@ -1,0 +1,94 @@
+ADRES: https://www.whufc.com/en/tickets/home-matches
+patroon: /en/tickets/home-matches/[a-z0-9-]+-h$
+aantal links op de pagina: 60
+
+https://www.whufc.com/
+https://shop.whufc.com/?utm_source=whufc&utm_medium=referral&utm_content=topnavbar
+https://www.eticketing.co.uk/whufc?utm_source=whufc&utm_medium=referral&utm_content=topnavbar
+https://www.whufc.com/en/hospitality
+https://www.whufc.com/en/memberships
+https://www.whufc.com/en/news
+https://www.whufc.com/en/tickets
+https://www.whufc.com/en/matches/mens-team/fixtures
+https://whufc.com/en/video
+https://www.whufc.com/en/teams/mens-team
+https://shop.whufc.com/sale/sale/?utm_source=whufc&utm_medium=referral&utm_campaign=wintersale_2026&utm_content=nav
+https://www.whufc.com/en/tickets/how-to-buy
+https://www.whufc.com/en/tickets/home-matches
+https://www.whufc.com/en/tickets/away-matches
+https://www.whufc.com/en/womens-team-matches
+https://www.whufc.com/en/tickets/west-ham-account
+https://www.whufc.com/en/tickets/ticket-exchange
+https://www.whufc.com/en/tickets/accessibility-information
+https://www.whufc.com/en/tickets/home-matches/swansea-city-h
+https://www.whufc.com/en/tickets/home-matches/cardiff-city-h
+https://www.whufc.com/en/tickets/home-matches/blackburn-rovers-h
+https://www.whufc.com/en/tickets/home-matches/lincoln-city-h
+https://www.newbalance.co.uk/
+https://www.athleteselevated.com/
+https://lprisks.co.uk/
+https://arcsystems.co.uk/
+https://saluscyber.com/
+https://cross-border.corpay.com/en-GB
+https://www.thekingdombank.com/
+https://brewdog.com/
+https://www.lycamobile.co.uk/en/
+https://asi1.ai/mobile?redirectPath=%2Fagent-spaces%2Fwest-ham-united-fc%2Fhome%2Fchat%3Fauto_join%3Dtrue&persona=football&utm_source=west-ham-united-fc&utm_medium=email&utm_campaign=west-ham-united-fc-uk-email-v0-1&utm_content=email-hero-v1
+https://simzy.com/
+https://williamsenvironmental.co.uk/
+https://www.evaair.com/
+https://www.itdglobal.com/
+https://www.goofficial.com/
+https://ounoapp.com/
+https://paulrobinson.co.uk/
+https://www.icecleaning.co.uk/
+https://x.com/WestHam
+https://www.instagram.com/westham
+https://www.youtube.com/westhamunited
+https://www.facebook.com/WestHam/
+https://www.tiktok.com/@westham?lang=en
+https://www.snapchat.com/@westham
+https://www.linkedin.com/company/west-ham-united/
+https://whatsapp.com/channel/0029Va6vHUC59PwRq2Whzh2h
+https://apps.apple.com/gb/app/west-ham-united/id1282971593
+https://play.google.com/store/apps/details?id=de.elasticbrains.west_ham_united&pcampaignid=web_share
+https://www.whufc.com/en/terms-and-conditions-0
+https://www.whufc.com/en/privacy-policy
+https://www.whufc.com/en/cookie-policy
+https://www.whufc.com/en/the-club/safeguarding
+https://www.whufc.com/en/privacy-policy-west-ham-united-foundation
+https://www.whufc.com/en/contact-us-0
+https://www.whufc.com/cookie-policy
+https://www.onetrust.com/products/cookie-consent/
+
+----- NETWERKDIAGNOSE -----
+hoofdpagina: 200 https://www.whufc.com/en/tickets/home-matches server=cloudflare cf-ray=ja inhoud=text/html; charset=utf-8
+eindadres: https://www.whufc.com/en/tickets/home-matches
+titel: Home Matches - West Ham United FC
+lengte html: 554927 tekens; frames: 7
+xhr/fetch: 200 GET https://www.whufc.com/en/news?_rsc=sx7da (text/x-component)
+xhr/fetch: 200 GET https://securepubads.g.doubleclick.net/gampad/ads?pvsid=3979127628422986&correlator=2825751982593415&eid=95403397%2C95410289%2C95413967%2C12 (text/plain; charset=UTF-8)
+xhr/fetch: 200 GET https://securepubads.g.doubleclick.net/gampad/ads?pvsid=3979127628422986&correlator=2825751982593415&eid=95403397%2C95410289%2C95413967%2C12 (text/plain; charset=UTF-8)
+xhr/fetch: 200 GET https://cdn-ukwest.onetrust.com/consent/0198e61e-c6dc-733e-a6e9-16cac6dab8a5/0198e61e-c6dc-733e-a6e9-16cac6dab8a5.json (application/x-javascript)
+xhr/fetch: 200 GET https://cdn-ukwest.onetrust.com/consent/0198e61e-c6dc-733e-a6e9-16cac6dab8a5/0198e61e-c6dc-733e-a6e9-16cac6dab8a5.json (application/x-javascript)
+xhr/fetch: 200 GET https://tags.srv.stackadapt.com/sa.jpeg (image/jpeg)
+xhr/fetch: 200 GET https://securepubads.g.doubleclick.net/pcs/view?xai=AKAOjsvphKeedTTrFXa0hNMp74P_tk52HAMTQ3ZaV3VOkT22ZDn4CNhihTpunGAx4BrZpZfLN-bjRuJeeBqW97ps (image/gif)
+xhr/fetch: 200 GET https://geolocation.onetrust.com/cookieconsentpub/v1/geo/location (application/json)
+xhr/fetch: 204 GET https://pagead2.googlesyndication.com/pagead/gen_204?id=av-js&type=fle-fetch-start2 (image/gif)
+xhr/fetch: 200 GET https://www.whufc.com/api/auth/session (application/json)
+xhr/fetch: 204 GET https://pagead2.googlesyndication.com/pagead/gen_204?id=av-js&type=colleague-executed&name=4 (image/gif)
+xhr/fetch: 200 GET https://geolocation.onetrust.com/cookieconsentpub/v1/geo/location (application/json)
+xhr/fetch: 204 GET https://pagead2.googlesyndication.com/pagead/gen_204?id=av-js&type=reach&proto=CAlgAWgD (image/gif)
+xhr/fetch: 200 GET https://tags.srv.stackadapt.com/saq_pxl?uid=c57-R-JzRcychH35Fg3f_g&is_js=true&landing_url=https%3A%2F%2Fwww.whufc.com%2Fen%2Ftickets%2Fhome- (text/plain; charset=utf-8)
+xhr/fetch: 200 GET https://securepubads.g.doubleclick.net/pcs/view?xai=AKAOjsvus3VtOvn2HFe06pzagavBccWQ08Pxn3an5qvt6K5t_TZZlhVkifdkNBdJUw5gEiTNawDEjryOsG3GjLQR (image/gif)
+xhr/fetch: 307 GET https://www.whufc.com/?_rsc=sx7da (-)
+xhr/fetch: 204 POST https://n.clarity.ms/collect (-)
+xhr/fetch: 200 GET https://click.prod.mplat-ppcprotect.com/v2/recv?lpn=n&plat=&data=eyJjbGllbnRfZGF0YSI6eyJocmVmIjoiaHR0cHM6Ly93d3cud2h1ZmMuY29tL2VuL3RpY2tldHM (application/json)
+xhr/fetch: 200 GET https://www.whufc.com/en (text/x-component)
+xhr/fetch: 200 GET https://cdn-ukwest.onetrust.com/consent/0198e61e-c6dc-733e-a6e9-16cac6dab8a5/0194cf60-0187-73e5-a767-569a6444e023/en.json (application/x-javascript)
+xhr/fetch: 200 GET https://www.whufc.com/en/memberships?_rsc=sx7da (text/x-component)
+xhr/fetch: 200 GET https://www.whufc.com/en/tickets?_rsc=sx7da (text/x-component)
+xhr/fetch: 200 GET https://www.whufc.com/en/tickets/how-to-buy?_rsc=sx7da (text/x-component)
+xhr/fetch: 200 GET https://www.whufc.com/en/hospitality?_rsc=sx7da (text/x-component)
+xhr/fetch: 200 GET https://cdn-ukwest.onetrust.com/scripttemplates/202603.1.0/assets/otFloatingFlat.json (application/json)
+begin html: <!DOCTYPE html><html lang="en" data-theme="westham-web-tokens" style="--site-nav-height: 54px;"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="preload" as="image" imagesrcset="https://contentfulproxy.stadion.io/zl2jjr3puakk/6rB60irvWNIz2c1XSOFwr5/4eae8216ffb79d23ac35657961c89458/SwansesHomeTicketsWhite.png?fm=webp&amp;fit=fill&amp;f=face&amp;w=360&amp;h=149&amp;q=75 360w, https://contentfulproxy.stadion.io/zl2jjr3puakk/6rB60irvWNIz2c1XS

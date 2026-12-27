@@ -152,10 +152,6 @@
    "camref": "1110l3vRQ2",
    "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fbundesliga%2Ffc-bayern-munich-vs-sport-club-freiburg"
   },
-  "betis|2027-01-04": {
-   "camref": "1110l3vRQ2",
-   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fla-liga%2Freal-betis-vs-alaves"
-  },
   "betis|2027-01-17": {
    "camref": "1110l3vRQ2",
    "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fla-liga%2Freal-betis-vs-deportivo-de-la-coruna"
@@ -687,10 +683,6 @@
   "milan|2027-03-07": {
    "camref": "1110l3vRQ2",
    "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fserie-a%2Fac-milan-vs-cagliari"
-  },
-  "millwall|2026-12-29": {
-   "camref": "1110l3vRQ2",
-   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fchampionship%2Fmillwall-fc-vs-portsmouth"
   },
   "millwall|2027-01-01": {
    "camref": "1110l3vRQ2",
@@ -1286,10 +1278,6 @@
    "camref": "1110l3vRQ2",
    "dest": "https%3A%2F%2Fwww.p1travel.com%2Fnl%2Ffootball%2Fbundesliga%2Ffc-bayern-munich-vs-sport-club-freiburg"
   },
-  "betis|2027-01-04": {
-   "camref": "1110l3vRQ2",
-   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fnl%2Ffootball%2Fla-liga%2Freal-betis-vs-alaves"
-  },
   "betis|2027-01-17": {
    "camref": "1110l3vRQ2",
    "dest": "https%3A%2F%2Fwww.p1travel.com%2Fnl%2Ffootball%2Fla-liga%2Freal-betis-vs-deportivo-de-la-coruna"
@@ -1838,10 +1826,6 @@
    "camref": "1110l3vRQ2",
    "dest": "https%3A%2F%2Fwww.p1travel.com%2Fnl%2Ffootball%2Fserie-a%2Fac-milan-vs-cagliari"
   },
-  "millwall|2026-12-29": {
-   "camref": "1110l3vRQ2",
-   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fnl%2Ffootball%2Fchampionship%2Fmillwall-fc-vs-portsmouth"
-  },
   "millwall|2027-01-01": {
    "camref": "1110l3vRQ2",
    "dest": "https%3A%2F%2Fwww.p1travel.com%2Fnl%2Ffootball%2Fchampionship%2Fmillwall-fc-vs-wolverhampton-wanderers"
@@ -2181,10 +2165,6 @@
   "sunderland|2027-03-03": {
    "camref": "1110l3vRQ2",
    "dest": "https%3A%2F%2Fwww.p1travel.com%2Fnl%2Ffootball%2Fpremier-league%2Fsunderland-vs-manchester-united"
-  },
-  "tottenham|2026-12-26": {
-   "camref": "1110l3vRQ2",
-   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fnl%2Ffootball%2Fpremier-league%2Ftottenham-hotspur-vs-bournemouth-fc"
   },
   "tottenham|2027-01-17": {
    "camref": "1110l3vRQ2",
