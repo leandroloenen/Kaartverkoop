@@ -619,6 +619,20 @@
   ]
  },
  {
+  "k": "arsenal",
+  "naam": "Arsenal",
+  "tegen": "Ipswich Town",
+  "comp": "Premier League",
+  "aftrap": "2027-01-02T17:00",
+  "stadion": "Emirates Stadium",
+  "stad": "Londen",
+  "status": "Verkoopinfo volgt",
+  "waarom": [
+   "Te combineren met Millwall - Wolverhampton Wanderers in Londen op vrijdag 1 januari.",
+   "Gespeeld in Emirates Stadium (Londen)."
+  ]
+ },
+ {
   "k": "roma",
   "naam": "AS Roma",
   "tegen": "Frosinone",

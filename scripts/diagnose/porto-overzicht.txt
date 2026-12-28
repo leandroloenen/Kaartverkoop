@@ -16,7 +16,7 @@ https://www.fcporto.pt/pt/multimedia
 https://casas.fcporto.pt/
 https://www.fcporto.pt/pt/feedback
 https://www.fcporto.pt/pt/pesquisa?n=1
-https://www.fcporto.pt/pt/noticias/20261227-pt-reta-final-da-preparacao-para-o-fc-porto-cd-nacional
+https://www.fcporto.pt/pt/noticias/20261227-pt-este-clube-ensina-me-a-olhar-para-a-frente-com-ambicao-fome-e-desejo
 https://www.fcporto.pt/pt/noticias/20261227-pt-dominik-prpic-cedido-ao-levante-ud
 https://www.fcporto.pt/pt/noticias/20261226-pt-de-volta-aos-treinos-a-pensar-no-ultimo-jogo-do-ano
 https://www.fcporto.pt/pt/noticias/20261226-pt-o-passado-e-passado-e-vamos-em-busca-de-ainda-melhores-resultados
@@ -41,16 +41,16 @@ https://www.fcporto.pt/pt/acreditacoes
 hoofdpagina: 200 https://www.fcporto.pt/pt/noticias/?category=1 server=cloudflare cf-ray=ja inhoud=text/html; charset=utf-8
 eindadres: https://www.fcporto.pt/pt/noticias/?category=1
 titel: FC Porto - Notícias
-lengte html: 387670 tekens; frames: 4
-xhr/fetch: 200 POST https://www.google-analytics.com/j/collect?v=1&_v=j102&a=1627621898&t=pageview&_s=1&dl=https%3A%2F%2Fwww.fcporto.pt%2Fpt%2Fnoticias%2F%3Fcat (text/plain)
-xhr/fetch: 204 POST https://analytics.google.com/g/collect?v=2&tid=G-T5DCM09DCZ&gtm=45je6cg1h1v9125817282za20gxf1&_p=1798448949945&_gaz=1&gcd=13l3l3l3l2l1&npa=0 (text/plain)
-xhr/fetch: 200 POST https://www.fcporto.pt/cdn-cgi/challenge-platform/h/g/precursor/17ee31ac63b7/0.030352722110412067:1798445418:DhDfFimYzEOFlmSOfXcuFh76xkN7N83 (application/json; charset=UTF-)
+lengte html: 382619 tekens; frames: 4
+xhr/fetch: 200 POST https://www.google-analytics.com/j/collect?v=1&_v=j102&a=156787116&t=pageview&_s=1&dl=https%3A%2F%2Fwww.fcporto.pt%2Fpt%2Fnoticias%2F%3Fcate (text/plain)
+xhr/fetch: 204 POST https://analytics.google.com/g/collect?v=2&tid=G-T5DCM09DCZ&gtm=45je6cg1v9125817282za20gxf1&_p=1798471160350&_gaz=1&gcd=13l3l3l3l2l1&npa=0&d (text/plain)
+xhr/fetch: 200 POST https://www.fcporto.pt/cdn-cgi/challenge-platform/h/g/precursor/17ee31ac63b7/0.5522536415832773:1798467024:fUF3jwH0krhvDO4YKWYIu5gBbuEzctnFh (application/json; charset=UTF-)
 xhr/fetch: 200 POST https://www.googleapis.com/identitytoolkit/v3/relyingparty/signupNewUser?key=AIzaSyDYEGs1z3GMow626bIZuqfxHwA-aj21Asg (application/json; charset=UTF-)
 xhr/fetch: 200 GET https://connect.facebook.net/app_config/json/510215085792813/ (application/json; charset=utf-)
 xhr/fetch: 200 POST https://www.googleapis.com/identitytoolkit/v3/relyingparty/getAccountInfo?key=AIzaSyDYEGs1z3GMow626bIZuqfxHwA-aj21Asg (application/json; charset=UTF-)
-xhr/fetch: 200 GET https://api.app.fcporto.pt/v2/news?visibility[website]=1&locale=pt&fields=slug,message,category&category=1&season=&bundle=pt.thingpink.web.f (application/json; charset=UTF-)
-xhr/fetch: 200 GET https://api.app.fcporto.pt/v2/containerSections/2?fields=slug,media,category,target,blocks&locale=pt&bundle=pt.thingpink.web.fcporto&platfor (application/json; charset=UTF-)
 xhr/fetch: 200 GET https://api.app.fcporto.pt/v2/seasons?locale=pt&bundle=pt.thingpink.web.fcporto&platform=5 (application/json; charset=UTF-)
 xhr/fetch: 200 GET https://api.app.fcporto.pt/v2/content-categories?locale=pt&bundle=pt.thingpink.web.fcporto&platform=5 (application/json; charset=UTF-)
+xhr/fetch: 200 GET https://api.app.fcporto.pt/v2/containerSections/2?fields=slug,media,category,target,blocks&locale=pt&bundle=pt.thingpink.web.fcporto&platfor (application/json; charset=UTF-)
+xhr/fetch: 200 GET https://api.app.fcporto.pt/v2/news?visibility[website]=1&locale=pt&fields=slug,message,category&category=1&season=&bundle=pt.thingpink.web.f (application/json; charset=UTF-)
 console-fout: requestStorageAccess: Permission denied.
 begin html: <!DOCTYPE html><html lang="pt" amp="" data-react-helmet="lang,amp"><head><meta http-equiv="origin-trial" content="A7vZI3v+Gz7JfuRolKNM4Aff6zaGuT7X0mf3wtoZTnKv6497cVMnhy03KDqX7kBz/q/iidW7srW31oQbBt4VhgoAAACUeyJvcmlnaW4iOiJodHRwczovL3d3dy5nb29nbGUuY29tOjQ0MyIsImZlYXR1cmUiOiJEaXNhYmxlVGhpcmRQYXJ0eVN0b3JhZ2VQYXJ0aXRpb25pbmczIiwiZXhwaXJ5IjoxNzU3OTgwODAwLCJpc1N1YmRvbWFpbiI6dHJ1ZSwiaXNUaGlyZFBhcnR5Ijp0cnVlfQ==">     <meta charset="UTF-8">     <link async="" defer="" rel="stylesheet" type="text/css" hre

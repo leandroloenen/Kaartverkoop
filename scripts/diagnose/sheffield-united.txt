@@ -41,9 +41,9 @@ hoofdpagina: 200 https://www.sufc.co.uk/news/2026/december/17/preston-home-ticke
 eindadres: https://www.sufc.co.uk/news/2026/december/17/preston-home-ticket-details/
 titel: Sheffield United FC Football Club
 lengte html: 151258 tekens; frames: 6
-xhr/fetch: 204 POST https://analytics.google.com/g/collect?v=2&tid=G-B80M2Q1F22&gtm=45je6cg1v877343513za20ozb9123322575zd9123322575xf1&_p=1798449334592&_gaz=1&g (text/plain)
-xhr/fetch: 404 POST https://r1.trackedweb.net/ddgtag-event/track (application/problem+json; char)
+xhr/fetch: 204 POST https://analytics.google.com/g/collect?v=2&tid=G-B80M2Q1F22&gtm=45je6cg1v877343513za20ozb9123322575zd9123322575xf1&_p=1798471527635&_gaz=1&g (text/plain)
 xhr/fetch: 200 GET https://web.gc.sufcservices.co.uk/v2/location (application/json)
+xhr/fetch: 404 POST https://r1.trackedweb.net/ddgtag-event/track (application/problem+json; char)
 xhr/fetch: 200 POST https://m.stripe.com/6 (application/json;charset=utf-8)
 xhr/fetch: 200 GET https://news.cms.web.gc.sufcservices.co.uk/v1/byslug?postSlug=/news/2026/december/17/preston-home-ticket-details/ (application/json)
 xhr/fetch: 200 GET https://page-templates.cms.web.gc.sufcservices.co.uk/v2/news-single (application/json)
@@ -53,14 +53,14 @@ xhr/fetch: 200 GET https://www.sufc.co.uk/_nuxt/builds/meta/93a3c3d5-988f-4522-8
 xhr/fetch: 200 GET https://www.sufc.co.uk/_payload.json?_b=93a3c3d5-988f-4522-81c8-2d2d1ca2bd06 (application/json)
 xhr/fetch: 200 GET https://www.sufc.co.uk/teams/_payload.json?_b=93a3c3d5-988f-4522-81c8-2d2d1ca2bd06 (application/json)
 xhr/fetch: 404 POST https://r1.trackedweb.net/ddgtag-event/track (application/problem+json; char)
-xhr/fetch: 200 GET https://www.sufc.co.uk/matches/_payload.json?_b=93a3c3d5-988f-4522-81c8-2d2d1ca2bd06 (text/html)
 xhr/fetch: 200 GET https://www.sufc.co.uk/news/_payload.json?_b=93a3c3d5-988f-4522-81c8-2d2d1ca2bd06 (application/json)
+xhr/fetch: 200 GET https://www.sufc.co.uk/matches/_payload.json?_b=93a3c3d5-988f-4522-81c8-2d2d1ca2bd06 (text/html)
 xhr/fetch: 200 GET https://www.sufc.co.uk/teams/_payload.json?_b=93a3c3d5-988f-4522-81c8-2d2d1ca2bd06 (application/json)
-xhr/fetch: 204 POST https://analytics.google.com/g/collect?v=2&tid=G-B80M2Q1F22&gtm=45je6cg1v877343513za20gzb9123322575zd9123322575xf1&_p=1798449334592&gcd=13l3 (text/plain)
+xhr/fetch: 204 POST https://analytics.google.com/g/collect?v=2&tid=G-B80M2Q1F22&gtm=45je6cg1v877343513za20gzb9123322575zd9123322575xf1&_p=1798471527635&gcd=13l3 (text/plain)
 xhr/fetch: 404 POST https://r1.trackedweb.net/ddgtag-event/track (application/problem+json; char)
 console-fout: requestStorageAccess: Permission denied.
 console-fout: Failed to load resource: the server responded with a status of 404 ()
-console-fout: {"type":"https://tools.ietf.org/html/rfc9110#section-15.5.5","title":"Not Found","status":404,"traceId":"00-3c6cdf0dfd952c3f17632d7d864ac6a9-63d44f27d
+console-fout: {"type":"https://tools.ietf.org/html/rfc9110#section-15.5.5","title":"Not Found","status":404,"traceId":"00-3c2bb8487562e7b6144de2b77d961e77-ce8e0e6a9
 console-fout: An unknown error occurred {pageType: 0, url: https://www.sufc.co.uk/news/2026/december/17/preston-home-ticket-details/, title: Sheffield United FC Foo
 console-fout: requestStorageAccess: Permission denied.
 begin html: <!DOCTYPE html><html style="--header-offset: 0px;"><head><style class="vjs-styles-defaults">       .video-js {         width: 300px;         height: 150px;       }        .vjs-fluid:not(.vjs-audio-only-mode) {         padding-top: 56.25%       }     </style><meta http-equiv="origin-trial" content="A7vZI3v+Gz7JfuRolKNM4Aff6zaGuT7X0mf3wtoZTnKv6497cVMnhy03KDqX7kBz/q/iidW7srW31oQbBt4VhgoAAACUeyJvcmlnaW4iOiJodHRwczovL3d3dy5nb29nbGUuY29tOjQ0MyIsImZlYXR1cmUiOiJEaXNhYmxlVGhpcmRQYXJ0eVN0b3JhZ2VQYXJ0aXRpb

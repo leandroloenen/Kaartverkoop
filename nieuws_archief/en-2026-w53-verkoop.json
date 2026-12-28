@@ -17,7 +17,37 @@
  {
   "k": "sporting",
   "naam": "Sporting CP",
+  "tegen": "Cf Estrela Da Amadora",
+  "comp": "Primeira Liga",
+  "aftrap": "2027-01-16T21:30",
+  "stadion": "Estádio José Alvalade",
+  "stad": "Lissabon",
+  "moment": "2026-12-28T12:00",
+  "label": "Early Lion: members with a discount (in order of membership length)",
+  "waarom": [
+   "Available without a membership (general sale).",
+   "Played at Estádio José Alvalade (Lissabon)."
+  ]
+ },
+ {
+  "k": "sporting",
+  "naam": "Sporting CP",
   "tegen": "CF Estrela da Amadora",
+  "comp": "Primeira Liga",
+  "aftrap": "2027-01-16T21:30",
+  "stadion": "Estádio José Alvalade",
+  "stad": "Lissabon",
+  "moment": "2026-12-29T12:00",
+  "label": "General sale (reguliere prijs)",
+  "waarom": [
+   "Available without a membership (general sale).",
+   "Played at Estádio José Alvalade (Lissabon)."
+  ]
+ },
+ {
+  "k": "sporting",
+  "naam": "Sporting CP",
+  "tegen": "Cf Estrela Da Amadora",
   "comp": "Primeira Liga",
   "aftrap": "2027-01-16T21:30",
   "stadion": "Estádio José Alvalade",

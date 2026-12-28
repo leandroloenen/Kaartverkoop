@@ -236,6 +236,36 @@
 ],
 "tegen": "FC Groningen"
 },
+"ajax|2027-01-23|Telstar": {
+"aftrap": "2027-01-23T16:30",
+"club": "ajax",
+"comp": "Eredivisie",
+"eerst_gezien": "2026-12-28",
+"eerst_nu": null,
+"fases": [
+[
+"seizoen",
+"2026-11-24T10:00",
+"Seizoenkaarthouders"
+],
+[
+"lid",
+"2026-11-25T10:00",
+"Leden Supportersvereniging"
+],
+[
+"clubkaart",
+"2026-11-26",
+"Club Card-houders"
+],
+[
+"vrij",
+"2026-11-27T10:00",
+"Vrije verkoop (geverifieerd account)"
+]
+],
+"tegen": "Telstar"
+},
 "anderlecht|2026-12-10|Hoffenheim": {
 "aftrap": "2026-12-10T18:45",
 "club": "anderlecht",
@@ -1500,6 +1530,33 @@
 "fases": [],
 "tegen": "Southampton"
 },
+"charlton|2027-01-09|Rotherham United": {
+"aftrap": "2027-01-09T16:00",
+"club": "charlton",
+"comp": "FA Cup",
+"eerst_gezien": "2026-12-28",
+"eerst_nu": "2026-12-28",
+"fases": [],
+"tegen": "Rotherham United"
+},
+"charlton|2027-01-17|Watford": {
+"aftrap": "2027-01-17T13:00",
+"club": "charlton",
+"comp": "Championship",
+"eerst_gezien": "2026-12-28",
+"eerst_nu": "2026-12-28",
+"fases": [],
+"tegen": "Watford"
+},
+"charlton|2027-01-23|Middlesbrough": {
+"aftrap": "2027-01-23T16:00",
+"club": "charlton",
+"comp": "Championship",
+"eerst_gezien": "2026-12-28",
+"eerst_nu": "2026-12-28",
+"fases": [],
+"tegen": "Middlesbrough"
+},
 "charlton|2027-02-06|Wolverhampton Wanderers": {
 "aftrap": "2027-02-06T13:30",
 "club": "charlton",
@@ -2168,6 +2225,15 @@
 "fases": [],
 "tegen": "Sevilla FC"
 },
+"elche|2027-01-08|Getafe CF": {
+"aftrap": "2027-01-08T21:00",
+"club": "elche",
+"comp": "La Liga",
+"eerst_gezien": "2026-12-28",
+"eerst_nu": "2026-12-28",
+"fases": [],
+"tegen": "Getafe CF"
+},
 "elche|2027-01-08|Pack \"Juntos, a lo Elche\"": {
 "aftrap": "2027-01-08T21:00",
 "club": "elche",
@@ -2176,6 +2242,15 @@
 "eerst_nu": "2026-12-16",
 "fases": [],
 "tegen": "Pack \"Juntos, a lo Elche\""
+},
+"elche|2027-01-24|Rayo Vallecano": {
+"aftrap": "2027-01-24",
+"club": "elche",
+"comp": "La Liga",
+"eerst_gezien": "2026-12-28",
+"eerst_nu": "2026-12-28",
+"fases": [],
+"tegen": "Rayo Vallecano"
 },
 "everton|2026-12-05|Fulham": {
 "aftrap": "2026-12-05",
@@ -6611,6 +6686,26 @@
 ],
 "tegen": "CF Estrela da Amadora"
 },
+"sporting|2027-01-16|Cf Estrela Da Amadora": {
+"aftrap": "2027-01-16T21:30",
+"club": "sporting",
+"comp": "Primeira Liga",
+"eerst_gezien": "2026-12-28",
+"eerst_nu": "2026-12-28",
+"fases": [
+[
+"lid",
+"2026-12-28T12:00",
+"Early Lion: leden met korting (op volgorde van lidmaatschapsduur)"
+],
+[
+"vrij",
+"2026-12-29T12:00",
+"Vrije verkoop (reguliere prijs)"
+]
+],
+"tegen": "Cf Estrela Da Amadora"
+},
 "sporting|2027-01-20|FC Barcelona": {
 "aftrap": "2027-01-20T21:00",
 "club": "sporting",
@@ -8372,6 +8467,15 @@
 "eerst_nu": "2026-12-27",
 "fases": [],
 "tegen": "Stoke City"
+},
+"west-brom|2027-01-23|West Ham United": {
+"aftrap": "2027-01-23T13:30",
+"club": "west-brom",
+"comp": "Championship",
+"eerst_gezien": "2026-12-28",
+"eerst_nu": "2026-12-28",
+"fases": [],
+"tegen": "West Ham United"
 },
 "west-ham|2026-12-26|Norwich City": {
 "aftrap": "2026-12-26T16:00",
