@@ -17,7 +17,7 @@ MND = r"(?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]*"
 DATUM = re.compile(r"(?:" + DAGEN + r")\.?,?\s+(?:(\d{1,2})" + ORD + r"\s+(?:of\s+)?(" + MND + r")|(" + MND + r")\s+(\d{1,2})" + ORD + r")(?!\d)", re.I)
 TIJD = re.compile(r"(?<![\d.:])(\d{1,2})(?:[.:](\d{2}))?\s*(am|pm)\b|(?<![\d.:])(\d{1,2}):(\d{2})(?!\d)|(?<![\d.:])(12)\s*noon\b|\bmid-?day\b", re.I)
 STOP_ZIN = re.compile(r"\b(close|closes|closing|deadline|until|ends?|downloads?|forwarding|upgrades?|exchange|hospitality|parking|coach|kick-?off|ko)\b", re.I)
-WIDGET = re.compile(r"\b(?:MON|TUE|WED|THU|FRI|SAT|SUN)\s+(\d{1,2})\s+([A-Z]{3})\s*\n\s*(\d{1,2}):(\d{2})\s*\n\s*([A-Z][A-Z .&'’-]+?)\s*\n\s*(HOME|AWAY)\b")
+WIDGET = re.compile(r"\b(?:MON|TUE|WED|THU|FRI|SAT|SUN)\s+(\d{1,2})\s+([A-Z]{3})\s*\n\s*(\d{1,2}):(\d{2})\s*\n\s*([A-Z][A-Z .&'’-]+?)\s*\n\s*(HOME|AWAY)\b", re.I)
 COMPS = (("FA CUP", "FA Cup"), ("CARABAO", "EFL Cup"), ("EFL CUP", "EFL Cup"), ("LEAGUE CUP", "EFL Cup"), ("PAPA JOHNS", "EFL Trophy"))
 
 
@@ -318,7 +318,7 @@ def parse_widget_artikel(tekst, club, bron, volgorde):
     if not fases:
         return uit
     for w in WIDGET.finditer(tekst):
-        if w.group(6) != "HOME":
+        if w.group(6).upper() != "HOME":
             continue
         a = moment(w.group(1), w.group(2), int(w.group(3)), int(w.group(4)), terug=45)
         x = _bouw(club, w.group(5), a, fases, tekst, bron)
@@ -328,7 +328,7 @@ def parse_widget_artikel(tekst, club, bron, volgorde):
 
 
 def haal_sheffield(pagina, test, sleutel="sheffield-united"):
-    return _lees(sleutel, pagina, r"/news/\d{4}/[a-z]+/\d+/[a-z0-9-]*-home-tickets/", lambda x, c, b: parse_widget_artikel(x, c, b, "na"), "SHEFFIELD")
+    return _lees(sleutel, pagina, r"/news/\d{4}/[a-z]+/\d+/[a-z0-9-]*home-ticket[a-z0-9-]*/", lambda x, c, b: parse_widget_artikel(x, c, b, "na"), "SHEFFIELD", EXTRA["sheffield-united"])
 
 
 def haal_millwall(pagina, test, sleutel="millwall"):
@@ -647,6 +647,48 @@ def haal_charlton(pagina, test, sleutel="charlton"):
     return _lees(sleutel, pagina, r"/news/[a-z0-9-]*ticket[a-z0-9-]*", lambda x, c, b: [parse_charlton(x, c, b)], "CHARLTON", EXTRA["charlton"])
 
 
+# ---------------------------------------------------------------- Bristol City ('Two more home games on priority sale': 'home matches with A and B', 'on Saturday, January 23rd (3pm)', 'general sale ... on Monday, November 23rd (10am)')
+BC_MET = re.compile(r"home (?:matches|games|fixtures|match|game|fixture) (?:with|against|versus|v)\s+(.+?)\s+(?:are|is|go|goes|will)\b", re.I)
+BC_DATUM = re.compile(r"on\s+(?:" + DAGEN + r"),?\s+(" + MND + r")\s+(\d{1,2})" + ORD + r"\s*\((\d{1,2})(?:[.:](\d{2}))?\s*(am|pm)\)", re.I)
+BC_ALG = re.compile(r"general sale[^.]*?on\s+(?:" + DAGEN + r"),?\s+(" + MND + r")\s+(\d{1,2})" + ORD + r"\s*\((\d{1,2})(?:[.:](\d{2}))?\s*(am|pm)\)", re.I)
+
+
+def parse_bristol(tekst, club="bristol-city", bron=""):
+    tekst = tekst.replace("\xa0", " ")
+    mt = BC_MET.search(tekst)
+    if not mt:
+        return []
+    namen = [n.strip() for n in re.split(r"\s*,\s*|\s+and\s+", mt.group(1)) if n.strip()]
+    zin = tekst[mt.end():]
+    datums = []
+    for m in BC_DATUM.finditer(zin):
+        if re.search(r"general sale", zin[max(0, m.start() - 60):m.start()], re.I):
+            continue  # dit is het begin van de vrije verkoop, geen aftrap
+        datums.append(m)
+    if not namen or len(namen) != len(datums):
+        return []
+    fases = []
+    ma = BC_ALG.search(tekst)
+    if ma:
+        h = int(ma.group(3)) % 12 + (12 if ma.group(5).lower() == "pm" else 0)
+        mom = moment(ma.group(2), ma.group(1), h, int(ma.group(4) or 0), terug=45)
+        if mom:
+            fases.append(["vrij", mom, "Vrije verkoop"])
+    uit = []
+    for n, m in zip(namen, datums):
+        h = int(m.group(3)) % 12 + (12 if m.group(5).lower() == "pm" else 0)
+        a = moment(m.group(2), m.group(1), h, int(m.group(4) or 0), terug=45)
+        x = _bouw(club, n, a, fases, tekst, bron, nu=bool(fases) and fases[0][1] <= __import__("datetime").datetime.now().strftime("%Y-%m-%dT%H:%M"))
+        if x:
+            x["noot"] = "Eerst een voorverkoop voor City Members; daarna de vrije verkoop." if fases else ""
+            uit.append(x)
+    return uit
+
+
+def haal_bristol(pagina, test, sleutel="bristol-city"):
+    return _lees(sleutel, pagina, r"/(?:news|ticket-information)/[a-z0-9-]*(?:sale|ticket|home|game|derby|tickets)[a-z0-9-]*/", parse_bristol, "BRISTOL", EXTRA["bristol-city"])
+
+
 # ---------------------------------------------------------------- hulpfunctie: pagina's lezen
 EXTRA = {
     "middlesbrough": ["https://www.mfc.co.uk/news/2026/november/19/on-sale-dates-confirmed-for-festive-fixtures/"],
@@ -654,7 +696,9 @@ EXTRA = {
     "portsmouth": ["https://www.portsmouthfc.co.uk/news/2026/december/06/ticket-information-for-next-batch-of-home-games/"],
     "watford": ["https://www.watfordfc.com/news/2026/november/27/home-tickets-norwich-sheffield-united/"],
     "cardiff": ["https://www.cardiffcityfc.co.uk/news/ticket-news-winter-fixtures-ccs"],
+    "bristol-city": ["https://www.bcfc.co.uk/news/two-more-home-games-set-for-sale/"],
     "derby": ["https://www.dcfc.co.uk/news/2026/12/tickets-sheffield-united-h-202627"],
+    "sheffield-united": ["https://www.sufc.co.uk/news/2026/december/17/preston-home-ticket-details/"],
     "qpr": ["https://www.qpr.co.uk/news/2026/december/15/jan-feb-on-sale/"],
     "charlton": ["https://www.cafc.co.uk/news/ticketing-information-southampton-fixture"],
 }
@@ -698,7 +742,7 @@ CLUBS = [
     ("bolton", "Bolton Wanderers", "EN", "Bolton (nieuws)", "https://www.bwfc.co.uk/news?category=1251&field_tags_target_id=All", haal_bolton, True),
     ("wrexham", "Wrexham", "EN", "Wrexham (nieuws)", "https://www.wrexhamafc.co.uk/news", haal_wrexham, True),
     ("charlton", "Charlton Athletic", "EN", "Charlton (nieuws)", "https://www.cafc.co.uk/news", haal_charlton, True),
-    ("bristol-city", "Bristol City", "EN", "Bristol City (nieuws)", "https://www.bcfc.co.uk/ticket-information/", _verken_club(r"/ticket-information/[a-z0-9-]+/"), True),
+    ("bristol-city", "Bristol City", "EN", "Bristol City (nieuws)", "https://www.bcfc.co.uk/ticket-information/", haal_bristol, True),
     ("derby", "Derby County", "EN", "Derby (nieuws)", "https://www.dcfc.co.uk/news", haal_derby, True),
     ("west-ham", "West Ham United", "EN", "West Ham (tickets)", "https://www.whufc.com/en/tickets/home-matches", haal_west_ham, True),
     ("birmingham", "Birmingham City", "EN", "Birmingham (nieuws)", "https://www.bcfc.com/pages/en/ticket-news", haal_birmingham, True),
