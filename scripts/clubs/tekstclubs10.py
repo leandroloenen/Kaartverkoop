@@ -232,6 +232,24 @@ def haal_ajax(pagina, test, sleutel="ajax"):
     return uit
 
 
+def verrijk_ajax(wedstrijden, artikelen=None):
+    """Rijen uit de wedstrijdlijst ('Verkoopinfo volgt') krijgen de fases uit het kaartverkoopbericht als dat bericht hun tegenstander noemt."""
+    if not wedstrijden:
+        return
+    if artikelen is None:
+        artikelen = []
+        for adres in AJAX_EXTRA:
+            try:
+                artikelen.append((adres, t.haal_tekst(adres)))
+            except Exception as fout:  # noqa: BLE001
+                print(f"    let op (ajax): bericht niet gelezen ({adres}): {str(fout).splitlines()[0][:100]}")
+    for adres, tekst in artikelen:
+        for w in ajax_wedstrijden_bij(tekst, [x for x in wedstrijden if x.get("info", True) and not x.get("fases")]):
+            fases, reden = ajax_fases_uit_artikel(tekst, aftrap_dt(w["aftrap"]))
+            if fases:
+                w["fases"], w["info"], w["noot"], w["bron"] = fases, False, "", adres
+
+
 CLUBS = [
     ("newcastle", "Newcastle United", "EN", "Newcastle (verkoopdata)", "https://www.newcastleunited.com/en/tickets/ticket-information/on-sale-dates", haal_newcastle),
     ("brighton", "Brighton & Hove Albion", "EN", "Brighton (wedstrijden)", "https://www.brightonandhovealbion.com/fixtures-first-team-men", haal_brighton),
