@@ -144,7 +144,7 @@ def parse_cagliari_info(tekst):
     return naam(k.group(1).strip().title()), t.tekst_fmt(d), fases
 
 
-CA_EXTRA = ["https://cagliaricalcio.com/news/cagliari-milan-i-biglietti-due-fasi-di-vendita-2/"]
+CA_EXTRA = []  # het Milan-bericht ging over een gespeelde wedstrijd; zet hier alleen een adres als een bericht van de nieuwspagina is verdwenen
 
 
 def haal_cagliari(pagina, test, sleutel="cagliari"):
