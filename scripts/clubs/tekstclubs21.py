@@ -290,7 +290,7 @@ def parse_qpr(tekst, club="qpr", bron=""):
 
 
 def haal_qpr(pagina, test, sleutel="qpr"):
-    return _lees(sleutel, pagina, r"/news/\d{4}/[a-z]+/\d+/[a-z0-9-]*(?:ticket|on-sale)[a-z0-9-]*/", parse_qpr, "QPR")
+    return _lees(sleutel, pagina, r"/news/\d{4}/[a-z]+/\d+/[a-z0-9-]*(?:ticket|on-sale)[a-z0-9-]*/", parse_qpr, "QPR", EXTRA["qpr"])
 
 
 WB_TITEL = re.compile(r"^HOME TICKET DETAILS\s*\|\s*(.+)$", re.I | re.M)
@@ -627,7 +627,7 @@ def parse_derby(tekst, club="derby", bron=""):
 
 
 def haal_derby(pagina, test, sleutel="derby"):
-    return _lees(sleutel, pagina, r"/news/\d{4}/\d+/tickets-[a-z0-9-]+-h(?:-\d+)?$", parse_derby, "DERBY")
+    return _lees(sleutel, pagina, r"/news/\d{4}/\d+/tickets-[a-z0-9-]+-h(?:-\d+)?$", parse_derby, "DERBY", EXTRA["derby"])
 
 
 # ---------------------------------------------------------------- Charlton ('... home fixture against X on Saturday, December 26th (3pm GMT) ...')
@@ -654,6 +654,8 @@ EXTRA = {
     "portsmouth": ["https://www.portsmouthfc.co.uk/news/2026/december/06/ticket-information-for-next-batch-of-home-games/"],
     "watford": ["https://www.watfordfc.com/news/2026/november/27/home-tickets-norwich-sheffield-united/"],
     "cardiff": ["https://www.cardiffcityfc.co.uk/news/ticket-news-winter-fixtures-ccs"],
+    "derby": ["https://www.dcfc.co.uk/news/2026/12/tickets-sheffield-united-h-202627"],
+    "qpr": ["https://www.qpr.co.uk/news/2026/december/15/jan-feb-on-sale/"],
     "charlton": ["https://www.cafc.co.uk/news/ticketing-information-southampton-fixture"],
 }
 
@@ -682,7 +684,7 @@ def _lees(sleutel, pagina, patroon, parser, testnaam, extra=()):
 
 def _verken(sleutel, pagina, patroon):
     """Clubs zonder eigen lezer: pagina's lezen en bewaren voor het diagnosebestand; geen wedstrijden terug."""
-    t.haal_paginas(pagina, patroon, 4, "")
+    t.haal_paginas(pagina, patroon, 8, "")
     return []
 
 
@@ -693,10 +695,10 @@ def _verken_club(patroon):
 # (sleutel, naam, land, lijstnaam, standaardadres, functie, behoud)
 CLUBS = [
     ("cardiff", "Cardiff City", "EN", "Cardiff (nieuws)", "https://www.cardiffcityfc.co.uk/news", haal_cardiff, True),
-    ("bolton", "Bolton Wanderers", "EN", "Bolton (nieuws)", "https://www.bwfc.co.uk/news", haal_bolton, True),
+    ("bolton", "Bolton Wanderers", "EN", "Bolton (nieuws)", "https://www.bwfc.co.uk/news?category=1251&field_tags_target_id=All", haal_bolton, True),
     ("wrexham", "Wrexham", "EN", "Wrexham (nieuws)", "https://www.wrexhamafc.co.uk/news", haal_wrexham, True),
     ("charlton", "Charlton Athletic", "EN", "Charlton (nieuws)", "https://www.cafc.co.uk/news", haal_charlton, True),
-    ("bristol-city", "Bristol City", "EN", "Bristol City (nieuws)", "https://www.bcfc.co.uk/news/", _verken_club(r"/ticket-information/[a-z0-9-]+/"), True),
+    ("bristol-city", "Bristol City", "EN", "Bristol City (nieuws)", "https://www.bcfc.co.uk/ticket-information/", _verken_club(r"/ticket-information/[a-z0-9-]+/"), True),
     ("derby", "Derby County", "EN", "Derby (nieuws)", "https://www.dcfc.co.uk/news", haal_derby, True),
     ("west-ham", "West Ham United", "EN", "West Ham (tickets)", "https://www.whufc.com/en/tickets/home-matches", haal_west_ham, True),
     ("birmingham", "Birmingham City", "EN", "Birmingham (nieuws)", "https://www.bcfc.com/pages/en/ticket-news", haal_birmingham, True),
