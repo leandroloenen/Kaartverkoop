@@ -174,8 +174,24 @@ ZINNEN = {
     "Voor alle kaarten is een lidmaatschap of seizoenkaart nodig. De aftraptijd is nog niet bekend.": "A membership or season ticket is needed for all tickets. The kick-off time is not known yet.",
 }
 
+ZINNEN.update({
+    'Early Lion: leden met korting (op volgorde van lidmaatschapsduur)': 'Early Lion: members with a discount (in order of membership length)',
+    'Houders AC Monza Card': 'AC Monza Card holders',
+    'Nog niet in de verkoop ("próximamente").': 'Not on sale yet ("próximamente").',
+    'Nu te koop voor Hoops Members en seizoenkaarthouders. De vrije verkoop start vier weken voor de wedstrijd (tijd niet bekend gemaakt).': 'On sale now for Hoops Members and season ticket holders. General sale starts four weeks before the match (time not announced).',
+    'Verkoop (vrije prijs; Tribuna Sud alleen met SassuoloCard)': 'Sale (general price; Tribuna Sud only with SassuoloCard)',
+    'Verkoop voor MyForest-leden': 'Sale for MyForest members',
+    'Voorverkoop voor leden is bezig; de vrije verkoop volgt.': "Members' presale is under way; general sale to follow.",
+    'Vrije verkoop (InViola-kaart niet nodig)': 'General sale (InViola card not needed)',
+    'Vrije verkoop volgt zodra de autoriteiten het vrijgeven.': 'General sale follows once the authorities approve it.',
+    'Eerst een voorverkoop voor City Members; daarna de vrije verkoop.': 'First a presale for City Members; then general sale.',
+    'Seizoenkaarthouders (abbonati)': 'Season ticket holders (abbonati)',
+    'Klanten van Crédit Agricole (via de bank-app)': "Crédit Agricole customers (via the bank's app)",
+})
+
 # Losse woorden en delen van zinnen. Volgorde is belangrijk: lange eerst.
 REGELS = [
+    (r"^Leden vragen kaarten aan in een venster dat sluit op (\d{2}-\d{2}) om (\d{1,2}:\d{2}) uur \(NL-tijd\); je krijgt achteraf bericht of je kaarten hebt\.$", r"Members apply for tickets in a window that closes on \1 at \2 (Dutch time); you will be told afterwards whether you got tickets."),
     (r"^Getroffen UEFA-leden", "Affected UEFA members"),
     (r"^Leden zonder seizoenkaart", "Members without a season ticket"),
     (r"\((\d+)% korting\)", r"(\1% discount)"),
