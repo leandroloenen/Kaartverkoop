@@ -966,7 +966,7 @@ def sporting_met_berichten(uit):
 
 
 def porto_met_berichten(uit):
-    return _met_artikelen(uit, "https://www.fcporto.pt/pt/noticias", r"/pt/noticias/\d{8}-pt-(?:bilhetes-a-venda-|bilhetes-para-[a-z0-9-]*a-venda[a-z0-9-]*|nova-tranche-de-bilhetes[a-z0-9-]*|[a-z0-9-]*novos-bilhetes)[a-z0-9-]*", parse_porto_artikel, "porto", "PORTO_DETAIL_MAP")
+    return _met_artikelen(uit, "https://www.fcporto.pt/pt/noticias/?category=1", r"/pt/noticias/\d{8}-pt-(?:bilhetes-a-venda-|bilhetes-para-[a-z0-9-]*a-venda[a-z0-9-]*|nova-tranche-de-bilhetes[a-z0-9-]*|[a-z0-9-]*novos-bilhetes)[a-z0-9-]*", parse_porto_artikel, "porto", "PORTO_DETAIL_MAP")
 
 
 def braga_met_berichten(uit):
