@@ -175,6 +175,12 @@ ZINNEN = {
 }
 
 ZINNEN.update({
+    "Kaarten zijn te koop (startmoment niet vermeld).": "Tickets are on sale (start time not stated).",
+    "Kaarten zijn te koop voor alle fans (startmoment niet vermeld).": "Tickets are on sale to all fans (start time not stated).",
+    "Op de clubsite staan kaarten; dat kan ook alleen VIP/premium zijn. Het startmoment van de gewone verkoop is niet bekend.": "Tickets are listed on the club's site, but that may be VIP/premium only. The start of general sale is not known.",
+    "Loting gesloten; kaarten nu alleen nog via de Ticket Exchange (doorverkoop tussen supporters).": "Ballot closed; tickets are now only available via the Ticket Exchange (resale between supporters).",
+})
+ZINNEN.update({
     'Early Lion: leden met korting (op volgorde van lidmaatschapsduur)': 'Early Lion: members with a discount (in order of membership length)',
     'Houders AC Monza Card': 'AC Monza Card holders',
     'Nog niet in de verkoop ("próximamente").': 'Not on sale yet ("próximamente").',
