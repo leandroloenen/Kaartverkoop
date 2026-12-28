@@ -541,7 +541,7 @@ def haal_bayern(adres, test, sleutel="bayern"):
 
 # ---------------------------------------------------------------- Arsenal (ticketpagina: per wedstrijd status van de loting)
 LONDEN = ZoneInfo("Europe/London")
-AR_KOP = re.compile(r"^[A-Z][a-z]{2} ([A-Z][a-z]{2}) (\d{1,2}) at (\d{2}):(\d{2})\n([^\n]+)\n([^\n]+)\n(H|A)\n", re.M)
+AR_KOP = re.compile(r"^[A-Z][a-z]{2} ([A-Z][a-z]{2}) (\d{1,2}) at (\d{2}):(\d{2})\n([^\n]+)\n(?:competition logo\n)?(?:[^\n]+ logo\n)?([^\n]+)\n(H|A)\n", re.M)
 AR_LOTING = re.compile(r"Ballot Opens\s*[A-Z][a-z]{2} ([A-Z][a-z]{2}) (\d{1,2}) at (\d{2}):(\d{2})\s*\n\s*Ballot Closes\s*[A-Z][a-z]{2} ([A-Z][a-z]{2}) (\d{1,2}) at (\d{2}):(\d{2})")
 AR_NAMEN = {"MAN CITY": "Manchester City", "MAN UNITED": "Manchester United", "NEWCASTLE": "Newcastle United", "REAL MADRID CF": "Real Madrid"}
 
