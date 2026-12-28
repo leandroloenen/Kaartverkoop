@@ -1,0 +1,34 @@
+name: Social filmpjes (Engels)
+
+on:
+  schedule:
+    - cron: "30 6 * * 1"   # elke maandag 06:30 UTC (07:30 in de winter, 08:30 in de zomer, Nederlandse tijd)
+  workflow_dispatch:
+
+jobs:
+  filmpjes:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Code ophalen
+        uses: actions/checkout@v4
+
+      - name: Python instellen
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Programma's installeren (Pillow en ffmpeg)
+        run: |
+          pip install pillow
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg
+
+      - name: Filmpjes maken
+        run: python scripts/social/maak_filmpjes-en.py
+
+      - name: Filmpjes bewaren
+        uses: actions/upload-artifact@v4
+        with:
+          name: social-filmpjes
+          path: social_uit/
+          retention-days: 30
