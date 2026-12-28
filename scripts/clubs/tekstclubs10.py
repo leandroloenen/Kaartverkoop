@@ -129,7 +129,7 @@ def parse_ajax(tekst, club="ajax", comp="Eredivisie", bron=""):
 
 # ---- Ajax: verkoopberichten in de nieuwsarchief (lopende tekst, per bericht anders opgebouwd)
 AJ_DAG = re.compile(r"(?:(?:maandag|dinsdag|woensdag|donderdag|vrijdag|zaterdag|zondag)\s+)?(\d{1,2})\s+(januari|februari|maart|april|mei|juni|juli|augustus|september|oktober|november|december)\b", re.I)
-AJ_TIJD = re.compile(r"(\d{1,2}):(\d{2})")
+AJ_TIJD = re.compile(r"(?<![\d.:])(\d{1,2})[:.](\d{2})(?![\d])")  # 10:00 en 10.00
 AJ_GROEPEN = [("seizoenkaarthouders", "seizoen", "Seizoenkaarthouders"), ("supportersvereniging", "lid", "Leden Supportersvereniging"),
               ("club card", "clubkaart", "Club Card-houders"), ("geverifieerd account", "vrij", "Vrije verkoop (geverifieerd account)")]
 AJ_STOP = re.compile(r"^(F-Side|Mindervalid\w*|Mobile tickets|Kaartverkoop uitwedstrijd|Gerelateerde artikelen)\s*$", re.M)
@@ -158,6 +158,11 @@ def ajax_fases_uit_artikel(tekst, aftrap_nl):
             mnd = t.MAANDEN_NL_LANG.get(dag.group(2).lower())
             huidige_dag = (int(dag.group(1)), mnd) if mnd else huidige_dag
         tijden = AJ_TIJD.findall(zin)
+        if groepen and dag and not tijden and len(groepen) == 1 and huidige_dag:  # 'Een dag later, op donderdag 26 november, krijgen ook Club Card-houders ...': alleen de dag, geen uur
+            moment = t.jaar_voor(huidige_dag[0], huidige_dag[1], 0, 0, aftrap_nl, t.NL)
+            if moment:
+                fases.append([groepen[0][1], t.tekst_fmt(moment)[:10], groepen[0][2]])
+            continue
         if not groepen or not tijden:
             continue
         if len(groepen) > 1 or len(tijden) > 1:
@@ -176,15 +181,18 @@ def ajax_fases_uit_artikel(tekst, aftrap_nl):
     return fases, ""
 
 
-def ajax_wedstrijd_bij(tekst, wedstrijden):
-    """De enige toekomstige thuiswedstrijd waarvan de tegenstander in de aanhef van het bericht staat."""
-    aanhef = tekst[:900].lower()
+def ajax_wedstrijden_bij(tekst, wedstrijden):
+    """De toekomstige thuiswedstrijden waarvan de tegenstander in de aanhef van het bericht staat (een bericht kan twee wedstrijden met hetzelfde verkoopschema noemen)."""
+    aanhef = tekst[:1200].lower()
     gevonden = []
     for w in wedstrijden:
         woorden = [x for x in re.split(r"[^\w]+", w["tegen"].lower()) if x and x not in AJ_KLEIN]
         if woorden and all(x in aanhef for x in woorden):
             gevonden.append(w)
-    return gevonden[0] if len(gevonden) == 1 else None
+    return gevonden if 1 <= len(gevonden) <= 3 else []
+
+
+AJAX_EXTRA = ["https://www.ajax.nl/artikelen/informatie-kaartverkoop-thuisduels-ajax-in-eredivisie-in-januari/"]
 
 
 def haal_ajax(pagina, test, sleutel="ajax"):
@@ -201,18 +209,26 @@ def haal_ajax(pagina, test, sleutel="ajax"):
         artikelen = t.haal_paginas("https://www.ajax.nl/artikelen", r"/artikelen/informatie-(over-)?(losse-)?kaartverkoop", 6, testmap)
     except Exception:  # noqa: BLE001
         artikelen = []
+    if not testmap:  # bekende berichten die niet meer in het archief staan maar nog lopen
+        for adres in AJAX_EXTRA:
+            if not any(a == adres for a, _ in artikelen):
+                try:
+                    artikelen.append((adres, t.haal_tekst(adres)))
+                except Exception as fout:  # noqa: BLE001
+                    print(f"    let op (ajax): bericht niet gelezen ({adres}): {str(fout).splitlines()[0][:100]}")
     for adres, tekst in artikelen:
-        w = ajax_wedstrijd_bij(tekst, uit)
-        if not w:
-            print(f"    let op (ajax): kaartverkoopbericht niet aan één wedstrijd te koppelen, overgeslagen: {adres}")
+        ws = ajax_wedstrijden_bij(tekst, uit)
+        if not ws:
+            print(f"    let op (ajax): kaartverkoopbericht niet aan een wedstrijd te koppelen, overgeslagen: {adres}")
             continue
-        fases, reden = ajax_fases_uit_artikel(tekst, aftrap_dt(w["aftrap"]))
-        if not fases:
-            print(f"    let op (ajax): kaartverkoopbericht niet betrouwbaar gelezen ({reden}): {adres}")
-            continue
-        w["fases"] = fases
-        w["info"] = False
-        w["bron"] = adres
+        for w in ws:
+            fases, reden = ajax_fases_uit_artikel(tekst, aftrap_dt(w["aftrap"]))
+            if not fases:
+                print(f"    let op (ajax): kaartverkoopbericht niet betrouwbaar gelezen ({reden}): {adres}")
+                continue
+            w["fases"] = fases
+            w["info"] = False
+            w["bron"] = adres
     return uit
 
 
