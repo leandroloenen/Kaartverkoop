@@ -120,8 +120,25 @@ ZINNEN.update({
     "Only for members who bought 3+ Premier League matches at the Etihad over the past 2 seasons; 1 ticket per member.": ("Solo para socios que compraron 3 o más partidos de la Premier League en el Etihad en las últimas 2 temporadas; 1 entrada por socio.", "Nur für Mitglieder, die in den letzten 2 Saisons 3+ Premier-League-Spiele im Etihad gekauft haben; 1 Karte pro Mitglied."),
 })
 
+ZINNEN.update({
+    'Season ticket holders, 1901 Club members and guests of MyAlbion+ members': ('Abonados, socios del 1901 Club e invitados de socios de MyAlbion+', 'Dauerkarteninhaber, 1901-Club-Mitglieder und Gäste von MyAlbion+-Mitgliedern'),
+    'Early Lion: members with a discount (in order of membership length)': ('Early Lion: socios con descuento (por orden de antigüedad como socio)', 'Early Lion: Mitglieder mit Rabatt (nach Dauer der Mitgliedschaft)'),
+    'AC Monza Card holders': ('Titulares de la AC Monza Card', 'Inhaber der AC Monza Card'),
+    'Not on sale yet ("próximamente").': ('Aún no está a la venta ("próximamente").', 'Noch nicht im Verkauf ("próximamente").'),
+    'On sale now for Hoops Members and season ticket holders. General sale starts four weeks before the match (time not announced).': ('A la venta ahora para los Hoops Members y los abonados. La venta general empieza cuatro semanas antes del partido (hora no anunciada).', 'Jetzt im Verkauf für Hoops Members und Dauerkarteninhaber. Der freie Verkauf beginnt vier Wochen vor dem Spiel (Uhrzeit nicht bekannt gegeben).'),
+    'Sale (general price; Tribuna Sud only with SassuoloCard)': ('Venta (precio general; Tribuna Sud solo con SassuoloCard)', 'Verkauf (Normalpreis; Tribuna Sud nur mit SassuoloCard)'),
+    'Sale for MyForest members': ('Venta para socios de MyForest', 'Verkauf für MyForest-Mitglieder'),
+    "Members' presale is under way; general sale to follow.": ('La preventa para socios está en marcha; la venta general se anunciará.', 'Der Vorverkauf für Mitglieder läuft; der freie Verkauf folgt.'),
+    'General sale (InViola card not needed)': ('Venta general (no hace falta la tarjeta InViola)', 'Freier Verkauf (InViola-Karte nicht nötig)'),
+    'General sale follows once the authorities approve it.': ('La venta general empezará cuando las autoridades la autoricen.', 'Der freie Verkauf folgt, sobald die Behörden ihn freigeben.'),
+    'First a presale for City Members; then general sale.': ('Primero una preventa para los City Members; después la venta general.', 'Zuerst ein Vorverkauf für City Members; danach der freie Verkauf.'),
+    'Season ticket holders (abbonati)': ('Abonados (abbonati)', 'Dauerkarteninhaber (abbonati)'),
+    "Crédit Agricole customers (via the bank's app)": ('Clientes de Crédit Agricole (a través de la app del banco)', 'Kunden von Crédit Agricole (über die Bank-App)'),
+})
+
 # Losse bouwstenen: (patroon, Spaans, Duits). Volgorde: lang eerst.
 REGELS = [
+    (r"^Members apply for tickets in a window that closes on (\d{2})-(\d{2}) at (\d{1,2}:\d{2}) \(Dutch time\); you will be told afterwards whether you got tickets\.$", r"Los socios solicitan entradas en un plazo que termina el \1-\2 a las \3 (hora neerlandesa); después se te informará si has conseguido entradas.", r"Mitglieder beantragen Karten in einem Zeitfenster, das am \1.\2. um \3 Uhr (niederländische Zeit) endet; danach erfährst du, ob du Karten bekommen hast."),
     (r"\(Season\) club card holders", "Titulares de carnet del club (de temporada)", "Inhaber der (Dauer-)Vereinskarte"),
     (r"\bSeason ticket holders\b", "Abonados", "Dauerkarteninhaber"),
     (r"\bSeason ticket holder\b", "Abonado", "Dauerkarteninhaber"),
