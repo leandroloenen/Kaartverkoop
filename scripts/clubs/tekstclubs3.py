@@ -121,7 +121,13 @@ def parse_city(tekst, club="mancity", bron=""):
                 else "Verkoop is open (startmoment niet getoond)." if nu
                 else "Alleen hospitality in de verkoop; gewone kaarten nog niet." if "hospitality on sale" in status
                 else "Uitverkocht." if "sold out" in status else "")
-        uit.append(wedstrijd(club, tegen, comp_city(tegen), aftrap, nu=nu, info=not nu and "sold out" not in status, noot=noot, bron=bron))
+        blok_tekst = " ".join(blok[:9]).lower()
+        comp = comp_city(tegen)
+        for sleutel_c, naam_c in (("carabao", "EFL Cup"), ("efl cup", "EFL Cup"), ("league cup", "EFL Cup"), ("fa cup", "FA Cup")):
+            if sleutel_c in blok_tekst:
+                comp = naam_c
+                break
+        uit.append(wedstrijd(club, tegen, comp, aftrap, nu=nu, info=not nu and "sold out" not in status, noot=noot, bron=bron))
     return uit
 
 
