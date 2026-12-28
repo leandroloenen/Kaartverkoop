@@ -207,8 +207,8 @@ def zoek_meldingen(oud, nieuw, clubs):
 
 def verrijk_wedstrijdlijst(wedstrijden):
     """Rijen uit de wedstrijdlijst ('Verkoopinfo volgt') krijgen verkoopinfo als de club die in een nieuwsbericht heeft staan."""
-    from clubs import tekstclubs4, manutd
-    for naam, functie in (("chelsea", tekstclubs4.verrijk_chelsea), ("manutd", manutd.verrijk_manutd)):
+    from clubs import tekstclubs4, tekstclubs10, manutd
+    for naam, functie in (("chelsea", tekstclubs4.verrijk_chelsea), ("manutd", manutd.verrijk_manutd), ("ajax", tekstclubs10.verrijk_ajax)):
         rijen = [w for w in wedstrijden if w["club"] == naam and w.get("fx")]
         if not rijen:
             continue
