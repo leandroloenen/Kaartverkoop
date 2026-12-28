@@ -165,10 +165,21 @@ def parse_forest_artikel(tekst, club="forest", bron=""):
                      noot="Kaarten zijn er alleen voor MyForest-leden. De hoogste lidmaatschappen kunnen als eerste kopen." if fases else "", bron=bron)
 
 
+FOREST_EXTRA = ["https://www.nottinghamforest.co.uk/news/2026/november/28/ticket-details---fulham--h-/"]
+
+
 def haal_forest(pagina, test, sleutel="forest"):
     testmap = os.environ.get("FOREST_DETAIL_MAP", "")
     uit = []
-    for adres, tekst in t.haal_paginas(pagina, r"/news/2026/[a-z]+/\d+/ticket-[a-z0-9-]+-h-/", 10, testmap):
+    paginas = list(t.haal_paginas(pagina, r"/news/2026/[a-z]+/\d+/ticket-[a-z0-9-]+-h-/", 10, testmap))
+    if not testmap:  # bekende berichten die niet meer op de nieuwspagina staan maar nog lopen
+        for adres in FOREST_EXTRA:
+            if not any(a == adres for a, _ in paginas):
+                try:
+                    paginas.append((adres, t.haal_tekst(adres)))
+                except Exception as fout:  # noqa: BLE001
+                    print(f"[forest] bericht niet gelezen ({adres}): {str(fout).splitlines()[0][:100]}")
+    for adres, tekst in paginas:
         w = parse_forest_artikel(tekst, sleutel, adres)
         if w and not any(x["tegen"] == w["tegen"] and x["aftrap"] == w["aftrap"] for x in uit):
             uit.append(w)
