@@ -644,8 +644,38 @@ def parse_charlton(tekst, club="charlton", bron=""):
     return _bouw(club, m.group(1), a, [], tekst, bron, nu=bool(re.search(r"now on general sale|are now on general sale", tekst, re.I)))
 
 
+# Bericht met een lijst: 'Saturday, January 9th | Rotherham United | 3pm GMT' gevolgd door de competitie en 'Click here to buy tickets'
+CH_LIJST = re.compile(r"(?:" + DAGEN + r"),?\s+(" + MND + r")\s+(\d{1,2})" + ORD + r"\s*\|\s*([A-Z][A-Za-z.&' ]+?)\s*\|\s*(\d{1,2})(?:[.:](\d{2}))?\s*(am|pm)", re.I)
+
+
+def parse_charlton_lijst(tekst, club="charlton", bron=""):
+    tekst = tekst.replace("\xa0", " ")
+    treffers = list(CH_LIJST.finditer(tekst))
+    uit = []
+    for i, m in enumerate(treffers):
+        einde = treffers[i + 1].start() if i + 1 < len(treffers) else m.end() + 400
+        stuk = tekst[m.start():einde][:400]
+        if not re.search(r"buy tickets|tickets from|tickets:", stuk, re.I):
+            continue
+        h = int(m.group(4)) % 12 + (12 if m.group(6).lower() == "pm" else 0)
+        a = moment(m.group(2), m.group(1), h, int(m.group(5) or 0), terug=45)
+        w = _bouw(club, m.group(3), a, [], stuk, bron, nu=True)
+        if w:
+            w["info"], w["noot"] = False, "Kaarten zijn te koop (startmoment niet vermeld)."
+            uit.append(w)
+    return uit
+
+
+def parse_charlton_alles(tekst, club="charlton", bron=""):
+    uit = parse_charlton_lijst(tekst, club, bron)
+    een = parse_charlton(tekst, club, bron)
+    if een and not any(x["tegen"] == een["tegen"] and x["aftrap"][:10] == een["aftrap"][:10] for x in uit):
+        uit.append(een)
+    return uit
+
+
 def haal_charlton(pagina, test, sleutel="charlton"):
-    return _lees(sleutel, pagina, r"/news/[a-z0-9-]*ticket[a-z0-9-]*", lambda x, c, b: [parse_charlton(x, c, b)], "CHARLTON", EXTRA["charlton"])
+    return _lees(sleutel, pagina, r"/news/[a-z0-9-]*ticket[a-z0-9-]*", parse_charlton_alles, "CHARLTON", EXTRA["charlton"])
 
 
 # ---------------------------------------------------------------- Bristol City ('Two more home games on priority sale': 'home matches with A and B', 'on Saturday, January 23rd (3pm)', 'general sale ... on Monday, November 23rd (10am)')
@@ -701,7 +731,7 @@ EXTRA = {
     "derby": ["https://www.dcfc.co.uk/news/2026/12/tickets-sheffield-united-h-202627"],
     "sheffield-united": ["https://www.sufc.co.uk/news/2026/december/17/preston-home-ticket-details/"],
     "qpr": ["https://www.qpr.co.uk/news/2026/december/15/jan-feb-on-sale/"],
-    "charlton": ["https://www.cafc.co.uk/news/ticketing-information-southampton-fixture"],
+    "charlton": ["https://www.cafc.co.uk/news/get-your-tickets-busy-january-valley"],
 }
 
 
