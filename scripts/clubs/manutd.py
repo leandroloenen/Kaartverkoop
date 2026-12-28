@@ -9,7 +9,7 @@ from . import tekst as t
 NIEUWS = "https://www.manutd.com/en/news"
 PATROON = r"/en/news/[a-z0-9-]*ticket[a-z0-9-]*"
 EXTRA = ["https://www.manutd.com/en/news/tickets-for-united-against-forest-sunderland-dec-2026"]
-BLOK = re.compile(r"United v ([^\n]+)\n\s*(?:Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday)\s+(\d{1,2})\s+([A-Za-z]+)\n\s*(\d{1,2}):(\d{2})\s*(GMT|BST)", re.I)
+BLOK = re.compile(r"United\s+v\s+([A-Za-z][A-Za-z .&'-]*?)\s*[\n,|-]*\s*(?:Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday),?\s+(\d{1,2})(?:st|nd|rd|th)?\s+([A-Za-z]+)[\s,|-]*(\d{1,2})[:.](\d{2})\s*(?:GMT|BST)?", re.I)
 NOOT = "Kaarten zijn te koop voor alle fans (startmoment niet vermeld)."
 
 
@@ -51,8 +51,12 @@ def verrijk_manutd(wedstrijden, haal_paginas=None):
                     paginas.append((adres, t.haal_tekst(adres)))
                 except Exception as fout:  # noqa: BLE001
                     print(f"    let op (manutd): bericht niet gelezen ({adres}): {str(fout).splitlines()[0][:100]}")
+    print(f"    info (manutd): {len(paginas)} pagina('s) gelezen, {len(open_)} wedstrijd(en) in de lijst")
     for adres, tekst in paginas:
-        for tegen, aftrap in parse_manutd_bericht(tekst):
+        gevonden = parse_manutd_bericht(tekst)
+        if "ticket" in adres:
+            print(f"    info (manutd): {adres.rsplit('/', 1)[-1][:60]}: {len(gevonden)} wedstrijd(en) herkend")
+        for tegen, aftrap in gevonden:
             for w in open_:
                 if w.get("fases") or w.get("nu"):
                     continue
