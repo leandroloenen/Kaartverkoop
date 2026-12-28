@@ -237,8 +237,9 @@ def _vrouwen(tekst, tegen):
 
 
 def parse_birmingham(tekst, club="birmingham", bron=""):
-    tegen = _tegen_v(tekst, ("birmingham",))
-    if not tegen or "women" in tegen.lower() or _vrouwen(tekst, tegen):
+    kop = re.search(r"Ticket Details:\s*Birmingham City\s+v\s+([^\n]+)", tekst)  # alleen echte kaartberichten; geen video's ('... Live On Blues+') of ander nieuws
+    tegen = kop.group(1).strip(" .") if kop else None
+    if not tegen or "women" in tegen.lower() or re.search(r"blues\+|live on|highlights|reaction", tegen, re.I) or _vrouwen(tekst, tegen):
         return None
     return _bouw(club, tegen, _aftrap_zin(tekst), fases_uit_tekst(tekst, "voor"), tekst, bron)
 
