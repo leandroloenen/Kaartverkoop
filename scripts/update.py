@@ -205,6 +205,23 @@ def zoek_meldingen(oud, nieuw, clubs):
     return uit
 
 
+def verrijk_wedstrijdlijst(wedstrijden):
+    """Rijen uit de wedstrijdlijst ('Verkoopinfo volgt') krijgen verkoopinfo als de club die in een nieuwsbericht heeft staan."""
+    from clubs import tekstclubs4, manutd
+    for naam, functie in (("chelsea", tekstclubs4.verrijk_chelsea), ("manutd", manutd.verrijk_manutd)):
+        rijen = [w for w in wedstrijden if w["club"] == naam and w.get("fx")]
+        if not rijen:
+            continue
+        try:
+            functie(rijen)
+        except Exception as fout:  # noqa: BLE001
+            print(f"[{naam}] WAARSCHUWING: nieuwsbericht bij wedstrijdlijst niet gelezen ({str(fout).splitlines()[0][:100]})")
+            continue
+        for w in rijen:
+            if not w.get("info", True):
+                print(f"[{naam}] verkoopinfo uit nieuwsbericht bij wedstrijdlijst: {w['tegen']} {w['aftrap'][:10]}")
+
+
 def voeg_fixtures_toe(data, wedstrijden):
     """Vul de agenda aan met thuiswedstrijden uit football-data.org waar nog geen verkoopinfo van is."""
     for k, c in fixtures.EXTRA_CLUBS.items():  # clubs zonder werkende ticketsite-lezer
@@ -341,6 +358,7 @@ def main():
 
     try:
         wedstrijden = voeg_fixtures_toe(data, wedstrijden)
+        verrijk_wedstrijdlijst(wedstrijden)
     except Exception as fout:  # noqa: BLE001
         print(f"[football-data] WAARSCHUWING: wedstrijdlijst mislukt ({str(fout).splitlines()[0][:150]}); oude lijst blijft staan")
         wedstrijden += [w for w in json.loads(origineel)["WEDSTRIJDEN"] if w.get("fx")]
