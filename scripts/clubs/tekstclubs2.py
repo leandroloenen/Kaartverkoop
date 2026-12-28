@@ -59,9 +59,12 @@ def parse_barcelona(tekst, club="barcelona", bron=""):
             continue
         compnaam = next((x for x in blok[:k] if x.lower() in COMP_ES or "league" in x.lower()), "")
         na = " ".join(blok[k + 2:k + 6]).lower()
-        nu = "see tickets" in na
-        info = not nu
-        noot = "Verkoop is open (startmoment niet getoond)." if nu else "Nog niet in de verkoop; je kunt je aanmelden voor een bericht."
+        # 'See tickets' staat ook bij wedstrijden waar alleen VIP/premium te koop is; de voorpagina laat dat verschil niet zien.
+        # Daarom melden we geen 'verkoop is begonnen' (dat zou ook een e-mailmelding sturen).
+        nu = False
+        info = True
+        noot = ("Op de clubsite staan kaarten; dat kan ook alleen VIP/premium zijn. Het startmoment van de gewone verkoop is niet bekend." if "see tickets" in na
+                else "Nog niet in de verkoop; je kunt je aanmelden voor een bericht.")
         uit.append(wedstrijd(club, TEGEN_ES.get(tegen.lower(), tegen), comp_es(compnaam), aftrap, nu=nu, info=info, noot=noot, bron=bron))
     return uit
 
