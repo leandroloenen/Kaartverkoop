@@ -236,10 +236,17 @@ def haal_bournemouth(pagina, test, sleutel="bournemouth"):
 
 
 # ---------------------------------------------------------------- Coventry City
-CO_WEDSTRIJD = re.compile(r"(?:^|\band\s|,\s)(.+?)\s+on\s+" + DAGEN + r"\s+(\d{1,2})" + ORD + r"\s+([A-Za-z]+)\s*\((\d{1,2})(?:[.:](\d{2}))?\s*(am|pm)\s*KO\)", re.I)
+CO_WEDSTRIJD = re.compile(r"(?:^|\band\s|,\s)((?:(?!,\s).)+?)\s+on\s+" + DAGEN + r"\s+(\d{1,2})" + ORD + r"\s+([A-Za-z]+)\s*\((\d{1,2})(?:[.:](\d{2}))?\s*(am|pm)\s*KO\)", re.I)
 CO_RIJ = re.compile(r"^(.+?)\t+" + DAGEN + r"\s+(\d{1,2})\s+([A-Za-z]+),\s*(\d{1,2})(?:[.:](\d{2}))?\s*(am|pm)$", re.I)
 CO_LABELS = (("sky blue members", "Sky Blues Members"), ("previous purchase history able", "Kopers van eerdere wedstrijden: tickets doorgeven aan nieuwe supporters"),
              ("previous purchase history", "Leden met eerdere aankoopgeschiedenis"))
+
+
+CO_NAMEN = {"leeds": "Leeds United", "villa": "Aston Villa", "brighton": "Brighton & Hove Albion", "wolves": "Wolverhampton Wanderers"}
+
+
+def _co_naam(n):
+    return re.sub(r"^(?:and|&)\s+", "", n.strip(), flags=re.I)
 
 
 def parse_coventry_artikel(tekst, club="coventry", bron=""):
@@ -265,7 +272,7 @@ def parse_coventry_artikel(tekst, club="coventry", bron=""):
         h, mi = uur(m.group(4), m.group(5), m.group(6))
         aftrap = moment(m.group(2), m.group(3), h, mi, terug=20)
         if aftrap and toekomst(aftrap):
-            uit.append(wedstrijd(club, mooi(m.group(1)), "Premier League", aftrap, fases=list(fases), nu=False, info=not fases,
+            uit.append(wedstrijd(club, mooi(CO_NAMEN.get(_co_naam(m.group(1)).lower(), _co_naam(m.group(1)))), "Premier League", aftrap, fases=list(fases), nu=False, info=not fases,
                                  noot="Kaarten zijn er eerst alleen voor leden.", bron=bron))
     return uit
 
