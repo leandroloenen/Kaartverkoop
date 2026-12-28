@@ -115,7 +115,7 @@ def parse_cagliari_artikel(tekst, adres=""):
     return naam(sl.group(1).replace("-", " ").title()), t.tekst_fmt(d), fases
 
 
-CA_IT_KOP = re.compile(r"Cagliari\s*[–-]\s*([^|\n]+?)\s*\|\s*Le info sui biglietti", re.I)
+CA_IT_KOP = re.compile(r"Cagliari\s*[–-]\s*([^|:\n]+?)\s*(?:\||:)\s*(?:Le info sui biglietti|i biglietti)", re.I)
 CA_IT_AFTRAP = re.compile(r"in programma\s+\w+\s+(\d{1,2})\s+([a-zà]+)\s+alle ore\s+(\d{1,2})(?:[.:](\d{2}))?", re.I)
 CA_IT_PRE = re.compile(r"dalle ore\s+(\d{1,2})(?:[.:](\d{2}))?\s+di\s+\w+\s+(\d{1,2})\s+([a-zà]+)\s+in prelazione", re.I)
 CA_IT_VRIJ = re.compile(r"vendita libera inizier[àa] dalle ore\s+(\d{1,2})(?:[.:](\d{2}))?\s+di\s+\w+\s+(\d{1,2})\s+([a-zà]+)", re.I)
@@ -144,6 +144,9 @@ def parse_cagliari_info(tekst):
     return naam(k.group(1).strip().title()), t.tekst_fmt(d), fases
 
 
+CA_EXTRA = ["https://cagliaricalcio.com/news/cagliari-milan-i-biglietti-due-fasi-di-vendita-2/"]
+
+
 def haal_cagliari(pagina, test, sleutel="cagliari"):
     ticketpagina = t.haal_tekst(pagina, test)
     uit = parse_cagliari(ticketpagina, sleutel, pagina)
@@ -160,6 +163,21 @@ def haal_cagliari(pagina, test, sleutel="cagliari"):
     except Exception as e:  # noqa: BLE001
         print(f"    let op (cagliari): artikelen overgeslagen: {str(e).splitlines()[0][:120]}")
         return uit
+    if not testmap:  # bekende berichten die niet meer op de nieuwspagina staan (Italiaanse versie: 'cagliari-milan-i-biglietti-due-fasi-di-vendita-2')
+        for adres in CA_EXTRA:
+            try:
+                tekst_i = t.haal_tekst(adres)
+            except Exception as e:  # noqa: BLE001
+                print(f"    let op (cagliari): bericht niet gelezen ({adres}): {str(e).splitlines()[0][:100]}")
+                continue
+            res = parse_cagliari_info(tekst_i)
+            if not res:
+                print("    let op (cagliari): bericht gelezen, geen verkoopfases herkend (zie scripts/diagnose/cagliari-bericht.txt)")
+                t.bewaar_detail("cagliari-bericht", f"ADRES: {adres}\n\n{tekst_i}")
+                continue
+            for w in uit:
+                if str(w["aftrap"])[:10] == res[1][:10]:
+                    w["fases"], w["info"], w["noot"], w["bron"] = res[2], False, "", adres
     if not paginas:
         print("    let op (cagliari): geen berichten gevonden op de nieuwspagina (zie scripts/diagnose/cagliari-overzicht.txt)")
         t.bewaar_overzicht("cagliari")
