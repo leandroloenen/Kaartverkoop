@@ -362,7 +362,16 @@ def _maak(sleutel, naam, land, lijstnaam, standaard, parser):
             return haal_hoffenheim(pagina, test, sleutel)
         if sleutel == "union" and not test:  # de herenwedstrijden staan pas na "PROFIS MÄNNER" in beeld (de link naar die pagina verliest zijn sessie)
             return parser(t.haal_tekst_klik(pagina, "PROFIS MÄNNER"), sleutel, pagina)
-        return parser(t.haal_tekst(pagina, test), sleutel, pagina)
+        uit = []
+        try:
+            uit = parser(t.haal_tekst(pagina, test), sleutel, pagina)
+        except Exception as fout:  # noqa: BLE001
+            print(f"[{sleutel}] lezen op de site mislukt: {str(fout).splitlines()[0][:120]}")
+        if not uit and not test:  # site blokkeert ons: gebruik de tekst die je zelf in scripts/handmatig/ hebt geplakt (als die er is)
+            hand = t.handmatige_tekst(sleutel)
+            if hand:
+                uit = parser(hand, sleutel, pagina + " (handmatig)")
+        return uit
 
     return SimpleNamespace(CLUB=sleutel, NAAM=naam, PAGINA=pagina, LAND=land, haal_op=haal_op)
 
