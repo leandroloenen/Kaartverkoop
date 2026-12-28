@@ -128,7 +128,7 @@ def parse_sunderland_artikel(tekst, club="sunderland", bron=""):
                 inf = SU_INFO.match(regels[i + 1])
                 if inf:
                     h, mi = uur(inf.group(3), inf.group(4), inf.group(5))
-                    aftrap = moment(inf.group(1), inf.group(2), h, mi, terug=20)
+                    aftrap = moment(inf.group(1), inf.group(2), h, mi, terug=90)  # een wedstrijd van weken terug is gespeeld, niet volgend jaar
                     if aftrap and toekomst(aftrap):
                         huidig = {"tegen": k.group(2).strip(), "aftrap": aftrap, "comp": _comp("", inf.group(6)), "fases": []}
                 i += 2
