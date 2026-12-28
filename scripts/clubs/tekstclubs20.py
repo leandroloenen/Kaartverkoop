@@ -893,7 +893,7 @@ def parse_braga_artikel(tekst):
     return t.tekst_fmt(aftrap)[:10], fases
 
 
-def _met_artikelen(uit, start, patroon, lezer, naam_club, testmap_naam, tekst_patroon=None, tekst_basis=""):
+def _met_artikelen(uit, start, patroon, lezer, naam_club, testmap_naam, tekst_patroon=None, tekst_basis="", maak=None):
     """Zet de fases uit nieuwsberichten bij de wedstrijd met dezelfde datum."""
     if not uit:
         return uit
@@ -911,6 +911,7 @@ def _met_artikelen(uit, start, patroon, lezer, naam_club, testmap_naam, tekst_pa
             continue
         ontleed += 1
         datum, fases = res
+        gevonden = False
         for w in uit:
             if str(w["aftrap"])[:10] == datum and not w["fases"]:
                 w["fases"], w["bron"] = fases, adres
@@ -918,6 +919,17 @@ def _met_artikelen(uit, start, patroon, lezer, naam_club, testmap_naam, tekst_pa
                 if any(f[0] == "vrij" and f[1] <= datetime.now(t.NL).strftime("%Y-%m-%dT%H:%M") for f in fases):
                     w["nu"] = True
                 gelezen += 1
+                gevonden = True
+            elif str(w["aftrap"])[:10] == datum:
+                gevonden = True  # de wedstrijd staat er al met verkoopmomenten
+        if not gevonden and maak:  # de wedstrijd staat niet op de kaartpagina van de club, wel in het bericht: dan maken we hem aan
+            nieuw = maak(tekst, datum, fases, adres)
+            if nieuw:
+                if any(f[0] == "vrij" and f[1] <= datetime.now(t.NL).strftime("%Y-%m-%dT%H:%M") for f in fases):
+                    nieuw["nu"] = True
+                uit.append(nieuw)
+                gelezen += 1
+                print(f"    info ({naam_club}): wedstrijd {nieuw['tegen']} {nieuw['aftrap'][:10]} uit het bericht toegevoegd (stond niet op de kaartpagina)")
     if not paginas:
         print(f"    let op ({naam_club}): geen berichten gevonden op {start} (zie scripts/diagnose/{naam_club}-overzicht.txt)")
         t.bewaar_overzicht(naam_club)
@@ -930,9 +942,27 @@ def _met_artikelen(uit, start, patroon, lezer, naam_club, testmap_naam, tekst_pa
     return uit
 
 
+SPO_PT_TEGEN = re.compile(r"recep[çc][ãa]o (?:ao|à|a)\s+([^\n]+?)\s+com\s+desconto", re.I)
+
+
+def _sporting_maak(tekst, datum, fases, adres):
+    tg = SPO_PT_TEGEN.search(tekst.replace("\xa0", " "))
+    af = SPO_PT_AFTRAP.search(tekst.replace("\xa0", " "))
+    if not tg or not af:
+        return None
+    ma = PT_MAAND.get(af.group(2).lower())
+    if not ma:
+        return None
+    jaar = int(datum[:4])
+    aftrap = datetime(jaar, ma, int(af.group(1)), int(af.group(3)), int(af.group(4) or 0), tzinfo=LISSABON).astimezone(t.NL)
+    if not _toekomst(t.tekst_fmt(aftrap)):
+        return None
+    return wedstrijd("sporting", schoon(tg.group(1)), "Primeira Liga", t.tekst_fmt(aftrap), fases=fases, bron=adres)
+
+
 def sporting_met_berichten(uit):
     return _met_artikelen(uit, "https://sporting.pt/noticias", r"/noticias/bilhetes-para-[a-z0-9-]+", lambda x: parse_sporting_artikel(x) or parse_sporting_artikel_pt(x), "sporting", "SPORTING_DETAIL_MAP",
-                          tekst_patroon=r"bilhetes-para-[a-z0-9-]+", tekst_basis="https://sporting.pt/noticias/")  # de nieuwslijst komt uit een achtergrondverzoek, niet uit gewone links
+                          tekst_patroon=r"bilhetes-para-[a-z0-9-]+", tekst_basis="https://sporting.pt/noticias/", maak=_sporting_maak)  # de nieuwslijst komt uit een achtergrondverzoek, niet uit gewone links
 
 
 def porto_met_berichten(uit):
