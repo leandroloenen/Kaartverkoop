@@ -89,6 +89,12 @@ ZINNEN = {
 }
 
 ZINNEN.update({
+    "Ballot closed; tickets are now only available via the Ticket Exchange (resale between supporters).": ("Sorteo cerrado; ahora solo hay entradas en el Ticket Exchange (reventa entre aficionados).", "Auslosung beendet; Tickets gibt es jetzt nur noch über den Ticket Exchange (Weiterverkauf unter Fans)."),
+    "Tickets are on sale (start time not stated).": ("Las entradas están a la venta (no se indica la hora de inicio).", "Die Tickets sind im Verkauf (die Startzeit wird nicht genannt)."),
+    "Tickets are on sale to all fans (start time not stated).": ("Las entradas están a la venta para todos los aficionados (no se indica la hora de inicio).", "Die Tickets sind für alle Fans im Verkauf (die Startzeit wird nicht genannt)."),
+    "Tickets are listed on the club's site, but that may be VIP/premium only. The start of general sale is not known.": ("Hay entradas en la web del club, pero puede ser solo VIP/premium. Se desconoce el inicio de la venta general.", "Auf der Vereinsseite sind Tickets gelistet, möglicherweise nur VIP/Premium. Der Beginn des freien Verkaufs ist nicht bekannt."),
+})
+ZINNEN.update({
     "A membership or season ticket is needed for all tickets. The kick-off time is not known yet.": ("Para todas las entradas se necesita ser socio o tener abono. La hora del partido aún no se conoce.", "Für alle Karten ist eine Mitgliedschaft oder Dauerkarte nötig. Die Anstoßzeit ist noch nicht bekannt."),
     "Day and time of the match are not yet known; this is the first day of the match weekend.": ("El día y la hora del partido aún no se conocen; este es el primer día del fin de semana del partido.", "Tag und Uhrzeit des Spiels stehen noch nicht fest; dies ist der erste Tag des Spielwochenendes."),
     "Featured on the ticket page; the club does not show all matches.": ("Aparece en la página de entradas; el club no muestra todos los partidos.", "Auf der Ticketseite aufgeführt; der Verein zeigt nicht alle Spiele."),
