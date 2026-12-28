@@ -1,0 +1,92 @@
+[
+ {
+  "k": "sporting",
+  "naam": "Sporting CP",
+  "tegen": "CF Estrela da Amadora",
+  "comp": "Primeira Liga",
+  "aftrap": "2027-01-16T21:30",
+  "stadion": "Estádio José Alvalade",
+  "stad": "Lissabon",
+  "moment": "2026-12-28T12:00",
+  "label": "Early Lion: Mitglieder mit Rabatt (nach Dauer der Mitgliedschaft)",
+  "waarom": [
+   "Ohne Mitgliedschaft erhältlich (freier Verkauf).",
+   "Gespielt im Estádio José Alvalade (Lissabon)."
+  ]
+ },
+ {
+  "k": "sporting",
+  "naam": "Sporting CP",
+  "tegen": "CF Estrela da Amadora",
+  "comp": "Primeira Liga",
+  "aftrap": "2027-01-16T21:30",
+  "stadion": "Estádio José Alvalade",
+  "stad": "Lissabon",
+  "moment": "2026-12-29T12:00",
+  "label": "Freier Verkauf (reguliere prijs)",
+  "waarom": [
+   "Ohne Mitgliedschaft erhältlich (freier Verkauf).",
+   "Gespielt im Estádio José Alvalade (Lissabon)."
+  ]
+ },
+ {
+  "k": "chelsea",
+  "naam": "Chelsea",
+  "tegen": "Nottingham Forest",
+  "comp": "Premier League",
+  "aftrap": "2027-01-30T18:30",
+  "stadion": "Stamford Bridge",
+  "stad": "London",
+  "moment": "2026-12-29T13:00",
+  "label": "Application window for Mitglieder (True Blue+, True Blue, CFC Blue, Junior Blue)",
+  "waarom": [
+   "Lässt sich verbinden mit Tottenham Hotspur - Sunderland in London am Sonntag 31 Januar.",
+   "Gespielt im Stamford Bridge (London)."
+  ]
+ },
+ {
+  "k": "sunderland",
+  "naam": "Sunderland",
+  "tegen": "Aston Villa",
+  "comp": "Premier League",
+  "aftrap": "2027-02-06T16:00",
+  "stadion": "Stadium of Light",
+  "stad": "Sunderland",
+  "moment": "2026-12-29T16:00",
+  "label": "Mitglieder' ballot: applications open",
+  "waarom": [
+   "Ohne Mitgliedschaft erhältlich (freier Verkauf).",
+   "Gespielt im Stadium of Light (Sunderland)."
+  ]
+ },
+ {
+  "k": "groningen",
+  "naam": "FC Groningen",
+  "tegen": "N.E.C.",
+  "comp": "Eredivisie",
+  "aftrap": "2027-01-31",
+  "stadion": "Euroborg",
+  "stad": "Groningen",
+  "moment": "2026-12-30T10:00",
+  "label": "Inhaber der (Dauer-)Vereinskarte, 2 pro Inhaber",
+  "waarom": [
+   "Ohne Mitgliedschaft erhältlich (freier Verkauf).",
+   "Gespielt im Euroborg (Groningen)."
+  ]
+ },
+ {
+  "k": "parma",
+  "naam": "Parma Calcio 1913",
+  "tegen": "Internazionale",
+  "comp": "Serie A",
+  "aftrap": "2027-01-15T18:30",
+  "stadion": "Stadio Ennio Tardini",
+  "stad": "Parma",
+  "moment": "2026-12-31T11:00",
+  "label": "Tardini Card holders (non-Dauerkarteninhaber)",
+  "waarom": [
+   "Ohne Mitgliedschaft erhältlich (freier Verkauf).",
+   "Gespielt im Stadio Ennio Tardini (Parma)."
+  ]
+ }
+]

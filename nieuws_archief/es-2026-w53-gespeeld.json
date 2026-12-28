@@ -1,0 +1,817 @@
+[
+ {
+  "k": "porto",
+  "naam": "FC Porto",
+  "tegen": "National CD",
+  "comp": "Primeira Liga",
+  "aftrap": "2026-12-28T21:45",
+  "stadion": "Estádio do Dragão",
+  "stad": "Oporto",
+  "status": "Entradas a la venta",
+  "waarom": [
+   "Se juega en Estádio do Dragão (Oporto)."
+  ]
+ },
+ {
+  "k": "bristol-city",
+  "naam": "Bristol City",
+  "tegen": "Stoke City",
+  "comp": "Championship",
+  "aftrap": "2026-12-29",
+  "stadion": "Ashton Gate",
+  "stad": "Bristol",
+  "status": "Información de venta próximamente",
+  "waarom": [
+   "Se juega en Ashton Gate (Bristol)."
+  ]
+ },
+ {
+  "k": "burnley",
+  "naam": "Burnley",
+  "tegen": "Lincoln City",
+  "comp": "Championship",
+  "aftrap": "2026-12-29",
+  "stadion": "Turf Moor",
+  "stad": "Burnley",
+  "status": "Información de venta próximamente",
+  "waarom": [
+   "Se juega en Turf Moor (Burnley)."
+  ]
+ },
+ {
+  "k": "millwall",
+  "naam": "Millwall",
+  "tegen": "Portsmouth",
+  "comp": "Championship",
+  "aftrap": "2026-12-29",
+  "stadion": "The Den",
+  "stad": "Londres",
+  "status": "Información de venta próximamente",
+  "waarom": [
+   "Se puede combinar con Fulham - Arsenal en Londres el miércoles 30 diciembre.",
+   "Se juega en The Den (Londres)."
+  ]
+ },
+ {
+  "k": "southampton",
+  "naam": "Southampton",
+  "tegen": "West Ham United",
+  "comp": "Championship",
+  "aftrap": "2026-12-29",
+  "stadion": "St Mary's Stadium",
+  "stad": "Southampton",
+  "status": "Información de venta próximamente",
+  "waarom": [
+   "Se juega en St Mary's Stadium (Southampton)."
+  ]
+ },
+ {
+  "k": "watford",
+  "naam": "Watford",
+  "tegen": "Wolverhampton Wanderers",
+  "comp": "Championship",
+  "aftrap": "2026-12-29",
+  "stadion": "Vicarage Road",
+  "stad": "Watford",
+  "status": "Información de venta próximamente",
+  "waarom": [
+   "Se juega en Vicarage Road (Watford)."
+  ]
+ },
+ {
+  "k": "wrexham",
+  "naam": "Wrexham",
+  "tegen": "Blackburn Rovers",
+  "comp": "Championship",
+  "aftrap": "2026-12-29",
+  "stadion": "Racecourse Ground",
+  "stad": "Wrexham",
+  "status": "Información de venta próximamente",
+  "waarom": [
+   "Se juega en Racecourse Ground (Wrexham)."
+  ]
+ },
+ {
+  "k": "hull-city",
+  "naam": "Hull City",
+  "tegen": "Leeds United",
+  "comp": "Premier League",
+  "aftrap": "2026-12-29T20:30",
+  "stadion": "MKM Stadium",
+  "stad": "Hull",
+  "status": "La venta ha empezado",
+  "waarom": [
+   "Se juega en MKM Stadium (Hull)."
+  ]
+ },
+ {
+  "k": "tottenham",
+  "naam": "Tottenham Hotspur",
+  "tegen": "Brighton and Hove Albion",
+  "comp": "Premier League",
+  "aftrap": "2026-12-29T20:30",
+  "stadion": "Tottenham Hotspur Stadium",
+  "stad": "Londres",
+  "status": "Entradas a la venta",
+  "waarom": [
+   "Se puede combinar con Fulham - Arsenal en Londres el miércoles 30 diciembre.",
+   "Se juega en Tottenham Hotspur Stadium (Londres)."
+  ]
+ },
+ {
+  "k": "derby",
+  "naam": "Derby County",
+  "tegen": "Sheffield United",
+  "comp": "Championship",
+  "aftrap": "2026-12-29T20:45",
+  "stadion": "Pride Park",
+  "stad": "Derby",
+  "status": "Entradas a la venta",
+  "waarom": [
+   "Se juega en Pride Park (Derby)."
+  ]
+ },
+ {
+  "k": "middlesbrough",
+  "naam": "Middlesbrough",
+  "tegen": "Bolton Wanderers",
+  "comp": "Championship",
+  "aftrap": "2026-12-29T20:45",
+  "stadion": "Riverside Stadium",
+  "stad": "Middlesbrough",
+  "status": "La venta ha empezado",
+  "waarom": [
+   "Disponible sin ser socio (venta general).",
+   "Se juega en Riverside Stadium (Middlesbrough)."
+  ]
+ },
+ {
+  "k": "norwich",
+  "naam": "Norwich City",
+  "tegen": "Charlton Athletic",
+  "comp": "Championship",
+  "aftrap": "2026-12-29T20:45",
+  "stadion": "Carrow Road",
+  "stad": "Norwich",
+  "status": "La venta ha empezado",
+  "waarom": [
+   "Disponible sin ser socio (venta general).",
+   "Se juega en Carrow Road (Norwich)."
+  ]
+ },
+ {
+  "k": "swansea",
+  "naam": "Swansea City",
+  "tegen": "Queens Park Rangers",
+  "comp": "Championship",
+  "aftrap": "2026-12-29T20:45",
+  "stadion": "Swansea.com Stadium",
+  "stad": "Swansea",
+  "status": "La venta ha empezado",
+  "waarom": [
+   "Disponible sin ser socio (venta general).",
+   "Se juega en Swansea.com Stadium (Swansea)."
+  ]
+ },
+ {
+  "k": "west-brom",
+  "naam": "West Bromwich Albion",
+  "tegen": "Preston North End",
+  "comp": "Championship",
+  "aftrap": "2026-12-29T20:45",
+  "stadion": "The Hawthorns",
+  "stad": "West Bromwich",
+  "status": "Entradas a la venta",
+  "waarom": [
+   "Se juega en The Hawthorns (West Bromwich)."
+  ]
+ },
+ {
+  "k": "birmingham",
+  "naam": "Birmingham City",
+  "tegen": "Cardiff City",
+  "comp": "Championship",
+  "aftrap": "2026-12-29T21:00",
+  "stadion": "St Andrew's",
+  "stad": "Birmingham",
+  "status": "La venta ha empezado",
+  "waarom": [
+   "Se puede combinar con Aston Villa - Liverpool en Birmingham el miércoles 30 diciembre.",
+   "Disponible sin ser socio (venta general).",
+   "Se juega en St Andrew's (Birmingham)."
+  ]
+ },
+ {
+  "k": "benfica",
+  "naam": "SL Benfica",
+  "tegen": "Sporting CP",
+  "comp": "Primeira Liga",
+  "aftrap": "2026-12-29T21:45",
+  "stadion": "Estádio da Luz",
+  "stad": "Lisboa",
+  "status": "La venta ha empezado",
+  "waarom": [
+   "Derbi de la ciudad: los dos clubes son de Lisboa.",
+   "Se juega en Estádio da Luz (Lisboa)."
+  ]
+ },
+ {
+  "k": "crystal-palace",
+  "naam": "Crystal Palace",
+  "tegen": "AFC Bournemouth",
+  "comp": "Premier League",
+  "aftrap": "2026-12-30",
+  "stadion": "Selhurst Park",
+  "stad": "Londres",
+  "status": "La venta ha empezado",
+  "waarom": [
+   "Se puede combinar con Millwall - Portsmouth en Londres el martes 29 diciembre.",
+   "Se juega en Selhurst Park (Londres)."
+  ]
+ },
+ {
+  "k": "everton",
+  "naam": "Everton",
+  "tegen": "Manchester City",
+  "comp": "Premier League",
+  "aftrap": "2026-12-30",
+  "stadion": "Hill Dickinson Stadium",
+  "stad": "Liverpool",
+  "status": "La venta ha empezado",
+  "waarom": [
+   "Se juega en Hill Dickinson Stadium (Liverpool)."
+  ]
+ },
+ {
+  "k": "coventry",
+  "naam": "Coventry City",
+  "tegen": "Brentford",
+  "comp": "Premier League",
+  "aftrap": "2026-12-30T20:30",
+  "stadion": "Coventry Building Society Arena",
+  "stad": "Coventry",
+  "status": "La venta ha empezado",
+  "waarom": [
+   "Se juega en Coventry Building Society Arena (Coventry)."
+  ]
+ },
+ {
+  "k": "fulham",
+  "naam": "Fulham",
+  "tegen": "Arsenal",
+  "comp": "Premier League",
+  "aftrap": "2026-12-30T20:30",
+  "stadion": "Craven Cottage",
+  "stad": "Londres",
+  "status": "La venta ha empezado",
+  "waarom": [
+   "Derbi de la ciudad: los dos clubes son de Londres.",
+   "Se puede combinar con Millwall - Portsmouth en Londres el martes 29 diciembre.",
+   "Disponible sin ser socio (venta general).",
+   "Se juega en Craven Cottage (Londres)."
+  ]
+ },
+ {
+  "k": "manutd",
+  "naam": "Manchester United",
+  "tegen": "Sunderland",
+  "comp": "Premier League",
+  "aftrap": "2026-12-30T20:30",
+  "stadion": "Old Trafford",
+  "stad": "Mánchester",
+  "status": "Información de venta próximamente",
+  "waarom": [
+   "Se juega en Old Trafford (Mánchester)."
+  ]
+ },
+ {
+  "k": "newcastle",
+  "naam": "Newcastle United",
+  "tegen": "Nottingham Forest",
+  "comp": "Premier League",
+  "aftrap": "2026-12-30T20:30",
+  "stadion": "St James' Park",
+  "stad": "Newcastle upon Tyne",
+  "status": "La venta ha empezado",
+  "waarom": [
+   "Se juega en St James' Park (Newcastle upon Tyne)."
+  ]
+ },
+ {
+  "k": "aston-villa",
+  "naam": "Aston Villa",
+  "tegen": "Liverpool",
+  "comp": "Premier League",
+  "aftrap": "2026-12-30T21:15",
+  "stadion": "Villa Park",
+  "stad": "Birmingham",
+  "status": "La venta ha empezado",
+  "waarom": [
+   "Se puede combinar con Birmingham City - Cardiff City en Birmingham el martes 29 diciembre.",
+   "Se juega en Villa Park (Birmingham)."
+  ]
+ },
+ {
+  "k": "ipswich-town",
+  "naam": "Ipswich Town",
+  "tegen": "Chelsea",
+  "comp": "Premier League",
+  "aftrap": "2026-12-30T21:15",
+  "stadion": "Portman Road",
+  "stad": "Ipswich",
+  "status": "La venta ha empezado",
+  "waarom": [
+   "Se juega en Portman Road (Ipswich)."
+  ]
+ },
+ {
+  "k": "bristol-city",
+  "naam": "Bristol City",
+  "tegen": "West Ham United",
+  "comp": "Championship",
+  "aftrap": "2027-01-01",
+  "stadion": "Ashton Gate",
+  "stad": "Bristol",
+  "status": "Información de venta próximamente",
+  "waarom": [
+   "Se juega en Ashton Gate (Bristol)."
+  ]
+ },
+ {
+  "k": "burnley",
+  "naam": "Burnley",
+  "tegen": "Sheffield United",
+  "comp": "Championship",
+  "aftrap": "2027-01-01",
+  "stadion": "Turf Moor",
+  "stad": "Burnley",
+  "status": "Información de venta próximamente",
+  "waarom": [
+   "Se juega en Turf Moor (Burnley)."
+  ]
+ },
+ {
+  "k": "derby",
+  "naam": "Derby County",
+  "tegen": "Blackburn Rovers",
+  "comp": "Championship",
+  "aftrap": "2027-01-01",
+  "stadion": "Pride Park",
+  "stad": "Derby",
+  "status": "Información de venta próximamente",
+  "waarom": [
+   "Se juega en Pride Park (Derby)."
+  ]
+ },
+ {
+  "k": "millwall",
+  "naam": "Millwall",
+  "tegen": "Wolverhampton Wanderers",
+  "comp": "Championship",
+  "aftrap": "2027-01-01",
+  "stadion": "The Den",
+  "stad": "Londres",
+  "status": "Información de venta próximamente",
+  "waarom": [
+   "Se puede combinar con Brentford - Crystal Palace en Londres el sábado 2 enero.",
+   "Se juega en The Den (Londres)."
+  ]
+ },
+ {
+  "k": "norwich",
+  "naam": "Norwich City",
+  "tegen": "Lincoln City",
+  "comp": "Championship",
+  "aftrap": "2027-01-01",
+  "stadion": "Carrow Road",
+  "stad": "Norwich",
+  "status": "Información de venta próximamente",
+  "waarom": [
+   "Se juega en Carrow Road (Norwich)."
+  ]
+ },
+ {
+  "k": "watford",
+  "naam": "Watford",
+  "tegen": "Queens Park Rangers",
+  "comp": "Championship",
+  "aftrap": "2027-01-01",
+  "stadion": "Vicarage Road",
+  "stad": "Watford",
+  "status": "Información de venta próximamente",
+  "waarom": [
+   "Se juega en Vicarage Road (Watford)."
+  ]
+ },
+ {
+  "k": "wrexham",
+  "naam": "Wrexham",
+  "tegen": "Bolton Wanderers",
+  "comp": "Championship",
+  "aftrap": "2027-01-01",
+  "stadion": "Racecourse Ground",
+  "stad": "Wrexham",
+  "status": "Información de venta próximamente",
+  "waarom": [
+   "Se juega en Racecourse Ground (Wrexham)."
+  ]
+ },
+ {
+  "k": "birmingham",
+  "naam": "Birmingham City",
+  "tegen": "Portsmouth",
+  "comp": "Championship",
+  "aftrap": "2027-01-01T16:00",
+  "stadion": "St Andrew's",
+  "stad": "Birmingham",
+  "status": "La venta ha empezado",
+  "waarom": [
+   "Disponible sin ser socio (venta general).",
+   "Se juega en St Andrew's (Birmingham)."
+  ]
+ },
+ {
+  "k": "middlesbrough",
+  "naam": "Middlesbrough",
+  "tegen": "Preston North End",
+  "comp": "Championship",
+  "aftrap": "2027-01-01T16:00",
+  "stadion": "Riverside Stadium",
+  "stad": "Middlesbrough",
+  "status": "La venta ha empezado",
+  "waarom": [
+   "Disponible sin ser socio (venta general).",
+   "Se juega en Riverside Stadium (Middlesbrough)."
+  ]
+ },
+ {
+  "k": "southampton",
+  "naam": "Southampton",
+  "tegen": "Cardiff City",
+  "comp": "Championship",
+  "aftrap": "2027-01-01T16:00",
+  "stadion": "St Mary's Stadium",
+  "stad": "Southampton",
+  "status": "Información de venta próximamente",
+  "waarom": [
+   "Se juega en St Mary's Stadium (Southampton)."
+  ]
+ },
+ {
+  "k": "swansea",
+  "naam": "Swansea City",
+  "tegen": "Charlton Athletic",
+  "comp": "Championship",
+  "aftrap": "2027-01-01T16:00",
+  "stadion": "Swansea.com Stadium",
+  "stad": "Swansea",
+  "status": "La venta empieza el l|2027-12-01T11:00:00+01:00miércoles 1 diciembre 2027 a las 11:00",
+  "waarom": [
+   "Disponible sin ser socio (venta general).",
+   "Se juega en Swansea.com Stadium (Swansea)."
+  ]
+ },
+ {
+  "k": "west-brom",
+  "naam": "West Bromwich Albion",
+  "tegen": "Stoke City",
+  "comp": "Championship",
+  "aftrap": "2027-01-01T16:00",
+  "stadion": "The Hawthorns",
+  "stad": "West Bromwich",
+  "status": "Entradas a la venta",
+  "waarom": [
+   "Se juega en The Hawthorns (West Bromwich)."
+  ]
+ },
+ {
+  "k": "leeds",
+  "naam": "Leeds United",
+  "tegen": "Everton",
+  "comp": "Premier League",
+  "aftrap": "2027-01-01T21:00",
+  "stadion": "Elland Road",
+  "stad": "Leeds",
+  "status": "La venta ha empezado",
+  "waarom": [
+   "Se juega en Elland Road (Leeds)."
+  ]
+ },
+ {
+  "k": "cagliari",
+  "naam": "Cagliari Calcio",
+  "tegen": "Genoa",
+  "comp": "Serie A",
+  "aftrap": "2027-01-02T12:30",
+  "stadion": "Unipol Domus",
+  "stad": "Cagliari",
+  "status": "Entradas a la venta",
+  "waarom": [
+   "Se juega en Unipol Domus (Cagliari)."
+  ]
+ },
+ {
+  "k": "brighton",
+  "naam": "Brighton & Hove Albion",
+  "tegen": "Manchester United",
+  "comp": "Premier League",
+  "aftrap": "2027-01-02T13:30",
+  "stadion": "Amex Stadium",
+  "stad": "Brighton",
+  "status": "Información de venta próximamente",
+  "waarom": [
+   "Se juega en Amex Stadium (Brighton)."
+  ]
+ },
+ {
+  "k": "acf-fiorentina",
+  "naam": "ACF Fiorentina",
+  "tegen": "SS Lazio",
+  "comp": "Serie A",
+  "aftrap": "2027-01-02T15:00",
+  "stadion": "Stadio Artemio Franchi",
+  "stad": "Florencia",
+  "status": "Información de venta próximamente",
+  "waarom": [
+   "Se juega en Stadio Artemio Franchi (Florencia)."
+  ]
+ },
+ {
+  "k": "torino",
+  "naam": "Torino FC",
+  "tegen": "Venezia",
+  "comp": "Serie A",
+  "aftrap": "2027-01-02T15:00",
+  "stadion": "Stadio Olimpico Grande Torino",
+  "stad": "Turín",
+  "status": "Entradas a la venta",
+  "waarom": [
+   "Se juega en Stadio Olimpico Grande Torino (Turín)."
+  ]
+ },
+ {
+  "k": "arsenal",
+  "naam": "Arsenal",
+  "tegen": "Ipswich Town",
+  "comp": "Premier League",
+  "aftrap": "2027-01-02T16:00",
+  "stadion": "Emirates Stadium",
+  "stad": "Londres",
+  "status": "Información de venta próximamente",
+  "waarom": [
+   "Se puede combinar con Millwall - Wolverhampton Wanderers en Londres el viernes 1 enero.",
+   "Se juega en Emirates Stadium (Londres)."
+  ]
+ },
+ {
+  "k": "brentford",
+  "naam": "Brentford",
+  "tegen": "Crystal Palace",
+  "comp": "Premier League",
+  "aftrap": "2027-01-02T16:00",
+  "stadion": "Gtech Community Stadium",
+  "stad": "Londres",
+  "status": "Entradas a la venta",
+  "waarom": [
+   "Derbi de la ciudad: los dos clubes son de Londres.",
+   "Se puede combinar con Millwall - Wolverhampton Wanderers en Londres el viernes 1 enero.",
+   "Se juega en Gtech Community Stadium (Londres)."
+  ]
+ },
+ {
+  "k": "liverpool",
+  "naam": "Liverpool",
+  "tegen": "Coventry City",
+  "comp": "Premier League",
+  "aftrap": "2027-01-02T16:00",
+  "stadion": "Anfield",
+  "stad": "Liverpool",
+  "status": "Información de venta próximamente",
+  "waarom": [
+   "Se juega en Anfield (Liverpool)."
+  ]
+ },
+ {
+  "k": "forest",
+  "naam": "Nottingham Forest",
+  "tegen": "Fulham",
+  "comp": "Premier League",
+  "aftrap": "2027-01-02T16:00",
+  "stadion": "City Ground",
+  "stad": "Nottingham",
+  "status": "La venta ha empezado",
+  "waarom": [
+   "Se juega en City Ground (Nottingham)."
+  ]
+ },
+ {
+  "k": "sunderland",
+  "naam": "Sunderland",
+  "tegen": "Hull City",
+  "comp": "Premier League",
+  "aftrap": "2027-01-02T16:00",
+  "stadion": "Stadium of Light",
+  "stad": "Sunderland",
+  "status": "La venta ha empezado",
+  "waarom": [
+   "Disponible sin ser socio (venta general).",
+   "Se juega en Stadium of Light (Sunderland)."
+  ]
+ },
+ {
+  "k": "roma",
+  "naam": "AS Roma",
+  "tegen": "Frosinone",
+  "comp": "Serie A",
+  "aftrap": "2027-01-02T18:00",
+  "stadion": "Stadio Olimpico",
+  "stad": "Roma",
+  "status": "Entradas a la venta",
+  "waarom": [
+   "Se juega en Stadio Olimpico (Roma)."
+  ]
+ },
+ {
+  "k": "bournemouth",
+  "naam": "AFC Bournemouth",
+  "tegen": "Aston Villa",
+  "comp": "Premier League",
+  "aftrap": "2027-01-02T18:30",
+  "stadion": "Vitality Stadium",
+  "stad": "Bournemouth",
+  "status": "La venta ha empezado",
+  "waarom": [
+   "Se juega en Vitality Stadium (Bournemouth)."
+  ]
+ },
+ {
+  "k": "monza",
+  "naam": "AC Monza",
+  "tegen": "AC Milan",
+  "comp": "Serie A",
+  "aftrap": "2027-01-02T20:45",
+  "stadion": "Stadio Brianteo",
+  "stad": "Monza",
+  "status": "La venta ha empezado",
+  "waarom": [
+   "Se juega en Stadio Brianteo (Monza)."
+  ]
+ },
+ {
+  "k": "monaco",
+  "naam": "AS Monaco",
+  "tegen": "Nice",
+  "comp": "Ligue 1",
+  "aftrap": "2027-01-02T21:00",
+  "stadion": "Stade Louis II",
+  "stad": "Mónaco",
+  "status": "Entradas a la venta",
+  "waarom": [
+   "Se juega en Stade Louis II (Mónaco)."
+  ]
+ },
+ {
+  "k": "rcd-espanyol",
+  "naam": "RCD Espanyol",
+  "tegen": "FC Barcelona",
+  "comp": "La Liga",
+  "aftrap": "2027-01-02T21:00",
+  "stadion": "RCDE Stadium",
+  "stad": "Barcelona (Cornellà)",
+  "status": "Información de venta próximamente",
+  "waarom": [
+   "Se juega en RCDE Stadium (Barcelona (Cornellà))."
+  ]
+ },
+ {
+  "k": "sporting",
+  "naam": "Sporting CP",
+  "tegen": "Cd Santa Clara",
+  "comp": "Primeira Liga",
+  "aftrap": "2027-01-02T21:30",
+  "stadion": "Estádio José Alvalade",
+  "stad": "Lisboa",
+  "status": "Entradas a la venta",
+  "waarom": [
+   "Se juega en Estádio José Alvalade (Lisboa)."
+  ]
+ },
+ {
+  "k": "inter",
+  "naam": "Inter",
+  "tegen": "Sassuolo",
+  "comp": "Serie A",
+  "aftrap": "2027-01-03T11:30",
+  "stadion": "San Siro",
+  "stad": "Milán",
+  "status": "Entradas a la venta",
+  "waarom": [
+   "Se juega en San Siro (Milán)."
+  ]
+ },
+ {
+  "k": "villarreal",
+  "naam": "Villarreal CF",
+  "tegen": "Sevilla",
+  "comp": "La Liga",
+  "aftrap": "2027-01-03T14:00",
+  "stadion": "Estadio de la Cerámica",
+  "stad": "Vila-real",
+  "status": "Entradas a la venta",
+  "waarom": [
+   "Se juega en Estadio de la Cerámica (Vila-real)."
+  ]
+ },
+ {
+  "k": "chelsea",
+  "naam": "Chelsea",
+  "tegen": "Newcastle United",
+  "comp": "Premier League",
+  "aftrap": "2027-01-03T15:00",
+  "stadion": "Stamford Bridge",
+  "stad": "Londres",
+  "status": "Información de venta próximamente",
+  "waarom": [
+   "Se puede combinar con Brentford - Crystal Palace en Londres el sábado 2 enero.",
+   "Se juega en Stamford Bridge (Londres)."
+  ]
+ },
+ {
+  "k": "como",
+  "naam": "Como 1907",
+  "tegen": "US Lecce",
+  "comp": "Serie A",
+  "aftrap": "2027-01-03T15:00",
+  "stadion": "Stadio Giuseppe Sinigaglia",
+  "stad": "Como",
+  "status": "Entradas a la venta",
+  "waarom": [
+   "Se juega en Stadio Giuseppe Sinigaglia (Como)."
+  ]
+ },
+ {
+  "k": "real-madrid",
+  "naam": "Real Madrid",
+  "tegen": "Getafe",
+  "comp": "La Liga",
+  "aftrap": "2027-01-03T16:15",
+  "stadion": "Santiago Bernabéu",
+  "stad": "Madrid",
+  "status": "Información de venta próximamente",
+  "waarom": [
+   "Se juega en Santiago Bernabéu (Madrid)."
+  ]
+ },
+ {
+  "k": "lille",
+  "naam": "Lille OSC",
+  "tegen": "Strasbourg",
+  "comp": "Ligue 1",
+  "aftrap": "2027-01-03T17:15",
+  "stadion": "Stade Pierre-Mauroy",
+  "stad": "Lille",
+  "status": "Entradas a la venta",
+  "waarom": [
+   "Se juega en Stade Pierre-Mauroy (Lille)."
+  ]
+ },
+ {
+  "k": "mancity",
+  "naam": "Manchester City",
+  "tegen": "Tottenham Hotspur",
+  "comp": "Premier League",
+  "aftrap": "2027-01-03T17:30",
+  "stadion": "Etihad Stadium",
+  "stad": "Mánchester",
+  "status": "Entradas a la venta",
+  "waarom": [
+   "Se juega en Etihad Stadium (Mánchester)."
+  ]
+ },
+ {
+  "k": "parma",
+  "naam": "Parma Calcio 1913",
+  "tegen": "Napoli",
+  "comp": "Serie A",
+  "aftrap": "2027-01-03T18:00",
+  "stadion": "Stadio Ennio Tardini",
+  "stad": "Parma",
+  "status": "Información de venta próximamente",
+  "waarom": [
+   "Se juega en Stadio Ennio Tardini (Parma)."
+  ]
+ },
+ {
+  "k": "celta",
+  "naam": "Celta de Vigo",
+  "tegen": "Rc Deportivo",
+  "comp": "La Liga",
+  "aftrap": "2027-01-03T21:00",
+  "stadion": "Abanca-Balaídos",
+  "stad": "Vigo",
+  "status": "Información de venta próximamente",
+  "waarom": [
+   "Se juega en Abanca-Balaídos (Vigo)."
+  ]
+ }
+]

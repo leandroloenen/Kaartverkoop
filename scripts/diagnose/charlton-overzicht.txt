@@ -1,5 +1,5 @@
 ADRES: https://www.cafc.co.uk/news
-patroon: /news/ticket[a-z0-9-]*
+patroon: /news/[a-z0-9-]*ticket[a-z0-9-]*
 aantal links op de pagina: 198
 
 https://www.cafc.co.uk/news#main-content
@@ -55,7 +55,7 @@ https://www.cafc.co.uk/season-ticket-information
 https://www.cafc.co.uk/season-ticket-terms-conditions
 https://booking.cafc.co.uk/hospitality
 https://www.cafc.co.uk/hospitality/matchday-hospitality
-https://booking.cafc.co.uk/hospitalitysubscription
+https://www.cafc.co.uk/202627-hospitality-half-season-tickets
 https://cc-cdn.cafc.co.uk/sites/default/files/2026-12/26.27%20Charlton%20Athletic%20Hospitality%20Brochure.pdf
 https://www.charltonafc.com/commercial/match-sponsorship
 http://charltonevents.com/
@@ -112,32 +112,32 @@ https://cc-cdn.cafc.co.uk/sites/default/files/2026-11/2026-27%20Visitors%20Guide
 https://cc-cdn.cafc.co.uk/sites/default/files/2026-11/2026-27%20Away%20Visitors%20Guide_Update.pdf
 https://www.cafc.co.uk/user/register
 https://www.cafc.co.uk/user/password
-https://www.cafc.co.uk/news/ticket-office-festive-opening-hours-confirmed
-https://www.cafc.co.uk/news/u21s-report-millwall-4-charlton-2
-https://www.cafc.co.uk/news/match-preview-leicester-vs-charlton
-https://www.cafc.co.uk/news/christmas-junior-kit-bundle
-https://www.cafc.co.uk/news/addicks-drawn-home-fa-cup-0
-https://www.cafc.co.uk/news/tate-elliott-joins-torquay-united-loan
-https://www.cafc.co.uk/news/ball-number-confirmed-fa-cup-draw
-https://www.cafc.co.uk/news/kick-time-moved-man-city-clash
-https://www.cafc.co.uk/news/u18s-report-qpr-5-charlton-3
-https://www.cafc.co.uk/news/loan-watch-asiimwe-impresses-salford-city
+https://www.cafc.co.uk/news/get-your-tickets-busy-january-valley
+https://www.cafc.co.uk/news/godden-ive-always-backed-myself-score-goals
+https://www.cafc.co.uk/news/nathan-jones-reacts-southampton-victory
+https://www.cafc.co.uk/news/get-your-tickets-watford-clash
+https://www.cafc.co.uk/news/goddens-brace-bags-boxing-day-win-over-saints
+https://www.cafc.co.uk/news/team-news-three-changes-boxing-day-match
+https://www.cafc.co.uk/news/harvey-knibbs-star-todays-charltontv-preview-show
+https://www.cafc.co.uk/news/savings-be-had-club-shop-over-new-year
+https://www.cafc.co.uk/news/mesik-relishing-boxing-day-challenge
+https://www.cafc.co.uk/news/valley-review-koumetio-stars-southampton-edition
 
 ----- NETWERKDIAGNOSE -----
 hoofdpagina: 202 https://www.cafc.co.uk/news server=CloudFront cf-ray=nee inhoud=text/html; charset=UTF-8
 eindadres: https://www.cafc.co.uk/news
 titel: Latest News | Charlton Athletic Football Club
-lengte html: 176847 tekens; frames: 1
-xhr/fetch: 200 GET https://52a957b26354.7e914d11.us-west-1.token.awswaf.com/52a957b26354/68183f61efe7/865acc31abf4/inputs?client=browser&v=20261216 (application/json)
+lengte html: 176568 tekens; frames: 1
+xhr/fetch: 200 GET https://52a957b26354.7e914d11.us-west-1.token.awswaf.com/52a957b26354/68183f61efe7/865acc31abf4/inputs?client=browser&v=20261228 (application/json)
 xhr/fetch: 200 POST https://52a957b26354.7e914d11.us-west-1.token.awswaf.com/52a957b26354/68183f61efe7/865acc31abf4/mp_verify?region=us-west-1 (application/json)
-xhr/fetch: 200 GET https://ep1.adtrafficquality.google/getconfig/sodar?sv=200&tid=gpt&tv=m202612100101&st=env&sjk=144703205534697 (application/json; charset=UTF-)
-xhr/fetch: 200 GET https://pagead2.googlesyndication.com/gampad/ads?pvsid=144703205534697&correlator=4255984050963317&eid=95408120&etm=332&output=ldjh&gdfp_req (text/plain; charset=UTF-8)
-xhr/fetch: 200 GET https://pagead2.googlesyndication.com/gampad/ads?pvsid=144703205534697&correlator=4255984050963317&eid=95408120&etm=332&output=ldjh&gdfp_req (text/plain; charset=UTF-8)
-xhr/fetch: 200 GET https://pagead2.googlesyndication.com/gampad/ads?pvsid=144703205534697&correlator=4255984050963317&eid=95408120&etm=332&output=ldjh&gdfp_req (text/plain; charset=UTF-8)
-xhr/fetch: 200 GET https://pagead2.googlesyndication.com/gampad/ads?pvsid=144703205534697&correlator=4255984050963317&eid=95408120&etm=332&output=ldjh&gdfp_req (text/plain; charset=UTF-8)
-xhr/fetch: 200 GET https://pagead2.googlesyndication.com/gampad/ads?pvsid=144703205534697&correlator=4255984050963317&eid=95408120&etm=332&output=ldjh&gdfp_req (text/plain; charset=UTF-8)
-xhr/fetch: 204 POST https://www.google-analytics.com/g/collect?v=2&tid=G-MCL5HVBTWM&gtm=45je6ce1v9135661185za20ozb870995697zd870995697xf1&_p=1797384742263&gcs=G (text/plain)
-xhr/fetch: 204 POST https://www.google-analytics.com/g/collect?v=2&tid=G-RLFZFJRFRP&gtm=45je6ce1v9285195418za20ozb870995697zd870995697xf1&_p=1797384742263&gcs=G (text/plain)
-xhr/fetch: 200 GET https://pagead2.googlesyndication.com/gampad/ads?pvsid=144703205534697&correlator=4255984050963317&eid=95408120&etm=332&output=ldjh&gdfp_req (text/plain; charset=UTF-8)
-xhr/fetch: 204 POST https://www.google-analytics.com/g/collect?v=2&tid=G-0DJGLWMNLP&gtm=45je6ce1v870995294z8870995697za20gzb870995697zd870995697xf1&_p=179738474 (text/plain)
-begin html: <!DOCTYPE html><html lang="en" dir="ltr" prefix="og: https://ogp.me/ns#" class=" js"><head>     <meta charset="utf-8"> <script type="text/javascript" async="" src="https://www.googletagmanager.com/gtag/destination?id=G-0DJGLWMNLP&amp;cx=c&amp;gtm=4e6ce1"></script><script type="text/javascript" async="" src="https://www.googletagmanager.com/gtag/js?id=G-MCL5HVBTWM&amp;cx=c&amp;gtm=4e6ce1"></script><script type="text/javascript" async="" src="https://www.googletagmanager.com/gtag/js?id=G-RLFZFJRFR
+xhr/fetch: 200 GET https://pagead2.googlesyndication.com/gampad/ads?pvsid=2947998742305156&correlator=3636621316911931&eid=122882400%2C95410185&etm=422&output= (text/plain; charset=UTF-8)
+xhr/fetch: 200 GET https://pagead2.googlesyndication.com/gampad/ads?pvsid=2947998742305156&correlator=3636621316911931&eid=122882400%2C95410185&etm=422&output= (text/plain; charset=UTF-8)
+xhr/fetch: 200 GET https://pagead2.googlesyndication.com/gampad/ads?pvsid=2947998742305156&correlator=3636621316911931&eid=122882400%2C95410185&etm=422&output= (text/plain; charset=UTF-8)
+xhr/fetch: 200 GET https://pagead2.googlesyndication.com/gampad/ads?pvsid=2947998742305156&correlator=3636621316911931&eid=122882400%2C95410185&etm=422&output= (text/plain; charset=UTF-8)
+xhr/fetch: 200 GET https://pagead2.googlesyndication.com/gampad/ads?pvsid=2947998742305156&correlator=3636621316911931&eid=122882400%2C95410185&etm=422&output= (text/plain; charset=UTF-8)
+xhr/fetch: 200 GET https://ep1.adtrafficquality.google/getconfig/sodar?sv=200&tid=gpt&tv=m202612100101&st=env&sjk=2947998742305156 (application/json; charset=UTF-)
+xhr/fetch: 204 POST https://www.google-analytics.com/g/collect?v=2&tid=G-RLFZFJRFRP&gtm=45je6cg1v9285195418za20ozb870995697zd870995697xf1&_p=1798449041377&gcs=G (text/plain)
+xhr/fetch: 204 POST https://www.google-analytics.com/g/collect?v=2&tid=G-MCL5HVBTWM&gtm=45je6cg1v9135661185za20ozb870995697zd870995697xf1&_p=1798449041377&gcs=G (text/plain)
+xhr/fetch: 200 GET https://pagead2.googlesyndication.com/gampad/ads?pvsid=2947998742305156&correlator=3636621316911931&eid=122882400%2C95410185&etm=422&output= (text/plain; charset=UTF-8)
+xhr/fetch: 204 POST https://www.google-analytics.com/g/collect?v=2&tid=G-0DJGLWMNLP&gtm=45je6cg1v870995294z8870995697za20gzb870995697zd870995697xf1&_p=179844904 (text/plain)
+begin html: <!DOCTYPE html><html lang="en" dir="ltr" prefix="og: https://ogp.me/ns#" class=" js"><head>     <meta charset="utf-8"> <script type="text/javascript" async="" src="https://www.googletagmanager.com/gtag/destination?id=G-0DJGLWMNLP&amp;cx=c&amp;gtm=4e6cg1"></script><script type="text/javascript" async="" src="https://www.googletagmanager.com/gtag/js?id=G-MCL5HVBTWM&amp;cx=c&amp;gtm=4e6cg1"></script><script type="text/javascript" async="" src="https://www.googletagmanager.com/gtag/js?id=G-RLFZFJRFR

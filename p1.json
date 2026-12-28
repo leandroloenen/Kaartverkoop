@@ -152,6 +152,14 @@
    "camref": "1110l3vRQ2",
    "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fbundesliga%2Ffc-bayern-munich-vs-sport-club-freiburg"
   },
+  "bayern|2027-03-13": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fbundesliga%2Ffc-bayern-munich-vs-1-fsv-mainz-05"
+  },
+  "bayern|2027-05-22": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fbundesliga%2Ffc-bayern-munich-vs-eintracht-frankfurt"
+  },
   "betis|2027-01-17": {
    "camref": "1110l3vRQ2",
    "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fla-liga%2Freal-betis-vs-deportivo-de-la-coruna"
@@ -223,10 +231,6 @@
   "bvb|2027-02-27": {
    "camref": "1110l3vRQ2",
    "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fbundesliga%2Fborussia-dortmund-vs-union-berlin"
-  },
-  "chelsea|2027-01-03": {
-   "camref": "1110l3vRQ2",
-   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fpremier-league%2Fchelsea-vs-newcastle-united"
   },
   "chelsea|2027-01-10": {
    "camref": "1110l3vRQ2",
@@ -400,6 +404,10 @@
    "camref": "1110l3vRQ2",
    "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fbundesliga%2Fborussia-monchengladbach-vs-stuttgart"
   },
+  "gladbach|2027-03-13": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fbundesliga%2Fborussia-monchengladbach-vs-hamburger-sv"
+  },
   "inter|2027-01-03": {
    "camref": "1110l3vRQ2",
    "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fserie-a%2Ffc-internazionale-milano-vs-sassuolo"
@@ -540,6 +548,10 @@
    "camref": "1110l3vRQ2",
    "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fbundesliga%2Fbayer-04-leverkusen-vs-tsg-1899-hoffenheim"
   },
+  "leverkusen|2027-03-13": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fbundesliga%2Fbayer-04-leverkusen-vs-fc-koln"
+  },
   "leverkusen|2027-04-03": {
    "camref": "1110l3vRQ2",
    "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fbundesliga%2Fbayer-04-leverkusen-vs-borussia-dortmund"
@@ -587,6 +599,10 @@
   "lyon|2027-02-27": {
    "camref": "1110l3vRQ2",
    "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fligue-1%2Folympique-lyonnais-vs-toulouse"
+  },
+  "lyon|2027-03-13": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fligue-1%2Folympique-lyonnais-vs-troyes"
   },
   "mancity|2027-01-03": {
    "camref": "1110l3vRQ2",
@@ -1278,6 +1294,14 @@
    "camref": "1110l3vRQ2",
    "dest": "https%3A%2F%2Fwww.p1travel.com%2Fnl%2Ffootball%2Fbundesliga%2Ffc-bayern-munich-vs-sport-club-freiburg"
   },
+  "bayern|2027-03-13": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fnl%2Ffootball%2Fbundesliga%2Ffc-bayern-munich-vs-1-fsv-mainz-05"
+  },
+  "bayern|2027-05-22": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fnl%2Ffootball%2Fbundesliga%2Ffc-bayern-munich-vs-eintracht-frankfurt"
+  },
   "betis|2027-01-17": {
    "camref": "1110l3vRQ2",
    "dest": "https%3A%2F%2Fwww.p1travel.com%2Fnl%2Ffootball%2Fla-liga%2Freal-betis-vs-deportivo-de-la-coruna"
@@ -1349,10 +1373,6 @@
   "bvb|2027-02-27": {
    "camref": "1110l3vRQ2",
    "dest": "https%3A%2F%2Fwww.p1travel.com%2Fnl%2Ffootball%2Fbundesliga%2Fborussia-dortmund-vs-union-berlin"
-  },
-  "chelsea|2027-01-03": {
-   "camref": "1110l3vRQ2",
-   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fnl%2Ffootball%2Fpremier-league%2Fchelsea-vs-newcastle-united"
   },
   "chelsea|2027-01-10": {
    "camref": "1110l3vRQ2",
@@ -1526,6 +1546,10 @@
    "camref": "1110l3vRQ2",
    "dest": "https%3A%2F%2Fwww.p1travel.com%2Fnl%2Ffootball%2Fbundesliga%2Fborussia-monchengladbach-vs-stuttgart"
   },
+  "gladbach|2027-03-13": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fnl%2Ffootball%2Fbundesliga%2Fborussia-monchengladbach-vs-hamburger-sv"
+  },
   "inter|2027-01-03": {
    "camref": "1110l3vRQ2",
    "dest": "https%3A%2F%2Fwww.p1travel.com%2Fnl%2Ffootball%2Fserie-a%2Ffc-internazionale-milano-vs-sassuolo"
@@ -1666,6 +1690,10 @@
    "camref": "1110l3vRQ2",
    "dest": "https%3A%2F%2Fwww.p1travel.com%2Fnl%2Ffootball%2Fbundesliga%2Fbayer-04-leverkusen-vs-tsg-1899-hoffenheim"
   },
+  "leverkusen|2027-03-13": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fnl%2Ffootball%2Fbundesliga%2Fbayer-04-leverkusen-vs-fc-koln"
+  },
   "leverkusen|2027-04-03": {
    "camref": "1110l3vRQ2",
    "dest": "https%3A%2F%2Fwww.p1travel.com%2Fnl%2Ffootball%2Fbundesliga%2Fbayer-04-leverkusen-vs-borussia-dortmund"
@@ -1729,6 +1757,10 @@
   "lyon|2027-02-27": {
    "camref": "1110l3vRQ2",
    "dest": "https%3A%2F%2Fwww.p1travel.com%2Fnl%2Ffootball%2Fligue-1%2Folympique-lyonnais-vs-toulouse"
+  },
+  "lyon|2027-03-13": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fnl%2Ffootball%2Fligue-1%2Folympique-lyonnais-vs-troyes"
   },
   "mancity|2027-01-03": {
    "camref": "1110l3vRQ2",

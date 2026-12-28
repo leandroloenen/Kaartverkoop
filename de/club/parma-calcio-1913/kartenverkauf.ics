@@ -30,16 +30,16 @@ UID:parma-2027-01-15-lid-2@footballticketscout.com
 DTSTAMP:20260101T000000Z
 DTSTART:20270107T100000Z
 DTEND:20270107T101500Z
-SUMMARY:Kartenverkauf Parma Calcio 1913 – Internazionale: Klanten van Cr
- édit Agricole (via de bank-app)
-DESCRIPTION:Klanten van Crédit Agricole (via de bank-app). Parma Calcio 19
- 13 – Internazionale (Serie A\, Freitag 15 Januar 2027 um 18:30). https:/
- /footballticketscout.com/de/club/parma-calcio-1913/
+SUMMARY:Kartenverkauf Parma Calcio 1913 – Internazionale: Kunden von Cré
+ dit Agricole (über die Bank-App)
+DESCRIPTION:Kunden von Crédit Agricole (über die Bank-App). Parma Calcio 
+ 1913 – Internazionale (Serie A\, Freitag 15 Januar 2027 um 18:30). https
+ ://footballticketscout.com/de/club/parma-calcio-1913/
 URL:https://footballticketscout.com/de/club/parma-calcio-1913/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Kartenverkauf Parma Calcio 1913 – Internazionale: Klanten van
-  Crédit Agricole (via de bank-app)
+DESCRIPTION:Kartenverkauf Parma Calcio 1913 – Internazionale: Kunden von 
+ Crédit Agricole (über die Bank-App)
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT

@@ -206,6 +206,36 @@
 ],
 "tegen": "SC Cambuur"
 },
+"ajax|2027-01-17|FC Groningen": {
+"aftrap": "2027-01-17T14:30",
+"club": "ajax",
+"comp": "Eredivisie",
+"eerst_gezien": "2026-12-28",
+"eerst_nu": null,
+"fases": [
+[
+"seizoen",
+"2026-11-24T10:00",
+"Seizoenkaarthouders"
+],
+[
+"lid",
+"2026-11-25T10:00",
+"Leden Supportersvereniging"
+],
+[
+"clubkaart",
+"2026-11-26",
+"Club Card-houders"
+],
+[
+"vrij",
+"2026-11-27T10:00",
+"Vrije verkoop (geverifieerd account)"
+]
+],
+"tegen": "FC Groningen"
+},
 "anderlecht|2026-12-10|Hoffenheim": {
 "aftrap": "2026-12-10T18:45",
 "club": "anderlecht",
@@ -1196,6 +1226,36 @@
 ],
 "tegen": "Manchester City"
 },
+"bristol-city|2027-01-23|Bolton Wanderers": {
+"aftrap": "2027-01-23T16:00",
+"club": "bristol-city",
+"comp": "Championship",
+"eerst_gezien": "2026-12-28",
+"eerst_nu": null,
+"fases": [
+[
+"vrij",
+"2026-11-23T11:00",
+"Vrije verkoop"
+]
+],
+"tegen": "Bolton Wanderers"
+},
+"bristol-city|2027-02-05|Middlesbrough": {
+"aftrap": "2027-02-05T21:00",
+"club": "bristol-city",
+"comp": "Championship",
+"eerst_gezien": "2026-12-28",
+"eerst_nu": null,
+"fases": [
+[
+"vrij",
+"2026-11-23T11:00",
+"Vrije verkoop"
+]
+],
+"tegen": "Middlesbrough"
+},
 "bvb|2026-10-27|Werder Bremen": {
 "aftrap": "2026-10-27T20:45",
 "club": "bvb",
@@ -1347,6 +1407,15 @@
 "fases": [],
 "tegen": "Venezia"
 },
+"cagliari|2027-01-02|Genoa": {
+"aftrap": "2027-01-02T12:30",
+"club": "cagliari",
+"comp": "Serie A",
+"eerst_gezien": "2026-12-28",
+"eerst_nu": "2026-12-28",
+"fases": [],
+"tegen": "Genoa"
+},
 "cambuur|2026-12-20|FC Groningen": {
 "aftrap": "2026-12-20T14:30",
 "club": "cambuur",
@@ -1469,6 +1538,21 @@
 ]
 ],
 "tegen": "Manchester United"
+},
+"chelsea|2027-01-30|Nottingham Forest": {
+"aftrap": "2027-01-30T18:30",
+"club": "chelsea",
+"comp": "Premier League",
+"eerst_gezien": "2026-12-28",
+"eerst_nu": null,
+"fases": [
+[
+"lid",
+"2026-12-29T13:00",
+"Aanvraagvenster voor leden (True Blue+, True Blue, CFC Blue, Junior Blue)"
+]
+],
+"tegen": "Nottingham Forest"
 },
 "como|2026-12-12|Bologna FC 1909": {
 "aftrap": "2026-12-12T20:45",
@@ -2876,8 +2960,33 @@
 "fases": [
 [
 "lid",
+"2026-11-30T11:00",
+"MyForest Pro-leden"
+],
+[
+"lid",
+"2026-12-01T11:00",
+"MyForest Plus-leden"
+],
+[
+"lid",
 "2026-12-02T11:00",
-"Verkoop voor MyForest-leden"
+"MyForest Core-leden, Junior Reds, International Reds"
+],
+[
+"lid",
+"2026-12-02T15:00",
+"Loting voor leden: aanvragen openen"
+],
+[
+"lid",
+"2026-12-03T17:00",
+"Loting: uitslag en aankoopvenster opent"
+],
+[
+"lid",
+"2026-12-04T11:00",
+"Tweede verkoop (leden)"
 ]
 ],
 "tegen": "Fulham"
@@ -5968,11 +6077,20 @@
 "psv|2027-01-27|VfB Stuttgart": {
 "aftrap": "2027-01-27T21:00",
 "club": "psv",
-"comp": "Champions League",
+"comp": "Eredivisie",
 "eerst_gezien": "2026-12-03",
 "eerst_nu": "2026-11-13",
 "fases": [],
 "tegen": "VfB Stuttgart"
+},
+"psv|2027-02-10|ADO Den Haag": {
+"aftrap": "2027-02-10T20:00",
+"club": "psv",
+"comp": "Eredivisie",
+"eerst_gezien": "2026-12-28",
+"eerst_nu": "2026-12-28",
+"fases": [],
+"tegen": "ADO Den Haag"
 },
 "qpr|2027-01-16|Birmingham City": {
 "aftrap": "2027-01-16T13:30",
@@ -6472,6 +6590,26 @@
 ]
 ],
 "tegen": "Cd Santa Clara"
+},
+"sporting|2027-01-16|CF Estrela da Amadora": {
+"aftrap": "2027-01-16T21:30",
+"club": "sporting",
+"comp": "Primeira Liga",
+"eerst_gezien": "2026-12-28",
+"eerst_nu": null,
+"fases": [
+[
+"lid",
+"2026-12-28T12:00",
+"Early Lion: leden met korting (op volgorde van lidmaatschapsduur)"
+],
+[
+"vrij",
+"2026-12-29T12:00",
+"Vrije verkoop (reguliere prijs)"
+]
+],
+"tegen": "CF Estrela da Amadora"
 },
 "sporting|2027-01-20|FC Barcelona": {
 "aftrap": "2027-01-20T21:00",

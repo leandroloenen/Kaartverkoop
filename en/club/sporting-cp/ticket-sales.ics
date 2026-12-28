@@ -7,4 +7,41 @@ X-WR-CALNAME:Ticket sales Sporting CP
 X-WR-TIMEZONE:Europe/Amsterdam
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:sporting-2027-01-16-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20261228T110000Z
+DTEND:20261228T111500Z
+SUMMARY:Ticket sale Sporting CP – CF Estrela da Amadora: Early Lion: memb
+ ers with a discount (in order of membership length)
+DESCRIPTION:Early Lion: members with a discount (in order of membership len
+ gth). Sporting CP – CF Estrela da Amadora (Primeira Liga\, Saturday 16 J
+ anuary 2027 at 21:30). https://footballticketscout.com/en/club/sporting-cp
+ /
+URL:https://footballticketscout.com/en/club/sporting-cp/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ticket sale Sporting CP – CF Estrela da Amadora: Early Lion: 
+ members with a discount (in order of membership length)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sporting-2027-01-16-vrij-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20261229T110000Z
+DTEND:20261229T111500Z
+SUMMARY:Ticket sale Sporting CP – CF Estrela da Amadora: General sale (re
+ guliere prijs)
+DESCRIPTION:General sale (reguliere prijs). Sporting CP – CF Estrela da A
+ madora (Primeira Liga\, Saturday 16 January 2027 at 21:30). https://footba
+ llticketscout.com/en/club/sporting-cp/
+URL:https://footballticketscout.com/en/club/sporting-cp/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ticket sale Sporting CP – CF Estrela da Amadora: General sale
+  (reguliere prijs)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
 END:VCALENDAR

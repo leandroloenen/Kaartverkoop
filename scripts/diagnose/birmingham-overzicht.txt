@@ -1,0 +1,140 @@
+ADRES: https://www.bcfc.com/pages/en/ticket-news
+patroon: /pages/en/media-article/ticket-details-[a-z0-9-]+
+aantal links op de pagina: 221
+
+https://www.bcfc.com/#
+https://www.bcfc.com/pages/en/match-centre?gameId=2647526
+https://www.bcfc.com/pages/en/home
+https://www.eticketing.co.uk/bcfc/Events
+https://clubstore.bcfc.com/
+https://apps.apple.com/gb/app/birmingham-city-fc-official/id896208153
+https://play.google.com/store/apps/details?id=uk.co.tribehive.fli.birmingham&hl=en_GB&gl=US
+https://www.youtube.com/watch?v=vk0dEjted-A
+https://www.bcfc.com/pages/en/media-video/live-video
+https://www.bcfc.com/pages/en/media-video/live-audio
+https://www.bcfc.com/pages/en/media-video/watch-live-friendlies-bcfc-vs-crewe
+https://www.bcfc.com/pages/en/media-video/watch-live-friendlies-bcfc-vs-northampton
+https://www.bcfcfoundation.com/
+https://undefeated.com/
+https://www.nike.com/
+https://www.bcfc.com/pages/en/latest-news
+https://www.bcfc.com/pages/en/latest-videos
+https://www.bcfc.com/pages/en/matchday-hospitality-experiences
+https://www.bcfc.com/pages/en/mens-news
+https://www.bcfc.com/pages/en/womens-news
+https://www.bcfc.com/pages/en/academy-news
+https://www.bcfc.com/pages/en/ticket-news
+https://www.bcfc.com/pages/en/matchday-news
+https://www.bcfc.com/pages/en/foundation-news
+https://www.bcfc.com/pages/en/hospitality-news
+https://www.bcfc.com/pages/en/event-news
+https://www.bcfc.com/pages/en/commercial-news
+https://www.bcfc.com/pages/en/bluesplus-news
+https://www.bcfc.com/pages/en/blues-store
+https://www.bcfc.com/pages/en/club-updates
+https://www.bcfc.com/pages/en/media-article/ticket-details-birmingham-city-women-v-aston-villa
+https://www.bcfc.com/pages/en/media-article/ticket-details-millwall-v-birmingham-city
+https://www.bcfc.com/pages/en/media-article/ticket-details-shrewsbury-town-v-birmingham-city
+https://www.bcfc.com/pages/en/media-article/ticket-office-christmas-and-new-years-opening-hours
+https://www.bcfc.com/pages/en/media-article/back-the-blues-at-ewood-park-on-boxing-day
+https://www.bcfc.com/pages/en/media-article/fa-youth-cup-ticket-details-birmingham-city-u18s-v-charlton-athletic
+https://www.bcfc.com/pages/en/media-article/ticket-details-confirmed-for-charlton-women
+https://www.bcfc.com/pages/en/media-article/ticket-details-queens-park-rangers-v-birmingham-city
+https://www.bcfc.com/pages/en/media-article/ticket-details-birmingham-city-v-lincoln-city
+https://www.bcfc.com/pages/en/media-article/ticket-details-birmingham-city-women-v-manchester-city
+https://www.bcfc.com/pages/en/media-article/support-birmingham-city-women-u21s-against-aston-villa
+https://www.bcfc.com/pages/en/media-article/birmingham-city-women-half-season-tickets-on-sale-now
+https://www.bcfc.com/pages/en/media-article/ticket-details-birmingham-city-v-portsmouth
+https://www.coral.co.uk/en/sports
+https://www.nike.com/gb/
+https://sodick.eu/
+https://www.birminghamal.org/
+https://amorhydrate.com/
+https://www.veolia.co.uk/
+https://www.netflix.com/title/81319485
+https://www.vertumotors.com/
+https://hayativapor.com/
+https://www.delta.com/gb/en
+https://www.birmingham.ac.uk/
+https://www.mixr.co.uk/
+https://www.cocacolaep.com/
+https://www.haier-europe.com/en_GB/
+https://vinstallations.co.uk/
+https://www.intercity.technology/?utm_campaign=intercity&utm_source=BCFC%20Website&utm_medium=Partnership%20Links&utm_content=BCFC%20Website%20Placement
+https://www.globalpayments.com/
+https://www.heineken.co.uk/
+https://www.elevensportsmedia.com/
+https://www.pukkapies.co.uk/
+https://www.nixibody.com/?srsltid=AfmBOoqLSlaEl02hSC3qQ20R38etqWQZUCUOG-N80ZFMkjpkXzYGuryC
+https://www.bcfc.com/pages/en/2025-26-matchday-hospitality
+https://www.bcfc.com/pages/en/foundation
+https://careers.bcfc.com/
+https://www.facebook.com/BCFCofficial/
+https://www.instagram.com/bcfc/?hl=en
+https://x.com/BCFC?ref_src=twsrc%5Egoogle%7Ctwcamp%5Eserp%7Ctwgr%5Eauthor
+https://www.threads.net/@bcfc?hl=en
+https://www.youtube.com/channel/UCW1HMToSBse9JgQtsm2vMsQ
+https://www.tiktok.com/@bcfc?lang=en
+https://www.facebook.com/BCFCwomen/
+https://www.instagram.com/bcfcwomen/?hl=en
+https://x.com/bcfcwomen
+https://www.youtube.com/playlist?list=PLJc_mJfqXl1qlCwsRrgVng87oZhziKkRG
+https://www.efl.com/competitions/efl-championship/
+https://womensleagues.thefa.com/
+https://www.bcfc.com/pages/en/accessibility
+https://www.bcfc.com/pages/en/club-policy
+https://www.bcfc.com/pages/en/contact-us
+https://www.bcfc.com/pages/en/purchase-package
+https://www.bcfc.com/pages/en/package-information
+https://www.bcfc.com/pages/en/bluesplus-support
+https://www.bcfc.com/pages/en/mens-team
+https://www.bcfc.com/pages/en/womens-team
+https://www.bcfc.com/pages/en/blues-under21s
+https://www.bcfc.com/pages/en/blues-women-under21s
+https://www.bcfc.com/pages/en/single-sign-on-sso
+https://www.bcfc.com/pages/en/birmingham-city-group-bookings
+https://www.bcfc.com/pages/en/mascot-packages
+https://www.bcfc.com/pages/en/ticketing-information
+https://www.bcfc.com/pages/en/stadium-plan
+https://www.bcfc.com/pages/en/visiting-st-andrews-knighthead-park
+https://www.bcfc.com/pages/en/st-andrews-knighthead-park
+https://www.bcfc.com/pages/en/club
+https://www.bcfc.com/pages/en/meetings-and-events
+https://www.bcfc.com/pages/en/supporters
+https://www.bcfc.com/pages/en/community-partners
+
+----- NETWERKDIAGNOSE -----
+hoofdpagina: 200 https://www.bcfc.com/pages/en/ticket-news server=AmazonS3 cf-ray=nee inhoud=text/html
+eindadres: https://www.bcfc.com/pages/en/ticket-news
+titel: Birmingham City Football Club
+lengte html: 2640730 tekens; frames: 16
+xhr/fetch: 200 GET https://syndication.twitter.com/settings?session_id=2fa3e2d4c5cd58e635da3f9f3bd672648fb5e697 (application/json; charset=utf-)
+xhr/fetch: 200 GET https://contentful-bir-fa.yinzcam.com/spaces/__SPACE__/environments/master/entries?limit=50&fields.slug=header-buttons&content_type=simpleBu (application/vnd.contentful.del)
+xhr/fetch: 200 GET https://contentful-bir-fa.yinzcam.com/spaces/__SPACE__/environments/master/entries?limit=1&fields.slug=ticket-news&content_type=page&include (application/vnd.contentful.del)
+xhr/fetch: 200 GET https://contentful-bir-fa.yinzcam.com/spaces/__SPACE__/environments/master/entries?limit=50&fields.slug=navigation&content_type=navigationMe (application/vnd.contentful.del)
+xhr/fetch: 200 GET https://contentful-bir-fa.yinzcam.com/spaces/__SPACE__/environments/master/entries?limit=1&fields.slug=tickets-dropdown&content_type=page&in (application/vnd.contentful.del)
+xhr/fetch: 200 GET https://contentful-bir-fa.yinzcam.com/spaces/__SPACE__/environments/master/entries?limit=1&fields.slug=bluestv-dropdown&content_type=page&in (application/vnd.contentful.del)
+xhr/fetch: 200 GET https://contentful-bir-fa.yinzcam.com/spaces/__SPACE__/environments/master/entries?limit=1&fields.slug=news1-dropdown&content_type=page&incl (application/vnd.contentful.del)
+xhr/fetch: 200 GET https://pages-bir-fa.yinzcam.com/messages/en?environment=dev (binary/octet-stream)
+xhr/fetch: 200 GET https://contentful-bir-fa.yinzcam.com/spaces/__SPACE__/environments/master/entries?limit=1&fields.slug=more-dropdown-2&content_type=page&inc (application/vnd.contentful.del)
+xhr/fetch: 200 GET https://contentful-bir-fa.yinzcam.com/spaces/__SPACE__/environments/master/entries?limit=1&fields.slug=teams-dropdown&content_type=page&incl (application/vnd.contentful.del)
+xhr/fetch: 200 GET https://pages-bir-fa.yinzcam.com/pages/ticket-news?environment=dev&os=iOS&platform=iOS&ff=tablet&rt=web&application=FA_BIR&version=42.0&app_ (application/json)
+xhr/fetch: 200 GET https://pages-bir-fa.yinzcam.com/pages/bluestv-dropdown?environment=dev&os=iOS&platform=iOS&ff=tablet&rt=web&application=FA_BIR&version=42.0 (application/json)
+xhr/fetch: 200 GET https://app-bir-fa.yinzcam.com/V1/Game/Scores?os=iOS&platform=iOS&ff=tablet&rt=web&application=FA_BIR&version=42.0&app_version=1.0.0&os_vers (text/xml; charset=utf-8)
+xhr/fetch: 200 GET https://pages-bir-fa.yinzcam.com/pages/tickets-dropdown?environment=dev&os=iOS&platform=iOS&ff=tablet&rt=web&application=FA_BIR&version=42.0 (application/json)
+xhr/fetch: 200 GET https://pages-bir-fa.yinzcam.com/pages/news1-dropdown?environment=dev&os=iOS&platform=iOS&ff=tablet&rt=web&application=FA_BIR&version=42.0&a (application/json)
+xhr/fetch: 200 GET https://pages-bir-fa.yinzcam.com/pages/more-dropdown-2?environment=dev&os=iOS&platform=iOS&ff=tablet&rt=web&application=FA_BIR&version=42.0& (application/json)
+xhr/fetch: 200 GET https://app-bir-fa.yinzcam.com/V1/Game/Box?os=iOS&platform=iOS&ff=tablet&rt=web&application=FA_BIR&version=42.0&app_version=1.0.0&os_version (text/xml; charset=utf-8)
+xhr/fetch: 200 GET https://pages-bir-fa.yinzcam.com/pages/teams-dropdown?environment=dev&os=iOS&platform=iOS&ff=tablet&rt=web&application=FA_BIR&version=42.0&a (application/json)
+xhr/fetch: 200 GET https://contentful-bir-fa.yinzcam.com/spaces/__SPACE__/environments/master/entries?limit=50&fields.slug=bluesplus-subsection&content_type=si (application/vnd.contentful.del)
+xhr/fetch: 200 GET https://contentful-bir-fa.yinzcam.com/spaces/__SPACE__/environments/master/entries?limit=50&order=-fields.publishDateTime&metadata.tags.sys. (application/vnd.contentful.del)
+xhr/fetch: 200 GET https://app-bir-fa.yinzcam.com/V1/Stats/Standings?os=iOS&platform=iOS&ff=tablet&rt=web&application=FA_BIR&version=42.0&app_version=1.0.0&os_ (text/xml; charset=utf-8)
+xhr/fetch: 200 GET https://contentful-bir-fa.yinzcam.com/spaces/__SPACE__/environments/master/entries?limit=50&fields.slug=news-subsection&content_type=siteSub (application/vnd.contentful.del)
+xhr/fetch: 200 GET https://contentful-bir-fa.yinzcam.com/spaces/__SPACE__/environments/master/entries?limit=50&fields.slug=tickets-list&content_type=siteSubsec (application/vnd.contentful.del)
+xhr/fetch: 200 GET https://contentful-bir-fa.yinzcam.com/spaces/__SPACE__/environments/master/entries?limit=50&fields.slug=more&content_type=siteSubsection&inc (application/vnd.contentful.del)
+xhr/fetch: 200 GET https://contentful-bir-fa.yinzcam.com/spaces/__SPACE__/environments/master/entries?limit=50&fields.slug=teams-list&content_type=siteSubsecti (application/vnd.contentful.del)
+mislukt: https://wisepops.net/id?h=a6wtPHWCma&vid=&eid= -> net::ERR_FAILED
+console-fout: Access to fetch at 'https://wisepops.net/id?h=a6wtPHWCma&vid=&eid=' from origin 'https://www.bcfc.com' has been blocked by CORS policy: No 'Access-Con
+console-fout: Failed to load resource: net::ERR_FAILED
+console-fout: WisePops - Failed to fetch visitor
+begin html: <!DOCTYPE html><html lang="en" class="aurora device-pixel-ratio-1 device-desktop" style="font-size: 14px; --f7-navbar-height: 0px;"><head><script defer="" src="//loader.wisepops.com/get-loader.js?v=1&amp;site=a6wtPHWCma"></script><script id="vpr-capture" async="" src="https://cdn.veritonic.com/static/vpr-eu.min.js"></script><script type="text/javascript" async="" src="https://snap.licdn.com/li.lms-analytics/insight.min.js"></script><script src="https://connect.facebook.net/signals/config/9929863
