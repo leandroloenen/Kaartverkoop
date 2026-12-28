@@ -657,6 +657,7 @@ def kaartje(w, club_naam, club_url, vandaag, href=None, meld_club=None, club_pag
 def voet(prefix):
     tips = f'<a href="{prefix}tips/">{tr("voet_tips")}</a> · ' if CFG.get("tips") else ""
     return (f'<p class="mute">{tips}<a href="{prefix}over/">{tr("voet_over")}</a> · <a href="{prefix}privacy/">{tr("voet_privacy")}</a>'
+            f' · <a href="https://www.instagram.com/footballticketscout/" target="_blank" rel="noopener me">Instagram</a>'
             f' · <a href="#" onclick="window.cookieInstellingen&&cookieInstellingen();return false">{tr("voet_cookie")}</a></p>')
 
 
