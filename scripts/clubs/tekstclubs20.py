@@ -996,6 +996,24 @@ def _maak(sleutel, naam, land, adres, parser):
         haal_op = lambda: haal_union_sg(adres, test, sleutel)  # noqa: E731
     if sleutel == "psg":
         haal_op = lambda: haal_psg(adres, test, sleutel)  # noqa: E731
+    elif sleutel in UITGEZET:  # deze sites proberen we niet meer automatisch: alleen de tekst die je zelf in scripts/handmatig/<club>.txt hebt geplakt
+        def haal_op():  # noqa: F811
+            hand = t.handmatige_tekst(sleutel)
+            return parser(hand.replace("\xa0", " ").replace("\u202f", " "), sleutel, adres + " (handmatig)") if hand else []
+    else:  # site blokkeert ons of geeft niets: gebruik de tekst die je zelf in scripts/handmatig/<club>.txt hebt geplakt (als die er is)
+        normaal = haal_op
+
+        def haal_op():  # noqa: F811
+            uit = []
+            try:
+                uit = normaal()
+            except Exception as fout:  # noqa: BLE001
+                print(f"[{sleutel}] lezen op de site mislukt: {str(fout).splitlines()[0][:120]}")
+            if not uit and not test:
+                hand = t.handmatige_tekst(sleutel)
+                if hand:
+                    uit = parser(hand.replace("\xa0", " ").replace("\u202f", " "), sleutel, adres + " (handmatig)")
+            return uit
     return SimpleNamespace(CLUB=sleutel, NAAM=naam, PAGINA=adres, LAND=land, BEHOUD=False, haal_op=haal_op)
 
 
@@ -1019,4 +1037,9 @@ CLUBS = [
 ]
 
 UITGEZET = {"arsenal", "bayern", "club-brugge"}  # de sites geven de update een foutpagina, 'Access Denied' of een bot-controle; deze wedstrijden komen uit de wedstrijdlijst (fixtures.py) of niet
-ALLE = [_maak(*c) for c in CLUBS if c[0] not in UITGEZET]
+def _heeft_handmatig(sleutel):
+    from pathlib import Path
+    return (Path(__file__).resolve().parent.parent / "handmatig" / f"{sleutel}.txt").exists()
+
+
+ALLE = [_maak(*c) for c in CLUBS if c[0] not in UITGEZET or _heeft_handmatig(c[0])]
