@@ -345,14 +345,25 @@ def como_losse_status(tekst):
     return None
 
 
+def _como_komend():
+    """Patroon met alleen de komende acht maanden ('dec-\\d{1,2}-2026|jan-\\d{1,2}-2027|...'), zodat de 404-pagina's van vorige seizoenen niet gelezen worden."""
+    nu = datetime.now()
+    namen = ["jan", "feb", "mar", "apr", "may", "jun", "jul", "aug", "sep", "oct", "nov", "dec"]
+    delen = []
+    for i in range(8):
+        m0 = nu.month - 1 + i
+        delen.append(f"{namen[m0 % 12]}-\\d{{1,2}}-{nu.year + m0 // 12}")
+    return "(?:" + "|".join(delen) + ")"
+
+
 def haal_como(pagina, test, sleutel="como"):
     uit = parse_como(t.haal_tekst(pagina, test), sleutel, pagina)
     testmap = os.environ.get("COMO_DETAIL_MAP", "")
     if (test and not testmap) or not uit:
         return uit
     try:
-        paginas = t.haal_paginas("https://comofootball.com/en/fixtures-and-results/", r"/match-detail/como-vs-[a-z0-9-]+-(?:%d|%d)/?$" % (datetime.now().year, datetime.now().year + 1), 14, testmap,
-                                 tekst_patroon=r"como-vs-[a-z0-9-]+?-[a-z]{3}-\d{1,2}-(?:%d|%d)" % (datetime.now().year, datetime.now().year + 1), tekst_basis="https://comofootball.com/match-detail/")  # de lijst komt uit een achtergrondverzoek (api/fixtures)
+        paginas = t.haal_paginas("https://comofootball.com/en/fixtures-and-results/", r"/match-detail/como-vs-[a-z0-9-]+?-" + _como_komend() + r"/?$", 14, testmap,
+                                 tekst_patroon=r"como-vs-[a-z0-9-]+?-" + _como_komend(), tekst_basis="https://comofootball.com/match-detail/")  # de lijst komt uit een achtergrondverzoek (api/fixtures)
     except Exception as e:  # noqa: BLE001
         print(f"    let op (como): wedstrijdpagina's overgeslagen: {str(e).splitlines()[0][:120]}")
         return uit
