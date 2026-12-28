@@ -149,7 +149,15 @@ def basic_status(tekst):
 
 
 def haal_barcelona(pagina, test, sleutel="barcelona"):
-    uit = parse_barcelona(t.haal_tekst(pagina, test), sleutel, pagina)
+    uit = []
+    try:
+        uit = parse_barcelona(t.haal_tekst(pagina, test), sleutel, pagina)
+    except Exception as fout:  # noqa: BLE001
+        print(f"[barcelona] lezen op de site mislukt: {str(fout).splitlines()[0][:120]}")
+    if not uit and not test:  # site blokkeert ons: gebruik de tekst die je zelf in scripts/handmatig/barcelona.txt hebt geplakt
+        hand = t.handmatige_tekst(sleutel)
+        if hand:
+            return parse_barcelona(hand, sleutel, pagina + " (handmatig)")
     testmap = os.environ.get("BARCELONA_DETAIL_MAP", "")
     if (test and not testmap) or not any(w["nu"] for w in uit):
         return uit
