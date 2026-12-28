@@ -222,6 +222,22 @@ def verrijk_wedstrijdlijst(wedstrijden):
                 print(f"[{naam}] verkoopinfo uit nieuwsbericht bij wedstrijdlijst: {w['tegen']} {w['aftrap'][:10]}")
 
 
+def corrigeer_beker(wedstrijden, rijen):
+    """Sommige clubsites noemen een bekerwedstrijd tegen een Engelse club ook 'Premier League'. Staat dezelfde tegenstander
+    in de officiele Premier League-lijst op een andere dag, dan is deze wedstrijd een bekerwedstrijd."""
+    def datum(w):
+        return datetime.date.fromisoformat(w["aftrap"][:10])
+
+    pl = [(w["club"], zonder_accenten(gelijke_naam(w["tegen"])), datum(w)) for w in rijen if w.get("comp") == "Premier League"]
+    for w in wedstrijden:
+        if w.get("comp") != "Premier League" or w.get("fx"):
+            continue
+        dagen = [d for c, tg, d in pl if c == w["club"] and tg == zonder_accenten(gelijke_naam(w["tegen"]))]
+        if dagen and all(abs((d - datum(w)).days) > 1 for d in dagen):
+            w["comp"] = "FA Cup" if datum(w).weekday() >= 5 else "EFL Cup"
+            print(f"[{w['club']}] competitie aangepast naar {w['comp']}: {w['tegen']} op {w['aftrap'][:10]} (de Premier League-lijst heeft deze tegenstander op een andere dag)")
+
+
 def voeg_fixtures_toe(data, wedstrijden):
     """Vul de agenda aan met thuiswedstrijden uit football-data.org waar nog geen verkoopinfo van is."""
     for k, c in fixtures.EXTRA_CLUBS.items():  # clubs zonder werkende ticketsite-lezer
@@ -230,6 +246,7 @@ def voeg_fixtures_toe(data, wedstrijden):
     if not rijen:
         # geen token of niets gekregen: houd de vorige lijst vast, anders verdwijnt alles bij een storing
         return wedstrijden + [w for w in json.loads(json.dumps(data["WEDSTRIJDEN"])) if w.get("fx")]
+    corrigeer_beker(wedstrijden, rijen)
     bezet = {dag(w) for w in wedstrijden}
     nieuw = []
     for w in rijen:
