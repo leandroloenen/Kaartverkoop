@@ -164,6 +164,10 @@ def haal_psv(pagina, test, sleutel="psv"):
         uit = parse_psv_shop(shop_tekst, sleutel, PSV_SHOP)
     except Exception as e:  # noqa: BLE001
         print(f"PSV ticketshop overgeslagen: {e}")
+    if not uit and not test:  # de shop blokkeert ons: gebruik de tekst die je zelf in scripts/handmatig/psv.txt hebt geplakt
+        hand = t.handmatige_tekst(sleutel)
+        if hand:
+            uit = parse_psv_shop(hand, sleutel, PSV_SHOP + " (handmatig)")
     if not uit:
         print("    let op (psv): ticketshop gaf geen wedstrijden, oude Champions League-pagina gebruikt (zie scripts/diagnose/psv-shop.txt)")
         t.bewaar_detail("psv-shop", "ADRES: " + PSV_SHOP + "\n\n" + (shop_tekst or "(niets gelezen)"))
