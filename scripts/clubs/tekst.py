@@ -57,6 +57,20 @@ def _net_tekst(page, log, adres):
 
 
 
+def handmatige_tekst(sleutel):
+    """Tekst die je zelf in scripts/handmatig/<club>.txt hebt geplakt (voor sites die automatisch lezen blokkeren), of None. Meldt hoe oud het bestand is."""
+    from pathlib import Path
+    from time import time
+
+    pad = Path(__file__).resolve().parent.parent / "handmatig" / f"{sleutel}.txt"
+    if not pad.exists():
+        return None
+    dagen = int((time() - pad.stat().st_mtime) / 86400)
+    print(f"[{sleutel}] site niet leesbaar: tekst uit scripts/handmatig/{sleutel}.txt gebruikt (bestand is {dagen} dagen oud)"
+          + (" - VERVERS DIT BESTAND, de statussen kunnen niet meer kloppen" if dagen > 7 else ""))
+    return pad.read_text(encoding="utf-8").replace("\xa0", " ")
+
+
 def haal_tekst(pagina, testbestand="", locale="nl-NL"):
     """Geef de zichtbare tekst van een pagina. Met testbestand lezen we dat in plaats van de site."""
     if testbestand:
