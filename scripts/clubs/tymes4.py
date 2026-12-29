@@ -114,8 +114,7 @@ STANDAARD_GROEP = {"nec": "clubkaart",
                    "heerenveen": "seizoen",  # volgens de gebruiker: seizoenkaarthouders (clubkaarthouders hebben geen aankooprecht)
                    "feyenoord": "seizoen",   # eerste voorrangsperiode: aandeelhouders, certificaat- en seizoenkaarthouders
                    "sparta": "clubkaart",    # alleen SCC/CC-houders, "geen vrije verkoop" (ticketinformatie op de clubsite)
-                   "telstar": "lid",         # eerste verkoop: leden van de supportersvereniging
-                   "cambuur": "vrij"}        # volgens de gebruiker: de knop "Verkoop start ..." is vrije verkoop
+                   "telstar": "lid"}         # eerste verkoop: leden van de supportersvereniging
 _HUIDIG = [None]
 
 
@@ -234,6 +233,50 @@ def aantal_uit(zin):
     return f" (max. {n} ticket{'s' if n and n > 1 else ''})" if n else ""
 
 
+REGEL_FASE = re.compile(r"^[-–\s]*(?:maandag|dinsdag|woensdag|donderdag|vrijdag|zaterdag|zondag)\s+(\d{1,2})\s+([a-z]+)\s+(?:om\s+)?(\d{1,2})[:.](\d{2})\s+uur\s*[:–-]?\s*(.*)$", re.I)
+
+
+def groepen_uit_regel(rest):
+    """Doelgroepen in een regel als 'start verkoop voor clubkaarthouders & WII Kings-leden': [(groep, label)]."""
+    z = rest.lower()
+    uit = []
+    if any(w in z for w in ("seizoenkaart", "seizoenskaart")):
+        uit.append(("seizoen", "Seizoenkaarthouders"))
+    if any(w in z for w in ("clubkaart", "club card", "clubcard")):
+        uit.append(("clubkaart", "Clubkaarthouders"))
+    if any(w in z for w in ("kings", "leden", "supportersvereniging")):
+        uit.append(("lid", "WII Kings-leden" if "kings" in z else "Leden"))
+    if any(w in z for w in ("vrije verkoop", "overige supporters", "alle supporters", "iedereen")):
+        uit.append(("vrij", "Vrije verkoop"))
+    return uit
+
+
+def fases_uit_verkoopfase(tekst, aftrap):
+    fases, gezien = [], set()
+    for r in html_naar_regels(tekst):
+        m = REGEL_FASE.match(r)
+        if not m:
+            continue
+        dag, maand = int(m.group(1)), MAANDEN.get(m.group(2).lower())
+        moment = None
+        for jaar in (aftrap.year, aftrap.year - 1):
+            try:
+                d = datetime(jaar, maand, dag, int(m.group(3)), int(m.group(4)), tzinfo=NL) if maand else None
+            except ValueError:
+                d = None
+            if d and d <= aftrap:
+                moment = d
+                break
+        if not moment:
+            continue
+        for g, label in groepen_uit_regel(m.group(5)):
+            f = [g, moment.strftime("%Y-%m-%dT%H:%M"), label]
+            if tuple(f) not in gezien:
+                gezien.add(tuple(f))
+                fases.append(f)
+    return fases
+
+
 def fases_uit_tekst(item, aftrap):
     tekst = next((l["DetailText"] for l in item.get("ShopLabels") or []
                   if l.get("LabelType") == "AdditionalInfo" and l.get("DetailText")), None)
@@ -266,6 +309,8 @@ def fases_uit_tekst(item, aftrap):
         elif blok is not None:
             blok["regels"].append(r)
     fases, gezien = [], set()
+    if not blokken:   # tweede opzet (Willem II): 'Verkoopfase' met regels als '- Maandag 7 december 13.00 uur: start verkoop voor seizoenkaarthouders'
+        return fases_uit_verkoopfase(tekst, aftrap)
     for b in blokken:
         if not b["moment"]:
             continue
@@ -308,8 +353,15 @@ def parse(ruw, club, thuis_naam=None):
             nu = bool(item.get("HasTicketsAvailable")) and code in ("BTN.SALE.BUYNOW", "BTN.SALE.LOGINTOBUY")
             info = (not fases) and (not nu) and ("volgt" in (knoptekst or "").lower())
             noot = ""
+            labels = json.dumps(item, ensure_ascii=False)   # rode meldingen bij de wedstrijd ('Vrije verkoop, geen seizoen- of clubkaart verplichting')
             if not fases and nu:
                 noot = "Nu in de verkoop; startmoment onbekend."
+                if re.search(r"vrije verkoop,?\s+geen\s+seizoen-?\s+of\s+clubkaart[\s-]*verplichting", labels, re.I):
+                    noot = "Nu in de verkoop: vrije verkoop, geen seizoenkaart of clubkaart nodig."
+                else:
+                    sc = re.search(r"\(S\)CC verplichting:\s*max\.?\s*(\d+) kaarten per seizoenkaart,\s*max\.?\s*(\d+) kaarten per clubkaart", labels, re.I)
+                    if sc:
+                        noot = f"Nu in de verkoop: seizoenkaart of clubkaart verplicht (max. {sc.group(1)} kaarten per seizoenkaart, max. {sc.group(2)} per clubkaart)."
             elif info:
                 noot = "Verkoopmomenten nog niet bekendgemaakt."
             uit.append({
