@@ -234,7 +234,7 @@ def parse_it_artikel(tekst, sleutel, bron=""):
 
 
 def _tokens(naam):
-    return set(re.findall(r"[a-z0-9]+", zonder_accenten(naam))) - {"fc", "ac", "as", "ss", "us", "afc", "cfc", "calcio", "1907", "1913", "1926", "osc", "losc"}
+    return set(re.findall(r"[a-z0-9]+", zonder_accenten(naam))) - {"fc", "ac", "as", "ss", "us", "afc", "cfc", "calcio", "1907", "1913", "1926", "osc", "losc", "sv", "fsv", "tsg", "vfb", "vfl", "sc", "rb", "1", "04", "05", "07", "1899", "ssc", "hsv"}
 
 
 def _zelfde(tegen_artikel, tegen_rij):
