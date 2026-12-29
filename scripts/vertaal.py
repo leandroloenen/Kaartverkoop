@@ -310,3 +310,8 @@ def vertaal_data(data, taal="en"):
             if len(f) > 2:
                 f[2] = v(f[2])
     return nieuw
+
+ZINNEN.update({
+    "Kaartverkoop is open (startmoment niet vermeld).": "Ticket sales are open (start time not stated).",
+    "Nu in de verkoop (de shop toont geen startdatum). Datum en tijd zijn nog niet definitief.": "On sale now (the shop does not show a start date). Date and time are not final.",
+})
