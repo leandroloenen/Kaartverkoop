@@ -18,15 +18,22 @@ DATUM_HAAKJES = re.compile(r"\((\d{1,2})\.(\d{1,2})\.\)")
 UUR = re.compile(r"(\d{1,2})(?:[.:](\d{2}))?\s*Uhr", re.I)
 
 CLUBS = {
-    "koeln": {"start": "https://fc.de/aktuelles/news", "patroon": r"/aktuelles/news/[a-z0-9-]*(?:vorverkauf|vvk|ticket)[a-z0-9-]*$",
-              "extra": ["https://fc.de/aktuelles/news/rueckrunden-vvk-early-bird-fuer-fc-mitglieder-startet-am-freitag"]},
+    "koeln": {"start": "https://fc.de/aktuelles/news#tickets", "patroon": r"/aktuelles/news/[a-z0-9-]*(?:vorverkauf|vvk|ticket)[a-z0-9-]*$",
+              "extra": ["https://fc.de/aktuelles/news/rueckrunden-vvk-early-bird-fuer-fc-mitglieder-startet-am-freitag",
+                       "https://fc.de/aktuelles/news/early-bird-vorverkauf-exklusiv-fuer-fc-mitglieder",
+                       "https://fc.de/aktuelles/news/vvk-start-fuer-das-dfb-pokalauswaertsspiel-bei-holstein-kiel"]},
     "frankfurt": {"start": "https://profis.eintracht.de/news/", "patroon": r"/news/heimtickets-[a-z0-9-]+-\d+/?$",
-                  "extra": ["https://profis.eintracht.de/news/heimtickets-gegen-moenchengladbach-leverkusen-und-elversberg-180794/",
+                  "extra": ["https://profis.eintracht.de/news/heimtickets-gegen-dortmund-paderborn-und-stuttgart-bundesliga-2026-27-180701/",
+                            "https://profis.eintracht.de/news/heimtickets-gegen-moenchengladbach-leverkusen-und-elversberg-180794/",
                             "https://profis.eintracht.de/news/heimtickets-eintracht-frankfurt-gegen-1-fc-union-berlin-1-fsv-mainz-05-und-rb-leipzig-2026-27-180489/"]},
-    "leipzig": {"start": "https://rbleipzig.com/de/news-alle-neuigkeiten", "patroon": r"/de/news/(?:tickets-infos|vorverkauf)[a-z0-9-]*$",
-                "extra": ["https://rbleipzig.com/de/news/tickets-infos-bundesliga-heimspiel-rb-leipzig-vs-sv-werder-bremen"]},
+    "leipzig": {"start": "https://rbleipzig.com/de/news/rb-leipzig-spiele-ticket-kalender-und-vorverkauf-termine", "patroon": r"/de/news/(?:tickets-infos|vorverkauf)[a-z0-9-]*$",
+                "extra": ["https://rbleipzig.com/de/news/tickets-infos-bundesliga-heimspiel-rb-leipzig-vs-sv-werder-bremen",
+                          "https://rbleipzig.com/de/news/tickets-infos-bundesliga-heimspiel-rb-leipzig-vs-vfb-stuttgart",
+                          "https://rbleipzig.com/de/news/tickets-fuer-champions-league-rb-leipzig-vs-shakhtar-donetsk"]},
     "schalke": {"start": "https://schalke04.de/category/tickets/", "patroon": r"/tickets/[a-z0-9-]*(?:verkaufsphase|vorverkauf|ticket)[a-z0-9-]*/?$",
-                "extra": ["https://schalke04.de/tickets/04-ticket-verkaufsphase-der-saison-alle-wichtigen-informationen/"]},
+                "extra": ["https://schalke04.de/tickets/04-ticket-verkaufsphase-der-saison-alle-wichtigen-informationen/",
+                        "https://schalke04.de/tickets/dritte-ticket-verkaufsphase-der-saison-alle-wichtigen-informationen/",
+                        "https://schalke04.de/tickets/erste-ticket-verkaufsphase-der-saison-2026-2027-alle-wichtigen-informationen/"]},
 }
 
 
