@@ -929,11 +929,11 @@ def patch_index_meld(s):
     """Zet op de hoofdpagina bij 'Verkoopinfo volgt' een knop die naar het meldingenformulier op de clubpagina springt."""
     if "function meldKnop" in s:
         return s
-    anker = '+schatting(r)+`<div class="foot">'
-    if anker not in s or "function toon(){" not in s:
+    anker = "+schatting(r)+`"   # volgt daarna <div class="foot"> of (met P1) ${p1Regel(r.w)}<div class="foot">
+    if s.count(anker) != 1 or "function toon(){" not in s:
         print("LET OP: meldingenknop niet op de hoofdpagina gezet (onderdeel niet gevonden)")
         return s
-    s = s.replace(anker, '+schatting(r)+meldKnop(r,c)+`<div class="foot">', 1)
+    s = s.replace(anker, "+schatting(r)+meldKnop(r,c)+`", 1)
     return s.replace("function toon(){", INDEX_MELD_FUNCTIE + "function toon(){", 1)
 
 
