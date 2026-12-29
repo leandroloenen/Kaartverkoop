@@ -112,7 +112,7 @@ def parse_ado(tekst, club="ado", bron=""):
 # ---------------------------------------------------------------- VfB Stuttgart
 ST_DATUM = re.compile(r"(\d{2})\.(\d{2})\.(\d{4})\s+(\d{2}):(\d{2})")
 ST_BEREIK = re.compile(r"(\d{2})\.(\d{2})\.(\d{4})\s*-\s*(\d{2})\.(\d{2})\.(\d{4})")
-ST_START = re.compile(r"\|\s*(\d{2})\.(\d{2})\.(\d{4})\s*\|\s*(\d{1,2})(?::(\d{2}))?\s*Uhr")
+ST_START = re.compile(r"(\d{1,2})\.(\d{1,2})\.(\d{4})\s*\|\s*(\d{1,2})(?::(\d{2}))?\s*Uhr")
 
 
 def parse_stuttgart(tekst, club="stuttgart", bron=""):
@@ -137,20 +137,26 @@ def parse_stuttgart(tekst, club="stuttgart", bron=""):
         aantal = re.search(r"max\.\s*(\d+)\s*Tickets", tekst_blok)
         extra = f" (max. {aantal.group(1)} tickets)" if aantal else ""
         for j, r in enumerate(rest):
-            if r.lower().startswith("start des") and j + 1 < len(rest):
+            ab = r.lower().endswith(" ab")   # 'Mitgliederverkauf ab' + 'Mi. | 13.1.2027 | 9 Uhr'
+            if (r.lower().startswith("start des") or ab) and j + 1 < len(rest):
                 s = ST_START.search(rest[j + 1])
                 if s:
                     moment = datetime(int(s.group(3)), int(s.group(2)), int(s.group(1)), int(s.group(4)), int(s.group(5) or 0), tzinfo=t.NL)
                     laag = r.lower()
                     if "mitglieder" in laag:
                         fases.append(["lid", t.tekst_fmt(moment), "Leden (Mitglieder)" + extra])
+                    elif ab:
+                        fases.append(["vrij", t.tekst_fmt(moment), "Vrije verkoop"])
                     else:
                         fases.append(["vrij", t.tekst_fmt(moment), "Start verkoop: " + r[9:].strip()])
-        if "Mitgliederverkauf" in rest and not fases:
+        nu = False
+        if "Freier Verkauf" in rest and not fases:   # knop 'Freier Verkauf': de vrije verkoop is open
+            nu, noot = True, "Kaarten zijn te koop (startmoment niet vermeld)."
+        elif "Mitgliederverkauf" in rest and not fases:
             noot = "Mitgliederverkauf (ledenverkoop) loopt nu."
         if "usverkauft" in tekst_blok:
             noot = (noot + " Uitverkocht of bijna uitverkocht.").strip()
-        uit.append(wedstrijd(club, tegen, comp(comp_regel.split(",")[0]), aftrap, fases=fases, info=not fases and not noot, noot=noot, bron=bron))
+        uit.append(wedstrijd(club, tegen, comp(comp_regel.split(",")[0]), aftrap, fases=fases, nu=nu, info=not fases and not noot, noot=noot, bron=bron))
     return uit
 
 
