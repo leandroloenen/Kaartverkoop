@@ -229,3 +229,8 @@ ZINNEN.update({
     "Early general sale (Euro Pack holders)": ("Venta general anticipada (titulares del Euro Pack)", "Vorgezogener freier Verkauf (Euro-Pack-Inhaber)"),
     "Early general sale (buyers of an earlier match)": ("Venta general anticipada (compradores de un partido anterior)", "Vorgezogener freier Verkauf (Käufer eines früheren Spiels)"),
 })
+
+ZINNEN.update({
+    "Supporter Card holders": ("Titulares de la Supporter Card", "Inhaber der Supporter Card"),
+    "Until then, only tickets with hospitality are on sale.": ("Hasta entonces, solo hay entradas con hospitality a la venta.", "Bis dahin sind nur Tickets mit Hospitality im Verkauf."),
+})
