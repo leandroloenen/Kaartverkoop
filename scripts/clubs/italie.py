@@ -304,7 +304,7 @@ def verrijk_italie(wedstrijden, artikelen_per_club=None):
             if not res:
                 continue
             gelezen += 1
-            kand = [w for w in rijen if not w.get("fases") and _zelfde(res["tegen"], w["tegen"])]
+            kand = [w for w in rijen if not w.get("fases") and w.get("info", True) and _zelfde(res["tegen"], w["tegen"])]
             if res["aftrap"]:
                 kand = [w for w in kand if _dagen(w["aftrap"], res["aftrap"]) <= 1]
             kand = sorted(kand, key=lambda w: w["aftrap"])
