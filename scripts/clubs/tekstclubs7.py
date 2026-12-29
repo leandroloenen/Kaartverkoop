@@ -161,7 +161,7 @@ def parse_roma(tekst, club="roma", bron=""):
     for i, m in enumerate(koppen):
         if m.group(5).strip().upper() != "ROMA":
             continue
-        mnd = t.MAANDEN_EN.get(m.group(1).lower())
+        mnd = {**t.MAANDEN_EN, "gen": 1, "mag": 5, "giu": 6, "lug": 7, "ago": 8, "set": 9, "ott": 10, "dic": 12}.get(m.group(1).lower())   # de site mengt Engelse en Italiaanse afkortingen (GEN, MAG)
         if not mnd:
             continue
         mu = (int(m.group(3)), int(m.group(4))) if m.group(3) else (0, 0)
