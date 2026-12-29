@@ -256,3 +256,24 @@ ZINNEN.update({
 REGELS.insert(0, (r"^On sale now: season ticket or club card required \(max\. (\d+) tickets per season ticket, max\. (\d+) per club card\)\.$",
                   r"A la venta ahora: se necesita abono o carnet del club (máx. \1 entradas por abono, máx. \2 por carnet).",
                   r"Jetzt im Verkauf: Dauerkarte oder Vereinskarte erforderlich (max. \1 Tickets pro Dauerkarte, max. \2 pro Vereinskarte)."))
+
+ZINNEN.update({
+    "All members": ("Todos los socios", "Alle Mitglieder"),
+    "Early Lion: Lion Seat holders (without Gamebox)": ("Early Lion: titulares de Lion Seat (sin Gamebox)", "Early Lion: Lion-Seat-Inhaber (ohne Gamebox)"),
+    "Early Lion: all members": ("Early Lion: todos los socios", "Early Lion: alle Mitglieder"),
+    "Supporters (regular price)": ("Aficionados (precio normal)", "Fans (Normalpreis)"),
+    "Regular price for members and supporters": ("Precio normal para socios y aficionados", "Normalpreis für Mitglieder und Fans"),
+    "Members only; sale in steps based on the number of matches attended.": ("Solo para socios; venta por fases según el número de partidos a los que se ha asistido.", "Nur für Mitglieder; Verkauf in Stufen nach der Zahl der besuchten Spiele."),
+})
+REGELS[0:0] = [
+    (r"^Early Lion: members of (\d+)–(\d+) years$", r"Early Lion: socios de \1–\2 años", r"Early Lion: Mitglieder seit \1–\2 Jahren"),
+    (r"^Early Lion: members of (\d+)\+ years$", r"Early Lion: socios de \1+ años", r"Early Lion: Mitglieder seit \1+ Jahren"),
+    (r"^Members who attended at least (\d+) matches$", r"Socios que han asistido al menos a \1 partidos", r"Mitglieder mit mindestens \1 besuchten Spielen"),
+    (r"^Members only; sale in steps based on the number of matches attended\. Played in (.+?) \((.+?)\)\.$", r"Solo para socios; venta por fases según el número de partidos a los que se ha asistido. Se juega en \1 (\2).", r"Nur für Mitglieder; Verkauf in Stufen nach der Zahl der besuchten Spiele. Gespielt in \1 (\2)."),
+]
+
+ZINNEN.update({
+    "In the first sales phase only seats on level 0 are available.": ("En la primera fase de venta solo hay asientos en el nivel 0.", "In der ersten Verkaufsphase sind nur Plätze auf Ebene 0 erhältlich."),
+    "Max. 4 tickets per order. In the Honneurs, Secondes A, B, E and Pesages stands only for season ticket holders and previous buyers.": ("Máx. 4 entradas por pedido. En las tribunas Honneurs, Secondes A, B, E y Pesages solo para abonados y compradores anteriores.", "Max. 4 Tickets pro Bestellung. In den Tribünen Honneurs, Secondes A, B, E und Pesages nur für Dauerkarteninhaber und frühere Käufer."),
+    "General sale (registered supporters)": ("Venta general (aficionados registrados)", "Freier Verkauf (registrierte Fans)"),
+})
