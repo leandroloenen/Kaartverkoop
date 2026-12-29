@@ -215,3 +215,8 @@ ZINNEN.update({
     "Ticket sales are open (start time not stated).": ("La venta de entradas está abierta (no se indica la hora de inicio).", "Der Kartenverkauf ist geöffnet (die Startzeit wird nicht genannt)."),
     "On sale now (the shop does not show a start date). Date and time are not final.": ("A la venta ahora (la tienda no muestra una fecha de inicio). La fecha y la hora no son definitivas.", "Jetzt im Verkauf (der Shop zeigt kein Startdatum an). Datum und Uhrzeit stehen noch nicht fest."),
 })
+
+ZINNEN.update({
+    "Season ticket holders – online": ("Abonados – solo online", "Dauerkarteninhaber – nur online"),
+    "General sale – online": ("Venta general – solo online", "Freier Verkauf – nur online"),
+})
