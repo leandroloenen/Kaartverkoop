@@ -23,7 +23,7 @@ TYMES4_CLUBS = {
 }
 
 # Clubs waarvan de clubsite ook artikelen over de kaartverkoop heeft: die vullen de fases aan (zie aanvullen.py).
-EXTRA_FASES = {"willem2": tekstclubs15.haal_willem2_artikelen, "sparta": tekstclubs18.haal_sparta_artikelen,
+EXTRA_FASES = {"willem2": tekstclubs15.haal_willem2_artikelen, "cambuur": tekstclubs15.haal_cambuur_artikelen, "sparta": tekstclubs18.haal_sparta_artikelen,
                "ado": tekstclubs18.haal_ado_artikelen, "brighton": tekstclubs18.haal_brighton_artikelen,
                "liverpool": tekstclubs17.haal_liverpool_extra, "milan": tekstclubs19.haal_milan_artikelen,
                "inter": tekstclubs19.haal_inter_artikelen, "leverkusen": tekstclubs19.haal_leverkusen_artikelen}
