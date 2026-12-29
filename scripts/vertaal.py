@@ -334,3 +334,14 @@ ZINNEN.update({
     "Supporter Card-houders": "Supporter Card holders",
     "Tot dat moment zijn alleen tickets met hospitality te koop.": "Until then, only tickets with hospitality are on sale.",
 })
+
+ZINNEN.update({
+    "Early Bird (20+-leden)": "Early Bird (members aged 20+)",
+    "Early Bird (leden)": "Early Bird (members)",
+    "20+-leden": "Members aged 20+",
+    "U25-leden": "Members under 25",
+    "Leden (Mitglieder)": "Members (Mitglieder)",
+    "Leden (Mitglieder) (max. 2 tickets)": "Members (Mitglieder) (max. 2 tickets)",
+    "Vielfahrer (veel uitwedstrijden)": "Frequent attendees (Vielfahrer)",
+    "Fans met 4+ thuiswedstrijden in 2 seizoenen": "Fans who attended 4+ different home matches in the last 2 seasons",
+})
