@@ -320,3 +320,12 @@ ZINNEN.update({
     "Seizoenkaarthouders – online": "Season ticket holders – online",
     "Vrije verkoop – online": "General sale – online",
 })
+
+ZINNEN.update({
+    "Milan Club-leden": "Milan Club members",
+    "Islanders-leden": "Islanders members",
+    "InViola Premium Card-houders": "InViola Premium Card holders",
+    "Vroege vrije verkoop": "Early general sale",
+    "Vroege vrije verkoop (Euro Pack-houders)": "Early general sale (Euro Pack holders)",
+    "Vroege vrije verkoop (kopers van een eerdere wedstrijd)": "Early general sale (buyers of an earlier match)",
+})
