@@ -32,6 +32,15 @@ CLUBS = {
     "atalanta": {"thuis": "Atalanta", "start": "https://www.atalanta.it/news",
                  "patroon": r"/news/[a-z0-9-]*biglietti[a-z0-9-]*$",
                  "extra": ["https://www.atalanta.it/news/atalanta-como-info-biglietti-serie-a-enilive-2026-27-md18"]},
+    "como": {"thuis": r"Como(?:\s+1907)?", "start": "https://comofootball.com/ultime-notizie/",
+             "patroon": r"/[a-z0-9-]*(?:info-e-modalita-di-vendita|fase-di-vendita)[a-z0-9-]*/?$",
+             "extra": ["https://comofootball.com/como-1907-lazio-info-e-modalita-di-vendita/"]},
+    "parma": {"thuis": "Parma", "start": "https://www.parmacalcio1913.com/news/",
+              "patroon": r"/news/[a-z0-9-]*(?:biglietti|prevendita)[a-z0-9-]*/?$",
+              "extra": ["https://www.parmacalcio1913.com/news/serie-a-enilive-parma-napoli-info-prevendita-biglietti-3/"]},
+    "venezia": {"thuis": "Venezia", "start": "https://www.veneziafc.it/news/index",
+                "patroon": r"/news/[a-z0-9-]*(?:prevendita|biglietti|vendita)[a-z0-9-]*$",
+                "extra": ["https://www.veneziafc.it/news/serie-a-enilive-26-27-la-prevendita-per-venezia-roma"]},
     "cagliari": {"thuis": "Cagliari", "start": "https://cagliaricalcio.com/news/",
                  "patroon": r"/news/[a-z0-9-]*bigliett[a-z0-9-]*/?$",
                  "extra": ["https://cagliaricalcio.com/news/cagliari-genoa-i-biglietti-due-fasi-di-vendita/"]},
@@ -112,6 +121,8 @@ def _groep(z):
         return "vrij", "Vrije verkoop"
     if "inviola premium card" in s:
         return "clubkaart", "InViola Premium Card-houders"
+    if "supporter card" in s and "abbonat" not in s:
+        return "clubkaart", "Supporter Card-houders"
     if "milan club" in s:
         return "lid", "Milan Club-leden"
     if "islanders" in s:
@@ -122,18 +133,23 @@ def _groep(z):
 
 
 def _eenheden(tekst):
+    """(kop van de sectie, zin). Een kop is een korte regel zonder dubbele punt en zonder punt aan het eind."""
+    kop = ""
     for regel in tekst.split("\n"):
         regel = regel.strip()
         if not regel:
             continue
+        if len(regel) < 80 and ":" not in regel and not regel.endswith((".", ";", ",")) and not _datums(regel):
+            kop = regel
+            continue
         for zin in re.split(r"(?<=[.!?])\s+(?=[A-ZÀ-Ý])", regel):
             if zin.strip():
-                yield zin.strip()
+                yield kop, zin.strip()
 
 
 def _tegenstander(tekst, thuis):
     kop = tekst[:4000]
-    m = re.search(r"(?im)\b" + re.escape(thuis) + r"\s*(?:[-–]|vs\.?|v)\s*([A-Za-zÀ-ÿ'’. ]{3,30}?)\s*(?::|,|\||\s[-–]\s|\s+(?:info|i biglietti|dal|biglietti|al via|una)\b|$)", kop)
+    m = re.search(r"(?im)\b" + thuis + r"\s*(?:[-–]|vs\.?|v)\s*([A-Za-zÀ-ÿ'’. ]{3,30}?)\s*(?::|,|\||\s[-–]\s|\s+(?:info|i biglietti|dal|biglietti|al via|una)\b|$)", kop)
     if not m:
         return None
     naam = m.group(1).strip(" .")
@@ -143,26 +159,34 @@ def _tegenstander(tekst, thuis):
 def _aftrap(tekst):
     """Datum (en tijd) van de wedstrijd als het bericht die noemt; anders None."""
     kop = tekst[:3500]
-    for zin in re.split(r"(?<=[.!?])\s+|\n", kop):
-        if not re.search(r"giocher|in programma|si disputer|valida per|big match", zin, re.I):
-            continue
-        if re.search(r"vendita|bigliett", zin, re.I) and not re.search(r"giocher|si disputer", zin, re.I):
-            continue
-        datums = _datums(zin)
-        if not datums:
-            continue
-        _, d, mnd, jr = datums[0]
-        tm = TIJD.search(zin) or re.search(r"(?:in programma|inizio della partita|calcio d.inizio)[^.]{0,40}?\balle\s+(?:ore\s+)?(\d{1,2})(?:[.:](\d{2}))?", kop, re.I)
+
+    def uit(d, mnd, jr, rest):
         dat = datetime.date(int(jr), mnd, d) if jr else _jaar(d, mnd)
         if not dat:
-            continue
-        if tm:
-            return f"{dat.isoformat()}T{int(tm.group(1)):02d}:{int(tm.group(2) or 0):02d}"
-        return dat.isoformat()
-    m = re.search(r"in programma il\s+(\d{1,2})\s+(" + MND + r")(?:\s+(\d{4}))?\s+alle\s+(?:ore\s+)?(\d{1,2})[.:](\d{2})", kop, re.I)
-    if m:
-        dat = datetime.date(int(m.group(3)), MAANDEN[m.group(2).lower()], int(m.group(1))) if m.group(3) else _jaar(int(m.group(1)), MAANDEN[m.group(2).lower()])
-        return f"{dat.isoformat()}T{int(m.group(4)):02d}:{m.group(5)}"
+            return None
+        tm = TIJD.search(rest)
+        return f"{dat.isoformat()}T{int(tm.group(1)):02d}:{int(tm.group(2) or 0):02d}" if tm else dat.isoformat()
+
+    # 'in programma domenica 10/01/2027 alle ore 12.30', 'si giocherà ... sabato 2 gennaio alle ore 20:45', 'valida per ... (domenica 3 gennaio, ore 18:00)'
+    for k in re.finditer(r"in programma|si giocher[àa]|si disputer[àa]|valida per", kop, re.I):
+        zin = re.split(r"(?<=[.!?])\s+(?=[A-ZÀ-Ý])|\n", kop[k.end():k.end() + 200])[0]
+        datums = _datums(zin)
+        if datums:
+            pos, d, mnd, jr = datums[0]
+            res = uit(d, mnd, jr, zin[pos:])
+            if res:
+                if "T" not in res:   # tijd staat soms elders: 'partita in programma alle 18'
+                    tm = re.search(r"(?:in programma|inizio della partita|calcio d.inizio)[^.]{0,40}?\balle\s+(?:ore\s+)?(\d{1,2})(?:[.:](\d{2}))?", kop, re.I)
+                    if tm:
+                        res += f"T{int(tm.group(1)):02d}:{int(tm.group(2) or 0):02d}"
+                return res
+    # datum en tijd vóór 'è in programma': 'sabato 2 gennaio, alle ore 12:30, all'Unipol Domus è in programma la sfida'
+    for zin in re.split(r"(?<=[.!?])\s+(?=[A-ZÀ-Ý])|\n", kop):
+        if re.search(r"è in programma|[èe] in programma la sfida", zin, re.I) and not re.search(r"vendita", zin, re.I):
+            datums = _datums(zin)
+            if datums:
+                pos, d, mnd, jr = datums[0]
+                return uit(d, mnd, jr, zin[pos:])
     return None
 
 
@@ -174,19 +198,28 @@ def parse_it_artikel(tekst, sleutel, bron=""):
     if not tegen:
         return None
     fases, algemeen, gezien = [], [], set()
-    for z in _eenheden(tekst):
-        if NEGEER.search(z):
+    hosp_tot, noot_extra = None, ""
+    for kop, z in _eenheden(tekst):
+        if NEGEER.search(z) or NEGEER.search(kop):
             continue
         mom = _eerste_moment(z)
         if not mom:
             continue
+        if re.search(r"fino a .{0,80}esclusivamente .{0,60}hospitality", z, re.I):
+            hosp_tot = mom
+            continue
         g = _groep(z)
+        if not g and re.search(r"fase\s*\d|prelazione", kop, re.I):
+            g = _groep(kop + " " + z)
         if g:
             if (g[0], mom) not in gezien:
                 gezien.add((g[0], mom))
                 fases.append([g[0], mom, g[1]])
         elif re.search(r"\bvendita\b|\bin vendita\b|aprir[àa]|parte\b|prenderà il via", z, re.I):
             algemeen.append(mom)
+    if hosp_tot:   # tot dat moment zijn alleen tickets met hospitality te koop; gewone verkoop begint dan
+        algemeen = [hosp_tot]
+        noot_extra = "Tot dat moment zijn alleen tickets met hospitality te koop."
     if not fases and algemeen:
         fases = [["vrij", min(algemeen), "Vrije verkoop"]]
     nu = False
@@ -195,6 +228,8 @@ def parse_it_artikel(tekst, sleutel, bron=""):
         nu, noot = True, "Kaarten zijn te koop (startmoment niet vermeld)."
     if not fases and not nu:
         return None
+    if noot_extra and fases:
+        noot = noot_extra
     return {"tegen": tegen, "aftrap": _aftrap(tekst), "fases": sorted(fases, key=lambda f: f[1]), "nu": nu, "noot": noot, "bron": bron}
 
 
