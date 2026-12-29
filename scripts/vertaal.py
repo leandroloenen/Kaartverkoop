@@ -315,3 +315,8 @@ ZINNEN.update({
     "Kaartverkoop is open (startmoment niet vermeld).": "Ticket sales are open (start time not stated).",
     "Nu in de verkoop (de shop toont geen startdatum). Datum en tijd zijn nog niet definitief.": "On sale now (the shop does not show a start date). Date and time are not final.",
 })
+
+ZINNEN.update({
+    "Seizoenkaarthouders – online": "Season ticket holders – online",
+    "Vrije verkoop – online": "General sale – online",
+})
