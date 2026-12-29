@@ -209,3 +209,9 @@ def naar(taal, tekst):
     if len(rest) >= 3:
         NIET_VERTAALD.add(kaal)
     return uit
+
+ZINNEN.update({
+    "Request period is over (oversubscribed); tickets are now only available via the Ticketmarket (resale between supporters).": ("El plazo de solicitud ha terminado (demanda superior a la oferta); ahora solo hay entradas en el Ticketmarket (reventa entre aficionados).", "Die Anfragephase ist beendet (überbucht); Tickets gibt es jetzt nur noch über den Ticketmarket (Weiterverkauf unter Fans)."),
+    "Ticket sales are open (start time not stated).": ("La venta de entradas está abierta (no se indica la hora de inicio).", "Der Kartenverkauf ist geöffnet (die Startzeit wird nicht genannt)."),
+    "On sale now (the shop does not show a start date). Date and time are not final.": ("A la venta ahora (la tienda no muestra una fecha de inicio). La fecha y la hora no son definitivas.", "Jetzt im Verkauf (der Shop zeigt kein Startdatum an). Datum und Uhrzeit stehen noch nicht fest."),
+})
