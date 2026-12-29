@@ -245,3 +245,14 @@ ZINNEN.update({
     "Frequent attendees (Vielfahrer)": ("Aficionados con muchos desplazamientos (Vielfahrer)", "Vielfahrer"),
     "Fans who attended 4+ different home matches in the last 2 seasons": ("Aficionados que han asistido a 4 o más partidos en casa distintos en las últimas 2 temporadas", "Fans mit mindestens 4 verschiedenen Heimspielen in den letzten 2 Saisons"),
 })
+
+ZINNEN.update({
+    "WII Kings members": ("Socios de WII Kings", "WII Kings-Mitglieder"),
+})
+
+ZINNEN.update({
+    "On sale now: open sale, no season ticket or club card required.": ("A la venta ahora: venta libre, no hace falta abono ni carnet del club.", "Jetzt im Verkauf: freier Verkauf, keine Dauerkarte oder Vereinskarte nötig."),
+})
+REGELS.insert(0, (r"^On sale now: season ticket or club card required \(max\. (\d+) tickets per season ticket, max\. (\d+) per club card\)\.$",
+                  r"A la venta ahora: se necesita abono o carnet del club (máx. \1 entradas por abono, máx. \2 por carnet).",
+                  r"Jetzt im Verkauf: Dauerkarte oder Vereinskarte erforderlich (max. \1 Tickets pro Dauerkarte, max. \2 pro Vereinskarte)."))
