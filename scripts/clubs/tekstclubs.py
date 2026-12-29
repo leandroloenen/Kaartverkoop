@@ -277,6 +277,8 @@ def parse_hoffenheim_info(blokken, wedstrijden):
         if not (lid or vrij):
             continue
         kand = [w for w in wedstrijden if any(x in hints for x in re.split(r"[^\wäöüß]+", w["tegen"].lower()) if len(x) >= 4)]
+        if not kand:
+            continue   # 0 kandidaten: meestal een oefenwedstrijd die niet in onze lijst staat
         if len(kand) != 1:
             print(f"    let op (hoffenheim): verkoopinfo gevonden maar niet aan één wedstrijd te koppelen ({len(kand)} kandidaten)")
             continue
