@@ -81,32 +81,38 @@ def _zinnen(tekst):
 # ------------------------------------------------------------------ RB Leipzig
 def parse_leipzig(tekst, bron=""):
     tekst = _schoon(tekst)
-    k = re.search(r"empfangen unsere Roten Bullen (?:den|die|das)\s+([^.]+?) in der Red Bull Arena", tekst)
+    k = re.search(r"empfang\w*\s+(?:unsere|die)\s+Roten Bullen\s+(?:den|die|das)?\s*([^.\n]+?)\s+in der (?:Red Bull )?Arena", tekst)
+    if not k:
+        k = re.search(r"(?:RB Leipzig|RBL)\s+(?:vs\.?|gegen)\s+((?:[A-ZÄÖÜ0-9][\w.ÄÖÜäöüß-]*\s?){1,4})", tekst[:1500])
+    if not k:
+        k = re.search(r"Tickets (?:für|gegen)[^\n]*?(?:gegen|vs\.?)\s+((?:[A-ZÄÖÜ0-9][\w.ÄÖÜäöüß-]*\s?){1,4})", tekst[:600])
     if not k:
         return []
-    a = re.search(r"am (?:" + DAG + r"),?\s*(\d{1,2})\.\s*(" + MND + r")\s+um\s+(\d{1,2})[.:](\d{2})\s*Uhr angepfiffen", tekst, re.I)
+    a = re.search(r"am (?:" + DAG + r"),?\s*(\d{1,2})\.\s*(" + MND + r")\s+um\s+(\d{1,2})[.:](\d{2})\s*Uhr", tekst, re.I)
     aftrap = _moment(_dat(int(a.group(1)), MAANDEN[a.group(2).lower()]), a.group(3), a.group(4)) if a else None
     fases, dag = [], None
     regels = [r.strip() for r in tekst.split("\n") if r.strip()]
     for i, r in enumerate(regels):
-        dm = re.match(r"^(?:" + DAG + r"),?\s*(\d{1,2})\.\s*(" + MND + r")\s*$", r, re.I)
+        dm = re.match(r"^(?:" + DAG + r"),?\s*(\d{1,2})\.\s*(" + MND + r")\b", r, re.I)
         if dm:
             dag = _dat(int(dm.group(1)), MAANDEN[dm.group(2).lower()])
             continue
-        um = re.match(r"^(\d{1,2})[.:](\d{2})\s*Uhr\s*$", r)
-        if um and dag and i + 1 < len(regels):
-            wie = regels[i + 1].lower()
-            if "freier verkauf" in wie:
+        um = re.match(r"^(\d{1,2})[.:](\d{2})\s*Uhr\b[\s:–-]*(.*)$", r)
+        if um and dag:
+            wie = (um.group(3) or (regels[i + 1] if i + 1 < len(regels) else "")).lower()
+            if "freier verkauf" in wie or "freie verkauf" in wie:
                 g, lab = "vrij", "Vrije verkoop"
-            elif "vielfahrer" in wie:
+            elif "vielfahr" in wie:
                 g, lab = "lid", "Vielfahrer (veel uitwedstrijden)"
-            elif "dauerkarte" in wie:
+            elif "dauerkarte" in wie or "mitglied" in wie:
                 g, lab = "seizoen", "Seizoenkaarthouders en leden"
             elif "heimpartien" in wie or "mindestens" in wie:
                 g, lab = "lid", "Fans met 4+ thuiswedstrijden in 2 seizoenen"
             else:
                 continue
-            fases.append([g, _moment(dag, um.group(1), um.group(2)), lab])
+            f = [g, _moment(dag, um.group(1), um.group(2)), lab]
+            if f not in fases:
+                fases.append(f)
     if not fases:
         return []
     return [{"tegen": k.group(1).strip(), "aftrap": aftrap, "bereik": None, "fases": sorted(fases, key=lambda f: f[1]), "bron": bron}]
@@ -254,5 +260,9 @@ def verrijk_duits(wedstrijden, artikelen_per_club=None):
                 print(f"[{sleutel}] verkoopinfo uit nieuwsbericht: {w['tegen']} {w['aftrap'][:10]}")
         print(f"    info ({sleutel}): {len(artikelen)} bericht(en) gelezen, {gelezen} met verkoopinfo")
         if not gelezen:
+            try:   # bewaar de eerste berichten, zodat we kunnen zien waarom er niets uit kwam (scripts/diagnose/duits-<club>.txt)
+                t.bewaar_detail(f"duits-{sleutel}", "\n\n=====\n\n".join(f"ADRES: {a}\n{x[:6000]}" for a, x in artikelen[:4]))
+            except Exception:  # noqa: BLE001
+                pass
             print(f"    LET OP ({sleutel}): {len(rijen)} wedstrijd(en) zonder verkoopinfo en geen enkel bericht met verkoopinfo gevonden; controleer de nieuwspagina of plak de tekst in scripts/handmatig/")
     return aantal
