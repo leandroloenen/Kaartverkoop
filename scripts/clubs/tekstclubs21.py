@@ -236,12 +236,40 @@ def _vrouwen(tekst, tegen):
     return False
 
 
+BI_TABEL = re.compile(r"^[ \t]*([^\n]*?(?:\bsth\b|season|general sale|member)[^\n]*?)\s*[–-]\s*(\d{1,2}(?:[.:]\d{2})?\s*(?:am|pm))\s+(?:" + DAGEN + r",?\s+)?(\d{1,2})" + ORD + r"\s+(" + MND + r")\b", re.I | re.M)
+
+
+def fases_uit_tabel(tekst):
+    """Tabel 'On Sale to | On Sale From': links 'Online – General Sale – 2pm', rechts 'Wednesday 16 December'.
+    Online-only krijgt het achtervoegsel 'online'; alle kanalen samen (of alleen telefoon/loket) krijgen een eigen label."""
+    uit, gezien = [], set()
+    for m in BI_TABEL.finditer(tekst):
+        aud = m.group(1)
+        g = groep_van(aud)
+        tm = tijd_in(m.group(2))
+        mom = moment(m.group(3), m.group(4), tm[0], tm[1]) if g and tm else None
+        if not mom or (g, mom) in gezien:
+            continue
+        gezien.add((g, mom))
+        online = bool(re.search(r"\bonline\b", aud, re.I))
+        loket = bool(re.search(r"phone|counter|office", aud, re.I))
+        lab = label_van(g, aud)
+        if online and not loket:
+            lab += " – online"
+        elif loket and not online:
+            lab += " – telefoon/loket"
+        uit.append([g, mom, lab])
+    return sorted(uit, key=lambda f: f[1])
+
+
 def parse_birmingham(tekst, club="birmingham", bron=""):
-    kop = re.search(r"Ticket Details:\s*Birmingham City\s+v\s+([^\n]+)", tekst)  # alleen echte kaartberichten; geen video's ('... Live On Blues+') of ander nieuws
+    kop = re.search(r"Ticket Details:\s*Birmingham City\s+v\s+([^\n]+)", tekst, re.I)  # alleen echte kaartberichten; geen video's ('... Live On Blues+') of ander nieuws
     tegen = kop.group(1).strip(" .") if kop else None
+    if tegen and tegen.isupper():   # de site toont de titel in hoofdletters
+        tegen = tegen.title()
     if not tegen or "women" in tegen.lower() or re.search(r"blues\+|live on|highlights|reaction", tegen, re.I) or _vrouwen(tekst, tegen):
         return None
-    return _bouw(club, tegen, _aftrap_zin(tekst), fases_uit_tekst(tekst, "voor"), tekst, bron)
+    return _bouw(club, tegen, _aftrap_zin(tekst), fases_uit_tabel(tekst) or fases_uit_tekst(tekst, "voor"), tekst, bron)
 
 
 def haal_birmingham(pagina, test, sleutel="birmingham"):
