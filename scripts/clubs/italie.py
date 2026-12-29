@@ -246,6 +246,10 @@ def _dagen(a, b):
     return abs((datetime.date.fromisoformat(a[:10]) - datetime.date.fromisoformat(b[:10])).days)
 
 
+BREED = r"^https?://[^#?]*(?:bigliett|ticket|vendita|prevendita|abbonament|campagna)[^#?]*$"   # elke link met een ticketwoord; het bericht zelf bepaalt of er verkoopinfo staat
+MAX_BERICHTEN = 12
+
+
 def lees_artikelen(sleutel):
     """Berichten van de club: het nieuwsoverzicht en de bekende berichten. Fouten worden gemeld, niet opgegooid."""
     cfg = CLUBS[sleutel]
@@ -254,7 +258,7 @@ def lees_artikelen(sleutel):
     if testmap:
         return [(b, tk) for b, tk in t.haal_paginas("", "", 0, os.path.join(testmap, sleutel))]
     try:
-        for adres, tk in t.haal_paginas(cfg["start"], cfg["patroon"], 6, ""):
+        for adres, tk in t.haal_paginas(cfg["start"], "(?:" + cfg["patroon"] + ")|(?:" + BREED + ")", MAX_BERICHTEN, ""):
             uit.append((adres, tk))
             gezien.add(adres.rstrip("/"))
     except Exception as fout:  # noqa: BLE001
@@ -295,4 +299,6 @@ def verrijk_italie(wedstrijden, artikelen_per_club=None):
             aantal += 1
             print(f"[{sleutel}] verkoopinfo uit nieuwsbericht: {w['tegen']} {w['aftrap'][:10]}")
         print(f"    info ({sleutel}): {len(artikelen)} bericht(en) gelezen, {gelezen} met verkoopinfo")
+        if not gelezen:
+            print(f"    LET OP ({sleutel}): {len(rijen)} wedstrijd(en) zonder verkoopinfo en geen enkel bericht met verkoopinfo gevonden; controleer de nieuwspagina of plak de tekst in scripts/handmatig/")
     return aantal
