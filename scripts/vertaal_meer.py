@@ -220,3 +220,12 @@ ZINNEN.update({
     "Season ticket holders – online": ("Abonados – solo online", "Dauerkarteninhaber – nur online"),
     "General sale – online": ("Venta general – solo online", "Freier Verkauf – nur online"),
 })
+
+ZINNEN.update({
+    "Milan Club members": ("Socios del Milan Club", "Milan-Club-Mitglieder"),
+    "Islanders members": ("Socios Islanders", "Islanders-Mitglieder"),
+    "InViola Premium Card holders": ("Titulares de la InViola Premium Card", "Inhaber der InViola Premium Card"),
+    "Early general sale": ("Venta general anticipada", "Vorgezogener freier Verkauf"),
+    "Early general sale (Euro Pack holders)": ("Venta general anticipada (titulares del Euro Pack)", "Vorgezogener freier Verkauf (Euro-Pack-Inhaber)"),
+    "Early general sale (buyers of an earlier match)": ("Venta general anticipada (compradores de un partido anterior)", "Vorgezogener freier Verkauf (Käufer eines früheren Spiels)"),
+})
