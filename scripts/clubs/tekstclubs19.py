@@ -523,13 +523,78 @@ def _inter_vrij(blok, aftrap):
     return uit
 
 
+# --- Inter, Italiaanse berichten (soms staat een bericht alleen op inter.it/it): 'Biglietti Inter - Juventus', 'domenica 10 gennaio alle 20:45'
+IT_MAANDEN = {"gennaio": 1, "febbraio": 2, "marzo": 3, "aprile": 4, "maggio": 5, "giugno": 6, "luglio": 7, "agosto": 8,
+              "settembre": 9, "ottobre": 10, "novembre": 11, "dicembre": 12}
+IT_MND = "|".join(IT_MAANDEN)
+IT_TITEL = re.compile(r"^\s*Biglietti\s+(?:Supercoppa\s+)?Inter\s*[-–]\s*([^\n]+?)(?:\s+in vendita)?\s*$", re.I | re.M)
+IT_AF = re.compile(r"(?:luned[iì]|marted[iì]|mercoled[iì]|gioved[iì]|venerd[iì]|sabato|domenica)\s+(\d{1,2})\s+(" + IT_MND + r")(?:\s+(\d{4}))?\s+alle\s+(?:ore\s+)?(\d{1,2})[:.](\d{2})", re.I)
+IT_VRIJ_OPEN = re.compile(r"(?:ora\s+)?[èe]\s+aperta\s+la\s+vendita\s+libera", re.I)
+IT_VRIJ_START = re.compile(r"vendita\s+libera[^.]{0,200}?(\d{1,2})\s+(" + IT_MND + r")[^.]{0,40}?(?:ore\s+)?(\d{1,2})[:.](\d{2})", re.I)
+
+
+def parse_inter_it(tekst, club="inter", bron=""):
+    tekst = re.sub(r"[ \t\xa0]+", " ", tekst).split("Notizie correlate")[0]
+    k = IT_TITEL.search(tekst)
+    a = IT_AF.search(tekst)
+    if not k or not a:
+        return None
+    d, mnd, jr, h, mi = int(a.group(1)), IT_MAANDEN[a.group(2).lower()], a.group(3), int(a.group(4)), int(a.group(5))
+    if jr:
+        aftrap = f"{int(jr):04d}-{mnd:02d}-{d:02d}T{h:02d}:{mi:02d}"
+    else:
+        dt = t.jaar_voor_dag(d, mnd, h, mi)
+        aftrap = t.tekst_fmt(dt) if dt else None
+    if not aftrap or not _toekomst(aftrap):
+        return None
+    kop = tekst[:1500].lower()
+    comp = "Supercoppa" if "supercoppa" in kop else ("Champions League" if "champions league" in kop else ("Coppa Italia" if "coppa italia" in kop else "Serie A"))
+    noot = MAX4 if re.search(r"fino a un massimo di\s+(?:4|quattro)\s+biglietti", tekst, re.I) else ""
+    fases, nu = [], False
+    v = IT_VRIJ_START.search(tekst)
+    if v and not IT_VRIJ_OPEN.search(tekst):
+        start = _fmt(v.group(1), _it_naar_en(v.group(2)), v.group(3), v.group(4), None, aftrap)
+        if start:
+            fases.append(["vrij", start, "Vrije verkoop"])
+    if IT_VRIJ_OPEN.search(tekst):
+        nu = True
+        noot = ("Kaarten zijn te koop (startmoment niet vermeld). " + noot).strip()
+    if not fases and not nu:
+        return None
+    return wedstrijd(club, naam(k.group(1)), comp, aftrap, fases=fases, nu=nu, noot=noot, bron=bron)
+
+
+def _it_naar_en(maand):
+    nr = IT_MAANDEN[maand.lower()]
+    return [m for m, n in EN_MAAND.items() if n == nr][0].capitalize()
+
+
+INTER_EXTRA = ["https://www.inter.it/it/notizie/biglietti-inter-juventus-serie-a-2026-27"]
+
+
 def haal_inter_artikelen():
     testmap = os.environ.get("INTER_DETAIL_MAP", "")
     uit = []
-    for adres, tekst in t.haal_paginas("https://www.inter.it/en/news", r"/en/news/tickets-[a-z0-9-]+$", 12, testmap):
-        w = parse_inter_artikel(tekst, "inter", adres)
-        if w:
+
+    def toevoegen(w):
+        if w and not any(x["tegen"] == w["tegen"] and x["aftrap"] == w["aftrap"] for x in uit):
             uit.append(w)
+
+    for adres, tekst in t.haal_paginas("https://www.inter.it/en/news", r"/en/news/tickets-[a-z0-9-]+$", 12, testmap):
+        toevoegen(parse_inter_artikel(tekst, "inter", adres) or parse_inter_it(tekst, "inter", adres))
+    if testmap:
+        return uit
+    # Italiaanse berichten: het overzicht en een paar bekende berichten
+    try:
+        for adres, tekst in t.haal_paginas("https://www.inter.it/it/notizie", r"/it/notizie/biglietti-[a-z0-9-]+$", 12, ""):
+            toevoegen(parse_inter_it(tekst, "inter", adres))
+    except Exception as fout:  # noqa: BLE001
+        print(f"[inter] Italiaanse nieuwslijst niet gelezen: {str(fout).splitlines()[0][:100]}")
+    for adres in INTER_EXTRA:
+        try:
+            toevoegen(parse_inter_it(t.haal_tekst(adres), "inter", adres))
+        except Exception as fout:  # noqa: BLE001
+            print(f"[inter] bericht niet gelezen ({adres}): {str(fout).splitlines()[0][:100]}")
     return uit
 
 
