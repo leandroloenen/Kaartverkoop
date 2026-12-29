@@ -345,3 +345,13 @@ ZINNEN.update({
     "Vielfahrer (veel uitwedstrijden)": "Frequent attendees (Vielfahrer)",
     "Fans met 4+ thuiswedstrijden in 2 seizoenen": "Fans who attended 4+ different home matches in the last 2 seasons",
 })
+
+ZINNEN.update({
+    "WII Kings-leden": "WII Kings members",
+})
+
+ZINNEN.update({
+    "Nu in de verkoop: vrije verkoop, geen seizoenkaart of clubkaart nodig.": "On sale now: open sale, no season ticket or club card required.",
+})
+REGELS.append((r"^Nu in de verkoop: seizoenkaart of clubkaart verplicht \(max\. (\d+) kaarten per seizoenkaart, max\. (\d+) per clubkaart\)\.$",
+               r"On sale now: season ticket or club card required (max. \1 tickets per season ticket, max. \2 per club card)."))
