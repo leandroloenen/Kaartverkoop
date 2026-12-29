@@ -149,19 +149,31 @@ def parse_schalke(tekst, bron=""):
     tekst = _schoon(tekst)
     fases = []
     for z in _zinnen(tekst):
-        if re.search(r"Behinderung|Familienblock|Spieltagsprogramm", z):
+        if re.search(r"Behinderung|Familienblock|Spieltagsprogramm|Rollstuhl|Schwerbehinder|Gäste", z):
             continue
-        if re.search(r"Mitglieder-Vorverkauf beginnt", z):
+        if re.search(r"Mitglieder", z) and re.search(r"Vorverkauf|Verkauf", z) and re.search(r"beginn|start|ab |ab\b", z, re.I):
             m = _eerste_moment(z)
             if m:
-                fases.append(["lid", m, "Leden (Mitglieder)"])
+                f = ["lid", m, "Leden (Mitglieder)"]
+                if f not in fases:
+                    fases.append(f)
     if not fases:
         return []
-    uit = []
-    for m in re.finditer(r"(?:mit dem|mit den|gegen den|gegen die|und den|und dem|den|dem)\s+([^()]+?)\s*\(\s*(?:" + DAG + r"),\s*(\d{1,2})\.\s*(" + MND + r"),\s*(\d{1,2})[.:](\d{2})\s*Uhr\)", tekst, re.I):
-        dat = _dat(int(m.group(2)), MAANDEN[m.group(3).lower()])
-        if dat:
-            uit.append({"tegen": m.group(1).strip(), "aftrap": _moment(dat, m.group(4), m.group(5)), "bereik": None, "fases": fases, "bron": bron})
+    uit, gezien = [], set()
+    DT = r"(?:" + DAG + r"),?\s*(\d{1,2})\.\s*(" + MND + r"),?\s*(?:um\s*)?(\d{1,2})[.:](\d{2})\s*Uhr"
+    voorbeelden = [(m.group(1), m.group(2), m.group(3), m.group(4), m.group(5)) for m in re.finditer(
+        r"(?:mit dem|mit den|gegen den|gegen die|und den|und dem|den|dem)?\s*([A-ZÄÖÜ0-9][^()\n:]{2,45}?)\s*\(\s*" + DT + r"\s*\)", tekst, re.I)]
+    voorbeelden += [(m.group(5).strip(), m.group(1), m.group(2), m.group(3), m.group(4)) for m in re.finditer(
+        DT + r"\s*[:–-]\s*([A-ZÄÖÜ0-9][^\n(]{2,40})", tekst, re.I)]
+    for tegen, d, mnd, h, mi in voorbeelden:
+        tegen = re.sub(r"^.*\b(?:mit dem|mit den|gegen den|gegen die|gegen das|und den|und dem|und|den|dem|die|das|Duell|Partie)\s+", "", tegen.strip(), flags=re.I)
+        if re.search(r"(?:^|\s)(?:FC Schalke 04|Schalke|S04)$", tegen, re.I):
+            continue
+        dat = _dat(int(d), MAANDEN[mnd.lower()])
+        if not dat or (tegen, dat) in gezien:
+            continue
+        gezien.add((tegen, dat))
+        uit.append({"tegen": tegen, "aftrap": _moment(dat, h, mi), "bereik": None, "fases": fases, "bron": bron})
     return uit
 
 
@@ -245,9 +257,12 @@ def verrijk_duits(wedstrijden, artikelen_per_club=None):
             continue
         artikelen = artikelen_per_club[sleutel] if artikelen_per_club is not None else lees_artikelen(sleutel)
         gelezen = 0
+        leeg = []
         for adres, tekst in artikelen:
             resultaten = PARSERS[sleutel](tekst, adres)
             if not resultaten:
+                if adres.rstrip("/") in [x.rstrip("/") for x in CLUBS[sleutel]["extra"]]:
+                    leeg.append((adres, tekst))
                 continue
             gelezen += 1
             for res in resultaten:
@@ -259,6 +274,11 @@ def verrijk_duits(wedstrijden, artikelen_per_club=None):
                 aantal += 1
                 print(f"[{sleutel}] verkoopinfo uit nieuwsbericht: {w['tegen']} {w['aftrap'][:10]}")
         print(f"    info ({sleutel}): {len(artikelen)} bericht(en) gelezen, {gelezen} met verkoopinfo")
+        if leeg and gelezen < len(artikelen):   # vaste artikelen waar niets uit kwam: bewaar de tekst om te zien waarom
+            try:
+                t.bewaar_detail(f"duits-{sleutel}-leeg", "\n\n=====\n\n".join(f"ADRES: {a}\n{x[:6000]}" for a, x in leeg[:3]))
+            except Exception:  # noqa: BLE001
+                pass
         if not gelezen:
             try:   # bewaar de eerste berichten, zodat we kunnen zien waarom er niets uit kwam (scripts/diagnose/duits-<club>.txt)
                 t.bewaar_detail(f"duits-{sleutel}", "\n\n=====\n\n".join(f"ADRES: {a}\n{x[:6000]}" for a, x in artikelen[:4]))
