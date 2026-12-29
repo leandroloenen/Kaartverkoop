@@ -185,7 +185,7 @@ PAYMENT
 hoofdpagina: 302 https://www.bayer04.de/en-us/shop/tickets/home-matches server=- cf-ray=nee inhoud=text/html
 eindadres: https://www.bayer04.de/en-us/shop/tickets/home-matches
 titel: Home matches | Bayer 04 Leverkusen Fanshop | Bayer 04 Leverkusen Fanshop
-lengte html: 160647 tekens; frames: 1
+lengte html: 160717 tekens; frames: 1
 xhr/fetch: 200 POST https://www.bayer04.de/shop/api/v1/cart-pimcore (application/json)
 xhr/fetch: 200 GET https://werkself-web-api-prod-cached.b04itpg.de/api/metadata/menu/shop (application/json; charset=utf-)
 xhr/fetch: 200 GET https://www.bayer04.de/en-us/shop/user (application/json)

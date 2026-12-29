@@ -3,7 +3,7 @@
   "fouten_op_rij": 0,
   "laatste_fout": "",
   "laatste_ok": "2026-12-17",
-  "leeg_op_rij": 14,
+  "leeg_op_rij": 15,
   "max_n": 1,
   "n": 0
  },
@@ -59,7 +59,7 @@
   "fouten_op_rij": 0,
   "laatste_fout": "",
   "laatste_ok": "",
-  "leeg_op_rij": 17,
+  "leeg_op_rij": 18,
   "max_n": 0,
   "n": 0
  },
@@ -123,7 +123,7 @@
   "fouten_op_rij": 0,
   "laatste_fout": "",
   "laatste_ok": "",
-  "leeg_op_rij": 19,
+  "leeg_op_rij": 20,
   "max_n": 0,
   "n": 0
  },
@@ -339,7 +339,7 @@
   "fouten_op_rij": 0,
   "laatste_fout": "",
   "laatste_ok": "",
-  "leeg_op_rij": 35,
+  "leeg_op_rij": 36,
   "max_n": 0,
   "n": 0
  },
@@ -355,7 +355,7 @@
   "fouten_op_rij": 0,
   "laatste_fout": "",
   "laatste_ok": "",
-  "leeg_op_rij": 35,
+  "leeg_op_rij": 36,
   "max_n": 0,
   "n": 0
  },
@@ -403,7 +403,7 @@
   "fouten_op_rij": 0,
   "laatste_fout": "",
   "laatste_ok": "2026-12-16",
-  "leeg_op_rij": 17,
+  "leeg_op_rij": 18,
   "max_n": 13,
   "n": 0
  },
@@ -523,7 +523,7 @@
   "fouten_op_rij": 0,
   "laatste_fout": "",
   "laatste_ok": "2026-12-19",
-  "leeg_op_rij": 11,
+  "leeg_op_rij": 12,
   "max_n": 3,
   "n": 0
  },
@@ -531,7 +531,7 @@
   "fouten_op_rij": 0,
   "laatste_fout": "",
   "laatste_ok": "2026-12-17",
-  "leeg_op_rij": 14,
+  "leeg_op_rij": 15,
   "max_n": 2,
   "n": 0
  },
@@ -619,7 +619,7 @@
   "fouten_op_rij": 0,
   "laatste_fout": "",
   "laatste_ok": "2026-12-18",
-  "leeg_op_rij": 13,
+  "leeg_op_rij": 14,
   "max_n": 1,
   "n": 0
  },
@@ -659,7 +659,7 @@
   "fouten_op_rij": 0,
   "laatste_fout": "",
   "laatste_ok": "2026-12-12",
-  "leeg_op_rij": 24,
+  "leeg_op_rij": 25,
   "max_n": 1,
   "n": 0
  },
@@ -669,7 +669,7 @@
   "laatste_ok": "2026-12-29",
   "leeg_op_rij": 0,
   "max_n": 15,
-  "n": 6
+  "n": 13
  },
  "schalke": {
   "fouten_op_rij": 0,
@@ -691,7 +691,7 @@
   "fouten_op_rij": 0,
   "laatste_fout": "",
   "laatste_ok": "2026-12-20",
-  "leeg_op_rij": 10,
+  "leeg_op_rij": 11,
   "max_n": 3,
   "n": 0
  },
@@ -723,7 +723,7 @@
   "fouten_op_rij": 0,
   "laatste_fout": "",
   "laatste_ok": "",
-  "leeg_op_rij": 35,
+  "leeg_op_rij": 36,
   "max_n": 0,
   "n": 0
  },
@@ -795,7 +795,7 @@
   "fouten_op_rij": 0,
   "laatste_fout": "",
   "laatste_ok": "",
-  "leeg_op_rij": 35,
+  "leeg_op_rij": 36,
   "max_n": 0,
   "n": 0
  },
@@ -803,7 +803,7 @@
   "fouten_op_rij": 0,
   "laatste_fout": "",
   "laatste_ok": "",
-  "leeg_op_rij": 35,
+  "leeg_op_rij": 36,
   "max_n": 0,
   "n": 0
  },
@@ -819,7 +819,7 @@
   "fouten_op_rij": 0,
   "laatste_fout": "",
   "laatste_ok": "2026-12-19",
-  "leeg_op_rij": 11,
+  "leeg_op_rij": 12,
   "max_n": 1,
   "n": 0
  },
@@ -883,7 +883,7 @@
   "fouten_op_rij": 0,
   "laatste_fout": "",
   "laatste_ok": "2026-12-26",
-  "leeg_op_rij": 4,
+  "leeg_op_rij": 5,
   "max_n": 1,
   "n": 0
  },
@@ -899,7 +899,7 @@
   "fouten_op_rij": 0,
   "laatste_fout": "",
   "laatste_ok": "2026-12-19",
-  "leeg_op_rij": 11,
+  "leeg_op_rij": 12,
   "max_n": 2,
   "n": 0
  },
@@ -915,7 +915,7 @@
   "fouten_op_rij": 0,
   "laatste_fout": "",
   "laatste_ok": "2026-12-18",
-  "leeg_op_rij": 12,
+  "leeg_op_rij": 13,
   "max_n": 1,
   "n": 0
  }

@@ -2209,7 +2209,7 @@
    "fases": [],
    "nu": true,
    "info": false,
-   "noot": "Nu in de verkoop; startmoment onbekend.",
+   "noot": "Nu in de verkoop: vrije verkoop, geen seizoenkaart of clubkaart nodig.",
    "bron": "",
    "auto": true,
    "eerst_nu": "2026-12-18"
@@ -2319,11 +2319,27 @@
    "tegen": "Ajax",
    "comp": "Eredivisie",
    "aftrap": "2027-01-09T20:00",
-   "fases": [],
+   "fases": [
+    [
+     "seizoen",
+     "2026-12-07T13:00",
+     "Seizoenkaarthouders"
+    ],
+    [
+     "clubkaart",
+     "2026-12-14T13:00",
+     "Clubkaarthouders"
+    ],
+    [
+     "lid",
+     "2026-12-14T13:00",
+     "WII Kings-leden"
+    ]
+   ],
    "nu": true,
    "info": false,
-   "noot": "Nu in de verkoop; startmoment onbekend.",
-   "bron": "",
+   "noot": "",
+   "bron": "https://ticketshop.willem-ii.nl/verkoop/Willem-II---Ajax-VriendenLoterij-Eredivisie",
    "auto": true,
    "eerst_nu": "2026-12-07"
   },
@@ -2332,10 +2348,26 @@
    "tegen": "PSV",
    "comp": "Eredivisie",
    "aftrap": "2027-01-30T20:00",
-   "fases": [],
+   "fases": [
+    [
+     "seizoen",
+     "2026-12-07T13:00",
+     "Seizoenkaarthouders"
+    ],
+    [
+     "clubkaart",
+     "2026-12-14T13:00",
+     "Clubkaarthouders"
+    ],
+    [
+     "lid",
+     "2026-12-14T13:00",
+     "WII Kings-leden"
+    ]
+   ],
    "nu": true,
    "info": false,
-   "noot": "Nu in de verkoop; startmoment onbekend.",
+   "noot": "",
    "bron": "",
    "auto": true,
    "eerst_nu": "2026-12-07"
@@ -4114,7 +4146,7 @@
    "fases": [],
    "nu": true,
    "info": false,
-   "noot": "Alle leden (Premium, Matchday, Junior); 1 ticket per lid. Verkoop is open (startmoment niet getoond).",
+   "noot": "Verkoop is open (startmoment niet getoond).",
    "bron": "https://www.mancity.com/tickets/mens",
    "auto": true,
    "eerst_nu": "2026-12-14"
@@ -4127,7 +4159,7 @@
    "fases": [],
    "nu": true,
    "info": false,
-   "noot": "Leden en seizoenkaarthouders; max. 4 tickets (seizoenkaarthouders +3). Verkoop is open (startmoment niet getoond).",
+   "noot": "Verkoop is open (startmoment niet getoond).",
    "bron": "https://www.mancity.com/tickets/mens",
    "auto": true
   },
@@ -4152,7 +4184,7 @@
    "fases": [],
    "nu": true,
    "info": false,
-   "noot": "Alleen voor leden die de afgelopen 2 seizoenen 3+ Premier League-wedstrijden in het Etihad kochten; 1 ticket per lid. Verkoop is open (startmoment niet getoond).",
+   "noot": "Verkoop is open (startmoment niet getoond).",
    "bron": "https://www.mancity.com/tickets/mens",
    "auto": true,
    "eerst_nu": "2026-11-19"
@@ -4165,7 +4197,7 @@
    "fases": [],
    "nu": false,
    "info": true,
-   "noot": "Leden en seizoenkaarthouders; max. 4 tickets (seizoenkaarthouders +3). Alleen hospitality in de verkoop; gewone kaarten nog niet.",
+   "noot": "Alleen hospitality in de verkoop; gewone kaarten nog niet.",
    "bron": "https://www.mancity.com/tickets/mens",
    "auto": true
   },
@@ -4177,7 +4209,7 @@
    "fases": [],
    "nu": true,
    "info": false,
-   "noot": "Alle leden (Premium, Matchday, Junior); 1 ticket per lid. Verkoop is open (startmoment niet getoond).",
+   "noot": "Verkoop is open (startmoment niet getoond).",
    "bron": "https://www.mancity.com/tickets/mens",
    "auto": true
   },
@@ -4189,7 +4221,7 @@
    "fases": [],
    "nu": true,
    "info": false,
-   "noot": "Leden en seizoenkaarthouders; max. 4 tickets (seizoenkaarthouders +3). Verkoop is open (startmoment niet getoond).",
+   "noot": "Verkoop is open (startmoment niet getoond).",
    "bron": "https://www.mancity.com/tickets/mens",
    "auto": true
   },
@@ -4201,7 +4233,7 @@
    "fases": [],
    "nu": false,
    "info": true,
-   "noot": "Alleen voor leden die de afgelopen 2 seizoenen 3+ Premier League-wedstrijden in het Etihad kochten; 1 ticket per lid. Alleen hospitality in de verkoop; gewone kaarten nog niet.",
+   "noot": "Alleen hospitality in de verkoop; gewone kaarten nog niet.",
    "bron": "https://www.mancity.com/tickets/mens",
    "auto": true
   },
@@ -4213,7 +4245,7 @@
    "fases": [],
    "nu": false,
    "info": true,
-   "noot": "Leden en seizoenkaarthouders; max. 4 tickets (seizoenkaarthouders +3). Alleen hospitality in de verkoop; gewone kaarten nog niet.",
+   "noot": "Alleen hospitality in de verkoop; gewone kaarten nog niet.",
    "bron": "https://www.mancity.com/tickets/mens",
    "auto": true
   },
@@ -4225,7 +4257,7 @@
    "fases": [],
    "nu": false,
    "info": true,
-   "noot": "Leden en seizoenkaarthouders; max. 4 tickets (seizoenkaarthouders +3). Alleen hospitality in de verkoop; gewone kaarten nog niet.",
+   "noot": "Alleen hospitality in de verkoop; gewone kaarten nog niet.",
    "bron": "https://www.mancity.com/tickets/mens",
    "auto": true
   },
@@ -4237,7 +4269,7 @@
    "fases": [],
    "nu": false,
    "info": true,
-   "noot": "Alleen voor leden die de afgelopen 2 seizoenen 3+ Premier League-wedstrijden in het Etihad kochten; 1 ticket per lid. Alleen hospitality in de verkoop; gewone kaarten nog niet.",
+   "noot": "Alleen hospitality in de verkoop; gewone kaarten nog niet.",
    "bron": "https://www.mancity.com/tickets/mens",
    "auto": true
   },
@@ -4249,7 +4281,7 @@
    "fases": [],
    "nu": false,
    "info": true,
-   "noot": "Alle leden (Premium, Matchday, Junior); 1 ticket per lid. Alleen hospitality in de verkoop; gewone kaarten nog niet.",
+   "noot": "Alleen hospitality in de verkoop; gewone kaarten nog niet.",
    "bron": "https://www.mancity.com/tickets/mens",
    "auto": true
   },
@@ -4858,10 +4890,10 @@
      "Vrije verkoop"
     ]
    ],
-   "nu": false,
+   "nu": true,
    "info": false,
-   "noot": "",
-   "bron": "https://profis.eintracht.de/news/heimtickets-eintracht-frankfurt-gegen-1-fc-union-berlin-1-fsv-mainz-05-und-rb-leipzig-2026-27-180489/",
+   "noot": "Verkoop is open (startmoment niet getoond).",
+   "bron": "https://stores.eintracht.de/tickets/profis/",
    "auto": true,
    "eerst_nu": "2026-12-18"
   },
@@ -4882,10 +4914,10 @@
      "Vrije verkoop"
     ]
    ],
-   "nu": false,
+   "nu": true,
    "info": false,
-   "noot": "",
-   "bron": "https://profis.eintracht.de/news/heimtickets-gegen-dortmund-paderborn-und-stuttgart-bundesliga-2026-27-180701/",
+   "noot": "Verkoop is open (startmoment niet getoond).",
+   "bron": "https://stores.eintracht.de/tickets/profis/",
    "auto": true,
    "eerst_nu": "2026-12-04"
   },
@@ -4906,10 +4938,10 @@
      "Vrije verkoop"
     ]
    ],
-   "nu": false,
+   "nu": true,
    "info": false,
-   "noot": "",
-   "bron": "https://profis.eintracht.de/news/heimtickets-gegen-dortmund-paderborn-und-stuttgart-bundesliga-2026-27-180701/",
+   "noot": "Verkoop is open (startmoment niet getoond).",
+   "bron": "https://stores.eintracht.de/tickets/profis/",
    "auto": true,
    "eerst_nu": "2026-12-04"
   },
@@ -4930,10 +4962,10 @@
      "Vrije verkoop"
     ]
    ],
-   "nu": false,
+   "nu": true,
    "info": false,
-   "noot": "",
-   "bron": "https://profis.eintracht.de/news/heimtickets-gegen-dortmund-paderborn-und-stuttgart-bundesliga-2026-27-180701/",
+   "noot": "Verkoop is open (startmoment niet getoond).",
+   "bron": "https://stores.eintracht.de/tickets/profis/",
    "auto": true,
    "eerst_nu": "2026-12-04"
   },
@@ -4954,10 +4986,10 @@
      "Vrije verkoop"
     ]
    ],
-   "nu": false,
+   "nu": true,
    "info": false,
-   "noot": "",
-   "bron": "https://profis.eintracht.de/news/heimtickets-gegen-moenchengladbach-leverkusen-und-elversberg-180794/",
+   "noot": "Verkoop is open (startmoment niet getoond).",
+   "bron": "https://stores.eintracht.de/tickets/profis/",
    "auto": true,
    "eerst_nu": "2026-12-18"
   },
@@ -4978,10 +5010,10 @@
      "Vrije verkoop"
     ]
    ],
-   "nu": false,
+   "nu": true,
    "info": false,
-   "noot": "",
-   "bron": "https://profis.eintracht.de/news/heimtickets-gegen-moenchengladbach-leverkusen-und-elversberg-180794/",
+   "noot": "Verkoop is open (startmoment niet getoond).",
+   "bron": "https://stores.eintracht.de/tickets/profis/",
    "auto": true,
    "eerst_nu": "2026-12-18"
   },
@@ -5002,10 +5034,10 @@
      "Vrije verkoop"
     ]
    ],
-   "nu": false,
+   "nu": true,
    "info": false,
-   "noot": "",
-   "bron": "https://profis.eintracht.de/news/heimtickets-gegen-moenchengladbach-leverkusen-und-elversberg-180794/",
+   "noot": "Verkoop is open (startmoment niet getoond).",
+   "bron": "https://stores.eintracht.de/tickets/profis/",
    "auto": true,
    "eerst_nu": "2026-12-18"
   },
@@ -5546,9 +5578,9 @@
     ]
    ],
    "nu": false,
-   "info": false,
-   "noot": "",
-   "bron": "https://www.veneziafc.it/news/serie-a-enilive-26-27-la-prevendita-per-venezia-roma",
+   "info": true,
+   "noot": "Verkoopmomenten nog niet bekendgemaakt.",
+   "bron": "https://en.veneziafc.it/tickets/biglietteria",
    "auto": true
   },
   {
@@ -5667,21 +5699,6 @@
    "fases": [
     [
      "seizoen",
-     "2026-12-21T11:00",
-     "Seizoenkaarthouders"
-    ],
-    [
-     "seizoen",
-     "2026-12-23T11:00",
-     "Seizoenkaarthouders"
-    ],
-    [
-     "vrij",
-     "2026-12-28T11:00",
-     "Vrije verkoop"
-    ],
-    [
-     "seizoen",
      "2026-12-31T11:00",
      "Seizoenkaarthouders"
     ],
@@ -5692,9 +5709,9 @@
     ]
    ],
    "nu": false,
-   "info": false,
-   "noot": "",
-   "bron": "https://www.parmacalcio1913.com/tickets/",
+   "info": true,
+   "noot": "Verkoopmomenten nog niet bekendgemaakt.",
+   "bron": "https://www.parmacalcio1913.com/en/tickets/",
    "auto": true
   },
   {
@@ -5761,9 +5778,9 @@
     ]
    ],
    "nu": false,
-   "info": false,
-   "noot": "",
-   "bron": "https://www.atalanta.it/news/atalanta-como-info-biglietti-serie-a-enilive-2026-27-md18",
+   "info": true,
+   "noot": "Verkoopmomenten nog niet bekendgemaakt.",
+   "bron": "https://en.atalanta.it/ticket",
    "auto": true
   },
   {
@@ -5924,6 +5941,93 @@
   },
   {
    "club": "roma",
+   "tegen": "Frosinone",
+   "comp": "Serie A",
+   "aftrap": "2027-01-02T18:00",
+   "fases": [],
+   "nu": true,
+   "info": false,
+   "noot": "Nu in de verkoop; startmoment onbekend.",
+   "bron": "https://www.asroma.com/en/tickets/men",
+   "auto": true,
+   "eerst_nu": "2026-12-01"
+  },
+  {
+   "club": "roma",
+   "tegen": "AC Milan",
+   "comp": "UEFA",
+   "aftrap": "2027-01-09T18:00",
+   "fases": [
+    [
+     "seizoen",
+     "2026-12-04T12:00",
+     "Seizoenkaarthouders"
+    ],
+    [
+     "vrij",
+     "2026-12-09T12:00",
+     "Vrije verkoop"
+    ]
+   ],
+   "nu": true,
+   "info": false,
+   "noot": "Nu in de verkoop; startmoment onbekend.",
+   "bron": "https://www.asroma.com/en/tickets/men",
+   "auto": true,
+   "eerst_nu": "2026-12-09"
+  },
+  {
+   "club": "roma",
+   "tegen": "Hellas Verona",
+   "comp": "UEFA",
+   "aftrap": "2027-01-12T21:00",
+   "fases": [],
+   "nu": true,
+   "info": false,
+   "noot": "Nu in de verkoop; startmoment onbekend.",
+   "bron": "https://www.asroma.com/en/tickets/men",
+   "auto": true,
+   "eerst_nu": "2026-12-01"
+  },
+  {
+   "club": "roma",
+   "tegen": "Udinese",
+   "comp": "Serie A",
+   "aftrap": "2027-01-23T20:45",
+   "fases": [],
+   "nu": true,
+   "info": false,
+   "noot": "Nu in de verkoop; startmoment onbekend.",
+   "bron": "https://www.asroma.com/en/tickets/men",
+   "auto": true,
+   "eerst_nu": "2026-12-18"
+  },
+  {
+   "club": "roma",
+   "tegen": "Lille",
+   "comp": "UEFA",
+   "aftrap": "2027-01-27T21:00",
+   "fases": [
+    [
+     "seizoen",
+     "2026-12-10T12:00",
+     "Seizoenkaarthouders"
+    ],
+    [
+     "vrij",
+     "2026-12-11T12:00",
+     "Vrije verkoop"
+    ]
+   ],
+   "nu": true,
+   "info": false,
+   "noot": "Nu in de verkoop; startmoment onbekend.",
+   "bron": "https://www.asroma.com/en/tickets/men",
+   "auto": true,
+   "eerst_nu": "2026-12-16"
+  },
+  {
+   "club": "roma",
    "tegen": "Torino",
    "comp": "Serie A",
    "aftrap": "2027-02-07",
@@ -5996,93 +6100,6 @@
   },
   {
    "club": "roma",
-   "tegen": "Frosinone",
-   "comp": "Serie A",
-   "aftrap": "2027-01-02T18:00",
-   "fases": [],
-   "nu": true,
-   "info": false,
-   "noot": "Nu in de verkoop; startmoment onbekend.",
-   "bron": "https://www.asroma.com/en/tickets/men",
-   "auto": true,
-   "eerst_nu": "2026-12-01"
-  },
-  {
-   "club": "roma",
-   "tegen": "AC Milan",
-   "comp": "UEFA",
-   "aftrap": "2027-01-09T18:00",
-   "fases": [
-    [
-     "seizoen",
-     "2026-12-04T12:00",
-     "Seizoenkaarthouders"
-    ],
-    [
-     "vrij",
-     "2026-12-09T12:00",
-     "Vrije verkoop"
-    ]
-   ],
-   "nu": false,
-   "info": false,
-   "noot": "",
-   "bron": "https://www.asroma.com/it/notizie/76313/roma-milan-il-4-dicembre-parte-la-vendita-dei-biglietti",
-   "auto": true,
-   "eerst_nu": "2026-12-09"
-  },
-  {
-   "club": "roma",
-   "tegen": "Hellas Verona",
-   "comp": "UEFA",
-   "aftrap": "2027-01-12T21:00",
-   "fases": [],
-   "nu": true,
-   "info": false,
-   "noot": "Nu in de verkoop; startmoment onbekend.",
-   "bron": "https://www.asroma.com/en/tickets/men",
-   "auto": true,
-   "eerst_nu": "2026-12-01"
-  },
-  {
-   "club": "roma",
-   "tegen": "Udinese",
-   "comp": "Serie A",
-   "aftrap": "2027-01-23T20:45",
-   "fases": [],
-   "nu": true,
-   "info": false,
-   "noot": "Nu in de verkoop; startmoment onbekend.",
-   "bron": "https://www.asroma.com/en/tickets/men",
-   "auto": true,
-   "eerst_nu": "2026-12-18"
-  },
-  {
-   "club": "roma",
-   "tegen": "Lille",
-   "comp": "UEFA",
-   "aftrap": "2027-01-27T21:00",
-   "fases": [
-    [
-     "seizoen",
-     "2026-12-10T12:00",
-     "Seizoenkaarthouders"
-    ],
-    [
-     "vrij",
-     "2026-12-11T12:00",
-     "Vrije verkoop"
-    ]
-   ],
-   "nu": false,
-   "info": false,
-   "noot": "",
-   "bron": "https://www.asroma.com/it/notizie/76356/roma-lille-dal-10-dicembre-in-vendita-i-biglietti-per-la-sfida-dellolimpico",
-   "auto": true,
-   "eerst_nu": "2026-12-16"
-  },
-  {
-   "club": "roma",
    "tegen": "Napoli",
    "comp": "Serie A",
    "aftrap": "2027-05-02",
@@ -6117,11 +6134,12 @@
      "Vrije verkoop"
     ]
    ],
-   "nu": false,
+   "nu": true,
    "info": false,
-   "noot": "",
-   "bron": "https://comofootball.com/como-1907-lecce-info-e-modalita-di-vendita/",
-   "auto": true
+   "noot": "Verkoop is open (startmoment niet getoond).",
+   "bron": "https://tickets.comofootball.com/",
+   "auto": true,
+   "eerst_nu": "2026-12-29"
   },
   {
    "club": "como",
@@ -6135,22 +6153,34 @@
      "Vrije verkoop"
     ]
    ],
-   "nu": false,
+   "nu": true,
    "info": false,
-   "noot": "Tot dat moment zijn alleen tickets met hospitality te koop.",
-   "bron": "https://comofootball.com/como-1907-lazio-info-e-modalita-di-vendita/",
-   "auto": true
+   "noot": "Verkoop is open (startmoment niet getoond).",
+   "bron": "https://tickets.comofootball.com/",
+   "auto": true,
+   "eerst_nu": "2026-12-29"
   },
   {
    "club": "como",
    "tegen": "Paris Saint-Germain",
    "comp": "Champions League",
    "aftrap": "2027-01-20T21:00",
-   "fases": [],
-   "nu": true,
+   "fases": [
+    [
+     "seizoen",
+     "2026-12-30T15:00",
+     "Seizoenkaarthouders"
+    ],
+    [
+     "vrij",
+     "2027-01-07T15:00",
+     "Vrije verkoop"
+    ]
+   ],
+   "nu": false,
    "info": false,
-   "noot": "Verkoop is open (startmoment niet getoond).",
-   "bron": "https://tickets.comofootball.com/",
+   "noot": "",
+   "bron": "https://comofootball.com/uefa-champions-league-como-1907-vs-paris-saint-germain-prima-fase-di-vendita/",
    "auto": true
   },
   {
@@ -6326,10 +6356,10 @@
      "Vrije verkoop"
     ]
    ],
-   "nu": false,
+   "nu": true,
    "info": false,
-   "noot": "",
-   "bron": "https://cagliaricalcio.com/news/cagliari-genoa-i-biglietti-due-fasi-di-vendita/",
+   "noot": "Kaartverkoop is open (startmoment niet vermeld).",
+   "bron": "https://cagliaricalcio.com/en/tickets/",
    "auto": true,
    "eerst_nu": "2026-12-28"
   },
@@ -7190,9 +7220,9 @@
     ]
    ],
    "nu": false,
-   "info": false,
+   "info": true,
    "noot": "",
-   "bron": "https://fc.de/aktuelles/news/rueckrunden-vvk-early-bird-fuer-fc-mitglieder-startet-am-freitag",
+   "bron": "https://fc.de/mannschaften/maenner/spielplan",
    "auto": true
   },
   {
@@ -7213,9 +7243,9 @@
     ]
    ],
    "nu": false,
-   "info": false,
+   "info": true,
    "noot": "",
-   "bron": "https://fc.de/aktuelles/news/rueckrunden-vvk-early-bird-fuer-fc-mitglieder-startet-am-freitag",
+   "bron": "https://fc.de/mannschaften/maenner/spielplan",
    "auto": true
   },
   {
@@ -7236,9 +7266,9 @@
     ]
    ],
    "nu": false,
-   "info": false,
-   "noot": "",
-   "bron": "https://fc.de/aktuelles/news/rueckrunden-vvk-early-bird-fuer-fc-mitglieder-startet-am-freitag",
+   "info": true,
+   "noot": "Dag en tijd van de wedstrijd zijn nog niet bekend.",
+   "bron": "https://fc.de/mannschaften/maenner/spielplan",
    "auto": true
   },
   {
@@ -7259,9 +7289,9 @@
     ]
    ],
    "nu": false,
-   "info": false,
-   "noot": "",
-   "bron": "https://fc.de/aktuelles/news/rueckrunden-vvk-early-bird-fuer-fc-mitglieder-startet-am-freitag",
+   "info": true,
+   "noot": "Dag en tijd van de wedstrijd zijn nog niet bekend.",
+   "bron": "https://fc.de/mannschaften/maenner/spielplan",
    "auto": true
   },
   {
@@ -7282,9 +7312,9 @@
     ]
    ],
    "nu": false,
-   "info": false,
-   "noot": "",
-   "bron": "https://fc.de/aktuelles/news/rueckrunden-vvk-early-bird-fuer-fc-mitglieder-startet-am-freitag",
+   "info": true,
+   "noot": "Dag en tijd van de wedstrijd zijn nog niet bekend.",
+   "bron": "https://fc.de/mannschaften/maenner/spielplan",
    "auto": true
   },
   {
@@ -7305,9 +7335,9 @@
     ]
    ],
    "nu": false,
-   "info": false,
-   "noot": "",
-   "bron": "https://fc.de/aktuelles/news/rueckrunden-vvk-early-bird-fuer-fc-mitglieder-startet-am-freitag",
+   "info": true,
+   "noot": "Dag en tijd van de wedstrijd zijn nog niet bekend.",
+   "bron": "https://fc.de/mannschaften/maenner/spielplan",
    "auto": true
   },
   {
@@ -7328,9 +7358,9 @@
     ]
    ],
    "nu": false,
-   "info": false,
-   "noot": "",
-   "bron": "https://fc.de/aktuelles/news/rueckrunden-vvk-early-bird-fuer-fc-mitglieder-startet-am-freitag",
+   "info": true,
+   "noot": "Dag en tijd van de wedstrijd zijn nog niet bekend.",
+   "bron": "https://fc.de/mannschaften/maenner/spielplan",
    "auto": true
   },
   {
@@ -7351,9 +7381,9 @@
     ]
    ],
    "nu": false,
-   "info": false,
+   "info": true,
    "noot": "",
-   "bron": "https://fc.de/aktuelles/news/rueckrunden-vvk-early-bird-fuer-fc-mitglieder-startet-am-freitag",
+   "bron": "https://fc.de/mannschaften/maenner/spielplan",
    "auto": true
   },
   {
@@ -9022,11 +9052,22 @@
    "tegen": "Troyes",
    "comp": "Coupe de France",
    "aftrap": "2027-01-09T18:00",
-   "fases": [],
-   "nu": true,
+   "fases": [
+    [
+     "seizoen",
+     "2026-12-22T15:00",
+     "Seizoenkaarthouders"
+    ],
+    [
+     "vrij",
+     "2026-12-23T15:00",
+     "Vrije verkoop"
+    ]
+   ],
+   "nu": false,
    "info": false,
-   "noot": "Verkoop is open (startmoment niet getoond).",
-   "bron": "https://billetterie.losc.fr/en/calendar",
+   "noot": "In de eerste verkoopfase zijn alleen plaatsen in niveau 0 beschikbaar.",
+   "bron": "https://www.losc.fr/actualites/2026-12-22/losc-estac-ouverture-de-la-billetterie-et-priorite-dachat-pour-les-abonnes",
    "auto": true,
    "eerst_nu": "2026-12-23"
   },
@@ -9159,7 +9200,7 @@
    "fases": [],
    "nu": true,
    "info": false,
-   "noot": "Verkoop is open (startmoment niet getoond).",
+   "noot": "Max. 4 tickets per bestelling. In de tribunes Honneurs, Secondes A, B, E en Pesages alleen voor abonnees en eerdere kopers.",
    "bron": "https://billetterie.asmonaco.com/en/matches",
    "auto": true
   },
@@ -9317,11 +9358,52 @@
    "tegen": "Cd Santa Clara",
    "comp": "Primeira Liga",
    "aftrap": "2027-01-02T21:30",
-   "fases": [],
+   "fases": [
+    [
+     "lid",
+     "2026-12-15T12:00",
+     "Early Lion: leden met 75+ jaar lidmaatschap"
+    ],
+    [
+     "lid",
+     "2026-12-15T12:00",
+     "Early Lion: Lion Seat-houders (zonder Gamebox)"
+    ],
+    [
+     "lid",
+     "2026-12-15T12:30",
+     "Early Lion: leden met 50–74 jaar lidmaatschap"
+    ],
+    [
+     "lid",
+     "2026-12-15T13:00",
+     "Early Lion: leden met 25–49 jaar lidmaatschap"
+    ],
+    [
+     "lid",
+     "2026-12-15T14:00",
+     "Early Lion: leden met 10–24 jaar lidmaatschap"
+    ],
+    [
+     "lid",
+     "2026-12-15T15:00",
+     "Early Lion: alle leden"
+    ],
+    [
+     "vrij",
+     "2026-12-16T12:00",
+     "Supporters (normale prijs)"
+    ],
+    [
+     "vrij",
+     "2026-12-18T12:00",
+     "Normale prijs voor leden en supporters"
+    ]
+   ],
    "nu": true,
    "info": false,
    "noot": "Verkoop is open (startmoment niet getoond).",
-   "bron": "https://tickets.sporting.pt/pt",
+   "bron": "https://sporting.pt/noticias/bilhetes-para-a-recepcao-ao-cd-santa-clara-com-desconto-ate-55-para-socios-em-ea",
    "auto": true,
    "eerst_nu": "2026-12-25"
   },
@@ -9337,9 +9419,49 @@
      "Early Lion: leden met korting (op volgorde van lidmaatschapsduur)"
     ],
     [
+     "lid",
+     "2026-12-28T12:00",
+     "Early Lion: leden met 75+ jaar lidmaatschap"
+    ],
+    [
+     "lid",
+     "2026-12-28T12:00",
+     "Early Lion: Lion Seat-houders (zonder Gamebox)"
+    ],
+    [
+     "lid",
+     "2026-12-28T12:30",
+     "Early Lion: leden met 50–74 jaar lidmaatschap"
+    ],
+    [
+     "lid",
+     "2026-12-28T13:00",
+     "Early Lion: leden met 25–49 jaar lidmaatschap"
+    ],
+    [
+     "lid",
+     "2026-12-28T14:00",
+     "Early Lion: leden met 10–24 jaar lidmaatschap"
+    ],
+    [
+     "lid",
+     "2026-12-28T15:00",
+     "Early Lion: alle leden"
+    ],
+    [
      "vrij",
      "2026-12-29T12:00",
      "Vrije verkoop (reguliere prijs)"
+    ],
+    [
+     "vrij",
+     "2026-12-29T12:00",
+     "Supporters (normale prijs)"
+    ],
+    [
+     "vrij",
+     "2026-12-31T12:00",
+     "Normale prijs voor leden en supporters"
     ]
    ],
    "nu": true,
@@ -9426,12 +9548,34 @@
    "tegen": "SL Benfica",
    "comp": "League Cup · Semifinals",
    "aftrap": "2027-01-05T21:15",
-   "fases": [],
-   "nu": false,
+   "fases": [
+    [
+     "lid",
+     "2026-12-29T11:00",
+     "Leden met minstens 22 bezochte wedstrijden"
+    ],
+    [
+     "lid",
+     "2026-12-29T13:00",
+     "Leden met minstens 16 bezochte wedstrijden"
+    ],
+    [
+     "lid",
+     "2026-12-29T15:00",
+     "Leden met minstens 13 bezochte wedstrijden"
+    ],
+    [
+     "lid",
+     "2026-12-29T17:00",
+     "Alle leden"
+    ]
+   ],
+   "nu": true,
    "info": false,
-   "noot": "",
-   "bron": "https://bilhetes.fcporto.pt/",
-   "auto": true
+   "noot": "Verkoop is open (startmoment niet getoond).",
+   "bron": "https://www.fcporto.pt/pt/noticias/20261228-pt-taca-da-liga-bilhetes-a-venda-para-o-fc-porto-benfica",
+   "auto": true,
+   "eerst_nu": "2026-12-29"
   },
   {
    "club": "porto",
@@ -13312,11 +13456,22 @@
    "tegen": "SC Paderborn",
    "comp": "Bundesliga",
    "aftrap": "2027-03-13",
-   "fases": [],
+   "fases": [
+    [
+     "lid",
+     "2026-12-03T10:00",
+     "Leden (Mitglieder)"
+    ],
+    [
+     "vrij",
+     "2026-12-04T10:00",
+     "Vrije verkoop"
+    ]
+   ],
    "nu": false,
-   "info": true,
-   "noot": "Verkoopinfo volgt: de club heeft de kaartverkoop voor deze wedstrijd nog niet bekendgemaakt. Aanvangstijd nog niet bevestigd.",
-   "bron": "",
+   "info": false,
+   "noot": "",
+   "bron": "https://profis.eintracht.de/news/heimtickets-gegen-dortmund-paderborn-und-stuttgart-bundesliga-2026-27-180701/",
    "fx": true
   },
   {
@@ -13395,27 +13550,11 @@
    "tegen": "ACF Fiorentina",
    "comp": "Serie A",
    "aftrap": "2027-01-05T20:45",
-   "fases": [
-    [
-     "seizoen",
-     "2026-11-20T15:00",
-     "Seizoenkaarthouders"
-    ],
-    [
-     "lid",
-     "2026-11-20T15:00",
-     "Milan Club-leden"
-    ],
-    [
-     "vrij",
-     "2026-11-23T15:00",
-     "Vrije verkoop"
-    ]
-   ],
-   "nu": false,
+   "fases": [],
+   "nu": true,
    "info": false,
-   "noot": "",
-   "bron": "https://www.acmilan.com/it/news/articoli/ticketing/2026-11-19/milan-fiorentina-primo-appuntamento-casalingo-del-2027",
+   "noot": "Kaarten zijn te koop (startmoment niet vermeld).",
+   "bron": "https://www.acmilan.com/it/news/articoli/ticketing/2026-12-04/biglietti-milan-fiorentina-l-ultima-del-2026",
    "fx": true
   },
   {
@@ -14737,6 +14876,42 @@
    "fx": true
   },
   {
+   "club": "cambuur",
+   "tegen": "ADO Den Haag",
+   "comp": "Eredivisie",
+   "aftrap": "2027-03-14T12:15",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Verkoopinfo volgt: de club heeft de kaartverkoop voor deze wedstrijd nog niet bekendgemaakt.",
+   "bron": "",
+   "fx": true
+  },
+  {
+   "club": "excelsior",
+   "tegen": "N.E.C.",
+   "comp": "Eredivisie",
+   "aftrap": "2027-03-14T14:30",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Verkoopinfo volgt: de club heeft de kaartverkoop voor deze wedstrijd nog niet bekendgemaakt.",
+   "bron": "",
+   "fx": true
+  },
+  {
+   "club": "az",
+   "tegen": "Sparta Rotterdam",
+   "comp": "Eredivisie",
+   "aftrap": "2027-03-14T14:30",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Verkoopinfo volgt: de club heeft de kaartverkoop voor deze wedstrijd nog niet bekendgemaakt.",
+   "bron": "",
+   "fx": true
+  },
+  {
    "club": "porto",
    "tegen": "Rio Ave",
    "comp": "Primeira Liga",
@@ -15645,6 +15820,12 @@
    "min": 31,
    "max": 42
   },
+  "como": {
+   "n": 2,
+   "mediaan": 12,
+   "min": 5,
+   "max": 12
+  },
   "cagliari": {
    "n": 1,
    "mediaan": 5,
@@ -15700,9 +15881,9 @@
    "max": 19
   },
   "porto": {
-   "n": 1,
+   "n": 2,
    "mediaan": 21,
-   "min": 21,
+   "min": 7,
    "max": 21
   },
   "anderlecht": {

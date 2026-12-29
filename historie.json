@@ -1680,7 +1680,7 @@
 "club": "como",
 "comp": "Serie A",
 "eerst_gezien": "2026-12-03",
-"eerst_nu": null,
+"eerst_nu": "2026-12-29",
 "fases": [
 [
 "vrij",
@@ -1695,7 +1695,7 @@
 "club": "como",
 "comp": "Serie A",
 "eerst_gezien": "2026-12-03",
-"eerst_nu": null,
+"eerst_nu": "2026-12-29",
 "fases": [
 [
 "vrij",
@@ -1711,7 +1711,18 @@
 "comp": "Champions League",
 "eerst_gezien": "2026-12-03",
 "eerst_nu": null,
-"fases": [],
+"fases": [
+[
+"seizoen",
+"2026-12-30T15:00",
+"Seizoenkaarthouders"
+],
+[
+"vrij",
+"2027-01-07T15:00",
+"Vrije verkoop"
+]
+],
 "tegen": "Paris Saint-Germain"
 },
 "como|2027-01-24|SSC Napoli": {
@@ -3316,6 +3327,26 @@
 ]
 ],
 "tegen": "SC Paderborn 07"
+},
+"frankfurt|2027-03-13|SC Paderborn": {
+"aftrap": "2027-03-13",
+"club": "frankfurt",
+"comp": "Bundesliga",
+"eerst_gezien": "2026-12-29",
+"eerst_nu": null,
+"fases": [
+[
+"lid",
+"2026-12-03T10:00",
+"Leden (Mitglieder)"
+],
+[
+"vrij",
+"2026-12-04T10:00",
+"Vrije verkoop"
+]
+],
+"tegen": "SC Paderborn"
 },
 "frankfurt|2027-04-02|VfB Stuttgart": {
 "aftrap": "2027-04-02",
@@ -5138,7 +5169,18 @@
 "comp": "Coupe de France",
 "eerst_gezien": "2026-12-23",
 "eerst_nu": "2026-12-23",
-"fases": [],
+"fases": [
+[
+"seizoen",
+"2026-12-22T15:00",
+"Seizoenkaarthouders"
+],
+[
+"vrij",
+"2026-12-23T15:00",
+"Vrije verkoop"
+]
+],
 "tegen": "Troyes"
 },
 "lille|2027-01-19|Slovan Bratislava": {
@@ -6384,6 +6426,36 @@
 "fases": [],
 "tegen": "National CD"
 },
+"porto|2027-01-05|SL Benfica": {
+"aftrap": "2027-01-05T21:15",
+"club": "porto",
+"comp": "League Cup · Semifinals",
+"eerst_gezien": "2026-12-29",
+"eerst_nu": "2026-12-29",
+"fases": [
+[
+"lid",
+"2026-12-29T11:00",
+"Leden met minstens 22 bezochte wedstrijden"
+],
+[
+"lid",
+"2026-12-29T13:00",
+"Leden met minstens 16 bezochte wedstrijden"
+],
+[
+"lid",
+"2026-12-29T15:00",
+"Leden met minstens 13 bezochte wedstrijden"
+],
+[
+"lid",
+"2026-12-29T17:00",
+"Alle leden"
+]
+],
+"tegen": "SL Benfica"
+},
 "porto|2027-01-19|Slavia Prague": {
 "aftrap": "2027-01-19T21:00",
 "club": "porto",
@@ -7160,12 +7232,37 @@
 [
 "lid",
 "2026-12-15T12:00",
-"Early Lion: leden met korting (op volgorde van lidmaatschapsduur)"
+"Early Lion: Lion Seat-houders (zonder Gamebox)"
+],
+[
+"lid",
+"2026-12-15T12:30",
+"Early Lion: leden met 50–74 jaar lidmaatschap"
+],
+[
+"lid",
+"2026-12-15T13:00",
+"Early Lion: leden met 25–49 jaar lidmaatschap"
+],
+[
+"lid",
+"2026-12-15T14:00",
+"Early Lion: leden met 10–24 jaar lidmaatschap"
+],
+[
+"lid",
+"2026-12-15T15:00",
+"Early Lion: alle leden"
 ],
 [
 "vrij",
 "2026-12-16T12:00",
-"Vrije verkoop (reguliere prijs)"
+"Supporters (normale prijs)"
+],
+[
+"vrij",
+"2026-12-18T12:00",
+"Normale prijs voor leden en supporters"
 ]
 ],
 "tegen": "Cd Santa Clara"
@@ -7200,12 +7297,37 @@
 [
 "lid",
 "2026-12-28T12:00",
-"Early Lion: leden met korting (op volgorde van lidmaatschapsduur)"
+"Early Lion: Lion Seat-houders (zonder Gamebox)"
+],
+[
+"lid",
+"2026-12-28T12:30",
+"Early Lion: leden met 50–74 jaar lidmaatschap"
+],
+[
+"lid",
+"2026-12-28T13:00",
+"Early Lion: leden met 25–49 jaar lidmaatschap"
+],
+[
+"lid",
+"2026-12-28T14:00",
+"Early Lion: leden met 10–24 jaar lidmaatschap"
+],
+[
+"lid",
+"2026-12-28T15:00",
+"Early Lion: alle leden"
 ],
 [
 "vrij",
 "2026-12-29T12:00",
-"Vrije verkoop (reguliere prijs)"
+"Supporters (normale prijs)"
+],
+[
+"vrij",
+"2026-12-31T12:00",
+"Normale prijs voor leden en supporters"
 ]
 ],
 "tegen": "Cf Estrela Da Amadora"
@@ -9099,7 +9221,23 @@
 "comp": "Eredivisie",
 "eerst_gezien": "2026-12-07",
 "eerst_nu": "2026-12-07",
-"fases": [],
+"fases": [
+[
+"seizoen",
+"2026-12-07T13:00",
+"Seizoenkaarthouders"
+],
+[
+"clubkaart",
+"2026-12-14T13:00",
+"Clubkaarthouders"
+],
+[
+"lid",
+"2026-12-14T13:00",
+"WII Kings-leden"
+]
+],
 "tegen": "Ajax"
 },
 "willem2|2027-01-30|PSV": {
@@ -9108,7 +9246,23 @@
 "comp": "Eredivisie",
 "eerst_gezien": "2026-12-07",
 "eerst_nu": "2026-12-07",
-"fases": [],
+"fases": [
+[
+"seizoen",
+"2026-12-07T13:00",
+"Seizoenkaarthouders"
+],
+[
+"clubkaart",
+"2026-12-14T13:00",
+"Clubkaarthouders"
+],
+[
+"lid",
+"2026-12-14T13:00",
+"WII Kings-leden"
+]
+],
 "tegen": "PSV"
 },
 "wolfsburg|2026-12-06|1. FC Magdeburg": {

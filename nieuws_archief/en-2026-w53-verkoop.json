@@ -60,6 +60,81 @@
   ]
  },
  {
+  "k": "sporting",
+  "naam": "Sporting CP",
+  "tegen": "Cf Estrela Da Amadora",
+  "comp": "Primeira Liga",
+  "aftrap": "2027-01-16T21:30",
+  "stadion": "Estádio José Alvalade",
+  "stad": "Lissabon",
+  "moment": "2026-12-28T12:00",
+  "label": "Early Lion: members of 75+ years",
+  "waarom": [
+   "Available without a membership (general sale).",
+   "Played at Estádio José Alvalade (Lissabon)."
+  ]
+ },
+ {
+  "k": "sporting",
+  "naam": "Sporting CP",
+  "tegen": "Cf Estrela Da Amadora",
+  "comp": "Primeira Liga",
+  "aftrap": "2027-01-16T21:30",
+  "stadion": "Estádio José Alvalade",
+  "stad": "Lissabon",
+  "moment": "2026-12-28T12:00",
+  "label": "Early Lion: Lion Seat holders (without Gamebox)",
+  "waarom": [
+   "Available without a membership (general sale).",
+   "Played at Estádio José Alvalade (Lissabon)."
+  ]
+ },
+ {
+  "k": "sporting",
+  "naam": "Sporting CP",
+  "tegen": "Cf Estrela Da Amadora",
+  "comp": "Primeira Liga",
+  "aftrap": "2027-01-16T21:30",
+  "stadion": "Estádio José Alvalade",
+  "stad": "Lissabon",
+  "moment": "2026-12-28T12:30",
+  "label": "Early Lion: members of 50–74 years",
+  "waarom": [
+   "Available without a membership (general sale).",
+   "Played at Estádio José Alvalade (Lissabon)."
+  ]
+ },
+ {
+  "k": "sporting",
+  "naam": "Sporting CP",
+  "tegen": "Cf Estrela Da Amadora",
+  "comp": "Primeira Liga",
+  "aftrap": "2027-01-16T21:30",
+  "stadion": "Estádio José Alvalade",
+  "stad": "Lissabon",
+  "moment": "2026-12-28T13:00",
+  "label": "Early Lion: members of 25–49 years",
+  "waarom": [
+   "Available without a membership (general sale).",
+   "Played at Estádio José Alvalade (Lissabon)."
+  ]
+ },
+ {
+  "k": "sporting",
+  "naam": "Sporting CP",
+  "tegen": "Cf Estrela Da Amadora",
+  "comp": "Primeira Liga",
+  "aftrap": "2027-01-16T21:30",
+  "stadion": "Estádio José Alvalade",
+  "stad": "Lissabon",
+  "moment": "2026-12-28T14:00",
+  "label": "Early Lion: members of 10–24 years",
+  "waarom": [
+   "Available without a membership (general sale).",
+   "Played at Estádio José Alvalade (Lissabon)."
+  ]
+ },
+ {
   "k": "como",
   "naam": "Como 1907",
   "tegen": "SS Lazio",
@@ -75,6 +150,21 @@
   ]
  },
  {
+  "k": "sporting",
+  "naam": "Sporting CP",
+  "tegen": "Cf Estrela Da Amadora",
+  "comp": "Primeira Liga",
+  "aftrap": "2027-01-16T21:30",
+  "stadion": "Estádio José Alvalade",
+  "stad": "Lissabon",
+  "moment": "2026-12-28T15:00",
+  "label": "Early Lion: all members",
+  "waarom": [
+   "Available without a membership (general sale).",
+   "Played at Estádio José Alvalade (Lissabon)."
+  ]
+ },
+ {
   "k": "cagliari",
   "naam": "Cagliari Calcio",
   "tegen": "Genoa",
@@ -87,6 +177,21 @@
   "waarom": [
    "Available without a membership (general sale).",
    "Played at Unipol Domus (Cagliari)."
+  ]
+ },
+ {
+  "k": "porto",
+  "naam": "FC Porto",
+  "tegen": "SL Benfica",
+  "comp": "League Cup · Semifinals",
+  "aftrap": "2027-01-05T21:15",
+  "stadion": "Estádio do Dragão",
+  "stad": "Porto",
+  "moment": "2026-12-29T11:00",
+  "label": "Members who attended at least 22 matches",
+  "waarom": [
+   "Cup tie: the winner goes through, so it is all or nothing.",
+   "Played at Estádio do Dragão (Porto)."
   ]
  },
  {
@@ -120,6 +225,21 @@
   ]
  },
  {
+  "k": "sporting",
+  "naam": "Sporting CP",
+  "tegen": "Cf Estrela Da Amadora",
+  "comp": "Primeira Liga",
+  "aftrap": "2027-01-16T21:30",
+  "stadion": "Estádio José Alvalade",
+  "stad": "Lissabon",
+  "moment": "2026-12-29T12:00",
+  "label": "Supporters (regular price)",
+  "waarom": [
+   "Available without a membership (general sale).",
+   "Played at Estádio José Alvalade (Lissabon)."
+  ]
+ },
+ {
   "k": "chelsea",
   "naam": "Chelsea",
   "tegen": "Nottingham Forest",
@@ -132,6 +252,36 @@
   "waarom": [
    "Can be combined with Tottenham Hotspur - Sunderland in Londen on Sunday 31 January.",
    "Played at Stamford Bridge (Londen)."
+  ]
+ },
+ {
+  "k": "porto",
+  "naam": "FC Porto",
+  "tegen": "SL Benfica",
+  "comp": "League Cup · Semifinals",
+  "aftrap": "2027-01-05T21:15",
+  "stadion": "Estádio do Dragão",
+  "stad": "Porto",
+  "moment": "2026-12-29T13:00",
+  "label": "Members who attended at least 16 matches",
+  "waarom": [
+   "Cup tie: the winner goes through, so it is all or nothing.",
+   "Played at Estádio do Dragão (Porto)."
+  ]
+ },
+ {
+  "k": "porto",
+  "naam": "FC Porto",
+  "tegen": "SL Benfica",
+  "comp": "League Cup · Semifinals",
+  "aftrap": "2027-01-05T21:15",
+  "stadion": "Estádio do Dragão",
+  "stad": "Porto",
+  "moment": "2026-12-29T15:00",
+  "label": "Members who attended at least 13 matches",
+  "waarom": [
+   "Cup tie: the winner goes through, so it is all or nothing.",
+   "Played at Estádio do Dragão (Porto)."
   ]
  },
  {
@@ -150,6 +300,21 @@
   ]
  },
  {
+  "k": "porto",
+  "naam": "FC Porto",
+  "tegen": "SL Benfica",
+  "comp": "League Cup · Semifinals",
+  "aftrap": "2027-01-05T21:15",
+  "stadion": "Estádio do Dragão",
+  "stad": "Porto",
+  "moment": "2026-12-29T17:00",
+  "label": "All members",
+  "waarom": [
+   "Cup tie: the winner goes through, so it is all or nothing.",
+   "Played at Estádio do Dragão (Porto)."
+  ]
+ },
+ {
   "k": "groningen",
   "naam": "FC Groningen",
   "tegen": "N.E.C.",
@@ -162,6 +327,22 @@
   "waarom": [
    "Available without a membership (general sale).",
    "Played at Euroborg (Groningen)."
+  ]
+ },
+ {
+  "k": "como",
+  "naam": "Como 1907",
+  "tegen": "Paris Saint-Germain",
+  "comp": "Champions League",
+  "aftrap": "2027-01-20T21:00",
+  "stadion": "Stadio Giuseppe Sinigaglia",
+  "stad": "Como",
+  "moment": "2026-12-30T15:00",
+  "label": "Season ticket holders",
+  "waarom": [
+   "European night at Stadio Giuseppe Sinigaglia.",
+   "Available without a membership (general sale).",
+   "Played at Stadio Giuseppe Sinigaglia (Como)."
   ]
  },
  {
@@ -192,6 +373,21 @@
   "waarom": [
    "Available without a membership (general sale).",
    "Played at Stadio Ennio Tardini (Parma)."
+  ]
+ },
+ {
+  "k": "sporting",
+  "naam": "Sporting CP",
+  "tegen": "Cf Estrela Da Amadora",
+  "comp": "Primeira Liga",
+  "aftrap": "2027-01-16T21:30",
+  "stadion": "Estádio José Alvalade",
+  "stad": "Lissabon",
+  "moment": "2026-12-31T12:00",
+  "label": "Regular price for members and supporters",
+  "waarom": [
+   "Available without a membership (general sale).",
+   "Played at Estádio José Alvalade (Lissabon)."
   ]
  }
 ]

@@ -505,7 +505,7 @@
   "aftrap": "2027-01-02T12:30",
   "stadion": "Unipol Domus",
   "stad": "Cagliari",
-  "status": "Sale has started",
+  "status": "Tickets on sale",
   "waarom": [
    "Available without a membership (general sale).",
    "Played at Unipol Domus (Cagliari)."
@@ -709,6 +709,7 @@
   "stad": "Lissabon",
   "status": "Tickets on sale",
   "waarom": [
+   "Available without a membership (general sale).",
    "Played at Estádio José Alvalade (Lissabon)."
   ]
  },
@@ -760,7 +761,7 @@
   "aftrap": "2027-01-03T15:00",
   "stadion": "Stadio Giuseppe Sinigaglia",
   "stad": "Como",
-  "status": "Sale has started",
+  "status": "Tickets on sale",
   "waarom": [
    "Available without a membership (general sale).",
    "Played at Stadio Giuseppe Sinigaglia (Como)."

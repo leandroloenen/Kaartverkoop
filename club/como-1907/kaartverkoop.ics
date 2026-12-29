@@ -8,17 +8,35 @@ X-WR-TIMEZONE:Europe/Amsterdam
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:como-2027-01-10-vrij-0@footballticketscout.com
+UID:como-2027-01-20-seizoen-0@footballticketscout.com
 DTSTAMP:20260101T000000Z
-DTSTART:20261228T140000Z
-DTEND:20261228T141500Z
-SUMMARY:Kaartverkoop Como 1907 – SS Lazio: Vrije verkoop
-DESCRIPTION:Vrije verkoop. Como 1907 – SS Lazio (Serie A\, zondag 10 janu
- ari 2027 om 12:30). https://footballticketscout.com/club/como-1907/
+DTSTART:20261230T140000Z
+DTEND:20261230T141500Z
+SUMMARY:Kaartverkoop Como 1907 – Paris Saint-Germain: Seizoenkaarthouders
+DESCRIPTION:Seizoenkaarthouders. Como 1907 – Paris Saint-Germain (Champio
+ ns League\, woensdag 20 januari 2027 om 21:00). https://footballticketscou
+ t.com/club/como-1907/
 URL:https://footballticketscout.com/club/como-1907/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Kaartverkoop Como 1907 – SS Lazio: Vrije verkoop
+DESCRIPTION:Kaartverkoop Como 1907 – Paris Saint-Germain: Seizoenkaarthou
+ ders
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:como-2027-01-20-vrij-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270107T140000Z
+DTEND:20270107T141500Z
+SUMMARY:Kaartverkoop Como 1907 – Paris Saint-Germain: Vrije verkoop
+DESCRIPTION:Vrije verkoop. Como 1907 – Paris Saint-Germain (Champions Lea
+ gue\, woensdag 20 januari 2027 om 21:00). https://footballticketscout.com/
+ club/como-1907/
+URL:https://footballticketscout.com/club/como-1907/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop Como 1907 – Paris Saint-Germain: Vrije verkoop
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT

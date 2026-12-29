@@ -60,6 +60,81 @@
   ]
  },
  {
+  "k": "sporting",
+  "naam": "Sporting CP",
+  "tegen": "Cf Estrela Da Amadora",
+  "comp": "Primeira Liga",
+  "aftrap": "2027-01-16T21:30",
+  "stadion": "Estádio José Alvalade",
+  "stad": "Lissabon",
+  "moment": "2026-12-28T12:00",
+  "label": "Early Lion: leden met 75+ jaar lidmaatschap",
+  "waarom": [
+   "Ook zonder lidmaatschap te koop (vrije verkoop).",
+   "Gespeeld in Estádio José Alvalade (Lissabon)."
+  ]
+ },
+ {
+  "k": "sporting",
+  "naam": "Sporting CP",
+  "tegen": "Cf Estrela Da Amadora",
+  "comp": "Primeira Liga",
+  "aftrap": "2027-01-16T21:30",
+  "stadion": "Estádio José Alvalade",
+  "stad": "Lissabon",
+  "moment": "2026-12-28T12:00",
+  "label": "Early Lion: Lion Seat-houders (zonder Gamebox)",
+  "waarom": [
+   "Ook zonder lidmaatschap te koop (vrije verkoop).",
+   "Gespeeld in Estádio José Alvalade (Lissabon)."
+  ]
+ },
+ {
+  "k": "sporting",
+  "naam": "Sporting CP",
+  "tegen": "Cf Estrela Da Amadora",
+  "comp": "Primeira Liga",
+  "aftrap": "2027-01-16T21:30",
+  "stadion": "Estádio José Alvalade",
+  "stad": "Lissabon",
+  "moment": "2026-12-28T12:30",
+  "label": "Early Lion: leden met 50–74 jaar lidmaatschap",
+  "waarom": [
+   "Ook zonder lidmaatschap te koop (vrije verkoop).",
+   "Gespeeld in Estádio José Alvalade (Lissabon)."
+  ]
+ },
+ {
+  "k": "sporting",
+  "naam": "Sporting CP",
+  "tegen": "Cf Estrela Da Amadora",
+  "comp": "Primeira Liga",
+  "aftrap": "2027-01-16T21:30",
+  "stadion": "Estádio José Alvalade",
+  "stad": "Lissabon",
+  "moment": "2026-12-28T13:00",
+  "label": "Early Lion: leden met 25–49 jaar lidmaatschap",
+  "waarom": [
+   "Ook zonder lidmaatschap te koop (vrije verkoop).",
+   "Gespeeld in Estádio José Alvalade (Lissabon)."
+  ]
+ },
+ {
+  "k": "sporting",
+  "naam": "Sporting CP",
+  "tegen": "Cf Estrela Da Amadora",
+  "comp": "Primeira Liga",
+  "aftrap": "2027-01-16T21:30",
+  "stadion": "Estádio José Alvalade",
+  "stad": "Lissabon",
+  "moment": "2026-12-28T14:00",
+  "label": "Early Lion: leden met 10–24 jaar lidmaatschap",
+  "waarom": [
+   "Ook zonder lidmaatschap te koop (vrije verkoop).",
+   "Gespeeld in Estádio José Alvalade (Lissabon)."
+  ]
+ },
+ {
   "k": "como",
   "naam": "Como 1907",
   "tegen": "SS Lazio",
@@ -75,6 +150,21 @@
   ]
  },
  {
+  "k": "sporting",
+  "naam": "Sporting CP",
+  "tegen": "Cf Estrela Da Amadora",
+  "comp": "Primeira Liga",
+  "aftrap": "2027-01-16T21:30",
+  "stadion": "Estádio José Alvalade",
+  "stad": "Lissabon",
+  "moment": "2026-12-28T15:00",
+  "label": "Early Lion: alle leden",
+  "waarom": [
+   "Ook zonder lidmaatschap te koop (vrije verkoop).",
+   "Gespeeld in Estádio José Alvalade (Lissabon)."
+  ]
+ },
+ {
   "k": "cagliari",
   "naam": "Cagliari Calcio",
   "tegen": "Genoa",
@@ -87,6 +177,21 @@
   "waarom": [
    "Ook zonder lidmaatschap te koop (vrije verkoop).",
    "Gespeeld in Unipol Domus (Cagliari)."
+  ]
+ },
+ {
+  "k": "porto",
+  "naam": "FC Porto",
+  "tegen": "SL Benfica",
+  "comp": "League Cup · Semifinals",
+  "aftrap": "2027-01-05T21:15",
+  "stadion": "Estádio do Dragão",
+  "stad": "Porto",
+  "moment": "2026-12-29T11:00",
+  "label": "Leden met minstens 22 bezochte wedstrijden",
+  "waarom": [
+   "Bekerwedstrijd: de winnaar gaat door, dus het is alles of niets.",
+   "Gespeeld in Estádio do Dragão (Porto)."
   ]
  },
  {
@@ -120,6 +225,21 @@
   ]
  },
  {
+  "k": "sporting",
+  "naam": "Sporting CP",
+  "tegen": "Cf Estrela Da Amadora",
+  "comp": "Primeira Liga",
+  "aftrap": "2027-01-16T21:30",
+  "stadion": "Estádio José Alvalade",
+  "stad": "Lissabon",
+  "moment": "2026-12-29T12:00",
+  "label": "Supporters (normale prijs)",
+  "waarom": [
+   "Ook zonder lidmaatschap te koop (vrije verkoop).",
+   "Gespeeld in Estádio José Alvalade (Lissabon)."
+  ]
+ },
+ {
   "k": "chelsea",
   "naam": "Chelsea",
   "tegen": "Nottingham Forest",
@@ -132,6 +252,36 @@
   "waarom": [
    "Te combineren met Tottenham Hotspur - Sunderland in Londen op zondag 31 januari.",
    "Gespeeld in Stamford Bridge (Londen)."
+  ]
+ },
+ {
+  "k": "porto",
+  "naam": "FC Porto",
+  "tegen": "SL Benfica",
+  "comp": "League Cup · Semifinals",
+  "aftrap": "2027-01-05T21:15",
+  "stadion": "Estádio do Dragão",
+  "stad": "Porto",
+  "moment": "2026-12-29T13:00",
+  "label": "Leden met minstens 16 bezochte wedstrijden",
+  "waarom": [
+   "Bekerwedstrijd: de winnaar gaat door, dus het is alles of niets.",
+   "Gespeeld in Estádio do Dragão (Porto)."
+  ]
+ },
+ {
+  "k": "porto",
+  "naam": "FC Porto",
+  "tegen": "SL Benfica",
+  "comp": "League Cup · Semifinals",
+  "aftrap": "2027-01-05T21:15",
+  "stadion": "Estádio do Dragão",
+  "stad": "Porto",
+  "moment": "2026-12-29T15:00",
+  "label": "Leden met minstens 13 bezochte wedstrijden",
+  "waarom": [
+   "Bekerwedstrijd: de winnaar gaat door, dus het is alles of niets.",
+   "Gespeeld in Estádio do Dragão (Porto)."
   ]
  },
  {
@@ -150,6 +300,21 @@
   ]
  },
  {
+  "k": "porto",
+  "naam": "FC Porto",
+  "tegen": "SL Benfica",
+  "comp": "League Cup · Semifinals",
+  "aftrap": "2027-01-05T21:15",
+  "stadion": "Estádio do Dragão",
+  "stad": "Porto",
+  "moment": "2026-12-29T17:00",
+  "label": "Alle leden",
+  "waarom": [
+   "Bekerwedstrijd: de winnaar gaat door, dus het is alles of niets.",
+   "Gespeeld in Estádio do Dragão (Porto)."
+  ]
+ },
+ {
   "k": "groningen",
   "naam": "FC Groningen",
   "tegen": "N.E.C.",
@@ -162,6 +327,22 @@
   "waarom": [
    "Ook zonder lidmaatschap te koop (vrije verkoop).",
    "Gespeeld in Euroborg (Groningen)."
+  ]
+ },
+ {
+  "k": "como",
+  "naam": "Como 1907",
+  "tegen": "Paris Saint-Germain",
+  "comp": "Champions League",
+  "aftrap": "2027-01-20T21:00",
+  "stadion": "Stadio Giuseppe Sinigaglia",
+  "stad": "Como",
+  "moment": "2026-12-30T15:00",
+  "label": "Seizoenkaarthouders",
+  "waarom": [
+   "Europese avond in Stadio Giuseppe Sinigaglia.",
+   "Ook zonder lidmaatschap te koop (vrije verkoop).",
+   "Gespeeld in Stadio Giuseppe Sinigaglia (Como)."
   ]
  },
  {
@@ -192,6 +373,21 @@
   "waarom": [
    "Ook zonder lidmaatschap te koop (vrije verkoop).",
    "Gespeeld in Stadio Ennio Tardini (Parma)."
+  ]
+ },
+ {
+  "k": "sporting",
+  "naam": "Sporting CP",
+  "tegen": "Cf Estrela Da Amadora",
+  "comp": "Primeira Liga",
+  "aftrap": "2027-01-16T21:30",
+  "stadion": "Estádio José Alvalade",
+  "stad": "Lissabon",
+  "moment": "2026-12-31T12:00",
+  "label": "Normale prijs voor leden en supporters",
+  "waarom": [
+   "Ook zonder lidmaatschap te koop (vrije verkoop).",
+   "Gespeeld in Estádio José Alvalade (Lissabon)."
   ]
  }
 ]

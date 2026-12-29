@@ -60,6 +60,81 @@
   ]
  },
  {
+  "k": "sporting",
+  "naam": "Sporting CP",
+  "tegen": "Cf Estrela Da Amadora",
+  "comp": "Primeira Liga",
+  "aftrap": "2027-01-16T21:30",
+  "stadion": "Estádio José Alvalade",
+  "stad": "Lisboa",
+  "moment": "2026-12-28T12:00",
+  "label": "Early Lion: socios de 75+ años",
+  "waarom": [
+   "Disponible sin ser socio (venta general).",
+   "Se juega en Estádio José Alvalade (Lisboa)."
+  ]
+ },
+ {
+  "k": "sporting",
+  "naam": "Sporting CP",
+  "tegen": "Cf Estrela Da Amadora",
+  "comp": "Primeira Liga",
+  "aftrap": "2027-01-16T21:30",
+  "stadion": "Estádio José Alvalade",
+  "stad": "Lisboa",
+  "moment": "2026-12-28T12:00",
+  "label": "Early Lion: titulares de Lion Seat (sin Gamebox)",
+  "waarom": [
+   "Disponible sin ser socio (venta general).",
+   "Se juega en Estádio José Alvalade (Lisboa)."
+  ]
+ },
+ {
+  "k": "sporting",
+  "naam": "Sporting CP",
+  "tegen": "Cf Estrela Da Amadora",
+  "comp": "Primeira Liga",
+  "aftrap": "2027-01-16T21:30",
+  "stadion": "Estádio José Alvalade",
+  "stad": "Lisboa",
+  "moment": "2026-12-28T12:30",
+  "label": "Early Lion: socios de 50–74 años",
+  "waarom": [
+   "Disponible sin ser socio (venta general).",
+   "Se juega en Estádio José Alvalade (Lisboa)."
+  ]
+ },
+ {
+  "k": "sporting",
+  "naam": "Sporting CP",
+  "tegen": "Cf Estrela Da Amadora",
+  "comp": "Primeira Liga",
+  "aftrap": "2027-01-16T21:30",
+  "stadion": "Estádio José Alvalade",
+  "stad": "Lisboa",
+  "moment": "2026-12-28T13:00",
+  "label": "Early Lion: socios de 25–49 años",
+  "waarom": [
+   "Disponible sin ser socio (venta general).",
+   "Se juega en Estádio José Alvalade (Lisboa)."
+  ]
+ },
+ {
+  "k": "sporting",
+  "naam": "Sporting CP",
+  "tegen": "Cf Estrela Da Amadora",
+  "comp": "Primeira Liga",
+  "aftrap": "2027-01-16T21:30",
+  "stadion": "Estádio José Alvalade",
+  "stad": "Lisboa",
+  "moment": "2026-12-28T14:00",
+  "label": "Early Lion: socios de 10–24 años",
+  "waarom": [
+   "Disponible sin ser socio (venta general).",
+   "Se juega en Estádio José Alvalade (Lisboa)."
+  ]
+ },
+ {
   "k": "como",
   "naam": "Como 1907",
   "tegen": "SS Lazio",
@@ -75,6 +150,21 @@
   ]
  },
  {
+  "k": "sporting",
+  "naam": "Sporting CP",
+  "tegen": "Cf Estrela Da Amadora",
+  "comp": "Primeira Liga",
+  "aftrap": "2027-01-16T21:30",
+  "stadion": "Estádio José Alvalade",
+  "stad": "Lisboa",
+  "moment": "2026-12-28T15:00",
+  "label": "Early Lion: todos los socios",
+  "waarom": [
+   "Disponible sin ser socio (venta general).",
+   "Se juega en Estádio José Alvalade (Lisboa)."
+  ]
+ },
+ {
   "k": "cagliari",
   "naam": "Cagliari Calcio",
   "tegen": "Genoa",
@@ -87,6 +177,21 @@
   "waarom": [
    "Disponible sin ser socio (venta general).",
    "Se juega en Unipol Domus (Cagliari)."
+  ]
+ },
+ {
+  "k": "porto",
+  "naam": "FC Porto",
+  "tegen": "SL Benfica",
+  "comp": "League Cup · Semifinals",
+  "aftrap": "2027-01-05T21:15",
+  "stadion": "Estádio do Dragão",
+  "stad": "Oporto",
+  "moment": "2026-12-29T11:00",
+  "label": "Socios que han asistido al menos a 22 partidos",
+  "waarom": [
+   "Eliminatoria de copa: el ganador pasa, así que es todo o nada.",
+   "Se juega en Estádio do Dragão (Oporto)."
   ]
  },
  {
@@ -120,6 +225,21 @@
   ]
  },
  {
+  "k": "sporting",
+  "naam": "Sporting CP",
+  "tegen": "Cf Estrela Da Amadora",
+  "comp": "Primeira Liga",
+  "aftrap": "2027-01-16T21:30",
+  "stadion": "Estádio José Alvalade",
+  "stad": "Lisboa",
+  "moment": "2026-12-29T12:00",
+  "label": "Aficionados (precio normal)",
+  "waarom": [
+   "Disponible sin ser socio (venta general).",
+   "Se juega en Estádio José Alvalade (Lisboa)."
+  ]
+ },
+ {
   "k": "chelsea",
   "naam": "Chelsea",
   "tegen": "Nottingham Forest",
@@ -132,6 +252,36 @@
   "waarom": [
    "Se puede combinar con Tottenham Hotspur - Sunderland en Londres el domingo 31 enero.",
    "Se juega en Stamford Bridge (Londres)."
+  ]
+ },
+ {
+  "k": "porto",
+  "naam": "FC Porto",
+  "tegen": "SL Benfica",
+  "comp": "League Cup · Semifinals",
+  "aftrap": "2027-01-05T21:15",
+  "stadion": "Estádio do Dragão",
+  "stad": "Oporto",
+  "moment": "2026-12-29T13:00",
+  "label": "Socios que han asistido al menos a 16 partidos",
+  "waarom": [
+   "Eliminatoria de copa: el ganador pasa, así que es todo o nada.",
+   "Se juega en Estádio do Dragão (Oporto)."
+  ]
+ },
+ {
+  "k": "porto",
+  "naam": "FC Porto",
+  "tegen": "SL Benfica",
+  "comp": "League Cup · Semifinals",
+  "aftrap": "2027-01-05T21:15",
+  "stadion": "Estádio do Dragão",
+  "stad": "Oporto",
+  "moment": "2026-12-29T15:00",
+  "label": "Socios que han asistido al menos a 13 partidos",
+  "waarom": [
+   "Eliminatoria de copa: el ganador pasa, así que es todo o nada.",
+   "Se juega en Estádio do Dragão (Oporto)."
   ]
  },
  {
@@ -150,6 +300,21 @@
   ]
  },
  {
+  "k": "porto",
+  "naam": "FC Porto",
+  "tegen": "SL Benfica",
+  "comp": "League Cup · Semifinals",
+  "aftrap": "2027-01-05T21:15",
+  "stadion": "Estádio do Dragão",
+  "stad": "Oporto",
+  "moment": "2026-12-29T17:00",
+  "label": "Todos los socios",
+  "waarom": [
+   "Eliminatoria de copa: el ganador pasa, así que es todo o nada.",
+   "Se juega en Estádio do Dragão (Oporto)."
+  ]
+ },
+ {
   "k": "groningen",
   "naam": "FC Groningen",
   "tegen": "N.E.C.",
@@ -162,6 +327,22 @@
   "waarom": [
    "Disponible sin ser socio (venta general).",
    "Se juega en Euroborg (Groninga)."
+  ]
+ },
+ {
+  "k": "como",
+  "naam": "Como 1907",
+  "tegen": "Paris Saint-Germain",
+  "comp": "Champions League",
+  "aftrap": "2027-01-20T21:00",
+  "stadion": "Stadio Giuseppe Sinigaglia",
+  "stad": "Como",
+  "moment": "2026-12-30T15:00",
+  "label": "Abonados",
+  "waarom": [
+   "Noche europea en Stadio Giuseppe Sinigaglia.",
+   "Disponible sin ser socio (venta general).",
+   "Se juega en Stadio Giuseppe Sinigaglia (Como)."
   ]
  },
  {
@@ -192,6 +373,21 @@
   "waarom": [
    "Disponible sin ser socio (venta general).",
    "Se juega en Stadio Ennio Tardini (Parma)."
+  ]
+ },
+ {
+  "k": "sporting",
+  "naam": "Sporting CP",
+  "tegen": "Cf Estrela Da Amadora",
+  "comp": "Primeira Liga",
+  "aftrap": "2027-01-16T21:30",
+  "stadion": "Estádio José Alvalade",
+  "stad": "Lisboa",
+  "moment": "2026-12-31T12:00",
+  "label": "Precio normal para socios y aficionados",
+  "waarom": [
+   "Disponible sin ser socio (venta general).",
+   "Se juega en Estádio José Alvalade (Lisboa)."
   ]
  }
 ]

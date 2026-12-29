@@ -8,17 +8,35 @@ X-WR-TIMEZONE:Europe/Amsterdam
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:como-2027-01-10-vrij-0@footballticketscout.com
+UID:como-2027-01-20-seizoen-0@footballticketscout.com
 DTSTAMP:20260101T000000Z
-DTSTART:20261228T140000Z
-DTEND:20261228T141500Z
-SUMMARY:Venta de entradas Como 1907 – SS Lazio: Venta general
-DESCRIPTION:Venta general. Como 1907 – SS Lazio (Serie A\, domingo 10 ene
- ro 2027 a las 12:30). https://footballticketscout.com/es/club/como-1907/
+DTSTART:20261230T140000Z
+DTEND:20261230T141500Z
+SUMMARY:Venta de entradas Como 1907 – Paris Saint-Germain: Abonados
+DESCRIPTION:Abonados. Como 1907 – Paris Saint-Germain (Champions League\,
+  miércoles 20 enero 2027 a las 21:00). https://footballticketscout.com/es
+ /club/como-1907/
 URL:https://footballticketscout.com/es/club/como-1907/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Venta de entradas Como 1907 – SS Lazio: Venta general
+DESCRIPTION:Venta de entradas Como 1907 – Paris Saint-Germain: Abonados
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:como-2027-01-20-vrij-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270107T140000Z
+DTEND:20270107T141500Z
+SUMMARY:Venta de entradas Como 1907 – Paris Saint-Germain: Venta general
+DESCRIPTION:Venta general. Como 1907 – Paris Saint-Germain (Champions Lea
+ gue\, miércoles 20 enero 2027 a las 21:00). https://footballticketscout.c
+ om/es/club/como-1907/
+URL:https://footballticketscout.com/es/club/como-1907/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Venta de entradas Como 1907 – Paris Saint-Germain: Venta gene
+ ral
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
