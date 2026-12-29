@@ -755,6 +755,41 @@ SPO_PT_EARLY2 = re.compile(r"ser[ãa]o disponibilizados\s+[àa]s\s+(\d{1,2})h(\d
 SPO_PT_ADEPTOS = re.compile(r"Adeptos\s*\n\s*(\d{1,2})\s+de\s+([A-Za-zçÇãÃ]+)\s*\|[^|\n]*\|\s*a partir das\s+(\d{1,2})h(\d{2})?", re.I)
 
 
+SPO_CRIT = re.compile(r"^[ \t]*(S[óo]cios com (\d+) a (\d+) anos de S[óo]cio|S[óo]cios com (\d+) anos ou mais de S[óo]cio|Lion Seats sem Gamebox|Todos os S[óo]cios|Adeptos)\s*\n\s*(\d{1,2}) de ([A-Za-zçÇãÃ]+)\s*\|[^|\n]*\|\s*a partir das\s+(\d{1,2})h(\d{2})?", re.I | re.M)
+SPO_FASE2 = re.compile(r"Fase 2\s*\|\s*Valor regular:\s*a partir de\s+(\d{1,2}) de ([A-Za-zçÇãÃ]+)\s+[àa]s\s+(\d{1,2})h(\d{2})?", re.I)
+
+
+def _sporting_criteria(tekst, aftrap_nl):
+    """Fases per ledengroep (Early Lion), supporters en de tweede fase uit het bericht, of []."""
+    fases = []
+    for m in SPO_CRIT.finditer(tekst):
+        mm = PT_MAAND.get(m.group(6).lower())
+        if not mm:
+            continue
+        v = t.jaar_voor(int(m.group(5)), mm, int(m.group(7)), int(m.group(8) or 0), aftrap_nl, LISSABON)
+        if not v:
+            continue
+        k = m.group(1).lower()
+        if m.group(2):
+            g, label = "lid", f"Early Lion: leden met {m.group(2)}\u2013{m.group(3)} jaar lidmaatschap"
+        elif m.group(4):
+            g, label = "lid", f"Early Lion: leden met {m.group(4)}+ jaar lidmaatschap"
+        elif k.startswith("lion"):
+            g, label = "lid", "Early Lion: Lion Seat-houders (zonder Gamebox)"
+        elif k.startswith("todos"):
+            g, label = "lid", "Early Lion: alle leden"
+        else:
+            g, label = "vrij", "Supporters (normale prijs)"
+        fases.append([g, t.tekst_fmt(v), label])
+    f2 = SPO_FASE2.search(tekst)
+    mm = PT_MAAND.get(f2.group(2).lower()) if f2 else None
+    if fases and f2 and mm:
+        v = t.jaar_voor(int(f2.group(1)), mm, int(f2.group(3)), int(f2.group(4) or 0), aftrap_nl, LISSABON)
+        if v:
+            fases.append(["vrij", t.tekst_fmt(v), "Normale prijs voor leden en supporters"])
+    return fases
+
+
 def parse_sporting_artikel_pt(tekst):
     """Portugees bericht 'Bilhetes para a recepção ao X': (aftrap-datum, fases) of None. Tijden: Portugese tijd, omgezet naar Nederlandse tijd."""
     tekst = tekst.replace("\xa0", " ")
@@ -779,6 +814,9 @@ def parse_sporting_artikel_pt(tekst):
             v = t.jaar_voor(int(m.group(dag_i)), mm, int(m.group(uur_i)), int(m.group(min_i) or 0), aftrap.astimezone(t.NL), LISSABON)
             if v:
                 fases.append([groep, t.tekst_fmt(v), label])
+    uitgebreid = _sporting_criteria(tekst, aftrap.astimezone(t.NL))
+    if len(uitgebreid) >= 3:
+        fases = uitgebreid
     if not fases:
         return None
     fases.sort(key=lambda f: f[1])
@@ -823,7 +861,7 @@ def parse_sporting_artikel(tekst):
 
 # Porto: "agendado para as 20h00 do dia 19 de janeiro" / "reservada até às 15h00 do próximo domingo, dia 29 de novembro" / "Segunda fase da venda arranca às 16h00"
 POR_AFTRAP = re.compile(r"agendado para as\s+(\d{1,2})h(\d{2})?\s+do dia\s+(\d{1,2})\s+de\s+([a-zçã]+)", re.I)
-POR_DATUM = re.compile(r"(\d{1,2}) de ([A-Za-zçÇ]+) de (\d{4}) (\d{1,2}):(\d{2})")
+POR_DATUM = re.compile(r"(\d{1,2}) de ([A-Za-zçÇ]+) de (\d{4}) (\d{1,2}):(\d{2})", re.I)
 POR_RES = re.compile(r"reservad[ao]s?\s+at[ée]\s+(?:[àa]s\s+)?(\d{1,2})h(\d{2})?\s+(?:do pr[óo]ximo|deste)\s+[a-zç-]+,\s+dia\s+(\d{1,2})\s+de\s+([a-zç]+)", re.I)
 POR_SEG = re.compile(r"Segunda fase da venda arranca [àa]s\s+(\d{1,2})h(\d{2})?", re.I)
 
@@ -838,6 +876,84 @@ class _PorAftrap:
 
     def group(self, n):
         return self._g[n]
+
+
+POR_TACA = re.compile(r"jogo entre o FC Porto e (?:o |a )?([^,]+?),\s*referente [àa]\s+([^,]+?)\s+e agendado para as\s+(\d{1,2})h(\d{2})?\s+do dia\s+(\d{1,2})\s+de\s+([a-zçã]+)(?:.{0,200}?no\s+(Est[áa]dio[^,]+?),\s*em\s+([A-ZÀ-Ú][\wà-ú]+))?", re.I | re.S)
+POR_CRIT = re.compile(r"a partir das\s+(\d{1,2})h(\d{2})?\s+de\s+(segunda|ter[çc]a|quarta|quinta|sexta|s[áa]bado|domingo)[a-z-]*,\s*a venda\s+[ée]\s+(?:exclusiva|alargada)\s+(?:aos|a)\s+([^;.\n]+)", re.I)
+PT_WEEKDAG = {"segunda": 0, "terca": 1, "terça": 1, "quarta": 2, "quinta": 3, "sexta": 4, "sabado": 5, "sábado": 5, "domingo": 6}
+
+
+def parse_porto_taca(tekst):
+    """Bekerbericht (Taça da Liga): (aftrap-datum, fases, details) of None. Verkoop alleen aan leden, in stappen op aanwezigheid."""
+    tekst = tekst.replace("\xa0", " ")
+    a, pub = POR_TACA.search(tekst), POR_DATUM.search(tekst)
+    if not a or not pub:
+        return None
+    ma, mp = PT_MAAND.get(a.group(6).lower()), PT_MAAND.get(pub.group(2).lower())
+    if not ma or not mp:
+        return None
+    jaar = int(pub.group(3))
+    pubdatum = datetime(jaar, mp, int(pub.group(1))).date()
+    aftrap = datetime(jaar if (ma, int(a.group(5))) >= (mp, int(pub.group(1))) else jaar + 1, ma, int(a.group(5)), int(a.group(3)), int(a.group(4) or 0), tzinfo=LISSABON).astimezone(t.NL)
+    fases = []
+    for c in POR_CRIT.finditer(tekst):
+        wd = PT_WEEKDAG.get(c.group(3).lower())
+        if wd is None:
+            continue
+        dag = pubdatum + timedelta(days=(wd - pubdatum.weekday()) % 7)
+        v = datetime(dag.year, dag.month, dag.day, int(c.group(1)), int(c.group(2) or 0), tzinfo=LISSABON).astimezone(t.NL)
+        n = re.search(r"presentes em (\d+) jogos", c.group(4))
+        label = f"Leden met minstens {n.group(1)} bezochte wedstrijden" if n else "Alle leden"
+        fases.append(["lid", t.tekst_fmt(v), label])
+    if not fases:
+        return None
+    ronde = a.group(2).strip().lower()
+    comp = "Taça da Liga" if "taça da liga" in ronde or "taca da liga" in ronde or "Taça da Liga" in tekst else a.group(2).strip()
+    return t.tekst_fmt(aftrap)[:10], sorted(fases, key=lambda f: f[1]), {"tegen": a.group(1).strip(), "aftrap": t.tekst_fmt(aftrap), "comp": comp, "stadion": (a.group(7) or "").strip(), "stad": (a.group(8) or "").strip()}
+
+
+POR_OPEN = re.compile(r"J[áa] est[ãa]o dispon[íi]veis os bilhetes para o jogo entre o FC Porto e (?:o |a )?[^.]+?\.\s*O embate.*?no fim de semana de (\d{1,2}) de ([a-zçã]+)", re.I | re.S)
+
+
+def parse_porto_open(tekst):
+    """'Bilhetes à venda voor FC Porto-X': de verkoop is open op het moment van publicatie; de wedstrijd staat 'in het weekend van D maand'."""
+    tekst = tekst.replace("\xa0", " ")
+    a, pub = POR_OPEN.search(tekst), POR_DATUM.search(tekst)
+    if not a or not pub:
+        return None
+    ma, mp = PT_MAAND.get(a.group(2).lower()), PT_MAAND.get(pub.group(2).lower())
+    if not ma or not mp:
+        return None
+    jaar = int(pub.group(3))
+    jr = jaar if (ma, int(a.group(1))) >= (mp, int(pub.group(1))) else jaar + 1
+    moment = _pt_moment(jaar, mp, int(pub.group(1)), int(pub.group(4)), int(pub.group(5)))
+    return f"{jr:04d}-{ma:02d}-{int(a.group(1)):02d}", [["vrij", moment, "Vrije verkoop (geregistreerde supporters)"]]
+
+
+def parse_porto_artikel_alles(tekst):
+    """Eerst het bekerbericht, dan 'bilhetes à venda' (verkoop is open), anders de gewone Porto-berichten."""
+    r = parse_porto_taca(tekst)
+    if r:
+        return r[0], r[1]
+    r = parse_porto_artikel(tekst)
+    if r:
+        return r
+    return parse_porto_open(tekst)
+
+
+def _porto_maak(tekst, datum, fases, adres):
+    r = parse_porto_taca(tekst)
+    if not r or r[0] != datum:
+        return None
+    d = r[2]
+    if not _toekomst(d["aftrap"]):
+        return None
+    noot = "Alleen voor leden; verkoop in stappen op basis van het aantal bezochte wedstrijden."
+    if d["stad"]:
+        noot += f" Gespeeld in {d['stad']} ({d['stadion']})."
+    w = wedstrijd("porto", schoon(d["tegen"]), d["comp"], d["aftrap"], fases=fases, bron=adres)
+    w["noot"] = noot
+    return w
 
 
 def parse_porto_artikel(tekst):
@@ -893,7 +1009,11 @@ def parse_braga_artikel(tekst):
     return t.tekst_fmt(aftrap)[:10], fases
 
 
-def _met_artikelen(uit, start, patroon, lezer, naam_club, testmap_naam, tekst_patroon=None, tekst_basis="", maak=None):
+def _dagen_verschil(a, b):
+    return abs((datetime.fromisoformat(str(a)[:10]) - datetime.fromisoformat(str(b)[:10])).days)
+
+
+def _met_artikelen(uit, start, patroon, lezer, naam_club, testmap_naam, tekst_patroon=None, tekst_basis="", maak=None, extra=(), dagen=0):
     """Zet de fases uit nieuwsberichten bij de wedstrijd met dezelfde datum."""
     if not uit:
         return uit
@@ -903,6 +1023,15 @@ def _met_artikelen(uit, start, patroon, lezer, naam_club, testmap_naam, tekst_pa
     except Exception as e:  # noqa: BLE001
         print(f"    let op ({naam_club}): berichten overgeslagen: {str(e).splitlines()[0][:120]}")
         return uit
+    if not testmap:   # bekende berichten die de nieuwspagina soms niet laat zien
+        gezien = {a.split("#")[0].rstrip("/") for a, _ in paginas}
+        for adres in extra:
+            if adres.rstrip("/") in gezien:
+                continue
+            try:
+                paginas.append((adres, t.haal_tekst(adres).replace("\xa0", " ")))
+            except Exception as e:  # noqa: BLE001
+                print(f"    let op ({naam_club}): bericht niet gelezen ({adres}): {str(e).splitlines()[0][:100]}")
     gelezen = 0
     ontleed = 0
     for adres, tekst in paginas:
@@ -913,14 +1042,14 @@ def _met_artikelen(uit, start, patroon, lezer, naam_club, testmap_naam, tekst_pa
         datum, fases = res
         gevonden = False
         for w in uit:
-            if str(w["aftrap"])[:10] == datum and not w["fases"]:
+            if _dagen_verschil(w["aftrap"], datum) <= dagen and not w["fases"]:
                 w["fases"], w["bron"] = fases, adres
                 w["info"] = False
                 if any(f[0] == "vrij" and f[1] <= datetime.now(t.NL).strftime("%Y-%m-%dT%H:%M") for f in fases):
                     w["nu"] = True
                 gelezen += 1
                 gevonden = True
-            elif str(w["aftrap"])[:10] == datum:
+            elif _dagen_verschil(w["aftrap"], datum) <= dagen:
                 gevonden = True  # de wedstrijd staat er al met verkoopmomenten
         if not gevonden and maak:  # de wedstrijd staat niet op de kaartpagina van de club, wel in het bericht: dan maken we hem aan
             nieuw = maak(tekst, datum, fases, adres)
@@ -960,13 +1089,22 @@ def _sporting_maak(tekst, datum, fases, adres):
     return wedstrijd("sporting", schoon(tg.group(1)), "Primeira Liga", t.tekst_fmt(aftrap), fases=fases, bron=adres)
 
 
+SPORTING_EXTRA = ["https://sporting.pt/noticias/bilhetes-para-a-recepcao-ao-cd-santa-clara-com-desconto-ate-55-para-socios-em-ea",
+                  "https://sporting.pt/noticias/bilhetes-para-a-recepcao-ao-cf-estrela-da-amadora-com-desconto-ate-55-para-socio"]
+
+
 def sporting_met_berichten(uit):
     return _met_artikelen(uit, "https://sporting.pt/noticias", r"/noticias/bilhetes-para-[a-z0-9-]+", lambda x: parse_sporting_artikel(x) or parse_sporting_artikel_pt(x), "sporting", "SPORTING_DETAIL_MAP",
-                          tekst_patroon=r"bilhetes-para-[a-z0-9-]+", tekst_basis="https://sporting.pt/noticias/", maak=_sporting_maak)  # de nieuwslijst komt uit een achtergrondverzoek, niet uit gewone links
+                          tekst_patroon=r"bilhetes-para-[a-z0-9-]+", tekst_basis="https://sporting.pt/noticias/", maak=_sporting_maak, extra=SPORTING_EXTRA)  # de nieuwslijst komt uit een achtergrondverzoek, niet uit gewone links
+
+
+PORTO_EXTRA = ["https://www.fcporto.pt/pt/noticias/20261228-pt-taca-da-liga-bilhetes-a-venda-para-o-fc-porto-benfica",
+               "https://www.fcporto.pt/pt/noticias/20261224-pt-taca-da-liga-bilhetes-a-venda-a-partir-de-terca-feira"]
 
 
 def porto_met_berichten(uit):
-    return _met_artikelen(uit, "https://www.fcporto.pt/pt/noticias/?category=1", r"/pt/noticias/\d{8}-pt-(?:bilhetes-a-venda-|bilhetes-para-[a-z0-9-]*a-venda[a-z0-9-]*|nova-tranche-de-bilhetes[a-z0-9-]*|[a-z0-9-]*novos-bilhetes)[a-z0-9-]*", parse_porto_artikel, "porto", "PORTO_DETAIL_MAP")
+    return _met_artikelen(uit, "https://www.fcporto.pt/pt/noticias/?category=1", r"/pt/noticias/\d{8}-pt-[a-z0-9-]*bilhetes[a-z0-9-]*", parse_porto_artikel_alles, "porto", "PORTO_DETAIL_MAP",
+                          tekst_patroon=r"\d{8}-pt-[a-z0-9-]*bilhetes[a-z0-9-]*", tekst_basis="https://www.fcporto.pt/pt/noticias/", maak=_porto_maak, extra=PORTO_EXTRA, dagen=1)  # de nieuwslijst komt ook uit een achtergrondverzoek (api.app.fcporto.pt)
 
 
 def braga_met_berichten(uit):
