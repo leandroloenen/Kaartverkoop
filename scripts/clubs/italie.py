@@ -137,13 +137,13 @@ def _groep(z):
         return "vrij", "Vrije verkoop"
     if "inviola premium card" in s:
         return "clubkaart", "InViola Premium Card-houders"
-    if "supporter card" in s and "abbonat" not in s:
+    if "supporter card" in s and not re.search(r"abbonat|abbonament", s):
         return "clubkaart", "Supporter Card-houders"
     if "milan club" in s:
         return "lid", "Milan Club-leden"
     if "islanders" in s:
         return "lid", "Islanders-leden"
-    if "abbonat" in s:
+    if re.search(r"abbonat|abbonament", s):
         return "seizoen", "Seizoenkaarthouders"
     return None
 
@@ -165,7 +165,7 @@ def _eenheden(tekst):
 
 def _tegenstander(tekst, thuis):
     kop = tekst[:4000]
-    m = re.search(r"(?im)\b" + thuis + r"\s*(?:[-–]|vs\.?|v)\s*([A-Za-zÀ-ÿ'’. ]{3,30}?)\s*(?::|,|\||\s[-–]\s|\s+(?:info|i biglietti|dal|biglietti|al via|una)\b|$)", kop)
+    m = re.search(r"(?im)\b" + thuis + r"\s*(?:[-–]|vs\.?|v)\s*([A-Za-zÀ-ÿ'’. -]{3,30}?)\s*(?::|,|\||\s[-–]\s|\s+(?:info|i biglietti|dal|biglietti|al via|una)\b|$)", kop)
     if not m:
         return None
     naam = m.group(1).strip(" .")
@@ -299,12 +299,13 @@ def verrijk_italie(wedstrijden, artikelen_per_club=None):
             continue
         artikelen = artikelen_per_club[sleutel] if artikelen_per_club is not None else lees_artikelen(sleutel)
         gelezen = 0
+        gedaan = set()   # rijen die al uit een bericht zijn ingevuld: een volgend bericht overschrijft ze niet
         for adres, tekst in artikelen:
             res = parse_it_artikel(tekst, sleutel, adres)
             if not res:
                 continue
             gelezen += 1
-            kand = [w for w in rijen if not w.get("fases") and w.get("info", True) and _zelfde(res["tegen"], w["tegen"])]
+            kand = [w for w in rijen if not w.get("fases") and id(w) not in gedaan and _zelfde(res["tegen"], w["tegen"])]
             if res["aftrap"]:
                 kand = [w for w in kand if _dagen(w["aftrap"], res["aftrap"]) <= 1]
             kand = sorted(kand, key=lambda w: w["aftrap"])
@@ -313,6 +314,7 @@ def verrijk_italie(wedstrijden, artikelen_per_club=None):
             w = kand[0]
             w["fases"], w["nu"], w["info"], w["noot"], w["bron"] = res["fases"], res["nu"], False, res["noot"], adres
             aantal += 1
+            gedaan.add(id(w))
             print(f"[{sleutel}] verkoopinfo uit nieuwsbericht: {w['tegen']} {w['aftrap'][:10]}")
         print(f"    info ({sleutel}): {len(artikelen)} bericht(en) gelezen, {gelezen} met verkoopinfo")
         if not gelezen:
