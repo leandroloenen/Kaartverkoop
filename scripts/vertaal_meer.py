@@ -234,3 +234,14 @@ ZINNEN.update({
     "Supporter Card holders": ("Titulares de la Supporter Card", "Inhaber der Supporter Card"),
     "Until then, only tickets with hospitality are on sale.": ("Hasta entonces, solo hay entradas con hospitality a la venta.", "Bis dahin sind nur Tickets mit Hospitality im Verkauf."),
 })
+
+ZINNEN.update({
+    "Early Bird (members aged 20+)": ("Early Bird (socios de 20 años o más)", "Early Bird (Mitglieder ab 20 Jahren)"),
+    "Early Bird (members)": ("Early Bird (socios)", "Early Bird (Mitglieder)"),
+    "Members aged 20+": ("Socios de 20 años o más", "Mitglieder ab 20 Jahren"),
+    "Members under 25": ("Socios menores de 25 años", "Mitglieder unter 25 Jahren"),
+    "Members (Mitglieder)": ("Socios (Mitglieder)", "Mitglieder"),
+    "Members (Mitglieder) (max. 2 tickets)": ("Socios (Mitglieder) (máx. 2 entradas)", "Mitglieder (max. 2 Tickets)"),
+    "Frequent attendees (Vielfahrer)": ("Aficionados con muchos desplazamientos (Vielfahrer)", "Vielfahrer"),
+    "Fans who attended 4+ different home matches in the last 2 seasons": ("Aficionados que han asistido a 4 o más partidos en casa distintos en las últimas 2 temporadas", "Fans mit mindestens 4 verschiedenen Heimspielen in den letzten 2 Saisons"),
+})
