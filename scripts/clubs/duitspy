@@ -1,0 +1,245 @@
+"""Duitse kaartverkoopberichten (Köln, Frankfurt, Leipzig, Schalke).
+
+Zelfde opzet als italie.py: het bericht wordt gelezen en de verkoopfases komen bij de juiste wedstrijd(en) in de lijst
+(rijen zonder fases), op tegenstander en, als het bericht die noemt, op datum. Eén bericht kan meerdere wedstrijden beslaan."""
+import datetime
+import os
+import re
+
+from . import tekst as t
+from .italie import _dagen, _jaar, _zelfde
+
+MAANDEN = {"januar": 1, "februar": 2, "märz": 3, "maerz": 3, "april": 4, "mai": 5, "juni": 6, "juli": 7, "august": 8,
+           "september": 9, "oktober": 10, "november": 11, "dezember": 12}
+MND = "|".join(MAANDEN)
+DAG = r"(?:Montag|Dienstag|Mittwoch|Donnerstag|Freitag|Samstag|Sonntag)"
+DATUM = re.compile(r"(\d{1,2})\.\s*(" + MND + r")(?:\s+(\d{4}))?", re.I)
+DATUM_HAAKJES = re.compile(r"\((\d{1,2})\.(\d{1,2})\.\)")
+UUR = re.compile(r"(\d{1,2})(?:[.:](\d{2}))?\s*Uhr", re.I)
+
+CLUBS = {
+    "koeln": {"start": "https://fc.de/aktuelles/news", "patroon": r"/aktuelles/news/[a-z0-9-]*(?:vorverkauf|vvk|ticket)[a-z0-9-]*$",
+              "extra": ["https://fc.de/aktuelles/news/rueckrunden-vvk-early-bird-fuer-fc-mitglieder-startet-am-freitag"]},
+    "frankfurt": {"start": "https://profis.eintracht.de/news/", "patroon": r"/news/heimtickets-[a-z0-9-]+-\d+/?$",
+                  "extra": ["https://profis.eintracht.de/news/heimtickets-gegen-moenchengladbach-leverkusen-und-elversberg-180794/",
+                            "https://profis.eintracht.de/news/heimtickets-eintracht-frankfurt-gegen-1-fc-union-berlin-1-fsv-mainz-05-und-rb-leipzig-2026-27-180489/"]},
+    "leipzig": {"start": "https://rbleipzig.com/de/news-alle-neuigkeiten", "patroon": r"/de/news/(?:tickets-infos|vorverkauf)[a-z0-9-]*$",
+                "extra": ["https://rbleipzig.com/de/news/tickets-infos-bundesliga-heimspiel-rb-leipzig-vs-sv-werder-bremen"]},
+    "schalke": {"start": "https://schalke04.de/category/tickets/", "patroon": r"/tickets/[a-z0-9-]*(?:verkaufsphase|vorverkauf|ticket)[a-z0-9-]*/?$",
+                "extra": ["https://schalke04.de/tickets/04-ticket-verkaufsphase-der-saison-alle-wichtigen-informationen/"]},
+}
+
+
+def _schoon(tekst):
+    tekst = re.sub(r"\[([^\]]*)\]\([^)]*\)", r"\1", tekst)
+    return re.sub(r"[ \t\xa0]+", " ", tekst)
+
+
+def _dat(d, mnd, jr=None):
+    return datetime.date(int(jr), mnd, d) if jr else _jaar(d, mnd)
+
+
+def _moment(dat, h, mi):
+    return f"{dat.isoformat()}T{int(h):02d}:{int(mi or 0):02d}"
+
+
+def _eerste_moment(zin):
+    """Eerste datum in de zin (met maandnaam of '(6.1.)') met de eerste tijd erna of ervoor."""
+    cand = []
+    for m in DATUM.finditer(zin):
+        cand.append((m.start(), _dat(int(m.group(1)), MAANDEN[m.group(2).lower()], m.group(3))))
+    for m in DATUM_HAAKJES.finditer(zin):
+        cand.append((m.start(), _dat(int(m.group(1)), int(m.group(2)))))
+    if not cand:
+        return None
+    pos, dat = min(cand)
+    uren = [(m.start(), m.group(1), m.group(2)) for m in UUR.finditer(zin)]
+    if not uren or not dat:
+        return None
+    up, h, mi = min(uren, key=lambda x: abs(x[0] - pos))
+    return _moment(dat, h, mi)
+
+
+def _zinnen(tekst):
+    for regel in tekst.split("\n"):
+        regel = regel.strip()
+        if regel:
+            yield from (z.strip() for z in re.split(r"(?<=[a-zäöüß\)\"“\d][.!?])\s+(?=(?!(?i:" + MND + r")\b)[A-ZÄÖÜ])", regel) if z.strip())
+
+
+# ------------------------------------------------------------------ RB Leipzig
+def parse_leipzig(tekst, bron=""):
+    tekst = _schoon(tekst)
+    k = re.search(r"empfangen unsere Roten Bullen (?:den|die|das)\s+([^.]+?) in der Red Bull Arena", tekst)
+    if not k:
+        return []
+    a = re.search(r"am (?:" + DAG + r"),?\s*(\d{1,2})\.\s*(" + MND + r")\s+um\s+(\d{1,2})[.:](\d{2})\s*Uhr angepfiffen", tekst, re.I)
+    aftrap = _moment(_dat(int(a.group(1)), MAANDEN[a.group(2).lower()]), a.group(3), a.group(4)) if a else None
+    fases, dag = [], None
+    regels = [r.strip() for r in tekst.split("\n") if r.strip()]
+    for i, r in enumerate(regels):
+        dm = re.match(r"^(?:" + DAG + r"),?\s*(\d{1,2})\.\s*(" + MND + r")\s*$", r, re.I)
+        if dm:
+            dag = _dat(int(dm.group(1)), MAANDEN[dm.group(2).lower()])
+            continue
+        um = re.match(r"^(\d{1,2})[.:](\d{2})\s*Uhr\s*$", r)
+        if um and dag and i + 1 < len(regels):
+            wie = regels[i + 1].lower()
+            if "freier verkauf" in wie:
+                g, lab = "vrij", "Vrije verkoop"
+            elif "vielfahrer" in wie:
+                g, lab = "lid", "Vielfahrer (veel uitwedstrijden)"
+            elif "dauerkarte" in wie:
+                g, lab = "seizoen", "Seizoenkaarthouders en leden"
+            elif "heimpartien" in wie or "mindestens" in wie:
+                g, lab = "lid", "Fans met 4+ thuiswedstrijden in 2 seizoenen"
+            else:
+                continue
+            fases.append([g, _moment(dag, um.group(1), um.group(2)), lab])
+    if not fases:
+        return []
+    return [{"tegen": k.group(1).strip(), "aftrap": aftrap, "bereik": None, "fases": sorted(fases, key=lambda f: f[1]), "bron": bron}]
+
+
+# ------------------------------------------------------------------ Eintracht Frankfurt
+def parse_frankfurt(tekst, bron=""):
+    tekst = _schoon(tekst).split("Eintracht Frankfurt Fußball Aktiengesellschaft")[0]
+    fases = []
+    for z in _zinnen(tekst):
+        m = _eerste_moment(z)
+        if not m:
+            continue
+        if re.search(r"freie[rn]? Verkauf", z, re.I):
+            g = ("vrij", "Vrije verkoop")
+        elif re.search(r"Mitglieder", z):
+            g = ("lid", "Leden (Mitglieder)")
+        else:
+            continue
+        if not any(f[0] == g[0] and f[1] == m for f in fases):
+            fases.append([g[0], m, g[1]])
+    uit = []
+    for sp in re.finditer(r"(\d{1,2})\.\s*Spieltag,\s*(\d{1,2})\.(?:\s*bis\s*(\d{1,2})\.)?\s*(" + MND + r")[^:\n]*:\s*([^.\n]+?)\.?\s*(?:\n|$)", tekst, re.I):
+        mnd = MAANDEN[sp.group(4).lower()]
+        van = _dat(int(sp.group(2)), mnd)
+        tot = _dat(int(sp.group(3)), mnd) if sp.group(3) else van
+        if fases and van and tot:
+            uit.append({"tegen": sp.group(5).strip(), "aftrap": None, "bereik": (van, tot), "fases": sorted(fases, key=lambda f: f[1]), "bron": bron})
+    return uit
+
+
+# ------------------------------------------------------------------ Schalke 04
+def parse_schalke(tekst, bron=""):
+    tekst = _schoon(tekst)
+    fases = []
+    for z in _zinnen(tekst):
+        if re.search(r"Behinderung|Familienblock|Spieltagsprogramm", z):
+            continue
+        if re.search(r"Mitglieder-Vorverkauf beginnt", z):
+            m = _eerste_moment(z)
+            if m:
+                fases.append(["lid", m, "Leden (Mitglieder)"])
+    if not fases:
+        return []
+    uit = []
+    for m in re.finditer(r"(?:mit dem|mit den|gegen den|gegen die|und den|und dem|den|dem)\s+([^()]+?)\s*\(\s*(?:" + DAG + r"),\s*(\d{1,2})\.\s*(" + MND + r"),\s*(\d{1,2})[.:](\d{2})\s*Uhr\)", tekst, re.I):
+        dat = _dat(int(m.group(2)), MAANDEN[m.group(3).lower()])
+        if dat:
+            uit.append({"tegen": m.group(1).strip(), "aftrap": _moment(dat, m.group(4), m.group(5)), "bereik": None, "fases": fases, "bron": bron})
+    return uit
+
+
+# ------------------------------------------------------------------ 1. FC Köln
+def parse_koeln(tekst, bron=""):
+    tekst = _schoon(tekst).split("Das könnte dich interessieren")[0]
+    regels = [r.strip() for r in tekst.split("\n") if r.strip()]
+    uit, fase_moment = {}, None
+    for r in regels:
+        m = re.match(r"^\d\.\s*Phase:\s*(?:" + DAG + r"),\s*(\d{1,2})\.\s*(" + MND + r"),\s*(\d{1,2})(?:[.:](\d{2}))?\s*Uhr", r, re.I)
+        if m:
+            fase_moment = _moment(_dat(int(m.group(1)), MAANDEN[m.group(2).lower()]), m.group(3), m.group(4))
+            continue
+        if fase_moment:
+            if len(r) < 40 and not re.search(r"[.:]$", r) and not re.match(r"^(?:Die|Das|Wie|Für)\b", r):
+                uit.setdefault(r, []).append(["lid", fase_moment, "Early Bird (leden)"])
+            else:
+                fase_moment = None
+    vrijdag = None
+    for z in _zinnen(tekst):
+        if re.search(r"20\+ Mitglieder können bereits ab", z):
+            vrijdag = _eerste_moment(z)
+    # losse zinnen per wedstrijd: 'Für das Heimspiel gegen den VfB Stuttgart starten der 20+-Verkauf am Freitag, 18. Dezember, und der Mitgliederverkauf am Dienstag, 22. Dezember, jeweils um 10 Uhr. Der U25-Verkauf beginnt am Montag, 21. Dezember, um 16 Uhr.'
+    for m in re.finditer(r"Heimspiel gegen (?:den |die |das )?([^\n]+?) starten (.+?)(?:\n|$)", tekst):
+        tegen, rest = m.group(1).strip(), m.group(2)
+        tijd = UUR.search(rest)
+        h, mi = (tijd.group(1), tijd.group(2)) if tijd else ("10", None)
+        for soort, lab in (("20\\+-Verkauf", "20+-leden"), ("Mitgliederverkauf", "Leden (Mitglieder)")):
+            d = re.search(soort + r" am (?:" + DAG + r"),\s*(\d{1,2})\.\s*(" + MND + r")", rest, re.I)
+            if d:
+                uit.setdefault(tegen, []).append(["lid", _moment(_dat(int(d.group(1)), MAANDEN[d.group(2).lower()]), h, mi), lab])
+        u = re.search(r"U25-Verkauf beginnt am (?:" + DAG + r"),\s*(\d{1,2})\.\s*(" + MND + r"),\s*um\s*(\d{1,2})(?:[.:](\d{2}))?\s*Uhr", tekst, re.I)
+        if u:
+            uit.setdefault(tegen, []).append(["lid", _moment(_dat(int(u.group(1)), MAANDEN[u.group(2).lower()]), u.group(3), u.group(4)), "U25-leden"])
+    if vrijdag:
+        for tegen in uit:
+            uit[tegen].append(["lid", vrijdag, "Early Bird (20+-leden)"])
+    return [{"tegen": tegen, "aftrap": None, "bereik": None, "fases": sorted(f, key=lambda x: x[1]), "bron": bron} for tegen, f in uit.items() if f]
+
+
+PARSERS = {"koeln": parse_koeln, "frankfurt": parse_frankfurt, "leipzig": parse_leipzig, "schalke": parse_schalke}
+
+
+def lees_artikelen(sleutel):
+    cfg = CLUBS[sleutel]
+    testmap = os.environ.get("DUITS_TEST_MAP", "")
+    if testmap:
+        return t.haal_paginas("", "", 0, os.path.join(testmap, sleutel))
+    uit, gezien = [], set()
+    try:
+        for adres, tk in t.haal_paginas(cfg["start"], cfg["patroon"], 6, ""):
+            uit.append((adres, tk))
+            gezien.add(adres.rstrip("/"))
+    except Exception as fout:  # noqa: BLE001
+        print(f"    let op ({sleutel}): nieuwsoverzicht niet gelezen ({str(fout).splitlines()[0][:100]})")
+    for adres in cfg["extra"]:
+        if adres.rstrip("/") in gezien:
+            continue
+        try:
+            uit.append((adres, t.haal_tekst(adres)))
+        except Exception as fout:  # noqa: BLE001
+            print(f"    let op ({sleutel}): bericht niet gelezen ({adres}): {str(fout).splitlines()[0][:100]}")
+    return uit
+
+
+def _past(res, w):
+    if res["aftrap"]:
+        return _dagen(w["aftrap"], res["aftrap"]) <= 1
+    if res["bereik"]:
+        d = datetime.date.fromisoformat(w["aftrap"][:10])
+        return res["bereik"][0] - datetime.timedelta(days=1) <= d <= res["bereik"][1] + datetime.timedelta(days=1)
+    return True
+
+
+def verrijk_duits(wedstrijden, artikelen_per_club=None):
+    nu = datetime.datetime.now(t.NL).date().isoformat()
+    aantal = 0
+    for sleutel in CLUBS:
+        rijen = [w for w in wedstrijden if w["club"] == sleutel and not w.get("fases") and w["aftrap"][:10] >= nu]
+        if not rijen:
+            continue
+        artikelen = artikelen_per_club[sleutel] if artikelen_per_club is not None else lees_artikelen(sleutel)
+        gelezen = 0
+        for adres, tekst in artikelen:
+            resultaten = PARSERS[sleutel](tekst, adres)
+            if not resultaten:
+                continue
+            gelezen += 1
+            for res in resultaten:
+                kand = sorted([w for w in rijen if not w.get("fases") and _zelfde(res["tegen"], w["tegen"]) and _past(res, w)], key=lambda w: w["aftrap"])
+                if not kand:
+                    continue
+                w = kand[0]
+                w["fases"], w["nu"], w["info"], w["noot"], w["bron"] = res["fases"], False, False, "", adres
+                aantal += 1
+                print(f"[{sleutel}] verkoopinfo uit nieuwsbericht: {w['tegen']} {w['aftrap'][:10]}")
+        print(f"    info ({sleutel}): {len(artikelen)} bericht(en) gelezen, {gelezen} met verkoopinfo")
+    return aantal
