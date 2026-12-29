@@ -329,3 +329,8 @@ ZINNEN.update({
     "Vroege vrije verkoop (Euro Pack-houders)": "Early general sale (Euro Pack holders)",
     "Vroege vrije verkoop (kopers van een eerdere wedstrijd)": "Early general sale (buyers of an earlier match)",
 })
+
+ZINNEN.update({
+    "Supporter Card-houders": "Supporter Card holders",
+    "Tot dat moment zijn alleen tickets met hospitality te koop.": "Until then, only tickets with hospitality are on sale.",
+})
