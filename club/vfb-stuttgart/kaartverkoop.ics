@@ -7,4 +7,40 @@ X-WR-CALNAME:Kaartverkoop VfB Stuttgart
 X-WR-TIMEZONE:Europe/Amsterdam
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:stuttgart-2027-02-06-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270113T080000Z
+DTEND:20270113T081500Z
+SUMMARY:Kaartverkoop VfB Stuttgart – TSG Hoffenheim: Leden (Mitglieder) (
+ max. 2 tickets)
+DESCRIPTION:Leden (Mitglieder) (max. 2 tickets). VfB Stuttgart – TSG Hoff
+ enheim (Bundesliga\, zaterdag 6 februari 2027 om 15:30). https://footballt
+ icketscout.com/club/vfb-stuttgart/
+URL:https://footballticketscout.com/club/vfb-stuttgart/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop VfB Stuttgart – TSG Hoffenheim: Leden (Mitgliede
+ r) (max. 2 tickets)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:stuttgart-2027-02-20-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270121T080000Z
+DTEND:20270121T081500Z
+SUMMARY:Kaartverkoop VfB Stuttgart – SC Paderborn 07: Leden (Mitglieder) 
+ (max. 2 tickets)
+DESCRIPTION:Leden (Mitglieder) (max. 2 tickets). VfB Stuttgart – SC Pader
+ born 07 (Bundesliga\, zaterdag 20 februari 2027 om 15:30). https://footbal
+ lticketscout.com/club/vfb-stuttgart/
+URL:https://footballticketscout.com/club/vfb-stuttgart/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop VfB Stuttgart – SC Paderborn 07: Leden (Mitglied
+ er) (max. 2 tickets)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
 END:VCALENDAR

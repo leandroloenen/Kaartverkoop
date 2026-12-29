@@ -76,10 +76,10 @@ STRIKERS OF THE FUTURE: BAYER 04 OPENS UP NEW PROSPECTS FOR YOUNG PEOPLE IN BRAZ
 Five young people, five contracts and a special connection to Bayer 04 Leverkusen: participants of the Instituto Bola Pra Frente have received apprenticeships at the Grand Hyatt Rio de Janeiro – the hotel where the Werkself stayed during their pre-season training camp in the summer of 2025.
 
 SHOW MORE
-BAYER 04 - 23.12.2026
-CHRISTMAS INTERVIEW WITH MEDINA: ‘SOMETIMES WORDS JUST AREN’T ENOUGH’
+BAYER 04 - 24.12.2026
+THE WERKSELF WISH ALL OUR FANS A MERRY CHRISTMAS 🎄⭐
 
-Summer, sunshine, swimming and barbecues – that’s more or less what Christmas is like in Facundo Medina’s home country, Argentina. However, the Bayer 04 player has spent the Advent season in Germany for the first time, where festive decorations, Christmas markets and cold winter days are all part of the tradition. But whether in Argentina, Germany or anywhere else – for Medina, who grew up in the poor neighbourhood of Villa Fiorito in Argentina, it’s not the place where he spends the festive season that matters, but rather being together with his family. “Wherever we are, the important thing is spending time together and enjoying a good meal – that simply means everything to me.” In an interview with bayer04.de, the 27-year-old talks about large family gatherings, Christmas memories from his childhood, the roles he takes on during the big celebrations, and why material things are of secondary importance to him.
+The players and staff at Bayer 04 wish all fans, their families and friends a Merry Christmas, a relaxing festive season and a great time with their loved ones. Enjoy these personal Christmas greetings from the Werkself. 👋🖤❤️
 
 SHOW MORE
 BAYER 04 - 22.12.2026
@@ -121,35 +121,35 @@ Accessibility
 |
 Contact
 ----- NETWERKDIAGNOSE -----
-hoofdpagina: 200 https://www.bayer04.de/en-us/news/bundesliga/tickets-for-the-home-match-against-sv-07-elversberg server=- cf-ray=nee inhoud=text/html;charset=UTF-8
+hoofdpagina: 200 https://www.bayer04.de/en-us/news/bundesliga/tickets-for-the-home-match-against-sv-07-elversberg server=- cf-ray=nee inhoud=text/html; charset=utf-8
 eindadres: https://www.bayer04.de/en-us/news/bundesliga/tickets-for-the-home-match-against-sv-07-elversberg
 titel: Tickets for the home match against SV 07 Elversberg | Bayer04.de
-lengte html: 145982 tekens; frames: 1
-xhr/fetch: 200 POST https://www.google.com/ccm/collect?rcb=5&frm=0&apvc=1&auid=624782293.1798469475&dt=Tickets%20for%20the%20home%20match%20against%20SV%2007%20 (-)
-xhr/fetch: 200 POST https://www.google.com/rmkt/collect/11217995571/?random=1798469475294&cv=11&fst=1798469475294&fmt=8&bg=ffffff&guid=ON&async=1&en=gtag.config (-)
-xhr/fetch: 204 POST https://ad.doubleclick.net/ccm/s/collect?auid=624782293.1798469475&gtm=45be6ch0h2v9165828971za208zd9165828971xecxf1&fmt=8 (-)
+lengte html: 146731 tekens; frames: 1
+xhr/fetch: 200 POST https://www.google.com/ccm/collect?rcb=12&frm=0&apvc=1&auid=806191202.1798536060&dt=Tickets%20for%20the%20home%20match%20against%20SV%2007%2 (-)
+xhr/fetch: 204 POST https://ad.doubleclick.net/ccm/s/collect?auid=806191202.1798536060&gtm=45be6cg1v9165828971za208zd9165828971xecxf1&fmt=8 (-)
+xhr/fetch: 200 POST https://www.google.com/rmkt/collect/11217995571/?random=1798536060022&cv=11&fst=1798536060022&fmt=8&bg=ffffff&guid=ON&async=1&en=gtag.config (-)
 xhr/fetch: 200 GET https://www.bayer04.de/env.json (application/json; charset=UTF-)
 xhr/fetch: 200 GET https://www.bayer04.de/assets/i18n/de-de.json (application/json; charset=UTF-)
 xhr/fetch: 200 GET https://www.bayer04.de/assets/i18n/en-us.json (application/json; charset=UTF-)
+xhr/fetch: 200 GET https://werkself-web-api-prod-cached.b04itpg.de/api/metadata/translations (text/plain; charset=utf-8)
 xhr/fetch: 200 GET https://werkself-web-api-prod-cached.b04itpg.de/api/metadata/settings?exclude=routes (application/json; charset=utf-)
 xhr/fetch: 200 GET https://werkself-web-api-prod-cached.b04itpg.de/api/metadata/translations (text/plain; charset=utf-8)
-xhr/fetch: 200 GET https://werkself-web-api-prod-cached.b04itpg.de/api/metadata/translations (text/plain; charset=utf-8)
 xhr/fetch: 200 GET https://werkself-web-api-prod-cached.b04itpg.de/api/metadata/menu/web (application/json; charset=utf-)
-xhr/fetch: 200 GET https://werkself-web-api-prod-cached.b04itpg.de/api/metadata/entity/byRoute?route=/en-us/news/bundesliga/tickets-for-the-home-match-against- (application/json; charset=utf-)
-xhr/fetch: 200 GET https://werkself-web-api-prod-cached.b04itpg.de/api/live_ticker/game_state (application/json; charset=utf-)
 xhr/fetch: 200 GET https://werkself-web-api-prod-cached.b04itpg.de/api/metadata/available_languages (application/json; charset=utf-)
+xhr/fetch: 200 GET https://werkself-web-api-prod-cached.b04itpg.de/api/live_ticker/game_state (application/json; charset=utf-)
 xhr/fetch: 200 GET https://api.usercentrics.eu/settings/GBUfjS3d1/latest/languages.json (application/json)
+xhr/fetch: 200 GET https://werkself-web-api-prod-cached.b04itpg.de/api/metadata/entity/byRoute?route=/en-us/news/bundesliga/tickets-for-the-home-match-against- (application/json; charset=utf-)
 xhr/fetch: 200 HEAD https://b04-ep-media-prod.azureedge.net/pickerimages/20250515_Webseite_Flyout-Menue_Hintergrund_729799_XL.jpg (image/jpeg)
 xhr/fetch: 200 GET https://werkself-web-api-prod-cached.b04itpg.de/api/metadata/entity/byRoute?route=/en-us/news/bundesliga/tickets-for-the-home-match-against- (application/json; charset=utf-)
+xhr/fetch: 200 POST https://www.bayer04.de/shop/api/v1/cart (application/json)
+xhr/fetch: 200 GET https://werkself-web-api-prod-cached.b04itpg.de/api/matchDays/2e8fc5a17ace4a4b8cd52aa121d331b6 (application/json; charset=utf-)
 xhr/fetch: 200 GET https://werkself-web-api-prod-cached.b04itpg.de/api/metadata/routes/byEntity/66141e898142418fa50aa2b7a888c7e2 (application/json; charset=utf-)
 xhr/fetch: 200 GET https://werkself-web-api-prod-cached.b04itpg.de/api/metadata/seoAndTracking/66141e898142418fa50aa2b7a888c7e2 (application/json; charset=utf-)
-xhr/fetch: 200 GET https://werkself-web-api-prod-cached.b04itpg.de/api/layout/news/66141e898142418fa50aa2b7a888c7e2 (application/json; charset=utf-)
 xhr/fetch: 200 GET https://werkself-web-api-prod-cached.b04itpg.de/api/news/66141e898142418fa50aa2b7a888c7e2 (application/json; charset=utf-)
-xhr/fetch: 200 GET https://werkself-web-api-prod-cached.b04itpg.de/api/matchDays/2e8fc5a17ace4a4b8cd52aa121d331b6 (application/json; charset=utf-)
-xhr/fetch: 200 POST https://www.bayer04.de/shop/api/v1/cart (application/json)
 xhr/fetch: 200 GET https://api.usercentrics.eu/settings/GBUfjS3d1/latest/en.json (application/json)
 xhr/fetch: 200 GET https://werkself-web-api-prod-cached.b04itpg.de/api/metadata/routes/byEntity/66141e89-8142-418f-a50a-a2b7a888c7e2 (application/json; charset=utf-)
-xhr/fetch: 200 GET https://werkself-web-api-prod-cached.b04itpg.de/api/ads/bcbf8a99ee994e7fb97dccedec4a99bd/all (application/json; charset=utf-)
+xhr/fetch: 200 GET https://werkself-web-api-prod-cached.b04itpg.de/api/layout/news/66141e898142418fa50aa2b7a888c7e2 (application/json; charset=utf-)
+xhr/fetch: 200 GET https://api.usercentrics.eu/translations/translations-en.json (application/json)
 mislukt: https://responder.wt-safetag.com/resp/api/get/969665527401678?url=https%3A%2F%2Fwww.bayer04.de%2F&v=5 -> net::ERR_ABORTED
 console-fout: Failed to load resource: the server responded with a status of 404 (Not Found)
 begin html: <!DOCTYPE html><html lang="en" translate="no" cdkscrollable="" data-beasties-container=""><head>     <meta charset="utf-8">     <meta name="theme-color" content="#000000">     <title>Tickets for the home match against SV 07 Elversberg | Bayer04.de</title>     <base href="/">     <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=2, viewport-fit=cover">      <link rel="dns-prefetch" href="https://cdn.bayer04.de">     <link rel="dns-prefetch" href="https://app.userce

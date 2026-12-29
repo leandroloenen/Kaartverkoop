@@ -7,4 +7,40 @@ X-WR-CALNAME:Ticket sales VfB Stuttgart
 X-WR-TIMEZONE:Europe/Amsterdam
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:stuttgart-2027-02-06-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270113T080000Z
+DTEND:20270113T081500Z
+SUMMARY:Ticket sale VfB Stuttgart – TSG Hoffenheim: Members (Mitglieder) 
+ (max. 2 tickets)
+DESCRIPTION:Members (Mitglieder) (max. 2 tickets). VfB Stuttgart – TSG Ho
+ ffenheim (Bundesliga\, Saturday 6 February 2027 at 15:30). https://footbal
+ lticketscout.com/en/club/vfb-stuttgart/
+URL:https://footballticketscout.com/en/club/vfb-stuttgart/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ticket sale VfB Stuttgart – TSG Hoffenheim: Members (Mitglied
+ er) (max. 2 tickets)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:stuttgart-2027-02-20-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270121T080000Z
+DTEND:20270121T081500Z
+SUMMARY:Ticket sale VfB Stuttgart – SC Paderborn 07: Members (Mitglieder)
+  (max. 2 tickets)
+DESCRIPTION:Members (Mitglieder) (max. 2 tickets). VfB Stuttgart – SC Pad
+ erborn 07 (Bundesliga\, Saturday 20 February 2027 at 15:30). https://footb
+ allticketscout.com/en/club/vfb-stuttgart/
+URL:https://footballticketscout.com/en/club/vfb-stuttgart/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ticket sale VfB Stuttgart – SC Paderborn 07: Members (Mitglie
+ der) (max. 2 tickets)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
 END:VCALENDAR

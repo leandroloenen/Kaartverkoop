@@ -7,4 +7,19 @@ X-WR-CALNAME:Venta de entradas Como 1907
 X-WR-TIMEZONE:Europe/Amsterdam
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:como-2027-01-10-vrij-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20261228T140000Z
+DTEND:20261228T141500Z
+SUMMARY:Venta de entradas Como 1907 – SS Lazio: Venta general
+DESCRIPTION:Venta general. Como 1907 – SS Lazio (Serie A\, domingo 10 ene
+ ro 2027 a las 12:30). https://footballticketscout.com/es/club/como-1907/
+URL:https://footballticketscout.com/es/club/como-1907/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Venta de entradas Como 1907 – SS Lazio: Venta general
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
 END:VCALENDAR

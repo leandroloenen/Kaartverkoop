@@ -7,4 +7,20 @@ X-WR-CALNAME:Kaartverkoop Cagliari Calcio
 X-WR-TIMEZONE:Europe/Amsterdam
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:cagliari-2027-01-02-vrij-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20261229T090000Z
+DTEND:20261229T091500Z
+SUMMARY:Kaartverkoop Cagliari Calcio – Genoa: Vrije verkoop
+DESCRIPTION:Vrije verkoop. Cagliari Calcio – Genoa (Serie A\, zaterdag 2 
+ januari 2027 om 12:30). https://footballticketscout.com/club/cagliari-calc
+ io/
+URL:https://footballticketscout.com/club/cagliari-calcio/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop Cagliari Calcio – Genoa: Vrije verkoop
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
 END:VCALENDAR

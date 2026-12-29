@@ -7,4 +7,19 @@ X-WR-CALNAME:Kartenverkauf Como 1907
 X-WR-TIMEZONE:Europe/Amsterdam
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:como-2027-01-10-vrij-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20261228T140000Z
+DTEND:20261228T141500Z
+SUMMARY:Kartenverkauf Como 1907 – SS Lazio: Freier Verkauf
+DESCRIPTION:Freier Verkauf. Como 1907 – SS Lazio (Serie A\, Sonntag 10 Ja
+ nuar 2027 um 12:30). https://footballticketscout.com/de/club/como-1907/
+URL:https://footballticketscout.com/de/club/como-1907/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kartenverkauf Como 1907 – SS Lazio: Freier Verkauf
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
 END:VCALENDAR

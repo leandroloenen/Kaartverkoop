@@ -7,4 +7,37 @@ X-WR-CALNAME:Kaartverkoop Schalke 04
 X-WR-TIMEZONE:Europe/Amsterdam
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:schalke-2027-02-06-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270106T090000Z
+DTEND:20270106T091500Z
+SUMMARY:Kaartverkoop Schalke 04 – 1. FC Union Berlin: Leden (Mitglieder)
+DESCRIPTION:Leden (Mitglieder). Schalke 04 – 1. FC Union Berlin (Bundesli
+ ga\, zaterdag 6 februari 2027 om 15:30). https://footballticketscout.com/c
+ lub/schalke-04/
+URL:https://footballticketscout.com/club/schalke-04/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop Schalke 04 – 1. FC Union Berlin: Leden (Mitglied
+ er)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:schalke-2027-02-19-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270106T090000Z
+DTEND:20270106T091500Z
+SUMMARY:Kaartverkoop Schalke 04 – SC Freiburg: Leden (Mitglieder)
+DESCRIPTION:Leden (Mitglieder). Schalke 04 – SC Freiburg (Bundesliga\, vr
+ ijdag 19 februari 2027 om 20:30). https://footballticketscout.com/club/sch
+ alke-04/
+URL:https://footballticketscout.com/club/schalke-04/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop Schalke 04 – SC Freiburg: Leden (Mitglieder)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
 END:VCALENDAR

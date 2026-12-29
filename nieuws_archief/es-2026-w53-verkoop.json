@@ -1,5 +1,35 @@
 [
  {
+  "k": "cagliari",
+  "naam": "Cagliari Calcio",
+  "tegen": "Genoa",
+  "comp": "Serie A",
+  "aftrap": "2027-01-02T12:30",
+  "stadion": "Unipol Domus",
+  "stad": "Cagliari",
+  "moment": "2026-12-28T11:00",
+  "label": "Socios Islanders",
+  "waarom": [
+   "Disponible sin ser socio (venta general).",
+   "Se juega en Unipol Domus (Cagliari)."
+  ]
+ },
+ {
+  "k": "parma",
+  "naam": "Parma Calcio 1913",
+  "tegen": "Napoli",
+  "comp": "Serie A",
+  "aftrap": "2027-01-03T18:00",
+  "stadion": "Stadio Ennio Tardini",
+  "stad": "Parma",
+  "moment": "2026-12-28T11:00",
+  "label": "Venta general",
+  "waarom": [
+   "Disponible sin ser socio (venta general).",
+   "Se juega en Stadio Ennio Tardini (Parma)."
+  ]
+ },
+ {
   "k": "sporting",
   "naam": "Sporting CP",
   "tegen": "CF Estrela da Amadora",
@@ -27,6 +57,36 @@
   "waarom": [
    "Disponible sin ser socio (venta general).",
    "Se juega en Estádio José Alvalade (Lisboa)."
+  ]
+ },
+ {
+  "k": "como",
+  "naam": "Como 1907",
+  "tegen": "SS Lazio",
+  "comp": "Serie A",
+  "aftrap": "2027-01-10T12:30",
+  "stadion": "Stadio Giuseppe Sinigaglia",
+  "stad": "Como",
+  "moment": "2026-12-28T15:00",
+  "label": "Venta general",
+  "waarom": [
+   "Disponible sin ser socio (venta general).",
+   "Se juega en Stadio Giuseppe Sinigaglia (Como)."
+  ]
+ },
+ {
+  "k": "cagliari",
+  "naam": "Cagliari Calcio",
+  "tegen": "Genoa",
+  "comp": "Serie A",
+  "aftrap": "2027-01-02T12:30",
+  "stadion": "Unipol Domus",
+  "stad": "Cagliari",
+  "moment": "2026-12-29T10:00",
+  "label": "Venta general",
+  "waarom": [
+   "Disponible sin ser socio (venta general).",
+   "Se juega en Unipol Domus (Cagliari)."
   ]
  },
  {
@@ -114,6 +174,21 @@
   "stad": "Parma",
   "moment": "2026-12-31T11:00",
   "label": "Tardini Card holders (non-abonados)",
+  "waarom": [
+   "Disponible sin ser socio (venta general).",
+   "Se juega en Stadio Ennio Tardini (Parma)."
+  ]
+ },
+ {
+  "k": "parma",
+  "naam": "Parma Calcio 1913",
+  "tegen": "Napoli",
+  "comp": "Serie A",
+  "aftrap": "2027-01-03T18:00",
+  "stadion": "Stadio Ennio Tardini",
+  "stad": "Parma",
+  "moment": "2026-12-31T11:00",
+  "label": "Abonados",
   "waarom": [
    "Disponible sin ser socio (venta general).",
    "Se juega en Stadio Ennio Tardini (Parma)."

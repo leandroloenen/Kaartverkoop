@@ -7,4 +7,39 @@ X-WR-CALNAME:Venta de entradas Schalke 04
 X-WR-TIMEZONE:Europe/Amsterdam
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:schalke-2027-02-06-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270106T090000Z
+DTEND:20270106T091500Z
+SUMMARY:Venta de entradas Schalke 04 – 1. FC Union Berlin: Socios (Mitgli
+ eder)
+DESCRIPTION:Socios (Mitglieder). Schalke 04 – 1. FC Union Berlin (Bundesl
+ iga\, sábado 6 febrero 2027 a las 15:30). https://footballticketscout.com
+ /es/club/schalke-04/
+URL:https://footballticketscout.com/es/club/schalke-04/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Venta de entradas Schalke 04 – 1. FC Union Berlin: Socios (Mi
+ tglieder)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:schalke-2027-02-19-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270106T090000Z
+DTEND:20270106T091500Z
+SUMMARY:Venta de entradas Schalke 04 – SC Freiburg: Socios (Mitglieder)
+DESCRIPTION:Socios (Mitglieder). Schalke 04 – SC Freiburg (Bundesliga\, v
+ iernes 19 febrero 2027 a las 20:30). https://footballticketscout.com/es/cl
+ ub/schalke-04/
+URL:https://footballticketscout.com/es/club/schalke-04/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Venta de entradas Schalke 04 – SC Freiburg: Socios (Mitgliede
+ r)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
 END:VCALENDAR

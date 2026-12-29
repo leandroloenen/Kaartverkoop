@@ -7,4 +7,40 @@ X-WR-CALNAME:Venta de entradas VfB Stuttgart
 X-WR-TIMEZONE:Europe/Amsterdam
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:stuttgart-2027-02-06-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270113T080000Z
+DTEND:20270113T081500Z
+SUMMARY:Venta de entradas VfB Stuttgart – TSG Hoffenheim: Socios (Mitglie
+ der) (máx. 2 entradas)
+DESCRIPTION:Socios (Mitglieder) (máx. 2 entradas). VfB Stuttgart – TSG H
+ offenheim (Bundesliga\, sábado 6 febrero 2027 a las 15:30). https://footb
+ allticketscout.com/es/club/vfb-stuttgart/
+URL:https://footballticketscout.com/es/club/vfb-stuttgart/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Venta de entradas VfB Stuttgart – TSG Hoffenheim: Socios (Mit
+ glieder) (máx. 2 entradas)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:stuttgart-2027-02-20-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270121T080000Z
+DTEND:20270121T081500Z
+SUMMARY:Venta de entradas VfB Stuttgart – SC Paderborn 07: Socios (Mitgli
+ eder) (máx. 2 entradas)
+DESCRIPTION:Socios (Mitglieder) (máx. 2 entradas). VfB Stuttgart – SC Pa
+ derborn 07 (Bundesliga\, sábado 20 febrero 2027 a las 15:30). https://foo
+ tballticketscout.com/es/club/vfb-stuttgart/
+URL:https://footballticketscout.com/es/club/vfb-stuttgart/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Venta de entradas VfB Stuttgart – SC Paderborn 07: Socios (Mi
+ tglieder) (máx. 2 entradas)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
 END:VCALENDAR

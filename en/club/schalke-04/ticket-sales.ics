@@ -7,4 +7,37 @@ X-WR-CALNAME:Ticket sales Schalke 04
 X-WR-TIMEZONE:Europe/Amsterdam
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:schalke-2027-02-06-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270106T090000Z
+DTEND:20270106T091500Z
+SUMMARY:Ticket sale Schalke 04 – 1. FC Union Berlin: Members (Mitglieder)
+DESCRIPTION:Members (Mitglieder). Schalke 04 – 1. FC Union Berlin (Bundes
+ liga\, Saturday 6 February 2027 at 15:30). https://footballticketscout.com
+ /en/club/schalke-04/
+URL:https://footballticketscout.com/en/club/schalke-04/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ticket sale Schalke 04 – 1. FC Union Berlin: Members (Mitglie
+ der)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:schalke-2027-02-19-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270106T090000Z
+DTEND:20270106T091500Z
+SUMMARY:Ticket sale Schalke 04 – SC Freiburg: Members (Mitglieder)
+DESCRIPTION:Members (Mitglieder). Schalke 04 – SC Freiburg (Bundesliga\, 
+ Friday 19 February 2027 at 20:30). https://footballticketscout.com/en/club
+ /schalke-04/
+URL:https://footballticketscout.com/en/club/schalke-04/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ticket sale Schalke 04 – SC Freiburg: Members (Mitglieder)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
 END:VCALENDAR

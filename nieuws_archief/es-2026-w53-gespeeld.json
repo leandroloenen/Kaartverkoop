@@ -505,8 +505,9 @@
   "aftrap": "2027-01-02T12:30",
   "stadion": "Unipol Domus",
   "stad": "Cagliari",
-  "status": "Entradas a la venta",
+  "status": "La venta ha empezado",
   "waarom": [
+   "Disponible sin ser socio (venta general).",
    "Se juega en Unipol Domus (Cagliari)."
   ]
  },
@@ -531,8 +532,9 @@
   "aftrap": "2027-01-02T15:00",
   "stadion": "Stadio Artemio Franchi",
   "stad": "Florencia",
-  "status": "Información de venta próximamente",
+  "status": "La venta ha empezado",
   "waarom": [
+   "Disponible sin ser socio (venta general).",
    "Se juega en Stadio Artemio Franchi (Florencia)."
   ]
  },
@@ -758,8 +760,9 @@
   "aftrap": "2027-01-03T15:00",
   "stadion": "Stadio Giuseppe Sinigaglia",
   "stad": "Como",
-  "status": "Entradas a la venta",
+  "status": "La venta ha empezado",
   "waarom": [
+   "Disponible sin ser socio (venta general).",
    "Se juega en Stadio Giuseppe Sinigaglia (Como)."
   ]
  },
@@ -810,8 +813,9 @@
   "aftrap": "2027-01-03T18:00",
   "stadion": "Stadio Ennio Tardini",
   "stad": "Parma",
-  "status": "Información de venta próximamente",
+  "status": "La venta empieza el l|2026-12-31T11:00:00+01:00jueves 31 diciembre 2026 a las 11:00",
   "waarom": [
+   "Disponible sin ser socio (venta general).",
    "Se juega en Stadio Ennio Tardini (Parma)."
   ]
  },

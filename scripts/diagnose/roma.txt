@@ -1,0 +1,299 @@
+ADRES: https://www.asroma.com/en/tickets/men
+
+Skip to content
+TEAMS
+FIXTURES
+RESULTS
+ROMANISTI
+NEWS
+EN
+Search
+TICKETS
+SHOP
+LOG IN
+TICKETS
+
+REGISTER NOW
+
+OR COMPLETE YOUR PROFILE TO BUY YOUR TICKETS
+
+MEN
+WOMEN
+PRIMAVERA AND YOUTH
+POST-MATCH EXPERIENCE
+BUY NOW
+
+JANUARY 2027
+
+FILTER BY MONTH
+
+JANUARY
+FEBRUARY
+MARCH
+APRIL
+MAY
+MEN
+SABATO, GEN 2
+18:00 CET
+STADIO OLIMPICO
+ROMA
+VS
+FROSINONE
+MATCH DETAILS
+
+BUY TICKETS
+
+VIP HOSPITALITY
+
+BUY TICKETS
+
+PLUS/CLASSIC EXTRA SEASON TICKET HOLDERS
+
+EXPERIENCE
+
+PARKING
+
+MEN
+SABATO, GEN 9
+18:00 CET
+STADIO OLIMPICO
+ROMA
+VS
+AC MILAN
+MATCH DETAILS
+
+BUY TICKETS
+
+VIP HOSPITALITY
+
+BUY TICKETS
+
+PLUS/CLASSIC EXTRA/WOMEN SEASON TICKET HOLDERS
+
+EXPERIENCE
+
+PARKING
+
+MEN
+MARTEDÌ, GEN 12
+21:00 CET
+STADIO OLIMPICO
+ROMA
+VS
+HELLAS VERONA
+MATCH DETAILS
+
+BUY TICKETS
+
+VIP HOSPITALITY
+
+BUY TICKETS
+
+PLUS SEASON TICKET HOLDERS
+
+EXPERIENCE
+
+PARKING
+
+MEN
+MARTEDÌ, GEN 19
+21:00 CET
+AEK ARENA
+ATHENS
+VS
+ROMA
+MATCH DETAILS
+
+COMING SOON
+
+MEN
+SABATO, GEN 23
+20:45 CET
+STADIO OLIMPICO
+ROMA
+VS
+UDINESE
+MATCH DETAILS
+
+BUY TICKETS
+
+VIP HOSPITALITY
+
+BUY TICKETS
+
+PLUS/SEASON TICKET HOLDERS
+
+EXPERIENCE
+
+SOLD OUT
+
+DISABLED PEOPLE
+MEN
+MERCOLEDÌ, GEN 27
+21:00 CET
+STADIO OLIMPICO
+ROMA
+VS
+LILLE
+MATCH DETAILS
+
+BUY TICKETS
+
+VIP HOSPITALITY
+
+BUY TICKETS
+
+PLUS/WOMEN SEASON TICKET HOLDERS
+
+SOLD OUT
+
+DISABLED PEOPLE
+
+FEBRUARY 2027
+
+MEN
+DOMENICA, FEB 7
+DATE AND TIME TBC
+STADIO OLIMPICO
+ROMA
+VS
+TORINO
+NOTIFY AVAILABILITY
+MEN
+DOMENICA, FEB 14
+DATE AND TIME TBC
+STADIO OLIMPICO
+ROMA
+VS
+PARMA
+NOTIFY AVAILABILITY
+MEN
+DOMENICA, FEB 28
+DATE AND TIME TBC
+STADIO OLIMPICO
+ROMA
+VS
+VENEZIA
+NOTIFY AVAILABILITY
+
+MARCH 2027
+
+MEN
+DOMENICA, MAR 21
+DATE AND TIME TBC
+STADIO OLIMPICO
+ROMA
+VS
+LECCE
+NOTIFY AVAILABILITY
+
+APRIL 2027
+
+MEN
+DOMENICA, APR 4
+DATE AND TIME TBC
+STADIO OLIMPICO
+ROMA
+VS
+BOLOGNA
+NOTIFY AVAILABILITY
+MEN
+DOMENICA, APR 18
+DATE AND TIME TBC
+STADIO OLIMPICO
+ROMA
+VS
+LAZIO
+NOTIFY AVAILABILITY
+
+MAY 2027
+
+MEN
+DOMENICA, MAG 2
+DATE AND TIME TBC
+STADIO OLIMPICO
+ROMA
+VS
+NAPOLI
+NOTIFY AVAILABILITY
+MEN
+DOMENICA, MAG 23
+DATE AND TIME TBC
+STADIO OLIMPICO
+ROMA
+VS
+COMO
+NOTIFY AVAILABILITY
+STAY UPDATED WITH OUR NEWSLETTER
+SUBSCRIBE
+
+I confirm that I have read the privacy policy.
+
+
+DOWNLOAD OUR OFFICIAL APP
+TICKETS
+Buy tickets
+Gift Card
+AS Roma card
+VIP Hospitality
+Business Club
+TEAMS
+Men
+Women
+ROMANISTI
+Fan community
+Fan stories
+Youth Development
+Competitions
+Fan Token
+Log in to MyASR
+CLUB
+Sustainability
+Our history
+Partners
+Corporate
+Careers
+Newsletter
+NEWS
+AS ROMA STORES
+ONLINE STORE
+STADIUM
+CONTACT US
+
+© 2018-2026 A.S. Roma S.r.l. – EU VAT IT01180281006 - all rights reserved. The AS Roma names, logos and artwork are registered or unregistered trademarks of A.S. Roma S.r.l. All other trademarks may be the property of their respective holders.
+
+Cookie Policy
+Privacy Policy
+Terms and Conditions
+Accessibility statement
+Cookie settings
+Cookies on AS Roma websites
+By clicking “Accept All Cookies”, you agree to the storing of cookies on your device to enhance site navigation, analyze site usage, and assist in our marketing efforts. AS Roma cookie policy
+Cookies Settings
+Reject All
+Accept All Cookies
+----- NETWERKDIAGNOSE -----
+hoofdpagina: 200 https://www.asroma.com/en/tickets/men server=- cf-ray=nee inhoud=text/html; charset=utf-8
+eindadres: https://www.asroma.com/en/tickets/men
+titel: AS Roma men's team official ticket sales
+lengte html: 616706 tekens; frames: 3
+xhr/fetch: 200 GET https://cdn.cookielaw.org/consent/2d401a3e-c539-4556-9956-82735dabd9fe/2d401a3e-c539-4556-9956-82735dabd9fe.json (application/json)
+xhr/fetch: 200 GET https://geolocation.onetrust.com/cookieconsentpub/v1/geo/location (application/json)
+xhr/fetch: 200 GET https://cdn.cookielaw.org/consent/2d401a3e-c539-4556-9956-82735dabd9fe/32bcca43-b33e-4134-b5a3-ecbfa519008a/en.json (application/json)
+xhr/fetch: 200 GET https://cdn.cookielaw.org/scripttemplates/202601.2.0/assets/v2/otPcTab.json (application/json)
+xhr/fetch: 200 GET https://cdn.cookielaw.org/scripttemplates/202601.2.0/assets/otFlat.json (application/json)
+xhr/fetch: 200 GET https://cdn.cookielaw.org/scripttemplates/202601.2.0/assets/otCommonStyles.css (text/css)
+xhr/fetch: 200 GET https://cdn.cookielaw.org/scripttemplates/202601.2.0/assets/otCookieSettingsButton.json (application/json)
+xhr/fetch: 200 GET https://cdns.eu1.gigya.com/sdk.config.get?apiKey=3_gt294H9QAFy3KB3mMbUm6fhaIUoduC7ltfWeWRJlHuycDJjIgD_DjnCdjlziTe-5&httpStatusCodes=true&ver (text/javascript; charset=utf-8)
+xhr/fetch: 200 GET https://cdn.cookielaw.org/logos/static/ot_guard_logo.svg (image/svg+xml)
+xhr/fetch: 200 GET https://identity.asroma.com/sdk.config.get?apiKey=3_gt294H9QAFy3KB3mMbUm6fhaIUoduC7ltfWeWRJlHuycDJjIgD_DjnCdjlziTe-5&httpStatusCodes=true&ve (text/javascript; charset=utf-8)
+xhr/fetch: 200 GET https://identity.asroma.com/accounts.webSdkBootstrap?apiKey=3_gt294H9QAFy3KB3mMbUm6fhaIUoduC7ltfWeWRJlHuycDJjIgD_DjnCdjlziTe-5&pageURL=https (text/javascript; charset=utf-8)
+xhr/fetch: 200 GET https://identity.asroma.com/sdk.config.get?apiKey=3_gt294H9QAFy3KB3mMbUm6fhaIUoduC7ltfWeWRJlHuycDJjIgD_DjnCdjlziTe-5&httpStatusCodes=true&ve (text/javascript; charset=utf-8)
+xhr/fetch: 200 GET https://identity.asroma.com/sdk.config.get?apiKey=3_gt294H9QAFy3KB3mMbUm6fhaIUoduC7ltfWeWRJlHuycDJjIgD_DjnCdjlziTe-5&httpStatusCodes=true&ve (text/javascript; charset=utf-8)
+xhr/fetch: 200 GET https://vc-service.salesmanago.pl/api/vc.json?s=4zxdzbcdqqq46j4b&i=5 (application/json;charset=utf-8)
+xhr/fetch: 200 GET https://connect.facebook.net/app_config/json/787642475174673/ (application/json; charset=utf-)
+xhr/fetch: 200 GET https://www.facebook.com/x/oauth/status?client_id=787642475174673&input_token&origin=1&page_load=true&redirect_uri=https%3A%2F%2Fwww.asroma. (text/plain; charset=UTF-8)
+xhr/fetch: 200 GET https://app3.salesmanago.pl/api/r.gif?uri=%2Fen%2Ftickets%2Fmen&location=www.asroma.com&uuid=1a2c1256def-b36e6cd55bf2-ae2df380-0495f929-c294 (image/gif;charset=UTF-8)
+xhr/fetch: 200 GET https://www.asroma.com/sw.js (application/javascript)
+xhr/fetch: 200 GET https://war.salesmanago.com/war/war.json?s=54zxdzbcdqqq46j4b&u=1a2c1256def-b36e6cd55bf2-ae2df380-0495f929-c29449fa-5126bfaa96fa&c=null&d=www (application/json)
+begin html: <!DOCTYPE html><html lang="en"><head>    <meta charset="UTF-8">   <meta name="viewport" content="width=device-width, initial-scale=1.0">   <meta http-equiv="X-UA-Compatible" content="ie=edge">    <title>AS Roma men's team official ticket sales</title>   <meta name="description" content="Buy match tickets and match packs for Serie A, Coppa Italia, and more.">   <meta http-equiv="keywords" content="">   <meta http-equiv="author" content="">    <meta name="referrer" content="origin-when-cross-origi

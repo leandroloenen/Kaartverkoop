@@ -8,6 +8,38 @@ X-WR-TIMEZONE:Europe/Amsterdam
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
+UID:parma-2027-01-03-seizoen-3@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20261231T100000Z
+DTEND:20261231T101500Z
+SUMMARY:Kartenverkauf Parma Calcio 1913 – Napoli: Dauerkarteninhaber
+DESCRIPTION:Dauerkarteninhaber. Parma Calcio 1913 – Napoli (Serie A\, Son
+ ntag 3 Januar 2027 um 18:00). https://footballticketscout.com/de/club/parm
+ a-calcio-1913/
+URL:https://footballticketscout.com/de/club/parma-calcio-1913/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kartenverkauf Parma Calcio 1913 – Napoli: Dauerkarteninhaber
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:parma-2027-01-03-vrij-4@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270108T100000Z
+DTEND:20270108T101500Z
+SUMMARY:Kartenverkauf Parma Calcio 1913 – Napoli: Freier Verkauf
+DESCRIPTION:Freier Verkauf. Parma Calcio 1913 – Napoli (Serie A\, Sonntag
+  3 Januar 2027 um 18:00). https://footballticketscout.com/de/club/parma-ca
+ lcio-1913/
+URL:https://footballticketscout.com/de/club/parma-calcio-1913/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kartenverkauf Parma Calcio 1913 – Napoli: Freier Verkauf
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:parma-2027-01-15-clubkaart-1@footballticketscout.com
 DTSTAMP:20260101T000000Z
 DTSTART:20261231T100000Z
