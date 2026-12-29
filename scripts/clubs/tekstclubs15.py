@@ -59,3 +59,40 @@ def haal_willem2_artikelen():
         if w:
             uit.append(w)
     return uit
+
+
+# ---------------------------------------------------------------- SC Cambuur
+CAM_KOP = re.compile(r"SC Cambuur\s*[–-]\s*([^\n]+?)\s*\n\s*(?:maandag|dinsdag|woensdag|donderdag|vrijdag|zaterdag|zondag)\s+(\d{1,2})\s+([a-z]+)\s*\|\s*(\d{1,2})[.:](\d{2})\s*uur", re.I)
+CAM_START = re.compile(r"Start kaartverkoop:\s*(?:maandag|dinsdag|woensdag|donderdag|vrijdag|zaterdag|zondag)\s+(\d{1,2})\s+([a-z]+),?\s*(\d{1,2})[.:](\d{2})\s*uur", re.I)
+CAM_PLICHT = re.compile(r"Club-?/?seizoenkaartverplichting:\s*(Nee|Ja)", re.I)
+
+
+def parse_cambuur_artikel(tekst, club="cambuur", bron=""):
+    k, s = CAM_KOP.search(tekst), CAM_START.search(tekst)
+    if not k or not s:
+        return None
+    mk, ms = t.MAANDEN_NL_LANG.get(k.group(3).lower()), t.MAANDEN_NL_LANG.get(s.group(2).lower())
+    if not mk or not ms:
+        return None
+    aftrap_dt = t.jaar_voor_dag(int(k.group(2)), mk, int(k.group(4)), int(k.group(5)))
+    if not aftrap_dt:
+        return None
+    aftrap = t.tekst_fmt(aftrap_dt)
+    j = _jaar_voor_fase(int(s.group(1)), ms, aftrap[:10])
+    moment = f"{j:04d}-{ms:02d}-{int(s.group(1)):02d}T{int(s.group(3)):02d}:{s.group(4)}"
+    p = CAM_PLICHT.search(tekst)
+    if p and p.group(1).lower() == "ja":
+        fase = ["clubkaart", moment, "(Seizoen)clubkaarthouders"]
+    else:
+        fase = ["vrij", moment, "Vrije verkoop"]
+    return wedstrijd(club, k.group(1).strip(), "Eredivisie", aftrap, fases=[fase], bron=bron)
+
+
+def haal_cambuur_artikelen():
+    testmap = os.environ.get("CAMBUUR_DETAIL_MAP", "")
+    uit = []
+    for adres, tekst in t.haal_paginas("https://www.cambuur.nl/nieuws/", r"/nieuws/kaartverkoop-[a-z0-9-]+/?$", 8, testmap):
+        w = parse_cambuur_artikel(tekst, "cambuur", adres)
+        if w:
+            uit.append(w)
+    return uit
