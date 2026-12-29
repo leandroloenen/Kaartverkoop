@@ -225,6 +225,11 @@ def verrijk_wedstrijdlijst(wedstrijden):
         italie.verrijk_italie(wedstrijden)
     except Exception as fout:  # noqa: BLE001
         print(f"[italie] WAARSCHUWING: Italiaanse nieuwsberichten niet verwerkt ({str(fout).splitlines()[0][:100]})")
+    try:   # Duitse clubs (Köln, Frankfurt, Leipzig, Schalke): fases uit een Duits nieuwsbericht
+        from clubs import duits
+        duits.verrijk_duits(wedstrijden)
+    except Exception as fout:  # noqa: BLE001
+        print(f"[duits] WAARSCHUWING: Duitse nieuwsberichten niet verwerkt ({str(fout).splitlines()[0][:100]})")
 
 
 def corrigeer_beker(wedstrijden, rijen):
