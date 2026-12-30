@@ -7,4 +7,37 @@ X-WR-CALNAME:Kaartverkoop Sheffield United
 X-WR-TIMEZONE:Europe/Amsterdam
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:sheffield-united-2027-01-30-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270104T090000Z
+DTEND:20270104T091500Z
+SUMMARY:Kaartverkoop Sheffield United – Charlton Athletic: Leden
+DESCRIPTION:Leden. Sheffield United – Charlton Athletic (Championship\, z
+ aterdag 30 januari 2027 om 16:00). https://footballticketscout.com/club/sh
+ effield-united/
+URL:https://footballticketscout.com/club/sheffield-united/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop Sheffield United – Charlton Athletic: Leden
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sheffield-united-2027-01-30-vrij-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270107T090000Z
+DTEND:20270107T091500Z
+SUMMARY:Kaartverkoop Sheffield United – Charlton Athletic: Vrije verkoop
+DESCRIPTION:Vrije verkoop. Sheffield United – Charlton Athletic (Champion
+ ship\, zaterdag 30 januari 2027 om 16:00). https://footballticketscout.com
+ /club/sheffield-united/
+URL:https://footballticketscout.com/club/sheffield-united/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop Sheffield United – Charlton Athletic: Vrije verk
+ oop
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
 END:VCALENDAR

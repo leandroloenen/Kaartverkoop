@@ -7,4 +7,112 @@ X-WR-CALNAME:Ticket sales Ipswich Town
 X-WR-TIMEZONE:Europe/Amsterdam
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:ipswich-town-2027-02-06-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270105T120000Z
+DTEND:20270105T121500Z
+SUMMARY:Ticket sale Ipswich Town – Tottenham Hotspur: Members' ballot: ap
+ plications open
+DESCRIPTION:Members' ballot: applications open. Ipswich Town – Tottenham 
+ Hotspur (Premier League\, Saturday 6 February 2027 at 13:30). https://foot
+ ballticketscout.com/en/club/ipswich-town/
+URL:https://footballticketscout.com/en/club/ipswich-town/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ticket sale Ipswich Town – Tottenham Hotspur: Members' ballot
+ : applications open
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ipswich-town-2027-02-06-lid-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270108T100000Z
+DTEND:20270108T101500Z
+SUMMARY:Ticket sale Ipswich Town – Tottenham Hotspur: Ballot: results and
+  purchase window open
+DESCRIPTION:Ballot: results and purchase window open. Ipswich Town – Tott
+ enham Hotspur (Premier League\, Saturday 6 February 2027 at 13:30). https:
+ //footballticketscout.com/en/club/ipswich-town/
+URL:https://footballticketscout.com/en/club/ipswich-town/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ticket sale Ipswich Town – Tottenham Hotspur: Ballot: results
+  and purchase window open
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ipswich-town-2027-02-06-lid-2@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270111T100000Z
+DTEND:20270111T101500Z
+SUMMARY:Ticket sale Ipswich Town – Tottenham Hotspur: Members without a s
+ eason ticket
+DESCRIPTION:Members without a season ticket. Ipswich Town – Tottenham Hot
+ spur (Premier League\, Saturday 6 February 2027 at 13:30). https://footbal
+ lticketscout.com/en/club/ipswich-town/
+URL:https://footballticketscout.com/en/club/ipswich-town/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ticket sale Ipswich Town – Tottenham Hotspur: Members without
+  a season ticket
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ipswich-town-2027-02-06-lid-3@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270112T100000Z
+DTEND:20270112T101500Z
+SUMMARY:Ticket sale Ipswich Town – Tottenham Hotspur: Members die ook een
+  seizoenkaart hebben
+DESCRIPTION:Members die ook een seizoenkaart hebben. Ipswich Town – Totte
+ nham Hotspur (Premier League\, Saturday 6 February 2027 at 13:30). https:/
+ /footballticketscout.com/en/club/ipswich-town/
+URL:https://footballticketscout.com/en/club/ipswich-town/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ticket sale Ipswich Town – Tottenham Hotspur: Members die ook
+  een seizoenkaart hebben
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ipswich-town-2027-02-06-seizoen-4@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270112T150000Z
+DTEND:20270112T151500Z
+SUMMARY:Ticket sale Ipswich Town – Tottenham Hotspur: Season ticket holde
+ rs
+DESCRIPTION:Season ticket holders. Ipswich Town – Tottenham Hotspur (Prem
+ ier League\, Saturday 6 February 2027 at 13:30). https://footballticketsco
+ ut.com/en/club/ipswich-town/
+URL:https://footballticketscout.com/en/club/ipswich-town/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ticket sale Ipswich Town – Tottenham Hotspur: Season ticket h
+ olders
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ipswich-town-2027-02-06-vrij-5@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270113T100000Z
+DTEND:20270113T101500Z
+SUMMARY:Ticket sale Ipswich Town – Tottenham Hotspur: Supporters met eerd
+ ere aankoopgeschiedenis
+DESCRIPTION:Supporters met eerdere aankoopgeschiedenis. Ipswich Town – To
+ ttenham Hotspur (Premier League\, Saturday 6 February 2027 at 13:30). http
+ s://footballticketscout.com/en/club/ipswich-town/
+URL:https://footballticketscout.com/en/club/ipswich-town/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ticket sale Ipswich Town – Tottenham Hotspur: Supporters met 
+ eerdere aankoopgeschiedenis
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
 END:VCALENDAR

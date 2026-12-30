@@ -188,8 +188,8 @@ titel: Home matches | Bayer 04 Leverkusen Fanshop | Bayer 04 Leverkusen Fanshop
 lengte html: 160535 tekens; frames: 1
 xhr/fetch: 200 POST https://www.bayer04.de/shop/api/v1/cart-pimcore (application/json)
 xhr/fetch: 200 GET https://www.bayer04.de/en-us/shop/api/translations (application/json)
-xhr/fetch: 200 GET https://api.usercentrics.eu/settings/GBUfjS3d1/latest/languages.json (application/json)
 xhr/fetch: 200 GET https://werkself-web-api-prod-cached.b04itpg.de/api/metadata/menu/shop (application/json; charset=utf-)
+xhr/fetch: 200 GET https://api.usercentrics.eu/settings/GBUfjS3d1/latest/languages.json (application/json)
 xhr/fetch: 200 GET https://www.bayer04.de/en-us/shop/user (application/json)
 xhr/fetch: 200 GET https://www.bayer04.de/en-us/shop/cart/list (application/json)
 xhr/fetch: 200 GET https://www.bayer04.de/shop/api/v1/menu (application/json)

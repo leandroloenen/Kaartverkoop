@@ -7,4 +7,112 @@ X-WR-CALNAME:Kartenverkauf Ipswich Town
 X-WR-TIMEZONE:Europe/Amsterdam
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:ipswich-town-2027-02-06-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270105T120000Z
+DTEND:20270105T121500Z
+SUMMARY:Kartenverkauf Ipswich Town – Tottenham Hotspur: Mitglieder' ballo
+ t: applications open
+DESCRIPTION:Mitglieder' ballot: applications open. Ipswich Town – Tottenh
+ am Hotspur (Premier League\, Samstag 6 Februar 2027 um 13:30). https://foo
+ tballticketscout.com/de/club/ipswich-town/
+URL:https://footballticketscout.com/de/club/ipswich-town/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kartenverkauf Ipswich Town – Tottenham Hotspur: Mitglieder' b
+ allot: applications open
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ipswich-town-2027-02-06-lid-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270108T100000Z
+DTEND:20270108T101500Z
+SUMMARY:Kartenverkauf Ipswich Town – Tottenham Hotspur: Ballot: results a
+ nd purchase window open
+DESCRIPTION:Ballot: results and purchase window open. Ipswich Town – Tott
+ enham Hotspur (Premier League\, Samstag 6 Februar 2027 um 13:30). https://
+ footballticketscout.com/de/club/ipswich-town/
+URL:https://footballticketscout.com/de/club/ipswich-town/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kartenverkauf Ipswich Town – Tottenham Hotspur: Ballot: resul
+ ts and purchase window open
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ipswich-town-2027-02-06-lid-2@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270111T100000Z
+DTEND:20270111T101500Z
+SUMMARY:Kartenverkauf Ipswich Town – Tottenham Hotspur: Mitglieder withou
+ t a season ticket
+DESCRIPTION:Mitglieder without a season ticket. Ipswich Town – Tottenham 
+ Hotspur (Premier League\, Samstag 6 Februar 2027 um 13:30). https://footba
+ llticketscout.com/de/club/ipswich-town/
+URL:https://footballticketscout.com/de/club/ipswich-town/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kartenverkauf Ipswich Town – Tottenham Hotspur: Mitglieder wi
+ thout a season ticket
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ipswich-town-2027-02-06-lid-3@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270112T100000Z
+DTEND:20270112T101500Z
+SUMMARY:Kartenverkauf Ipswich Town – Tottenham Hotspur: Mitglieder die oo
+ k een seizoenkaart hebben
+DESCRIPTION:Mitglieder die ook een seizoenkaart hebben. Ipswich Town – To
+ ttenham Hotspur (Premier League\, Samstag 6 Februar 2027 um 13:30). https:
+ //footballticketscout.com/de/club/ipswich-town/
+URL:https://footballticketscout.com/de/club/ipswich-town/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kartenverkauf Ipswich Town – Tottenham Hotspur: Mitglieder di
+ e ook een seizoenkaart hebben
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ipswich-town-2027-02-06-seizoen-4@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270112T150000Z
+DTEND:20270112T151500Z
+SUMMARY:Kartenverkauf Ipswich Town – Tottenham Hotspur: Dauerkarteninhabe
+ r
+DESCRIPTION:Dauerkarteninhaber. Ipswich Town – Tottenham Hotspur (Premier
+  League\, Samstag 6 Februar 2027 um 13:30). https://footballticketscout.co
+ m/de/club/ipswich-town/
+URL:https://footballticketscout.com/de/club/ipswich-town/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kartenverkauf Ipswich Town – Tottenham Hotspur: Dauerkartenin
+ haber
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ipswich-town-2027-02-06-vrij-5@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270113T100000Z
+DTEND:20270113T101500Z
+SUMMARY:Kartenverkauf Ipswich Town – Tottenham Hotspur: Supporters met ee
+ rdere aankoopgeschiedenis
+DESCRIPTION:Supporters met eerdere aankoopgeschiedenis. Ipswich Town – To
+ ttenham Hotspur (Premier League\, Samstag 6 Februar 2027 um 13:30). https:
+ //footballticketscout.com/de/club/ipswich-town/
+URL:https://footballticketscout.com/de/club/ipswich-town/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kartenverkauf Ipswich Town – Tottenham Hotspur: Supporters me
+ t eerdere aankoopgeschiedenis
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
 END:VCALENDAR

@@ -309,6 +309,19 @@
   ]
  },
  {
+  "k": "aston-villa",
+  "naam": "Aston Villa",
+  "tegen": "More Info Liverpool",
+  "comp": "Premier League",
+  "aftrap": "2026-12-30T21:15",
+  "stadion": "Villa Park",
+  "stad": "Birmingham",
+  "status": "Verkauf hat begonnen",
+  "waarom": [
+   "Gespielt im Villa Park (Birmingham)."
+  ]
+ },
+ {
   "k": "ipswich-town",
   "naam": "Ipswich Town",
   "tegen": "Chelsea",
@@ -425,6 +438,19 @@
   "waarom": [
    "Ohne Mitgliedschaft erhältlich (freier Verkauf).",
    "Gespielt im St Andrew's (Birmingham)."
+  ]
+ },
+ {
+  "k": "derby",
+  "naam": "Derby County",
+  "tegen": "Blackburn Rovers",
+  "comp": "Championship",
+  "aftrap": "2027-01-01T16:00",
+  "stadion": "Pride Park",
+  "stad": "Derby",
+  "status": "Karten im Verkauf",
+  "waarom": [
+   "Gespielt im Pride Park (Derby)."
   ]
  },
  {

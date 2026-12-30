@@ -180,6 +180,20 @@
   ]
  },
  {
+  "k": "bournemouth",
+  "naam": "AFC Bournemouth",
+  "tegen": "Fulham",
+  "comp": "Premier League",
+  "aftrap": "2027-01-31T15:00",
+  "stadion": "Vitality Stadium",
+  "stad": "Bournemouth",
+  "moment": "2026-12-29T11:00",
+  "label": "Mitglieder: Cherry Tuesday (1+ home points)",
+  "waarom": [
+   "Gespielt im Vitality Stadium (Bournemouth)."
+  ]
+ },
+ {
   "k": "porto",
   "naam": "FC Porto",
   "tegen": "SL Benfica",
@@ -192,6 +206,34 @@
   "waarom": [
    "Pokalspiel: Der Sieger kommt weiter, es geht also um alles.",
    "Gespielt im Estádio do Dragão (Porto)."
+  ]
+ },
+ {
+  "k": "coventry",
+  "naam": "Coventry City",
+  "tegen": "Everton",
+  "comp": "Premier League",
+  "aftrap": "2027-01-16T13:30",
+  "stadion": "Coventry Building Society Arena",
+  "stad": "Coventry",
+  "moment": "2026-12-29T12:00",
+  "label": "Previous buyers: assign tickets to new supporters",
+  "waarom": [
+   "Gespielt im Coventry Building Society Arena (Coventry)."
+  ]
+ },
+ {
+  "k": "coventry",
+  "naam": "Coventry City",
+  "tegen": "Leeds United",
+  "comp": "Premier League",
+  "aftrap": "2027-01-31T15:00",
+  "stadion": "Coventry Building Society Arena",
+  "stad": "Coventry",
+  "moment": "2026-12-29T12:00",
+  "label": "Previous buyers: assign tickets to new supporters",
+  "waarom": [
+   "Gespielt im Coventry Building Society Arena (Coventry)."
   ]
  },
  {

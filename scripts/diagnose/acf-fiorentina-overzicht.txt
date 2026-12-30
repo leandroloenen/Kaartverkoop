@@ -1,6 +1,6 @@
 ADRES: https://www.acffiorentina.com/en/news
 patroon: /en/news/info-biglietti-fiorentina-vs-[a-z0-9-]+$
-aantal links op de pagina: 276
+aantal links op de pagina: 281
 
 https://www.acffiorentina.com/en/centenario
 https://www.acffiorentina.com/en/viola-park-efcba4463b517f137f62c85ae31dd127
@@ -48,6 +48,10 @@ https://www.acffiorentina.com/en
 https://www.acffiorentina.com/en/news#
 https://www.acffiorentina.com/en/faq
 https://www.acffiorentina.com/en/authentication/login
+https://wa.me/?text=Fiorentina%20v%20Lecce:%20Ticket%20Information%20https://www.acffiorentina.com/en/news/info-biglietti-fiorentina-vs-lecce-291226
+http://twitter.com/share?url=https://www.acffiorentina.com/en/news/info-biglietti-fiorentina-vs-lecce-291226
+https://www.facebook.com/sharer/sharer.php?u=https://www.acffiorentina.com/en/news/info-biglietti-fiorentina-vs-lecce-291226
+https://www.acffiorentina.com/en/news/info-biglietti-fiorentina-vs-lecce-291226
 https://wa.me/?text=Alessandro%20Antonello%20appointed%20new%20CEO%20of%20ACF%20Fiorentina%20https://www.acffiorentina.com/en/news/acf-fiorentina,-alessandro-antonello-e-il-nuovo-ceo
 http://twitter.com/share?url=https://www.acffiorentina.com/en/news/acf-fiorentina,-alessandro-antonello-e-il-nuovo-ceo
 https://www.facebook.com/sharer/sharer.php?u=https://www.acffiorentina.com/en/news/acf-fiorentina,-alessandro-antonello-e-il-nuovo-ceo
@@ -118,41 +122,37 @@ https://www.acffiorentina.com/en/fiorentina-youth-men-u20
 https://www.fiorentinastore.com/gb
 https://www.acffiorentina.com/en/inviola/baby-pack
 https://www.acffiorentina.com/en/stampa
-https://www.acffiorentina.com/en/documents
-https://www.acffiorentina.com/getContentAsset/95102c67-976d-466d-a7da-14769f7e81ca/19f907e4-0a53-4ae6-8e45-26658ac24c6c/Term-Of-Use.pdf?language=en
-https://www.acffiorentina.com/getContentAsset/53ea96c7-007d-49c3-a725-50a2bdc4ea6f/19f907e4-0a53-4ae6-8e45-26658ac24c6c/EN_Privacy-e-Cookie-policy-Fiorentina-Official-App-e-sito_rev-6-0_29102026.pdf?language=en
-https://www.iubenda.com/privacy-policy/77265022/cookie-policy
 
 ----- NETWERKDIAGNOSE -----
 hoofdpagina: 200 https://www.acffiorentina.com/en/news server=Kestrel cf-ray=nee inhoud=text/html; charset=utf-8
 eindadres: https://www.acffiorentina.com/en/news
 titel: ACF Fiorentina | News
-lengte html: 286629 tekens; frames: 2
-xhr/fetch: 200 POST https://pagead2.googlesyndication.com/ccm/collect?rcb=14&frm=0&apvc=1&ae=g&en=page_view&dl=https%3A%2F%2Fwww.acffiorentina.com%2Fen%2Fnews&s (-)
+lengte html: 290308 tekens; frames: 2
+xhr/fetch: 200 POST https://pagead2.googlesyndication.com/ccm/collect?rcb=5&frm=0&apvc=1&ae=g&en=page_view&dl=https%3A%2F%2Fwww.acffiorentina.com%2Fen%2Fnews&sc (-)
 xhr/fetch: 200 GET https://maps.googleapis.com/maps/api/mapsjs/gen_204?csp_test=true (application/json; charset=UTF-)
-xhr/fetch: 200 POST https://pagead2.googlesyndication.com/ccm/collect?rcb=7&frm=0&apvc=0&tid=AW-10865403917&en=page_view&dl=https%3A%2F%2Fwww.acffiorentina.com% (-)
-xhr/fetch: 204 POST https://www.google-analytics.com/g/collect?v=2&tid=G-EKC655Q48G&gtm=45je6cg1v888750198za20ozb889289021zd889289021xf1&_p=1798621821744&gcs=G1 (text/plain)
-xhr/fetch: 200 GET https://cdn.plyr.io/3.7.8/plyr.svg (image/svg+xml)
-xhr/fetch: 200 GET https://cdn.plyr.io/3.7.8/plyr.svg (image/svg+xml)
-xhr/fetch: 200 GET https://cdn.plyr.io/3.7.8/plyr.svg (image/svg+xml)
-xhr/fetch: 200 GET https://cdn.plyr.io/3.7.8/plyr.svg (image/svg+xml)
-xhr/fetch: 200 GET https://cdn.plyr.io/3.7.8/plyr.svg (image/svg+xml)
-xhr/fetch: 200 GET https://cdn.plyr.io/3.7.8/plyr.svg (image/svg+xml)
-xhr/fetch: 200 GET https://cdn.plyr.io/3.7.8/plyr.svg (image/svg+xml)
-xhr/fetch: 200 GET https://cdn.plyr.io/3.7.8/plyr.svg (image/svg+xml)
-xhr/fetch: 200 GET https://cdn.plyr.io/3.7.8/plyr.svg (image/svg+xml)
+xhr/fetch: 200 POST https://pagead2.googlesyndication.com/ccm/collect?rcb=5&frm=0&apvc=0&tid=AW-10865403917&en=page_view&dl=https%3A%2F%2Fwww.acffiorentina.com% (-)
+xhr/fetch: 204 POST https://www.google-analytics.com/g/collect?v=2&tid=G-EKC655Q48G&gtm=45je6cg1v888750198za20ozb889289021zd889289021xf1&_p=1798629820805&gcs=G1 (text/plain)
 xhr/fetch: 200 POST https://www.acffiorentina.com/kentico.activities/kenticoactivitylogger/log (text/plain)
+xhr/fetch: 200 GET https://cdn.plyr.io/3.7.8/plyr.svg (image/svg+xml)
+xhr/fetch: 200 GET https://cdn.plyr.io/3.7.8/plyr.svg (image/svg+xml)
+xhr/fetch: 200 GET https://cdn.plyr.io/3.7.8/plyr.svg (image/svg+xml)
+xhr/fetch: 200 GET https://cdn.plyr.io/3.7.8/plyr.svg (image/svg+xml)
+xhr/fetch: 200 GET https://cdn.plyr.io/3.7.8/plyr.svg (image/svg+xml)
+xhr/fetch: 200 GET https://cdn.plyr.io/3.7.8/plyr.svg (image/svg+xml)
+xhr/fetch: 200 GET https://cdn.plyr.io/3.7.8/plyr.svg (image/svg+xml)
+xhr/fetch: 200 GET https://cdn.plyr.io/3.7.8/plyr.svg (image/svg+xml)
+xhr/fetch: 200 GET https://cdn.plyr.io/3.7.8/plyr.svg (image/svg+xml)
 xhr/fetch: 204 POST https://idb.iubenda.com/csdata?db=hits1 (-)
-xhr/fetch: 204 POST https://www.google-analytics.com/g/collect?v=2&tid=G-EKC655Q48G&gtm=45je6cg1v888750198z8889289021za20gzb889289021zd889289021xf1&_p=179862182 (text/plain)
-xhr/fetch: 204 POST https://www.google-analytics.com/g/collect?v=2&tid=G-EKC655Q48G&gtm=45je6cg1v888750198za20gzb889289021zd889289021xf1&_p=1798621821744&gcs=G1 (text/plain)
+xhr/fetch: 204 POST https://www.google-analytics.com/g/collect?v=2&tid=G-EKC655Q48G&gtm=45je6cg1v888750198z8889289021za20gzb889289021zd889289021xf1&_p=179862982 (text/plain)
+xhr/fetch: 204 POST https://www.google-analytics.com/g/collect?v=2&tid=G-EKC655Q48G&gtm=45je6cg1v888750198za20gzb889289021zd889289021xf1&_p=1798629820805&gcs=G1 (text/plain)
 mislukt: https://acffiorentina-cdn.thron.com/static/2SU3MR_Allenamento_27_dicembre_169_VM1TYN.mp4?xseo= -> net::ERR_ABORTED
 mislukt: https://acffiorentina-cdn.thron.com/static/2SU3MR_Allenamento_27_dicembre_169_VM1TYN.mp4?xseo= -> net::ERR_ABORTED
-mislukt: https://acffiorentina-cdn.thron.com/static/CG58VA_TROFEI_VIOLA_Supercoppa_1996_O7F12V.mp4?xseo= -> net::ERR_ABORTED
-mislukt: https://acffiorentina-cdn.thron.com/static/CG58VA_TROFEI_VIOLA_Supercoppa_1996_O7F12V.mp4?xseo= -> net::ERR_ABORTED
+mislukt: https://acffiorentina-cdn.thron.com/static/M5UC99_Allenamento_29_dicembre_169_v1_TTO9EM.mp4?xseo= -> net::ERR_ABORTED
 mislukt: https://acffiorentina-cdn.thron.com/static/IG2NON_Torneo_post_Natale_169_SFM8JE.mp4?xseo= -> net::ERR_ABORTED
 mislukt: https://acffiorentina-cdn.thron.com/static/UGR7Z5_Allenamento_28_dicembre_169_CXVW6V.mp4?xseo= -> net::ERR_ABORTED
-mislukt: https://acffiorentina-cdn.thron.com/static/IG2NON_Torneo_post_Natale_169_SFM8JE.mp4?xseo= -> net::ERR_ABORTED
-mislukt: https://acffiorentina-cdn.thron.com/static/8GATDL_Highlights_Fiorentina_-_Bologna_F2SFTV.mp4?xseo= -> net::ERR_ABORTED
+mislukt: https://acffiorentina-cdn.thron.com/static/CG58VA_TROFEI_VIOLA_Supercoppa_1996_O7F12V.mp4?xseo= -> net::ERR_ABORTED
 mislukt: https://acffiorentina-cdn.thron.com/static/UGR7Z5_Allenamento_28_dicembre_169_CXVW6V.mp4?xseo= -> net::ERR_ABORTED
 mislukt: https://acffiorentina-cdn.thron.com/static/M5UC99_Allenamento_29_dicembre_169_v1_TTO9EM.mp4?xseo= -> net::ERR_ABORTED
+mislukt: https://acffiorentina-cdn.thron.com/static/IG2NON_Torneo_post_Natale_169_SFM8JE.mp4?xseo= -> net::ERR_ABORTED
+mislukt: https://acffiorentina-cdn.thron.com/static/CG58VA_TROFEI_VIOLA_Supercoppa_1996_O7F12V.mp4?xseo= -> net::ERR_ABORTED
 begin html: <!DOCTYPE html><html lang="en" data-bs-theme="dark"><head>     <meta charset="utf-8">     <meta name="viewport" content="width=device-width, initial-scale=1">     <meta http-equiv="x-ua-compatible" content="ie=edge">     <meta name="referrer" content="always">      <title>ACF Fiorentina | News</title>          <meta name="description" content="News ACF Fiorentina: stay updated on all the latest news, matches, results, events and updates from the Viola world.">         <meta property="og:descript

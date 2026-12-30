@@ -7,4 +7,39 @@ X-WR-CALNAME:Kartenverkauf Sheffield United
 X-WR-TIMEZONE:Europe/Amsterdam
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:sheffield-united-2027-01-30-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270104T090000Z
+DTEND:20270104T091500Z
+SUMMARY:Kartenverkauf Sheffield United – Charlton Athletic: Mitglieder
+DESCRIPTION:Mitglieder. Sheffield United – Charlton Athletic (Championshi
+ p\, Samstag 30 Januar 2027 um 16:00). https://footballticketscout.com/de/c
+ lub/sheffield-united/
+URL:https://footballticketscout.com/de/club/sheffield-united/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kartenverkauf Sheffield United – Charlton Athletic: Mitgliede
+ r
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sheffield-united-2027-01-30-vrij-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270107T090000Z
+DTEND:20270107T091500Z
+SUMMARY:Kartenverkauf Sheffield United – Charlton Athletic: Freier Verkau
+ f
+DESCRIPTION:Freier Verkauf. Sheffield United – Charlton Athletic (Champio
+ nship\, Samstag 30 Januar 2027 um 16:00). https://footballticketscout.com/
+ de/club/sheffield-united/
+URL:https://footballticketscout.com/de/club/sheffield-united/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kartenverkauf Sheffield United – Charlton Athletic: Freier Ve
+ rkauf
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
 END:VCALENDAR

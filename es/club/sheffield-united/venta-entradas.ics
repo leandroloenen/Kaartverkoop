@@ -7,4 +7,39 @@ X-WR-CALNAME:Venta de entradas Sheffield United
 X-WR-TIMEZONE:Europe/Amsterdam
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:sheffield-united-2027-01-30-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270104T090000Z
+DTEND:20270104T091500Z
+SUMMARY:Venta de entradas Sheffield United – Charlton Athletic: Socios
+DESCRIPTION:Socios. Sheffield United – Charlton Athletic (Championship\, 
+ sábado 30 enero 2027 a las 16:00). https://footballticketscout.com/es/clu
+ b/sheffield-united/
+URL:https://footballticketscout.com/es/club/sheffield-united/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Venta de entradas Sheffield United – Charlton Athletic: Socio
+ s
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sheffield-united-2027-01-30-vrij-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270107T090000Z
+DTEND:20270107T091500Z
+SUMMARY:Venta de entradas Sheffield United – Charlton Athletic: Venta gen
+ eral
+DESCRIPTION:Venta general. Sheffield United – Charlton Athletic (Champion
+ ship\, sábado 30 enero 2027 a las 16:00). https://footballticketscout.com
+ /es/club/sheffield-united/
+URL:https://footballticketscout.com/es/club/sheffield-united/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Venta de entradas Sheffield United – Charlton Athletic: Venta
+  general
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
 END:VCALENDAR

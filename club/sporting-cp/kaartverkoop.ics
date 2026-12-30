@@ -8,42 +8,6 @@ X-WR-TIMEZONE:Europe/Amsterdam
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:sporting-2027-01-16-vrij-7@footballticketscout.com
-DTSTAMP:20260101T000000Z
-DTSTART:20261229T110000Z
-DTEND:20261229T111500Z
-SUMMARY:Kaartverkoop Sporting CP – Cf Estrela Da Amadora: Vrije verkoop (
- reguliere prijs)
-DESCRIPTION:Vrije verkoop (reguliere prijs). Sporting CP – Cf Estrela Da 
- Amadora (Primeira Liga\, zaterdag 16 januari 2027 om 21:30). https://footb
- allticketscout.com/club/sporting-cp/
-URL:https://footballticketscout.com/club/sporting-cp/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Kaartverkoop Sporting CP – Cf Estrela Da Amadora: Vrije verko
- op (reguliere prijs)
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sporting-2027-01-16-vrij-8@footballticketscout.com
-DTSTAMP:20260101T000000Z
-DTSTART:20261229T110000Z
-DTEND:20261229T111500Z
-SUMMARY:Kaartverkoop Sporting CP – Cf Estrela Da Amadora: Supporters (nor
- male prijs)
-DESCRIPTION:Supporters (normale prijs). Sporting CP – Cf Estrela Da Amado
- ra (Primeira Liga\, zaterdag 16 januari 2027 om 21:30). https://footballti
- cketscout.com/club/sporting-cp/
-URL:https://footballticketscout.com/club/sporting-cp/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Kaartverkoop Sporting CP – Cf Estrela Da Amadora: Supporters 
- (normale prijs)
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:sporting-2027-01-16-vrij-9@footballticketscout.com
 DTSTAMP:20260101T000000Z
 DTSTART:20261231T110000Z

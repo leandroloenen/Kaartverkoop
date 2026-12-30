@@ -4,6 +4,10 @@
    "eerst": "2026-12-30",
    "fout": 0
   },
+  "https://www.acffiorentina.com/en/news/info-biglietti-fiorentina-vs-lecce-291226": {
+   "eerst": "2026-12-30",
+   "fout": 0
+  },
   "https://www.acffiorentina.com/news/info-biglietti-fiorentina-vs-cagliari-161126": {
    "eerst": "2026-12-30",
    "fout": 0,
@@ -115,6 +119,11 @@
    "fout": 0,
    "n": true
   },
+  "https://www.acmonza.com/it/news/monza-frosinone-2627-biglietti/": {
+   "eerst": "2026-12-30",
+   "fout": 0,
+   "n": true
+  },
   "https://www.acmonza.com/it/news/monza-milan-2627-biglietti-ospiti/": {
    "eerst": "2026-12-30",
    "fout": 0,
@@ -168,6 +177,10 @@
    "fout": 0
   },
   "https://billetterie.asmonaco.com/fr/nous-contacter": {
+   "eerst": "2026-12-30",
+   "fout": 0
+  },
+  "https://www.asmonaco.com/fr/news/vente-zones-reservees-acces-les-infos-billetterie-pour-le-derby-face-a-nice": {
    "eerst": "2026-12-30",
    "fout": 0
   }
@@ -600,6 +613,12 @@
    "fout": 0
   }
  },
+ "dcfc.co.uk": {
+  "https://www.dcfc.co.uk/news/2026/12/tickets-blackburn-rovers-h-2": {
+   "eerst": "2026-12-30",
+   "fout": 0
+  }
+ },
  "en.atalanta.it": {
   "https://en.atalanta.it/news/atalanta-v-como-ticket-info-serie-a-enilive-2026-27-md18": {
    "eerst": "2026-12-30",
@@ -619,7 +638,7 @@
  "fc.de": {
   "https://fc.de/aktuelles/news/early-bird-vorverkauf-exklusiv-fuer-fc-mitglieder": {
    "eerst": "2026-12-30",
-   "fout": 0,
+   "fout": 1,
    "n": true
   },
   "https://fc.de/aktuelles/news/rueckrunden-vvk-early-bird-fuer-fc-mitglieder-startet-am-freitag": {
@@ -1151,6 +1170,12 @@
    "fout": 0
   },
   "https://www.sslazio.it/it/news/biglietteria/serie-a-enilive-or-lazio-roma-vendita-dei-biglietti-per-abbonati-settore-sud-e-aquilotti": {
+   "eerst": "2026-12-30",
+   "fout": 0
+  }
+ },
+ "sufc.co.uk": {
+  "https://www.sufc.co.uk/news/2026/december/30/charlton-home-tickets/": {
    "eerst": "2026-12-30",
    "fout": 0
   }

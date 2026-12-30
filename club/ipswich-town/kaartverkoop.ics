@@ -7,4 +7,112 @@ X-WR-CALNAME:Kaartverkoop Ipswich Town
 X-WR-TIMEZONE:Europe/Amsterdam
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:ipswich-town-2027-02-06-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270105T120000Z
+DTEND:20270105T121500Z
+SUMMARY:Kaartverkoop Ipswich Town – Tottenham Hotspur: Loting voor leden:
+  aanvragen openen
+DESCRIPTION:Loting voor leden: aanvragen openen. Ipswich Town – Tottenham
+  Hotspur (Premier League\, zaterdag 6 februari 2027 om 13:30). https://foo
+ tballticketscout.com/club/ipswich-town/
+URL:https://footballticketscout.com/club/ipswich-town/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop Ipswich Town – Tottenham Hotspur: Loting voor le
+ den: aanvragen openen
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ipswich-town-2027-02-06-lid-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270108T100000Z
+DTEND:20270108T101500Z
+SUMMARY:Kaartverkoop Ipswich Town – Tottenham Hotspur: Loting: uitslag en
+  aankoopvenster opent
+DESCRIPTION:Loting: uitslag en aankoopvenster opent. Ipswich Town – Totte
+ nham Hotspur (Premier League\, zaterdag 6 februari 2027 om 13:30). https:/
+ /footballticketscout.com/club/ipswich-town/
+URL:https://footballticketscout.com/club/ipswich-town/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop Ipswich Town – Tottenham Hotspur: Loting: uitsla
+ g en aankoopvenster opent
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ipswich-town-2027-02-06-lid-2@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270111T100000Z
+DTEND:20270111T101500Z
+SUMMARY:Kaartverkoop Ipswich Town – Tottenham Hotspur: Leden zonder seizo
+ enkaart
+DESCRIPTION:Leden zonder seizoenkaart. Ipswich Town – Tottenham Hotspur (
+ Premier League\, zaterdag 6 februari 2027 om 13:30). https://footballticke
+ tscout.com/club/ipswich-town/
+URL:https://footballticketscout.com/club/ipswich-town/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop Ipswich Town – Tottenham Hotspur: Leden zonder s
+ eizoenkaart
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ipswich-town-2027-02-06-lid-3@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270112T100000Z
+DTEND:20270112T101500Z
+SUMMARY:Kaartverkoop Ipswich Town – Tottenham Hotspur: Leden die ook een 
+ seizoenkaart hebben
+DESCRIPTION:Leden die ook een seizoenkaart hebben. Ipswich Town – Tottenh
+ am Hotspur (Premier League\, zaterdag 6 februari 2027 om 13:30). https://f
+ ootballticketscout.com/club/ipswich-town/
+URL:https://footballticketscout.com/club/ipswich-town/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop Ipswich Town – Tottenham Hotspur: Leden die ook 
+ een seizoenkaart hebben
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ipswich-town-2027-02-06-seizoen-4@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270112T150000Z
+DTEND:20270112T151500Z
+SUMMARY:Kaartverkoop Ipswich Town – Tottenham Hotspur: Seizoenkaarthouder
+ s
+DESCRIPTION:Seizoenkaarthouders. Ipswich Town – Tottenham Hotspur (Premie
+ r League\, zaterdag 6 februari 2027 om 13:30). https://footballticketscout
+ .com/club/ipswich-town/
+URL:https://footballticketscout.com/club/ipswich-town/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop Ipswich Town – Tottenham Hotspur: Seizoenkaartho
+ uders
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ipswich-town-2027-02-06-vrij-5@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270113T100000Z
+DTEND:20270113T101500Z
+SUMMARY:Kaartverkoop Ipswich Town – Tottenham Hotspur: Supporters met eer
+ dere aankoopgeschiedenis
+DESCRIPTION:Supporters met eerdere aankoopgeschiedenis. Ipswich Town – To
+ ttenham Hotspur (Premier League\, zaterdag 6 februari 2027 om 13:30). http
+ s://footballticketscout.com/club/ipswich-town/
+URL:https://footballticketscout.com/club/ipswich-town/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop Ipswich Town – Tottenham Hotspur: Supporters met
+  eerdere aankoopgeschiedenis
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
 END:VCALENDAR
