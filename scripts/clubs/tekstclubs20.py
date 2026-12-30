@@ -721,10 +721,8 @@ def haal_psg(adres, test, sleutel="psg"):
         print(f"[psg] lezen op de site mislukt: {str(fout).splitlines()[0][:120]}")
     pad = Path(__file__).resolve().parent.parent / "handmatig" / "psg.txt"
     if not uit and not test and pad.exists():
-        from time import time as _nu
-
-        dagen = int((_nu() - pad.stat().st_mtime) / 86400)
-        print(f"[psg] site niet leesbaar: tekst uit scripts/handmatig/psg.txt gebruikt (bestand is {dagen} dagen oud)" + (" - VERVERS DIT BESTAND, de statussen kunnen niet meer kloppen" if dagen > 7 else ""))
+        dagen = t.handmatige_leeftijd(pad)
+        print(f"[psg] site niet leesbaar: tekst uit scripts/handmatig/psg.txt gebruikt (tekst is {dagen} dagen geleden bijgewerkt)" + (" - VERVERS DIT BESTAND, de statussen kunnen niet meer kloppen" if dagen > 7 else ""))
         uit = parse_psg(pad.read_text(encoding="utf-8").replace("\xa0", " "), sleutel, adres + " (handmatig)")
     return uit
 
