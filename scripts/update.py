@@ -235,6 +235,8 @@ def verrijk_wedstrijdlijst(wedstrijden):
         frankrijk.verrijk_frankrijk(wedstrijden)
     except Exception as fout:  # noqa: BLE001
         print(f"[frankrijk] WAARSCHUWING: Franse nieuwsberichten niet verwerkt ({str(fout).splitlines()[0][:100]})")
+    from clubs import controle   # controle achteraf: staat er een artikel terwijl de wedstrijd 'Verkoopinfo volgt' toont?
+    controle.meld(wedstrijden)
 
 
 def corrigeer_beker(wedstrijden, rijen):
