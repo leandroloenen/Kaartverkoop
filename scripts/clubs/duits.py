@@ -81,14 +81,16 @@ def _zinnen(tekst):
 # ------------------------------------------------------------------ RB Leipzig
 def parse_leipzig(tekst, bron=""):
     tekst = _schoon(tekst)
-    k = re.search(r"empfang\w*\s+(?:unsere|die)\s+Roten Bullen\s+(?:den|die|das)?\s*([^.\n]+?)\s+in der (?:Red Bull )?Arena", tekst)
+    k = re.search(r"empfang\w*\s+(?:unsere|die)\s+Roten Bullen\s+(?:den|die|das)?\s*([^.\n]+?)\s+(?:in der|zum|im|zu)\b", tekst)
+    if not k:   # vaste kop van elk thuisbericht: "TICKET-INFORMATIONEN: RB LEIPZIG – SHAKHTAR DONETSK" (uitwedstrijden hebben die kop niet)
+        k = re.search(r"TICKET-INFORMATIONEN:\s*RB LEIPZIG\s*[–-]\s*([^\n]+)", tekst, re.I)
     if not k:
         k = re.search(r"(?:RB Leipzig|RBL)\s+(?:vs\.?|gegen)\s+((?:[A-ZÄÖÜ0-9][\w.ÄÖÜäöüß-]*\s?){1,4})", tekst[:1500])
     if not k:
         k = re.search(r"Tickets (?:für|gegen)[^\n]*?(?:gegen|vs\.?)\s+((?:[A-ZÄÖÜ0-9][\w.ÄÖÜäöüß-]*\s?){1,4})", tekst[:600])
     if not k:
         return []
-    a = re.search(r"am (?:" + DAG + r"),?\s*(\d{1,2})\.\s*(" + MND + r")\s+um\s+(\d{1,2})[.:](\d{2})\s*Uhr", tekst, re.I)
+    a = re.search(r"(?:" + DAG + r",?\s*)?(\d{1,2})\.\s*(" + MND + r")(?:\s+\d{4})?,?\s+um\s+(\d{1,2})[.:](\d{2})\s*Uhr", tekst, re.I)
     aftrap = _moment(_dat(int(a.group(1)), MAANDEN[a.group(2).lower()]), a.group(3), a.group(4)) if a else None
     fases, dag = [], None
     regels = [r.strip() for r in tekst.split("\n") if r.strip()]
@@ -97,7 +99,7 @@ def parse_leipzig(tekst, bron=""):
         if dm:
             dag = _dat(int(dm.group(1)), MAANDEN[dm.group(2).lower()])
             continue
-        um = re.match(r"^(\d{1,2})[.:](\d{2})\s*Uhr\b[\s:–-]*(.*)$", r)
+        um = re.match(r"^(\d{1,2})[.:](\d{2})\s*Uhr\b[\s:–-]*(.*)$", r, re.I)
         if um and dag:
             wie = (um.group(3) or (regels[i + 1] if i + 1 < len(regels) else "")).lower()
             if "freier verkauf" in wie or "freie verkauf" in wie:
@@ -163,13 +165,15 @@ def parse_schalke(tekst, bron=""):
     DT = r"(?:" + DAG + r"),?\s*(\d{1,2})\.\s*(" + MND + r"),?\s*(?:um\s*)?(\d{1,2})[.:](\d{2})\s*Uhr"
     voorbeelden = [(m.group(1), m.group(2), m.group(3), m.group(4), m.group(5)) for m in re.finditer(
         r"(?:mit dem|mit den|gegen den|gegen die|und den|und dem|den|dem)?\s*([A-ZÄÖÜ0-9][^()\n:]{2,45}?)\s*\(\s*" + DT + r"\s*\)", tekst, re.I)]
+    for m in re.finditer(r"([A-ZÄÖÜ0-9][^()\n:]{2,60}?)\s*\(\s*(\d{1,2})\.(\d{1,2})\.,?\s*(\d{1,2})[.:](\d{2})\s*Uhr\s*\)", tekst):
+        voorbeelden.append((m.group(1), m.group(2), m.group(3), m.group(4), m.group(5)))   # maand als getal, zie hieronder
     voorbeelden += [(m.group(5).strip(), m.group(1), m.group(2), m.group(3), m.group(4)) for m in re.finditer(
         DT + r"\s*[:–-]\s*([A-ZÄÖÜ0-9][^\n(]{2,40})", tekst, re.I)]
     for tegen, d, mnd, h, mi in voorbeelden:
-        tegen = re.sub(r"^.*\b(?:mit dem|mit den|gegen den|gegen die|gegen das|und den|und dem|und|den|dem|die|das|Duell|Partie)\s+", "", tegen.strip(), flags=re.I)
+        tegen = re.sub(r"^.*\b(?:mit dem|mit den|gegen den|gegen die|gegen das|gegen|sowie|und den|und dem|und|den|dem|die|das|Duell|Partien|Partie|Derby)\s+", "", tegen.strip(), flags=re.I)
         if re.search(r"(?:^|\s)(?:FC Schalke 04|Schalke|S04)$", tegen, re.I):
             continue
-        dat = _dat(int(d), MAANDEN[mnd.lower()])
+        dat = _dat(int(d), int(mnd) if str(mnd).isdigit() else MAANDEN[mnd.lower()])
         if not dat or (tegen, dat) in gezien:
             continue
         gezien.add((tegen, dat))
