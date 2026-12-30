@@ -14,7 +14,10 @@ from . import tekst as t
 MAX_MELDINGEN = 12     # niet het hele log vullen als er veel ontbreekt
 MAX_DAGEN = 75
 STOPWOORDEN = {"fc", "sc", "sv", "afc", "the", "united", "city", "town", "club", "de", "van", "ac", "as", "cf", "rc", "real", "sporting", "hotspur", "and", "&", "hove", "albion", "county", "athletic", "rovers", "wanderers"}
-KLUB_HOST = {"chelsea": "chelseafc.com", "bournemouth": "afcb.co.uk", "forest": "nottinghamforest.co.uk", "coventry": "ccfc.co.uk", "fulham": "fulhamfc.com",
+KLUB_HOST = {"koeln": "fc.de", "frankfurt": "eintracht.de", "leipzig": "rbleipzig.com", "schalke": "schalke04.de",
+             "milan": "acmilan.com", "monza": "acmonza.com", "acf-fiorentina": "acffiorentina.com", "roma": "asroma.com", "atalanta": "atalanta.it",
+             "como": "comofootball.com", "parma": "parmacalcio1913.com", "venezia": "veneziafc.it", "cagliari": "cagliaricalcio.com",
+             "chelsea": "chelseafc.com", "bournemouth": "afcb.co.uk", "forest": "nottinghamforest.co.uk", "coventry": "ccfc.co.uk", "fulham": "fulhamfc.com",
              "ipswich-town": "itfc.co.uk", "liverpool": "liverpoolfc.com", "brighton": "brightonandhovealbion.com", "leeds": "leedsunited.com"}
 
 
@@ -23,9 +26,53 @@ def _kaal(s):
     return re.sub(r"[^a-z0-9 ]+", " ", s)
 
 
+TICKETWOORD = re.compile(r"ticket|ballot|sale|biglietti|bigliett|vendita|prevendita|karten|vorverkauf|vvk|verkaufsphase|heimtickets")
+
+
 def _woorden(tegen):
+    """Het langste kenmerkende woord van de tegenstander: clubsites schrijven namen anders ('Bayern Munich' of 'Bayern München'), dus alleen dat woord moet erin staan."""
     w = [x for x in _kaal(tegen).split() if len(x) > 2 and x not in STOPWOORDEN]
-    return w or [x for x in _kaal(tegen).split() if len(x) > 2]
+    w = w or [x for x in _kaal(tegen).split() if len(x) > 2]
+    return [max(w, key=len)] if w else []
+
+
+def corrigeer_fases(fases, aftrap):
+    """Een verkoopmoment ligt vóór de wedstrijd, en niet maanden of een jaar ervoor. Klopt het jaar niet (artikelen noemen vaak geen jaar), dan proberen we het
+    vorige of volgende jaar. Lukt dat niet, dan is de combinatie niet te vertrouwen: geef (None, reden). Anders (nieuwe lijst, None)."""
+    try:
+        d = datetime.date.fromisoformat(aftrap[:10])
+    except Exception:  # noqa: BLE001
+        return None, "wedstrijddatum onbekend"
+    uit = []
+    for f in fases:
+        try:
+            fd = datetime.date.fromisoformat(f[1][:10])
+        except Exception:  # noqa: BLE001
+            return None, f"onleesbaar verkoopmoment {f[1]}"
+        nieuw = fd
+        if fd > d:
+            try:
+                nieuw = fd.replace(year=fd.year - 1)
+            except ValueError:
+                nieuw = None
+        elif (d - fd).days > 330:
+            try:
+                nieuw = fd.replace(year=fd.year + 1)
+            except ValueError:
+                nieuw = None
+        if nieuw is None or nieuw > d or (d - nieuw).days > 330:
+            return None, f"verkoopmoment {f[1]} past niet bij wedstrijd op {aftrap[:10]}"
+        uit.append([f[0], nieuw.isoformat() + f[1][10:]] + list(f[2:]))
+    return sorted(uit, key=lambda f: f[1]), None
+
+
+def dubbelzinnig(kandidaten):
+    """Meer dan een toekomstige rij tegen dezelfde tegenstander (liga en beker, bijvoorbeeld) die verder dan 3 dagen uit elkaar liggen."""
+    if len(kandidaten) < 2:
+        return False
+    a = datetime.date.fromisoformat(min(k["aftrap"] for k in kandidaten)[:10])
+    b = datetime.date.fromisoformat(max(k["aftrap"] for k in kandidaten)[:10])
+    return (b - a).days > 3
 
 
 def controleer(wedstrijden, vandaag=None):
@@ -50,15 +97,15 @@ def controleer(wedstrijden, vandaag=None):
         for _, adres, inhoud in t.GELEZEN:
             if host not in adres:
                 continue
-            kop = _kaal(adres + " " + inhoud[:400])
-            if all(x in kop for x in woorden) and re.search(r"ticket|tickets|ballot|on sale|sale", kop):
+            kop = _kaal(adres + " " + inhoud[:1500])
+            if all(x in kop for x in woorden) and TICKETWOORD.search(kop):
                 treffer = (adres, inhoud)
                 break
         # 2) links die we op overzichtspagina's zagen maar niet als artikel gelezen hebben
         if not treffer:
             for link in sorted(t.GEZIEN_LINKS.get(host, ())):
                 slug = _kaal(link.rsplit("/", 2)[-2] if link.endswith("/") else link.rsplit("/", 1)[-1])
-                if all(x in slug for x in woorden) and re.search(r"ticket|ballot|sale", slug):
+                if all(x in slug for x in woorden) and TICKETWOORD.search(slug):
                     treffer = (link, "")
                     break
         if treffer:
