@@ -1,0 +1,13 @@
+# Eigen lijst met artikelen over de kaartverkoop (een link per regel).
+# Regels die met # beginnen worden genegeerd.
+# De update leest deze artikelen elke dag opnieuw tot ze 75 dagen oud zijn, ook als de club ze van de nieuwspagina haalt.
+# Is het een artikel waarvan de opmaak nog niet bekend is, dan bewaart de update de tekst eenmalig in scripts/diagnose/zaad-....txt.
+# Een nieuwe link toevoegen: open dit bestand op GitHub, klik op het potlood, plak de link op een nieuwe regel, klik op "Commit changes".
+
+https://www.afcb.co.uk/news/2026/december/07/information---points-drop--ipswich-town--h-/
+https://www.chelseafc.com/en/news/article/premier-league-ticket-news-sunderland-at-home
+https://www.ccfc.co.uk/news/2026/december/22/everton-leeds-h-fixtures-ticket-details-revealed/
+https://www.fulhamfc.com/news/2026/december/22/aston-villa-tickets/
+https://www.itfc.co.uk/news/2026/december/29/ticket-details---tottenham-hotspur--h-/
+https://www.liverpoolfc.com/news/liverpool-v-crystal-palace-carabao-cup-semi-final-ticket-details
+https://www.nottinghamforest.co.uk/news/2026/december/05/ticket-details---hull-city--h-/
