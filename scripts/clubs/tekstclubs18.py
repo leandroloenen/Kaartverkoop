@@ -206,9 +206,104 @@ def parse_brighton_artikel2(tekst, club="brighton", bron=""):
                       noot="Tijden in Nederlandse tijd (omgerekend uit Brits).", bron=bron)]
 
 
+# ---------------------------------------------------------------- Brighton: ticketshop (alle thuiswedstrijden met 'On Sale Dates')
+BR_SHOP_URL = "https://tickets.brightonandhovealbion.com/en-gb/categories/home"
+BR_KDAG = r"(?:Mon|Tue|Tues|Wed|Thu|Thur|Thurs|Fri|Sat|Sun)[a-z]*\.?"
+BR_S_DAG = re.compile(r"^(?:" + BR_KDAG + r"\s+)?(\d{1,2})(?:st|nd|rd|th)?\s+([A-Za-z]{3,9})\.?(?:\s+(\d{4}))?$", re.I)
+BR_S_TIJD = re.compile(r"^(\d{1,2})(?:[.:](\d{2}))?\s*(am|pm)$", re.I)
+BR_S_TITEL = re.compile(r"^(?:Brighton\s*(?:&|and)\s*Hove\s*)?Albion\s+(?:v|vs\.?|v\.)\s+(.+?)$", re.I)
+BR_S_FASE = re.compile(r"^(.+?)\s*:\s*(?:" + BR_KDAG + r")\s+(\d{1,2})(?:st|nd|rd|th)?\s+([A-Za-z]{3,9})\.?,?\s*(?:(?:at\s+)?(\d{1,2})(?:[.:](\d{2}))?\s*(am|pm))?\s*$", re.I)
+BR_S_UITV = re.compile(r"sold\s*out", re.I)
+
+
+def parse_brighton_shop(tekst, club="brighton", bron=""):
+    """De ticketshop zet per thuiswedstrijd een blok: datum, aanvangstijd, 'Albion v Tegenstander', daarna 'On Sale Dates' met per groep 'Naam: Tue 29 Sept, 9am'.
+    Alleen wedstrijden met herkende verkoopmomenten, of met 'Sold Out', worden meegenomen; onduidelijke blokken laten we liggen (liever 'info volgt' dan iets verzinnen)."""
+    regels = [r.strip() for r in tekst.replace("\xa0", " ").splitlines() if r.strip()]
+    titels = [i for i, r in enumerate(regels) if BR_S_TITEL.match(r)]
+    uit, gezien = [], set()
+    for n, i in enumerate(titels):
+        tegen = BR_S_TITEL.match(regels[i]).group(1).strip()
+        # datum en tijd staan vlak voor de titel
+        dag = mnd = tijd = None
+        for r in reversed(regels[max(0, i - 6):i]):
+            if tijd is None and BR_S_TIJD.match(r):
+                tijd = BR_S_TIJD.match(r)
+            elif dag is None and BR_S_DAG.match(r):
+                dag = BR_S_DAG.match(r)
+            if dag and tijd:
+                break
+        if not (dag and tijd):
+            continue
+        h, mi = uur(tijd.group(1), tijd.group(2), tijd.group(3))
+        aftrap = moment(dag.group(1), dag.group(2), h, mi, terug=20)
+        if not aftrap or not toekomst(aftrap):
+            continue
+        blok = regels[i + 1:titels[n + 1] if n + 1 < len(titels) else len(regels)]
+        fases, uitverkocht = [], False
+        for r in blok:
+            if BR_S_UITV.search(r):
+                uitverkocht = True
+            f = BR_S_FASE.match(r)
+            if not f:
+                continue
+            g = _br_groep(f.group(1))
+            if not g or "early-bird" in f.group(1).lower() or "early bird" in f.group(1).lower():
+                continue
+            mm = maand(f.group(3))
+            if not mm:
+                continue
+            if f.group(5) is not None or f.group(4):
+                h2, m2 = uur(f.group(4), f.group(5), f.group(6))
+                d = moment(f.group(2), f.group(3), h2, m2, terug=300)
+            else:
+                d = None
+            if not d:   # zonder uur: alleen de dag
+                j = _jaar_voor_fase(int(f.group(2)), mm, aftrap)
+                d = f"{j:04d}-{mm:02d}-{int(f.group(2)):02d}"
+            fases.append([g[0], d, g[1]])
+        if not fases and not uitverkocht:
+            continue
+        sleutel = (aftrap[:10], tegen.lower())
+        if sleutel in gezien:
+            continue
+        gezien.add(sleutel)
+        noot = "Uitverkocht; kijk bij de officiele ticket exchange van de club." if uitverkocht else "Tijden in Nederlandse tijd (omgerekend uit Brits)."
+        uit.append(wedstrijd(club, BR_NAMEN.get(tegen, tegen), "Premier League", aftrap, fases=sorted(fases, key=lambda f: f[1]), nu=False, info=False, noot=noot, bron=bron))
+    return uit
+
+
+def haal_brighton_shop():
+    """Eerst de ticketshop zelf. Lukt dat niet (bijvoorbeeld door bescherming tegen automatisch lezen), dan de tekst die je zelf in scripts/handmatig/brighton.txt plakt.
+    We omzeilen die bescherming niet."""
+    testbestand = os.environ.get("BRIGHTON_SHOP_TEKST", "")
+    tekst, herkomst = None, "ticketshop"
+    try:
+        tekst = t.haal_tekst(BR_SHOP_URL, testbestand, "en-GB")
+    except Exception as fout:  # noqa: BLE001
+        print(f"    let op (brighton): ticketshop niet gelezen ({str(fout).splitlines()[0][:100]})")
+    if not tekst or len(tekst) < 300 or not BR_S_TITEL.search("\n".join(r.strip() for r in tekst.splitlines())):
+        hand = t.handmatige_tekst("brighton")
+        if hand:
+            tekst, herkomst = hand, "handmatig"
+        else:
+            print("    LET OP (brighton): ticketshop niet leesbaar en geen scripts/handmatig/brighton.txt; plak daar de tekst van de ticketshop-pagina (alles selecteren, kopieren)")
+            return []
+    if not testbestand:
+        t.bewaar_detail("brighton-shop", f"ADRES: {BR_SHOP_URL} ({herkomst})\n\n{tekst}")
+    gevonden = parse_brighton_shop(tekst, "brighton", BR_SHOP_URL)
+    print(f"    brighton-shop ({herkomst}): {len(gevonden)} wedstrijd(en) met verkoopinfo of uitverkocht")
+    return gevonden
+
+
 def haal_brighton_artikelen():
     testmap = os.environ.get("BRIGHTON_DETAIL_MAP", "")
     uit, gezien = [], set()
+    if not testmap or os.environ.get("BRIGHTON_SHOP_TEKST"):
+        try:
+            uit.extend(haal_brighton_shop())
+        except Exception as fout:  # noqa: BLE001
+            print(f"    let op (brighton): shop overgeslagen ({str(fout).splitlines()[0][:100]})")
     for start in ("https://www.brightonandhovealbion.com/latest-news-men", "https://www.brightonandhovealbion.com/media-article/tickets-on-sale-for-brentford-and-newcastle-at-the-amex",
                   "https://www.brightonandhovealbion.com/media-article/manchester-city-ticket-information"):
         for adres, tekst in t.haal_paginas(start, r"/media-article/(?:tickets-on-sale-[a-z0-9-]+|[a-z0-9-]*ticket-information)$", 12, testmap):
