@@ -188,8 +188,63 @@ class _Aftrap:
         return self._g[n]
 
 
+IP_AFTRAP3 = re.compile(r"on\s+" + DAGEN + r",?\s+" + MD + r",?\s+with\s+kick(?:ing)?[- ]off\s+(?:at\s+)?(\d{1,2})(?:[.:](\d{2}))?\s*(am|pm)", re.I)
+IP_OPENT = re.compile(r"ballot[^.]{0,120}?opens\s+at\s+(\d{1,2})(?:[.:](\d{2}))?\s*(am|pm)\s+on\s+" + DAGEN + r",?\s+" + MD, re.I)
+IP_DATUMREGEL = re.compile(r"^" + DAGEN + r",?\s+" + MD + r",?\s*(\d{1,2})(?:[.:](\d{2}))?\s*(am|pm)$", re.I)
+IP_GROEPEN = (("successful ballot", "lid", "Loting: uitslag en aankoopvenster opent"),
+              ("members without a season ticket", "lid", "Leden zonder seizoenkaart"),
+              ("members who also hold", "lid", "Leden die ook een seizoenkaart hebben"),
+              ("season ticket holders", "seizoen", "Seizoenkaarthouders"),
+              ("previous purchase history", "vrij", "Supporters met eerdere aankoopgeschiedenis"))
+
+
+def _parse_ipswich_nieuw(tekst, k, club, bron):
+    """Opmaak van eind december: 'Spurs will visit Portman Road on Saturday, 6 February, with kick-off at 12.30pm' en een tabel 'PRIORITY SALES DATES'
+    (groep op een regel, datum 'Friday, 8 January, 10am' op een regel eronder)."""
+    a = IP_AFTRAP3.search(tekst)
+    if not a:
+        return None
+    h, mi = uur(a.group(3), a.group(4), a.group(5))
+    aftrap = moment(a.group(1), a.group(2), h, mi, terug=20)
+    if not aftrap or not toekomst(aftrap):
+        return None
+    fases = []
+    o = IP_OPENT.search(tekst)
+    if o:
+        h, mi = uur(o.group(1), o.group(2), o.group(3))
+        d = moment(o.group(4), o.group(5), h, mi)
+        if d:
+            fases.append(["lid", d, "Loting voor leden: aanvragen openen"])
+    regels = [r.strip() for r in tekst.splitlines()]
+    tabel = tekst.upper().find("PRIORITY SALES DATES")
+    begin = len(tekst[:tabel].splitlines()) if tabel >= 0 else 0
+    for i in range(begin, len(regels)):
+        m = IP_DATUMREGEL.match(regels[i])
+        if not m:
+            continue
+        vorige = [x for x in regels[max(begin, i - 6):i] if x]
+        if not vorige:
+            continue
+        groep = next((g for g in IP_GROEPEN if g[0] in vorige[-1].lower()), None)
+        if not groep:
+            continue
+        h, mi = uur(m.group(3), m.group(4), m.group(5))
+        d = moment(m.group(1), m.group(2), h, mi)
+        if d:
+            fases.append([groep[1], d, groep[2]])
+    if not fases:
+        return None
+    return wedstrijd(club, k.group(1).strip().title(), _comp(tekst), aftrap, fases=_uniek(fases), nu=False, info=False,
+                     noot="Kaarten zijn er alleen voor leden. Eerst is er een loting.", bron=bron)
+
+
 def parse_ipswich_artikel(tekst, club="ipswich-town", bron=""):
+    if "women-s-" in (bron or "").lower():   # damesberichten: de titel begint met "WOMEN'S"
+        return None
     k = IP_KOP.search(tekst)
+    nieuw = _parse_ipswich_nieuw(tekst, k, club, bron) if k else None
+    if nieuw:
+        return nieuw
     a = IP_AFTRAP.search(tekst)
     if not a:  # nieuwe opmaak: "Sat 23 Jan" en "16:00" staan los boven het bericht; dan lezen we de aftrap uit de lopende tekst
         b = IP_AFTRAP2.search(tekst)
