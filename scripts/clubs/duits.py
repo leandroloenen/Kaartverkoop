@@ -135,10 +135,11 @@ def parse_frankfurt(tekst, bron=""):
             g = ("lid", "Leden (Mitglieder)")
         else:
             continue
-        if not any(f[0] == g[0] and f[1] == m for f in fases):
+        if not any(f[0] == g[0] and f[1][:10] == m[:10] and (len(f[1]) >= len(m)) for f in fases):
+            fases[:] = [f for f in fases if not (f[0] == g[0] and f[1][:10] == m[:10])]   # dezelfde dag eerder zonder tijd genoemd: de versie met tijd wint
             fases.append([g[0], m, g[1]])
     uit = []
-    for sp in re.finditer(r"(\d{1,2})\.\s*Spieltag,\s*(\d{1,2})\.(?:\s*bis\s*(\d{1,2})\.)?\s*(" + MND + r")[^:\n]*:\s*([^.\n]+?)\.?\s*(?:\n|$)", tekst, re.I):
+    for sp in re.finditer(r"(\d{1,2})\.\s*Spieltag,\s*(?:(?:" + DAG + r"),\s*)?(\d{1,2})\.(?:\s*bis\s*(\d{1,2})\.)?\s*(" + MND + r")[^:\n]*:\s*([^\n]+?)\.?\s*(?:\n|$)", tekst, re.I):
         mnd = MAANDEN[sp.group(4).lower()]
         van = _dat(int(sp.group(2)), mnd)
         tot = _dat(int(sp.group(3)), mnd) if sp.group(3) else van
