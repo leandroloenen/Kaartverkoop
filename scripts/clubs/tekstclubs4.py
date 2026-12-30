@@ -297,8 +297,13 @@ def parse_chelsea(tekst, club="chelsea", bron=""):
 
 
 # Per thuiswedstrijd publiceert Chelsea een nieuwsbericht met het aanvraagvenster voor leden, ongeveer een maand van tevoren.
-CHELSEA_ARTIKEL = "https://www.chelseafc.com/en/news/article/premier-league-ticket-news-{slug}-at-home-2026-27"
-CHELSEA_VENSTER = re.compile(r"Ticket application window (opens|closes)\s*[\u2013\u2014-]\s*\w+\s+(\d{1,2})\s+([A-Za-z]+)\s+(\d{1,2})(?::(\d{2}))?\s*(am|pm)", re.I)
+# De adressen van de berichten verschillen per bericht (met of zonder '-2026-27' achteraan); we proberen ze allemaal.
+CHELSEA_ARTIKELEN = ("https://www.chelseafc.com/en/news/article/premier-league-ticket-news-{slug}-at-home",
+                     "https://www.chelseafc.com/en/news/article/premier-league-ticket-news-{slug}-at-home-2026-27",
+                     "https://www.chelseafc.com/en/news/article/premier-league-ticket-news-{slug}-at-home-2026",
+                     "https://www.chelseafc.com/en/news/article/premier-league-ticket-news-{slug}-at-home-2027",
+                     "https://www.chelseafc.com/en/news/article/premier-league-ticket-news-{slug}-home")
+CHELSEA_VENSTER = re.compile(r"Ticket application window (opens|closes)\s*(?:[\u2013\u2014:-]\s*)?(?:on\s+)?\w+day\s+(\d{1,2})(?:st|nd|rd|th)?\s+([A-Za-z]+),?\s*(?:at\s+)?(\d{1,2})(?::(\d{2}))?\s*(am|pm)", re.I)
 CHELSEA_SUFFIX = ("united", "city", "town", "fc", "albion", "hotspur", "wanderers", "rovers", "county")
 
 
@@ -327,7 +332,7 @@ def parse_chelsea_artikel(tekst, tegen):
     return (gevonden["opens"], gevonden.get("closes")) if "opens" in gevonden else None
 
 
-def verrijk_chelsea(wedstrijden, haal=None, dagen_vooruit=50):
+def verrijk_chelsea(wedstrijden, haal=None, dagen_vooruit=60):
     """Zoek bij wedstrijden in de komende weken het nieuwsbericht met het aanvraagvenster voor leden."""
     haal = haal or (lambda adres: t.haal_tekst(adres))
     nu = datetime.now(t.NL)
@@ -338,9 +343,13 @@ def verrijk_chelsea(wedstrijden, haal=None, dagen_vooruit=50):
             continue
         if not (0 <= (aftrap - nu).days <= dagen_vooruit):
             continue
-        for slug in chelsea_slugs(w["tegen"]):
+        kandidaten = []
+        for slug in chelsea_slugs(w["tegen"])[:2]:   # niet alle varianten van alle schrijfwijzen: elke mislukte poging kost enkele seconden
+            kandidaten += [f.format(slug=slug) for f in CHELSEA_ARTIKELEN[:3]]
+        kandidaten += [u for u in t.zaad_urls() if "chelseafc.com" in u and any(f"-{s}-" in u + "-" or f"-{s}" in u for s in chelsea_slugs(w["tegen"]))]
+        for adres in dict.fromkeys(kandidaten):
             try:
-                tekst = haal(CHELSEA_ARTIKEL.format(slug=slug))
+                tekst = haal(adres)
             except Exception:  # noqa: BLE001
                 continue
             venster = parse_chelsea_artikel(tekst, w["tegen"])
