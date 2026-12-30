@@ -66,6 +66,11 @@ def corrigeer_fases(fases, aftrap):
     return sorted(uit, key=lambda f: f[1]), None
 
 
+def dun(w):
+    """Rij zonder verkoopfases, of met alleen een vage voorverkoop zonder doelgroep (Leipzig): een artikel met details mag zo'n rij aanvullen."""
+    return not w.get("fases") or all(str(f[2]).startswith("Voorverkoop (doelgroep niet") for f in w["fases"])
+
+
 def dubbelzinnig(kandidaten):
     """Meer dan een toekomstige rij tegen dezelfde tegenstander (liga en beker, bijvoorbeeld) die verder dan 3 dagen uit elkaar liggen."""
     if len(kandidaten) < 2:
@@ -97,7 +102,10 @@ def controleer(wedstrijden, vandaag=None):
         for _, adres, inhoud in t.GELEZEN:
             if host not in adres:
                 continue
-            kop = _kaal(adres + " " + inhoud[:1500])
+            # alleen de titel (begin van de pagina) telt: algemene ticketpagina's noemen alle tegenstanders ergens verderop
+            kop = _kaal(adres + " " + inhoud[:300])
+            if re.search(r"\bwomen|\bwsl\b|\bu21\b|\bu18\b|\bu23\b", _kaal(adres) + " " + _kaal(inhoud[:2500].split("LATEST NEWS")[0])):
+                continue   # damesteam of jeugd: hoort niet bij de herenwedstrijd
             if all(x in kop for x in woorden) and TICKETWOORD.search(kop):
                 treffer = (adres, inhoud)
                 break
