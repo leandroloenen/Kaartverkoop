@@ -11,6 +11,9 @@ from .tekstclubs import wedstrijd
 from .tekstclubs5 import DAGEN, ORD, maand, moment, regels_van, toekomst, uur
 
 FU_TITEL = re.compile(r"^(.+?)\s*\(H\)\s*tickets$", re.I)
+FU_TITEL2 = re.compile(r"^(?:Buy |Get |Book )?([A-Z][A-Za-z.'&-]*(?:\s+[A-Za-z.'&-]+){0,3}?)\s+(?:\(H\)\s*)?tickets?(?:\s+(?:on sale|update|information|details))?$", re.I)
+FU_GEEN = {"buy", "match", "matchday", "home", "away", "season", "hospitality", "club", "ticket", "tickets", "junior", "membership", "member", "members", "general", "womens", "women",
+           "cup", "more", "latest", "our", "your", "all", "official", "fulham", "the", "ticketing"}
 FU_AFTRAP = re.compile(DAGEN + r"\s+(\d{1,2})" + ORD + r"\s+([A-Za-z]+),?\s*kick-off\s*(\d{1,2})(?:[.:](\d{2}))?\s*(am|pm)", re.I)
 FU_MOMENT = re.compile(r"from\s+(\d{1,2})(?:[.:](\d{2}))?\s*(am|pm)\s+on\s+" + DAGEN + r"\s+(\d{1,2})" + ORD + r"\s+([A-Za-z]+)(?:\s*\(([^)]*)\))?", re.I)
 FU_AANTAL = re.compile(r"\b(one|two|three|four|five|six|\d+)\s+tickets?\b", re.I)
@@ -28,10 +31,28 @@ def _aantal(tekst):
     return f" (max. {n} ticket{'s' if n != 1 else ''})"
 
 
+def _fu_kop(regels, bron):
+    """Naam van de tegenstander: uit de titel 'X (H) tickets', of 'X tickets', of anders uit het adres '.../aston-villa-tickets/'."""
+    for r in regels[:60]:
+        m = FU_TITEL.match(r)
+        if m:
+            return m.group(1).strip()
+    for r in regels[:60]:
+        m = FU_TITEL2.match(r)
+        if m and not (set(m.group(1).lower().split()) & FU_GEEN):
+            return m.group(1).strip()
+    m = re.search(r"/([a-z0-9-]+?)-(?:h-)?(?:home-)?tickets?/?$", bron or "")
+    if m:
+        naam = m.group(1).replace("-", " ").title()
+        if not (set(naam.lower().split()) & FU_GEEN):
+            return naam
+    return None
+
+
 def parse_fulham_artikel(tekst, club="fulham", bron=""):
     regels = regels_van(tekst)
-    kop = next((FU_TITEL.match(r) for r in regels[:60] if FU_TITEL.match(r)), None)
-    if not kop:
+    naam_kop = _fu_kop(regels, bron)
+    if not naam_kop:
         return None
     af = FU_AFTRAP.search(tekst)
     if not af:
@@ -62,7 +83,7 @@ def parse_fulham_artikel(tekst, club="fulham", bron=""):
     if not fases:
         return None
     fases.sort(key=lambda f: f[1])
-    naam = kop.group(1).strip()
+    naam = naam_kop
     tegen = FU_NAMEN.get(naam, naam)
     comp = "Premier League"
     for sleutel_c, naam_c in (("FA Cup", "FA Cup"), ("Carabao", "EFL Cup"), ("EFL Cup", "EFL Cup"), ("League Cup", "EFL Cup")):
@@ -77,7 +98,7 @@ def haal_fulham(pagina, test, sleutel="fulham"):
     testmap = os.environ.get("FULHAM_DETAIL_MAP", "")
     uit = []
     for start in (pagina, "https://www.fulhamfc.com/news/2026/november/18/arsenal-h-tickets/"):
-        for adres, tekst in t.haal_paginas(start, r"/news/\d{4}/[a-z]+/\d+/[a-z0-9-]*(?:home-tickets|h-tickets)/?$", 10, testmap):
+        for adres, tekst in t.haal_paginas(start, r"/news/\d{4}/[a-z]+/\d+/[a-z0-9-]*tickets?/?$", 14, testmap):
             w = parse_fulham_artikel(tekst, sleutel, adres)
             if w and not any(x["tegen"] == w["tegen"] and x["aftrap"] == w["aftrap"] for x in uit):
                 uit.append(w)
