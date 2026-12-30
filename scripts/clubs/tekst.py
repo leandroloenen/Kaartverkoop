@@ -288,6 +288,145 @@ def jaar_voor_dag(dag, maand, uur=0, minuut=0, zone=NL, terug=45):
     return None
 
 
+# ---------------------------------------------------------------- geheugen van gevonden artikelen
+# Een club zet een artikel over de kaartverkoop een paar dagen op de nieuwspagina en haalt het er dan weer af, terwijl de verkoop (en de
+# wedstrijd) nog weken doorlopen. Daarom onthouden we elk artikel dat we ooit op een overzichtspagina vonden (scripts/artikelen_geheugen.json,
+# wordt door de dagelijkse update mee gecommit) en lezen we het opnieuw tot het te oud is. Wie zelf een artikeladres wil toevoegen zet het
+# op een eigen regel in scripts/handmatig/artikelen.txt; het wordt gelezen door de lezer van de club met dezelfde website.
+BEWAAR_DAGEN = 75   # hoe lang een artikel wordt onthouden (gerekend vanaf de datum in het adres, anders vanaf de eerste keer gezien)
+MAX_EXTRA = 15      # maximaal zoveel onthouden artikelen extra per overzichtspagina
+MAX_FOUTEN = 3      # na zoveel mislukte pogingen vergeten we een adres
+GEHEUGEN_PAD = None  # tests kunnen hier een ander bestand opgeven
+ZAAD_PAD = None
+RUN_CACHE = {}      # adres -> tekst van dit run (een pagina wordt niet twee keer geopend)
+GELEZEN = []        # (overzichtspagina, adres, tekst) van dit run, voor de controle achteraf
+GEZIEN_LINKS = {}   # website -> alle links die op overzichtspagina's stonden (voor de controle achteraf)
+
+
+def _map_scripts():
+    from pathlib import Path
+
+    return Path(__file__).resolve().parent.parent
+
+
+def _host(adres):
+    from urllib.parse import urlparse
+
+    h = urlparse(adres).netloc.lower()
+    return h[4:] if h.startswith("www.") else h
+
+
+def _url_datum(adres):
+    """Datum die in het artikeladres staat (/2026/december/07/, /2026/12/22/, /2026-12-22/ of /20261228-), of None."""
+    import datetime as dt
+
+    mnd = {"january": 1, "february": 2, "march": 3, "april": 4, "may": 5, "june": 6, "july": 7, "august": 8, "september": 9, "october": 10, "november": 11, "december": 12}
+    try:
+        m = re.search(r"/(20\d\d)/([a-z]+)/(\d{1,2})(?:/|$)", adres)
+        if m and m.group(2) in mnd:
+            return dt.date(int(m.group(1)), mnd[m.group(2)], int(m.group(3)))
+        m = re.search(r"/(20\d\d)[/-](\d{1,2})[/-](\d{1,2})(?:/|-|$)", adres)
+        if m:
+            return dt.date(int(m.group(1)), int(m.group(2)), int(m.group(3)))
+        m = re.search(r"/(20\d\d)(\d\d)(\d\d)-", adres)
+        if m:
+            return dt.date(int(m.group(1)), int(m.group(2)), int(m.group(3)))
+    except ValueError:
+        return None
+    return None
+
+
+def zaad_urls():
+    """Adressen die de beheerder zelf in scripts/handmatig/artikelen.txt zette (een per regel; regels met # worden genegeerd)."""
+    pad = ZAAD_PAD or (_map_scripts() / "handmatig" / "artikelen.txt")
+    try:
+        regels = pad.read_text(encoding="utf-8").splitlines()
+    except OSError:
+        return []
+    uit = []
+    for r in regels:
+        if r.strip().startswith("#"):
+            continue
+        for m in re.finditer(r"https?://\S+", r):
+            u = m.group(0).rstrip(".,;)").split("#")[0]
+            if u not in uit:
+                uit.append(u)
+    return uit
+
+
+def _laad_geheugen():
+    import json
+
+    pad = GEHEUGEN_PAD or (_map_scripts() / "artikelen_geheugen.json")
+    try:
+        return json.loads(pad.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return {}
+
+
+def _bewaar_geheugen(geheugen, oud):
+    import json
+
+    if geheugen == oud:
+        return
+    pad = GEHEUGEN_PAD or (_map_scripts() / "artikelen_geheugen.json")
+    try:
+        pad.write_text(json.dumps(geheugen, indent=1, sort_keys=True, ensure_ascii=False), encoding="utf-8")
+    except OSError:
+        pass
+
+
+def geheugen_doelen(geheugen, host, al_in_lijst, vandaag=None, zaad=None):
+    """Onthouden en zelf toegevoegde artikelen van deze website die niet op de overzichtspagina staan: nieuwste eerst, hoogstens MAX_EXTRA."""
+    import datetime as dt
+
+    vandaag = vandaag or dt.date.today()
+    kand = {}
+    for u, info in geheugen.get(host, {}).items():
+        if info.get("fout", 0) < MAX_FOUTEN:
+            kand[u] = _url_datum(u) or dt.date.fromisoformat(info.get("eerst", vandaag.isoformat()))
+    for u in (zaad if zaad is not None else zaad_urls()):
+        if _host(u) == host and u not in kand:
+            kand[u] = _url_datum(u) or vandaag
+    gekozen = [(d, u) for u, d in kand.items() if u not in al_in_lijst and (vandaag - d).days <= BEWAAR_DAGEN]
+    gekozen.sort(reverse=True)
+    return [u for _d, u in gekozen[:MAX_EXTRA]]
+
+
+def geheugen_bijwerken(geheugen, host, gelezen, mislukt, vandaag=None):
+    """Zet gelezen adressen in het geheugen, tel mislukte pogingen, en vergeet wat te oud is of te vaak mislukte."""
+    import datetime as dt
+
+    vandaag = vandaag or dt.date.today()
+    deel = geheugen.setdefault(host, {})
+    for u in gelezen:
+        if u not in deel:
+            deel[u] = {"eerst": vandaag.isoformat(), "fout": 0}
+        elif deel[u].get("fout"):
+            deel[u]["fout"] = 0
+    for u in mislukt:
+        if u in deel:
+            deel[u]["fout"] = deel[u].get("fout", 0) + 1
+    for u in list(deel):
+        d = _url_datum(u) or dt.date.fromisoformat(deel[u].get("eerst", vandaag.isoformat()))
+        if (vandaag - d).days > BEWAAR_DAGEN or deel[u].get("fout", 0) >= MAX_FOUTEN:
+            del deel[u]
+    if not deel:
+        geheugen.pop(host, None)
+    return geheugen
+
+
+def _slug(adres):
+    return re.sub(r"[^a-z0-9]+", "-", (_host(adres) + "-" + adres.rstrip("/").rsplit("/", 1)[-1]).lower()).strip("-")[:90]
+
+
+def bewaar_zaad_eenmalig(adres, tekst):
+    """Een zelf toegevoegd artikel: bewaar de tekst één keer in scripts/diagnose/zaad-<naam>.txt, zodat we de opmaak kunnen controleren."""
+    pad = _map_scripts() / "diagnose" / f"zaad-{_slug(adres)}.txt"
+    if not pad.exists():
+        bewaar_detail(f"zaad-{_slug(adres)}", f"ADRES: {adres}\n\n{tekst}")
+
+
 def haal_paginas(startpagina, link_patroon, maximum=20, testmap="", tekst_patroon=None, tekst_basis=""):
     """Lees een overzichtspagina en daarna de pagina's waar die naar linkt (adres met 'link_patroon').
 
@@ -338,7 +477,19 @@ def haal_paginas(startpagina, link_patroon, maximum=20, testmap="", tekst_patroo
                                 "net": _net_tekst(page, log, startpagina)}
             if _re.search(link_patroon, startpagina) and startpagina.split("#")[0] not in doelen:
                 doelen.insert(0, startpagina.split("#")[0])  # de startpagina is zelf een artikel
-            for doel in doelen:
+            host = _host(startpagina)
+            GEZIEN_LINKS.setdefault(host, set()).update(h.split("#")[0] for h in hrefs if _host(h) == host)
+            geheugen = _laad_geheugen()
+            oud_geheugen = __import__("copy").deepcopy(geheugen)
+            zaad = zaad_urls()
+            extra = geheugen_doelen(geheugen, host, set(doelen), zaad=zaad)
+            ok, mislukt = [], []
+            for doel in doelen + extra:
+                if doel in RUN_CACHE:
+                    uit.append((doel, RUN_CACHE[doel]))
+                    if doel in extra or _re.search(link_patroon, doel):
+                        ok.append(doel)
+                    continue
                 try:
                     page.goto(doel, wait_until="domcontentloaded", timeout=45000)
                     try:
@@ -346,9 +497,23 @@ def haal_paginas(startpagina, link_patroon, maximum=20, testmap="", tekst_patroo
                     except Exception:  # noqa: BLE001
                         pass
                     page.wait_for_timeout(1500)
-                    uit.append((doel, page.inner_text("body")))
+                    inhoud = page.inner_text("body")
+                    if doel in extra and len(inhoud.strip()) < 200:
+                        raise ValueError("lege pagina")  # verwijderd artikel of foutpagina
+                    uit.append((doel, inhoud))
+                    RUN_CACHE[doel] = inhoud
+                    GELEZEN.append((startpagina, doel, inhoud[:30000]))
+                    if doel in extra or _re.search(link_patroon, doel):
+                        ok.append(doel)
+                    if doel in zaad and doel not in geheugen.get(host, {}):
+                        bewaar_zaad_eenmalig(doel, inhoud)
                 except Exception:  # noqa: BLE001
+                    if doel in extra:
+                        mislukt.append(doel)
                     continue
+            if extra:
+                print(f"    geheugen ({host}): {len(extra)} eerder gevonden of zelf toegevoegd artikel(en) opnieuw gelezen, {len([d for d in extra if d in ok])} gelukt")
+            _bewaar_geheugen(geheugen_bijwerken(geheugen, host, ok, mislukt), oud_geheugen)
         finally:
             browser.close()
     LAATSTE["artikelen"] = [(a, x[:12000]) for a, x in uit[:2]]  # voor het diagnosebestand als er geen wedstrijd uit komt
