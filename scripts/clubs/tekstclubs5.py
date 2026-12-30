@@ -171,7 +171,14 @@ FOREST_EXTRA = ["https://www.nottinghamforest.co.uk/news/2026/november/28/ticket
 def haal_forest(pagina, test, sleutel="forest"):
     testmap = os.environ.get("FOREST_DETAIL_MAP", "")
     uit = []
-    paginas = list(t.haal_paginas(pagina, r"/news/2026/[a-z]+/\d+/ticket-[a-z0-9-]+-h-/", 10, testmap))
+    paginas = list(t.haal_paginas(pagina, r"/news/20\d\d/[a-z]+/\d+/(?:ticket-[a-z0-9-]+-h-|[a-z0-9-]+--h--on-general-sale)/", 16, testmap))
+    if not testmap:   # de categoriepagina met alle ticketberichten toont er meer dan de ticketpagina
+        try:
+            for a, x in t.haal_paginas("https://www.nottinghamforest.co.uk/news/tickets", r"/news/20\d\d/[a-z]+/\d+/(?:ticket-[a-z0-9-]+-h-|[a-z0-9-]+--h--on-general-sale)/", 16, ""):
+                if not any(a == b for b, _ in paginas):
+                    paginas.append((a, x))
+        except Exception as fout:  # noqa: BLE001
+            print(f"    let op (forest): berichtenoverzicht niet gelezen ({str(fout).splitlines()[0][:100]})")
     if not testmap:  # bekende berichten die niet meer op de nieuwspagina staan maar nog lopen
         for adres in FOREST_EXTRA:
             if not any(a == adres for a, _ in paginas):
@@ -179,7 +186,13 @@ def haal_forest(pagina, test, sleutel="forest"):
                     paginas.append((adres, t.haal_tekst(adres)))
                 except Exception as fout:  # noqa: BLE001
                     print(f"[forest] bericht niet gelezen ({adres}): {str(fout).splitlines()[0][:100]}")
+    algemeen = 0
     for adres, tekst in paginas:
+        if "on-general-sale" in adres:   # 'Brighton (H) on general sale': opmaak nog niet bekend, we bewaren de tekst om hem te kunnen lezen
+            algemeen += 1
+            if algemeen <= 3 and not testmap:
+                t.bewaar_detail(f"forest-algemeen-{algemeen}", f"ADRES: {adres}\n\n{tekst}")
+            continue
         w = parse_forest_artikel(tekst, sleutel, adres)
         if w and not any(x["tegen"] == w["tegen"] and x["aftrap"] == w["aftrap"] for x in uit):
             uit.append(w)
@@ -187,7 +200,7 @@ def haal_forest(pagina, test, sleutel="forest"):
 
 
 # ---------------------------------------------------------------- AFC Bournemouth
-BO_TITEL = re.compile(r"^(?:TICKET & POINTS DROP INFORMATION|INFORMATION & POINTS DROP|TICKET INFORMATION)\s*:\s*(.+?)\s*\(([HA])\)\s*$", re.I)
+BO_TITEL = re.compile(r"^(?:TICKET & POINTS DROP INFORMATION|INFORMATION & POINTS DROP|TICKET INFORMATION|(?:TICKET|POINTS|INFORMATION|ON[- ]SALE)[A-Z &|/,.-]{0,40}?)\s*[:|\-\u2013]\s*(.+?)\s*\(([HA])\)\s*$", re.I)
 BO_AFTRAP = re.compile(r"(\d{1,2})(?:[.:](\d{2}))?\s*(am|pm)\s+kick-off\s+on\s+" + DAGEN + r"\s+(\d{1,2})" + ORD + r"\s+([A-Za-z]+)", re.I)
 BO_RIJ = re.compile(r"^" + DAGEN + r"\s+(\d{1,2})" + ORD + r"\s+([A-Za-z]+)\s*(?:\((?:Starting now,?\s*)?(?:(\d{1,2})(?:[.:](\d{2}))?\s*(am|pm))?\))?$", re.I)
 
@@ -232,14 +245,16 @@ def parse_bournemouth_artikel(tekst, club="bournemouth", bron=""):
         else:
             fases.append(["lid", d, "Leden met " + detail.replace("Home Points", "thuispunten").replace("Home Point", "thuispunt")])
     fases.sort(key=lambda f: f[1])
-    return wedstrijd(club, mooi(kop.group(1)), comp, aftrap, fases=fases, nu=False, info=not fases,
+    tegen = re.split(r"\s*[:|]\s*", kop.group(1).strip())[-1]
+    tegen = re.sub(r"^(?:POINTS DROP|INFORMATION|TICKETS?)\s*[-\u2013]\s*", "", tegen, flags=re.I)
+    return wedstrijd(club, mooi(tegen), comp, aftrap, fases=fases, nu=False, info=not fases,
                      noot="De verkoop gaat per niveau van thuispunten (loyaliteitspunten).", bron=bron)
 
 
 def haal_bournemouth(pagina, test, sleutel="bournemouth"):
     testmap = os.environ.get("BOURNEMOUTH_DETAIL_MAP", "")
     uit = []
-    for adres, tekst in t.haal_paginas(pagina, r"/news/2026/[a-z]+/\d+/[a-z0-9-]+-h-?/$", 10, testmap):
+    for adres, tekst in t.haal_paginas(pagina, r"/news/20\d\d/[a-z]+/\d+/[a-z0-9-]+-h-?/$", 14, testmap):
         w = parse_bournemouth_artikel(tekst, sleutel, adres)
         if w:
             uit.append(w)
@@ -293,7 +308,7 @@ def haal_coventry(pagina, test, sleutel="coventry"):
     uit = []
     gezien = set()
     for start in (pagina, "https://www.ccfc.co.uk/news/2026/november/17/aston-villa--chelsea---brentford--h--fixtures--ticket-details-revealed/"):
-        for adres, tekst in t.haal_paginas(start, r"/news/2026/[a-z]+/\d+/(?:ticket-news|[a-z0-9-]*ticket-details)", 6, testmap):
+        for adres, tekst in t.haal_paginas(start, r"/news/20\d\d/[a-z]+/\d+/(?:ticket-news|[a-z0-9-]*ticket-details)", 8, testmap):
             if adres in gezien:
                 continue
             gezien.add(adres)
@@ -376,7 +391,8 @@ CLUBS = [
 def _maak(sleutel, naam, land, lijstnaam, standaard, haal):
     test = os.environ.get(f"{sleutel.upper()}_TEKST_BESTAND", "")
     pagina = t.adres_uit_lijst(lijstnaam, standaard)
-    return SimpleNamespace(CLUB=sleutel, NAAM=naam, PAGINA=pagina, LAND=land, haal_op=lambda: haal(pagina, test, sleutel))
+    # Forest, Bournemouth, Coventry en Leeds: een bericht per wedstrijd dat na een tijd van de overzichtspagina verdwijnt, de wedstrijd blijft
+    return SimpleNamespace(CLUB=sleutel, NAAM=naam, PAGINA=pagina, LAND=land, BEHOUD=sleutel != "everton", haal_op=lambda: haal(pagina, test, sleutel))
 
 
 ALLE = [_maak(*c) for c in CLUBS]
