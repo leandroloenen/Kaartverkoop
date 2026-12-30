@@ -50,7 +50,12 @@ def _fu_kop(regels, bron):
 
 
 def parse_fulham_artikel(tekst, club="fulham", bron=""):
+    if re.search(r"[-/]a-(?:home-)?tickets?/?$|[-/]away[-a-z]*/?$", (bron or "").lower()):
+        return None   # uitwedstrijd ('Newcastle (A) tickets')
+    tekst = re.split(r"\n\s*RELATED NEWS\s*\n", tekst, maxsplit=1, flags=re.I)[0]   # 'gerelateerd nieuws' gaat over andere wedstrijden
     regels = regels_van(tekst)
+    if any(re.search(r"\(A\)\s*tickets?\b", r, re.I) for r in regels[:60]) and not any(FU_TITEL.match(r) for r in regels[:60]):
+        return None
     naam_kop = _fu_kop(regels, bron)
     if not naam_kop:
         return None
@@ -115,7 +120,8 @@ CLUBS = [
 def _maak(sleutel, naam, land, lijstnaam, standaard, haal):
     test = os.environ.get(f"{sleutel.upper()}_TEKST_BESTAND", "")
     pagina = t.adres_uit_lijst(lijstnaam, standaard)
-    return SimpleNamespace(CLUB=sleutel, NAAM=naam, PAGINA=pagina, LAND=land, BEHOUD=True, haal_op=lambda: haal(pagina, test, sleutel))
+    # NEGEER: foutief gelezen wedstrijd die niet bewaard mag blijven (Fulham speelt op 16 januari uit bij Newcastle)
+    return SimpleNamespace(CLUB=sleutel, NAAM=naam, PAGINA=pagina, LAND=land, BEHOUD=True, NEGEER=[("Aston Villa", "2027-01-16")], haal_op=lambda: haal(pagina, test, sleutel))
 
 
 ALLE = [_maak(*c) for c in CLUBS]
