@@ -8,6 +8,7 @@ import os
 import re
 import unicodedata
 
+from . import controle
 from . import tekst as t
 
 MAANDEN = {"gennaio": 1, "febbraio": 2, "marzo": 3, "aprile": 4, "maggio": 5, "giugno": 6, "luglio": 7, "agosto": 8,
@@ -97,6 +98,19 @@ def _jaar(dag, maand, nu=None):
     return beste
 
 
+def _jaar_aftrap(dag, maand, nu=None):
+    """Datum van een wedstrijd (die nog moet komen of net geweest is): de eerstvolgende keer dat deze dag voorkomt, vanaf 14 dagen geleden."""
+    nu = nu or datetime.datetime.now(t.NL).date()
+    for j in (nu.year, nu.year + 1):
+        try:
+            d = datetime.date(j, maand, dag)
+        except ValueError:
+            continue
+        if d >= nu - datetime.timedelta(days=14):
+            return d
+    return None
+
+
 def _datums(eenheid):
     uit = []
     for m in DATUM_TXT.finditer(eenheid):
@@ -177,7 +191,7 @@ def _aftrap(tekst):
     kop = tekst[:3500]
 
     def uit(d, mnd, jr, rest):
-        dat = datetime.date(int(jr), mnd, d) if jr else _jaar(d, mnd)
+        dat = datetime.date(int(jr), mnd, d) if jr else _jaar_aftrap(d, mnd)
         if not dat:
             return None
         tm = TIJD.search(rest)
@@ -273,6 +287,7 @@ def lees_artikelen(sleutel):
     testmap = os.environ.get("ITALIE_TEST_MAP", "")
     if testmap:
         return [(b, tk) for b, tk in t.haal_paginas("", "", 0, os.path.join(testmap, sleutel))]
+    t.selectief(cfg["start"])
     try:
         for adres, tk in t.haal_paginas(cfg["start"], "(?:" + cfg["patroon"] + ")|(?:" + BREED + ")", MAX_BERICHTEN, ""):
             uit.append((adres, tk))
@@ -283,7 +298,9 @@ def lees_artikelen(sleutel):
         if adres.rstrip("/") in gezien:
             continue
         try:
-            uit.append((adres, t.haal_tekst(adres)))
+            inhoud = t.haal_tekst(adres)
+            uit.append((adres, inhoud))
+            t.GELEZEN.append((cfg["start"], adres, inhoud[:30000]))   # voor de controle achteraf
         except Exception as fout:  # noqa: BLE001
             print(f"    let op ({sleutel}): bericht niet gelezen ({adres}): {str(fout).splitlines()[0][:100]}")
     return uit
@@ -305,13 +322,22 @@ def verrijk_italie(wedstrijden, artikelen_per_club=None):
             if not res:
                 continue
             gelezen += 1
+            t.nuttig(adres)
             kand = [w for w in rijen if not w.get("fases") and id(w) not in gedaan and _zelfde(res["tegen"], w["tegen"])]
             if res["aftrap"]:
                 kand = [w for w in kand if _dagen(w["aftrap"], res["aftrap"]) <= 1]
             kand = sorted(kand, key=lambda w: w["aftrap"])
             if not kand:
                 continue
+            if not res["aftrap"] and controle.dubbelzinnig(kand):
+                print(f"    LET OP ({sleutel}): {res['tegen']} staat meerdere keren in de lijst en het bericht noemt geen datum; niet ingevuld ({adres})")
+                continue
             w = kand[0]
+            fases, reden = controle.corrigeer_fases(res["fases"], w["aftrap"]) if res["fases"] else ([], None)
+            if reden:
+                print(f"    CONTROLE ({sleutel}): bericht {adres} niet gebruikt voor {w['tegen']} {w['aftrap'][:10]}: {reden}")
+                continue
+            res = dict(res, fases=fases)
             w["fases"], w["nu"], w["info"], w["noot"], w["bron"] = res["fases"], res["nu"], False, res["noot"], adres
             aantal += 1
             gedaan.add(id(w))
