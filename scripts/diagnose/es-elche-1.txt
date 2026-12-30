@@ -1,0 +1,12 @@
+ADRES: https://www.elchecf.es/noticias/elche-cf-atletico-de-madrid-y-elche-cf-sevilla-fc-informacion-de-entradas-para-los-proximos-partidos-en-el-martinez-valero
+
+The request is blocked.
+20261230T135657Z-15db459c7757m6dchC1IADs9m400000005t0000000004shp
+----- NETWERKDIAGNOSE -----
+hoofdpagina: 403 https://www.elchecf.es/noticias/elche-cf-atletico-de-madrid-y-elche-cf-sevilla-fc-informacion-de-entradas-para-los-proxi server=cloudflare cf-ray=ja inhoud=text/html
+eindadres: https://www.elchecf.es/noticias/elche-cf-atletico-de-madrid-y-elche-cf-sevilla-fc-informacion-de-entradas-para-los-proximos-partidos-en-el-martinez-valero
+titel: Service unavailable
+lengte html: 1906 tekens; frames: 1
+xhr/fetch: 204 POST https://www.elchecf.es/cdn-cgi/rum? (text/plain)
+console-fout: Failed to load resource: the server responded with a status of 403 ()
+begin html: <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd"><html xmlns="http://www.w3.org/1999/xhtml"><head>     <meta content="text/html; charset=utf-8" http-equiv="content-type">     <style type="text/css">         body {             font-family: Arial;             margin-left: 40px;         }          img {             border: 0 none;         }          #content {             margin-left: auto;             margin-right: auto       

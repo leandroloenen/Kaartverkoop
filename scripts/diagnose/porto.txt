@@ -70,7 +70,7 @@ Regresso ao trabalho esta sexta-feira
 
 Treino aberto está marcado para as 10h30 de dia 1 de janeiro e tem entrada livre no Estádio do Dragão
 
-Há 19 Horas
+Há 21 Horas
 Bilhetes esgotados para a meia-final da Taça da Liga
 
 FC Porto-Benfica joga-se dia 5 de janeiro às 20h15 em Leiria
@@ -90,14 +90,14 @@ hoofdpagina: 200 https://www.fcporto.pt/pt/noticias/20261224-pt-taca-da-liga-bil
 eindadres: https://www.fcporto.pt/pt/noticias/20261224-pt-taca-da-liga-bilhetes-a-venda-a-partir-de-terca-feira
 titel: FC Porto - Notícias - Taça da Liga: bilhetes à venda a partir de terça-feira
 lengte html: 224931 tekens; frames: 4
-xhr/fetch: 200 POST https://www.google-analytics.com/j/collect?v=1&_v=j102&a=1942387202&t=pageview&_s=1&dl=https%3A%2F%2Fwww.fcporto.pt%2Fpt%2Fnoticias%2F202612 (text/plain)
-xhr/fetch: 204 POST https://analytics.google.com/g/collect?v=2&tid=G-T5DCM09DCZ&gtm=45je6cg1v9125817282za20gxf1&_p=1798630126287&_gaz=1&gcd=13l3l3l3l2l1&npa=0&d (text/plain)
-xhr/fetch: 200 POST https://www.fcporto.pt/cdn-cgi/challenge-platform/h/g/precursor/17ee31ac63b7/0.7485996937030941:1798625434:KI64zCE62O9_aTJe5_J50cau3x-Zth5Em (application/json; charset=UTF-)
-xhr/fetch: 200 POST https://www.googleapis.com/identitytoolkit/v3/relyingparty/signupNewUser?key=AIzaSyDYEGs1z3GMow626bIZuqfxHwA-aj21Asg (application/json; charset=UTF-)
-xhr/fetch: 200 POST https://www.googleapis.com/identitytoolkit/v3/relyingparty/getAccountInfo?key=AIzaSyDYEGs1z3GMow626bIZuqfxHwA-aj21Asg (application/json; charset=UTF-)
+xhr/fetch: 200 POST https://www.google-analytics.com/j/collect?v=1&_v=j102&a=633838306&t=pageview&_s=1&dl=https%3A%2F%2Fwww.fcporto.pt%2Fpt%2Fnoticias%2F2026122 (text/plain)
+xhr/fetch: 204 POST https://analytics.google.com/g/collect?v=2&tid=G-T5DCM09DCZ&gtm=45je6cg1v9125817282za20gxf1&_p=1798637546580&_gaz=1&gcd=13l3l3l3l2l1&npa=0&d (text/plain)
 xhr/fetch: 200 GET https://connect.facebook.net/app_config/json/510215085792813/ (application/json; charset=utf-)
-xhr/fetch: 200 GET https://api.app.fcporto.pt/v2/news/20261224-pt-taca-da-liga-bilhetes-a-venda-a-partir-de-terca-feira?locale=pt&fields=message,category,media (application/json; charset=UTF-)
+xhr/fetch: 200 POST https://www.fcporto.pt/cdn-cgi/challenge-platform/h/g/precursor/17ee31ac63b7/0.7472357878173084:1798636229:BBe-ULzuymU-j53YFs9wya3x-5GSrz7Pm (application/json; charset=UTF-)
 xhr/fetch: 200 GET https://api.app.fcporto.pt/v2/containerSections/3?fields=slug,media,category,target,blocks&locale=pt&bundle=pt.thingpink.web.fcporto&platfor (application/json; charset=UTF-)
+xhr/fetch: 200 GET https://api.app.fcporto.pt/v2/news/20261224-pt-taca-da-liga-bilhetes-a-venda-a-partir-de-terca-feira?locale=pt&fields=message,category,media (application/json; charset=UTF-)
+xhr/fetch: 200 POST https://www.googleapis.com/identitytoolkit/v3/relyingparty/signupNewUser?key=AIzaSyDYEGs1z3GMow626bIZuqfxHwA-aj21Asg (application/json; charset=UTF-)
 xhr/fetch: 200 GET https://api.app.fcporto.pt/v2/search/related?limit=3&visibility[website]=1&fields=slug&target=news&action=relation&locale=pt&subject=news&si (application/json; charset=UTF-)
+xhr/fetch: 200 POST https://www.googleapis.com/identitytoolkit/v3/relyingparty/getAccountInfo?key=AIzaSyDYEGs1z3GMow626bIZuqfxHwA-aj21Asg (application/json; charset=UTF-)
 console-fout: requestStorageAccess: Permission denied.
 begin html: <!DOCTYPE html><html lang="pt" amp="" data-react-helmet="lang,amp"><head><meta http-equiv="origin-trial" content="A7vZI3v+Gz7JfuRolKNM4Aff6zaGuT7X0mf3wtoZTnKv6497cVMnhy03KDqX7kBz/q/iidW7srW31oQbBt4VhgoAAACUeyJvcmlnaW4iOiJodHRwczovL3d3dy5nb29nbGUuY29tOjQ0MyIsImZlYXR1cmUiOiJEaXNhYmxlVGhpcmRQYXJ0eVN0b3JhZ2VQYXJ0aXRpb25pbmczIiwiZXhwaXJ5IjoxNzU3OTgwODAwLCJpc1N1YmRvbWFpbiI6dHJ1ZSwiaXNUaGlyZFBhcnR5Ijp0cnVlfQ==">     <meta charset="UTF-8">     <link async="" defer="" rel="stylesheet" type="text/css" hre

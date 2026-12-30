@@ -7,23 +7,4 @@ X-WR-CALNAME:Ticket sales Chelsea
 X-WR-TIMEZONE:Europe/Amsterdam
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
-BEGIN:VEVENT
-UID:chelsea-2027-01-30-lid-0@footballticketscout.com
-DTSTAMP:20260101T000000Z
-DTSTART:20261229T120000Z
-DTEND:20261229T121500Z
-SUMMARY:Ticket sale Chelsea – Nottingham Forest: Application window for m
- embers (True Blue+\, True Blue\, CFC Blue\, Junior Blue)
-DESCRIPTION:Application window for members (True Blue+\, True Blue\, CFC Bl
- ue\, Junior Blue). Chelsea – Nottingham Forest (Premier League\, Saturda
- y 30 January 2027 at 18:30). https://footballticketscout.com/en/club/chels
- ea/
-URL:https://footballticketscout.com/en/club/chelsea/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Ticket sale Chelsea – Nottingham Forest: Application window f
- or members (True Blue+\, True Blue\, CFC Blue\, Junior Blue)
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
 END:VCALENDAR

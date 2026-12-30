@@ -66,16 +66,16 @@ UID:ipswich-town-2027-02-06-lid-3@footballticketscout.com
 DTSTAMP:20260101T000000Z
 DTSTART:20270112T100000Z
 DTEND:20270112T101500Z
-SUMMARY:Ticket sale Ipswich Town – Tottenham Hotspur: Members die ook een
-  seizoenkaart hebben
-DESCRIPTION:Members die ook een seizoenkaart hebben. Ipswich Town – Totte
- nham Hotspur (Premier League\, Saturday 6 February 2027 at 13:30). https:/
- /footballticketscout.com/en/club/ipswich-town/
+SUMMARY:Ticket sale Ipswich Town – Tottenham Hotspur: Members who also ho
+ ld a season ticket
+DESCRIPTION:Members who also hold a season ticket. Ipswich Town – Tottenh
+ am Hotspur (Premier League\, Saturday 6 February 2027 at 13:30). https://f
+ ootballticketscout.com/en/club/ipswich-town/
 URL:https://footballticketscout.com/en/club/ipswich-town/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Ticket sale Ipswich Town – Tottenham Hotspur: Members die ook
-  een seizoenkaart hebben
+DESCRIPTION:Ticket sale Ipswich Town – Tottenham Hotspur: Members who als
+ o hold a season ticket
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT

@@ -1,0 +1,129 @@
+ADRES: https://rccelta.es/club/actualidad/o-noso-derbi-vuelve-a-casa-no-te-quedes-sin-tu-entrada/
+
+Consentimiento
+Detalles
+Acerca de las cookies
+Esta página web usa cookies
+Utilizamos cookies propias que son necesarias para la funcionalidad del Sitio Web, así como cookies de terceros para fines analíticos y para mostrarte publicidad personalizada en base a un perfil elaborado a partir de tus hábitos de navegación (por ejemplo, páginas visitadas). Puedes aceptar todas las cookies pulsando el botón “Aceptar” o configurarlas o rechazar su uso pulsando el botón “Configurar”. Puede obtener más información aquí.
+Selección de consentimiento
+Necesario
+Preferencias
+Estadística
+Marketing
+Rechazar
+Permitir la selección
+Permitir todas las cookies
+SÍGUENOS
+BUSCAR
+PRENSA
+ESCOITAMOS
+COMPROMISO AMBIENTAL
+GRUPO RC CELTA
+PORTAL DEL CELTISTA
+ES
+CONECTARME
+EL CLUB
+EQUIPOS
+CELTISMO
+Carné Celtista
+Carné Celtista Abonado
+Beneficios ofrecidos por colaboradores
+FUNDACIÓN
+HOSPITALITY
+EMPRESAS
+ENTRADAS
+TIENDA
+ACTUALIDAD
+INSTALACIONES
+HISTORIA
+PATROCINADORES
+IMAGEN CORPORATIVA
+CELTA MEDIA
+CELTISMO
+O NOSO DERBI VUELVE A CASA. ¡NO TE QUEDES SIN TU ENTRADA!
+Inicio
+El Club
+Actualidad
+O Noso Derbi vuelve a casa. ¡No te quedes sin tu entrada!
+RC CELTA
+16-diciembre-2026
+
+Nueve años después, el Celta y el Deportivo de A Coruña se reencontrarán en Abanca Balaídos para arrancar el 2027. Será el próximo domingo, 3 de enero a las 21:00 horas., en una cita muy especial para todo el celtismo que volverá a vivir en casa uno de los partidos con más historia de nuestro fútbol.
+
+La venta de entradas ya está en marcha. Durante las primeras 48 horas, los poseedores de Carné Celtista tendrán acceso exclusivo a la compra de localidades, con un 50 % de descuento para disfrutar de este encuentro. Una vez finalizado este periodo, las entradas estarán disponibles para el público general a través de la web oficial del Celta.
+O Noso Derbi llegará con una novedad tan especial como esperada, será el primer partido de la nueva Grada de Gol que, poco a poco, irá sumando experiencia y emociones a cada una de sus butacas.
+
+Si ya de por sí seguro que será un partidazo, venir a Abanca Balaídos puede convertirse en una experiencia mucho más especial. Cantar Oliveira dos Cen Anos junto a todo el celtismo, vivir el calentamiento sobre el césped, descubrir cada rincón y secretos del estadio, acompañar a los equipos como abanderado o demostrar tu puntería en el lanzamiento de penaltis después del partido son algunas de las propuestas disponibles. Consulta AQUÍ todas las experiencias y elige cómo quieres disfrutar de una nueva jornada de mucho futbol en el templo celeste.
+
+Vémonos, celtistas!
+
+RC CELTA
+16-diciembre-2026
+ETIQUETAS
+CELTISMO
+NOTICIAS DESTACADAS
+SIGUIENTE NOTICIA
+CELTISMO
+hace 1 semana
+El Celta Fortuna arranca el año en Butarque. ¡Hazte ya con tu entrada!
+NOTICIAS RECOMENDADAS
+Celtismo
+hace 20 horas
+La ilusión de los más pequeños, gran protagonista en el Encontro de Nadal
+Celtismo
+hace 22 horas
+¡Consigue tu entrada y no te pierdas el Celta Fortuna - Granada CF en Abanca Balaídos!
+Celtismo
+hace 2 días
+¡Consigue tu entrada y acompaña al Celta en el Ramón Sánchez-Pizjuán!
+SÍGUENOS EN LAS REDES
+Primer equipo
+Clasificación
+Partidos
+Parte médico
+Plan de trabajo
+El Club
+Actualidad
+Instalaciones
+Imagen corporativa
+Historia
+Patrocinadores
+Celtismo
+Celtistas
+Carné celtista
+Información de celtistas
+Peñas
+Himno
+Grupo RC Celta
+Quiénes Somos
+Certificaciones
+Reconocimientos
+Ley de transparencia
+Proveedores
+Trabaja con el Grupo RC Celta
+Junta de Accionistas
+Tienda online
+Visita nuestra tienda online
+Aviso legal y Condiciones de Uso
+Política de privacidad
+Política de cookies
+Reglamento interno
+Prensa
+Canal de denuncias
+Copyright ®2026 Derechos reservados RC Celta
+----- NETWERKDIAGNOSE -----
+hoofdpagina: 200 https://rccelta.es/club/actualidad/o-noso-derbi-vuelve-a-casa-no-te-quedes-sin-tu-entrada/ server=Sucuri/Cloudproxy cf-ray=nee inhoud=text/html; charset=UTF-8
+eindadres: https://rccelta.es/club/actualidad/o-noso-derbi-vuelve-a-casa-no-te-quedes-sin-tu-entrada/
+titel: O Noso Derbi vuelve a casa. ¡No te quedes sin tu entrada! | Celta
+lengte html: 268458 tekens; frames: 3
+xhr/fetch: 200 POST https://pagead2.googlesyndication.com/ccm/collect?rcb=3&frm=0&apvc=1&tid=AW-16595998178&en=page_view&dl=https%3A%2F%2Frccelta.es%2Fclub%2Fac (-)
+xhr/fetch: 204 POST https://www.google-analytics.com/g/collect?v=2&tid=G-YW9QP8LJ3Q&gtm=45je6cg1v895495260za20ozb895404963zd895404963xf1&_p=1798638998725&gcs=G1 (text/plain)
+xhr/fetch: 200 GET https://consentcdn.cookiebot.com/consentconfig/c86291ec-0ae4-4123-8bd4-fec6f902fa9f/settings.json (application/json)
+xhr/fetch: 200 POST https://rccelta.es/wp/wp-admin/admin-ajax.php (application/json; charset=UTF-)
+xhr/fetch: 200 POST https://rccelta.es/wp/wp-admin/admin-ajax.php (application/json; charset=UTF-)
+xhr/fetch: 200 POST https://rccelta.es/wp/wp-admin/admin-ajax.php (application/json; charset=UTF-)
+xhr/fetch: 200 POST https://pagead2.googlesyndication.com/ccm/collect?rcb=13&frm=0&apvc=0&ae=g&en=page_view&dl=https%3A%2F%2Frccelta.es%2Fclub%2Factualidad%2Fo- (-)
+xhr/fetch: 200 POST https://rccelta.es/wp/wp-admin/admin-ajax.php (application/json; charset=UTF-)
+console-fout: fullPage: Fullpage.js version 3 has changed its license to GPLv3 and it requires a `licenseKey` option. Read about it here:
+console-fout: fullPage: https://github.com/alvarotrigo/fullPage.js#options
+begin html: <!DOCTYPE html><html lang="es-ES"><head><meta http-equiv="origin-trial" content="A7vZI3v+Gz7JfuRolKNM4Aff6zaGuT7X0mf3wtoZTnKv6497cVMnhy03KDqX7kBz/q/iidW7srW31oQbBt4VhgoAAACUeyJvcmlnaW4iOiJodHRwczovL3d3dy5nb29nbGUuY29tOjQ0MyIsImZlYXR1cmUiOiJEaXNhYmxlVGhpcmRQYXJ0eVN0b3JhZ2VQYXJ0aXRpb25pbmczIiwiZXhwaXJ5IjoxNzU3OTgwODAwLCJpc1N1YmRvbWFpbiI6dHJ1ZSwiaXNUaGlyZFBhcnR5Ijp0cnVlfQ==">   <meta charset="utf-8">   <meta http-equiv="x-ua-compatible" content="ie=edge">   <meta name="viewport" content="width=devi

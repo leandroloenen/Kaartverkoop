@@ -1,0 +1,132 @@
+ADRES: https://www.valenciacf.com/ya-a-la-venta-las-entradas-para-el-partido-de-octavos-de-final-de-la-copa-del-rey-ante-el-deportivo-alaves-en-el-camp-de-mestalla
+
+ NOU MESTALLA
+ TIENDA
+ ENTRADAS
+ TOUR MESTALLA
+ HAZTE SOCIO VCF
+ NOTICIAS
+  PORTAL DEL SOCIO ACCEDER
+PRIMER EQUIPO23 DICIEMBRE 2026
+YA A LA VENTA LAS ENTRADAS PARA EL PARTIDO DE OCTAVOS DE FINAL DE LA COPA DEL REY ANTE EL DEPORTIVO ALAVÉS EN EL CAMP DE MESTALLA
+
+El partido está incluido en el abono de temporada, si eres Socio VCF Abonado no tendrás que pagar por tu entrada
+
+El Valencia CF se enfrentará al Deportivo Alavés en el Camp de Mestalla el jueves 7 de enero a las 21:00 horas para disputar la eliminatoria de octavos de final de la Copa del Rey.
+
+Tras la victoria ante la UE Sant Andreu en los dieciseisavos, los nuestros buscarán un nuevo triunfo con el objetivo de seguir avanzando en la competición.
+
+EL PARTIDO ESTÁ INCLUIDO EN EL ABONO
+
+Este partido está incluido en el abono de temporada, por lo que si eres Socio VCF Abonado no tendrás que pagar por tu entrada. Podrás acceder al estadio utilizando tu abono de la forma habitual, como en cualquier partido de LALIGA EA SPORTS.
+
+UTILIZA EL SISTEMA DE ASIENTO LIBRE Y BENEFÍCIATE DE SUS VENTAJAS
+
+Si eres Socio VCF abonado y no puedes asistir al partido, recuerda que tienes a tu disposición el sistema de Asiento Libre, con el que podrás ceder tu localidad. Siempre que el Club venda la entrada que tú liberes, el 40% de la misma se te descontará del precio del abono en tu próxima renovación (hasta 50% de descuento sobre el precio total del abono).
+
+¡No dejes tu butaca libre y ayuda a lograr que el Camp de Mestalla esté lleno! Libera tu asiento en el PORTAL DEL SOCIO.
+
+PLAZOS PARA LA COMPRA DE ENTRADAS
+
+Los Socio VCF tienen un 10% de descuento en la compra de una entrada (máximo 6 por Socio VCF) y contarán con un plazo preferente de 24 horas.
+
+-Socio VCF: a partir de este miércoles 23 de diciembre a las 10:00 horas hasta el jueves 24 de diciembre a las 10:00 horas (o hasta agotar existencias).
+
+-Público general: desde el mismo jueves 24 de diciembre a las 10:01 horas hasta agotar existencias.
+
+PINCHA AQUÍ PARA COMPRAR TU ENTRADA DE PÚBLICO GENERAL
+
+PINCHA AQUÍ PARA COMPRAR TU ENTRADA DE HOSPITALITY
+
+Copyright 2013-2025 Valencia Club de Fútbol. Se permite el uso del contenido editorial del artículo siempre y cuando se haga referencia a su fuente, además de contener el siguiente enlace: www.valenciacf.com. Fotografías de Lázaro de la Peña, no se permite su reutilización.
+valencia cf
+deportivo alavés
+Copa del Rey
+camp de mestalla
+
+NOTICIAS RELACIONADAS
+VER TODAS
+
+PRIMER EQUIPO
+Javier Aguirre: “Es un derbi en el que nos van a acompañar muchos valencianistas. Pelearemos por el triunfo”
+ 30 diciembre 2026
+PRIMER EQUIPO
+Ilias Akhomach: talento, creatividad y desborde para el ataque del Valencia CF
+ 30 diciembre 2026
+
+ÚLTIMAS NOTICIAS
+VER TODAS
+
+VCF MEDIA LIVE
+RUEDA DE PRENSA DE JAVIER AGUIRRE PREVIA AL LEVANTE UD - VALENCIA CF
+ 30 diciembre 2026
+PRIMER EQUIPO
+COMUNICADO OFICIAL | RYUNOSUKE SATO
+ 30 diciembre 2026
+PRIMER EQUIPO
+I. Akhomach: “Me encuentro preparado y con confianza para poder ayudar al máximo al equipo y al Club”
+ 29 diciembre 2026
+PRIMER EQUIPO
+COMUNICADO OFICIAL | ILIAS AKHOMACH
+ 29 diciembre 2026
+ACADEMIA VCF
+ESCOLES VCF | JORNADA DE CONVIVÈNCIA
+ 29 diciembre 2026
+ACADEMIA VCF
+ESCOLES VCF | JORNADA DE CONVIVÈNCIA
+ 29 diciembre 2026
+
+PARTNERS OFICIALES
+
+VER TODOS LOS PATROCINADORES
+EQUIPOS
+ESTADIO
+ENTRADAS
+TIENDA
+VCF MEDIA
+CLUB
+ACADEMIA
+AFICIÓN
+EMPRESAS
+EVENTOS
+SÍGUENOS EN REDES
+    
+    
+DESCARGA NUESTRA APP
+ 
+FAQ's
+Aviso Legal
+Aviso de cookies
+Configuración de cookies
+Contactos
+Prensa
+Ley Transparencia
+Política de Privacidad
+Accesibilidad
+
+Ninguna parte de esta página puede ser reproducida sin el permiso del Valencia CF © 2026 Valencia CF.
+Hecho por Lobo.
+
+Al hacer clic en “Aceptar todas las cookies”, usted acepta que las cookies se guarden en su dispositivo para mejorar la navegación del sitio, analizar el uso del mismo, y colaborar con nuestros estudios para marketing.Aviso de cookies
+Configuración de cookies Rechazarlas todas Aceptar todas las cookies
+----- NETWERKDIAGNOSE -----
+hoofdpagina: 200 https://www.valenciacf.com/ya-a-la-venta-las-entradas-para-el-partido-de-octavos-de-final-de-la-copa-del-rey-ante-el-dep server=Wafly/1.5 cf-ray=nee inhoud=text/html; charset=UTF-8
+eindadres: https://www.valenciacf.com/ya-a-la-venta-las-entradas-para-el-partido-de-octavos-de-final-de-la-copa-del-rey-ante-el-deportivo-alaves-en-el-camp-de-mestalla
+titel: Ya a la venta las entradas para el partido de octavos de final de la Copa del Rey ante el Deportivo Alavés en el Camp de
+lengte html: 686781 tekens; frames: 4
+xhr/fetch: 200 GET https://cookie-cdn.cookiepro.com/consent/f3302da3-e44f-475d-b384-b90496239fa6/f3302da3-e44f-475d-b384-b90496239fa6.json (application/x-javascript)
+xhr/fetch: 200 GET https://geolocation.onetrust.com/cookieconsentpub/v1/geo/location (application/json)
+xhr/fetch: 200 GET https://cookie-cdn.cookiepro.com/consent/f3302da3-e44f-475d-b384-b90496239fa6/b99a2d50-dd04-4abc-841d-b038042dc6af/es.json (application/x-javascript)
+xhr/fetch: 200 GET https://ekr.zdassets.com/compose/adc86fd3-ebc9-41b7-a07f-07ec9f51e4d3 (application/json; charset=utf-)
+xhr/fetch: 204 POST https://www.google-analytics.com/g/collect?v=2&tid=G-T8J05XNK1T&gtm=45je6cg1v9104663729z8811140870za20gzb811140870zd811140870xf1&_p=17986390 (text/plain)
+xhr/fetch: 200 GET https://cookie-cdn.cookiepro.com/scripttemplates/202311.1.0/assets/otFlat.json (application/json)
+xhr/fetch: 204 POST https://www.google-analytics.com/g/collect?v=2&tid=G-T8J05XNK1T&gtm=45je6cg1v9104663729za20ozb811140870zd811140870xf1&_p=1798639026712&gcs=G (text/plain)
+xhr/fetch: 200 GET https://cookie-cdn.cookiepro.com/scripttemplates/202311.1.0/assets/otCommonStyles.css (text/css)
+xhr/fetch: 200 GET https://cookie-cdn.cookiepro.com/scripttemplates/202311.1.0/assets/otCookieSettingsButton.json (application/json)
+xhr/fetch: 200 GET https://cookie-cdn.cookiepro.com/scripttemplates/202311.1.0/assets/v2/otPcCenter.json (application/json)
+xhr/fetch: 204 POST https://www.google-analytics.com/g/collect?v=2&tid=G-GDCLSBSKZE&gtm=45je6cg1v879712355za20ozb811140870zd811140870xf1&_p=1798639026712&gcs=G1 (text/plain)
+xhr/fetch: 200 GET https://geoip-js.com/geoip/v2.1/country/me?referrer=https%3A%2F%2Fwww.valenciacf.com (application/vnd.maxmind.com-co)
+xhr/fetch: 200 GET https://cookie-cdn.cookiepro.com/logos/static/ot_guard_logo.svg (image/svg+xml)
+xhr/fetch: 200 GET https://vcfsupport.zendesk.com/embeddable/config (application/json; charset=utf-)
+xhr/fetch: 200 POST https://vcfsupport.zendesk.com/frontendevents/pv?client=1B752747-577B-429A-A0E0-83861AF69088 (-)
+begin html: <!DOCTYPE html><html lang="es"><head><style class="vjs-styles-defaults">       .video-js {         width: 300px;         height: 150px;       }        .vjs-fluid:not(.vjs-audio-only-mode) {         padding-top: 56.25%       }     </style>     <meta charset="utf-8">     <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">              <!-- Google Tag Manager -->     <script type="text/javascript" async="" src="https://www.googletagmanager.com/gtag/js?id=G-GDCLSBSKZE&amp;cx=c&amp;gtm=4e6

@@ -1,0 +1,126 @@
+ADRES: https://rccelta.es/club/actualidad/entradas-celta-atletico-de-madrid/
+
+Consentimiento
+Detalles
+Acerca de las cookies
+Esta página web usa cookies
+Utilizamos cookies propias que son necesarias para la funcionalidad del Sitio Web, así como cookies de terceros para fines analíticos y para mostrarte publicidad personalizada en base a un perfil elaborado a partir de tus hábitos de navegación (por ejemplo, páginas visitadas). Puedes aceptar todas las cookies pulsando el botón “Aceptar” o configurarlas o rechazar su uso pulsando el botón “Configurar”. Puede obtener más información aquí.
+Selección de consentimiento
+Necesario
+Preferencias
+Estadística
+Marketing
+Rechazar
+Permitir la selección
+Permitir todas las cookies
+SÍGUENOS
+BUSCAR
+PRENSA
+ESCOITAMOS
+COMPROMISO AMBIENTAL
+GRUPO RC CELTA
+PORTAL DEL CELTISTA
+ES
+CONECTARME
+EL CLUB
+EQUIPOS
+CELTISMO
+Carné Celtista
+Carné Celtista Abonado
+Beneficios ofrecidos por colaboradores
+FUNDACIÓN
+HOSPITALITY
+EMPRESAS
+ENTRADAS
+TIENDA
+ACTUALIDAD
+INSTALACIONES
+HISTORIA
+PATROCINADORES
+IMAGEN CORPORATIVA
+CELTA MEDIA
+CELTISMO
+¡A POR EL ÚLTIMO DEL AÑO! ENTRADAS YA A LA VENTA PARA RECIBIR AL ATLÉTICO DE MADRID
+Inicio
+El Club
+Actualidad
+¡A por el último del año! Entradas ya a la venta para recibir al Atlético de Madrid
+RC CELTA
+30-noviembre-2026
+
+No existe mejor manera de cerrar el año que sintiendo el latido de nuestro templo. El próximo domingo 20 de diciembre a las 16:15h. el Celta disputará en Abanca Balaídos su último encuentro de este 2026 frente al Atlético de Madrid. Un choque de máxima exigencia correspondiente a la Jornada 17 de LaLiga EA Sports en el que los pupilos de Claudio Giráldez buscarán brindarle al celtismo la última gran alegría del año antes de las fiestas navideñas.
+
+Para que ningún aficionado se pierda esta cita tan especial, el club activa hoy mismo el proceso de venta de localidades. Como es habitual, los poseedores del Carné Celtista contarán con un periodo de venta exclusiva durante las primeras 24 horas, pudiendo adquirir sus entradas ya mismo AQUÍ. Una vez finalizado el plazo, mañana martes 1 de diciembre a las 16:00h. se abrirá la venta al público general, con entradas desde 40 euros y manteniendo el habitual 20 % de descuento para quienes utilicen su Carné Celtista.
+
+Más allá de los noventa minutos sobre el césped, despedir el año en Abanca Balaídos supone sumergirse en una atmósfera única que trasciende lo deportivo. Además de vibrar al unísono entonando Oliveira dos Cen Anos antes del pitido inicial, los aficionados tienen la oportunidad de elevar su visita a otro nivel mediante las experiencias exclusivas del club. Quienes lo deseen podrán sentir el rugido de la grada viviendo el calentamiento a pie de césped, adentrarse en los rincones y secretos más íntimos del estadio o saltar al terreno de juego como abanderados. Si quieres diseñar una jornada inolvidable, consulta AQUÍ todas las experiencias disponibles.
+
+¡Te esperamos en Abanca Balaídos para despedir el 2026 de la mejor de las maneras!
+
+RC CELTA
+30-noviembre-2026
+ETIQUETAS
+CELTISMO
+SIGUIENTE NOTICIA
+hace 3 meses
+Bases legales del concurso "Xogador Estrella Galicia Septiembre 2026"
+NOTICIAS RECOMENDADAS
+Celtismo
+hace 20 horas
+La ilusión de los más pequeños, gran protagonista en el Encontro de Nadal
+Celtismo
+hace 22 horas
+¡Consigue tu entrada y no te pierdas el Celta Fortuna - Granada CF en Abanca Balaídos!
+Celtismo
+hace 2 días
+¡Consigue tu entrada y acompaña al Celta en el Ramón Sánchez-Pizjuán!
+SÍGUENOS EN LAS REDES
+Primer equipo
+Clasificación
+Partidos
+Parte médico
+Plan de trabajo
+El Club
+Actualidad
+Instalaciones
+Imagen corporativa
+Historia
+Patrocinadores
+Celtismo
+Celtistas
+Carné celtista
+Información de celtistas
+Peñas
+Himno
+Grupo RC Celta
+Quiénes Somos
+Certificaciones
+Reconocimientos
+Ley de transparencia
+Proveedores
+Trabaja con el Grupo RC Celta
+Junta de Accionistas
+Tienda online
+Visita nuestra tienda online
+Aviso legal y Condiciones de Uso
+Política de privacidad
+Política de cookies
+Reglamento interno
+Prensa
+Canal de denuncias
+Copyright ®2026 Derechos reservados RC Celta
+----- NETWERKDIAGNOSE -----
+hoofdpagina: 200 https://rccelta.es/club/actualidad/entradas-celta-atletico-de-madrid/ server=Sucuri/Cloudproxy cf-ray=nee inhoud=text/html; charset=UTF-8
+eindadres: https://rccelta.es/club/actualidad/entradas-celta-atletico-de-madrid/
+titel: ¡A por el último del año! Entradas ya a la venta para recibir al Atlético de Madrid | Celta
+lengte html: 268967 tekens; frames: 3
+xhr/fetch: 200 GET https://consentcdn.cookiebot.com/consentconfig/c86291ec-0ae4-4123-8bd4-fec6f902fa9f/settings.json (application/json)
+xhr/fetch: 200 POST https://pagead2.googlesyndication.com/ccm/collect?rcb=4&frm=0&apvc=1&tid=AW-16595998178&en=page_view&dl=https%3A%2F%2Frccelta.es%2Fclub%2Fac (-)
+xhr/fetch: 204 POST https://www.google-analytics.com/g/collect?v=2&tid=G-YW9QP8LJ3Q&gtm=45je6cg1v895495260za20ozb895404963zd895404963xf1&_p=1798639009508&gcs=G1 (text/plain)
+xhr/fetch: 200 POST https://pagead2.googlesyndication.com/ccm/collect?rcb=8&frm=0&apvc=0&ae=g&en=page_view&dl=https%3A%2F%2Frccelta.es%2Fclub%2Factualidad%2Fent (-)
+xhr/fetch: 200 POST https://rccelta.es/wp/wp-admin/admin-ajax.php (application/json; charset=UTF-)
+xhr/fetch: 200 POST https://rccelta.es/wp/wp-admin/admin-ajax.php (application/json; charset=UTF-)
+xhr/fetch: 200 POST https://rccelta.es/wp/wp-admin/admin-ajax.php (application/json; charset=UTF-)
+xhr/fetch: 200 POST https://rccelta.es/wp/wp-admin/admin-ajax.php (application/json; charset=UTF-)
+console-fout: fullPage: Fullpage.js version 3 has changed its license to GPLv3 and it requires a `licenseKey` option. Read about it here:
+console-fout: fullPage: https://github.com/alvarotrigo/fullPage.js#options
+begin html: <!DOCTYPE html><html lang="es-ES"><head><meta http-equiv="origin-trial" content="A7vZI3v+Gz7JfuRolKNM4Aff6zaGuT7X0mf3wtoZTnKv6497cVMnhy03KDqX7kBz/q/iidW7srW31oQbBt4VhgoAAACUeyJvcmlnaW4iOiJodHRwczovL3d3dy5nb29nbGUuY29tOjQ0MyIsImZlYXR1cmUiOiJEaXNhYmxlVGhpcmRQYXJ0eVN0b3JhZ2VQYXJ0aXRpb25pbmczIiwiZXhwaXJ5IjoxNzU3OTgwODAwLCJpc1N1YmRvbWFpbiI6dHJ1ZSwiaXNUaGlyZFBhcnR5Ijp0cnVlfQ==">   <meta charset="utf-8">   <meta http-equiv="x-ua-compatible" content="ie=edge">   <meta name="viewport" content="width=devi

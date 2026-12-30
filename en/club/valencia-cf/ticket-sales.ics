@@ -7,4 +7,20 @@ X-WR-CALNAME:Ticket sales Valencia CF
 X-WR-TIMEZONE:Europe/Amsterdam
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:valencia-2027-01-07-lid-2@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270107T200000Z
+DTEND:20270107T201500Z
+SUMMARY:Ticket sale Valencia CF – Deportivo Alavés: Members
+DESCRIPTION:Members. Valencia CF – Deportivo Alavés (La Liga\, Thursday 
+ 7 January 2027 at 21:00). https://footballticketscout.com/en/club/valencia
+ -cf/
+URL:https://footballticketscout.com/en/club/valencia-cf/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ticket sale Valencia CF – Deportivo Alavés: Members
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
 END:VCALENDAR

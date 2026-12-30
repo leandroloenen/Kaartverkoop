@@ -66,16 +66,16 @@ UID:ipswich-town-2027-02-06-lid-3@footballticketscout.com
 DTSTAMP:20260101T000000Z
 DTSTART:20270112T100000Z
 DTEND:20270112T101500Z
-SUMMARY:Kartenverkauf Ipswich Town – Tottenham Hotspur: Mitglieder die oo
- k een seizoenkaart hebben
-DESCRIPTION:Mitglieder die ook een seizoenkaart hebben. Ipswich Town – To
- ttenham Hotspur (Premier League\, Samstag 6 Februar 2027 um 13:30). https:
- //footballticketscout.com/de/club/ipswich-town/
+SUMMARY:Kartenverkauf Ipswich Town – Tottenham Hotspur: Mitglieder\, die 
+ auch eine Dauerkarte haben
+DESCRIPTION:Mitglieder\, die auch eine Dauerkarte haben. Ipswich Town – T
+ ottenham Hotspur (Premier League\, Samstag 6 Februar 2027 um 13:30). https
+ ://footballticketscout.com/de/club/ipswich-town/
 URL:https://footballticketscout.com/de/club/ipswich-town/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Kartenverkauf Ipswich Town – Tottenham Hotspur: Mitglieder di
- e ook een seizoenkaart hebben
+DESCRIPTION:Kartenverkauf Ipswich Town – Tottenham Hotspur: Mitglieder\, 
+ die auch eine Dauerkarte haben
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT

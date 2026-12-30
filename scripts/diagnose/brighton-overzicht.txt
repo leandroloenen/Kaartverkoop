@@ -1,0 +1,74 @@
+ADRES: https://www.brightonandhovealbion.com/media-article/manchester-city-ticket-information
+patroon: /media-article/(?:tickets-on-sale-[a-z0-9-]+|[a-z0-9-]*ticket-information)$
+aantal links op de pagina: 74
+
+https://www.brightonandhovealbion.com/home
+https://tickets.brightonandhovealbion.com/
+https://shop.brightonandhovealbion.com/
+https://www.americanexpress.com/
+https://www.brightonandhovealbion.com/fixtures-first-team-men
+https://www.brightonandhovealbion.com/first-team-men-squad
+https://www.brightonandhovealbion.com/all-latest-news
+https://www.brightonandhovealbion.com/latest-videos
+https://www.brightonandhovealbion.com/media-article/manchester-city-ticket-information#
+https://yi.nzc.am/1j/Download
+https://www.brightonandhovealbion.com/media-article/built-for-her-consultation-event-to-showcase-latest-womens-stadium-plans
+https://www.brightonandhovealbion.com/media-article/stats-and-facts-albion-head-to-the-city-ground-on-saturday
+https://www.americanexpress.com/en-gb/
+https://www.experiencekissimmee.com/?utm_source=brighton&utm_medium=logo&utm_campaign=brighton
+https://www.nike.com/gb/
+http://www.pinterest.com/
+https://en-gb.facebook.com/officialbhafc/
+https://www.whatsapp.com/channel/0029VaAPkVuHFxP1eYNE2L0G
+https://x.com/BHAFC
+https://www.youtube.com/channel/UCf-cpC9WAdOsas19JHipukA
+https://www.instagram.com/officialbhafc/?hl=en
+https://www.threads.net/@officialbhafc?hl=en-gb
+https://www.tiktok.com/@bhafc
+https://www.pinterest.com/BHAFCWomen/
+https://twitter.com/BHAFCWomen
+https://www.youtube.com/@officialbhafcwomen
+https://www.instagram.com/bhafcwomen/
+https://www.tiktok.com/@bhafcwomen
+https://www.tiktok.com/@officialbhafc?lang=en
+https://x.com/OfficialBHAFC
+https://play.google.com/store/apps/details?id=mobi.digitalstadium&hl=en_US
+https://apps.apple.com/gb/app/bhafc-app/id898232581
+https://www.brightonandhovealbion.com/company-details
+https://www.brightonandhovealbion.com/privacy-policy
+https://www.brightonandhovealbion.com/terms-of-use
+https://www.brightonandhovealbion.com/policies-and-reports
+https://www.brightonandhovealbion.com/accessibility
+https://assets.ctfassets.net/rrpvignygaa1/4ozSF6AaikrQsUR1NlJXFc/159f7ffb4941f5d5faf4121c12331f40/Modern_Slavery_25.12.24.pdf
+https://www.brightonandhovealbion.com/contact-us
+https://www.brightonandhovealbion.com/career-opportunities
+https://www.brightonandhovealbion.com/cookie-policy
+
+----- NETWERKDIAGNOSE -----
+hoofdpagina: 200 https://www.brightonandhovealbion.com/media-article/manchester-city-ticket-information server=- cf-ray=nee inhoud=text/html
+eindadres: https://www.brightonandhovealbion.com/media-article/manchester-city-ticket-information
+titel: Manchester City ticket information
+lengte html: 1082462 tekens; frames: 11
+xhr/fetch: 200 POST https://www.google.com/rmkt/collect/761835181/?random=1798636918767&cv=11&fst=1798636918767&fmt=8&bg=ffffff&guid=ON&async=1&gtm=45He6ch0h2v7 (-)
+xhr/fetch: 200 POST https://www.google.com/ccm/collect?rcb=14&frm=0&apvc=0&ae=g&auid=2016271724.1798636919&dt=Manchester%20City%20ticket%20information&tid=AW-76 (-)
+xhr/fetch: 200 POST https://www.google.com/ccm/collect?rcb=14&frm=0&apvc=1&ae=g&auid=2016271724.1798636919&dt=Manchester%20City%20ticket%20information&en=page_v (-)
+xhr/fetch: 204 POST https://ad.doubleclick.net/ccm/s/collect?auid=2016271724.1798636919&gtm=45He6ch0h2v79190356za200zd79190356xeaxf1&fmt=8 (-)
+xhr/fetch: 200 POST https://api-ro.userway.org/api/v1/tunings/BpN7tzSiPt (application/json; charset=utf-)
+xhr/fetch: 200 GET https://cdn.userway.org/widgetapp/2026-12-22-16-36-25/locales/en-US.json (application/json)
+xhr/fetch: 204 POST https://analytics.google.com/g/collect?v=2&tid=G-2RR57CL16X&gtm=45je6ch0h2v9192610048za20ozb79190356zd79190356xf1&_p=1798636918473&_gaz=1&gc (text/plain)
+xhr/fetch: 204 POST https://analytics.google.com/g/collect?v=2&tid=G-WDL7D8XHY4&gtm=45je6ch0h2v9192611467za20ozb79190356zd79190356xf1&_p=1798636918473&_gaz=1&gc (text/plain)
+xhr/fetch: 200 POST https://www.google.com/measurement/conversion?random=1798636918952&cv=11&tid=G-WDL7D8XHY4&fst=1798636918952&fmt=8&en=session_start&gtm=45je6 (-)
+xhr/fetch: 204 POST https://v.clarity.ms/collect (-)
+xhr/fetch: 200 POST https://r1.trackedweb.net/cartInsight?accountID=DM-7781033943-01&recordID=801c1c1b-72ae-4f2e-a66f-b5c64f55a0cf&sessionID=cd66c06b-48e4-4758- (image/gif)
+xhr/fetch: 200 POST https://www.google.com/rmkt/collect/761132937/?random=1798636919027&cv=11&fst=1798636919027&fmt=8&bg=ffffff&guid=ON&async=1&gtm=45be6ch0h2z8 (-)
+xhr/fetch: 200 POST https://www.google.com/ccm/collect?rcb=16&frm=0&apvc=0&ae=g&auid=2016271724.1798636919&dt=Manchester%20City%20ticket%20information&tid=AW-76 (-)
+xhr/fetch: 200 GET https://r1-am.dycdn.net/get?data=%7B%22type%22%3A%22heartbeat%22%2C%22data%22%3A%7B%22c%22%3A%22arxs95zcro%22%2C%22ua%22%3A%22Mozilla%2F5.0% (text/plain; charset=utf-8)
+xhr/fetch: 204 POST https://v.clarity.ms/collect (-)
+xhr/fetch: 200 GET https://c5.dycdn.net/tlwd6yxw/campaigns/?k=54rbdz6&d=arxs95zcro&url=https%3A%2F%2Fwww.brightonandhovealbion.com%2Fmedia-article%2Fmanchester (application/json; charset=utf-)
+xhr/fetch: 204 POST https://v.clarity.ms/collect (-)
+mislukt: https://wisepops.net/id?h=z8xxZG89Cy&vid=&eid= -> net::ERR_FAILED
+console-fout: Failed to load resource: the server responded with a status of 404 ()
+console-fout: Access to fetch at 'https://wisepops.net/id?h=z8xxZG89Cy&vid=&eid=' from origin 'https://www.brightonandhovealbion.com' has been blocked by CORS polic
+console-fout: Failed to load resource: net::ERR_FAILED
+console-fout: WisePops - Failed to fetch visitor
+begin html: <!DOCTYPE html><html lang="en" dir="ltr" style="overscroll-behavior-y: none;" data-uw-w-loader=""><!--<html lang="%paraglide.lang%" dir="%paraglide.textDirection%">--><head><script type="text/javascript" async="" src="https://www.googletagmanager.com/gtag/destination?id=AW-761132937&amp;cx=c&amp;gtm=4e6ch0h2"></script><script async="" src="https://scripts.clarity.ms/0.8.78/clarity.js"></script><script src="https://cfg.dycdn.net/tlwd6yxw_1778845116976.js"></script><script src="https://r1-am.dycdn

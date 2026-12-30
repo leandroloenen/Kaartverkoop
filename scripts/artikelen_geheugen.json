@@ -231,12 +231,22 @@
    "eerst": "2026-12-30",
    "fout": 0
   },
+  "https://www.asroma.com/it/notizie/76298/roma-real-madrid-le-info-per-i-biglietti-del-tre-fontane": {
+   "eerst": "2026-12-30",
+   "fout": 0,
+   "n": true
+  },
   "https://www.asroma.com/it/notizie/76313/roma-milan-il-4-dicembre-parte-la-vendita-dei-biglietti": {
    "eerst": "2026-12-30",
    "fout": 0,
    "n": true
   },
   "https://www.asroma.com/it/notizie/76356/roma-lille-dal-10-dicembre-in-vendita-i-biglietti-per-la-sfida-dellolimpico": {
+   "eerst": "2026-12-30",
+   "fout": 0,
+   "n": true
+  },
+  "https://www.asroma.com/it/notizie/76420/aek-atene-roma-le-info-sui-biglietti-dedicati-ai-tifosi-giallorossi": {
    "eerst": "2026-12-30",
    "fout": 0,
    "n": true
@@ -638,7 +648,7 @@
  "fc.de": {
   "https://fc.de/aktuelles/news/early-bird-vorverkauf-exklusiv-fuer-fc-mitglieder": {
    "eerst": "2026-12-30",
-   "fout": 1,
+   "fout": 2,
    "n": true
   },
   "https://fc.de/aktuelles/news/rueckrunden-vvk-early-bird-fuer-fc-mitglieder-startet-am-freitag": {
@@ -657,6 +667,10 @@
    "fout": 0
   },
   "https://www.fcporto.pt/pt/noticias/20261229-pt-novos-bilhetes-disponiveis-para-o-fc-porto-sk-slavia-praha": {
+   "eerst": "2026-12-30",
+   "fout": 0
+  },
+  "https://www.fcporto.pt/pt/noticias/20261230-pt-informacao-sobre-os-bilhetes-para-o-fc-porto-sporting": {
    "eerst": "2026-12-30",
    "fout": 0
   }

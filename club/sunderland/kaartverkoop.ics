@@ -8,6 +8,58 @@ X-WR-TIMEZONE:Europe/Amsterdam
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
+UID:sunderland-2027-01-24-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20261229T150000Z
+DTEND:20261229T151500Z
+SUMMARY:Kaartverkoop Sunderland – Coventry City: Loting voor leden: aanvr
+ agen openen
+DESCRIPTION:Loting voor leden: aanvragen openen. Sunderland – Coventry Ci
+ ty (Premier League\, zondag 24 januari 2027 om 15:00). https://footballtic
+ ketscout.com/club/sunderland/
+URL:https://footballticketscout.com/club/sunderland/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop Sunderland – Coventry City: Loting voor leden: a
+ anvragen openen
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sunderland-2027-01-24-lid-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270104T120000Z
+DTEND:20270104T121500Z
+SUMMARY:Kaartverkoop Sunderland – Coventry City: Loting: uitslag en aanko
+ opvenster opent
+DESCRIPTION:Loting: uitslag en aankoopvenster opent. Sunderland – Coventr
+ y City (Premier League\, zondag 24 januari 2027 om 15:00). https://footbal
+ lticketscout.com/club/sunderland/
+URL:https://footballticketscout.com/club/sunderland/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop Sunderland – Coventry City: Loting: uitslag en a
+ ankoopvenster opent
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sunderland-2027-01-24-vrij-2@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270108T150000Z
+DTEND:20270108T151500Z
+SUMMARY:Kaartverkoop Sunderland – Coventry City: Vrije verkoop
+DESCRIPTION:Vrije verkoop. Sunderland – Coventry City (Premier League\, z
+ ondag 24 januari 2027 om 15:00). https://footballticketscout.com/club/sund
+ erland/
+URL:https://footballticketscout.com/club/sunderland/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop Sunderland – Coventry City: Vrije verkoop
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:sunderland-2027-01-28-vrij-1@footballticketscout.com
 DTSTAMP:20260101T000000Z
 DTSTART:20270108T150000Z

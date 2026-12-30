@@ -1,0 +1,162 @@
+ADRES: https://www.rcdespanyol.com/es/noticia/ya-a-la-venta-las-entradas-para-todos-los-partidos-de-la-temporada-en-el-rcde-stadium/20721
+
+Twitter
+Tiktok
+CAMPAÑA DE ABONOS
+ 
+HOSPITALITY
+ 
+EQUIPOS
+ 
+ESPANYOL MEDIA
+ 
+PERICO ID
+ 
+RCDE STADIUM
+ 
+VISITA EL ESTADIO
+ÁREA DE SOCIOS
+TIENDA
+ ENTRADAS
+ ATRÁS
+Ya a la venta las entradas para todos los partidos de la temporada en el RCDE Stadium
+LOS AFICIONADOS BLANQUIAZULES YA PUEDEN ADQUIRIR SUS LOCALIDADES PARA CUALQUIERA DE LOS ENCUENTROS QUE EL PRIMER EQUIPO DISPUTARÁ EN CASA DURANTE LA TEMPORADA 2026/27
+PRIMER EQUIPO
+CLUB, MUNDO SOCIAL Y AFICIÓN
+09/09/2026 11:00:00   
+
+El RCDE Stadium se prepara para seguir viviendo una temporada llena de emociones junto a la afición perica. Desde este momento, ya están disponibles las entradas para todos los partidos que el primer equipo del RCD Espanyol disputará como local durante la temporada 2026/27, permitiendo a los seguidores planificar con antelación su presencia en los encuentros del conjunto blanquiazul.
+
+Esta apertura de venta anticipada ofrece la posibilidad de asegurar la mejor ubicación para acompañar al equipo en cada jornada y disfrutar en directo de algunos de los grandes partidos del campeonato en el RCDE Stadium.
+
+Los aficionados pueden adquirir sus entradas de forma rápida y cómoda a través de los canales habituales del Club. Recordamos que nuestros socios y socias disponen de un 10% de descuento sobre los precios de venta ofrecidos. Las entradas están sujetas a disponibilidad.
+
+No pierdas la oportunidad de vivir una temporada apasionante desde las gradas del RCDE Stadium y apoyar al equipo en cada partido como local.
+
+Las entradas ya están disponibles en la web oficial del Club. ¡Cómpralas aquí! 
+
+PRÓXIMO PARTIDO
+ 
+VS
+ 
+ESPANYOL - FC BARCELONA
+PRIMERA DIVISIÓN · JORNADA 18 · 2027-01-02 21:00:00
+¡COMPRA TUS ENTRADAS!
+¡HAZTE SOCIO!
+DESCÁRGATE LA APP
+
+Todos los detalles del partido en tu móvil
+
+ 
+GALERÍA
+NOTICIAS RELACIONADAS
+Previous
+Orgullo perico
+
+PRIMER EQUIPO 29/12/2026
+
+Información de accesos, seguridad y movilidad para el RCD Espanyol – FC Barcelona
+
+PRIMER EQUIPO CLUB, MUNDO SOCIAL Y AFICIÓN 29/12/2026
+
+Comenzar el año con una victoria
+
+PRIMER EQUIPO 28/12/2026
+
+Blackpier, sastrería oficial del RCD Espanyol de Barcelona
+
+PRIMER EQUIPO CLUB, MUNDO SOCIAL Y AFICIÓN 30/12/2026
+
+El Espanyol despedirá el año con un entrenamiento a puertas abiertas
+
+PRIMER EQUIPO CLUB, MUNDO SOCIAL Y AFICIÓN 29/12/2026
+
+Orgullo perico
+
+PRIMER EQUIPO 29/12/2026
+
+Información de accesos, seguridad y movilidad para el RCD Espanyol – FC Barcelona
+
+PRIMER EQUIPO CLUB, MUNDO SOCIAL Y AFICIÓN 29/12/2026
+
+Comenzar el año con una victoria
+
+PRIMER EQUIPO 28/12/2026
+
+Blackpier, sastrería oficial del RCD Espanyol de Barcelona
+
+PRIMER EQUIPO CLUB, MUNDO SOCIAL Y AFICIÓN 30/12/2026
+
+El Espanyol despedirá el año con un entrenamiento a puertas abiertas
+
+PRIMER EQUIPO CLUB, MUNDO SOCIAL Y AFICIÓN 29/12/2026
+
+Orgullo perico
+
+PRIMER EQUIPO 29/12/2026
+
+Información de accesos, seguridad y movilidad para el RCD Espanyol – FC Barcelona
+
+PRIMER EQUIPO CLUB, MUNDO SOCIAL Y AFICIÓN 29/12/2026
+
+Comenzar el año con una victoria
+
+PRIMER EQUIPO 28/12/2026
+
+Next
+PATROCINADORES
+     VER TODOS
+Av. Baix Llobregat, 100
+08940 Cornellà de Llobregat (Barcelona)
+info@rcdespanyol.com
+Horario PAS:
+De lunes a viernes, de 10h a 14h, y jueves, además, de 15.30h a 18h. Imprescindible cita previa.
+EQUIPOS
+TODOS LOS EQUIPOS
+PRIMER EQUIPO MASCULINO
+PRIMER EQUIP FEMENÍ
+RCD ESPANYOL B
+JUVENIL A
+FUTBOL BASE
+SPECIAL
+EL CLUB
+INSTALACIONES
+HISTORIA
+TOUR RCDE
+LA FUNDACIÓN
+ÁREA DE PRENSA
+SOCIOS
+HAZTE SOCIO
+VENTAJAS PARA SOCIOS Y ABONADOS
+VOLUNTARIOS RCDE
+PEÑAS
+VETERANOS
+ÁREA DE SOCIOS TIENDA ENTRADAS
+Política de Cookies
+Política de privacidad
+Aviso legal
+Transparencia y Compliance - Canal Ético y de Comunicaciones
+Twitter
+Tiktok
+Ver más
+
+© 2026 Página Oficial RCD Espanyol de Barcelona S.A.D. Todos los derechos reservados.
+
+¡Contacta con nosotros!
+----- NETWERKDIAGNOSE -----
+hoofdpagina: 200 https://www.rcdespanyol.com/es/noticia/ya-a-la-venta-las-entradas-para-todos-los-partidos-de-la-temporada-en-el-rcde-sta server=nginx cf-ray=nee inhoud=text/html; charset=UTF-8
+eindadres: https://www.rcdespanyol.com/es/noticia/ya-a-la-venta-las-entradas-para-todos-los-partidos-de-la-temporada-en-el-rcde-stadium/20721
+titel: Ya a la venta las entradas para todos los partidos de la temporada en el RCDE Stadium
+lengte html: 154334 tekens; frames: 5
+xhr/fetch: 200 GET https://cdn.jsdelivr.net/npm/@lottiefiles/dotlottie-web@0.71.0/dist/dotlottie-player.wasm (application/wasm)
+xhr/fetch: 200 GET https://sync.ecal.com/v2/media/images/lottiefiles/ecal-loading.lottie (binary/octet-stream)
+xhr/fetch: 202 POST https://beautiful-consent-config-tool.prod.empathy.co/public/visit (-)
+xhr/fetch: 204 POST https://www.google-analytics.com/g/collect?v=2&tid=G-TDLBQM0YTZ&gtm=45je6cg1v9237857631za20ozb894402762zd894402762xf1&_p=1798639033439&gcs=G (text/plain)
+xhr/fetch: 204 POST https://www.google-analytics.com/g/collect?v=2&tid=G-HNEBNCVZ6V&gtm=45je6cg1v9105732822za20ozb894402762zd894402762xf1&_p=1798639033439&gcs=G (text/plain)
+xhr/fetch: 204 POST https://www.google-analytics.com/g/collect?v=2&tid=G-9VKDH9GBWS&gtm=45je6cg1v9233704707za20ozb894402762zd894402762xf1&_p=1798639033439&gcs=G (text/plain)
+mislukt: https://www.rcdespanyol.com/public/build/fonts/slick.b7c9e1e4.woff -> net::ERR_ABORTED
+mislukt: https://www.rcdespanyol.com/public/build/fonts/slick.d41f55a7.ttf -> net::ERR_ABORTED
+console-fout: Failed to load resource: the server responded with a status of 404 (Not Found)
+console-fout: Failed to load resource: the server responded with a status of 404 (Not Found)
+console-fout: Failed to load resource: the server responded with a status of 404 (Not Found)
+begin html: <!DOCTYPE html><html style="--color--custom: #0069e1; --text-color--custom: white;"><head><meta http-equiv="origin-trial" content="A7vZI3v+Gz7JfuRolKNM4Aff6zaGuT7X0mf3wtoZTnKv6497cVMnhy03KDqX7kBz/q/iidW7srW31oQbBt4VhgoAAACUeyJvcmlnaW4iOiJodHRwczovL3d3dy5nb29nbGUuY29tOjQ0MyIsImZlYXR1cmUiOiJEaXNhYmxlVGhpcmRQYXJ0eVN0b3JhZ2VQYXJ0aXRpb25pbmczIiwiZXhwaXJ5IjoxNzU3OTgwODAwLCJpc1N1YmRvbWFpbiI6dHJ1ZSwiaXNUaGlyZFBhcnR5Ijp0cnVlfQ==">         <meta charset="UTF-8">         <meta name="viewport" content="widt

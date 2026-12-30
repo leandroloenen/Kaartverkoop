@@ -7,4 +7,20 @@ X-WR-CALNAME:Venta de entradas Valencia CF
 X-WR-TIMEZONE:Europe/Amsterdam
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:valencia-2027-01-07-lid-2@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270107T200000Z
+DTEND:20270107T201500Z
+SUMMARY:Venta de entradas Valencia CF – Deportivo Alavés: Socios
+DESCRIPTION:Socios. Valencia CF – Deportivo Alavés (La Liga\, jueves 7 e
+ nero 2027 a las 21:00). https://footballticketscout.com/es/club/valencia-c
+ f/
+URL:https://footballticketscout.com/es/club/valencia-cf/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Venta de entradas Valencia CF – Deportivo Alavés: Socios
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
 END:VCALENDAR

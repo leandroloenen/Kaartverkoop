@@ -7,23 +7,4 @@ X-WR-CALNAME:Venta de entradas Chelsea
 X-WR-TIMEZONE:Europe/Amsterdam
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
-BEGIN:VEVENT
-UID:chelsea-2027-01-30-lid-0@footballticketscout.com
-DTSTAMP:20260101T000000Z
-DTSTART:20261229T120000Z
-DTEND:20261229T121500Z
-SUMMARY:Venta de entradas Chelsea – Nottingham Forest: Application window
-  for socios (True Blue+\, True Blue\, CFC Blue\, Junior Blue)
-DESCRIPTION:Application window for socios (True Blue+\, True Blue\, CFC Blu
- e\, Junior Blue). Chelsea – Nottingham Forest (Premier League\, sábado 
- 30 enero 2027 a las 18:30). https://footballticketscout.com/es/club/chelse
- a/
-URL:https://footballticketscout.com/es/club/chelsea/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Venta de entradas Chelsea – Nottingham Forest: Application wi
- ndow for socios (True Blue+\, True Blue\, CFC Blue\, Junior Blue)
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
 END:VCALENDAR

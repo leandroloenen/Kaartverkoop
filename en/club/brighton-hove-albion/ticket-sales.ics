@@ -7,4 +7,277 @@ X-WR-CALNAME:Ticket sales Brighton & Hove Albion
 X-WR-TIMEZONE:Europe/Amsterdam
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:brighton-2027-02-06-seizoen-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20261231T090000Z
+DTEND:20261231T091500Z
+SUMMARY:Ticket sale Brighton & Hove Albion – Hull City: Season ticket hol
+ ders\, 1901 Club members and guests of MyAlbion+ members
+DESCRIPTION:Season ticket holders\, 1901 Club members and guests of MyAlbio
+ n+ members. Brighton & Hove Albion – Hull City (Premier League\, Saturda
+ y 6 February 2027 at 16:00). https://footballticketscout.com/en/club/brigh
+ ton-hove-albion/
+URL:https://footballticketscout.com/en/club/brighton-hove-albion/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ticket sale Brighton & Hove Albion – Hull City: Season ticket
+  holders\, 1901 Club members and guests of MyAlbion+ members
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:brighton-2027-02-06-vrij-2@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270105T090000Z
+DTEND:20270105T091500Z
+SUMMARY:Ticket sale Brighton & Hove Albion – Hull City: General sale
+DESCRIPTION:General sale. Brighton & Hove Albion – Hull City (Premier Lea
+ gue\, Saturday 6 February 2027 at 16:00). https://footballticketscout.com/
+ en/club/brighton-hove-albion/
+URL:https://footballticketscout.com/en/club/brighton-hove-albion/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ticket sale Brighton & Hove Albion – Hull City: General sale
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:brighton-2027-02-22-seizoen-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20261231T090000Z
+DTEND:20261231T091500Z
+SUMMARY:Ticket sale Brighton & Hove Albion – Tottenham Hotspur: Season ti
+ cket holders\, 1901 Club members and guests of MyAlbion+ members
+DESCRIPTION:Season ticket holders\, 1901 Club members and guests of MyAlbio
+ n+ members. Brighton & Hove Albion – Tottenham Hotspur (Premier League\,
+  Monday 22 February 2027 at 21:00). https://footballticketscout.com/en/clu
+ b/brighton-hove-albion/
+URL:https://footballticketscout.com/en/club/brighton-hove-albion/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ticket sale Brighton & Hove Albion – Tottenham Hotspur: Seaso
+ n ticket holders\, 1901 Club members and guests of MyAlbion+ members
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:brighton-2027-03-03-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270126T090000Z
+DTEND:20270126T091500Z
+SUMMARY:Ticket sale Brighton & Hove Albion – Fulham: MyAlbion+ members
+DESCRIPTION:MyAlbion+ members. Brighton & Hove Albion – Fulham (Premier L
+ eague\, Wednesday 3 March 2027 at 21:00). https://footballticketscout.com/
+ en/club/brighton-hove-albion/
+URL:https://footballticketscout.com/en/club/brighton-hove-albion/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ticket sale Brighton & Hove Albion – Fulham: MyAlbion+ member
+ s
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:brighton-2027-03-03-seizoen-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270128T090000Z
+DTEND:20270128T091500Z
+SUMMARY:Ticket sale Brighton & Hove Albion – Fulham: Season ticket holder
+ s\, 1901 Club members and guests of MyAlbion+ members
+DESCRIPTION:Season ticket holders\, 1901 Club members and guests of MyAlbio
+ n+ members. Brighton & Hove Albion – Fulham (Premier League\, Wednesday 
+ 3 March 2027 at 21:00). https://footballticketscout.com/en/club/brighton-h
+ ove-albion/
+URL:https://footballticketscout.com/en/club/brighton-hove-albion/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ticket sale Brighton & Hove Albion – Fulham: Season ticket ho
+ lders\, 1901 Club members and guests of MyAlbion+ members
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:brighton-2027-03-20-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270126T090000Z
+DTEND:20270126T091500Z
+SUMMARY:Ticket sale Brighton & Hove Albion – Coventry City: MyAlbion+ mem
+ bers
+DESCRIPTION:MyAlbion+ members. Brighton & Hove Albion – Coventry City (Pr
+ emier League\, Saturday 20 March 2027 at 16:00). https://footballticketsco
+ ut.com/en/club/brighton-hove-albion/
+URL:https://footballticketscout.com/en/club/brighton-hove-albion/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ticket sale Brighton & Hove Albion – Coventry City: MyAlbion+
+  members
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:brighton-2027-03-20-seizoen-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270128T090000Z
+DTEND:20270128T091500Z
+SUMMARY:Ticket sale Brighton & Hove Albion – Coventry City: Season ticket
+  holders\, 1901 Club members and guests of MyAlbion+ members
+DESCRIPTION:Season ticket holders\, 1901 Club members and guests of MyAlbio
+ n+ members. Brighton & Hove Albion – Coventry City (Premier League\, Sat
+ urday 20 March 2027 at 16:00). https://footballticketscout.com/en/club/bri
+ ghton-hove-albion/
+URL:https://footballticketscout.com/en/club/brighton-hove-albion/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ticket sale Brighton & Hove Albion – Coventry City: Season ti
+ cket holders\, 1901 Club members and guests of MyAlbion+ members
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:brighton-2027-04-17-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270302T090000Z
+DTEND:20270302T091500Z
+SUMMARY:Ticket sale Brighton & Hove Albion – Chelsea: MyAlbion+ members
+DESCRIPTION:MyAlbion+ members. Brighton & Hove Albion – Chelsea (Premier 
+ League\, Saturday 17 April 2027 at 16:00). https://footballticketscout.com
+ /en/club/brighton-hove-albion/
+URL:https://footballticketscout.com/en/club/brighton-hove-albion/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ticket sale Brighton & Hove Albion – Chelsea: MyAlbion+ membe
+ rs
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:brighton-2027-04-17-seizoen-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270304T090000Z
+DTEND:20270304T091500Z
+SUMMARY:Ticket sale Brighton & Hove Albion – Chelsea: Season ticket holde
+ rs\, 1901 Club members and guests of MyAlbion+ members
+DESCRIPTION:Season ticket holders\, 1901 Club members and guests of MyAlbio
+ n+ members. Brighton & Hove Albion – Chelsea (Premier League\, Saturday 
+ 17 April 2027 at 16:00). https://footballticketscout.com/en/club/brighton-
+ hove-albion/
+URL:https://footballticketscout.com/en/club/brighton-hove-albion/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ticket sale Brighton & Hove Albion – Chelsea: Season ticket h
+ olders\, 1901 Club members and guests of MyAlbion+ members
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:brighton-2027-05-01-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270323T090000Z
+DTEND:20270323T091500Z
+SUMMARY:Ticket sale Brighton & Hove Albion – Nottingham Forest: MyAlbion+
+  members
+DESCRIPTION:MyAlbion+ members. Brighton & Hove Albion – Nottingham Forest
+  (Premier League\, Saturday 1 May 2027 at 16:00). https://footballticketsc
+ out.com/en/club/brighton-hove-albion/
+URL:https://footballticketscout.com/en/club/brighton-hove-albion/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ticket sale Brighton & Hove Albion – Nottingham Forest: MyAlb
+ ion+ members
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:brighton-2027-05-01-seizoen-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270325T090000Z
+DTEND:20270325T091500Z
+SUMMARY:Ticket sale Brighton & Hove Albion – Nottingham Forest: Season ti
+ cket holders\, 1901 Club members and guests of MyAlbion+ members
+DESCRIPTION:Season ticket holders\, 1901 Club members and guests of MyAlbio
+ n+ members. Brighton & Hove Albion – Nottingham Forest (Premier League\,
+  Saturday 1 May 2027 at 16:00). https://footballticketscout.com/en/club/br
+ ighton-hove-albion/
+URL:https://footballticketscout.com/en/club/brighton-hove-albion/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ticket sale Brighton & Hove Albion – Nottingham Forest: Seaso
+ n ticket holders\, 1901 Club members and guests of MyAlbion+ members
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:brighton-2027-05-08-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270330T080000Z
+DTEND:20270330T081500Z
+SUMMARY:Ticket sale Brighton & Hove Albion – Sunderland: MyAlbion+ member
+ s
+DESCRIPTION:MyAlbion+ members. Brighton & Hove Albion – Sunderland (Premi
+ er League\, Saturday 8 May 2027 at 16:00). https://footballticketscout.com
+ /en/club/brighton-hove-albion/
+URL:https://footballticketscout.com/en/club/brighton-hove-albion/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ticket sale Brighton & Hove Albion – Sunderland: MyAlbion+ me
+ mbers
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:brighton-2027-05-08-seizoen-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270401T080000Z
+DTEND:20270401T081500Z
+SUMMARY:Ticket sale Brighton & Hove Albion – Sunderland: Season ticket ho
+ lders\, 1901 Club members and guests of MyAlbion+ members
+DESCRIPTION:Season ticket holders\, 1901 Club members and guests of MyAlbio
+ n+ members. Brighton & Hove Albion – Sunderland (Premier League\, Saturd
+ ay 8 May 2027 at 16:00). https://footballticketscout.com/en/club/brighton-
+ hove-albion/
+URL:https://footballticketscout.com/en/club/brighton-hove-albion/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ticket sale Brighton & Hove Albion – Sunderland: Season ticke
+ t holders\, 1901 Club members and guests of MyAlbion+ members
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:brighton-2027-05-23-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270427T080000Z
+DTEND:20270427T081500Z
+SUMMARY:Ticket sale Brighton & Hove Albion – Liverpool: MyAlbion+ members
+DESCRIPTION:MyAlbion+ members. Brighton & Hove Albion – Liverpool (Premie
+ r League\, Sunday 23 May 2027 at 16:00). https://footballticketscout.com/e
+ n/club/brighton-hove-albion/
+URL:https://footballticketscout.com/en/club/brighton-hove-albion/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ticket sale Brighton & Hove Albion – Liverpool: MyAlbion+ mem
+ bers
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:brighton-2027-05-23-seizoen-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270429T080000Z
+DTEND:20270429T081500Z
+SUMMARY:Ticket sale Brighton & Hove Albion – Liverpool: Season ticket hol
+ ders\, 1901 Club members and guests of MyAlbion+ members
+DESCRIPTION:Season ticket holders\, 1901 Club members and guests of MyAlbio
+ n+ members. Brighton & Hove Albion – Liverpool (Premier League\, Sunday 
+ 23 May 2027 at 16:00). https://footballticketscout.com/en/club/brighton-ho
+ ve-albion/
+URL:https://footballticketscout.com/en/club/brighton-hove-albion/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ticket sale Brighton & Hove Albion – Liverpool: Season ticket
+  holders\, 1901 Club members and guests of MyAlbion+ members
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
 END:VCALENDAR

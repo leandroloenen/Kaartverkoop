@@ -7,4 +7,283 @@ X-WR-CALNAME:Kartenverkauf Brighton & Hove Albion
 X-WR-TIMEZONE:Europe/Amsterdam
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:brighton-2027-02-06-seizoen-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20261231T090000Z
+DTEND:20261231T091500Z
+SUMMARY:Kartenverkauf Brighton & Hove Albion – Hull City: Dauerkarteninha
+ ber\, 1901-Club-Mitglieder und Gäste von MyAlbion+-Mitgliedern
+DESCRIPTION:Dauerkarteninhaber\, 1901-Club-Mitglieder und Gäste von MyAlbi
+ on+-Mitgliedern. Brighton & Hove Albion – Hull City (Premier League\, Sa
+ mstag 6 Februar 2027 um 16:00). https://footballticketscout.com/de/club/br
+ ighton-hove-albion/
+URL:https://footballticketscout.com/de/club/brighton-hove-albion/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kartenverkauf Brighton & Hove Albion – Hull City: Dauerkarten
+ inhaber\, 1901-Club-Mitglieder und Gäste von MyAlbion+-Mitgliedern
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:brighton-2027-02-06-vrij-2@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270105T090000Z
+DTEND:20270105T091500Z
+SUMMARY:Kartenverkauf Brighton & Hove Albion – Hull City: Freier Verkauf
+DESCRIPTION:Freier Verkauf. Brighton & Hove Albion – Hull City (Premier L
+ eague\, Samstag 6 Februar 2027 um 16:00). https://footballticketscout.com/
+ de/club/brighton-hove-albion/
+URL:https://footballticketscout.com/de/club/brighton-hove-albion/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kartenverkauf Brighton & Hove Albion – Hull City: Freier Verk
+ auf
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:brighton-2027-02-22-seizoen-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20261231T090000Z
+DTEND:20261231T091500Z
+SUMMARY:Kartenverkauf Brighton & Hove Albion – Tottenham Hotspur: Dauerka
+ rteninhaber\, 1901-Club-Mitglieder und Gäste von MyAlbion+-Mitgliedern
+DESCRIPTION:Dauerkarteninhaber\, 1901-Club-Mitglieder und Gäste von MyAlbi
+ on+-Mitgliedern. Brighton & Hove Albion – Tottenham Hotspur (Premier Lea
+ gue\, Montag 22 Februar 2027 um 21:00). https://footballticketscout.com/de
+ /club/brighton-hove-albion/
+URL:https://footballticketscout.com/de/club/brighton-hove-albion/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kartenverkauf Brighton & Hove Albion – Tottenham Hotspur: Dau
+ erkarteninhaber\, 1901-Club-Mitglieder und Gäste von MyAlbion+-Mitglieder
+ n
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:brighton-2027-03-03-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270126T090000Z
+DTEND:20270126T091500Z
+SUMMARY:Kartenverkauf Brighton & Hove Albion – Fulham: MyAlbion+ Mitglied
+ er
+DESCRIPTION:MyAlbion+ Mitglieder. Brighton & Hove Albion – Fulham (Premie
+ r League\, Mittwoch 3 März 2027 um 21:00). https://footballticketscout.co
+ m/de/club/brighton-hove-albion/
+URL:https://footballticketscout.com/de/club/brighton-hove-albion/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kartenverkauf Brighton & Hove Albion – Fulham: MyAlbion+ Mitg
+ lieder
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:brighton-2027-03-03-seizoen-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270128T090000Z
+DTEND:20270128T091500Z
+SUMMARY:Kartenverkauf Brighton & Hove Albion – Fulham: Dauerkarteninhaber
+ \, 1901-Club-Mitglieder und Gäste von MyAlbion+-Mitgliedern
+DESCRIPTION:Dauerkarteninhaber\, 1901-Club-Mitglieder und Gäste von MyAlbi
+ on+-Mitgliedern. Brighton & Hove Albion – Fulham (Premier League\, Mittw
+ och 3 März 2027 um 21:00). https://footballticketscout.com/de/club/bright
+ on-hove-albion/
+URL:https://footballticketscout.com/de/club/brighton-hove-albion/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kartenverkauf Brighton & Hove Albion – Fulham: Dauerkarteninh
+ aber\, 1901-Club-Mitglieder und Gäste von MyAlbion+-Mitgliedern
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:brighton-2027-03-20-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270126T090000Z
+DTEND:20270126T091500Z
+SUMMARY:Kartenverkauf Brighton & Hove Albion – Coventry City: MyAlbion+ M
+ itglieder
+DESCRIPTION:MyAlbion+ Mitglieder. Brighton & Hove Albion – Coventry City 
+ (Premier League\, Samstag 20 März 2027 um 16:00). https://footballtickets
+ cout.com/de/club/brighton-hove-albion/
+URL:https://footballticketscout.com/de/club/brighton-hove-albion/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kartenverkauf Brighton & Hove Albion – Coventry City: MyAlbio
+ n+ Mitglieder
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:brighton-2027-03-20-seizoen-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270128T090000Z
+DTEND:20270128T091500Z
+SUMMARY:Kartenverkauf Brighton & Hove Albion – Coventry City: Dauerkarten
+ inhaber\, 1901-Club-Mitglieder und Gäste von MyAlbion+-Mitgliedern
+DESCRIPTION:Dauerkarteninhaber\, 1901-Club-Mitglieder und Gäste von MyAlbi
+ on+-Mitgliedern. Brighton & Hove Albion – Coventry City (Premier League\
+ , Samstag 20 März 2027 um 16:00). https://footballticketscout.com/de/club
+ /brighton-hove-albion/
+URL:https://footballticketscout.com/de/club/brighton-hove-albion/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kartenverkauf Brighton & Hove Albion – Coventry City: Dauerka
+ rteninhaber\, 1901-Club-Mitglieder und Gäste von MyAlbion+-Mitgliedern
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:brighton-2027-04-17-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270302T090000Z
+DTEND:20270302T091500Z
+SUMMARY:Kartenverkauf Brighton & Hove Albion – Chelsea: MyAlbion+ Mitglie
+ der
+DESCRIPTION:MyAlbion+ Mitglieder. Brighton & Hove Albion – Chelsea (Premi
+ er League\, Samstag 17 April 2027 um 16:00). https://footballticketscout.c
+ om/de/club/brighton-hove-albion/
+URL:https://footballticketscout.com/de/club/brighton-hove-albion/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kartenverkauf Brighton & Hove Albion – Chelsea: MyAlbion+ Mit
+ glieder
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:brighton-2027-04-17-seizoen-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270304T090000Z
+DTEND:20270304T091500Z
+SUMMARY:Kartenverkauf Brighton & Hove Albion – Chelsea: Dauerkarteninhabe
+ r\, 1901-Club-Mitglieder und Gäste von MyAlbion+-Mitgliedern
+DESCRIPTION:Dauerkarteninhaber\, 1901-Club-Mitglieder und Gäste von MyAlbi
+ on+-Mitgliedern. Brighton & Hove Albion – Chelsea (Premier League\, Sams
+ tag 17 April 2027 um 16:00). https://footballticketscout.com/de/club/brigh
+ ton-hove-albion/
+URL:https://footballticketscout.com/de/club/brighton-hove-albion/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kartenverkauf Brighton & Hove Albion – Chelsea: Dauerkartenin
+ haber\, 1901-Club-Mitglieder und Gäste von MyAlbion+-Mitgliedern
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:brighton-2027-05-01-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270323T090000Z
+DTEND:20270323T091500Z
+SUMMARY:Kartenverkauf Brighton & Hove Albion – Nottingham Forest: MyAlbio
+ n+ Mitglieder
+DESCRIPTION:MyAlbion+ Mitglieder. Brighton & Hove Albion – Nottingham For
+ est (Premier League\, Samstag 1 Mai 2027 um 16:00). https://footballticket
+ scout.com/de/club/brighton-hove-albion/
+URL:https://footballticketscout.com/de/club/brighton-hove-albion/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kartenverkauf Brighton & Hove Albion – Nottingham Forest: MyA
+ lbion+ Mitglieder
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:brighton-2027-05-01-seizoen-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270325T090000Z
+DTEND:20270325T091500Z
+SUMMARY:Kartenverkauf Brighton & Hove Albion – Nottingham Forest: Dauerka
+ rteninhaber\, 1901-Club-Mitglieder und Gäste von MyAlbion+-Mitgliedern
+DESCRIPTION:Dauerkarteninhaber\, 1901-Club-Mitglieder und Gäste von MyAlbi
+ on+-Mitgliedern. Brighton & Hove Albion – Nottingham Forest (Premier Lea
+ gue\, Samstag 1 Mai 2027 um 16:00). https://footballticketscout.com/de/clu
+ b/brighton-hove-albion/
+URL:https://footballticketscout.com/de/club/brighton-hove-albion/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kartenverkauf Brighton & Hove Albion – Nottingham Forest: Dau
+ erkarteninhaber\, 1901-Club-Mitglieder und Gäste von MyAlbion+-Mitglieder
+ n
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:brighton-2027-05-08-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270330T080000Z
+DTEND:20270330T081500Z
+SUMMARY:Kartenverkauf Brighton & Hove Albion – Sunderland: MyAlbion+ Mitg
+ lieder
+DESCRIPTION:MyAlbion+ Mitglieder. Brighton & Hove Albion – Sunderland (Pr
+ emier League\, Samstag 8 Mai 2027 um 16:00). https://footballticketscout.c
+ om/de/club/brighton-hove-albion/
+URL:https://footballticketscout.com/de/club/brighton-hove-albion/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kartenverkauf Brighton & Hove Albion – Sunderland: MyAlbion+ 
+ Mitglieder
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:brighton-2027-05-08-seizoen-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270401T080000Z
+DTEND:20270401T081500Z
+SUMMARY:Kartenverkauf Brighton & Hove Albion – Sunderland: Dauerkarteninh
+ aber\, 1901-Club-Mitglieder und Gäste von MyAlbion+-Mitgliedern
+DESCRIPTION:Dauerkarteninhaber\, 1901-Club-Mitglieder und Gäste von MyAlbi
+ on+-Mitgliedern. Brighton & Hove Albion – Sunderland (Premier League\, S
+ amstag 8 Mai 2027 um 16:00). https://footballticketscout.com/de/club/brigh
+ ton-hove-albion/
+URL:https://footballticketscout.com/de/club/brighton-hove-albion/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kartenverkauf Brighton & Hove Albion – Sunderland: Dauerkarte
+ ninhaber\, 1901-Club-Mitglieder und Gäste von MyAlbion+-Mitgliedern
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:brighton-2027-05-23-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270427T080000Z
+DTEND:20270427T081500Z
+SUMMARY:Kartenverkauf Brighton & Hove Albion – Liverpool: MyAlbion+ Mitgl
+ ieder
+DESCRIPTION:MyAlbion+ Mitglieder. Brighton & Hove Albion – Liverpool (Pre
+ mier League\, Sonntag 23 Mai 2027 um 16:00). https://footballticketscout.c
+ om/de/club/brighton-hove-albion/
+URL:https://footballticketscout.com/de/club/brighton-hove-albion/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kartenverkauf Brighton & Hove Albion – Liverpool: MyAlbion+ M
+ itglieder
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:brighton-2027-05-23-seizoen-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270429T080000Z
+DTEND:20270429T081500Z
+SUMMARY:Kartenverkauf Brighton & Hove Albion – Liverpool: Dauerkarteninha
+ ber\, 1901-Club-Mitglieder und Gäste von MyAlbion+-Mitgliedern
+DESCRIPTION:Dauerkarteninhaber\, 1901-Club-Mitglieder und Gäste von MyAlbi
+ on+-Mitgliedern. Brighton & Hove Albion – Liverpool (Premier League\, So
+ nntag 23 Mai 2027 um 16:00). https://footballticketscout.com/de/club/brigh
+ ton-hove-albion/
+URL:https://footballticketscout.com/de/club/brighton-hove-albion/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kartenverkauf Brighton & Hove Albion – Liverpool: Dauerkarten
+ inhaber\, 1901-Club-Mitglieder und Gäste von MyAlbion+-Mitgliedern
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
 END:VCALENDAR

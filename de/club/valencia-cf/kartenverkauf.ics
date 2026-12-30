@@ -7,4 +7,20 @@ X-WR-CALNAME:Kartenverkauf Valencia CF
 X-WR-TIMEZONE:Europe/Amsterdam
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:valencia-2027-01-07-lid-2@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270107T200000Z
+DTEND:20270107T201500Z
+SUMMARY:Kartenverkauf Valencia CF – Deportivo Alavés: Mitglieder
+DESCRIPTION:Mitglieder. Valencia CF – Deportivo Alavés (La Liga\, Donner
+ stag 7 Januar 2027 um 21:00). https://footballticketscout.com/de/club/vale
+ ncia-cf/
+URL:https://footballticketscout.com/de/club/valencia-cf/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kartenverkauf Valencia CF – Deportivo Alavés: Mitglieder
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
 END:VCALENDAR
