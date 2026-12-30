@@ -37,6 +37,7 @@ def _kop(tekst):
     if not aftrap or not toekomst(aftrap):
         return None
     tegen = " ".join(m.group(5).split())
+    tegen = re.sub(r"^(?:more info|match info|info|tickets?|buy tickets)\s+", "", tegen, flags=re.I)   # knoppen op het kaartje, geen clubnaam
     if len(tegen) > 40 or re.search(r"\d", tegen):  # geen clubnaam maar een stuk lopende tekst
         return None
     return aftrap, tegen.title()
