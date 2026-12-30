@@ -264,7 +264,11 @@ def parse_it_artikel(tekst, sleutel, bron=""):
 
 
 def _tokens(naam):
-    return set(re.findall(r"[a-z0-9]+", zonder_accenten(naam))) - {"fc", "ac", "as", "ss", "us", "afc", "cfc", "calcio", "1907", "1913", "1926", "osc", "losc", "sv", "fsv", "tsg", "vfb", "vfl", "sc", "rb", "1", "04", "05", "07", "1899", "ssc", "hsv"}
+    delen = re.findall(r"[a-z0-9]+", zonder_accenten(naam))
+    if "internazionale" in delen:   # 'FC Internazionale Milano' en 'Inter' zijn dezelfde club (maar 'Milan' is een andere)
+        delen = [d for d in delen if d != "milano"]
+        delen = ["inter" if d == "internazionale" else d for d in delen]
+    return set(delen) - {"fc", "ac", "as", "ss", "us", "afc", "cfc", "calcio", "1907", "1913", "1926", "osc", "losc", "sv", "fsv", "tsg", "vfb", "vfl", "sc", "rb", "1", "04", "05", "07", "1899", "ssc", "hsv"}
 
 
 def _zelfde(tegen_artikel, tegen_rij):
