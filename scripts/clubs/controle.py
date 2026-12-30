@@ -29,11 +29,21 @@ def _kaal(s):
 TICKETWOORD = re.compile(r"ticket|ballot|sale|biglietti|bigliett|vendita|prevendita|karten|vorverkauf|vvk|verkaufsphase|heimtickets")
 
 
+AMBIG = {"manchester", "sheffield", "nottingham", "west", "bristol", "birmingham", "real", "inter", "newcastle", "athletic"}
+UITWEDSTRIJD = re.compile(r"(?:--|-)a-?/?$|[-/](?:away|trip|travel)\b", re.I)
+DAMES = re.compile(r"\bwomen s\b|\bwomens\b|\bwsl|\bu21\b|\bu18\b|\bu23\b")   # 'women' alleen is te vaag: het menu van sommige clubsites bevat 'Forest Women'
+
+
 def _woorden(tegen):
     """Het langste kenmerkende woord van de tegenstander: clubsites schrijven namen anders ('Bayern Munich' of 'Bayern München'), dus alleen dat woord moet erin staan."""
     w = [x for x in _kaal(tegen).split() if len(x) > 2 and x not in STOPWOORDEN]
     w = w or [x for x in _kaal(tegen).split() if len(x) > 2]
-    return [max(w, key=len)] if w else []
+    if not w:
+        return []
+    langste = max(w, key=len)
+    if langste in AMBIG:   # 'Manchester United' en 'Manchester City': dan moet de hele naam erin staan
+        return list(dict.fromkeys(_kaal(tegen).split()))
+    return [langste]
 
 
 def corrigeer_fases(fases, aftrap):
@@ -85,8 +95,8 @@ def controleer(wedstrijden, vandaag=None):
     vandaag = vandaag or datetime.datetime.now(t.NL).date()
     gevonden = []
     for w in wedstrijden:
-        if w.get("fases") or str(w.get("noot", "")).startswith("Uitverkocht"):
-            continue
+        if w.get("fases") or w.get("nu") or w.get("info") is False or str(w.get("noot", "")).startswith("Uitverkocht"):
+            continue   # (nu = verkoop is open; info = False: de lezer heeft de wedstrijd al beoordeeld)
         try:
             d = datetime.date.fromisoformat(w["aftrap"][:10])
         except Exception:  # noqa: BLE001
@@ -100,18 +110,21 @@ def controleer(wedstrijden, vandaag=None):
         # 1) artikelen die we deze run gelezen hebben
         treffer = None
         for _, adres, inhoud in t.GELEZEN:
-            if host not in adres:
+            if host not in adres or UITWEDSTRIJD.search(adres.lower()):
                 continue
             # alleen de titel (begin van de pagina) telt: algemene ticketpagina's noemen alle tegenstanders ergens verderop
             kop = _kaal(adres + " " + inhoud[:300])
-            if re.search(r"\bwomen|\bwsl\b|\bu21\b|\bu18\b|\bu23\b", _kaal(adres) + " " + _kaal(inhoud[:2500].split("LATEST NEWS")[0])):
+            if DAMES.search(_kaal(adres) + " " + _kaal(inhoud[:3500].split("LATEST NEWS")[0])):
                 continue   # damesteam of jeugd: hoort niet bij de herenwedstrijd
             if all(x in kop for x in woorden) and TICKETWOORD.search(kop):
                 treffer = (adres, inhoud)
                 break
         # 2) links die we op overzichtspagina's zagen maar niet als artikel gelezen hebben
         if not treffer:
+            gelezen_adressen = {a for _, a, _ in t.GELEZEN}
             for link in sorted(t.GEZIEN_LINKS.get(host, ())):
+                if link in gelezen_adressen or UITWEDSTRIJD.search(link.lower()):
+                    continue   # al gelezen en beoordeeld, of een uitwedstrijd
                 slug = _kaal(link.rsplit("/", 2)[-2] if link.endswith("/") else link.rsplit("/", 1)[-1])
                 if all(x in slug for x in woorden) and TICKETWOORD.search(slug):
                     treffer = (link, "")
