@@ -103,16 +103,20 @@ def parse_forest_artikel(tekst, club="forest", bron=""):
     kop_tekst = " ".join(regels[i_kop:i_kop + 6]).upper()  # alleen de titel en de eerste regels (het menu bovenaan bevat o.a. 'FOREST WOMEN')
     if any(x in kop_tekst for x in ("PREMIER LEAGUE 2", "UNDER-21", "UNDER 21", "WOMEN", "WSL", "FEMALE")):
         return None
-    af = FO_AFTRAP.search(tekst)
+    inleiding = " ".join(regels[i_kop:])[:2500].split("LATEST NEWS")[0].upper()   # de eerste alinea's: 'Tickets for Nottingham Forest Women's WSL2 fixture...'
+    if re.search(r"\bWOMEN|\bWSL|\bFA CUP\b.{0,40}\bWOMEN", inleiding):
+        return None
+    bericht = tekst.split("LATEST NEWS")[0]   # alleen het bericht zelf: 'laatste nieuws' eronder gaat over andere wedstrijden
+    af = FO_AFTRAP.search(bericht)
     aftrap = None
     if af:
         h, mi = uur(af.group(3), af.group(4), af.group(5))
         aftrap = moment(af.group(1), af.group(2), h, mi, terug=20)
     else:
-        wg = FO_WIDGET.search(tekst)  # kaartje onderaan het bericht: "SAT 02 JAN / 15:00"
+        wg = FO_WIDGET.search(bericht)  # kaartje in het bericht: "SAT 02 JAN / 15:00"
         if wg:
             aftrap = moment(wg.group(1), wg.group(2), int(wg.group(3)), int(wg.group(4)), terug=20)
-    if not aftrap or not toekomst(aftrap):
+    if aftrap and not toekomst(aftrap):
         return None
     fases, gezien = [], set()
     in_tabel = False
@@ -161,8 +165,37 @@ def parse_forest_artikel(tekst, club="forest", bron=""):
         if sleutel_c in kop_tekst or sleutel_c in tekst.upper()[:600]:
             comp = naam_c
             break
+    if not aftrap:   # het bericht noemt de datum niet (bijvoorbeeld 'in January'): we zoeken de wedstrijd later in de wedstrijdlijst (verrijk_forest)
+        if fases:
+            ZONDER_DATUM.append({"club": club, "tegen": tegen, "comp": comp, "fases": fases, "bron": bron})
+        return None
     return wedstrijd(club, tegen, comp, aftrap, fases=fases, nu=False, info=not fases,
                      noot="Kaarten zijn er alleen voor MyForest-leden. De hoogste lidmaatschappen kunnen als eerste kopen." if fases else "", bron=bron)
+
+
+ZONDER_DATUM = []   # Forest-berichten met verkoopfases maar zonder wedstrijddatum
+
+
+def verrijk_forest(wedstrijden):
+    """Rijen uit de wedstrijdlijst zonder verkoopinfo krijgen de fases uit een Forest-bericht dat de datum niet noemt, als er precies een wedstrijd tegen die tegenstander volgt."""
+    from .italie import _zelfde
+
+    vandaag = datetime.now(t.NL).date().isoformat()
+    for b in ZONDER_DATUM:
+        kand = [w for w in wedstrijden if w["club"] == b["club"] and not w.get("fases") and w["aftrap"][:10] >= vandaag and _zelfde(b["tegen"], w["tegen"])]
+        if len(kand) != 1:
+            print(f"    let op ({b['club']}): bericht over {b['tegen']} zonder datum; {len(kand)} passende wedstrijd(en) in de lijst, dus niet ingevuld ({b['bron']})")
+            continue
+        w = kand[0]
+        fases, reden = None, None
+        from . import controle
+        fases, reden = controle.corrigeer_fases(b["fases"], w["aftrap"])
+        if reden:
+            print(f"    CONTROLE ({b['club']}): bericht {b['bron']} niet gebruikt voor {w['tegen']} {w['aftrap'][:10]}: {reden}")
+            continue
+        w["fases"], w["nu"], w["info"], w["bron"] = fases, False, False, b["bron"]
+        w["noot"] = "Kaarten zijn er alleen voor MyForest-leden. De hoogste lidmaatschappen kunnen als eerste kopen."
+        print(f"[{b['club']}] verkoopinfo uit nieuwsbericht (zonder datum, op tegenstander): {w['tegen']} {w['aftrap'][:10]}")
 
 
 FOREST_EXTRA = ["https://www.nottinghamforest.co.uk/news/2026/november/28/ticket-details---fulham--h-/"]
@@ -201,7 +234,7 @@ def haal_forest(pagina, test, sleutel="forest"):
 
 # ---------------------------------------------------------------- AFC Bournemouth
 BO_TITEL = re.compile(r"^(?:TICKET & POINTS DROP INFORMATION|INFORMATION & POINTS DROP|TICKET INFORMATION|(?:TICKET|POINTS|INFORMATION|ON[- ]SALE)[A-Z &|/,.-]{0,40}?)\s*[:|\-\u2013]\s*(.+?)\s*\(([HA])\)\s*$", re.I)
-BO_AFTRAP = re.compile(r"(\d{1,2})(?:[.:](\d{2}))?\s*(am|pm)\s+kick-off\s+on\s+" + DAGEN + r"\s+(\d{1,2})" + ORD + r"\s+([A-Za-z]+)", re.I)
+BO_AFTRAP = re.compile(r"(\d{1,2})(?:[.:](\d{2}))?\s*(am|pm)\s+kick-off\s+on\s+" + DAGEN + r"\s+(\d{1,2})" + ORD + r"\s*([A-Za-z]+)", re.I)
 BO_RIJ = re.compile(r"^" + DAGEN + r"\s+(\d{1,2})" + ORD + r"\s+([A-Za-z]+)\s*(?:\((?:Starting now,?\s*)?(?:(\d{1,2})(?:[.:](\d{2}))?\s*(am|pm))?\))?$", re.I)
 
 
@@ -264,7 +297,8 @@ def haal_bournemouth(pagina, test, sleutel="bournemouth"):
 # ---------------------------------------------------------------- Coventry City
 CO_WEDSTRIJD = re.compile(r"(?:^|\band\s|,\s)((?:(?!,\s).)+?)\s+on\s+" + DAGEN + r"\s+(\d{1,2})" + ORD + r"\s+([A-Za-z]+)\s*\((\d{1,2})(?:[.:](\d{2}))?\s*(am|pm)\s*KO\)", re.I)
 CO_RIJ = re.compile(r"^(.+?)\t+" + DAGEN + r"\s+(\d{1,2})\s+([A-Za-z]+),\s*(\d{1,2})(?:[.:](\d{2}))?\s*(am|pm)$", re.I)
-CO_LABELS = (("sky blue members", "Sky Blues Members"), ("previous purchase history able", "Kopers van eerdere wedstrijden: tickets doorgeven aan nieuwe supporters"),
+CO_DATUMREGEL = re.compile(r"^" + DAGEN + r"\s+(\d{1,2})" + ORD + r"\s+([A-Za-z]+),?\s*(\d{1,2})(?:[.:](\d{2}))?\s*(am|pm)$", re.I)
+CO_LABELS = (("sky blue members", "Sky Blues Members"), ("sky blues member", "Sky Blues Members"), ("previous purchase history able", "Kopers van eerdere wedstrijden: tickets doorgeven aan nieuwe supporters"),
              ("previous purchase history", "Leden met eerdere aankoopgeschiedenis"))
 
 
@@ -281,15 +315,24 @@ def parse_coventry_artikel(tekst, club="coventry", bron=""):
         return []
     zin = zin.split(" host ", 1)[1]
     fases = []
-    for r in tekst.splitlines():
-        m = CO_RIJ.match(r.strip())
-        if not m:
-            continue
-        label = next((l for k, l in CO_LABELS if k in m.group(1).lower()), None)
+    regels = [r.strip() for r in tekst.splitlines()]
+    for i, r in enumerate(regels):
+        m = CO_RIJ.match(r)
+        if m:   # oude opmaak: label en datum op een regel (met een tab ertussen)
+            tekst_label, dag, mnd, uu, mm_, ap = m.group(1), m.group(2), m.group(3), m.group(4), m.group(5), m.group(6)
+        else:   # nieuwe opmaak: label op een regel, de datum op een van de volgende regels
+            n = CO_DATUMREGEL.match(r)
+            if not n:
+                continue
+            vorige = [x for x in regels[max(0, i - 6):i] if x]
+            if not vorige:
+                continue
+            tekst_label, dag, mnd, uu, mm_, ap = vorige[-1], n.group(1), n.group(2), n.group(3), n.group(4), n.group(5)
+        label = next((l for k, l in CO_LABELS if k in tekst_label.lower()), None)
         if not label:
             continue
-        h, mi = uur(m.group(4), m.group(5), m.group(6))
-        d = moment(m.group(2), m.group(3), h, mi)
+        h, mi = uur(uu, mm_, ap)
+        d = moment(dag, mnd, h, mi)
         if d:
             fases.append(["lid", d, label])
     fases.sort(key=lambda f: f[1])
