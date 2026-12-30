@@ -311,11 +311,12 @@ def verrijk_italie(wedstrijden, artikelen_per_club=None):
     nu = datetime.datetime.now(t.NL).date().isoformat()
     aantal = 0
     for sleutel in CLUBS:
-        rijen = [w for w in wedstrijden if w["club"] == sleutel and not w.get("fases") and w["aftrap"][:10] >= nu]
+        rijen = [w for w in wedstrijden if w["club"] == sleutel and controle.dun(w) and w["aftrap"][:10] >= nu]
         if not rijen:
             continue
         artikelen = artikelen_per_club[sleutel] if artikelen_per_club is not None else lees_artikelen(sleutel)
         gelezen = 0
+        meldingen = 0   # hoogstens 3 meldingen per club over berichten die nergens bij passen
         gedaan = set()   # rijen die al uit een bericht zijn ingevuld: een volgend bericht overschrijft ze niet
         for adres, tekst in artikelen:
             res = parse_it_artikel(tekst, sleutel, adres)
@@ -323,11 +324,15 @@ def verrijk_italie(wedstrijden, artikelen_per_club=None):
                 continue
             gelezen += 1
             t.nuttig(adres)
-            kand = [w for w in rijen if not w.get("fases") and id(w) not in gedaan and _zelfde(res["tegen"], w["tegen"])]
+            kand = [w for w in rijen if controle.dun(w) and id(w) not in gedaan and _zelfde(res["tegen"], w["tegen"])]
             if res["aftrap"]:
                 kand = [w for w in kand if _dagen(w["aftrap"], res["aftrap"]) <= 1]
             kand = sorted(kand, key=lambda w: w["aftrap"])
             if not kand:
+                anders = [f"{w['aftrap'][:10]} ({len(w.get('fases') or [])} fase(s))" for w in wedstrijden if w["club"] == sleutel and _zelfde(res["tegen"], w["tegen"])]
+                meldingen += 1
+                if meldingen <= 3:
+                    print(f"    info ({sleutel}): bericht over {res['tegen']} {res['aftrap'] or ''} niet ingevuld; wedstrijden met deze tegenstander in de lijst: {', '.join(anders) or 'geen'}")
                 continue
             if not res["aftrap"] and controle.dubbelzinnig(kand):
                 print(f"    LET OP ({sleutel}): {res['tegen']} staat meerdere keren in de lijst en het bericht noemt geen datum; niet ingevuld ({adres})")
