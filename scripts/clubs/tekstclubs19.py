@@ -313,34 +313,64 @@ def haal_realmadrid(pagina, test, sleutel="real-madrid"):
                 except Exception:  # noqa: BLE001
                     pass
 
-            open_lijst()
-            for _ in range(3):
-                page.evaluate("window.scrollTo(0, document.body.scrollHeight)")
-                page.wait_for_timeout(900)
-            lijst_tekst = page.inner_text("body")
-            t.LAATSTE["tekst"] = "ADRES: " + pagina + "\n\n" + lijst_tekst  # voor het diagnosebestand als er niets uit komt
-            wedstrijden = parse_rm_lijst(lijst_tekst, sleutel, pagina)
-            knoppen = page.get_by_role("link", name=re.compile(r"more information", re.I)).or_(page.get_by_role("button", name=re.compile(r"more information", re.I)))
-            aantal = min(knoppen.count(), 12)
-            for n in range(aantal):
+            def kies_maand(naam):
+                """De lijst toont alleen de gekozen maand (staat die op december en zijn er geen wedstrijden meer, dan is hij leeg): klik het maandtabje."""
+                if not naam:
+                    return True
                 try:
-                    if n:
-                        open_lijst()
-                        knoppen = page.get_by_role("link", name=re.compile(r"more information", re.I)).or_(page.get_by_role("button", name=re.compile(r"more information", re.I)))
-                    knoppen.nth(n).click(timeout=10000, force=True)
-                    page.wait_for_timeout(2500)
-                    tekst = page.inner_text("body")
+                    tab = page.get_by_text(naam, exact=True)
+                    aantal_tabs = tab.count()
+                    if not aantal_tabs:
+                        return False
+                    tab.nth(aantal_tabs - 1 if naam == "Jun" else 0).click(timeout=5000)   # 'Jun' staat twee keer in de rij: de laatste is juni volgend jaar
+                    page.wait_for_timeout(1800)
+                    return True
                 except Exception:  # noqa: BLE001
+                    return False
+
+            def zoek_knoppen():
+                return page.get_by_role("link", name=re.compile(r"more information", re.I)).or_(page.get_by_role("button", name=re.compile(r"more information", re.I)))
+
+            wedstrijden, gezien, laatste_tekst, geklikt = [], set(), "", 0
+            for maand_tab in ["", "Dec", "Jan", "Feb", "Mar", "Apr", "May", "Jun"]:   # "" = de lijst zoals de pagina hem opent
+                open_lijst()
+                if not kies_maand(maand_tab):
                     continue
-                kop = re.search(r"^Real Madrid - (.+)$", tekst, re.M)
-                if not kop:
+                for _ in range(3):
+                    page.evaluate("window.scrollTo(0, document.body.scrollHeight)")
+                    page.wait_for_timeout(900)
+                lijst_tekst = page.inner_text("body")
+                laatste_tekst += "\n\n=== " + (maand_tab or "standaard") + " ===\n" + lijst_tekst
+                t.LAATSTE["tekst"] = "ADRES: " + pagina + laatste_tekst   # voor het diagnosebestand als er niets uit komt
+                rijen = [w for w in parse_rm_lijst(lijst_tekst, sleutel, pagina) if (w["tegen"], w["aftrap"]) not in gezien]
+                if not rijen:
                     continue
-                for w in wedstrijden:
-                    if w["tegen"].strip().lower() == kop.group(1).strip().lower():
-                        fases = parse_rm_popup(tekst, w["aftrap"])
-                        if fases:
-                            w["fases"], w["info"], w["noot"] = fases, False, ""
+                aantal = min(zoek_knoppen().count(), 10)
+                for n in range(aantal):
+                    if geklikt >= 30:
                         break
+                    try:
+                        if n:
+                            open_lijst()
+                            kies_maand(maand_tab)
+                        zoek_knoppen().nth(n).click(timeout=10000, force=True)
+                        geklikt += 1
+                        page.wait_for_timeout(2500)
+                        tekst = page.inner_text("body")
+                    except Exception:  # noqa: BLE001
+                        continue
+                    kop = re.search(r"^Real Madrid - (.+)$", tekst, re.M)
+                    if not kop:
+                        continue
+                    for w in rijen:
+                        if w["tegen"].strip().lower() == kop.group(1).strip().lower():
+                            fases = parse_rm_popup(tekst, w["aftrap"])
+                            if fases:
+                                w["fases"], w["info"], w["noot"] = fases, False, ""
+                            break
+                for w in rijen:
+                    gezien.add((w["tegen"], w["aftrap"]))
+                    wedstrijden.append(w)
             return wedstrijden
         finally:
             browser.close()
