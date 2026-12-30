@@ -375,4 +375,6 @@ ZINNEN.update({
     "In de eerste verkoopfase zijn alleen plaatsen in niveau 0 beschikbaar.": "In the first sales phase only seats on level 0 are available.",
     "Max. 4 tickets per bestelling. In de tribunes Honneurs, Secondes A, B, E en Pesages alleen voor abonnees en eerdere kopers.": "Max. 4 tickets per order. In the Honneurs, Secondes A, B, E and Pesages stands only for season ticket holders and previous buyers.",
     "Vrije verkoop (geregistreerde supporters)": "General sale (registered supporters)",
+    "Leden die ook een seizoenkaart hebben": "Members who also hold a season ticket",
+    "Uitverkocht; kijk bij de officiele ticket exchange van de club.": "Sold out; check the club's official ticket exchange.",
 })
