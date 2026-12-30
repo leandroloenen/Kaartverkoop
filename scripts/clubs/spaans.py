@@ -19,11 +19,12 @@ ARTIKELEN = {
     "osasuna": ["https://www.osasuna.es/entradas-osasunabarcelona-2026/27"],
     "celta": ["https://rccelta.es/club/actualidad/o-noso-derbi-vuelve-a-casa-no-te-quedes-sin-tu-entrada/",
               "https://rccelta.es/club/actualidad/entradas-celta-atletico-de-madrid/"],
-    "elche": ["https://www.elchecf.es/noticias/elche-cf-atletico-de-madrid-y-elche-cf-sevilla-fc-informacion-de-entradas-para-los-proximos-partidos-en-el-martinez-valero",
+    "elche": [   # de site blokkeert de update (403): plak de berichten in scripts/handmatig/elche.txt
+"https://www.elchecf.es/noticias/elche-cf-atletico-de-madrid-y-elche-cf-sevilla-fc-informacion-de-entradas-para-los-proximos-partidos-en-el-martinez-valero",
               "https://www.elchecf.es/noticias/el-elche-cf-lanza-juntos-a-lo-elche-un-pack-de-entradas-para-los-proximos-tres-partidos-en-el-martinez-valero"],
     "valencia": ["https://www.valenciacf.com/ya-a-la-venta-las-entradas-para-el-partido-de-octavos-de-final-de-la-copa-del-rey-ante-el-deportivo-alaves-en-el-camp-de-mestalla"],
     "rcd-espanyol": ["https://www.rcdespanyol.com/es/noticia/ya-a-la-venta-las-entradas-para-todos-los-partidos-de-la-temporada-en-el-rcde-stadium/20721"],
-    "rayo": ["https://www.rayovallecano.es/noticias/informacion-de-entradas-para-el-rayo-vallecano-atletico-de-madrid-2026"],   # alleen bewaren; Rayo staat nog niet in de lijst
+    "rayo-vallecano": ["https://www.rayovallecano.es/noticias/informacion-de-entradas-para-el-rayo-vallecano-atletico-de-madrid-2026"],   # geblokkeerd (403): plak de tekst in scripts/handmatig/rayo-vallecano.txt
 }
 
 MND = {"enero": 1, "febrero": 2, "marzo": 3, "abril": 4, "mayo": 5, "junio": 6, "julio": 7, "agosto": 8,
@@ -86,6 +87,8 @@ def fases_uit_tekst(tekst, aftrap):
         mi = int(u.group(2)) if u.group(2) else 0
         if not (0 <= h < 24 and 0 <= mi < 60):
             continue
+        if not re.search(r"a partir|desde|se pondr|pondra|comienz|inici|abrir|se abr|apertur|venta|reserv|disponibles|cesion|traspaso|plazo", _plat(z)):
+            continue   # een zin zonder verkoopwoord (bijvoorbeeld de aftrap van de wedstrijd zelf) is geen verkoopstart
         g = _groep(z) or (_groep(kop + " " + z) if kop and not DATUM.search(kop) else None)
         if not g:
             continue
@@ -98,12 +101,19 @@ def fases_uit_tekst(tekst, aftrap):
 
 
 def rijen_voor_tekst(tekst, bron, rijen):
-    """Welke rijen gaan over dit bericht? Tegenstander in de koptekst (adres + eerste 600 tekens); is er geen, dan per alinea."""
-    kop = _plat(bron + " " + tekst[:600])
+    """Welke rijen gaan over dit bericht? Tegenstander in de koptekst (adres + eerste 3000 tekens; de cookiemelding eerst); is er geen, dan per alinea."""
+    kop = _plat(bron + " " + tekst[:3000])
     gevonden = [w for w in rijen if _tokens(w["tegen"]) and all(x in kop for x in _tokens(w["tegen"]))]
     # 'Real Madrid' (madrid) zit ook in 'Atlético Madrid': de langere naam wint
     gevonden = [w for w in gevonden if not any(_tokens(w["tegen"]) < _tokens(x["tegen"]) for x in gevonden)]
     return gevonden
+
+
+def _noemt_datum(tekst, aftrap):
+    """Staat de wedstrijddag ('10 de enero') in het begin van het bericht?"""
+    dag, mnd = int(aftrap[8:10]), int(aftrap[5:7])
+    plat = _plat(tekst[:4000])
+    return any(re.search(rf"\b{dag}\s+de\s+{naam}\b", plat) for naam, m in MND.items() if m == mnd)
 
 
 def verrijk_club(club, rijen, artikelen):
@@ -121,7 +131,7 @@ def verrijk_club(club, rijen, artikelen):
         if not kandidaten:
             print(f"    info ({club}): bericht {adres} past bij geen enkele wedstrijd zonder verkoopinfo")
             continue
-        if len(kandidaten) > 1 and not PAKKET.search(tekst[:800]):
+        if len({frozenset(_tokens(w["tegen"])) for w in kandidaten}) > 1 and not PAKKET.search(tekst[:800]):
             # meer wedstrijden in een bericht: per alinea de wedstrijd bepalen
             blokken = [b for b in re.split(r"\n\s*\n", tekst) if b.strip()]
             toegewezen = {}
@@ -133,12 +143,17 @@ def verrijk_club(club, rijen, artikelen):
                 if huidig is not None:
                     toegewezen.setdefault(id(huidig), (huidig, []))[1].append(b)
             lijst = [(w, "\n\n".join(bl)) for w, bl in toegewezen.values()]
+            if not lijst:
+                print(f"    info ({club}): bericht {adres} noemt meer wedstrijden, maar ik kon de alinea's niet aan een wedstrijd koppelen; niet ingevuld")
         else:
+            if len(kandidaten) > 1:   # dezelfde tegenstander vaker in de lijst (competitie en beker): kies op de datum in het bericht
+                gekozen = [w for w in kandidaten if _noemt_datum(tekst, w["aftrap"])]
+                if not gekozen:
+                    print(f"    LET OP ({club}): {kandidaten[0]['tegen']} staat meerdere keren in de lijst en het bericht noemt geen van de data; niet ingevuld")
+                    continue
+                kandidaten = gekozen
             lijst = [(w, tekst) for w in kandidaten]
         for w, deel in lijst:
-            if len([x for x in rijen if x["tegen"] == w["tegen"] and x["aftrap"][:10] >= datetime.date.today().isoformat() and controle.dun(x)]) > 1:
-                print(f"    LET OP ({club}): {w['tegen']} staat meerdere keren in de lijst; bericht {adres} niet ingevuld")
-                continue
             fases = fases_uit_tekst(deel, w["aftrap"])
             if not fases:
                 print(f"    info ({club}): bericht over {w['tegen']} {w['aftrap'][:10]} noemt geen startmoment met tijd; niet ingevuld")
@@ -157,9 +172,20 @@ def lees_artikelen(club):
     uit = []
     for adres in ARTIKELEN[club]:
         try:
-            uit.append((adres, t.haal_tekst(adres, locale="es-ES")))
+            tekst = t.haal_tekst(adres, locale="es-ES")
         except Exception as fout:  # noqa: BLE001
             print(f"    let op ({club}): bericht niet gelezen ({adres}): {str(fout).splitlines()[0][:100]}")
+            continue
+        if re.search(r"The request is blocked|Service unavailable|Access Denied", tekst[:800]):
+            print(f"    let op ({club}): de site blokkeert de update (403): {adres}; plak de tekst in scripts/handmatig/{club}.txt")
+            continue
+        uit.append((adres, tekst))
+    hand = t.handmatige_tekst(club)   # zelf geplakte berichten: elk bericht gescheiden door een regel met =====, bovenaan eventueel 'ADRES: <link>'
+    if hand:
+        for blok in re.split(r"\n\s*={3,}\s*\n", hand):
+            if blok.strip():
+                link = re.search(r"^ADRES:\s*(\S+)", blok, re.M)
+                uit.append((link.group(1) if link else f"handmatig ({club})", blok))
     return uit
 
 
@@ -168,12 +194,8 @@ def verrijk_spaans(wedstrijden, artikelen_per_club=None):
     totaal = 0
     for club in ARTIKELEN:
         rijen = [w for w in wedstrijden if w["club"] == club and controle.dun(w) and w["aftrap"][:10] >= nu]
-        if club != "rayo" and not rijen:
+        if not rijen:
             continue
         artikelen = artikelen_per_club[club] if artikelen_per_club is not None else lees_artikelen(club)
-        if club == "rayo":   # nog geen club in de lijst: alleen de tekst bewaren
-            for n, (adres, tekst) in enumerate(artikelen, 1):
-                t.bewaar_detail(f"es-{club}-{n}", f"ADRES: {adres}\n\n{tekst[:12000]}")
-            continue
         totaal += verrijk_club(club, rijen, artikelen)
     return totaal
