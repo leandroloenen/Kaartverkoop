@@ -1,6 +1,6 @@
 ADRES: https://www.fcporto.pt/pt/noticias/?category=1
-patroon: /pt/noticias/\d{8}-pt-(?:bilhetes-a-venda-|bilhetes-para-[a-z0-9-]*a-venda[a-z0-9-]*|nova-tranche-de-bilhetes[a-z0-9-]*|[a-z0-9-]*novos-bilhetes)[a-z0-9-]*
-aantal links op de pagina: 54
+patroon: /pt/noticias/\d{8}-pt-[a-z0-9-]*bilhetes[a-z0-9-]*
+aantal links op de pagina: 65
 
 https://www.fcporto.pt/pt
 https://www.fcporto.pt/pt/pesquisa
@@ -16,13 +16,13 @@ https://www.fcporto.pt/pt/multimedia
 https://casas.fcporto.pt/
 https://www.fcporto.pt/pt/feedback
 https://www.fcporto.pt/pt/pesquisa?n=1
+https://www.fcporto.pt/pt/noticias/20261228-pt-foi-uma-noite-especial-para-o-clube-esta-vitoria-e-dedicada-a-memoria-de-pinto-da-costa
 https://www.fcporto.pt/pt/noticias/20261228-pt-a-equipa-merecia-muito-esta-vitoria-para-terminar-o-ano-da-melhor-forma
+https://www.fcporto.pt/pt/noticias/20261228-pt-em-2026-estivemos-sempre-em-primeiro-que-e-onde-deve-estar-o-fc-porto
 https://www.fcporto.pt/pt/noticias/20261228-pt-gabri-veiga-em-destaque-na-16-a-jornada-da-liga
+https://www.fcporto.pt/pt/noticias/20261228-pt-o-ano-muda-o-lider-nao
 https://www.fcporto.pt/pt/noticias/20261228-pt-o-onze-portista-na-16-a-jornada
 https://www.fcporto.pt/pt/noticias/20261228-pt-taca-da-liga-bilhetes-a-venda-para-o-fc-porto-benfica
-https://www.fcporto.pt/pt/noticias/20261228-pt-antevisao-fc-porto-cd-nacional
-https://www.fcporto.pt/pt/noticias/20261227-pt-este-clube-ensina-me-a-olhar-para-a-frente-com-ambicao-fome-e-desejo
-https://www.fcporto.pt/pt/noticias/20261227-pt-nada-nos-pode-distrair-deste-jogo
 https://www.facebook.com/FCPorto
 https://www.instagram.com/fcporto/
 https://twitter.com/FCPorto
@@ -36,21 +36,23 @@ https://www.fcporto.pt/pt/privacidade
 https://candidaturas.fcporto.pt/
 https://www.fcporto.pt/pt/contactos
 https://www.fcporto.pt/pt/acreditacoes
+https://www.fcporto.pt/pt/noticias/20261229-pt-novos-bilhetes-disponiveis-para-o-fc-porto-sk-slavia-praha
+https://www.fcporto.pt/pt/noticias/20261229-pt-bilhetes-esgotados-para-a-meia-final-da-taca-da-liga
 
 ----- NETWERKDIAGNOSE -----
 hoofdpagina: 200 https://www.fcporto.pt/pt/noticias/?category=1 server=cloudflare cf-ray=ja inhoud=text/html; charset=utf-8
 eindadres: https://www.fcporto.pt/pt/noticias/?category=1
 titel: FC Porto - Notícias
-lengte html: 340275 tekens; frames: 4
-xhr/fetch: 200 POST https://www.google-analytics.com/j/collect?v=1&_v=j102&a=978760201&t=pageview&_s=1&dl=https%3A%2F%2Fwww.fcporto.pt%2Fpt%2Fnoticias%2F%3Fcate (text/plain)
-xhr/fetch: 204 POST https://analytics.google.com/g/collect?v=2&tid=G-T5DCM09DCZ&gtm=45je6cg1v9125817282za20gxf1&_p=1798537759498&_gaz=1&gcd=13l3l3l3l2l1&npa=0&d (text/plain)
-xhr/fetch: 200 POST https://www.fcporto.pt/cdn-cgi/challenge-platform/h/g/precursor/17ee31ac63b7/0.31791362722834915:1798535429:SvewukI_lUlDYdCwNfsQVyVjrEPnUvXj (application/json; charset=UTF-)
+lengte html: 328025 tekens; frames: 4
+xhr/fetch: 200 POST https://www.google-analytics.com/j/collect?v=1&_v=j102&a=1192786586&t=pageview&_s=1&dl=https%3A%2F%2Fwww.fcporto.pt%2Fpt%2Fnoticias%2F%3Fcat (text/plain)
+xhr/fetch: 204 POST https://analytics.google.com/g/collect?v=2&tid=G-T5DCM09DCZ&gtm=45je6ch0h2v9125817282za20gxf1&_p=1798622068899&_gaz=1&gcd=13l3l3l3l2l1&npa=0 (text/plain)
+xhr/fetch: 200 POST https://www.fcporto.pt/cdn-cgi/challenge-platform/h/g/precursor/17ee31ac63b7/0.620740497641385:1798618256:q755fIkltZSX6pGsXSYXtbSCwdBLYO9rGW (application/json; charset=UTF-)
 xhr/fetch: 200 GET https://connect.facebook.net/app_config/json/510215085792813/ (application/json; charset=utf-)
 xhr/fetch: 200 POST https://www.googleapis.com/identitytoolkit/v3/relyingparty/signupNewUser?key=AIzaSyDYEGs1z3GMow626bIZuqfxHwA-aj21Asg (application/json; charset=UTF-)
 xhr/fetch: 200 POST https://www.googleapis.com/identitytoolkit/v3/relyingparty/getAccountInfo?key=AIzaSyDYEGs1z3GMow626bIZuqfxHwA-aj21Asg (application/json; charset=UTF-)
 xhr/fetch: 200 GET https://api.app.fcporto.pt/v2/seasons?locale=pt&bundle=pt.thingpink.web.fcporto&platform=5 (application/json; charset=UTF-)
-xhr/fetch: 200 GET https://api.app.fcporto.pt/v2/containerSections/2?fields=slug,media,category,target,blocks&locale=pt&bundle=pt.thingpink.web.fcporto&platfor (application/json; charset=UTF-)
-xhr/fetch: 200 GET https://api.app.fcporto.pt/v2/news?visibility[website]=1&locale=pt&fields=slug,message,category&category=1&season=&bundle=pt.thingpink.web.f (application/json; charset=UTF-)
 xhr/fetch: 200 GET https://api.app.fcporto.pt/v2/content-categories?locale=pt&bundle=pt.thingpink.web.fcporto&platform=5 (application/json; charset=UTF-)
+xhr/fetch: 200 GET https://api.app.fcporto.pt/v2/news?visibility[website]=1&locale=pt&fields=slug,message,category&category=1&season=&bundle=pt.thingpink.web.f (application/json; charset=UTF-)
+xhr/fetch: 200 GET https://api.app.fcporto.pt/v2/containerSections/2?fields=slug,media,category,target,blocks&locale=pt&bundle=pt.thingpink.web.fcporto&platfor (application/json; charset=UTF-)
 console-fout: requestStorageAccess: Permission denied.
 begin html: <!DOCTYPE html><html lang="pt" amp="" data-react-helmet="lang,amp"><head><meta http-equiv="origin-trial" content="A7vZI3v+Gz7JfuRolKNM4Aff6zaGuT7X0mf3wtoZTnKv6497cVMnhy03KDqX7kBz/q/iidW7srW31oQbBt4VhgoAAACUeyJvcmlnaW4iOiJodHRwczovL3d3dy5nb29nbGUuY29tOjQ0MyIsImZlYXR1cmUiOiJEaXNhYmxlVGhpcmRQYXJ0eVN0b3JhZ2VQYXJ0aXRpb25pbmczIiwiZXhwaXJ5IjoxNzU3OTgwODAwLCJpc1N1YmRvbWFpbiI6dHJ1ZSwiaXNUaGlyZFBhcnR5Ijp0cnVlfQ==">     <meta charset="UTF-8">     <link async="" defer="" rel="stylesheet" type="text/css" hre

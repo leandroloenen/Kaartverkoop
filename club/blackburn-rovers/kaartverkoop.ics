@@ -7,4 +7,22 @@ X-WR-CALNAME:Kaartverkoop Blackburn Rovers
 X-WR-TIMEZONE:Europe/Amsterdam
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:blackburn-2027-02-07-vrij-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20261230T120000Z
+DTEND:20261230T121500Z
+SUMMARY:Kaartverkoop Blackburn Rovers – Burnley: Start verkoop (doelgroep
+  niet vermeld)
+DESCRIPTION:Start verkoop (doelgroep niet vermeld). Blackburn Rovers – Bu
+ rnley (Championship\, zondag 7 februari 2027 om 13:30). https://footballti
+ cketscout.com/club/blackburn-rovers/
+URL:https://footballticketscout.com/club/blackburn-rovers/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop Blackburn Rovers – Burnley: Start verkoop (doelg
+ roep niet vermeld)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
 END:VCALENDAR

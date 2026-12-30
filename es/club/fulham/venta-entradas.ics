@@ -7,4 +7,70 @@ X-WR-CALNAME:Venta de entradas Fulham
 X-WR-TIMEZONE:Europe/Amsterdam
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:fulham-2027-01-23-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20261230T093000Z
+DTEND:20261230T094500Z
+SUMMARY:Venta de entradas Fulham – Aston Villa: Socios
+DESCRIPTION:Socios. Fulham – Aston Villa (Premier League\, sábado 23 ene
+ ro 2027 a las 16:00). https://footballticketscout.com/es/club/fulham/
+URL:https://footballticketscout.com/es/club/fulham/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Venta de entradas Fulham – Aston Villa: Socios
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fulham-2027-01-23-seizoen-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270104T093000Z
+DTEND:20270104T094500Z
+SUMMARY:Venta de entradas Fulham – Aston Villa: Abonados (extra tickets)
+DESCRIPTION:Abonados (extra tickets). Fulham – Aston Villa (Premier Leagu
+ e\, sábado 23 enero 2027 a las 16:00). https://footballticketscout.com/es
+ /club/fulham/
+URL:https://footballticketscout.com/es/club/fulham/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Venta de entradas Fulham – Aston Villa: Abonados (extra ticke
+ ts)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fulham-2027-01-23-vrij-2@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270106T093000Z
+DTEND:20270106T094500Z
+SUMMARY:Venta de entradas Fulham – Aston Villa: Supporters with booking h
+ istory
+DESCRIPTION:Supporters with booking history. Fulham – Aston Villa (Premie
+ r League\, sábado 23 enero 2027 a las 16:00). https://footballticketscout
+ .com/es/club/fulham/
+URL:https://footballticketscout.com/es/club/fulham/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Venta de entradas Fulham – Aston Villa: Supporters with booki
+ ng history
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fulham-2027-01-23-vrij-3@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270107T093000Z
+DTEND:20270107T094500Z
+SUMMARY:Venta de entradas Fulham – Aston Villa: Venta general
+DESCRIPTION:Venta general. Fulham – Aston Villa (Premier League\, sábado
+  23 enero 2027 a las 16:00). https://footballticketscout.com/es/club/fulha
+ m/
+URL:https://footballticketscout.com/es/club/fulham/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Venta de entradas Fulham – Aston Villa: Venta general
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
 END:VCALENDAR

@@ -315,6 +315,21 @@
   ]
  },
  {
+  "k": "acf-fiorentina",
+  "naam": "ACF Fiorentina",
+  "tegen": "Lecce",
+  "comp": "Serie A",
+  "aftrap": "2027-01-10T15:00",
+  "stadion": "Stadio Artemio Franchi",
+  "stad": "Florence",
+  "moment": "2026-12-30T10:00",
+  "label": "InViola Premium Card holders",
+  "waarom": [
+   "Available without a membership (general sale).",
+   "Played at Stadio Artemio Franchi (Florence)."
+  ]
+ },
+ {
   "k": "groningen",
   "naam": "FC Groningen",
   "tegen": "N.E.C.",
@@ -327,6 +342,36 @@
   "waarom": [
    "Available without a membership (general sale).",
    "Played at Euroborg (Groningen)."
+  ]
+ },
+ {
+  "k": "fulham",
+  "naam": "Fulham",
+  "tegen": "Aston Villa",
+  "comp": "Premier League",
+  "aftrap": "2027-01-23T16:00",
+  "stadion": "Craven Cottage",
+  "stad": "Londen",
+  "moment": "2026-12-30T10:30",
+  "label": "Members",
+  "waarom": [
+   "Available without a membership (general sale).",
+   "Played at Craven Cottage (Londen)."
+  ]
+ },
+ {
+  "k": "blackburn",
+  "naam": "Blackburn Rovers",
+  "tegen": "Burnley",
+  "comp": "Championship",
+  "aftrap": "2027-02-07T13:30",
+  "stadion": "Ewood Park",
+  "stad": "Blackburn",
+  "moment": "2026-12-30T13:00",
+  "label": "Sales start (audience not stated)",
+  "waarom": [
+   "Available without a membership (general sale).",
+   "Played at Ewood Park (Blackburn)."
   ]
  },
  {

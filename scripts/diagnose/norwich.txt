@@ -1,0 +1,118 @@
+ADRES: https://www.canaries.co.uk/news/ticket-information-wolves-charlton-and-lincoln-h
+
+Skip to main content
+Back to homepage
+Tickets
+Shop
+Juniors
+Venue
+Matches
+Canaries TV
+Tickets
+Premium
+More
+Sign in
+Ticket Information | Wolves, Charlton And Lincoln (H)
+Tickets• November 11, 2026
+Share
+
+Ticket information for three of Norwich City's upcoming Sky Bet Championship home ties have now been confirmed. 
+
+The Canaries host Wolverhampton Wanderers on Saturday, December 19 in a 3pm kick-off, before facing Charlton Athletic at Carrow Road on Tuesday, December 29 (KO 7.45pm).
+
+City will be back at NR1 on Friday, January 1 to face Lincoln City in a 3pm kick-off. 
+
+Tickets for all three games will go on sale online on the following dates:
+
+Wednesday, November 18 (9.30am)	 	Match Pick, Members in Home Groups 1 and 2
+Thursday, November 19 (9.30am)	 	Members in Home Group 3
+Friday, November 20 (9.30am)	 	Season ticket holders
+Monday, November 23 (9.30am)	 	General sale
+
+
+Ticket prices for all three games are:
+
+Adults	£32
+65+	£22
+U21	£22
+U18	£17
+U12	£12
+
+Once on sale, supporters can buy online or by calling the ticket office on 01603 721902 (option 1). 
+
+Junior Canaries
+
+There is still time to make your matchday extra special with our Junior Experience packages. With only a few packages still available, don't miss the chance to get your Junior Canary closer to the action!
+
+Explore Junior Experience Packages
+
+Principal Partners
+Primary Partners
+PARTNER PORTFOLIO
+#NCFC
+
+Follow the Canaries
+
+Follow us on Facebook
+Follow us on Instagram
+Follow us on X (Twitter)
+Follow us on YouTube
+Follow us on TikTok
+Follow us on LinkedIn
+Download our Official App
+
+Available on iOS and Android.
+
+Download our app on the Apple app store
+Download our app on the Android app store
+Matches
+Canaries TV
+Tickets & Premium
+News
+Teams
+Club
+
+Help & Legal
+
+Privacy Policy
+Cookies
+Terms of Use
+Accessibility
+Contact Us
+Company Details
+Modern Slavery
+
+© 2026 Norwich City
+
+Designed & built by Other Media
+----- NETWERKDIAGNOSE -----
+hoofdpagina: 202 https://www.canaries.co.uk/news/ticket-information-wolves-charlton-and-lincoln-h server=CloudFront cf-ray=nee inhoud=text/html; charset=UTF-8
+eindadres: https://www.canaries.co.uk/news/ticket-information-wolves-charlton-and-lincoln-h
+titel: Ticket Information | Wolves, Charlton and Lincoln (H) | Norwich City
+lengte html: 122763 tekens; frames: 9
+xhr/fetch: 200 GET https://52a957b26354.7e914d11.us-west-1.token.awswaf.com/52a957b26354/68183f61efe7/a9c06bb05e31/inputs?client=browser&v=20261230 (application/json)
+xhr/fetch: 200 POST https://52a957b26354.7e914d11.us-west-1.token.awswaf.com/52a957b26354/68183f61efe7/a9c06bb05e31/mp_verify?region=us-west-1 (application/json)
+xhr/fetch: 200 GET https://pagead2.googlesyndication.com/gampad/ads?pvsid=4600775013767007&correlator=2351476030113502&eid=122882400%2C122882442%2C122882551%2C (text/plain; charset=UTF-8)
+xhr/fetch: 200 GET https://pagead2.googlesyndication.com/gampad/ads?pvsid=4600775013767007&correlator=2351476030113502&eid=122882400%2C122882442%2C122882551%2C (text/plain; charset=UTF-8)
+xhr/fetch: 200 GET https://pagead2.googlesyndication.com/gampad/ads?pvsid=4600775013767007&correlator=2351476030113502&eid=122882400%2C122882442%2C122882551%2C (text/plain; charset=UTF-8)
+xhr/fetch: 200 GET https://pagead2.googlesyndication.com/gampad/ads?pvsid=4600775013767007&correlator=2351476030113502&eid=122882400%2C122882442%2C122882551%2C (text/plain; charset=UTF-8)
+xhr/fetch: 200 GET https://pagead2.googlesyndication.com/gampad/ads?pvsid=4600775013767007&correlator=2351476030113502&eid=122882400%2C122882442%2C122882551%2C (text/plain; charset=UTF-8)
+xhr/fetch: 200 GET https://pagead2.googlesyndication.com/gampad/ads?pvsid=4600775013767007&correlator=2351476030113502&eid=122882400%2C122882442%2C122882551%2C (text/plain; charset=UTF-8)
+xhr/fetch: 200 GET https://pagead2.googlesyndication.com/pcs/view?xai=AKAOjsuH6DwIgKOwzhp4z46x0aRPEDBm3oMFWupW8OJiV1-cT4PT_HwoJdsxeFQgCqC5ZSKUXDZUfvMVMscGVE1jB (image/gif)
+xhr/fetch: 200 GET https://pagead2.googlesyndication.com/pcs/view?xai=AKAOjsvkOUfcWL16cKyNVP7FgIbaSIW0KHDdJx5XfJw1NjpV0rPDE5R20nWWUwqqjXth9N_KAXomM28ihiDDHD4ro (image/gif)
+xhr/fetch: 204 GET https://pagead2.googlesyndication.com/pagead/gen_204?id=av-js&type=fle-fetch-start2 (image/gif)
+xhr/fetch: 204 GET https://pagead2.googlesyndication.com/pagead/gen_204?id=av-js&type=colleague-executed&name=4 (image/gif)
+xhr/fetch: 204 GET https://pagead2.googlesyndication.com/pagead/gen_204?id=av-js&type=reach&proto=CAlgAWgD (image/gif)
+xhr/fetch: 200 GET https://pagead2.googlesyndication.com/pcs/view?xai=AKAOjsvtUusqMc6JnKwGaaLvKYEmMvRytEAIFwG8FH8hgRCq7Lfq60s-LxjduLJMm74taIUT57fI5xGWKYNiXe7Vc (image/gif)
+xhr/fetch: 204 GET https://pagead2.googlesyndication.com/pagead/gen_204?id=av-js&type=fle-fetch-start2 (image/gif)
+xhr/fetch: 204 GET https://pagead2.googlesyndication.com/pagead/gen_204?id=av-js&type=colleague-executed&name=4 (image/gif)
+xhr/fetch: 204 GET https://pagead2.googlesyndication.com/pagead/gen_204?id=av-js&type=reach&proto=CAlgAWgD (image/gif)
+xhr/fetch: 204 GET https://pagead2.googlesyndication.com/pagead/gen_204?id=av-js&type=fle-fetch-start2 (image/gif)
+xhr/fetch: 204 GET https://pagead2.googlesyndication.com/pagead/gen_204?id=av-js&type=colleague-executed&name=4 (image/gif)
+xhr/fetch: 204 GET https://pagead2.googlesyndication.com/pagead/gen_204?id=av-js&type=reach&proto=CAlgAWgD (image/gif)
+xhr/fetch: 200 GET https://pagead2.googlesyndication.com/pcs/view?xai=AKAOjst0g6QoZpY3_mMgRdqTN92vNsqaPUjdZtee6gByZs7BakpI5ogLf3gAWMH5SQ5l9K146KRLwBb8IzohKyjv_ (image/gif)
+xhr/fetch: 200 GET https://pagead2.googlesyndication.com/pcs/view?xai=AKAOjstzlQLqRqMb2AbEtFwOsuqPsxAC1YJvvVrH3edg2amdB6HAEpMgUeZPbgDxD8JhbGaGbzy6GoWmYf37gkRxg (image/gif)
+xhr/fetch: 200 GET https://pagead2.googlesyndication.com/pcs/view?xai=AKAOjsuOQ_wu_45b905Og0E5lbYt1x2kfLKCx1IN2c15ctmnrLJG9zgEk1jQcr4h17VfYqtcEMGSPVJRnZUWpSIw- (image/gif)
+xhr/fetch: 204 POST https://pagead2.googlesyndication.com/measurement/conversion?random=1798622543198&cv=11&tid=G-Y5TVV9XG6Y&fst=1798622543198&fmt=8&en=session_ (-)
+xhr/fetch: 204 POST https://www.google-analytics.com/g/collect?v=2&tid=G-Y5TVV9XG6Y&gtm=45je6cg1h1v9258625695za20ozb9258503111zd9258503111xf1&_p=1798622542856&g (text/plain)
+begin html: <!DOCTYPE html><html lang="en" dir="ltr" prefix="og: https://ogp.me/ns#" class=" js"><head>     <meta charset="utf-8"> <script type="text/javascript" async="" src="https://analytics.tiktok.com/i18n/pixel/static/identify_acc0a459.js"></script><script type="text/javascript" async="" src="https://analytics.tiktok.com/i18n/pixel/static/main.MWRmN2RiOGY1MQ.js" data-id="CQ3BUU3C77U3D7M711K0"></script><script src="https://pagead2.googlesyndication.com/pagead/managed/js/adsense/m202612100101/show_ads_im

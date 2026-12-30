@@ -225,7 +225,6 @@
   "stad": "Londen",
   "status": "Sale has started",
   "waarom": [
-   "Can be combined with Millwall - Portsmouth in Londen on Tuesday 29 December.",
    "Played at Selhurst Park (Londen)."
   ]
  },
@@ -266,7 +265,6 @@
   "status": "Sale has started",
   "waarom": [
    "City derby: both clubs are from Londen.",
-   "Can be combined with Millwall - Portsmouth in Londen on Tuesday 29 December.",
    "Available without a membership (general sale).",
    "Played at Craven Cottage (Londen)."
   ]
@@ -307,7 +305,6 @@
   "stad": "Birmingham",
   "status": "Sale has started",
   "waarom": [
-   "Can be combined with Birmingham City - Cardiff City in Birmingham on Tuesday 29 December.",
    "Played at Villa Park (Birmingham)."
   ]
  },
@@ -703,6 +700,20 @@
   "k": "sporting",
   "naam": "Sporting CP",
   "tegen": "Cd Santa Clara",
+  "comp": "Primeira Liga",
+  "aftrap": "2027-01-02T21:30",
+  "stadion": "Estádio José Alvalade",
+  "stad": "Lissabon",
+  "status": "Tickets on sale",
+  "waarom": [
+   "Available without a membership (general sale).",
+   "Played at Estádio José Alvalade (Lissabon)."
+  ]
+ },
+ {
+  "k": "sporting",
+  "naam": "Sporting CP",
+  "tegen": "CD Santa Clara",
   "comp": "Primeira Liga",
   "aftrap": "2027-01-02T21:30",
   "stadion": "Estádio José Alvalade",

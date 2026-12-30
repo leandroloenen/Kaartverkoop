@@ -7,4 +7,38 @@ X-WR-CALNAME:Venta de entradas ACF Fiorentina
 X-WR-TIMEZONE:Europe/Amsterdam
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:acf-fiorentina-2027-01-10-clubkaart-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20261230T090000Z
+DTEND:20261230T091500Z
+SUMMARY:Venta de entradas ACF Fiorentina – Lecce: Titulares de la InViola
+  Premium Card
+DESCRIPTION:Titulares de la InViola Premium Card. ACF Fiorentina – Lecce 
+ (Serie A\, domingo 10 enero 2027 a las 15:00). https://footballticketscout
+ .com/es/club/acf-fiorentina/
+URL:https://footballticketscout.com/es/club/acf-fiorentina/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Venta de entradas ACF Fiorentina – Lecce: Titulares de la InV
+ iola Premium Card
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:acf-fiorentina-2027-01-10-vrij-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270104T110000Z
+DTEND:20270104T111500Z
+SUMMARY:Venta de entradas ACF Fiorentina – Lecce: Venta general
+DESCRIPTION:Venta general. ACF Fiorentina – Lecce (Serie A\, domingo 10 e
+ nero 2027 a las 15:00). https://footballticketscout.com/es/club/acf-fioren
+ tina/
+URL:https://footballticketscout.com/es/club/acf-fiorentina/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Venta de entradas ACF Fiorentina – Lecce: Venta general
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
 END:VCALENDAR

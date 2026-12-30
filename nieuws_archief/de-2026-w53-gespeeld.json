@@ -225,7 +225,6 @@
   "stad": "London",
   "status": "Verkauf hat begonnen",
   "waarom": [
-   "Lässt sich verbinden mit Millwall - Portsmouth in London am Dienstag 29 Dezember.",
    "Gespielt im Selhurst Park (London)."
   ]
  },
@@ -266,7 +265,6 @@
   "status": "Verkauf hat begonnen",
   "waarom": [
    "Stadtderby: Beide Vereine kommen aus London.",
-   "Lässt sich verbinden mit Millwall - Portsmouth in London am Dienstag 29 Dezember.",
    "Ohne Mitgliedschaft erhältlich (freier Verkauf).",
    "Gespielt im Craven Cottage (London)."
   ]
@@ -307,7 +305,6 @@
   "stad": "Birmingham",
   "status": "Verkauf hat begonnen",
   "waarom": [
-   "Lässt sich verbinden mit Birmingham City - Cardiff City in Birmingham am Dienstag 29 Dezember.",
    "Gespielt im Villa Park (Birmingham)."
   ]
  },
@@ -703,6 +700,20 @@
   "k": "sporting",
   "naam": "Sporting CP",
   "tegen": "Cd Santa Clara",
+  "comp": "Primeira Liga",
+  "aftrap": "2027-01-02T21:30",
+  "stadion": "Estádio José Alvalade",
+  "stad": "Lissabon",
+  "status": "Karten im Verkauf",
+  "waarom": [
+   "Ohne Mitgliedschaft erhältlich (freier Verkauf).",
+   "Gespielt im Estádio José Alvalade (Lissabon)."
+  ]
+ },
+ {
+  "k": "sporting",
+  "naam": "Sporting CP",
+  "tegen": "CD Santa Clara",
   "comp": "Primeira Liga",
   "aftrap": "2027-01-02T21:30",
   "stadion": "Estádio José Alvalade",

@@ -11,7 +11,16 @@ Restez dans la cordée. Les instructeurs vous sécurisent le passage vers les ha
 ⚠️ Attention : Le Volcan est bouillant, pas la peine de rafraichir la page.
 
 
-C'est à votre tour
-Votre temps d'attente est estimé à : Moins d'une minute
+Votre temps d'attente est estimé à : 18 minutes
 
-Dernière réactualisation : 20:09:50
+Dernière réactualisation : 10:12:19
+----- NETWERKDIAGNOSE -----
+hoofdpagina: 302 https://billetterie.om.fr/fr/calendrier-equipe-premiere server=Apache cf-ray=nee inhoud=text/html; charset=utf-8
+eindadres: https://nextxp.queue-it.net/?c=nextxp&e=odm247&ver=v4-php-4.4.3&cver=175&man=ODM&t=https%3A%2F%2Fbilletterie.om.fr%2Ffr%2Fcalendrier-equipe-premiere
+titel: Queue-it
+lengte html: 36851 tekens; frames: 7
+xhr/fetch: 200 POST https://nextxp.queue-it.net/spa-api/queue/nextxp/odm247/enqueue?cid=fr-FR&l=Billetterie+ODM&t=https%3A%2F%2Fbilletterie.om.fr%2Ffr%2Fcalendr (application/json; charset=utf-)
+xhr/fetch: 200 POST https://nextxp.queue-it.net/spa-api/queue/nextxp/odm247/a177add4-cea1-4b2e-a55e-a68896762767/status?cid=fr-FR&l=Billetterie+ODM&t=https%3A%2 (application/json; charset=utf-)
+mislukt: https://topbar.om.fr/script.js -> net::ERR_NAME_NOT_RESOLVED
+console-fout: Failed to load resource: net::ERR_NAME_NOT_RESOLVED
+begin html: <!DOCTYPE html><html lang="fr"><head>     <meta charset="utf-8"> <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1"> <meta name="viewport" content="width=device-width, initial-scale=1.0"> <meta name="robots" content="noindex"> <meta id="queue-it_log" data-proxyurl="https://logging.queue-it.net/logging/event" data-assemblyversion="4.5.1498.0"> <title>Queue-it</title>        <link rel="apple-touch-icon-precomposed" sizes="144x144" href="//assets.queue-it.net/static/QueueFront/img/apple-

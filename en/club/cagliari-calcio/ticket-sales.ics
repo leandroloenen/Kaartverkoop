@@ -7,20 +7,4 @@ X-WR-CALNAME:Ticket sales Cagliari Calcio
 X-WR-TIMEZONE:Europe/Amsterdam
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
-BEGIN:VEVENT
-UID:cagliari-2027-01-02-vrij-1@footballticketscout.com
-DTSTAMP:20260101T000000Z
-DTSTART:20261229T090000Z
-DTEND:20261229T091500Z
-SUMMARY:Ticket sale Cagliari Calcio – Genoa: General sale
-DESCRIPTION:General sale. Cagliari Calcio – Genoa (Serie A\, Saturday 2 J
- anuary 2027 at 12:30). https://footballticketscout.com/en/club/cagliari-ca
- lcio/
-URL:https://footballticketscout.com/en/club/cagliari-calcio/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Ticket sale Cagliari Calcio – Genoa: General sale
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
 END:VCALENDAR
