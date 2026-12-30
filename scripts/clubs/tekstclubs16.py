@@ -83,7 +83,7 @@ def parse_fulham_artikel(tekst, club="fulham", bron=""):
     if not fases:
         return None
     fases.sort(key=lambda f: f[1])
-    naam = naam_kop
+    naam = naam_kop.title() if naam_kop.isupper() else naam_kop
     tegen = FU_NAMEN.get(naam, naam)
     comp = "Premier League"
     for sleutel_c, naam_c in (("FA Cup", "FA Cup"), ("Carabao", "EFL Cup"), ("EFL Cup", "EFL Cup"), ("League Cup", "EFL Cup")):
