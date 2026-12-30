@@ -130,14 +130,25 @@ def haal_athletic(pagina, test, sleutel="athletic"):
             if not any(x["tegen"] == w["tegen"] and x["aftrap"][:10] == w["aftrap"][:10] for x in uit):
                 uit.append(w)
 
-    for adres, tekst in t.haal_paginas(pagina, PATROON, 12, testmap):
-        toevoegen(adres, tekst)
+    try:
+        for adres, tekst in t.haal_paginas(pagina, PATROON, 12, testmap):
+            toevoegen(adres, tekst)
+    except Exception as fout:  # noqa: BLE001
+        print(f"[athletic] nieuwsoverzicht niet gelezen ({str(fout).splitlines()[0][:100]})")
     if not testmap:
         for adres in EXTRA:
             try:
                 toevoegen(adres, t.haal_tekst(adres))
             except Exception as fout:  # noqa: BLE001
                 print(f"[athletic] bericht niet gelezen ({adres}): {str(fout).splitlines()[0][:100]}")
+    if not uit and not testmap:   # de hele site (ook de berichten) zit achter de Cloudflare-controle: gebruik de zelf geplakte berichten
+        hand = t.handmatige_tekst("athletic")
+        if hand:
+            for blok in re.split(r"\n\s*={3,}\s*\n", hand):
+                if blok.strip():   # staat de link van het bericht erboven (ADRES: ...), dan halen we daar het jaar uit
+                    link = re.search(r"https?://\S*/noticias/\d{4}/\d{1,2}/\d{1,2}/\S*", blok)
+                    toevoegen(link.group(0) if link else "handmatig (scripts/handmatig/athletic.txt)", blok)
+            print(f"[athletic] handmatig: {len(uit)} wedstrijd(en) uit scripts/handmatig/athletic.txt")
     return uit
 
 
