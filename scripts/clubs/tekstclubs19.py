@@ -313,20 +313,35 @@ def haal_realmadrid(pagina, test, sleutel="real-madrid"):
                 except Exception:  # noqa: BLE001
                     pass
 
+            klikmeldingen = []
+
             def kies_maand(naam):
                 """De lijst toont alleen de gekozen maand (staat die op december en zijn er geen wedstrijden meer, dan is hij leeg): klik het maandtabje."""
                 if not naam:
                     return True
+                fouten = []
                 try:
                     tab = page.get_by_text(naam, exact=True)
                     aantal_tabs = tab.count()
-                    if not aantal_tabs:
-                        return False
-                    tab.nth(aantal_tabs - 1 if naam == "Jun" else 0).click(timeout=5000)   # 'Jun' staat twee keer in de rij: de laatste is juni volgend jaar
-                    page.wait_for_timeout(1800)
-                    return True
-                except Exception:  # noqa: BLE001
-                    return False
+                    if aantal_tabs:
+                        tab.nth(aantal_tabs - 1 if naam == "Jun" else 0).click(timeout=5000, force=True)   # 'Jun' staat twee keer in de rij: de laatste is juni volgend jaar
+                        page.wait_for_timeout(1800)
+                        return True
+                    fouten.append("geen element met die tekst")
+                except Exception as fout:  # noqa: BLE001
+                    fouten.append("klik: " + str(fout).splitlines()[0][:90])
+                try:   # tweede poging: rechtstreeks in de pagina klikken (werkt ook als het tabje door iets anders bedekt wordt)
+                    gelukt = page.evaluate(
+                        """(naam) => { const els = [...document.querySelectorAll('*')].filter(e => e.children.length === 0 && e.textContent.trim() === naam);
+                                       if (!els.length) return false; const e = naam === 'Jun' ? els[els.length - 1] : els[0]; e.click(); return true; }""", naam)
+                    if gelukt:
+                        page.wait_for_timeout(1800)
+                        return True
+                    fouten.append("js: geen element")
+                except Exception as fout:  # noqa: BLE001
+                    fouten.append("js: " + str(fout).splitlines()[0][:90])
+                klikmeldingen.append(f"{naam}: " + "; ".join(fouten))
+                return False
 
             def zoek_knoppen():
                 return page.get_by_role("link", name=re.compile(r"more information", re.I)).or_(page.get_by_role("button", name=re.compile(r"more information", re.I)))
@@ -335,6 +350,8 @@ def haal_realmadrid(pagina, test, sleutel="real-madrid"):
             for maand_tab in ["", "Dec", "Jan", "Feb", "Mar", "Apr", "May", "Jun"]:   # "" = de lijst zoals de pagina hem opent
                 open_lijst()
                 if not kies_maand(maand_tab):
+                    laatste_tekst += f"\n\n=== {maand_tab}: KLIK MISLUKT ({klikmeldingen[-1] if klikmeldingen else '?'}) ==="
+                    t.LAATSTE["tekst"] = "ADRES: " + pagina + laatste_tekst
                     continue
                 for _ in range(3):
                     page.evaluate("window.scrollTo(0, document.body.scrollHeight)")
@@ -715,11 +732,18 @@ def haal_leverkusen_artikelen():
     return uit
 
 
+def haal_rayo(pagina, test, sleutel="rayo-vallecano"):
+    """Rayo Vallecano: de clubsite blokkeert de update (403). De wedstrijden komen uit football-data; de verkoopmomenten uit een bericht dat je in
+    scripts/handmatig/rayo-vallecano.txt plakt (clubs/spaans.py leest dat)."""
+    return []
+
+
 CLUBS = [
     ("acf-fiorentina", "ACF Fiorentina", "IT", "Fiorentina (artikelen)", "https://www.acffiorentina.com/en/news", haal_fiorentina),
     ("udinese-calcio", "Udinese Calcio", "IT", "Udinese (artikelen)", "https://www.udinese.it/eng/news", haal_udinese),
     ("rcd-espanyol", "RCD Espanyol", "ES", "Espanyol (wedstrijden)", "https://www.rcdespanyol.com/en/nextmatches", haal_espanyol),
     ("real-madrid", "Real Madrid", "ES", "Real Madrid (wedstrijden)", "https://www.realmadrid.com/en-US/tickets?filter-tickets=vip;general&filter-football=primer-equipo-masculino", haal_realmadrid),
+    ("rayo-vallecano", "Rayo Vallecano", "ES", "Rayo Vallecano (wedstrijden)", "https://www.rayovallecano.es/entradas", haal_rayo),
 ]
 
 
