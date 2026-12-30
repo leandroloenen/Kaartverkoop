@@ -57,16 +57,43 @@ def _net_tekst(page, log, adres):
 
 
 
+def handmatige_leeftijd(pad):
+    """Aantal dagen sinds de inhoud van een handmatig bestand voor het laatst veranderde.
+
+    De wijzigingsdatum van het bestand zelf is onbruikbaar: GitHub zet bij elke run alle bestanden vers neer (dus altijd '0 dagen').
+    Daarom onthouden we per bestand een vingerafdruk en de datum waarop die voor het eerst gezien is, in handmatig/_stempel.json.
+    Dat bestand wordt door de dagelijkse update mee gecommit."""
+    import datetime
+    import hashlib
+    import json
+
+    stempelpad = pad.parent / "_stempel.json"
+    try:
+        stempel = json.loads(stempelpad.read_text(encoding="utf-8"))
+    except Exception:  # noqa: BLE001
+        stempel = {}
+    vandaag = datetime.date.today()
+    vinger = hashlib.sha1(pad.read_bytes()).hexdigest()
+    rij = stempel.get(pad.name)
+    if not rij or rij.get("vingerafdruk") != vinger:
+        rij = {"vingerafdruk": vinger, "datum": vandaag.isoformat()}
+        stempel[pad.name] = rij
+        try:
+            stempelpad.write_text(json.dumps(stempel, indent=1, sort_keys=True), encoding="utf-8")
+        except Exception:  # noqa: BLE001
+            pass
+    return (vandaag - datetime.date.fromisoformat(rij["datum"])).days
+
+
 def handmatige_tekst(sleutel):
     """Tekst die je zelf in scripts/handmatig/<club>.txt hebt geplakt (voor sites die automatisch lezen blokkeren), of None. Meldt hoe oud het bestand is."""
     from pathlib import Path
-    from time import time
 
     pad = Path(__file__).resolve().parent.parent / "handmatig" / f"{sleutel}.txt"
     if not pad.exists():
         return None
-    dagen = int((time() - pad.stat().st_mtime) / 86400)
-    print(f"[{sleutel}] site niet leesbaar: tekst uit scripts/handmatig/{sleutel}.txt gebruikt (bestand is {dagen} dagen oud)"
+    dagen = handmatige_leeftijd(pad)
+    print(f"[{sleutel}] site niet leesbaar: tekst uit scripts/handmatig/{sleutel}.txt gebruikt (tekst is {dagen} dagen geleden bijgewerkt)"
           + (" - VERVERS DIT BESTAND, de statussen kunnen niet meer kloppen" if dagen > 7 else ""))
     return pad.read_text(encoding="utf-8").replace("\xa0", " ")
 
