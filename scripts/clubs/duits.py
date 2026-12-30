@@ -6,8 +6,9 @@ import datetime
 import os
 import re
 
+from . import controle
 from . import tekst as t
-from .italie import _dagen, _jaar, _zelfde
+from .italie import _dagen, _jaar, _jaar_aftrap, _zelfde
 
 MAANDEN = {"januar": 1, "februar": 2, "märz": 3, "maerz": 3, "april": 4, "mai": 5, "juni": 6, "juli": 7, "august": 8,
            "september": 9, "oktober": 10, "november": 11, "dezember": 12}
@@ -91,7 +92,7 @@ def parse_leipzig(tekst, bron=""):
     if not k:
         return []
     a = re.search(r"(?:" + DAG + r",?\s*)?(\d{1,2})\.\s*(" + MND + r")(?:\s+\d{4})?,?\s+um\s+(\d{1,2})[.:](\d{2})\s*Uhr", tekst, re.I)
-    aftrap = _moment(_dat(int(a.group(1)), MAANDEN[a.group(2).lower()]), a.group(3), a.group(4)) if a else None
+    aftrap = _moment(_jaar_aftrap(int(a.group(1)), MAANDEN[a.group(2).lower()]), a.group(3), a.group(4)) if a else None
     fases, dag = [], None
     regels = [r.strip() for r in tekst.split("\n") if r.strip()]
     for i, r in enumerate(regels):
@@ -227,6 +228,7 @@ def lees_artikelen(sleutel):
     if testmap:
         return t.haal_paginas("", "", 0, os.path.join(testmap, sleutel))
     uit, gezien = [], set()
+    t.selectief(cfg["start"])
     try:
         for adres, tk in t.haal_paginas(cfg["start"], "(?:" + cfg["patroon"] + ")|(?:" + BREED + ")", MAX_BERICHTEN, ""):
             uit.append((adres, tk))
@@ -237,7 +239,9 @@ def lees_artikelen(sleutel):
         if adres.rstrip("/") in gezien:
             continue
         try:
-            uit.append((adres, t.haal_tekst(adres)))
+            inhoud = t.haal_tekst(adres)
+            uit.append((adres, inhoud))
+            t.GELEZEN.append((cfg["start"], adres, inhoud[:30000]))   # voor de controle achteraf
         except Exception as fout:  # noqa: BLE001
             print(f"    let op ({sleutel}): bericht niet gelezen ({adres}): {str(fout).splitlines()[0][:100]}")
     return uit
@@ -269,12 +273,20 @@ def verrijk_duits(wedstrijden, artikelen_per_club=None):
                     leeg.append((adres, tekst))
                 continue
             gelezen += 1
+            t.nuttig(adres)
             for res in resultaten:
                 kand = sorted([w for w in rijen if not w.get("fases") and _zelfde(res["tegen"], w["tegen"]) and _past(res, w)], key=lambda w: w["aftrap"])
                 if not kand:
                     continue
+                if not res["aftrap"] and not res.get("bereik") and controle.dubbelzinnig(kand):
+                    print(f"    LET OP ({sleutel}): {res['tegen']} staat meerdere keren in de lijst en het bericht noemt geen datum; niet ingevuld ({adres})")
+                    continue
                 w = kand[0]
-                w["fases"], w["nu"], w["info"], w["noot"], w["bron"] = res["fases"], False, False, "", adres
+                fases, reden = controle.corrigeer_fases(res["fases"], w["aftrap"])
+                if reden:
+                    print(f"    CONTROLE ({sleutel}): bericht {adres} niet gebruikt voor {w['tegen']} {w['aftrap'][:10]}: {reden}")
+                    continue
+                w["fases"], w["nu"], w["info"], w["noot"], w["bron"] = fases, False, False, "", adres
                 aantal += 1
                 print(f"[{sleutel}] verkoopinfo uit nieuwsbericht: {w['tegen']} {w['aftrap'][:10]}")
         print(f"    info ({sleutel}): {len(artikelen)} bericht(en) gelezen, {gelezen} met verkoopinfo")
