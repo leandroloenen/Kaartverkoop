@@ -207,7 +207,7 @@ def zoek_meldingen(oud, nieuw, clubs):
 
 def verrijk_wedstrijdlijst(wedstrijden):
     """Rijen uit de wedstrijdlijst ('Verkoopinfo volgt') krijgen verkoopinfo als de club die in een nieuwsbericht heeft staan."""
-    from clubs import tekstclubs4, tekstclubs10, manutd
+    from clubs import tekstclubs4, tekstclubs5, tekstclubs10, manutd
     for naam, functie in (("chelsea", tekstclubs4.verrijk_chelsea), ("manutd", manutd.verrijk_manutd), ("ajax", tekstclubs10.verrijk_ajax)):
         rijen = [w for w in wedstrijden if w["club"] == naam and w.get("fx")]
         if not rijen:
@@ -220,6 +220,10 @@ def verrijk_wedstrijdlijst(wedstrijden):
         for w in rijen:
             if not w.get("info", True):
                 print(f"[{naam}] verkoopinfo uit nieuwsbericht bij wedstrijdlijst: {w['tegen']} {w['aftrap'][:10]}")
+    try:   # Forest: een bericht dat de datum niet noemt ('in January'): koppelen via de tegenstander
+        tekstclubs5.verrijk_forest(wedstrijden)
+    except Exception as fout:  # noqa: BLE001
+        print(f"[forest] WAARSCHUWING: bericht zonder datum niet verwerkt ({str(fout).splitlines()[0][:100]})")
     try:   # Italiaanse clubs: de fases staan in een Italiaans nieuwsbericht
         from clubs import italie
         italie.verrijk_italie(wedstrijden)
