@@ -234,6 +234,11 @@ def verrijk_wedstrijdlijst(wedstrijden):
         duits.verrijk_duits(wedstrijden)
     except Exception as fout:  # noqa: BLE001
         print(f"[duits] WAARSCHUWING: Duitse nieuwsberichten niet verwerkt ({str(fout).splitlines()[0][:100]})")
+    try:   # Spaanse clubs (Osasuna, Celta, Elche, Valencia, Espanyol): fases uit een bericht op de clubsite
+        from clubs import spaans
+        spaans.verrijk_spaans(wedstrijden)
+    except Exception as fout:  # noqa: BLE001
+        print(f"[spaans] WAARSCHUWING: Spaanse nieuwsberichten niet verwerkt ({str(fout).splitlines()[0][:100]})")
     try:   # Franse clubs (Lille, Monaco): fases en voorwaarden uit een nieuwsbericht
         from clubs import frankrijk
         frankrijk.verrijk_frankrijk(wedstrijden)
