@@ -299,6 +299,9 @@ MAX_FOUTEN = 3      # na zoveel mislukte pogingen vergeten we een adres
 GEHEUGEN_PAD = None  # tests kunnen hier een ander bestand opgeven
 ZAAD_PAD = None
 RUN_CACHE = {}      # adres -> tekst van dit run (een pagina wordt niet twee keer geopend)
+SELECTIEF = set()   # websites waarvan we alleen artikelen blijven onthouden die verkoopinfo bleken te bevatten (zie nuttig())
+NUTTIG = set()      # adressen van dit run waaruit een lezer verkoopinfo haalde
+SELECTIEF_DAGEN = 7  # een onthouden artikel van een selectieve website zonder verkoopinfo vergeten we na zoveel dagen
 GELEZEN = []        # (overzichtspagina, adres, tekst) van dit run, voor de controle achteraf
 GEZIEN_LINKS = {}   # website -> alle links die op overzichtspagina's stonden (voor de controle achteraf)
 
@@ -393,6 +396,32 @@ def geheugen_doelen(geheugen, host, al_in_lijst, vandaag=None, zaad=None):
     return [u for _d, u in gekozen[:MAX_EXTRA]]
 
 
+def selectief(adres):
+    """Meld dat we van deze website alleen artikelen met verkoopinfo willen onthouden (anders groeit het geheugen vol met gewone ticketpagina's)."""
+    SELECTIEF.add(_host(adres))
+
+
+def nuttig(adres):
+    """Een lezer haalde verkoopinfo uit dit artikel: het wordt de volle bewaartijd onthouden (alleen van belang voor selectieve websites)."""
+    NUTTIG.add(adres.split("#")[0])
+
+
+def nuttig_afronden(vandaag=None):
+    """Aan het eind van een run: markeer de nuttige artikelen in het geheugen (en zet ze erin als ze er nog niet staan)."""
+    import datetime as dt
+
+    vandaag = vandaag or dt.date.today()
+    if not NUTTIG:
+        return
+    geheugen = _laad_geheugen()
+    oud = __import__("copy").deepcopy(geheugen)
+    for adres in NUTTIG:
+        deel = geheugen.setdefault(_host(adres), {})
+        info = deel.setdefault(adres, {"eerst": vandaag.isoformat(), "fout": 0})
+        info["n"] = True
+    _bewaar_geheugen(geheugen, oud)
+
+
 def geheugen_bijwerken(geheugen, host, gelezen, mislukt, vandaag=None):
     """Zet gelezen adressen in het geheugen, tel mislukte pogingen, en vergeet wat te oud is of te vaak mislukte."""
     import datetime as dt
@@ -411,6 +440,8 @@ def geheugen_bijwerken(geheugen, host, gelezen, mislukt, vandaag=None):
         d = _url_datum(u) or dt.date.fromisoformat(deel[u].get("eerst", vandaag.isoformat()))
         if (vandaag - d).days > BEWAAR_DAGEN or deel[u].get("fout", 0) >= MAX_FOUTEN:
             del deel[u]
+        elif host in SELECTIEF and not deel[u].get("n") and (vandaag - dt.date.fromisoformat(deel[u].get("eerst", vandaag.isoformat()))).days > SELECTIEF_DAGEN:
+            del deel[u]   # een gewone pagina zonder verkoopinfo: niet blijven onthouden
     if not deel:
         geheugen.pop(host, None)
     return geheugen
