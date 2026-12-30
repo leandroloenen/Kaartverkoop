@@ -260,11 +260,12 @@ def verrijk_duits(wedstrijden, artikelen_per_club=None):
     nu = datetime.datetime.now(t.NL).date().isoformat()
     aantal = 0
     for sleutel in CLUBS:
-        rijen = [w for w in wedstrijden if w["club"] == sleutel and not w.get("fases") and w["aftrap"][:10] >= nu]
+        rijen = [w for w in wedstrijden if w["club"] == sleutel and controle.dun(w) and w["aftrap"][:10] >= nu]
         if not rijen:
             continue
         artikelen = artikelen_per_club[sleutel] if artikelen_per_club is not None else lees_artikelen(sleutel)
         gelezen = 0
+        meldingen = 0   # hoogstens 3 meldingen per club over berichten die nergens bij passen
         leeg = []
         for adres, tekst in artikelen:
             resultaten = PARSERS[sleutel](tekst, adres)
@@ -275,8 +276,12 @@ def verrijk_duits(wedstrijden, artikelen_per_club=None):
             gelezen += 1
             t.nuttig(adres)
             for res in resultaten:
-                kand = sorted([w for w in rijen if not w.get("fases") and _zelfde(res["tegen"], w["tegen"]) and _past(res, w)], key=lambda w: w["aftrap"])
+                kand = sorted([w for w in rijen if controle.dun(w) and _zelfde(res["tegen"], w["tegen"]) and _past(res, w)], key=lambda w: w["aftrap"])
                 if not kand:
+                    anders = [f"{w['aftrap'][:10]} ({len(w.get('fases') or [])} fase(s))" for w in wedstrijden if w["club"] == sleutel and _zelfde(res["tegen"], w["tegen"])]
+                    meldingen += 1
+                    if meldingen <= 3:
+                        print(f"    info ({sleutel}): bericht over {res['tegen']} {res['aftrap'] or ''} niet ingevuld; wedstrijden met deze tegenstander in de lijst: {', '.join(anders) or 'geen'}")
                     continue
                 if not res["aftrap"] and not res.get("bereik") and controle.dubbelzinnig(kand):
                     print(f"    LET OP ({sleutel}): {res['tegen']} staat meerdere keren in de lijst en het bericht noemt geen datum; niet ingevuld ({adres})")
@@ -286,7 +291,7 @@ def verrijk_duits(wedstrijden, artikelen_per_club=None):
                 if reden:
                     print(f"    CONTROLE ({sleutel}): bericht {adres} niet gebruikt voor {w['tegen']} {w['aftrap'][:10]}: {reden}")
                     continue
-                w["fases"], w["nu"], w["info"], w["noot"], w["bron"] = fases, False, False, "", adres
+                w["fases"], w["nu"], w["info"], w["noot"], w["bron"] = fases, False, False, "", adres   # (ook een vage voorverkoop wordt vervangen)
                 aantal += 1
                 print(f"[{sleutel}] verkoopinfo uit nieuwsbericht: {w['tegen']} {w['aftrap'][:10]}")
         print(f"    info ({sleutel}): {len(artikelen)} bericht(en) gelezen, {gelezen} met verkoopinfo")
