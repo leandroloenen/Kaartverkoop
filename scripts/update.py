@@ -237,6 +237,8 @@ def verrijk_wedstrijdlijst(wedstrijden):
         print(f"[frankrijk] WAARSCHUWING: Franse nieuwsberichten niet verwerkt ({str(fout).splitlines()[0][:100]})")
     from clubs import controle   # controle achteraf: staat er een artikel terwijl de wedstrijd 'Verkoopinfo volgt' toont?
     controle.meld(wedstrijden)
+    from clubs import tekst as _tekst
+    _tekst.nuttig_afronden()   # onthoud de artikelen waaruit verkoopinfo kwam (ook als de club ze later van de nieuwspagina haalt)
 
 
 def corrigeer_beker(wedstrijden, rijen):
