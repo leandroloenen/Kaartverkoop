@@ -193,6 +193,98 @@ def ajax_wedstrijden_bij(tekst, wedstrijden):
 
 
 AJAX_EXTRA = ["https://www.ajax.nl/artikelen/informatie-kaartverkoop-thuisduels-ajax-in-eredivisie-in-januari/"]
+# Bericht met alle resterende thuiswedstrijden van het seizoen en een gedeeld verkoopschema (zonder jaartallen: het jaar volgt uit 'Datum: dd.mm.jjjj')
+AJAX_SCHEMA = ["https://www.ajax.nl/artikelen/kaartverkoop-vriendenloterij-eredivisie-wedstrijden-2027/"]
+AJ_THUIS = re.compile(r"^Ajax\s*[\u2013\u2014-]\s*([^,\n]+?),\s*(?:maandag|dinsdag|woensdag|donderdag|vrijdag|zaterdag|zondag)\s+(\d{1,2})\s+(" + "|".join(t.MAANDEN_NL_LANG) + r")\s*,?\s*(\d{1,2})[:.](\d{2})\s*uur", re.M | re.I)
+AJ_NAAM = {"sparta": "Sparta Rotterdam"}
+NOOT_GEEN_VRIJ = "Geen vrije verkoop voor deze wedstrijd."
+
+
+def _aj_jaar(dag, mnd, anker):
+    """Jaar van een datum zonder jaartal: het eerstvolgende voorkomen op of na de publicatiedatum van het bericht."""
+    return anker.year + (1 if (mnd, dag) < (anker.month, anker.day) else 0)
+
+
+def parse_ajax_schema(tekst, club="ajax", bron=""):
+    """Wedstrijden met verkoopschema uit het bericht 'Kaartverkoop ... wedstrijden'. Geeft (rijen, reden); rijen is leeg als het schema niet betrouwbaar te lezen is."""
+    import datetime
+    dm = re.search(r"Datum:\s*(\d{1,2})\.(\d{1,2})\.(\d{4})", tekst)
+    if not dm:
+        return [], "geen publicatiedatum in het bericht"
+    anker = datetime.date(int(dm.group(3)), int(dm.group(2)), int(dm.group(1)))
+    wedstrijden = []
+    for k in AJ_THUIS.finditer(tekst):
+        mnd = t.MAANDEN_NL_LANG[k.group(3).lower()]
+        wedstrijden.append((AJ_NAAM.get(k.group(1).strip().lower(), k.group(1).strip()), int(k.group(2)), mnd, int(k.group(4)), int(k.group(5))))
+    if not wedstrijden:
+        return [], "geen thuiswedstrijden in het bericht"
+    start = tekst.find("Verkoopschema")
+    einde = min([i for i in (tekst.find("Mobile tickets", start), tekst.find("Familievak", start)) if i > 0] or [len(tekst)])
+    deel = tekst[start:einde] if start >= 0 else ""
+    if not deel:
+        return [], "geen verkoopschema in het bericht"
+    # per groep: (alleen_klassieker, geldt_niet_voor_klassieker, dag, mnd, uur, minuut)
+    momenten = {}
+    laatste = None
+    for zin in AJ_ZIN.split(deel):
+        laag = zin.lower()
+        if "mindervalid" in laag or "visuele beperking" in laag:
+            continue
+        groep = next((g for g in AJ_GROEPEN if g[0] in laag), None)
+        if groep is None and "een dag later" in laag and laatste:
+            groep = laatste
+        d, u = AJ_DAG.search(zin), AJ_TIJD.search(zin)
+        if groep is None or not d or not u:
+            continue
+        laatste = groep
+        soort = "klassieker" if ("klassieker" in laag or "feyenoord" in laag) else ("overige" if "overige" in laag else "alle")
+        momenten.setdefault(groep[1], {})[soort] = (int(d.group(1)), t.MAANDEN_NL_LANG[d.group(2).lower()], int(u.group(1)), int(u.group(2)), groep[2])
+    geen_vrij_feyenoord = bool(re.search(r"Feyenoord\s+is\s+er\s+geen\s+vrije\s+verkoop", tekst, re.I))
+    uit = []
+    for naam, dag, mnd, uur, minuut in wedstrijden:
+        aftrap = datetime.datetime(_aj_jaar(dag, mnd, anker), mnd, dag, uur, minuut)
+        if not toekomst(t.tekst_fmt(aftrap)):
+            continue   # al gespeeld
+        klassieker = naam.lower().startswith("feyenoord")
+        fases = []
+        for groep in ("seizoen", "lid", "clubkaart", "vrij"):
+            opties = momenten.get(groep, {})
+            if groep == "vrij" and klassieker and geen_vrij_feyenoord:
+                continue
+            kies = opties.get("klassieker") if klassieker and "klassieker" in opties else opties.get("overige") if not klassieker and "overige" in opties else opties.get("alle") or opties.get("overige" if klassieker else "klassieker")
+            if klassieker and "klassieker" not in opties and "alle" not in opties:
+                kies = None
+            if not kies:
+                return [], f"verkoopmoment voor '{groep}' niet gevonden ({naam})"
+            m = datetime.datetime(_aj_jaar(kies[0], kies[1], anker), kies[1], kies[0], kies[2], kies[3])
+            if m > aftrap:
+                return [], f"verkoopmoment ({groep}) valt na de aftrap ({naam})"
+            fases.append([groep, t.tekst_fmt(m), kies[4]])
+        if [f[1] for f in fases] != sorted(f[1] for f in fases):
+            return [], f"volgorde van de verkoopmomenten klopt niet ({naam})"
+        uit.append(wedstrijd(club, naam, "Eredivisie", aftrap, fases=fases, noot=NOOT_GEEN_VRIJ if klassieker and geen_vrij_feyenoord else "", bron=bron))
+    return uit, ""
+
+
+def _zelfde_wedstrijd(a, b):
+    import datetime
+    da, db = datetime.date.fromisoformat(a["aftrap"][:10]), datetime.date.fromisoformat(b["aftrap"][:10])
+    wa = {x for x in re.split(r"[^\w]+", a["tegen"].lower()) if x and x not in AJ_KLEIN}
+    wb = {x for x in re.split(r"[^\w]+", b["tegen"].lower()) if x and x not in AJ_KLEIN}
+    return abs((da - db).days) <= 1 and bool(wa & wb or wa <= wb or wb <= wa)
+
+
+def verwerk_ajax_schema(rijen, nieuw):
+    """Voeg de wedstrijden uit het schemabericht toe aan de gelezen rijen; een rij met verkoopinfo of status van de kaartpagina blijft staan."""
+    for w in nieuw:
+        bestaand = [x for x in rijen if _zelfde_wedstrijd(x, w)]
+        if not bestaand:
+            rijen.append(w)
+            continue
+        for x in bestaand:
+            if not x.get("fases") and not x.get("nu") and "uitverkocht" not in x.get("noot", "").lower():
+                x["fases"], x["info"], x["bron"] = w["fases"], False, w["bron"]
+                x["noot"] = w["noot"] or ("" if x.get("noot", "").startswith("Verkoopmomenten niet getoond") else x.get("noot", ""))
 
 
 def haal_ajax(pagina, test, sleutel="ajax"):
@@ -216,6 +308,18 @@ def haal_ajax(pagina, test, sleutel="ajax"):
                     artikelen.append((adres, t.haal_tekst(adres)))
                 except Exception as fout:  # noqa: BLE001
                     print(f"    let op (ajax): bericht niet gelezen ({adres}): {str(fout).splitlines()[0][:100]}")
+    if not testmap:   # bericht met het verkoopschema van alle resterende thuiswedstrijden
+        for adres in AJAX_SCHEMA:
+            try:
+                nieuw, reden = parse_ajax_schema(t.haal_tekst(adres), sleutel, adres)
+            except Exception as fout:  # noqa: BLE001
+                print(f"    let op (ajax): bericht niet gelezen ({adres}): {str(fout).splitlines()[0][:100]}")
+                continue
+            if not nieuw:
+                print(f"    let op (ajax): verkoopschema niet betrouwbaar gelezen ({reden}): {adres}")
+                continue
+            verwerk_ajax_schema(uit, nieuw)
+            print(f"    info (ajax): verkoopschema gelezen: {len(nieuw)} thuiswedstrijden ({nieuw[0]['aftrap'][:10]} t/m {nieuw[-1]['aftrap'][:10]})")
     for adres, tekst in artikelen:
         ws = ajax_wedstrijden_bij(tekst, uit)
         if not ws:
