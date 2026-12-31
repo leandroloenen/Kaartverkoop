@@ -277,5 +277,6 @@ ZINNEN.update({
     "Max. 4 tickets per order. In the Honneurs, Secondes A, B, E and Pesages stands only for season ticket holders and previous buyers.": ("Máx. 4 entradas por pedido. En las tribunas Honneurs, Secondes A, B, E y Pesages solo para abonados y compradores anteriores.", "Max. 4 Tickets pro Bestellung. In den Tribünen Honneurs, Secondes A, B, E und Pesages nur für Dauerkarteninhaber und frühere Käufer."),
     "General sale (registered supporters)": ("Venta general (aficionados registrados)", "Freier Verkauf (registrierte Fans)"),
     "Sold out; check the club's official ticket exchange.": ("Agotado; consulta el intercambio oficial de entradas del club.", "Ausverkauft; schau bei der offiziellen Ticketbörse des Vereins."),
+    "Season ticket resale": ("Reventa de abonos (cesión)", "Weiterverkauf von Dauerkarten"),
     "Members who also hold a season ticket": ("Socios que también tienen abono", "Mitglieder, die auch eine Dauerkarte haben"),
 })
