@@ -377,4 +377,5 @@ ZINNEN.update({
     "Vrije verkoop (geregistreerde supporters)": "General sale (registered supporters)",
     "Leden die ook een seizoenkaart hebben": "Members who also hold a season ticket",
     "Uitverkocht; kijk bij de officiele ticket exchange van de club.": "Sold out; check the club's official ticket exchange.",
+    "Doorverkoop van seizoenkaarten": "Season ticket resale",
 })
