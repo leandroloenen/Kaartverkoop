@@ -363,7 +363,9 @@ def _uit_artikelen(sleutel, parser, naam, starts, patroon):
 
 # ---------------------------------------------------------------- Liverpool (fases uit de ticket-info-pagina per Europese/League Cup-thuiswedstrijd)
 LFC_TIJD = re.compile(r"(\d{1,2})(?:[.:](\d{2}))?\s*(am|pm)\s+" + DAGEN + r"\s+" + MD, re.I)
-LFC_INFO = {"guaranteed": "gegarandeerd", "non guaranteed": "niet gegarandeerd", "subject to availability": "afhankelijk van beschikbaarheid"}
+LFC_INFO = {"guaranteed": "gegarandeerd", "guaranteed sale": "gegarandeerd", "non guaranteed": "niet gegarandeerd", "subject to availability": "afhankelijk van beschikbaarheid",
+            "only in the event tickets remain - non guaranteed": "alleen als er kaarten over zijn"}
+LFC_EINDE = ("we advise", "supporters who", "potential", "only supporters", "full/light", "supporters who require")
 LFC_MAP = {"Champions League": ("ticket-info-european-cup-home", "cl"), "EFL Cup": ("league-cup-home", "carabao-cup")}
 
 
@@ -381,9 +383,11 @@ def parse_liverpool_info(tekst, basis_aftrap, bron=""):
         i = regels.index("Sale Eligibility") + 4
     except ValueError:
         return []
-    while i + 3 < len(regels) and not regels[i].lower().startswith(("we advise", "supporters who", "potential")):
+    while i + 3 < len(regels) and not regels[i].lstrip("*").lower().startswith(LFC_EINDE):   # de voetnoten ('*Only supporters who...') horen niet in de tabel: stop daar
         wie, start, _einde, info = regels[i], regels[i + 1], regels[i + 2], regels[i + 3]
         i += 4
+        if "registration" in wie.lower():
+            continue   # aanmeldperiode, geen verkoop
         m = LFC_TIJD.search(start)
         if not m:
             continue
@@ -399,6 +403,8 @@ def parse_liverpool_info(tekst, basis_aftrap, bron=""):
             tm = re.search(r"balance of (\d+)", wie, re.I)
             if tm:
                 uit.append(["lid", f, f"Leden met tegoed {tm.group(1)}" + extra])
+            elif re.search(r"all season ticket holders", wie, re.I) and "registered" in wie.lower():
+                uit.append(["lid", f, "Geregistreerde seizoenkaarthouders en All Red-leden" + extra])
     loting = re.search(r"Registration Opens.*?\n\s*(\d{1,2}(?:[.:]\d{2})?\s*(?:am|pm)\s+" + DAGEN + r"\s+" + MD + ")", "\n".join(regels), re.I | re.S)
     if loting:
         m = LFC_TIJD.search(loting.group(1))
@@ -410,12 +416,64 @@ def parse_liverpool_info(tekst, basis_aftrap, bron=""):
     return sorted(uit, key=lambda f: f[1])
 
 
+LFC_WEDSTRIJD_TIJD = re.compile(r"^(?:mon|tue|wed|thu|fri|sat|sun)\s+(\d{1,2})\s+([a-z]{3})\s+(\d{4}),\s*(\d{1,2}):(\d{2})\s*(am|pm)?$", re.I)
+
+
+def parse_liverpool_wedstrijdpagina(tekst, bron=""):
+    """Fases uit een /tickets/match/-pagina: blokken 'SALE ENDED|SALE STARTS|... / <dag> <d> <mnd> <jaar>, <uur> / <titel> / <wie>'.
+    Rolstoel/ambulant en aanmeldperiodes (registration) slaan we over; 'Credit Balance of N' wordt een ledengroep. Tijden zijn Engelse tijd."""
+    from datetime import datetime
+    regels = [r.strip() for r in tekst.splitlines() if r.strip()]
+    uit = []
+    for i, r in enumerate(regels):
+        m = LFC_WEDSTRIJD_TIJD.match(r)
+        if not m or i < 1 or i + 2 >= len(regels):
+            continue
+        kop, titel, wie = regels[i - 1].lower(), regels[i + 1], regels[i + 2]
+        blok = " ".join((kop, titel, wie)).lower()
+        if "registration" in blok or "wheelchair" in blok or "ambulant" in blok or "ballot" in blok:
+            continue
+        mnd = maand(m.group(2))
+        if not mnd:
+            continue
+        uur24 = int(m.group(4))
+        if m.group(6) and m.group(6).lower() == "pm" and uur24 < 12:
+            uur24 += 12
+        if m.group(6) and m.group(6).lower() == "am" and uur24 == 12:
+            uur24 = 0
+        try:
+            d = datetime(int(m.group(3)), mnd, int(m.group(1)), uur24, int(m.group(5)), tzinfo=t.LONDEN)
+        except ValueError:
+            continue
+        f = t.tekst_fmt(d.astimezone(t.NL))   # Engelse tijd -> Nederlandse tijd
+        tm = re.search(r"credit balance of (\d+)", wie, re.I)
+        if tm:
+            uit.append(["lid", f, f"Leden met tegoed {tm.group(1)} of meer"])
+        elif "all red" in blok or "season ticket" in blok:
+            uit.append(["lid", f, "Leden (All Red)"])
+    return sorted(uit, key=lambda x: x[1])
+
+
 def haal_liverpool_extra():
     """Zoek de Europese en League Cup-thuiswedstrijden van Liverpool en lees hun ticket-info-pagina."""
     from .tekstclubs3 import parse_liverpool
     pagina = t.adres_uit_lijst("Liverpool", "https://www.liverpoolfc.com/tickets")
     uit = []
     for w in parse_liverpool(t.haal_tekst(pagina, os.environ.get("LIVERPOOL_TEKST_BESTAND", "")), "liverpool", pagina):
+        if w["comp"] == "Premier League":
+            fases, url = [], ""
+            slug = _lfc_slug(w["tegen"])
+            for kand in (f"liverpool-v-{slug}-2026-27", f"liverpool-v-{slug}-english-premier-league-{w['aftrap'][:10].replace('-', '')}"):
+                url = "https://www.liverpoolfc.com/tickets/match/" + kand
+                try:
+                    fases = parse_liverpool_wedstrijdpagina(t.haal_tekst(url, os.environ.get("LIVERPOOL_MATCH_TEKST_BESTAND", "")), url)
+                except Exception:  # noqa: BLE001 - pagina bestaat niet onder deze naam
+                    fases = []
+                if fases:
+                    break
+            if fases:
+                uit.append(wedstrijd("liverpool", w["tegen"], w["comp"], w["aftrap"], fases=fases, bron=url))
+            continue
         if w["comp"] not in LFC_MAP:
             continue
         map_, code = LFC_MAP[w["comp"]]
