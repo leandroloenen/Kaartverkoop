@@ -161,10 +161,36 @@ def _aftrap_zin(tekst):
     return None
 
 
+# Bijnamen die in clubberichten de plaats van de clubnaam innemen ('The Rams' = Derby County)
+BIJNAMEN = {"the rams": "Derby County", "rams": "Derby County", "the robins": "Bristol City", "robins": "Bristol City",
+            "the owls": "Sheffield Wednesday", "the blades": "Sheffield United", "the potters": "Stoke City", "the baggies": "West Bromwich Albion",
+            "the hornets": "Watford", "the lions": "Millwall", "the swans": "Swansea City", "the foxes": "Leicester City",
+            "the tykes": "Barnsley", "the cobblers": "Northampton Town", "the posh": "Peterborough United"}
+KLEIN_TOEGESTAAN = {"and", "of", "de", "la", "del", "van", "der", "den", "&", "on", "upon", "the"}
+
+
+def _echte_naam(tegen):
+    """'The Rams' -> 'Derby County'; 'Robins travel to Norfolk later that week' -> 'Bristol City'; een 'naam' met gewone woorden erin is geen club (None)."""
+    k = tegen.strip().lower()
+    if k in BIJNAMEN:
+        return BIJNAMEN[k]
+    for bijnaam, naam in BIJNAMEN.items():
+        if k.startswith(bijnaam + " "):
+            return naam
+    if any(w.islower() and w not in KLEIN_TOEGESTAAN for w in re.findall(r"[A-Za-z]+", tegen)):
+        return None
+    return tegen.strip()
+
+
 def _bouw(club, tegen, aftrap, fases, tekst, bron, nu=False):
     if not aftrap or not toekomst(aftrap):
         return None
     tegen = NAMEN.get(tegen.strip().lower(), tegen.strip())
+    oorspronkelijk = tegen
+    tegen = _echte_naam(tegen)
+    if not tegen:
+        print(f"    let op ({club}): tegenstander '{oorspronkelijk}' lijkt geen clubnaam; wedstrijd overgeslagen")
+        return None
     return wedstrijd(club, mooi(tegen), _comp(tekst, tegen), aftrap, fases=fases, nu=nu, info=not fases and not nu, bron=bron)
 
 
@@ -831,6 +857,8 @@ ALLE = [_maak(*c) for c in CLUBS]
 
 # Door een eerdere versie foutief gelezen wedstrijden (vrouwenelftal van Birmingham); die houden we niet vast.
 for _m in ALLE:
+    if _m.CLUB == "norwich":   # bijnaam en zinsdeel als tegenstander gelezen: Derby County (26 jan) en Bristol City (31 jan)
+        _m.NEGEER = [("The Rams", "2027-01-26"), ("Robins Travel To Norfolk Later That Week", "2027-01-31")]
     if _m.CLUB == "birmingham":
         _m.NEGEER = [("Nottingham Forest Women", "2026-12-16"), ("Nottingham Forest", "2026-12-20"),
                      ("Nottingham Forest", "2027-01-10"), ("Arsenal", "2027-02-07")]
