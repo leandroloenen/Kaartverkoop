@@ -82,8 +82,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:crystal-palace-2027-02-27-lid-0@footballticketscout.com
 DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20270104
-DTEND;VALUE=DATE:20270105
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
 SUMMARY:Venta de entradas Crystal Palace – Sunderland: Gold Members y tit
  ulares de Season Ticket+ (prioridad)
 DESCRIPTION:Gold Members y titulares de Season Ticket+ (prioridad). Crystal
@@ -94,8 +94,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:crystal-palace-2027-02-27-lid-1@footballticketscout.com
 DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20270107
-DTEND;VALUE=DATE:20270108
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
 SUMMARY:Venta de entradas Crystal Palace – Sunderland: Otros socios y abo
  nados
 DESCRIPTION:Otros socios y abonados. Crystal Palace – Sunderland (Premier
@@ -106,8 +106,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:crystal-palace-2027-02-27-lid-2@footballticketscout.com
 DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20270112
-DTEND;VALUE=DATE:20270113
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
 SUMMARY:Venta de entradas Crystal Palace – Sunderland: Entradas de invita
  do para socios y abonados
 DESCRIPTION:Entradas de invitado para socios y abonados. Crystal Palace –

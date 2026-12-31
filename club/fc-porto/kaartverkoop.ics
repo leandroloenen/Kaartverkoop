@@ -7,38 +7,4 @@ X-WR-CALNAME:Kaartverkoop FC Porto
 X-WR-TIMEZONE:Europe/Amsterdam
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
-BEGIN:VEVENT
-UID:porto-2027-01-05-lid-2@footballticketscout.com
-DTSTAMP:20260101T000000Z
-DTSTART:20261229T140000Z
-DTEND:20261229T141500Z
-SUMMARY:Kaartverkoop FC Porto – SL Benfica: Leden met minstens 13 bezocht
- e wedstrijden
-DESCRIPTION:Leden met minstens 13 bezochte wedstrijden. FC Porto – SL Ben
- fica (League Cup · Semifinals\, dinsdag 5 januari 2027 om 21:15). https:/
- /footballticketscout.com/club/fc-porto/
-URL:https://footballticketscout.com/club/fc-porto/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Kaartverkoop FC Porto – SL Benfica: Leden met minstens 13 bez
- ochte wedstrijden
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:porto-2027-01-05-lid-3@footballticketscout.com
-DTSTAMP:20260101T000000Z
-DTSTART:20261229T160000Z
-DTEND:20261229T161500Z
-SUMMARY:Kaartverkoop FC Porto – SL Benfica: Alle leden
-DESCRIPTION:Alle leden. FC Porto – SL Benfica (League Cup · Semifinals\,
-  dinsdag 5 januari 2027 om 21:15). https://footballticketscout.com/club/fc
- -porto/
-URL:https://footballticketscout.com/club/fc-porto/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Kaartverkoop FC Porto – SL Benfica: Alle leden
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
 END:VCALENDAR

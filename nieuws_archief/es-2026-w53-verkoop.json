@@ -1,5 +1,35 @@
 [
  {
+  "k": "real-madrid",
+  "naam": "Real Madrid",
+  "tegen": "Getafe",
+  "comp": "La Liga",
+  "aftrap": "2027-01-03T16:15",
+  "stadion": "Santiago Bernabéu",
+  "stad": "Madrid",
+  "moment": "2026-12-28T09:00",
+  "label": "Venta general",
+  "waarom": [
+   "Disponible sin ser socio (venta general).",
+   "Se juega en Santiago Bernabéu (Madrid)."
+  ]
+ },
+ {
+  "k": "osasuna",
+  "naam": "CA Osasuna",
+  "tegen": "FC Barcelona",
+  "comp": "La Liga",
+  "aftrap": "2027-01-10T21:00",
+  "stadion": "Estadio El Sadar",
+  "stad": "Pamplona",
+  "moment": "2026-12-28T09:30",
+  "label": "Socios",
+  "waarom": [
+   "Disponible sin ser socio (venta general).",
+   "Se juega en Estadio El Sadar (Pamplona)."
+  ]
+ },
+ {
   "k": "cagliari",
   "naam": "Cagliari Calcio",
   "tegen": "Genoa",
@@ -105,6 +135,22 @@
   ]
  },
  {
+  "k": "real-madrid",
+  "naam": "Real Madrid",
+  "tegen": "LASK",
+  "comp": "Champions League",
+  "aftrap": "2027-01-19T21:00",
+  "stadion": "Santiago Bernabéu",
+  "stad": "Madrid",
+  "moment": "2026-12-28T13:00",
+  "label": "Madridistas Platinum/Premium",
+  "waarom": [
+   "Noche europea en Santiago Bernabéu.",
+   "Disponible sin ser socio (venta general).",
+   "Se juega en Santiago Bernabéu (Madrid)."
+  ]
+ },
+ {
   "k": "sporting",
   "naam": "Sporting CP",
   "tegen": "Cf Estrela Da Amadora",
@@ -162,6 +208,22 @@
   "waarom": [
    "Disponible sin ser socio (venta general).",
    "Se juega en Estádio José Alvalade (Lisboa)."
+  ]
+ },
+ {
+  "k": "real-madrid",
+  "naam": "Real Madrid",
+  "tegen": "LASK",
+  "comp": "Champions League",
+  "aftrap": "2027-01-19T21:00",
+  "stadion": "Santiago Bernabéu",
+  "stad": "Madrid",
+  "moment": "2026-12-29T09:00",
+  "label": "Venta general",
+  "waarom": [
+   "Noche europea en Santiago Bernabéu.",
+   "Disponible sin ser socio (venta general).",
+   "Se juega en Santiago Bernabéu (Madrid)."
   ]
  },
  {
@@ -235,6 +297,21 @@
   "waarom": [
    "Eliminatoria de copa: el ganador pasa, así que es todo o nada.",
    "Se juega en Estádio do Dragão (Oporto)."
+  ]
+ },
+ {
+  "k": "real-madrid",
+  "naam": "Real Madrid",
+  "tegen": "Levante",
+  "comp": "La Liga",
+  "aftrap": "2027-01-09T21:00",
+  "stadion": "Santiago Bernabéu",
+  "stad": "Madrid",
+  "moment": "2026-12-29T11:00",
+  "label": "Socios without a season ticket (20% discount)",
+  "waarom": [
+   "Disponible sin ser socio (venta general).",
+   "Se juega en Santiago Bernabéu (Madrid)."
   ]
  },
  {
@@ -446,6 +523,21 @@
   ]
  },
  {
+  "k": "real-madrid",
+  "naam": "Real Madrid",
+  "tegen": "Levante",
+  "comp": "La Liga",
+  "aftrap": "2027-01-09T21:00",
+  "stadion": "Santiago Bernabéu",
+  "stad": "Madrid",
+  "moment": "2026-12-30T11:00",
+  "label": "Madridistas Platinum/Premium",
+  "waarom": [
+   "Disponible sin ser socio (venta general).",
+   "Se juega en Santiago Bernabéu (Madrid)."
+  ]
+ },
+ {
   "k": "blackburn",
   "naam": "Blackburn Rovers",
   "tegen": "Burnley",
@@ -489,6 +581,36 @@
    "Noche europea en Stadio Giuseppe Sinigaglia.",
    "Disponible sin ser socio (venta general).",
    "Se juega en Stadio Giuseppe Sinigaglia (Como)."
+  ]
+ },
+ {
+  "k": "us-sassuolo",
+  "naam": "US Sassuolo",
+  "tegen": "Udinese",
+  "comp": "Serie A",
+  "aftrap": "2027-01-07T18:30",
+  "stadion": "Mapei Stadium",
+  "stad": "Reggio Emilia",
+  "moment": "2026-12-30T16:00",
+  "label": "Venta (precio general; Tribuna Sud solo con SassuoloCard)",
+  "waarom": [
+   "Disponible sin ser socio (venta general).",
+   "Se juega en Mapei Stadium (Reggio Emilia)."
+  ]
+ },
+ {
+  "k": "osasuna",
+  "naam": "CA Osasuna",
+  "tegen": "FC Barcelona",
+  "comp": "La Liga",
+  "aftrap": "2027-01-10T21:00",
+  "stadion": "Estadio El Sadar",
+  "stad": "Pamplona",
+  "moment": "2026-12-31T09:30",
+  "label": "Venta general",
+  "waarom": [
+   "Disponible sin ser socio (venta general).",
+   "Se juega en Estadio El Sadar (Pamplona)."
   ]
  },
  {

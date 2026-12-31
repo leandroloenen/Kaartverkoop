@@ -7,4 +7,72 @@ X-WR-CALNAME:Venta de entradas CA Osasuna
 X-WR-TIMEZONE:Europe/Amsterdam
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:osasuna-2027-01-10-vrij-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20261231T083000Z
+DTEND:20261231T084500Z
+SUMMARY:Venta de entradas CA Osasuna – FC Barcelona: Venta general
+DESCRIPTION:Venta general. CA Osasuna – FC Barcelona (La Liga\, domingo 1
+ 0 enero 2027 a las 21:00). https://footballticketscout.com/es/club/ca-osas
+ una/
+URL:https://footballticketscout.com/es/club/ca-osasuna/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Venta de entradas CA Osasuna – FC Barcelona: Venta general
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:osasuna-2027-01-10-seizoen-2@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270104T083000Z
+DTEND:20270104T084500Z
+SUMMARY:Venta de entradas CA Osasuna – FC Barcelona: Doorverkoop van seiz
+ oenkaarten
+DESCRIPTION:Doorverkoop van seizoenkaarten. CA Osasuna – FC Barcelona (La
+  Liga\, domingo 10 enero 2027 a las 21:00). https://footballticketscout.co
+ m/es/club/ca-osasuna/
+URL:https://footballticketscout.com/es/club/ca-osasuna/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Venta de entradas CA Osasuna – FC Barcelona: Doorverkoop van 
+ seizoenkaarten
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:osasuna-2027-01-10-vrij-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20261231T083000Z
+DTEND:20261231T084500Z
+SUMMARY:Venta de entradas CA Osasuna – FC Barcelona: Venta general
+DESCRIPTION:Venta general. CA Osasuna – FC Barcelona (La Liga\, domingo 1
+ 0 enero 2027 a las 21:00). https://footballticketscout.com/es/club/ca-osas
+ una/
+URL:https://footballticketscout.com/es/club/ca-osasuna/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Venta de entradas CA Osasuna – FC Barcelona: Venta general
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:osasuna-2027-01-10-seizoen-2@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270104T083000Z
+DTEND:20270104T084500Z
+SUMMARY:Venta de entradas CA Osasuna – FC Barcelona: Doorverkoop van seiz
+ oenkaarten
+DESCRIPTION:Doorverkoop van seizoenkaarten. CA Osasuna – FC Barcelona (La
+  Liga\, domingo 10 enero 2027 a las 21:00). https://footballticketscout.co
+ m/es/club/ca-osasuna/
+URL:https://footballticketscout.com/es/club/ca-osasuna/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Venta de entradas CA Osasuna – FC Barcelona: Doorverkoop van 
+ seizoenkaarten
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
 END:VCALENDAR

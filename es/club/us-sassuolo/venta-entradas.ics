@@ -7,4 +7,22 @@ X-WR-CALNAME:Venta de entradas US Sassuolo
 X-WR-TIMEZONE:Europe/Amsterdam
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:us-sassuolo-2027-01-07-vrij-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20261230T150000Z
+DTEND:20261230T151500Z
+SUMMARY:Venta de entradas US Sassuolo – Udinese: Venta (precio general\; 
+ Tribuna Sud solo con SassuoloCard)
+DESCRIPTION:Venta (precio general\; Tribuna Sud solo con SassuoloCard). US 
+ Sassuolo – Udinese (Serie A\, jueves 7 enero 2027 a las 18:30). https://
+ footballticketscout.com/es/club/us-sassuolo/
+URL:https://footballticketscout.com/es/club/us-sassuolo/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Venta de entradas US Sassuolo – Udinese: Venta (precio genera
+ l\; Tribuna Sud solo con SassuoloCard)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
 END:VCALENDAR

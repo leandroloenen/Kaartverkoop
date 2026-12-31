@@ -222,6 +222,11 @@
    "eerst": "2026-12-30",
    "fout": 0
   },
+  "https://www.asroma.com/it/notizie/76230/parma-roma-le-info-per-i-biglietti-del-settore-ospiti-del-tardini": {
+   "eerst": "2026-12-31",
+   "fout": 0,
+   "n": true
+  },
   "https://www.asroma.com/it/notizie/76232/roma-juventus-partita-la-vendita-dei-biglietti-per-la-gara-del-19-dicembre": {
    "eerst": "2026-12-30",
    "fout": 0,
@@ -231,10 +236,19 @@
    "eerst": "2026-12-30",
    "fout": 0
   },
+  "https://www.asroma.com/it/notizie/76287/roma-monza-in-vendita-il-settore-distinti-nord-ovest": {
+   "eerst": "2026-12-31",
+   "fout": 0,
+   "n": true
+  },
   "https://www.asroma.com/it/notizie/76298/roma-real-madrid-le-info-per-i-biglietti-del-tre-fontane": {
    "eerst": "2026-12-30",
    "fout": 0,
    "n": true
+  },
+  "https://www.asroma.com/it/notizie/76310/bologna-roma-le-info-per-i-biglietti-del-settore-ospiti-del-dallara": {
+   "eerst": "2026-12-31",
+   "fout": 0
   },
   "https://www.asroma.com/it/notizie/76313/roma-milan-il-4-dicembre-parte-la-vendita-dei-biglietti": {
    "eerst": "2026-12-30",
@@ -512,6 +526,12 @@
    "n": true
   }
  },
+ "canaries.co.uk": {
+  "https://www.canaries.co.uk/news/ticket-information-derby-county-and-bristol-city-h": {
+   "eerst": "2026-12-31",
+   "fout": 0
+  }
+ },
  "ccfc.co.uk": {
   "https://www.ccfc.co.uk/news/2026/december/13/ticket-news--liverpool--a-/": {
    "eerst": "2026-12-30",
@@ -648,16 +668,24 @@
  "fc.de": {
   "https://fc.de/aktuelles/news/early-bird-vorverkauf-exklusiv-fuer-fc-mitglieder": {
    "eerst": "2026-12-30",
-   "fout": 2,
+   "fout": 0,
    "n": true
   },
   "https://fc.de/aktuelles/news/rueckrunden-vvk-early-bird-fuer-fc-mitglieder-startet-am-freitag": {
    "eerst": "2026-12-30",
    "fout": 0,
    "n": true
+  },
+  "https://fc.de/aktuelles/news/vvk-start-fuer-das-auswaertsspiel-bei-eintracht-frankfurt-26-27": {
+   "eerst": "2026-12-31",
+   "fout": 0
   }
  },
  "fcporto.pt": {
+  "https://www.fcporto.pt/pt/noticias/20261222-pt-bilhetes-a-venda-para-o-fc-porto-rio-ave": {
+   "eerst": "2026-12-31",
+   "fout": 0
+  },
   "https://www.fcporto.pt/pt/noticias/20261228-pt-taca-da-liga-bilhetes-a-venda-para-o-fc-porto-benfica": {
    "eerst": "2026-12-30",
    "fout": 0
@@ -670,8 +698,24 @@
    "eerst": "2026-12-30",
    "fout": 0
   },
+  "https://www.fcporto.pt/pt/noticias/20261230-pt-informacao-sobre-os-bilhetes-para-o-fc-porto-b-benfica-b": {
+   "eerst": "2026-12-31",
+   "fout": 0
+  },
+  "https://www.fcporto.pt/pt/noticias/20261230-pt-informacao-sobre-os-bilhetes-para-o-fc-porto-boavista-fc": {
+   "eerst": "2026-12-31",
+   "fout": 0
+  },
   "https://www.fcporto.pt/pt/noticias/20261230-pt-informacao-sobre-os-bilhetes-para-o-fc-porto-sporting": {
    "eerst": "2026-12-30",
+   "fout": 0
+  },
+  "https://www.fcporto.pt/pt/noticias/20261230-pt-informacao-sobre-os-bilhetes-para-o-fc-porto-ud-oliveirense": {
+   "eerst": "2026-12-31",
+   "fout": 0
+  },
+  "https://www.fcporto.pt/pt/noticias/20261230-pt-informacoes-sobre-os-bilhetes-para-a-meia-final-da-taca-da-liga": {
+   "eerst": "2026-12-31",
    "fout": 0
   }
  },
@@ -996,6 +1040,10 @@
   },
   "https://www.sassuolocalcio.it/biglietteria/sassuolo-parma-info-prevendita-e-prezzi-biglietti/": {
    "eerst": "2026-12-30",
+   "fout": 0
+  },
+  "https://www.sassuolocalcio.it/biglietteria/sassuolo-udinese-info-prevendita-e-prezzi-biglietti/": {
+   "eerst": "2026-12-31",
    "fout": 0
   }
  },

@@ -65,10 +65,10 @@ hace 3 meses
 Bases legales del concurso "Xogador Estrella Galicia Septiembre 2026"
 NOTICIAS RECOMENDADAS
 Celtismo
-hace 20 horas
+hace 1 día
 La ilusión de los más pequeños, gran protagonista en el Encontro de Nadal
 Celtismo
-hace 22 horas
+hace 1 día
 ¡Consigue tu entrada y no te pierdas el Celta Fortuna - Granada CF en Abanca Balaídos!
 Celtismo
 hace 2 días
@@ -112,11 +112,11 @@ Copyright ®2026 Derechos reservados RC Celta
 hoofdpagina: 200 https://rccelta.es/club/actualidad/entradas-celta-atletico-de-madrid/ server=Sucuri/Cloudproxy cf-ray=nee inhoud=text/html; charset=UTF-8
 eindadres: https://rccelta.es/club/actualidad/entradas-celta-atletico-de-madrid/
 titel: ¡A por el último del año! Entradas ya a la venta para recibir al Atlético de Madrid | Celta
-lengte html: 268967 tekens; frames: 3
+lengte html: 268965 tekens; frames: 3
 xhr/fetch: 200 GET https://consentcdn.cookiebot.com/consentconfig/c86291ec-0ae4-4123-8bd4-fec6f902fa9f/settings.json (application/json)
-xhr/fetch: 200 POST https://pagead2.googlesyndication.com/ccm/collect?rcb=4&frm=0&apvc=1&tid=AW-16595998178&en=page_view&dl=https%3A%2F%2Frccelta.es%2Fclub%2Fac (-)
-xhr/fetch: 204 POST https://www.google-analytics.com/g/collect?v=2&tid=G-YW9QP8LJ3Q&gtm=45je6cg1v895495260za20ozb895404963zd895404963xf1&_p=1798639009508&gcs=G1 (text/plain)
-xhr/fetch: 200 POST https://pagead2.googlesyndication.com/ccm/collect?rcb=8&frm=0&apvc=0&ae=g&en=page_view&dl=https%3A%2F%2Frccelta.es%2Fclub%2Factualidad%2Fent (-)
+xhr/fetch: 204 POST https://www.google-analytics.com/g/collect?v=2&tid=G-YW9QP8LJ3Q&gtm=45je6ch0h2v895495260za20ozb895404963zd895404963xf1&_p=1798705066862&gcs= (text/plain)
+xhr/fetch: 200 POST https://pagead2.googlesyndication.com/ccm/collect?rcb=8&frm=0&apvc=1&tid=AW-16595998178&en=page_view&dl=https%3A%2F%2Frccelta.es%2Fclub%2Fac (-)
+xhr/fetch: 200 POST https://pagead2.googlesyndication.com/ccm/collect?rcb=9&frm=0&apvc=0&ae=g&en=page_view&dl=https%3A%2F%2Frccelta.es%2Fclub%2Factualidad%2Fent (-)
 xhr/fetch: 200 POST https://rccelta.es/wp/wp-admin/admin-ajax.php (application/json; charset=UTF-)
 xhr/fetch: 200 POST https://rccelta.es/wp/wp-admin/admin-ajax.php (application/json; charset=UTF-)
 xhr/fetch: 200 POST https://rccelta.es/wp/wp-admin/admin-ajax.php (application/json; charset=UTF-)

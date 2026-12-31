@@ -68,10 +68,10 @@ hace 1 semana
 El Celta Fortuna arranca el año en Butarque. ¡Hazte ya con tu entrada!
 NOTICIAS RECOMENDADAS
 Celtismo
-hace 20 horas
+hace 1 día
 La ilusión de los más pequeños, gran protagonista en el Encontro de Nadal
 Celtismo
-hace 22 horas
+hace 1 día
 ¡Consigue tu entrada y no te pierdas el Celta Fortuna - Granada CF en Abanca Balaídos!
 Celtismo
 hace 2 días
@@ -115,14 +115,14 @@ Copyright ®2026 Derechos reservados RC Celta
 hoofdpagina: 200 https://rccelta.es/club/actualidad/o-noso-derbi-vuelve-a-casa-no-te-quedes-sin-tu-entrada/ server=Sucuri/Cloudproxy cf-ray=nee inhoud=text/html; charset=UTF-8
 eindadres: https://rccelta.es/club/actualidad/o-noso-derbi-vuelve-a-casa-no-te-quedes-sin-tu-entrada/
 titel: O Noso Derbi vuelve a casa. ¡No te quedes sin tu entrada! | Celta
-lengte html: 268458 tekens; frames: 3
-xhr/fetch: 200 POST https://pagead2.googlesyndication.com/ccm/collect?rcb=3&frm=0&apvc=1&tid=AW-16595998178&en=page_view&dl=https%3A%2F%2Frccelta.es%2Fclub%2Fac (-)
-xhr/fetch: 204 POST https://www.google-analytics.com/g/collect?v=2&tid=G-YW9QP8LJ3Q&gtm=45je6cg1v895495260za20ozb895404963zd895404963xf1&_p=1798638998725&gcs=G1 (text/plain)
+lengte html: 268452 tekens; frames: 3
 xhr/fetch: 200 GET https://consentcdn.cookiebot.com/consentconfig/c86291ec-0ae4-4123-8bd4-fec6f902fa9f/settings.json (application/json)
+xhr/fetch: 204 POST https://www.google-analytics.com/g/collect?v=2&tid=G-YW9QP8LJ3Q&gtm=45je6cg1v895495260za20ozb895404963zd895404963xf1&_p=1798705055963&gcs=G1 (text/plain)
+xhr/fetch: 200 POST https://pagead2.googlesyndication.com/ccm/collect?rcb=5&frm=0&apvc=1&tid=AW-16595998178&en=page_view&dl=https%3A%2F%2Frccelta.es%2Fclub%2Fac (-)
+xhr/fetch: 200 POST https://pagead2.googlesyndication.com/ccm/collect?rcb=2&frm=0&apvc=0&ae=g&en=page_view&dl=https%3A%2F%2Frccelta.es%2Fclub%2Factualidad%2Fo-n (-)
 xhr/fetch: 200 POST https://rccelta.es/wp/wp-admin/admin-ajax.php (application/json; charset=UTF-)
 xhr/fetch: 200 POST https://rccelta.es/wp/wp-admin/admin-ajax.php (application/json; charset=UTF-)
 xhr/fetch: 200 POST https://rccelta.es/wp/wp-admin/admin-ajax.php (application/json; charset=UTF-)
-xhr/fetch: 200 POST https://pagead2.googlesyndication.com/ccm/collect?rcb=13&frm=0&apvc=0&ae=g&en=page_view&dl=https%3A%2F%2Frccelta.es%2Fclub%2Factualidad%2Fo- (-)
 xhr/fetch: 200 POST https://rccelta.es/wp/wp-admin/admin-ajax.php (application/json; charset=UTF-)
 console-fout: fullPage: Fullpage.js version 3 has changed its license to GPLv3 and it requires a `licenseKey` option. Read about it here:
 console-fout: fullPage: https://github.com/alvarotrigo/fullPage.js#options

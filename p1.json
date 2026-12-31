@@ -672,10 +672,6 @@
    "camref": "1110l3vRQ2",
    "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fpremier-league%2Fmanchester-city-vs-aston-villa"
   },
-  "manutd|2026-12-30": {
-   "camref": "1110l3vRQ2",
-   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fpremier-league%2Fmanchester-united-vs-sunderland"
-  },
   "manutd|2027-01-07": {
    "camref": "1110l3vRQ2",
    "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fpremier-league%2Fmanchester-united-vs-newcastle-united"
@@ -984,10 +980,6 @@
    "camref": "1110l3vRQ2",
    "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fla-liga%2Fsevilla-vs-getafe"
   },
-  "southampton|2027-01-01": {
-   "camref": "1110l3vRQ2",
-   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fchampionship%2Fsouthampton-vs-cardiff-city"
-  },
   "southampton|2027-01-26": {
    "camref": "1110l3vRQ2",
    "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fchampionship%2Fsouthampton-vs-west-bromwich-albion"
@@ -1031,10 +1023,6 @@
   "sporting|2027-03-07": {
    "camref": "1110l3vRQ2",
    "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fprimeira-liga%2Fsporting-cp-vs-braga"
-  },
-  "sunderland|2027-01-05": {
-   "camref": "1110l3vRQ2",
-   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fpremier-league%2Fsunderland-vs-liverpool"
   },
   "sunderland|2027-01-24": {
    "camref": "1110l3vRQ2",
@@ -1193,10 +1181,6 @@
   "arsenal|2027-01-02": {
    "camref": "1110l3vRQ2",
    "dest": "https%3A%2F%2Fwww.p1travel.com%2Fnl%2Ffootball%2Fpremier-league%2Farsenal-vs-ipswich-town"
-  },
-  "arsenal|2027-01-05": {
-   "camref": "1110l3vRQ2",
-   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fnl%2Ffootball%2Fpremier-league%2Farsenal-vs-brentford"
   },
   "arsenal|2027-01-23": {
    "camref": "1110l3vRQ2",
@@ -1854,10 +1838,6 @@
    "camref": "1110l3vRQ2",
    "dest": "https%3A%2F%2Fwww.p1travel.com%2Fnl%2Ffootball%2Fpremier-league%2Fmanchester-city-vs-aston-villa"
   },
-  "manutd|2026-12-30": {
-   "camref": "1110l3vRQ2",
-   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fnl%2Ffootball%2Fpremier-league%2Fmanchester-united-vs-sunderland"
-  },
   "manutd|2027-01-07": {
    "camref": "1110l3vRQ2",
    "dest": "https%3A%2F%2Fwww.p1travel.com%2Fnl%2Ffootball%2Fpremier-league%2Fmanchester-united-vs-newcastle-united"
@@ -2166,10 +2146,6 @@
    "camref": "1110l3vRQ2",
    "dest": "https%3A%2F%2Fwww.p1travel.com%2Fnl%2Ffootball%2Fla-liga%2Fsevilla-vs-getafe"
   },
-  "southampton|2027-01-01": {
-   "camref": "1110l3vRQ2",
-   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fnl%2Ffootball%2Fchampionship%2Fsouthampton-vs-cardiff-city"
-  },
   "southampton|2027-01-26": {
    "camref": "1110l3vRQ2",
    "dest": "https%3A%2F%2Fwww.p1travel.com%2Fnl%2Ffootball%2Fchampionship%2Fsouthampton-vs-west-bromwich-albion"
@@ -2213,10 +2189,6 @@
   "sporting|2027-03-07": {
    "camref": "1110l3vRQ2",
    "dest": "https%3A%2F%2Fwww.p1travel.com%2Fnl%2Ffootball%2Fprimeira-liga%2Fsporting-cp-vs-braga"
-  },
-  "sunderland|2027-01-05": {
-   "camref": "1110l3vRQ2",
-   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fnl%2Ffootball%2Fpremier-league%2Fsunderland-vs-liverpool"
   },
   "sunderland|2027-01-24": {
    "camref": "1110l3vRQ2",

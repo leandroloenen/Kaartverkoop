@@ -8,24 +8,6 @@ X-WR-TIMEZONE:Europe/Amsterdam
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:sunderland-2027-01-24-lid-0@footballticketscout.com
-DTSTAMP:20260101T000000Z
-DTSTART:20261229T150000Z
-DTEND:20261229T151500Z
-SUMMARY:Ticket sale Sunderland – Coventry City: Members' ballot: applicat
- ions open
-DESCRIPTION:Members' ballot: applications open. Sunderland – Coventry Cit
- y (Premier League\, Sunday 24 January 2027 at 15:00). https://footballtick
- etscout.com/en/club/sunderland/
-URL:https://footballticketscout.com/en/club/sunderland/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Ticket sale Sunderland – Coventry City: Members' ballot: appl
- ications open
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:sunderland-2027-01-24-lid-1@footballticketscout.com
 DTSTAMP:20260101T000000Z
 DTSTART:20270104T120000Z
@@ -72,24 +54,6 @@ URL:https://footballticketscout.com/en/club/sunderland/
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Ticket sale Sunderland – Levski Sofia: General sale
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:sunderland-2027-02-06-lid-0@footballticketscout.com
-DTSTAMP:20260101T000000Z
-DTSTART:20261229T150000Z
-DTEND:20261229T151500Z
-SUMMARY:Ticket sale Sunderland – Aston Villa: Members' ballot: applicatio
- ns open
-DESCRIPTION:Members' ballot: applications open. Sunderland – Aston Villa 
- (Premier League\, Saturday 6 February 2027 at 16:00). https://footballtick
- etscout.com/en/club/sunderland/
-URL:https://footballticketscout.com/en/club/sunderland/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Ticket sale Sunderland – Aston Villa: Members' ballot: applic
- ations open
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT

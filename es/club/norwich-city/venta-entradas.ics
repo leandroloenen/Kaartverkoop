@@ -7,4 +7,108 @@ X-WR-CALNAME:Venta de entradas Norwich City
 X-WR-TIMEZONE:Europe/Amsterdam
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:norwich-2027-01-26-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270104T093000Z
+DTEND:20270104T094500Z
+SUMMARY:Venta de entradas Norwich City – The Rams: Socios – Home Group 
+ 1
+DESCRIPTION:Socios – Home Group 1. Norwich City – The Rams (Championshi
+ p\, martes 26 enero 2027 a las 21:00). https://footballticketscout.com/es/
+ club/norwich-city/
+URL:https://footballticketscout.com/es/club/norwich-city/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Venta de entradas Norwich City – The Rams: Socios – Home Gr
+ oup 1
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:norwich-2027-01-26-seizoen-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270105T093000Z
+DTEND:20270105T094500Z
+SUMMARY:Venta de entradas Norwich City – The Rams: Abonados
+DESCRIPTION:Abonados. Norwich City – The Rams (Championship\, martes 26 e
+ nero 2027 a las 21:00). https://footballticketscout.com/es/club/norwich-ci
+ ty/
+URL:https://footballticketscout.com/es/club/norwich-city/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Venta de entradas Norwich City – The Rams: Abonados
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:norwich-2027-01-26-vrij-2@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270106T093000Z
+DTEND:20270106T094500Z
+SUMMARY:Venta de entradas Norwich City – The Rams: Venta general
+DESCRIPTION:Venta general. Norwich City – The Rams (Championship\, martes
+  26 enero 2027 a las 21:00). https://footballticketscout.com/es/club/norwi
+ ch-city/
+URL:https://footballticketscout.com/es/club/norwich-city/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Venta de entradas Norwich City – The Rams: Venta general
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:norwich-2027-01-31-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270104T093000Z
+DTEND:20270104T094500Z
+SUMMARY:Venta de entradas Norwich City – Robins Travel To Norfolk Later T
+ hat Week: Socios – Home Group 1
+DESCRIPTION:Socios – Home Group 1. Norwich City – Robins Travel To Norf
+ olk Later That Week (Championship\, domingo 31 enero 2027 a las 13:00). ht
+ tps://footballticketscout.com/es/club/norwich-city/
+URL:https://footballticketscout.com/es/club/norwich-city/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Venta de entradas Norwich City – Robins Travel To Norfolk Lat
+ er That Week: Socios – Home Group 1
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:norwich-2027-01-31-seizoen-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270105T093000Z
+DTEND:20270105T094500Z
+SUMMARY:Venta de entradas Norwich City – Robins Travel To Norfolk Later T
+ hat Week: Abonados
+DESCRIPTION:Abonados. Norwich City – Robins Travel To Norfolk Later That 
+ Week (Championship\, domingo 31 enero 2027 a las 13:00). https://footballt
+ icketscout.com/es/club/norwich-city/
+URL:https://footballticketscout.com/es/club/norwich-city/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Venta de entradas Norwich City – Robins Travel To Norfolk Lat
+ er That Week: Abonados
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:norwich-2027-01-31-vrij-2@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270106T093000Z
+DTEND:20270106T094500Z
+SUMMARY:Venta de entradas Norwich City – Robins Travel To Norfolk Later T
+ hat Week: Venta general
+DESCRIPTION:Venta general. Norwich City – Robins Travel To Norfolk Later 
+ That Week (Championship\, domingo 31 enero 2027 a las 13:00). https://foot
+ ballticketscout.com/es/club/norwich-city/
+URL:https://footballticketscout.com/es/club/norwich-city/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Venta de entradas Norwich City – Robins Travel To Norfolk Lat
+ er That Week: Venta general
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
 END:VCALENDAR

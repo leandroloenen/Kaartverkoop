@@ -82,8 +82,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:crystal-palace-2027-02-27-lid-0@footballticketscout.com
 DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20270104
-DTEND;VALUE=DATE:20270105
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
 SUMMARY:Kartenverkauf Crystal Palace – Sunderland: Gold Members und Seaso
  n-Ticket+-Inhaber (Vorrang)
 DESCRIPTION:Gold Members und Season-Ticket+-Inhaber (Vorrang). Crystal Pala
@@ -94,8 +94,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:crystal-palace-2027-02-27-lid-1@footballticketscout.com
 DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20270107
-DTEND;VALUE=DATE:20270108
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
 SUMMARY:Kartenverkauf Crystal Palace – Sunderland: Übrige Mitglieder und
   Dauerkarteninhaber
 DESCRIPTION:Übrige Mitglieder und Dauerkarteninhaber. Crystal Palace – S
@@ -106,8 +106,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:crystal-palace-2027-02-27-lid-2@footballticketscout.com
 DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20270112
-DTEND;VALUE=DATE:20270113
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
 SUMMARY:Kartenverkauf Crystal Palace – Sunderland: Gästekarten für Mitg
  lieder und Dauerkarteninhaber
 DESCRIPTION:Gästekarten für Mitglieder und Dauerkarteninhaber. Crystal Pa

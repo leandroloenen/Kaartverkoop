@@ -1,5 +1,35 @@
 [
  {
+  "k": "real-madrid",
+  "naam": "Real Madrid",
+  "tegen": "Getafe",
+  "comp": "La Liga",
+  "aftrap": "2027-01-03T16:15",
+  "stadion": "Santiago Bernabéu",
+  "stad": "Madrid",
+  "moment": "2026-12-28T09:00",
+  "label": "Vrije verkoop",
+  "waarom": [
+   "Ook zonder lidmaatschap te koop (vrije verkoop).",
+   "Gespeeld in Santiago Bernabéu (Madrid)."
+  ]
+ },
+ {
+  "k": "osasuna",
+  "naam": "CA Osasuna",
+  "tegen": "FC Barcelona",
+  "comp": "La Liga",
+  "aftrap": "2027-01-10T21:00",
+  "stadion": "Estadio El Sadar",
+  "stad": "Pamplona",
+  "moment": "2026-12-28T09:30",
+  "label": "Leden",
+  "waarom": [
+   "Ook zonder lidmaatschap te koop (vrije verkoop).",
+   "Gespeeld in Estadio El Sadar (Pamplona)."
+  ]
+ },
+ {
   "k": "cagliari",
   "naam": "Cagliari Calcio",
   "tegen": "Genoa",
@@ -105,6 +135,22 @@
   ]
  },
  {
+  "k": "real-madrid",
+  "naam": "Real Madrid",
+  "tegen": "LASK",
+  "comp": "Champions League",
+  "aftrap": "2027-01-19T21:00",
+  "stadion": "Santiago Bernabéu",
+  "stad": "Madrid",
+  "moment": "2026-12-28T13:00",
+  "label": "Madridistas Platinum/Premium",
+  "waarom": [
+   "Europese avond in Santiago Bernabéu.",
+   "Ook zonder lidmaatschap te koop (vrije verkoop).",
+   "Gespeeld in Santiago Bernabéu (Madrid)."
+  ]
+ },
+ {
   "k": "sporting",
   "naam": "Sporting CP",
   "tegen": "Cf Estrela Da Amadora",
@@ -162,6 +208,22 @@
   "waarom": [
    "Ook zonder lidmaatschap te koop (vrije verkoop).",
    "Gespeeld in Estádio José Alvalade (Lissabon)."
+  ]
+ },
+ {
+  "k": "real-madrid",
+  "naam": "Real Madrid",
+  "tegen": "LASK",
+  "comp": "Champions League",
+  "aftrap": "2027-01-19T21:00",
+  "stadion": "Santiago Bernabéu",
+  "stad": "Madrid",
+  "moment": "2026-12-29T09:00",
+  "label": "Vrije verkoop",
+  "waarom": [
+   "Europese avond in Santiago Bernabéu.",
+   "Ook zonder lidmaatschap te koop (vrije verkoop).",
+   "Gespeeld in Santiago Bernabéu (Madrid)."
   ]
  },
  {
@@ -235,6 +297,21 @@
   "waarom": [
    "Bekerwedstrijd: de winnaar gaat door, dus het is alles of niets.",
    "Gespeeld in Estádio do Dragão (Porto)."
+  ]
+ },
+ {
+  "k": "real-madrid",
+  "naam": "Real Madrid",
+  "tegen": "Levante",
+  "comp": "La Liga",
+  "aftrap": "2027-01-09T21:00",
+  "stadion": "Santiago Bernabéu",
+  "stad": "Madrid",
+  "moment": "2026-12-29T11:00",
+  "label": "Leden zonder seizoenkaart (20% korting)",
+  "waarom": [
+   "Ook zonder lidmaatschap te koop (vrije verkoop).",
+   "Gespeeld in Santiago Bernabéu (Madrid)."
   ]
  },
  {
@@ -446,6 +523,21 @@
   ]
  },
  {
+  "k": "real-madrid",
+  "naam": "Real Madrid",
+  "tegen": "Levante",
+  "comp": "La Liga",
+  "aftrap": "2027-01-09T21:00",
+  "stadion": "Santiago Bernabéu",
+  "stad": "Madrid",
+  "moment": "2026-12-30T11:00",
+  "label": "Madridistas Platinum/Premium",
+  "waarom": [
+   "Ook zonder lidmaatschap te koop (vrije verkoop).",
+   "Gespeeld in Santiago Bernabéu (Madrid)."
+  ]
+ },
+ {
   "k": "blackburn",
   "naam": "Blackburn Rovers",
   "tegen": "Burnley",
@@ -489,6 +581,36 @@
    "Europese avond in Stadio Giuseppe Sinigaglia.",
    "Ook zonder lidmaatschap te koop (vrije verkoop).",
    "Gespeeld in Stadio Giuseppe Sinigaglia (Como)."
+  ]
+ },
+ {
+  "k": "us-sassuolo",
+  "naam": "US Sassuolo",
+  "tegen": "Udinese",
+  "comp": "Serie A",
+  "aftrap": "2027-01-07T18:30",
+  "stadion": "Mapei Stadium",
+  "stad": "Reggio Emilia",
+  "moment": "2026-12-30T16:00",
+  "label": "Verkoop (vrije prijs; Tribuna Sud alleen met SassuoloCard)",
+  "waarom": [
+   "Ook zonder lidmaatschap te koop (vrije verkoop).",
+   "Gespeeld in Mapei Stadium (Reggio Emilia)."
+  ]
+ },
+ {
+  "k": "osasuna",
+  "naam": "CA Osasuna",
+  "tegen": "FC Barcelona",
+  "comp": "La Liga",
+  "aftrap": "2027-01-10T21:00",
+  "stadion": "Estadio El Sadar",
+  "stad": "Pamplona",
+  "moment": "2026-12-31T09:30",
+  "label": "Vrije verkoop",
+  "waarom": [
+   "Ook zonder lidmaatschap te koop (vrije verkoop).",
+   "Gespeeld in Estadio El Sadar (Pamplona)."
   ]
  },
  {

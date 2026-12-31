@@ -2490,6 +2490,21 @@
 "lid",
 "2027-01-12",
 "Gasttickets voor leden en seizoenkaarthouders"
+],
+[
+"lid",
+"2027-01-18",
+"Gold-leden en Season Ticket+-houders (voorrang)"
+],
+[
+"lid",
+"2027-01-21",
+"Overige leden en seizoenkaarthouders"
+],
+[
+"lid",
+"2027-01-26",
+"Gasttickets voor leden en seizoenkaarthouders"
 ]
 ],
 "tegen": "Sunderland"
@@ -6137,6 +6152,15 @@
 "fases": [],
 "tegen": "Arsenal"
 },
+"mancity|2027-02-04|Everton": {
+"aftrap": "2027-02-04T21:00",
+"club": "mancity",
+"comp": "EFL Cup",
+"eerst_gezien": "2026-12-31",
+"eerst_nu": "2026-12-31",
+"fases": [],
+"tegen": "Everton"
+},
 "mancity|2027-02-20|Newcastle United": {
 "aftrap": "2027-02-20T18:30",
 "club": "mancity",
@@ -6913,6 +6937,56 @@
 ],
 "tegen": "Derby County"
 },
+"norwich|2027-01-26|The Rams": {
+"aftrap": "2027-01-26T21:00",
+"club": "norwich",
+"comp": "Championship",
+"eerst_gezien": "2026-12-31",
+"eerst_nu": null,
+"fases": [
+[
+"lid",
+"2027-01-04T10:30",
+"Leden – Home Group 1"
+],
+[
+"seizoen",
+"2027-01-05T10:30",
+"Seizoenkaarthouders"
+],
+[
+"vrij",
+"2027-01-06T10:30",
+"Vrije verkoop"
+]
+],
+"tegen": "The Rams"
+},
+"norwich|2027-01-31|Robins Travel To Norfolk Later That Week": {
+"aftrap": "2027-01-31T13:00",
+"club": "norwich",
+"comp": "Championship",
+"eerst_gezien": "2026-12-31",
+"eerst_nu": null,
+"fases": [
+[
+"lid",
+"2027-01-04T10:30",
+"Leden – Home Group 1"
+],
+[
+"seizoen",
+"2027-01-05T10:30",
+"Seizoenkaarthouders"
+],
+[
+"vrij",
+"2027-01-06T10:30",
+"Vrije verkoop"
+]
+],
+"tegen": "Robins Travel To Norfolk Later That Week"
+},
 "osasuna|2026-12-06|Elche CF": {
 "aftrap": "2026-12-06T14:00",
 "club": "osasuna",
@@ -6930,6 +7004,31 @@
 "eerst_nu": "2026-12-11",
 "fases": [],
 "tegen": "Villarreal CF"
+},
+"osasuna|2027-01-10|FC Barcelona": {
+"aftrap": "2027-01-10T21:00",
+"club": "osasuna",
+"comp": "La Liga",
+"eerst_gezien": "2026-12-31",
+"eerst_nu": null,
+"fases": [
+[
+"lid",
+"2026-12-28T09:30",
+"Leden"
+],
+[
+"vrij",
+"2026-12-31T09:30",
+"Vrije verkoop"
+],
+[
+"seizoen",
+"2027-01-04T09:30",
+"Doorverkoop van seizoenkaarten"
+]
+],
+"tegen": "FC Barcelona"
 },
 "parma|2027-01-03|Napoli": {
 "aftrap": "2027-01-03T18:00",
@@ -7390,6 +7489,91 @@
 ]
 ],
 "tegen": "Osasuna"
+},
+"real-madrid|2027-01-03|Getafe": {
+"aftrap": "2027-01-03T16:15",
+"club": "real-madrid",
+"comp": "La Liga",
+"eerst_gezien": "2026-12-31",
+"eerst_nu": null,
+"fases": [
+[
+"lid",
+"2026-12-21T11:00",
+"Leden zonder seizoenkaart (20% korting)"
+],
+[
+"lid",
+"2026-12-23T13:00",
+"Madridistas Platinum/Premium"
+],
+[
+"vrij",
+"2026-12-28T09:00",
+"Vrije verkoop"
+]
+],
+"tegen": "Getafe"
+},
+"real-madrid|2027-01-09|Levante": {
+"aftrap": "2027-01-09T21:00",
+"club": "real-madrid",
+"comp": "La Liga",
+"eerst_gezien": "2026-12-31",
+"eerst_nu": null,
+"fases": [
+[
+"lid",
+"2026-12-29T11:00",
+"Leden zonder seizoenkaart (20% korting)"
+],
+[
+"lid",
+"2026-12-30T11:00",
+"Madridistas Platinum/Premium"
+],
+[
+"vrij",
+"2027-01-04T09:00",
+"Vrije verkoop"
+]
+],
+"tegen": "Levante"
+},
+"real-madrid|2027-01-19|LASK": {
+"aftrap": "2027-01-19T21:00",
+"club": "real-madrid",
+"comp": "Champions League",
+"eerst_gezien": "2026-12-31",
+"eerst_nu": null,
+"fases": [
+[
+"seizoen",
+"2026-12-18T11:00",
+"Seizoenkaarthouders (30% korting)"
+],
+[
+"lid",
+"2026-12-22T11:00",
+"Getroffen UEFA-leden (30% korting)"
+],
+[
+"lid",
+"2026-12-23T09:00",
+"Leden zonder seizoenkaart (30% korting)"
+],
+[
+"lid",
+"2026-12-28T13:00",
+"Madridistas Platinum/Premium"
+],
+[
+"vrij",
+"2026-12-29T09:00",
+"Vrije verkoop"
+]
+],
+"tegen": "LASK"
 },
 "roma|2026-12-08|Sporting Clube De Portugal": {
 "aftrap": "2026-12-08T21:00",
@@ -8513,8 +8697,23 @@
 "Vrije verkoop"
 ],
 [
+"seizoen",
+"2027-01-05T11:00",
+"Seizoenkaarthouders (extra tickets)"
+],
+[
+"vrij",
+"2027-01-08T11:00",
+"Vrije verkoop"
+],
+[
 "lid",
 "2027-12-29T11:00",
+"Leden (Jack Army+, Jack Army en International)"
+],
+[
+"lid",
+"2027-12-31T11:00",
 "Leden (Jack Army+, Jack Army en International)"
 ]
 ],
@@ -8538,8 +8737,23 @@
 "Vrije verkoop"
 ],
 [
+"seizoen",
+"2027-01-05T11:00",
+"Seizoenkaarthouders (extra tickets)"
+],
+[
+"vrij",
+"2027-01-08T11:00",
+"Vrije verkoop"
+],
+[
 "lid",
 "2027-12-29T11:00",
+"Leden (Jack Army+, Jack Army en International)"
+],
+[
+"lid",
+"2027-12-31T11:00",
 "Leden (Jack Army+, Jack Army en International)"
 ]
 ],
@@ -9357,6 +9571,21 @@
 ],
 "tegen": "Parma"
 },
+"us-sassuolo|2027-01-07|Udinese": {
+"aftrap": "2027-01-07T18:30",
+"club": "us-sassuolo",
+"comp": "Serie A",
+"eerst_gezien": "2026-12-31",
+"eerst_nu": null,
+"fases": [
+[
+"vrij",
+"2026-12-30T16:00",
+"Verkoop (vrije prijs; Tribuna Sud alleen met SassuoloCard)"
+]
+],
+"tegen": "Udinese"
+},
 "utrecht|2026-12-12|Fortuna Sittard": {
 "aftrap": "2026-12-12T16:30",
 "club": "utrecht",
@@ -9458,6 +9687,26 @@
 "eerst_nu": "2026-12-22",
 "fases": [],
 "tegen": "Málaga CF"
+},
+"valencia|2027-02-14|Alavés": {
+"aftrap": "2027-02-14",
+"club": "valencia",
+"comp": "La Liga",
+"eerst_gezien": "2026-12-31",
+"eerst_nu": null,
+"fases": [
+[
+"lid",
+"2026-12-23T10:00",
+"Leden"
+],
+[
+"vrij",
+"2026-12-24T10:01",
+"Vrije verkoop"
+]
+],
+"tegen": "Alavés"
 },
 "venezia|2026-11-27|Bologna": {
 "aftrap": "2026-11-27T20:45",

@@ -7,38 +7,4 @@ X-WR-CALNAME:Venta de entradas FC Porto
 X-WR-TIMEZONE:Europe/Amsterdam
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
-BEGIN:VEVENT
-UID:porto-2027-01-05-lid-2@footballticketscout.com
-DTSTAMP:20260101T000000Z
-DTSTART:20261229T140000Z
-DTEND:20261229T141500Z
-SUMMARY:Venta de entradas FC Porto – SL Benfica: Socios que han asistido 
- al menos a 13 partidos
-DESCRIPTION:Socios que han asistido al menos a 13 partidos. FC Porto – SL
-  Benfica (League Cup · Semifinals\, martes 5 enero 2027 a las 21:15). htt
- ps://footballticketscout.com/es/club/fc-porto/
-URL:https://footballticketscout.com/es/club/fc-porto/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Venta de entradas FC Porto – SL Benfica: Socios que han asist
- ido al menos a 13 partidos
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:porto-2027-01-05-lid-3@footballticketscout.com
-DTSTAMP:20260101T000000Z
-DTSTART:20261229T160000Z
-DTEND:20261229T161500Z
-SUMMARY:Venta de entradas FC Porto – SL Benfica: Todos los socios
-DESCRIPTION:Todos los socios. FC Porto – SL Benfica (League Cup · Semifi
- nals\, martes 5 enero 2027 a las 21:15). https://footballticketscout.com/e
- s/club/fc-porto/
-URL:https://footballticketscout.com/es/club/fc-porto/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Venta de entradas FC Porto – SL Benfica: Todos los socios
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
 END:VCALENDAR

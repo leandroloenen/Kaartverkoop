@@ -82,8 +82,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:crystal-palace-2027-02-27-lid-0@footballticketscout.com
 DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20270104
-DTEND;VALUE=DATE:20270105
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
 SUMMARY:Kaartverkoop Crystal Palace – Sunderland: Gold-leden en Season Ti
  cket+-houders (voorrang)
 DESCRIPTION:Gold-leden en Season Ticket+-houders (voorrang). Crystal Palace
@@ -94,8 +94,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:crystal-palace-2027-02-27-lid-1@footballticketscout.com
 DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20270107
-DTEND;VALUE=DATE:20270108
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
 SUMMARY:Kaartverkoop Crystal Palace – Sunderland: Overige leden en seizoe
  nkaarthouders
 DESCRIPTION:Overige leden en seizoenkaarthouders. Crystal Palace – Sunder
@@ -106,8 +106,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:crystal-palace-2027-02-27-lid-2@footballticketscout.com
 DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20270112
-DTEND;VALUE=DATE:20270113
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
 SUMMARY:Kaartverkoop Crystal Palace – Sunderland: Gasttickets voor leden 
  en seizoenkaarthouders
 DESCRIPTION:Gasttickets voor leden en seizoenkaarthouders. Crystal Palace 

@@ -58,6 +58,12 @@ GeißbockEcho - Ausgabe 2, Saison 26/27
 
 2,50 €
 
+Nummernschildhalter Logo
+4,8 von 5 Sternen
+135
+
+7,95 €
+
 SALE
 
 Schrumpf-Gästehandtuch
@@ -73,11 +79,11 @@ Tasse Retro
 
 12,95 €
 
-Nummernschildhalter Logo
-4,8 von 5 Sternen
-135
+Steel-Dartpfeile & Etui
+4,6 von 5 Sternen
+27
 
-7,95 €
+14,95 €
 
 NEU
 
@@ -89,10 +95,6 @@ Travel Hose 2026/27 Schwarz
 
 69,95 €
 
-Premiumschal Pink
-
-19,95 €
-
 SALE
 
 Futterstelle Kleines Geißbockheim
@@ -102,25 +104,10 @@ Futterstelle Kleines Geißbockheim
 19,95 €
 
 29,95 €
-Nikolausmütze Winter
-4,8 von 5 Sternen
-41
-
-9,95 €
-
-Trainingsshirt 2026/27 Schwarz
-
-39,95 €
 
 NEU
 
-Kölschglas Hennes Alaaf
-
-4,95 €
-
-Steel-Dartpfeile & Etui
-4,6 von 5 Sternen
-27
+Soft-Dartpfeile & Etui
 
 14,95 €
 
@@ -130,25 +117,19 @@ Buch Das FC-Trikot - Von 1948 bis heute
 
 39,95 €
 
-NEU
+Premiumschal Pink
 
-Soft-Dartpfeile & Etui
-
-14,95 €
+19,95 €
 
 Tasse Skyline Schwarz Gold
 
 12,95 €
 
-Aufkleber transparent (silber)
-4,8 von 5 Sternen
-201
+NEU
 
-2,95 €
+Kölschglas Hennes Alaaf
 
-Mütze Wolle
-
-29,95 €
+4,95 €
 
 Heimtrikot 2026/27
 4,8 von 5 Sternen
@@ -156,17 +137,17 @@ Heimtrikot 2026/27
 
 99,95 €
 
-Tasse Hymne rot, geprägt
-4,6 von 5 Sternen
-98
-
-12,95 €
-
 NEU
 
 Poster FC-Trikots
 
 9,95 €
+
+Aufkleber transparent (silber)
+4,8 von 5 Sternen
+201
+
+2,95 €
 
 NEU
 
@@ -189,11 +170,35 @@ Dart Flights 6er Set
 
 4,95 €
 
+Tasse Hymne rot, geprägt
+4,6 von 5 Sternen
+98
+
+12,95 €
+
+Mütze Wolle
+
+29,95 €
+
+NEU
+
+Bademantel Badische Allee
+5 von 5 Sternen
+1
+
+59,95 €
+
 Filz-Wichtel Ringel (20cm)
 5 von 5 Sternen
 21
 
 14,95 €
+
+Weihnachtsbaumkugeln Ringel 4er Set
+4,8 von 5 Sternen
+25
+
+12,95 €
 
 Newsletter - Anmeldung
 
@@ -222,23 +227,24 @@ Cookie-Einstellungen
 hoofdpagina: 200 https://fc.de/aktuelles/news/vvk-start-fuer-das-dfb-pokalauswaertsspiel-bei-holstein-kiel server=cloudflare cf-ray=ja inhoud=text/html
 eindadres: https://fc.de/aktuelles/news/vvk-start-fuer-das-dfb-pokalauswaertsspiel-bei-holstein-kiel
 titel: VVK-Start für das DFB-Pokalauswärtsspiel bei Holstein Kiel | 1. FC Köln
-lengte html: 413480 tekens; frames: 4
+lengte html: 409731 tekens; frames: 4
 xhr/fetch: 200 GET https://fc.de/__manifest?paths=%2F%2C%2Faccount%2Flogin%2C%2Faktuelles%2C%2Faktuelles%2Fnews%2C%2Fbarrierefreiheit%2C%2Fclub%2C%2Fdatenschut (application/json)
 xhr/fetch: 200 POST https://fc.de/api/unstable/graphql.json (application/json; charset=utf-)
 xhr/fetch: 200 GET https://api.usercentrics.eu/settings/3uWpX2YX6/latest/languages.json (application/json)
 xhr/fetch: 200 GET https://api.usercentrics.eu/settings/3uWpX2YX6/latest/de.json (application/json)
 xhr/fetch: 200 GET https://api.usercentrics.eu/translations/translations-de.json (application/json)
-xhr/fetch: 200 POST https://widgets.crosssell.info/eps/crosssell/recommendations/000029a3-35dad618-378f-3ddb-81a4-7d206b5c3870-2.do? (application/json;charset=utf-8)
 xhr/fetch: 200 GET https://aggregator.service.usercentrics.eu/aggregate/de?templates=13MNOMVk-l3Ngn@1.0.2,1xNAouVLz@1.2.1,20BzO8h3@6.3.8,7M0cXS2pQ@10.7.3,7x35X (application/json; charset=utf-)
-xhr/fetch: 200 GET https://fc.de/fanshop/api/products-by-ids?ids=68446676222284%2C56988670165324%2C56986470973772%2C56988718891340%2C57948463956300%2C578305094 (application/json)
-xhr/fetch: 204 POST https://www.google-analytics.com/g/collect?v=2&tid=G-E5C28MV76S&gtm=45He6cg1h1v9244799326za208zd9244799326xf1&_p=1798638653548&gcd=13l3l3l3l (text/plain)
-xhr/fetch: 200 POST https://fc.de/api/unstable/graphql.json (application/json; charset=utf-)
-xhr/fetch: 201 POST https://consent-api.service.consent.usercentrics.eu/consent/uw/3 (text/html)
-xhr/fetch: 200 GET https://fc.de/__manifest?paths=%2Faktuelles%2Fnews%2Fvvk-start-fuer-das-dfb-pokalauswaertsspiel-bei-holstein-kiel&version=bd1b3224 (application/json)
-xhr/fetch: 200 GET https://fc.de/aktuelles/news/vvk-start-fuer-das-dfb-pokalauswaertsspiel-bei-holstein-kiel.data (text/x-script)
 xhr/fetch: 200 GET https://js.klarna.com/web-sdk/config/runtime-config.json (application/json)
-xhr/fetch: 200 GET https://fc.de/__manifest?paths=%2Ffanshop%2Fadidas%2Flifestyle%2Fz-n-e%2C%2Ffanshop%2Fproducts%2Faufkleber-transparent-silber%2C%2Ffanshop%2 (application/json)
+xhr/fetch: 204 POST https://www.google-analytics.com/g/collect?v=2&tid=G-E5C28MV76S&gtm=45He6cg1h1v9244799326za208zd9244799326xf1&_p=1798704692518&gcd=13l3l3l3l (text/plain)
+xhr/fetch: 200 POST https://fc.de/api/unstable/graphql.json (application/json; charset=utf-)
+xhr/fetch: 200 GET https://fc.de/__manifest?paths=%2Faktuelles%2Fnews%2Fvvk-start-fuer-das-dfb-pokalauswaertsspiel-bei-holstein-kiel&version=bd1b3224 (application/json)
+xhr/fetch: 201 POST https://consent-api.service.consent.usercentrics.eu/consent/uw/3 (text/html)
+xhr/fetch: 200 GET https://fc.de/aktuelles/news/vvk-start-fuer-das-dfb-pokalauswaertsspiel-bei-holstein-kiel.data (text/x-script)
+xhr/fetch: 200 POST https://widgets.crosssell.info/eps/crosssell/recommendations/000029a3-35dad618-378f-3ddb-81a4-7d206b5c3870-2.do? (application/json;charset=utf-8)
+xhr/fetch: 200 GET https://fc.de/__manifest?paths=%2Ffanshop%2Fadidas%2Flifestyle%2Fz-n-e&version=bd1b3224 (application/json)
+xhr/fetch: 200 GET https://fc.de/fanshop/api/products-by-ids?ids=68446676222284%2C56988718891340%2C56988670165324%2C56986470973772%2C56988679471436%2C579484639 (application/json)
+xhr/fetch: 200 GET https://fc.de/__manifest?paths=%2Ffanshop%2Fproducts%2Faufkleber-transparent-silber%2C%2Ffanshop%2Fproducts%2Fbademantel-badische-allee%2C%2 (application/json)
 mislukt: https://sst.fc.de/_/service_worker/6cg0/sw_iframe.html?origin=https%3A%2F%2Ffc.de&1p=1 -> net::ERR_CERT_AUTHORITY_INVALID
-mislukt: https://sst.fc.de/g/collect?v=2&tid=G-1234&gtm=45je6cg1h1z87_G-1234za20ozb9244799326zd9244799326xf1&_p=1798638653548&gcd -> net::ERR_CERT_AUTHORITY_INVALID
+mislukt: https://sst.fc.de/g/collect?v=2&tid=G-1234&gtm=45je6cg1h1z87_G-1234za20ozb9244799326zd9244799326xf1&_p=1798704692518&gcd -> net::ERR_CERT_AUTHORITY_INVALID
 console-fout: Failed to load resource: net::ERR_CERT_AUTHORITY_INVALID
 begin html: <!DOCTYPE html><html lang="DE" data-hydrated="true"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="preload" as="image" href="/img/logo-fc.svg"><link rel="preload" as="image" href="https://images.ctfassets.net/nurz7nsnha04/3CF1EDkrQ1zcFXrJ4Q5ZZC/d9bfd985517a6ae9843595d6d8377fdb/KI_Group_Logo_White_lange_Version.png"><link rel="preload" as="image" href="https://images.ctfassets.net/nurz7nsnha04/16834nILxskU2f5UDWIccw/32cfc1220e54f58b9800bd

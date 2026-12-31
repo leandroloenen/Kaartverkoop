@@ -147,13 +147,13 @@ Ver más
 hoofdpagina: 200 https://www.rcdespanyol.com/es/noticia/ya-a-la-venta-las-entradas-para-todos-los-partidos-de-la-temporada-en-el-rcde-sta server=nginx cf-ray=nee inhoud=text/html; charset=UTF-8
 eindadres: https://www.rcdespanyol.com/es/noticia/ya-a-la-venta-las-entradas-para-todos-los-partidos-de-la-temporada-en-el-rcde-stadium/20721
 titel: Ya a la venta las entradas para todos los partidos de la temporada en el RCDE Stadium
-lengte html: 154334 tekens; frames: 5
+lengte html: 154338 tekens; frames: 5
 xhr/fetch: 200 GET https://cdn.jsdelivr.net/npm/@lottiefiles/dotlottie-web@0.71.0/dist/dotlottie-player.wasm (application/wasm)
 xhr/fetch: 200 GET https://sync.ecal.com/v2/media/images/lottiefiles/ecal-loading.lottie (binary/octet-stream)
 xhr/fetch: 202 POST https://beautiful-consent-config-tool.prod.empathy.co/public/visit (-)
-xhr/fetch: 204 POST https://www.google-analytics.com/g/collect?v=2&tid=G-TDLBQM0YTZ&gtm=45je6cg1v9237857631za20ozb894402762zd894402762xf1&_p=1798639033439&gcs=G (text/plain)
-xhr/fetch: 204 POST https://www.google-analytics.com/g/collect?v=2&tid=G-HNEBNCVZ6V&gtm=45je6cg1v9105732822za20ozb894402762zd894402762xf1&_p=1798639033439&gcs=G (text/plain)
-xhr/fetch: 204 POST https://www.google-analytics.com/g/collect?v=2&tid=G-9VKDH9GBWS&gtm=45je6cg1v9233704707za20ozb894402762zd894402762xf1&_p=1798639033439&gcs=G (text/plain)
+xhr/fetch: 204 POST https://www.google-analytics.com/g/collect?v=2&tid=G-TDLBQM0YTZ&gtm=45je6cg1v9237857631za20ozb894402762zd894402762xf1&_p=1798705093023&gcs=G (text/plain)
+xhr/fetch: 204 POST https://www.google-analytics.com/g/collect?v=2&tid=G-9VKDH9GBWS&gtm=45je6cg1v9233704707za20ozb894402762zd894402762xf1&_p=1798705093023&gcs=G (text/plain)
+xhr/fetch: 204 POST https://www.google-analytics.com/g/collect?v=2&tid=G-HNEBNCVZ6V&gtm=45je6cg1v9105732822za20ozb894402762zd894402762xf1&_p=1798705093023&gcs=G (text/plain)
 mislukt: https://www.rcdespanyol.com/public/build/fonts/slick.b7c9e1e4.woff -> net::ERR_ABORTED
 mislukt: https://www.rcdespanyol.com/public/build/fonts/slick.d41f55a7.ttf -> net::ERR_ABORTED
 console-fout: Failed to load resource: the server responded with a status of 404 (Not Found)
