@@ -214,6 +214,11 @@
    "eerst": "2026-12-30",
    "fout": 0
   },
+  "https://www.asroma.com/it/notizie/76182/roma-parma-dal-5-novembre-i-biglietti.-e-ce-uniniziativa-per-i-piccoli-tifosi...": {
+   "eerst": "2026-12-31",
+   "fout": 0,
+   "n": true
+  },
   "https://www.asroma.com/it/notizie/76200/roma-servette-le-interviste-a-piovani-e-oliviero.-biglietti-ancora-disponibili-per-il-match": {
    "eerst": "2026-12-30",
    "fout": 0
@@ -337,6 +342,10 @@
   },
   "https://www.bcfc.co.uk/news/derby-county-away-set-for-priority-sale/": {
    "eerst": "2026-12-30",
+   "fout": 0
+  },
+  "https://www.bcfc.co.uk/news/limited-tickets-left-for-hammers/": {
+   "eerst": "2026-12-31",
    "fout": 0
   },
   "https://www.bcfc.co.uk/news/qpr-trip-set-for-priority-sale/": {
@@ -668,7 +677,7 @@
  "fc.de": {
   "https://fc.de/aktuelles/news/early-bird-vorverkauf-exklusiv-fuer-fc-mitglieder": {
    "eerst": "2026-12-30",
-   "fout": 0,
+   "fout": 1,
    "n": true
   },
   "https://fc.de/aktuelles/news/rueckrunden-vvk-early-bird-fuer-fc-mitglieder-startet-am-freitag": {
@@ -848,6 +857,10 @@
   },
   "https://www.mfc.co.uk/news/2026/december/28/ticket/": {
    "eerst": "2026-12-30",
+   "fout": 0
+  },
+  "https://www.mfc.co.uk/news/2026/december/31/sunderland-tickets-sold-out/": {
+   "eerst": "2026-12-31",
    "fout": 0
   }
  },
@@ -1298,6 +1311,12 @@
   },
   "https://www.veneziafc.it/tickets/biglietteria": {
    "eerst": "2026-12-30",
+   "fout": 0
+  }
+ },
+ "watfordfc.com": {
+  "https://www.watfordfc.com/news/2026/december/31/qpr-tickets-secure-your-seat/": {
+   "eerst": "2026-12-31",
    "fout": 0
   }
  },

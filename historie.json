@@ -306,6 +306,181 @@
 ],
 "tegen": "Telstar"
 },
+"ajax|2027-02-21|Go Ahead Eagles": {
+"aftrap": "2027-02-21T14:30",
+"club": "ajax",
+"comp": "Eredivisie",
+"eerst_gezien": "2026-12-31",
+"eerst_nu": null,
+"fases": [
+[
+"seizoen",
+"2027-01-04T10:00",
+"Seizoenkaarthouders"
+],
+[
+"lid",
+"2027-01-06T10:00",
+"Leden Supportersvereniging"
+],
+[
+"clubkaart",
+"2027-01-07T10:00",
+"Club Card-houders"
+],
+[
+"vrij",
+"2027-01-08T10:00",
+"Vrije verkoop (geverifieerd account)"
+]
+],
+"tegen": "Go Ahead Eagles"
+},
+"ajax|2027-02-28|Feyenoord": {
+"aftrap": "2027-02-28T14:30",
+"club": "ajax",
+"comp": "Eredivisie",
+"eerst_gezien": "2026-12-31",
+"eerst_nu": null,
+"fases": [
+[
+"seizoen",
+"2027-01-04T10:00",
+"Seizoenkaarthouders"
+],
+[
+"lid",
+"2027-01-05T10:00",
+"Leden Supportersvereniging"
+],
+[
+"clubkaart",
+"2027-01-07T10:00",
+"Club Card-houders"
+]
+],
+"tegen": "Feyenoord"
+},
+"ajax|2027-03-14|PEC Zwolle": {
+"aftrap": "2027-03-14T16:45",
+"club": "ajax",
+"comp": "Eredivisie",
+"eerst_gezien": "2026-12-31",
+"eerst_nu": null,
+"fases": [
+[
+"seizoen",
+"2027-01-04T10:00",
+"Seizoenkaarthouders"
+],
+[
+"lid",
+"2027-01-06T10:00",
+"Leden Supportersvereniging"
+],
+[
+"clubkaart",
+"2027-01-07T10:00",
+"Club Card-houders"
+],
+[
+"vrij",
+"2027-01-08T10:00",
+"Vrije verkoop (geverifieerd account)"
+]
+],
+"tegen": "PEC Zwolle"
+},
+"ajax|2027-04-04|FC Twente": {
+"aftrap": "2027-04-04T16:45",
+"club": "ajax",
+"comp": "Eredivisie",
+"eerst_gezien": "2026-12-31",
+"eerst_nu": null,
+"fases": [
+[
+"seizoen",
+"2027-01-04T10:00",
+"Seizoenkaarthouders"
+],
+[
+"lid",
+"2027-01-06T10:00",
+"Leden Supportersvereniging"
+],
+[
+"clubkaart",
+"2027-01-07T10:00",
+"Club Card-houders"
+],
+[
+"vrij",
+"2027-01-08T10:00",
+"Vrije verkoop (geverifieerd account)"
+]
+],
+"tegen": "FC Twente"
+},
+"ajax|2027-05-02|Fortuna Sittard": {
+"aftrap": "2027-05-02T16:45",
+"club": "ajax",
+"comp": "Eredivisie",
+"eerst_gezien": "2026-12-31",
+"eerst_nu": null,
+"fases": [
+[
+"seizoen",
+"2027-01-04T10:00",
+"Seizoenkaarthouders"
+],
+[
+"lid",
+"2027-01-06T10:00",
+"Leden Supportersvereniging"
+],
+[
+"clubkaart",
+"2027-01-07T10:00",
+"Club Card-houders"
+],
+[
+"vrij",
+"2027-01-08T10:00",
+"Vrije verkoop (geverifieerd account)"
+]
+],
+"tegen": "Fortuna Sittard"
+},
+"ajax|2027-05-16|Sparta": {
+"aftrap": "2027-05-16T14:30",
+"club": "ajax",
+"comp": "Eredivisie",
+"eerst_gezien": "2026-12-31",
+"eerst_nu": null,
+"fases": [
+[
+"seizoen",
+"2027-01-04T10:00",
+"Seizoenkaarthouders"
+],
+[
+"lid",
+"2027-01-06T10:00",
+"Leden Supportersvereniging"
+],
+[
+"clubkaart",
+"2027-01-07T10:00",
+"Club Card-houders"
+],
+[
+"vrij",
+"2027-01-08T10:00",
+"Vrije verkoop (geverifieerd account)"
+]
+],
+"tegen": "Sparta"
+},
 "anderlecht|2026-12-10|Hoffenheim": {
 "aftrap": "2026-12-10T18:45",
 "club": "anderlecht",
@@ -543,6 +718,11 @@
 "lid",
 "2026-12-24T10:30",
 "Leden (volwassenen en junioren)"
+],
+[
+"vrij",
+"2027-01-04T10:30",
+"Vrije verkoop"
 ]
 ],
 "tegen": "Borussia Dortmund"
@@ -6937,6 +7117,31 @@
 ],
 "tegen": "Derby County"
 },
+"norwich|2027-01-26|Derby County": {
+"aftrap": "2027-01-26T21:00",
+"club": "norwich",
+"comp": "Championship",
+"eerst_gezien": "2026-12-31",
+"eerst_nu": null,
+"fases": [
+[
+"lid",
+"2027-01-04T10:30",
+"Leden – Home Group 1"
+],
+[
+"seizoen",
+"2027-01-05T10:30",
+"Seizoenkaarthouders"
+],
+[
+"vrij",
+"2027-01-06T10:30",
+"Vrije verkoop"
+]
+],
+"tegen": "Derby County"
+},
 "norwich|2027-01-26|The Rams": {
 "aftrap": "2027-01-26T21:00",
 "club": "norwich",
@@ -6961,6 +7166,31 @@
 ]
 ],
 "tegen": "The Rams"
+},
+"norwich|2027-01-31|Bristol City": {
+"aftrap": "2027-01-31T13:00",
+"club": "norwich",
+"comp": "Championship",
+"eerst_gezien": "2026-12-31",
+"eerst_nu": null,
+"fases": [
+[
+"lid",
+"2027-01-04T10:30",
+"Leden – Home Group 1"
+],
+[
+"seizoen",
+"2027-01-05T10:30",
+"Seizoenkaarthouders"
+],
+[
+"vrij",
+"2027-01-06T10:30",
+"Vrije verkoop"
+]
+],
+"tegen": "Bristol City"
 },
 "norwich|2027-01-31|Robins Travel To Norfolk Later That Week": {
 "aftrap": "2027-01-31T13:00",
@@ -7010,7 +7240,7 @@
 "club": "osasuna",
 "comp": "La Liga",
 "eerst_gezien": "2026-12-31",
-"eerst_nu": null,
+"eerst_nu": "2026-12-31",
 "fases": [
 [
 "lid",
@@ -10348,7 +10578,7 @@
 "club": "wolves",
 "comp": "Championship",
 "eerst_gezien": "2026-12-16",
-"eerst_nu": null,
+"eerst_nu": "2026-12-31",
 "fases": [
 [
 "lid",

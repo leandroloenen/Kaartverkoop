@@ -7,4 +7,20 @@ X-WR-CALNAME:Kaartverkoop Aston Villa
 X-WR-TIMEZONE:Europe/Amsterdam
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:aston-villa-2027-01-19-vrij-2@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270104T093000Z
+DTEND:20270104T094500Z
+SUMMARY:Kaartverkoop Aston Villa – Borussia Dortmund: Vrije verkoop
+DESCRIPTION:Vrije verkoop. Aston Villa – Borussia Dortmund (Champions Lea
+ gue\, dinsdag 19 januari 2027 om 21:00). https://footballticketscout.com/c
+ lub/aston-villa/
+URL:https://footballticketscout.com/club/aston-villa/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop Aston Villa – Borussia Dortmund: Vrije verkoop
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
 END:VCALENDAR

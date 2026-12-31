@@ -12,14 +12,15 @@ UID:norwich-2027-01-26-lid-0@footballticketscout.com
 DTSTAMP:20260101T000000Z
 DTSTART:20270104T093000Z
 DTEND:20270104T094500Z
-SUMMARY:Kaartverkoop Norwich City – The Rams: Leden – Home Group 1
-DESCRIPTION:Leden – Home Group 1. Norwich City – The Rams (Championship
- \, dinsdag 26 januari 2027 om 21:00). https://footballticketscout.com/club
- /norwich-city/
+SUMMARY:Kaartverkoop Norwich City – Derby County: Leden – Home Group 1
+DESCRIPTION:Leden – Home Group 1. Norwich City – Derby County (Champion
+ ship\, dinsdag 26 januari 2027 om 21:00). https://footballticketscout.com/
+ club/norwich-city/
 URL:https://footballticketscout.com/club/norwich-city/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Kaartverkoop Norwich City – The Rams: Leden – Home Group 1
+DESCRIPTION:Kaartverkoop Norwich City – Derby County: Leden – Home Grou
+ p 1
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
@@ -28,14 +29,14 @@ UID:norwich-2027-01-26-seizoen-1@footballticketscout.com
 DTSTAMP:20260101T000000Z
 DTSTART:20270105T093000Z
 DTEND:20270105T094500Z
-SUMMARY:Kaartverkoop Norwich City – The Rams: Seizoenkaarthouders
-DESCRIPTION:Seizoenkaarthouders. Norwich City – The Rams (Championship\, 
- dinsdag 26 januari 2027 om 21:00). https://footballticketscout.com/club/no
- rwich-city/
+SUMMARY:Kaartverkoop Norwich City – Derby County: Seizoenkaarthouders
+DESCRIPTION:Seizoenkaarthouders. Norwich City – Derby County (Championshi
+ p\, dinsdag 26 januari 2027 om 21:00). https://footballticketscout.com/clu
+ b/norwich-city/
 URL:https://footballticketscout.com/club/norwich-city/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Kaartverkoop Norwich City – The Rams: Seizoenkaarthouders
+DESCRIPTION:Kaartverkoop Norwich City – Derby County: Seizoenkaarthouders
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
@@ -44,14 +45,14 @@ UID:norwich-2027-01-26-vrij-2@footballticketscout.com
 DTSTAMP:20260101T000000Z
 DTSTART:20270106T093000Z
 DTEND:20270106T094500Z
-SUMMARY:Kaartverkoop Norwich City – The Rams: Vrije verkoop
-DESCRIPTION:Vrije verkoop. Norwich City – The Rams (Championship\, dinsda
- g 26 januari 2027 om 21:00). https://footballticketscout.com/club/norwich-
- city/
+SUMMARY:Kaartverkoop Norwich City – Derby County: Vrije verkoop
+DESCRIPTION:Vrije verkoop. Norwich City – Derby County (Championship\, di
+ nsdag 26 januari 2027 om 21:00). https://footballticketscout.com/club/norw
+ ich-city/
 URL:https://footballticketscout.com/club/norwich-city/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Kaartverkoop Norwich City – The Rams: Vrije verkoop
+DESCRIPTION:Kaartverkoop Norwich City – Derby County: Vrije verkoop
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
@@ -60,16 +61,15 @@ UID:norwich-2027-01-31-lid-0@footballticketscout.com
 DTSTAMP:20260101T000000Z
 DTSTART:20270104T093000Z
 DTEND:20270104T094500Z
-SUMMARY:Kaartverkoop Norwich City – Robins Travel To Norfolk Later That W
- eek: Leden – Home Group 1
-DESCRIPTION:Leden – Home Group 1. Norwich City – Robins Travel To Norfo
- lk Later That Week (Championship\, zondag 31 januari 2027 om 13:00). https
- ://footballticketscout.com/club/norwich-city/
+SUMMARY:Kaartverkoop Norwich City – Bristol City: Leden – Home Group 1
+DESCRIPTION:Leden – Home Group 1. Norwich City – Bristol City (Champion
+ ship\, zondag 31 januari 2027 om 13:00). https://footballticketscout.com/c
+ lub/norwich-city/
 URL:https://footballticketscout.com/club/norwich-city/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Kaartverkoop Norwich City – Robins Travel To Norfolk Later Th
- at Week: Leden – Home Group 1
+DESCRIPTION:Kaartverkoop Norwich City – Bristol City: Leden – Home Grou
+ p 1
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
@@ -78,16 +78,14 @@ UID:norwich-2027-01-31-seizoen-1@footballticketscout.com
 DTSTAMP:20260101T000000Z
 DTSTART:20270105T093000Z
 DTEND:20270105T094500Z
-SUMMARY:Kaartverkoop Norwich City – Robins Travel To Norfolk Later That W
- eek: Seizoenkaarthouders
-DESCRIPTION:Seizoenkaarthouders. Norwich City – Robins Travel To Norfolk 
- Later That Week (Championship\, zondag 31 januari 2027 om 13:00). https://
- footballticketscout.com/club/norwich-city/
+SUMMARY:Kaartverkoop Norwich City – Bristol City: Seizoenkaarthouders
+DESCRIPTION:Seizoenkaarthouders. Norwich City – Bristol City (Championshi
+ p\, zondag 31 januari 2027 om 13:00). https://footballticketscout.com/club
+ /norwich-city/
 URL:https://footballticketscout.com/club/norwich-city/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Kaartverkoop Norwich City – Robins Travel To Norfolk Later Th
- at Week: Seizoenkaarthouders
+DESCRIPTION:Kaartverkoop Norwich City – Bristol City: Seizoenkaarthouders
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
@@ -96,16 +94,14 @@ UID:norwich-2027-01-31-vrij-2@footballticketscout.com
 DTSTAMP:20260101T000000Z
 DTSTART:20270106T093000Z
 DTEND:20270106T094500Z
-SUMMARY:Kaartverkoop Norwich City – Robins Travel To Norfolk Later That W
- eek: Vrije verkoop
-DESCRIPTION:Vrije verkoop. Norwich City – Robins Travel To Norfolk Later 
- That Week (Championship\, zondag 31 januari 2027 om 13:00). https://footba
- llticketscout.com/club/norwich-city/
+SUMMARY:Kaartverkoop Norwich City – Bristol City: Vrije verkoop
+DESCRIPTION:Vrije verkoop. Norwich City – Bristol City (Championship\, zo
+ ndag 31 januari 2027 om 13:00). https://footballticketscout.com/club/norwi
+ ch-city/
 URL:https://footballticketscout.com/club/norwich-city/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Kaartverkoop Norwich City – Robins Travel To Norfolk Later Th
- at Week: Vrije verkoop
+DESCRIPTION:Kaartverkoop Norwich City – Bristol City: Vrije verkoop
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT

@@ -7,4 +7,21 @@ X-WR-CALNAME:Venta de entradas Aston Villa
 X-WR-TIMEZONE:Europe/Amsterdam
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:aston-villa-2027-01-19-vrij-2@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270104T093000Z
+DTEND:20270104T094500Z
+SUMMARY:Venta de entradas Aston Villa – Borussia Dortmund: Venta general
+DESCRIPTION:Venta general. Aston Villa – Borussia Dortmund (Champions Lea
+ gue\, martes 19 enero 2027 a las 21:00). https://footballticketscout.com/e
+ s/club/aston-villa/
+URL:https://footballticketscout.com/es/club/aston-villa/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Venta de entradas Aston Villa – Borussia Dortmund: Venta gene
+ ral
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
 END:VCALENDAR

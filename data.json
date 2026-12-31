@@ -736,6 +736,12 @@
    "land": "ES",
    "mijn": "vrij",
    "url": "https://www.athletic-club.eus/entradas"
+  },
+  "rayo-vallecano": {
+   "naam": "Rayo Vallecano",
+   "land": "ES",
+   "mijn": "vrij",
+   "url": "https://www.rayovallecano.es/entradas"
   }
  },
  "WEDSTRIJDEN": [
@@ -1576,154 +1582,6 @@
    "info": false,
    "noot": "Uitverkocht.",
    "bron": "https://www.slbenfica.pt/en-us/loja/bilhetes/futebol-modalidades",
-   "auto": true
-  },
-  {
-   "club": "leverkusen",
-   "tegen": "FC Schalke 04",
-   "comp": "Bundesliga",
-   "aftrap": "2027-01-17T17:30",
-   "fases": [],
-   "nu": false,
-   "info": false,
-   "noot": "Uitverkocht.",
-   "bron": "https://www.bayer04.de/en-us/shop/tickets/home-matches",
-   "auto": true,
-   "eerst_nu": "2026-12-11"
-  },
-  {
-   "club": "leverkusen",
-   "tegen": "FC Salzburg",
-   "comp": "Europees",
-   "aftrap": "2027-01-21T21:00",
-   "fases": [],
-   "nu": false,
-   "info": true,
-   "noot": "Verkoop start binnenkort; datum nog niet bekend.",
-   "bron": "https://www.bayer04.de/en-us/shop/tickets/home-matches",
-   "auto": true,
-   "eerst_nu": "2026-11-27"
-  },
-  {
-   "club": "leverkusen",
-   "tegen": "SV 07 Elversberg",
-   "comp": "Bundesliga",
-   "aftrap": "2027-01-24T17:30",
-   "fases": [
-    [
-     "lid",
-     "2026-11-19T08:00",
-     "Seizoenkaarthouders en clubleden"
-    ],
-    [
-     "vrij",
-     "2026-11-27T08:00",
-     "Vrije verkoop (niet-leden)"
-    ]
-   ],
-   "nu": false,
-   "info": false,
-   "noot": "",
-   "bron": "https://www.bayer04.de/en-us/shop/tickets/home-matches",
-   "auto": true,
-   "eerst_nu": "2026-11-27"
-  },
-  {
-   "club": "leverkusen",
-   "tegen": "FC Augsburg",
-   "comp": "Bundesliga",
-   "aftrap": "2027-02-06T15:30",
-   "fases": [
-    [
-     "lid",
-     "2026-11-19T08:00",
-     "Seizoenkaarthouders en clubleden"
-    ],
-    [
-     "vrij",
-     "2026-11-27T08:00",
-     "Vrije verkoop (niet-leden)"
-    ]
-   ],
-   "nu": true,
-   "info": false,
-   "noot": "Algemene verkoop is gestart (startmoment niet getoond).",
-   "bron": "https://www.bayer04.de/en-us/shop/tickets/home-matches",
-   "auto": true,
-   "eerst_nu": "2026-11-27"
-  },
-  {
-   "club": "leverkusen",
-   "tegen": "1. FSV Mainz 05",
-   "comp": "Bundesliga",
-   "aftrap": "2027-02-21T19:30",
-   "fases": [],
-   "nu": true,
-   "info": false,
-   "noot": "Algemene verkoop is gestart (startmoment niet getoond).",
-   "bron": "https://www.bayer04.de/en-us/shop/tickets/home-matches",
-   "auto": true,
-   "eerst_nu": "2026-12-20"
-  },
-  {
-   "club": "leverkusen",
-   "tegen": "TSG 1899 Hoffenheim",
-   "comp": "Bundesliga",
-   "aftrap": "2027-03-03T19:30",
-   "fases": [],
-   "nu": true,
-   "info": false,
-   "noot": "Algemene verkoop is gestart (startmoment niet getoond).",
-   "bron": "https://www.bayer04.de/en-us/shop/tickets/home-matches",
-   "auto": true,
-   "eerst_nu": "2026-11-27"
-  },
-  {
-   "club": "leverkusen",
-   "tegen": "Borussia Dortmund",
-   "comp": "Bundesliga",
-   "aftrap": "2027-04-03T15:30",
-   "fases": [],
-   "nu": false,
-   "info": true,
-   "noot": "Verkoop start binnenkort; datum nog niet bekend.",
-   "bron": "https://www.bayer04.de/en-us/shop/tickets/home-matches",
-   "auto": true
-  },
-  {
-   "club": "leverkusen",
-   "tegen": "SV Werder Bremen",
-   "comp": "Bundesliga",
-   "aftrap": "2027-04-17T15:30",
-   "fases": [],
-   "nu": false,
-   "info": true,
-   "noot": "Verkoop start binnenkort; datum nog niet bekend.",
-   "bron": "https://www.bayer04.de/en-us/shop/tickets/home-matches",
-   "auto": true
-  },
-  {
-   "club": "leverkusen",
-   "tegen": "Hamburger SV",
-   "comp": "Bundesliga",
-   "aftrap": "2027-05-08T15:30",
-   "fases": [],
-   "nu": false,
-   "info": true,
-   "noot": "Verkoop start binnenkort; datum nog niet bekend.",
-   "bron": "https://www.bayer04.de/en-us/shop/tickets/home-matches",
-   "auto": true
-  },
-  {
-   "club": "leverkusen",
-   "tegen": "FC Bayern München",
-   "comp": "Bundesliga",
-   "aftrap": "2027-05-15T15:30",
-   "fases": [],
-   "nu": false,
-   "info": true,
-   "noot": "Verkoop start binnenkort; datum nog niet bekend.",
-   "bron": "https://www.bayer04.de/en-us/shop/tickets/home-matches",
    "auto": true
   },
   {
@@ -2826,6 +2684,154 @@
    "auto": true
   },
   {
+   "club": "leverkusen",
+   "tegen": "FC Schalke 04",
+   "comp": "Bundesliga",
+   "aftrap": "2027-01-17T17:30",
+   "fases": [],
+   "nu": false,
+   "info": false,
+   "noot": "Uitverkocht.",
+   "bron": "https://www.bayer04.de/en-us/shop/tickets/home-matches",
+   "auto": true,
+   "eerst_nu": "2026-12-11"
+  },
+  {
+   "club": "leverkusen",
+   "tegen": "FC Salzburg",
+   "comp": "Europees",
+   "aftrap": "2027-01-21T21:00",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Verkoop start binnenkort; datum nog niet bekend.",
+   "bron": "https://www.bayer04.de/en-us/shop/tickets/home-matches",
+   "auto": true,
+   "eerst_nu": "2026-11-27"
+  },
+  {
+   "club": "leverkusen",
+   "tegen": "SV 07 Elversberg",
+   "comp": "Bundesliga",
+   "aftrap": "2027-01-24T17:30",
+   "fases": [
+    [
+     "lid",
+     "2026-11-19T08:00",
+     "Seizoenkaarthouders en clubleden"
+    ],
+    [
+     "vrij",
+     "2026-11-27T08:00",
+     "Vrije verkoop (niet-leden)"
+    ]
+   ],
+   "nu": false,
+   "info": false,
+   "noot": "",
+   "bron": "https://www.bayer04.de/en-us/shop/tickets/home-matches",
+   "auto": true,
+   "eerst_nu": "2026-11-27"
+  },
+  {
+   "club": "leverkusen",
+   "tegen": "FC Augsburg",
+   "comp": "Bundesliga",
+   "aftrap": "2027-02-06T15:30",
+   "fases": [
+    [
+     "lid",
+     "2026-11-19T08:00",
+     "Seizoenkaarthouders en clubleden"
+    ],
+    [
+     "vrij",
+     "2026-11-27T08:00",
+     "Vrije verkoop (niet-leden)"
+    ]
+   ],
+   "nu": true,
+   "info": false,
+   "noot": "Algemene verkoop is gestart (startmoment niet getoond).",
+   "bron": "https://www.bayer04.de/en-us/shop/tickets/home-matches",
+   "auto": true,
+   "eerst_nu": "2026-11-27"
+  },
+  {
+   "club": "leverkusen",
+   "tegen": "1. FSV Mainz 05",
+   "comp": "Bundesliga",
+   "aftrap": "2027-02-21T19:30",
+   "fases": [],
+   "nu": true,
+   "info": false,
+   "noot": "Algemene verkoop is gestart (startmoment niet getoond).",
+   "bron": "https://www.bayer04.de/en-us/shop/tickets/home-matches",
+   "auto": true,
+   "eerst_nu": "2026-12-20"
+  },
+  {
+   "club": "leverkusen",
+   "tegen": "TSG 1899 Hoffenheim",
+   "comp": "Bundesliga",
+   "aftrap": "2027-03-03T19:30",
+   "fases": [],
+   "nu": true,
+   "info": false,
+   "noot": "Algemene verkoop is gestart (startmoment niet getoond).",
+   "bron": "https://www.bayer04.de/en-us/shop/tickets/home-matches",
+   "auto": true,
+   "eerst_nu": "2026-11-27"
+  },
+  {
+   "club": "leverkusen",
+   "tegen": "Borussia Dortmund",
+   "comp": "Bundesliga",
+   "aftrap": "2027-04-03T15:30",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Verkoop start binnenkort; datum nog niet bekend.",
+   "bron": "https://www.bayer04.de/en-us/shop/tickets/home-matches",
+   "auto": true
+  },
+  {
+   "club": "leverkusen",
+   "tegen": "SV Werder Bremen",
+   "comp": "Bundesliga",
+   "aftrap": "2027-04-17T15:30",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Verkoop start binnenkort; datum nog niet bekend.",
+   "bron": "https://www.bayer04.de/en-us/shop/tickets/home-matches",
+   "auto": true
+  },
+  {
+   "club": "leverkusen",
+   "tegen": "Hamburger SV",
+   "comp": "Bundesliga",
+   "aftrap": "2027-05-08T15:30",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Verkoop start binnenkort; datum nog niet bekend.",
+   "bron": "https://www.bayer04.de/en-us/shop/tickets/home-matches",
+   "auto": true
+  },
+  {
+   "club": "leverkusen",
+   "tegen": "FC Bayern München",
+   "comp": "Bundesliga",
+   "aftrap": "2027-05-15T15:30",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Verkoop start binnenkort; datum nog niet bekend.",
+   "bron": "https://www.bayer04.de/en-us/shop/tickets/home-matches",
+   "auto": true
+  },
+  {
    "club": "brentford",
    "tegen": "Crystal Palace",
    "comp": "Premier League",
@@ -3083,39 +3089,12 @@
      "Doorverkoop van seizoenkaarten"
     ]
    ],
-   "nu": false,
+   "nu": true,
    "info": false,
-   "noot": "",
-   "bron": "https://www.osasuna.es/entradas-osasunabarcelona-2026/27",
-   "auto": true
-  },
-  {
-   "club": "osasuna",
-   "tegen": "FC Barcelona",
-   "comp": "La Liga",
-   "aftrap": "2027-01-10T21:00",
-   "fases": [
-    [
-     "lid",
-     "2026-12-28T09:30",
-     "Leden"
-    ],
-    [
-     "vrij",
-     "2026-12-31T09:30",
-     "Vrije verkoop"
-    ],
-    [
-     "seizoen",
-     "2027-01-04T09:30",
-     "Doorverkoop van seizoenkaarten"
-    ]
-   ],
-   "nu": false,
-   "info": false,
-   "noot": "",
-   "bron": "https://www.osasuna.es/entradas-osasunabarcelona-2026/27",
-   "auto": true
+   "noot": "Nu in de verkoop (de shop toont geen startdatum).",
+   "bron": "",
+   "auto": true,
+   "eerst_nu": "2026-12-31"
   },
   {
    "club": "deportivo",
@@ -4078,9 +4057,9 @@
    "comp": "Premier League",
    "aftrap": "2027-01-03T17:30",
    "fases": [],
-   "nu": true,
-   "info": false,
-   "noot": "Alle leden (Premium, Matchday, Junior); 1 ticket per lid. Verkoop is open (startmoment niet getoond).",
+   "nu": false,
+   "info": true,
+   "noot": "Alle leden (Premium, Matchday, Junior); 1 ticket per lid.",
    "bron": "https://www.mancity.com/tickets/mens",
    "auto": true,
    "eerst_nu": "2026-12-14"
@@ -6964,11 +6943,32 @@
    "tegen": "Go Ahead Eagles",
    "comp": "Eredivisie",
    "aftrap": "2027-02-21T14:30",
-   "fases": [],
+   "fases": [
+    [
+     "seizoen",
+     "2027-01-04T10:00",
+     "Seizoenkaarthouders"
+    ],
+    [
+     "lid",
+     "2027-01-06T10:00",
+     "Leden Supportersvereniging"
+    ],
+    [
+     "clubkaart",
+     "2027-01-07T10:00",
+     "Club Card-houders"
+    ],
+    [
+     "vrij",
+     "2027-01-08T10:00",
+     "Vrije verkoop (geverifieerd account)"
+    ]
+   ],
    "nu": false,
-   "info": true,
-   "noot": "Verkoopmomenten niet getoond.",
-   "bron": "https://www.ajax.nl/fans/kaartverkoop-eredivisie/",
+   "info": false,
+   "noot": "",
+   "bron": "https://www.ajax.nl/artikelen/kaartverkoop-vriendenloterij-eredivisie-wedstrijden-2027/",
    "auto": true
   },
   {
@@ -6976,11 +6976,27 @@
    "tegen": "Feyenoord",
    "comp": "Eredivisie",
    "aftrap": "2027-02-28T14:30",
-   "fases": [],
+   "fases": [
+    [
+     "seizoen",
+     "2027-01-04T10:00",
+     "Seizoenkaarthouders"
+    ],
+    [
+     "lid",
+     "2027-01-05T10:00",
+     "Leden Supportersvereniging"
+    ],
+    [
+     "clubkaart",
+     "2027-01-07T10:00",
+     "Club Card-houders"
+    ]
+   ],
    "nu": false,
-   "info": true,
-   "noot": "Verkoopmomenten niet getoond.",
-   "bron": "https://www.ajax.nl/fans/kaartverkoop-eredivisie/",
+   "info": false,
+   "noot": "Geen vrije verkoop voor deze wedstrijd.",
+   "bron": "https://www.ajax.nl/artikelen/kaartverkoop-vriendenloterij-eredivisie-wedstrijden-2027/",
    "auto": true
   },
   {
@@ -6988,11 +7004,32 @@
    "tegen": "PEC Zwolle",
    "comp": "Eredivisie",
    "aftrap": "2027-03-14T16:45",
-   "fases": [],
+   "fases": [
+    [
+     "seizoen",
+     "2027-01-04T10:00",
+     "Seizoenkaarthouders"
+    ],
+    [
+     "lid",
+     "2027-01-06T10:00",
+     "Leden Supportersvereniging"
+    ],
+    [
+     "clubkaart",
+     "2027-01-07T10:00",
+     "Club Card-houders"
+    ],
+    [
+     "vrij",
+     "2027-01-08T10:00",
+     "Vrije verkoop (geverifieerd account)"
+    ]
+   ],
    "nu": false,
-   "info": true,
-   "noot": "Verkoopmomenten niet getoond.",
-   "bron": "https://www.ajax.nl/fans/kaartverkoop-eredivisie/",
+   "info": false,
+   "noot": "",
+   "bron": "https://www.ajax.nl/artikelen/kaartverkoop-vriendenloterij-eredivisie-wedstrijden-2027/",
    "auto": true
   },
   {
@@ -7000,11 +7037,32 @@
    "tegen": "FC Twente",
    "comp": "Eredivisie",
    "aftrap": "2027-04-04T16:45",
-   "fases": [],
+   "fases": [
+    [
+     "seizoen",
+     "2027-01-04T10:00",
+     "Seizoenkaarthouders"
+    ],
+    [
+     "lid",
+     "2027-01-06T10:00",
+     "Leden Supportersvereniging"
+    ],
+    [
+     "clubkaart",
+     "2027-01-07T10:00",
+     "Club Card-houders"
+    ],
+    [
+     "vrij",
+     "2027-01-08T10:00",
+     "Vrije verkoop (geverifieerd account)"
+    ]
+   ],
    "nu": false,
-   "info": true,
-   "noot": "Verkoopmomenten niet getoond.",
-   "bron": "https://www.ajax.nl/fans/kaartverkoop-eredivisie/",
+   "info": false,
+   "noot": "",
+   "bron": "https://www.ajax.nl/artikelen/kaartverkoop-vriendenloterij-eredivisie-wedstrijden-2027/",
    "auto": true
   },
   {
@@ -7012,11 +7070,32 @@
    "tegen": "Fortuna Sittard",
    "comp": "Eredivisie",
    "aftrap": "2027-05-02T16:45",
-   "fases": [],
+   "fases": [
+    [
+     "seizoen",
+     "2027-01-04T10:00",
+     "Seizoenkaarthouders"
+    ],
+    [
+     "lid",
+     "2027-01-06T10:00",
+     "Leden Supportersvereniging"
+    ],
+    [
+     "clubkaart",
+     "2027-01-07T10:00",
+     "Club Card-houders"
+    ],
+    [
+     "vrij",
+     "2027-01-08T10:00",
+     "Vrije verkoop (geverifieerd account)"
+    ]
+   ],
    "nu": false,
-   "info": true,
-   "noot": "Verkoopmomenten niet getoond.",
-   "bron": "https://www.ajax.nl/fans/kaartverkoop-eredivisie/",
+   "info": false,
+   "noot": "",
+   "bron": "https://www.ajax.nl/artikelen/kaartverkoop-vriendenloterij-eredivisie-wedstrijden-2027/",
    "auto": true
   },
   {
@@ -7024,11 +7103,32 @@
    "tegen": "Sparta",
    "comp": "Eredivisie",
    "aftrap": "2027-05-16T14:30",
-   "fases": [],
+   "fases": [
+    [
+     "seizoen",
+     "2027-01-04T10:00",
+     "Seizoenkaarthouders"
+    ],
+    [
+     "lid",
+     "2027-01-06T10:00",
+     "Leden Supportersvereniging"
+    ],
+    [
+     "clubkaart",
+     "2027-01-07T10:00",
+     "Club Card-houders"
+    ],
+    [
+     "vrij",
+     "2027-01-08T10:00",
+     "Vrije verkoop (geverifieerd account)"
+    ]
+   ],
    "nu": false,
-   "info": true,
-   "noot": "Verkoopmomenten niet getoond.",
-   "bron": "https://www.ajax.nl/fans/kaartverkoop-eredivisie/",
+   "info": false,
+   "noot": "",
+   "bron": "https://www.ajax.nl/artikelen/kaartverkoop-vriendenloterij-eredivisie-wedstrijden-2027/",
    "auto": true
   },
   {
@@ -7904,6 +8004,11 @@
      "lid",
      "2026-12-24T10:30",
      "Leden (volwassenen en junioren)"
+    ],
+    [
+     "vrij",
+     "2027-01-04T10:30",
+     "Vrije verkoop"
     ]
    ],
    "nu": false,
@@ -10451,7 +10556,7 @@
   },
   {
    "club": "norwich",
-   "tegen": "The Rams",
+   "tegen": "Derby County",
    "comp": "Championship",
    "aftrap": "2027-01-26T21:00",
    "fases": [
@@ -10479,7 +10584,7 @@
   },
   {
    "club": "norwich",
-   "tegen": "Robins Travel To Norfolk Later That Week",
+   "tegen": "Bristol City",
    "comp": "Championship",
    "aftrap": "2027-01-31T13:00",
    "fases": [
@@ -10958,11 +11063,12 @@
      "Leden"
     ]
    ],
-   "nu": false,
-   "info": true,
+   "nu": true,
+   "info": false,
    "noot": "",
    "bron": "https://www.wolves.co.uk/tickets-hospitality/",
-   "auto": true
+   "auto": true,
+   "eerst_nu": "2026-12-31"
   },
   {
    "club": "wolves",
@@ -14098,6 +14204,18 @@
    "fx": true
   },
   {
+   "club": "rayo-vallecano",
+   "tegen": "Atleti",
+   "comp": "La Liga",
+   "aftrap": "2027-01-02T14:00",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Verkoopinfo volgt: de club heeft de kaartverkoop voor deze wedstrijd nog niet bekendgemaakt.",
+   "bron": "",
+   "fx": true
+  },
+  {
    "club": "rcd-espanyol",
    "tegen": "FC Barcelona",
    "comp": "La Liga",
@@ -14114,6 +14232,18 @@
    "tegen": "Villarreal CF",
    "comp": "La Liga",
    "aftrap": "2027-01-10T18:30",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Verkoopinfo volgt: de club heeft de kaartverkoop voor deze wedstrijd nog niet bekendgemaakt.",
+   "bron": "",
+   "fx": true
+  },
+  {
+   "club": "rayo-vallecano",
+   "tegen": "Sevilla FC",
+   "comp": "La Liga",
+   "aftrap": "2027-01-17T18:30",
    "fases": [],
    "nu": false,
    "info": true,
@@ -14150,6 +14280,18 @@
    "tegen": "Levante",
    "comp": "La Liga",
    "aftrap": "2027-01-24",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Verkoopinfo volgt: de club heeft de kaartverkoop voor deze wedstrijd nog niet bekendgemaakt. Aanvangstijd nog niet bevestigd.",
+   "bron": "",
+   "fx": true
+  },
+  {
+   "club": "rayo-vallecano",
+   "tegen": "Real Madrid",
+   "comp": "La Liga",
+   "aftrap": "2027-01-31",
    "fases": [],
    "nu": false,
    "info": true,
@@ -14270,22 +14412,11 @@
    "tegen": "Alavés",
    "comp": "La Liga",
    "aftrap": "2027-02-14",
-   "fases": [
-    [
-     "lid",
-     "2026-12-23T10:00",
-     "Leden"
-    ],
-    [
-     "vrij",
-     "2026-12-24T10:01",
-     "Vrije verkoop"
-    ]
-   ],
+   "fases": [],
    "nu": false,
-   "info": false,
-   "noot": "",
-   "bron": "https://www.valenciacf.com/ya-a-la-venta-las-entradas-para-el-partido-de-octavos-de-final-de-la-copa-del-rey-ante-el-deportivo-alaves-en-el-camp-de-mestalla",
+   "info": true,
+   "noot": "Verkoopinfo volgt: de club heeft de kaartverkoop voor deze wedstrijd nog niet bekendgemaakt. Aanvangstijd nog niet bevestigd.",
+   "bron": "",
    "fx": true
   },
   {
@@ -14327,6 +14458,18 @@
   {
    "club": "deportivo",
    "tegen": "Real Sociedad",
+   "comp": "La Liga",
+   "aftrap": "2027-02-21",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Verkoopinfo volgt: de club heeft de kaartverkoop voor deze wedstrijd nog niet bekendgemaakt. Aanvangstijd nog niet bevestigd.",
+   "bron": "",
+   "fx": true
+  },
+  {
+   "club": "rayo-vallecano",
+   "tegen": "Getafe",
    "comp": "La Liga",
    "aftrap": "2027-02-21",
    "fases": [],
@@ -14387,6 +14530,18 @@
   {
    "club": "elche",
    "tegen": "Málaga",
+   "comp": "La Liga",
+   "aftrap": "2027-03-07",
+   "fases": [],
+   "nu": false,
+   "info": true,
+   "noot": "Verkoopinfo volgt: de club heeft de kaartverkoop voor deze wedstrijd nog niet bekendgemaakt. Aanvangstijd nog niet bevestigd.",
+   "bron": "",
+   "fx": true
+  },
+  {
+   "club": "rayo-vallecano",
+   "tegen": "CA Osasuna",
    "comp": "La Liga",
    "aftrap": "2027-03-07",
    "fases": [],
@@ -15722,12 +15877,6 @@
    "min": 18,
    "max": 18
   },
-  "leverkusen": {
-   "n": 6,
-   "mediaan": 63,
-   "min": 37,
-   "max": 96
-  },
   "nec": {
    "n": 1,
    "mediaan": 20,
@@ -15788,6 +15937,12 @@
    "min": 18,
    "max": 44
   },
+  "leverkusen": {
+   "n": 6,
+   "mediaan": 63,
+   "min": 37,
+   "max": 96
+  },
   "brentford": {
    "n": 3,
    "mediaan": 31,
@@ -15805,6 +15960,12 @@
    "mediaan": 27,
    "min": 11,
    "max": 27
+  },
+  "osasuna": {
+   "n": 1,
+   "mediaan": 10,
+   "min": 10,
+   "max": 10
   },
   "deportivo": {
    "n": 1,
@@ -15991,6 +16152,12 @@
    "mediaan": 2,
    "min": 2,
    "max": 2
+  },
+  "wolves": {
+   "n": 1,
+   "mediaan": 16,
+   "min": 16,
+   "max": 16
   },
   "west-brom": {
    "n": 2,

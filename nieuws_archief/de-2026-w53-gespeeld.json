@@ -548,6 +548,17 @@
   ]
  },
  {
+  "k": "rayo-vallecano",
+  "naam": "Rayo Vallecano",
+  "tegen": "Atleti",
+  "comp": "La Liga",
+  "aftrap": "2027-01-02T14:00",
+  "stadion": "",
+  "stad": "",
+  "status": "Verkaufsinfo folgt",
+  "waarom": []
+ },
+ {
   "k": "acf-fiorentina",
   "naam": "ACF Fiorentina",
   "tegen": "SS Lazio",
@@ -839,7 +850,7 @@
   "aftrap": "2027-01-03T17:30",
   "stadion": "Etihad Stadium",
   "stad": "Manchester",
-  "status": "Karten im Verkauf",
+  "status": "Verkaufsinfo folgt",
   "waarom": [
    "Gespielt im Etihad Stadium (Manchester)."
   ]
@@ -852,7 +863,7 @@
   "aftrap": "2027-01-03T18:00",
   "stadion": "Stadio Ennio Tardini",
   "stad": "Parma",
-  "status": "Verkauf startet l|2026-12-31T11:00:00+01:00Donnerstag 31 Dezember 2026 um 11:00",
+  "status": "Verkauf startet l|2027-01-08T11:00:00+01:00Freitag 8 Januar 2027 um 11:00",
   "waarom": [
    "Ohne Mitgliedschaft erhältlich (freier Verkauf).",
    "Gespielt im Stadio Ennio Tardini (Parma)."

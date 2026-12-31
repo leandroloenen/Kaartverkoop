@@ -8,23 +8,6 @@ X-WR-TIMEZONE:Europe/Amsterdam
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:acf-fiorentina-2027-01-10-clubkaart-0@footballticketscout.com
-DTSTAMP:20260101T000000Z
-DTSTART:20261230T090000Z
-DTEND:20261230T091500Z
-SUMMARY:Kaartverkoop ACF Fiorentina – Lecce: InViola Premium Card-houders
-DESCRIPTION:InViola Premium Card-houders. ACF Fiorentina – Lecce (Serie A
- \, zondag 10 januari 2027 om 15:00). https://footballticketscout.com/club/
- acf-fiorentina/
-URL:https://footballticketscout.com/club/acf-fiorentina/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Kaartverkoop ACF Fiorentina – Lecce: InViola Premium Card-hou
- ders
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:acf-fiorentina-2027-01-10-vrij-1@footballticketscout.com
 DTSTAMP:20260101T000000Z
 DTSTART:20270104T110000Z

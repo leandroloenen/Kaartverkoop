@@ -548,6 +548,17 @@
   ]
  },
  {
+  "k": "rayo-vallecano",
+  "naam": "Rayo Vallecano",
+  "tegen": "Atleti",
+  "comp": "La Liga",
+  "aftrap": "2027-01-02T14:00",
+  "stadion": "",
+  "stad": "",
+  "status": "Verkoopinfo volgt",
+  "waarom": []
+ },
+ {
   "k": "acf-fiorentina",
   "naam": "ACF Fiorentina",
   "tegen": "SS Lazio",
@@ -839,7 +850,7 @@
   "aftrap": "2027-01-03T17:30",
   "stadion": "Etihad Stadium",
   "stad": "Manchester",
-  "status": "Kaartverkoop is open",
+  "status": "Verkoopinfo volgt",
   "waarom": [
    "Gespeeld in Etihad Stadium (Manchester)."
   ]
@@ -852,7 +863,7 @@
   "aftrap": "2027-01-03T18:00",
   "stadion": "Stadio Ennio Tardini",
   "stad": "Parma",
-  "status": "Verkoop start l|2026-12-31T11:00:00+01:00donderdag 31 december 2026 om 11:00",
+  "status": "Verkoop start l|2027-01-08T11:00:00+01:00vrijdag 8 januari 2027 om 11:00",
   "waarom": [
    "Ook zonder lidmaatschap te koop (vrije verkoop).",
    "Gespeeld in Stadio Ennio Tardini (Parma)."

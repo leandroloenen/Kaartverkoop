@@ -7,4 +7,372 @@ X-WR-CALNAME:Kartenverkauf Ajax
 X-WR-TIMEZONE:Europe/Amsterdam
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:ajax-2027-02-21-seizoen-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270104T090000Z
+DTEND:20270104T091500Z
+SUMMARY:Kartenverkauf Ajax – Go Ahead Eagles: Dauerkarteninhaber
+DESCRIPTION:Dauerkarteninhaber. Ajax – Go Ahead Eagles (Eredivisie\, Sonn
+ tag 21 Februar 2027 um 14:30). https://footballticketscout.com/de/club/aja
+ x/
+URL:https://footballticketscout.com/de/club/ajax/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kartenverkauf Ajax – Go Ahead Eagles: Dauerkarteninhaber
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ajax-2027-02-21-lid-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270106T090000Z
+DTEND:20270106T091500Z
+SUMMARY:Kartenverkauf Ajax – Go Ahead Eagles: Mitglieder des Fanverbands
+DESCRIPTION:Mitglieder des Fanverbands. Ajax – Go Ahead Eagles (Eredivisi
+ e\, Sonntag 21 Februar 2027 um 14:30). https://footballticketscout.com/de/
+ club/ajax/
+URL:https://footballticketscout.com/de/club/ajax/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kartenverkauf Ajax – Go Ahead Eagles: Mitglieder des Fanverba
+ nds
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ajax-2027-02-21-clubkaart-2@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270107T090000Z
+DTEND:20270107T091500Z
+SUMMARY:Kartenverkauf Ajax – Go Ahead Eagles: Inhaber der Club Card
+DESCRIPTION:Inhaber der Club Card. Ajax – Go Ahead Eagles (Eredivisie\, S
+ onntag 21 Februar 2027 um 14:30). https://footballticketscout.com/de/club/
+ ajax/
+URL:https://footballticketscout.com/de/club/ajax/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kartenverkauf Ajax – Go Ahead Eagles: Inhaber der Club Card
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ajax-2027-02-21-vrij-3@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270108T090000Z
+DTEND:20270108T091500Z
+SUMMARY:Kartenverkauf Ajax – Go Ahead Eagles: Freier Verkauf (verifiziert
+ es Konto)
+DESCRIPTION:Freier Verkauf (verifiziertes Konto). Ajax – Go Ahead Eagles 
+ (Eredivisie\, Sonntag 21 Februar 2027 um 14:30). https://footballticketsco
+ ut.com/de/club/ajax/
+URL:https://footballticketscout.com/de/club/ajax/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kartenverkauf Ajax – Go Ahead Eagles: Freier Verkauf (verifiz
+ iertes Konto)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ajax-2027-02-28-seizoen-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270104T090000Z
+DTEND:20270104T091500Z
+SUMMARY:Kartenverkauf Ajax – Feyenoord: Dauerkarteninhaber
+DESCRIPTION:Dauerkarteninhaber. Ajax – Feyenoord (Eredivisie\, Sonntag 28
+  Februar 2027 um 14:30). https://footballticketscout.com/de/club/ajax/
+URL:https://footballticketscout.com/de/club/ajax/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kartenverkauf Ajax – Feyenoord: Dauerkarteninhaber
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ajax-2027-02-28-lid-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270105T090000Z
+DTEND:20270105T091500Z
+SUMMARY:Kartenverkauf Ajax – Feyenoord: Mitglieder des Fanverbands
+DESCRIPTION:Mitglieder des Fanverbands. Ajax – Feyenoord (Eredivisie\, So
+ nntag 28 Februar 2027 um 14:30). https://footballticketscout.com/de/club/a
+ jax/
+URL:https://footballticketscout.com/de/club/ajax/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kartenverkauf Ajax – Feyenoord: Mitglieder des Fanverbands
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ajax-2027-02-28-clubkaart-2@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270107T090000Z
+DTEND:20270107T091500Z
+SUMMARY:Kartenverkauf Ajax – Feyenoord: Inhaber der Club Card
+DESCRIPTION:Inhaber der Club Card. Ajax – Feyenoord (Eredivisie\, Sonntag
+  28 Februar 2027 um 14:30). https://footballticketscout.com/de/club/ajax/
+URL:https://footballticketscout.com/de/club/ajax/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kartenverkauf Ajax – Feyenoord: Inhaber der Club Card
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ajax-2027-03-14-seizoen-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270104T090000Z
+DTEND:20270104T091500Z
+SUMMARY:Kartenverkauf Ajax – PEC Zwolle: Dauerkarteninhaber
+DESCRIPTION:Dauerkarteninhaber. Ajax – PEC Zwolle (Eredivisie\, Sonntag 1
+ 4 März 2027 um 16:45). https://footballticketscout.com/de/club/ajax/
+URL:https://footballticketscout.com/de/club/ajax/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kartenverkauf Ajax – PEC Zwolle: Dauerkarteninhaber
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ajax-2027-03-14-lid-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270106T090000Z
+DTEND:20270106T091500Z
+SUMMARY:Kartenverkauf Ajax – PEC Zwolle: Mitglieder des Fanverbands
+DESCRIPTION:Mitglieder des Fanverbands. Ajax – PEC Zwolle (Eredivisie\, S
+ onntag 14 März 2027 um 16:45). https://footballticketscout.com/de/club/aj
+ ax/
+URL:https://footballticketscout.com/de/club/ajax/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kartenverkauf Ajax – PEC Zwolle: Mitglieder des Fanverbands
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ajax-2027-03-14-clubkaart-2@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270107T090000Z
+DTEND:20270107T091500Z
+SUMMARY:Kartenverkauf Ajax – PEC Zwolle: Inhaber der Club Card
+DESCRIPTION:Inhaber der Club Card. Ajax – PEC Zwolle (Eredivisie\, Sonnta
+ g 14 März 2027 um 16:45). https://footballticketscout.com/de/club/ajax/
+URL:https://footballticketscout.com/de/club/ajax/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kartenverkauf Ajax – PEC Zwolle: Inhaber der Club Card
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ajax-2027-03-14-vrij-3@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270108T090000Z
+DTEND:20270108T091500Z
+SUMMARY:Kartenverkauf Ajax – PEC Zwolle: Freier Verkauf (verifiziertes Ko
+ nto)
+DESCRIPTION:Freier Verkauf (verifiziertes Konto). Ajax – PEC Zwolle (Ered
+ ivisie\, Sonntag 14 März 2027 um 16:45). https://footballticketscout.com/
+ de/club/ajax/
+URL:https://footballticketscout.com/de/club/ajax/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kartenverkauf Ajax – PEC Zwolle: Freier Verkauf (verifizierte
+ s Konto)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ajax-2027-04-04-seizoen-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270104T090000Z
+DTEND:20270104T091500Z
+SUMMARY:Kartenverkauf Ajax – FC Twente: Dauerkarteninhaber
+DESCRIPTION:Dauerkarteninhaber. Ajax – FC Twente (Eredivisie\, Sonntag 4 
+ April 2027 um 16:45). https://footballticketscout.com/de/club/ajax/
+URL:https://footballticketscout.com/de/club/ajax/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kartenverkauf Ajax – FC Twente: Dauerkarteninhaber
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ajax-2027-04-04-lid-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270106T090000Z
+DTEND:20270106T091500Z
+SUMMARY:Kartenverkauf Ajax – FC Twente: Mitglieder des Fanverbands
+DESCRIPTION:Mitglieder des Fanverbands. Ajax – FC Twente (Eredivisie\, So
+ nntag 4 April 2027 um 16:45). https://footballticketscout.com/de/club/ajax
+ /
+URL:https://footballticketscout.com/de/club/ajax/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kartenverkauf Ajax – FC Twente: Mitglieder des Fanverbands
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ajax-2027-04-04-clubkaart-2@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270107T090000Z
+DTEND:20270107T091500Z
+SUMMARY:Kartenverkauf Ajax – FC Twente: Inhaber der Club Card
+DESCRIPTION:Inhaber der Club Card. Ajax – FC Twente (Eredivisie\, Sonntag
+  4 April 2027 um 16:45). https://footballticketscout.com/de/club/ajax/
+URL:https://footballticketscout.com/de/club/ajax/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kartenverkauf Ajax – FC Twente: Inhaber der Club Card
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ajax-2027-04-04-vrij-3@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270108T090000Z
+DTEND:20270108T091500Z
+SUMMARY:Kartenverkauf Ajax – FC Twente: Freier Verkauf (verifiziertes Kon
+ to)
+DESCRIPTION:Freier Verkauf (verifiziertes Konto). Ajax – FC Twente (Eredi
+ visie\, Sonntag 4 April 2027 um 16:45). https://footballticketscout.com/de
+ /club/ajax/
+URL:https://footballticketscout.com/de/club/ajax/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kartenverkauf Ajax – FC Twente: Freier Verkauf (verifiziertes
+  Konto)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ajax-2027-05-02-seizoen-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270104T090000Z
+DTEND:20270104T091500Z
+SUMMARY:Kartenverkauf Ajax – Fortuna Sittard: Dauerkarteninhaber
+DESCRIPTION:Dauerkarteninhaber. Ajax – Fortuna Sittard (Eredivisie\, Sonn
+ tag 2 Mai 2027 um 16:45). https://footballticketscout.com/de/club/ajax/
+URL:https://footballticketscout.com/de/club/ajax/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kartenverkauf Ajax – Fortuna Sittard: Dauerkarteninhaber
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ajax-2027-05-02-lid-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270106T090000Z
+DTEND:20270106T091500Z
+SUMMARY:Kartenverkauf Ajax – Fortuna Sittard: Mitglieder des Fanverbands
+DESCRIPTION:Mitglieder des Fanverbands. Ajax – Fortuna Sittard (Eredivisi
+ e\, Sonntag 2 Mai 2027 um 16:45). https://footballticketscout.com/de/club/
+ ajax/
+URL:https://footballticketscout.com/de/club/ajax/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kartenverkauf Ajax – Fortuna Sittard: Mitglieder des Fanverba
+ nds
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ajax-2027-05-02-clubkaart-2@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270107T090000Z
+DTEND:20270107T091500Z
+SUMMARY:Kartenverkauf Ajax – Fortuna Sittard: Inhaber der Club Card
+DESCRIPTION:Inhaber der Club Card. Ajax – Fortuna Sittard (Eredivisie\, S
+ onntag 2 Mai 2027 um 16:45). https://footballticketscout.com/de/club/ajax/
+URL:https://footballticketscout.com/de/club/ajax/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kartenverkauf Ajax – Fortuna Sittard: Inhaber der Club Card
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ajax-2027-05-02-vrij-3@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270108T090000Z
+DTEND:20270108T091500Z
+SUMMARY:Kartenverkauf Ajax – Fortuna Sittard: Freier Verkauf (verifiziert
+ es Konto)
+DESCRIPTION:Freier Verkauf (verifiziertes Konto). Ajax – Fortuna Sittard 
+ (Eredivisie\, Sonntag 2 Mai 2027 um 16:45). https://footballticketscout.co
+ m/de/club/ajax/
+URL:https://footballticketscout.com/de/club/ajax/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kartenverkauf Ajax – Fortuna Sittard: Freier Verkauf (verifiz
+ iertes Konto)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ajax-2027-05-16-seizoen-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270104T090000Z
+DTEND:20270104T091500Z
+SUMMARY:Kartenverkauf Ajax – Sparta: Dauerkarteninhaber
+DESCRIPTION:Dauerkarteninhaber. Ajax – Sparta (Eredivisie\, Sonntag 16 Ma
+ i 2027 um 14:30). https://footballticketscout.com/de/club/ajax/
+URL:https://footballticketscout.com/de/club/ajax/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kartenverkauf Ajax – Sparta: Dauerkarteninhaber
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ajax-2027-05-16-lid-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270106T090000Z
+DTEND:20270106T091500Z
+SUMMARY:Kartenverkauf Ajax – Sparta: Mitglieder des Fanverbands
+DESCRIPTION:Mitglieder des Fanverbands. Ajax – Sparta (Eredivisie\, Sonnt
+ ag 16 Mai 2027 um 14:30). https://footballticketscout.com/de/club/ajax/
+URL:https://footballticketscout.com/de/club/ajax/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kartenverkauf Ajax – Sparta: Mitglieder des Fanverbands
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ajax-2027-05-16-clubkaart-2@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270107T090000Z
+DTEND:20270107T091500Z
+SUMMARY:Kartenverkauf Ajax – Sparta: Inhaber der Club Card
+DESCRIPTION:Inhaber der Club Card. Ajax – Sparta (Eredivisie\, Sonntag 16
+  Mai 2027 um 14:30). https://footballticketscout.com/de/club/ajax/
+URL:https://footballticketscout.com/de/club/ajax/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kartenverkauf Ajax – Sparta: Inhaber der Club Card
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ajax-2027-05-16-vrij-3@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270108T090000Z
+DTEND:20270108T091500Z
+SUMMARY:Kartenverkauf Ajax – Sparta: Freier Verkauf (verifiziertes Konto)
+DESCRIPTION:Freier Verkauf (verifiziertes Konto). Ajax – Sparta (Eredivis
+ ie\, Sonntag 16 Mai 2027 um 14:30). https://footballticketscout.com/de/clu
+ b/ajax/
+URL:https://footballticketscout.com/de/club/ajax/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kartenverkauf Ajax – Sparta: Freier Verkauf (verifiziertes Ko
+ nto)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
 END:VCALENDAR

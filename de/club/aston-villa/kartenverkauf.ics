@@ -7,4 +7,20 @@ X-WR-CALNAME:Kartenverkauf Aston Villa
 X-WR-TIMEZONE:Europe/Amsterdam
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:aston-villa-2027-01-19-vrij-2@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270104T093000Z
+DTEND:20270104T094500Z
+SUMMARY:Kartenverkauf Aston Villa – Borussia Dortmund: Freier Verkauf
+DESCRIPTION:Freier Verkauf. Aston Villa – Borussia Dortmund (Champions Le
+ ague\, Dienstag 19 Januar 2027 um 21:00). https://footballticketscout.com/
+ de/club/aston-villa/
+URL:https://footballticketscout.com/de/club/aston-villa/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kartenverkauf Aston Villa – Borussia Dortmund: Freier Verkauf
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
 END:VCALENDAR

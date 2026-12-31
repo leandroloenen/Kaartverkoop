@@ -8,23 +8,6 @@ X-WR-TIMEZONE:Europe/Amsterdam
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:como-2027-01-20-seizoen-0@footballticketscout.com
-DTSTAMP:20260101T000000Z
-DTSTART:20261230T140000Z
-DTEND:20261230T141500Z
-SUMMARY:Kartenverkauf Como 1907 – Paris Saint-Germain: Dauerkarteninhaber
-DESCRIPTION:Dauerkarteninhaber. Como 1907 – Paris Saint-Germain (Champion
- s League\, Mittwoch 20 Januar 2027 um 21:00). https://footballticketscout.
- com/de/club/como-1907/
-URL:https://footballticketscout.com/de/club/como-1907/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Kartenverkauf Como 1907 – Paris Saint-Germain: Dauerkarteninh
- aber
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:como-2027-01-20-vrij-1@footballticketscout.com
 DTSTAMP:20260101T000000Z
 DTSTART:20270107T140000Z

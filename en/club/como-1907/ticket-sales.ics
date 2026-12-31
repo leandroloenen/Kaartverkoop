@@ -8,24 +8,6 @@ X-WR-TIMEZONE:Europe/Amsterdam
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:como-2027-01-20-seizoen-0@footballticketscout.com
-DTSTAMP:20260101T000000Z
-DTSTART:20261230T140000Z
-DTEND:20261230T141500Z
-SUMMARY:Ticket sale Como 1907 – Paris Saint-Germain: Season ticket holder
- s
-DESCRIPTION:Season ticket holders. Como 1907 – Paris Saint-Germain (Champ
- ions League\, Wednesday 20 January 2027 at 21:00). https://footballtickets
- cout.com/en/club/como-1907/
-URL:https://footballticketscout.com/en/club/como-1907/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Ticket sale Como 1907 – Paris Saint-Germain: Season ticket ho
- lders
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:como-2027-01-20-vrij-1@footballticketscout.com
 DTSTAMP:20260101T000000Z
 DTSTART:20270107T140000Z

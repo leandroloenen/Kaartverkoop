@@ -8,21 +8,6 @@ X-WR-TIMEZONE:Europe/Amsterdam
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:fulham-2027-01-23-lid-0@footballticketscout.com
-DTSTAMP:20260101T000000Z
-DTSTART:20261230T093000Z
-DTEND:20261230T094500Z
-SUMMARY:Ticket sale Fulham – Aston Villa: Members
-DESCRIPTION:Members. Fulham – Aston Villa (Premier League\, Saturday 23 J
- anuary 2027 at 16:00). https://footballticketscout.com/en/club/fulham/
-URL:https://footballticketscout.com/en/club/fulham/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Ticket sale Fulham – Aston Villa: Members
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:fulham-2027-01-23-seizoen-1@footballticketscout.com
 DTSTAMP:20260101T000000Z
 DTSTART:20270104T093000Z

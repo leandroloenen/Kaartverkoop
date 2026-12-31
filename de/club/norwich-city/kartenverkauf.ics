@@ -12,16 +12,16 @@ UID:norwich-2027-01-26-lid-0@footballticketscout.com
 DTSTAMP:20260101T000000Z
 DTSTART:20270104T093000Z
 DTEND:20270104T094500Z
-SUMMARY:Kartenverkauf Norwich City – The Rams: Mitglieder – Home Group 
- 1
-DESCRIPTION:Mitglieder – Home Group 1. Norwich City – The Rams (Champio
- nship\, Dienstag 26 Januar 2027 um 21:00). https://footballticketscout.com
- /de/club/norwich-city/
+SUMMARY:Kartenverkauf Norwich City – Derby County: Mitglieder – Home Gr
+ oup 1
+DESCRIPTION:Mitglieder – Home Group 1. Norwich City – Derby County (Cha
+ mpionship\, Dienstag 26 Januar 2027 um 21:00). https://footballticketscout
+ .com/de/club/norwich-city/
 URL:https://footballticketscout.com/de/club/norwich-city/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Kartenverkauf Norwich City – The Rams: Mitglieder – Home Gr
- oup 1
+DESCRIPTION:Kartenverkauf Norwich City – Derby County: Mitglieder – Hom
+ e Group 1
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
@@ -30,14 +30,14 @@ UID:norwich-2027-01-26-seizoen-1@footballticketscout.com
 DTSTAMP:20260101T000000Z
 DTSTART:20270105T093000Z
 DTEND:20270105T094500Z
-SUMMARY:Kartenverkauf Norwich City – The Rams: Dauerkarteninhaber
-DESCRIPTION:Dauerkarteninhaber. Norwich City – The Rams (Championship\, D
- ienstag 26 Januar 2027 um 21:00). https://footballticketscout.com/de/club/
- norwich-city/
+SUMMARY:Kartenverkauf Norwich City – Derby County: Dauerkarteninhaber
+DESCRIPTION:Dauerkarteninhaber. Norwich City – Derby County (Championship
+ \, Dienstag 26 Januar 2027 um 21:00). https://footballticketscout.com/de/c
+ lub/norwich-city/
 URL:https://footballticketscout.com/de/club/norwich-city/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Kartenverkauf Norwich City – The Rams: Dauerkarteninhaber
+DESCRIPTION:Kartenverkauf Norwich City – Derby County: Dauerkarteninhaber
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
@@ -46,14 +46,14 @@ UID:norwich-2027-01-26-vrij-2@footballticketscout.com
 DTSTAMP:20260101T000000Z
 DTSTART:20270106T093000Z
 DTEND:20270106T094500Z
-SUMMARY:Kartenverkauf Norwich City – The Rams: Freier Verkauf
-DESCRIPTION:Freier Verkauf. Norwich City – The Rams (Championship\, Diens
- tag 26 Januar 2027 um 21:00). https://footballticketscout.com/de/club/norw
- ich-city/
+SUMMARY:Kartenverkauf Norwich City – Derby County: Freier Verkauf
+DESCRIPTION:Freier Verkauf. Norwich City – Derby County (Championship\, D
+ ienstag 26 Januar 2027 um 21:00). https://footballticketscout.com/de/club/
+ norwich-city/
 URL:https://footballticketscout.com/de/club/norwich-city/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Kartenverkauf Norwich City – The Rams: Freier Verkauf
+DESCRIPTION:Kartenverkauf Norwich City – Derby County: Freier Verkauf
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
@@ -62,16 +62,16 @@ UID:norwich-2027-01-31-lid-0@footballticketscout.com
 DTSTAMP:20260101T000000Z
 DTSTART:20270104T093000Z
 DTEND:20270104T094500Z
-SUMMARY:Kartenverkauf Norwich City – Robins Travel To Norfolk Later That 
- Week: Mitglieder – Home Group 1
-DESCRIPTION:Mitglieder – Home Group 1. Norwich City – Robins Travel To 
- Norfolk Later That Week (Championship\, Sonntag 31 Januar 2027 um 13:00). 
- https://footballticketscout.com/de/club/norwich-city/
+SUMMARY:Kartenverkauf Norwich City – Bristol City: Mitglieder – Home Gr
+ oup 1
+DESCRIPTION:Mitglieder – Home Group 1. Norwich City – Bristol City (Cha
+ mpionship\, Sonntag 31 Januar 2027 um 13:00). https://footballticketscout.
+ com/de/club/norwich-city/
 URL:https://footballticketscout.com/de/club/norwich-city/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Kartenverkauf Norwich City – Robins Travel To Norfolk Later T
- hat Week: Mitglieder – Home Group 1
+DESCRIPTION:Kartenverkauf Norwich City – Bristol City: Mitglieder – Hom
+ e Group 1
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
@@ -80,16 +80,14 @@ UID:norwich-2027-01-31-seizoen-1@footballticketscout.com
 DTSTAMP:20260101T000000Z
 DTSTART:20270105T093000Z
 DTEND:20270105T094500Z
-SUMMARY:Kartenverkauf Norwich City – Robins Travel To Norfolk Later That 
- Week: Dauerkarteninhaber
-DESCRIPTION:Dauerkarteninhaber. Norwich City – Robins Travel To Norfolk L
- ater That Week (Championship\, Sonntag 31 Januar 2027 um 13:00). https://f
- ootballticketscout.com/de/club/norwich-city/
+SUMMARY:Kartenverkauf Norwich City – Bristol City: Dauerkarteninhaber
+DESCRIPTION:Dauerkarteninhaber. Norwich City – Bristol City (Championship
+ \, Sonntag 31 Januar 2027 um 13:00). https://footballticketscout.com/de/cl
+ ub/norwich-city/
 URL:https://footballticketscout.com/de/club/norwich-city/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Kartenverkauf Norwich City – Robins Travel To Norfolk Later T
- hat Week: Dauerkarteninhaber
+DESCRIPTION:Kartenverkauf Norwich City – Bristol City: Dauerkarteninhaber
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
@@ -98,16 +96,14 @@ UID:norwich-2027-01-31-vrij-2@footballticketscout.com
 DTSTAMP:20260101T000000Z
 DTSTART:20270106T093000Z
 DTEND:20270106T094500Z
-SUMMARY:Kartenverkauf Norwich City – Robins Travel To Norfolk Later That 
- Week: Freier Verkauf
-DESCRIPTION:Freier Verkauf. Norwich City – Robins Travel To Norfolk Later
-  That Week (Championship\, Sonntag 31 Januar 2027 um 13:00). https://footb
- allticketscout.com/de/club/norwich-city/
+SUMMARY:Kartenverkauf Norwich City – Bristol City: Freier Verkauf
+DESCRIPTION:Freier Verkauf. Norwich City – Bristol City (Championship\, S
+ onntag 31 Januar 2027 um 13:00). https://footballticketscout.com/de/club/n
+ orwich-city/
 URL:https://footballticketscout.com/de/club/norwich-city/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Kartenverkauf Norwich City – Robins Travel To Norfolk Later T
- hat Week: Freier Verkauf
+DESCRIPTION:Kartenverkauf Norwich City – Bristol City: Freier Verkauf
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT

@@ -12,14 +12,15 @@ UID:norwich-2027-01-26-lid-0@footballticketscout.com
 DTSTAMP:20260101T000000Z
 DTSTART:20270104T093000Z
 DTEND:20270104T094500Z
-SUMMARY:Ticket sale Norwich City – The Rams: Members – Home Group 1
-DESCRIPTION:Members – Home Group 1. Norwich City – The Rams (Championsh
- ip\, Tuesday 26 January 2027 at 21:00). https://footballticketscout.com/en
- /club/norwich-city/
+SUMMARY:Ticket sale Norwich City – Derby County: Members – Home Group 1
+DESCRIPTION:Members – Home Group 1. Norwich City – Derby County (Champi
+ onship\, Tuesday 26 January 2027 at 21:00). https://footballticketscout.co
+ m/en/club/norwich-city/
 URL:https://footballticketscout.com/en/club/norwich-city/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Ticket sale Norwich City – The Rams: Members – Home Group 1
+DESCRIPTION:Ticket sale Norwich City – Derby County: Members – Home Gro
+ up 1
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
@@ -28,14 +29,15 @@ UID:norwich-2027-01-26-seizoen-1@footballticketscout.com
 DTSTAMP:20260101T000000Z
 DTSTART:20270105T093000Z
 DTEND:20270105T094500Z
-SUMMARY:Ticket sale Norwich City – The Rams: Season ticket holders
-DESCRIPTION:Season ticket holders. Norwich City – The Rams (Championship\
- , Tuesday 26 January 2027 at 21:00). https://footballticketscout.com/en/cl
- ub/norwich-city/
+SUMMARY:Ticket sale Norwich City – Derby County: Season ticket holders
+DESCRIPTION:Season ticket holders. Norwich City – Derby County (Champions
+ hip\, Tuesday 26 January 2027 at 21:00). https://footballticketscout.com/e
+ n/club/norwich-city/
 URL:https://footballticketscout.com/en/club/norwich-city/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Ticket sale Norwich City – The Rams: Season ticket holders
+DESCRIPTION:Ticket sale Norwich City – Derby County: Season ticket holder
+ s
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
@@ -44,14 +46,14 @@ UID:norwich-2027-01-26-vrij-2@footballticketscout.com
 DTSTAMP:20260101T000000Z
 DTSTART:20270106T093000Z
 DTEND:20270106T094500Z
-SUMMARY:Ticket sale Norwich City – The Rams: General sale
-DESCRIPTION:General sale. Norwich City – The Rams (Championship\, Tuesday
-  26 January 2027 at 21:00). https://footballticketscout.com/en/club/norwic
- h-city/
+SUMMARY:Ticket sale Norwich City – Derby County: General sale
+DESCRIPTION:General sale. Norwich City – Derby County (Championship\, Tue
+ sday 26 January 2027 at 21:00). https://footballticketscout.com/en/club/no
+ rwich-city/
 URL:https://footballticketscout.com/en/club/norwich-city/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Ticket sale Norwich City – The Rams: General sale
+DESCRIPTION:Ticket sale Norwich City – Derby County: General sale
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
@@ -60,16 +62,15 @@ UID:norwich-2027-01-31-lid-0@footballticketscout.com
 DTSTAMP:20260101T000000Z
 DTSTART:20270104T093000Z
 DTEND:20270104T094500Z
-SUMMARY:Ticket sale Norwich City – Robins Travel To Norfolk Later That We
- ek: Members – Home Group 1
-DESCRIPTION:Members – Home Group 1. Norwich City – Robins Travel To Nor
- folk Later That Week (Championship\, Sunday 31 January 2027 at 13:00). htt
- ps://footballticketscout.com/en/club/norwich-city/
+SUMMARY:Ticket sale Norwich City – Bristol City: Members – Home Group 1
+DESCRIPTION:Members – Home Group 1. Norwich City – Bristol City (Champi
+ onship\, Sunday 31 January 2027 at 13:00). https://footballticketscout.com
+ /en/club/norwich-city/
 URL:https://footballticketscout.com/en/club/norwich-city/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Ticket sale Norwich City – Robins Travel To Norfolk Later Tha
- t Week: Members – Home Group 1
+DESCRIPTION:Ticket sale Norwich City – Bristol City: Members – Home Gro
+ up 1
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
@@ -78,16 +79,15 @@ UID:norwich-2027-01-31-seizoen-1@footballticketscout.com
 DTSTAMP:20260101T000000Z
 DTSTART:20270105T093000Z
 DTEND:20270105T094500Z
-SUMMARY:Ticket sale Norwich City – Robins Travel To Norfolk Later That We
- ek: Season ticket holders
-DESCRIPTION:Season ticket holders. Norwich City – Robins Travel To Norfol
- k Later That Week (Championship\, Sunday 31 January 2027 at 13:00). https:
- //footballticketscout.com/en/club/norwich-city/
+SUMMARY:Ticket sale Norwich City – Bristol City: Season ticket holders
+DESCRIPTION:Season ticket holders. Norwich City – Bristol City (Champions
+ hip\, Sunday 31 January 2027 at 13:00). https://footballticketscout.com/en
+ /club/norwich-city/
 URL:https://footballticketscout.com/en/club/norwich-city/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Ticket sale Norwich City – Robins Travel To Norfolk Later Tha
- t Week: Season ticket holders
+DESCRIPTION:Ticket sale Norwich City – Bristol City: Season ticket holder
+ s
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
@@ -96,16 +96,14 @@ UID:norwich-2027-01-31-vrij-2@footballticketscout.com
 DTSTAMP:20260101T000000Z
 DTSTART:20270106T093000Z
 DTEND:20270106T094500Z
-SUMMARY:Ticket sale Norwich City – Robins Travel To Norfolk Later That We
- ek: General sale
-DESCRIPTION:General sale. Norwich City – Robins Travel To Norfolk Later T
- hat Week (Championship\, Sunday 31 January 2027 at 13:00). https://footbal
- lticketscout.com/en/club/norwich-city/
+SUMMARY:Ticket sale Norwich City – Bristol City: General sale
+DESCRIPTION:General sale. Norwich City – Bristol City (Championship\, Sun
+ day 31 January 2027 at 13:00). https://footballticketscout.com/en/club/nor
+ wich-city/
 URL:https://footballticketscout.com/en/club/norwich-city/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Ticket sale Norwich City – Robins Travel To Norfolk Later Tha
- t Week: General sale
+DESCRIPTION:Ticket sale Norwich City – Bristol City: General sale
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT

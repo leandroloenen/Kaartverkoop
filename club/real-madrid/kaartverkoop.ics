@@ -8,23 +8,6 @@ X-WR-TIMEZONE:Europe/Amsterdam
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:real-madrid-2027-01-09-lid-1@footballticketscout.com
-DTSTAMP:20260101T000000Z
-DTSTART:20261230T100000Z
-DTEND:20261230T101500Z
-SUMMARY:Kaartverkoop Real Madrid – Levante: Madridistas Platinum/Premium
-DESCRIPTION:Madridistas Platinum/Premium. Real Madrid – Levante (La Liga\
- , zaterdag 9 januari 2027 om 21:00). https://footballticketscout.com/club/
- real-madrid/
-URL:https://footballticketscout.com/club/real-madrid/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Kaartverkoop Real Madrid – Levante: Madridistas Platinum/Prem
- ium
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:real-madrid-2027-01-09-vrij-2@footballticketscout.com
 DTSTAMP:20260101T000000Z
 DTSTART:20270104T080000Z
