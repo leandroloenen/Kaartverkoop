@@ -30,7 +30,7 @@ TICKETWOORD = re.compile(r"ticket|ballot|sale|biglietti|bigliett|vendita|prevend
 
 
 AMBIG = {"manchester", "sheffield", "nottingham", "west", "bristol", "birmingham", "real", "inter", "newcastle", "athletic"}
-UITWEDSTRIJD = re.compile(r"(?:--|-)a-?/?$|[-/](?:away|trip|travel)\b", re.I)
+UITWEDSTRIJD = re.compile(r"(?:--|-)a-?/?$|[-/](?:away|trip|travel)\b|settore-ospiti|tifosi-ospiti|trasferta|allocation|gaestebereich|gaesteblock|auswaerts|-ospiti", re.I)
 DAMES = re.compile(r"\bwomen s\b|\bwomens\b|\bwsl|\bu21\b|\bu18\b|\bu23\b")   # 'women' alleen is te vaag: het menu van sommige clubsites bevat 'Forest Women'
 
 
