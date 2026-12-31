@@ -366,7 +366,8 @@ LFC_TIJD = re.compile(r"(\d{1,2})(?:[.:](\d{2}))?\s*(am|pm)\s+" + DAGEN + r"\s+"
 LFC_INFO = {"guaranteed": "gegarandeerd", "guaranteed sale": "gegarandeerd", "non guaranteed": "niet gegarandeerd", "subject to availability": "afhankelijk van beschikbaarheid",
             "only in the event tickets remain - non guaranteed": "alleen als er kaarten over zijn"}
 LFC_EINDE = ("we advise", "supporters who", "potential", "only supporters", "full/light", "supporters who require")
-LFC_MAP = {"Champions League": ("ticket-info-european-cup-home", "cl"), "EFL Cup": ("league-cup-home", "carabao-cup")}
+LFC_MAP = {"Champions League": ("ticket-info-european-cup-home", "cl"), "EFL Cup": ("league-cup-home", "carabao-cup"),
+           "League Cup": ("league-cup-home", "carabao-cup")}   # tekstclubs3.comp_en maakt van 'Carabao Cup' de naam 'League Cup'; zonder deze regel werd de Carabao-pagina nooit gelezen
 
 
 def _lfc_slug(naam):
