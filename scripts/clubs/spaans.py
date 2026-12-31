@@ -112,7 +112,7 @@ def rijen_voor_tekst(tekst, bron, rijen):
 def _noemt_datum(tekst, aftrap):
     """Staat de wedstrijddag ('10 de enero') in het begin van het bericht?"""
     dag, mnd = int(aftrap[8:10]), int(aftrap[5:7])
-    plat = _plat(tekst[:4000])
+    plat = _plat(tekst)
     return any(re.search(rf"\b{dag}\s+de\s+{naam}\b", plat) for naam, m in MND.items() if m == mnd)
 
 
@@ -131,6 +131,11 @@ def verrijk_club(club, rijen, artikelen):
         if not kandidaten:
             print(f"    info ({club}): bericht {adres} past bij geen enkele wedstrijd zonder verkoopinfo")
             continue
+        # een bericht geldt alleen voor een wedstrijd waarvan de dag in het bericht staat (anders kreeg Valencia-Alavés in de competitie de data van de beker)
+        kandidaten = [w for w in kandidaten if _noemt_datum(tekst, w["aftrap"])]
+        if not kandidaten:
+            print(f"    info ({club}): bericht {adres} noemt de datum van geen enkele wedstrijd met deze tegenstander; niet ingevuld")
+            continue
         if len({frozenset(_tokens(w["tegen"])) for w in kandidaten}) > 1 and not PAKKET.search(tekst[:800]):
             # meer wedstrijden in een bericht: per alinea de wedstrijd bepalen
             blokken = [b for b in re.split(r"\n\s*\n", tekst) if b.strip()]
@@ -146,12 +151,6 @@ def verrijk_club(club, rijen, artikelen):
             if not lijst:
                 print(f"    info ({club}): bericht {adres} noemt meer wedstrijden, maar ik kon de alinea's niet aan een wedstrijd koppelen; niet ingevuld")
         else:
-            if len(kandidaten) > 1:   # dezelfde tegenstander vaker in de lijst (competitie en beker): kies op de datum in het bericht
-                gekozen = [w for w in kandidaten if _noemt_datum(tekst, w["aftrap"])]
-                if not gekozen:
-                    print(f"    LET OP ({club}): {kandidaten[0]['tegen']} staat meerdere keren in de lijst en het bericht noemt geen van de data; niet ingevuld")
-                    continue
-                kandidaten = gekozen
             lijst = [(w, tekst) for w in kandidaten]
         for w, deel in lijst:
             fases = fases_uit_tekst(deel, w["aftrap"])
