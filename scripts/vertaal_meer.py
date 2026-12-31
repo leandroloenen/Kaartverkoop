@@ -266,6 +266,11 @@ ZINNEN.update({
     "Members only; sale in steps based on the number of matches attended.": ("Solo para socios; venta por fases según el número de partidos a los que se ha asistido.", "Nur für Mitglieder; Verkauf in Stufen nach der Zahl der besuchten Spiele."),
 })
 REGELS[0:0] = [
+    (r"^Members with credit balance of (\d+) or more$", r"Socios con saldo de créditos de \1 o más", r"Mitglieder mit einem Guthaben von \1 oder mehr"),
+    (r"^Members with credit balance (\d+) \(not guaranteed\)$", r"Socios con saldo de créditos \1 (no garantizado)", r"Mitglieder mit Guthaben \1 (nicht garantiert)"),
+    (r"^Members with credit balance (\d+) \(subject to availability\)$", r"Socios con saldo de créditos \1 (según disponibilidad)", r"Mitglieder mit Guthaben \1 (nach Verfügbarkeit)"),
+    (r"^Priority Right Holders \(guaranteed\)$", "Titulares de derecho prioritario (garantizado)", "Inhaber von Vorrechten (garantiert)"),
+    (r"^Members \(All Red\)$", "Socios (All Red)", "Mitglieder (All Red)"),
     (r"^Early Lion: members of (\d+)–(\d+) years$", r"Early Lion: socios de \1–\2 años", r"Early Lion: Mitglieder seit \1–\2 Jahren"),
     (r"^Early Lion: members of (\d+)\+ years$", r"Early Lion: socios de \1+ años", r"Early Lion: Mitglieder seit \1+ Jahren"),
     (r"^Members who attended at least (\d+) matches$", r"Socios que han asistido al menos a \1 partidos", r"Mitglieder mit mindestens \1 besuchten Spielen"),
@@ -278,6 +283,7 @@ ZINNEN.update({
     "General sale (registered supporters)": ("Venta general (aficionados registrados)", "Freier Verkauf (registrierte Fans)"),
     "Sold out; check the club's official ticket exchange.": ("Agotado; consulta el intercambio oficial de entradas del club.", "Ausverkauft; schau bei der offiziellen Ticketbörse des Vereins."),
     "No open sale for this match.": ("No hay venta libre para este partido.", "Für dieses Spiel gibt es keinen freien Verkauf."),
+    "Registered season ticket holders and All Red members (only if tickets remain)": ("Abonados y socios All Red registrados (solo si quedan entradas)", "Registrierte Dauerkarteninhaber und All-Red-Mitglieder (nur falls Karten übrig bleiben)"),
     "Season ticket resale": ("Reventa de abonos (cesión)", "Weiterverkauf von Dauerkarten"),
     "Members who also hold a season ticket": ("Socios que también tienen abono", "Mitglieder, die auch eine Dauerkarte haben"),
 })
