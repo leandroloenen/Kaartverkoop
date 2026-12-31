@@ -28,6 +28,7 @@ EXTRA_CLUBS = {
     "bayern": {"naam": "Bayern München", "land": "DE", "mijn": "vrij", "url": "https://tickets.fcbayern.com/internetverkaufanfragen/EventList.aspx"},
     "manutd": {"naam": "Manchester United", "land": "EN", "mijn": "vrij", "url": "https://www.manutd.com/en/tickets-and-hospitality"},
     "athletic": {"naam": "Athletic Club", "land": "ES", "mijn": "vrij", "url": "https://www.athletic-club.eus/entradas"},
+    "rayo-vallecano": {"naam": "Rayo Vallecano", "land": "ES", "mijn": "vrij", "url": "https://www.rayovallecano.es/entradas"},
     # Championship 2026/27: voorlopig alleen met wedstrijdlijst (football-data); verkoopinfo volgt zodra de lezers er zijn.
     "west-ham": {"naam": "West Ham United", "land": "EN", "mijn": "vrij", "url": "https://www.eticketing.co.uk/whufc"},
     "middlesbrough": {"naam": "Middlesbrough", "land": "EN", "mijn": "vrij", "url": "https://www.mfc.co.uk/tickets"},
@@ -61,7 +62,7 @@ STOP = {"fc", "afc", "cf", "sc", "ac", "as", "ss", "us", "rc", "rcd", "ca", "sl"
 # Alleen nodig als de API de club anders noemt dan wij (sleutel = clubsleutel in data.json).
 ALIAS = {"inter": ["internazionale", "fc internazionale milano"], "psg": ["psg", "paris sg"], "lyon": ["lyon", "lyonnais"],
          "newcastle": ["newcastle"], "leeds": ["leeds"], "forest": ["nottingham forest", "nottingham"],
-         "benfica": ["sport lisboa benfica"], "athletic": ["athletic club", "athletic bilbao"], "sporting": ["sporting portugal"], "braga": ["sporting braga"], "nec": ["nec nijmegen"], "az": ["az alkmaar"],
+         "benfica": ["sport lisboa benfica"], "athletic": ["athletic club", "athletic bilbao"], "rayo-vallecano": ["rayo vallecano de madrid", "rayo vallecano"], "sporting": ["sporting portugal"], "braga": ["sporting braga"], "nec": ["nec nijmegen"], "az": ["az alkmaar"],
          "mancity": ["man city"], "tottenham": ["tottenham"], "brighton": ["brighton"], "wolfsburg": ["wolfsburg"],
          "union": ["union berlin"], "bvb": ["borussia dortmund"], "milan": ["milan"]}
 
