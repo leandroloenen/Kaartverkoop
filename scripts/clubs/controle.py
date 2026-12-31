@@ -13,7 +13,8 @@ from . import tekst as t
 
 MAX_MELDINGEN = 12     # niet het hele log vullen als er veel ontbreekt
 MAX_DAGEN = 75
-STOPWOORDEN = {"fc", "sc", "sv", "afc", "the", "united", "city", "town", "club", "de", "van", "ac", "as", "cf", "rc", "real", "sporting", "hotspur", "and", "&", "hove", "albion", "county", "athletic", "rovers", "wanderers"}
+STOPWOORDEN = {"fc", "sc", "sv", "afc", "the", "united", "city", "town", "club", "de", "van", "ac", "as", "cf", "rc", "real", "sporting", "hotspur", "and", "&", "hove", "albion", "county", "athletic", "rovers", "wanderers",
+              "calcio", "cfc", "ssc", "spa", "football", "1913", "1907", "1909", "1899", "1900"}   # 'Parma Calcio 1913': het kenmerkende woord is 'parma', niet 'calcio' (staat in de naam van elke Italiaanse clubsite)
 KLUB_HOST = {"koeln": "fc.de", "frankfurt": "eintracht.de", "leipzig": "rbleipzig.com", "schalke": "schalke04.de",
              "milan": "acmilan.com", "monza": "acmonza.com", "acf-fiorentina": "acffiorentina.com", "roma": "asroma.com", "atalanta": "atalanta.it",
              "como": "comofootball.com", "parma": "parmacalcio1913.com", "venezia": "veneziafc.it", "cagliari": "cagliaricalcio.com",
@@ -31,7 +32,21 @@ TICKETWOORD = re.compile(r"ticket|ballot|sale|biglietti|bigliett|vendita|prevend
 
 AMBIG = {"manchester", "sheffield", "nottingham", "west", "bristol", "birmingham", "real", "inter", "newcastle", "athletic"}
 UITWEDSTRIJD = re.compile(r"(?:--|-)a-?/?$|[-/](?:away|trip|travel)\b|settore-ospiti|tifosi-ospiti|trasferta|allocation|gaestebereich|gaesteblock|auswaerts|-ospiti", re.I)
-DAMES = re.compile(r"\bwomen s\b|\bwomens\b|\bwsl|\bu21\b|\bu18\b|\bu23\b")   # 'women' alleen is te vaag: het menu van sommige clubsites bevat 'Forest Women'
+DAMES = re.compile(r"\bwomen s\b|\bwomens\b|\bwsl|\bu21\b|\bu18\b|\bu23\b|\bserie a women\b|\btre fontane\b")   # 'women' alleen is te vaag: het menu van sommige clubsites bevat 'Forest Women'
+
+
+GASTEN = re.compile(r"tifosi ospiti|settore ospiti|gaestefans|gaestebereich|visiting supporters|away supporters", re.I)
+CLUB_STOP = {"acf", "ac", "us", "fc", "as", "ssc", "sc", "afc", "sv", "cf"}
+
+
+def uit_volgorde(club, woorden, slug):
+    """Italiaanse clubs schrijven 'Thuisclub-Uitclub': staat de eigen clubnaam NA de tegenstander in de slug ('genoa-monza-2627-biglietti' bij Monza), dan is het een uitwedstrijd."""
+    eigen = [x for x in _kaal(club.replace("-", " ")).split() if x not in CLUB_STOP and len(x) > 2]
+    if not eigen or not woorden:
+        return False
+    s = _kaal(slug)
+    p_tegen, p_eigen = s.find(woorden[0]), s.find(eigen[-1])
+    return 0 <= p_tegen < p_eigen
 
 
 def _woorden(tegen):
@@ -110,8 +125,10 @@ def controleer(wedstrijden, vandaag=None):
         # 1) artikelen die we deze run gelezen hebben
         treffer = None
         for _, adres, inhoud in t.GELEZEN:
-            if host not in adres or UITWEDSTRIJD.search(adres.lower()):
+            if host not in adres or UITWEDSTRIJD.search(adres.lower()) or uit_volgorde(w["club"], woorden, adres.rstrip("/").rsplit("/", 1)[-1]):
                 continue
+            if GASTEN.search(inhoud[:1200]):
+                continue   # artikel over de kaarten voor gasten: het is een uitwedstrijd van deze club
             # alleen de titel (begin van de pagina) telt: algemene ticketpagina's noemen alle tegenstanders ergens verderop
             kop = _kaal(adres + " " + inhoud[:300])
             if DAMES.search(_kaal(adres) + " " + _kaal(inhoud[:3500].split("LATEST NEWS")[0])):
@@ -123,7 +140,7 @@ def controleer(wedstrijden, vandaag=None):
         if not treffer:
             gelezen_adressen = {a for _, a, _ in t.GELEZEN}
             for link in sorted(t.GEZIEN_LINKS.get(host, ())):
-                if link in gelezen_adressen or UITWEDSTRIJD.search(link.lower()):
+                if link in gelezen_adressen or UITWEDSTRIJD.search(link.lower()) or uit_volgorde(w["club"], woorden, link.rstrip("/").rsplit("/", 1)[-1]):
                     continue   # al gelezen en beoordeeld, of een uitwedstrijd
                 slug = _kaal(link.rsplit("/", 2)[-2] if link.endswith("/") else link.rsplit("/", 1)[-1])
                 if all(x in slug for x in woorden) and TICKETWOORD.search(slug):
