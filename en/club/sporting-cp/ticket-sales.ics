@@ -7,22 +7,4 @@ X-WR-CALNAME:Ticket sales Sporting CP
 X-WR-TIMEZONE:Europe/Amsterdam
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
-BEGIN:VEVENT
-UID:sporting-2027-01-16-vrij-9@footballticketscout.com
-DTSTAMP:20260101T000000Z
-DTSTART:20261231T110000Z
-DTEND:20261231T111500Z
-SUMMARY:Ticket sale Sporting CP – Cf Estrela Da Amadora: Regular price fo
- r members and supporters
-DESCRIPTION:Regular price for members and supporters. Sporting CP – Cf Es
- trela Da Amadora (Primeira Liga\, Saturday 16 January 2027 at 21:30). http
- s://footballticketscout.com/en/club/sporting-cp/
-URL:https://footballticketscout.com/en/club/sporting-cp/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Ticket sale Sporting CP – Cf Estrela Da Amadora: Regular pric
- e for members and supporters
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
 END:VCALENDAR

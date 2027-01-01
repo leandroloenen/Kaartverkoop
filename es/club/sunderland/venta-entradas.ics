@@ -8,10 +8,114 @@ X-WR-TIMEZONE:Europe/Amsterdam
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:sunderland-2027-01-24-lid-1@footballticketscout.com
+UID:sunderland-2027-01-02-lid-0@footballticketscout.com
 DTSTAMP:20260101T000000Z
-DTSTART:20270104T120000Z
-DTEND:20270104T121500Z
+DTSTART:20271117T150000Z
+DTEND:20271117T151500Z
+SUMMARY:Venta de entradas Sunderland – Hull City: Socios' ballot: applica
+ tions open
+DESCRIPTION:Socios' ballot: applications open. Sunderland – Hull City (Pr
+ emier League\, sábado 2 enero 2027 a las 16:00). https://footballticketsc
+ out.com/es/club/sunderland/
+URL:https://footballticketscout.com/es/club/sunderland/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Venta de entradas Sunderland – Hull City: Socios' ballot: app
+ lications open
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sunderland-2027-01-02-lid-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271120T120000Z
+DTEND:20271120T121500Z
+SUMMARY:Venta de entradas Sunderland – Hull City: Ballot: results and pur
+ chase window open
+DESCRIPTION:Ballot: results and purchase window open. Sunderland – Hull C
+ ity (Premier League\, sábado 2 enero 2027 a las 16:00). https://footballt
+ icketscout.com/es/club/sunderland/
+URL:https://footballticketscout.com/es/club/sunderland/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Venta de entradas Sunderland – Hull City: Ballot: results and
+  purchase window open
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sunderland-2027-01-02-vrij-2@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271124T150000Z
+DTEND:20271124T151500Z
+SUMMARY:Venta de entradas Sunderland – Hull City: Venta general
+DESCRIPTION:Venta general. Sunderland – Hull City (Premier League\, sába
+ do 2 enero 2027 a las 16:00). https://footballticketscout.com/es/club/sund
+ erland/
+URL:https://footballticketscout.com/es/club/sunderland/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Venta de entradas Sunderland – Hull City: Venta general
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sunderland-2027-01-05-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271124T150000Z
+DTEND:20271124T151500Z
+SUMMARY:Venta de entradas Sunderland – Liverpool: Socios' ballot: applica
+ tions open
+DESCRIPTION:Socios' ballot: applications open. Sunderland – Liverpool (Pr
+ emier League\, martes 5 enero 2027 a las 21:15). https://footballticketsco
+ ut.com/es/club/sunderland/
+URL:https://footballticketscout.com/es/club/sunderland/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Venta de entradas Sunderland – Liverpool: Socios' ballot: app
+ lications open
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sunderland-2027-01-05-lid-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271127T120000Z
+DTEND:20271127T121500Z
+SUMMARY:Venta de entradas Sunderland – Liverpool: Ballot: results and pur
+ chase window open
+DESCRIPTION:Ballot: results and purchase window open. Sunderland – Liverp
+ ool (Premier League\, martes 5 enero 2027 a las 21:15). https://footballti
+ cketscout.com/es/club/sunderland/
+URL:https://footballticketscout.com/es/club/sunderland/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Venta de entradas Sunderland – Liverpool: Ballot: results and
+  purchase window open
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sunderland-2027-01-05-vrij-2@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271201T150000Z
+DTEND:20271201T151500Z
+SUMMARY:Venta de entradas Sunderland – Liverpool: Venta general
+DESCRIPTION:Venta general. Sunderland – Liverpool (Premier League\, marte
+ s 5 enero 2027 a las 21:15). https://footballticketscout.com/es/club/sunde
+ rland/
+URL:https://footballticketscout.com/es/club/sunderland/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Venta de entradas Sunderland – Liverpool: Venta general
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sunderland-2027-01-24-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271218T120000Z
+DTEND:20271218T121500Z
 SUMMARY:Venta de entradas Sunderland – Coventry City: Ballot: results and
   purchase window open
 DESCRIPTION:Ballot: results and purchase window open. Sunderland – Covent
@@ -26,10 +130,10 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:sunderland-2027-01-24-vrij-2@footballticketscout.com
+UID:sunderland-2027-01-24-vrij-1@footballticketscout.com
 DTSTAMP:20260101T000000Z
-DTSTART:20270108T150000Z
-DTEND:20270108T151500Z
+DTSTART:20271222T150000Z
+DTEND:20271222T151500Z
 SUMMARY:Venta de entradas Sunderland – Coventry City: Venta general
 DESCRIPTION:Venta general. Sunderland – Coventry City (Premier League\, d
  omingo 24 enero 2027 a las 15:00). https://footballticketscout.com/es/club
@@ -38,6 +142,24 @@ URL:https://footballticketscout.com/es/club/sunderland/
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Venta de entradas Sunderland – Coventry City: Venta general
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sunderland-2027-01-24-lid-2@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271229T150000Z
+DTEND:20271229T151500Z
+SUMMARY:Venta de entradas Sunderland – Coventry City: Socios' ballot: app
+ lications open
+DESCRIPTION:Socios' ballot: applications open. Sunderland – Coventry City
+  (Premier League\, domingo 24 enero 2027 a las 15:00). https://footballtic
+ ketscout.com/es/club/sunderland/
+URL:https://footballticketscout.com/es/club/sunderland/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Venta de entradas Sunderland – Coventry City: Socios' ballot:
+  applications open
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
@@ -88,6 +210,236 @@ URL:https://footballticketscout.com/es/club/sunderland/
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Venta de entradas Sunderland – Aston Villa: Venta general
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sunderland-2027-11-26-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271027T140000Z
+DTEND:20271027T141500Z
+SUMMARY:Venta de entradas Sunderland – Jagiellonia Białystok: Socios' ba
+ llot: applications open
+DESCRIPTION:Socios' ballot: applications open. Sunderland – Jagiellonia B
+ iałystok (Europa League\, viernes 26 noviembre 2027 a las 21:00). https:/
+ /footballticketscout.com/es/club/sunderland/
+URL:https://footballticketscout.com/es/club/sunderland/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Venta de entradas Sunderland – Jagiellonia Białystok: Socios
+ ' ballot: applications open
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sunderland-2027-11-26-seizoen-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271029T090000Z
+DTEND:20271029T091500Z
+SUMMARY:Venta de entradas Sunderland – Jagiellonia Białystok: Abonados: 
+ seat reservation
+DESCRIPTION:Abonados: seat reservation. Sunderland – Jagiellonia Białyst
+ ok (Europa League\, viernes 26 noviembre 2027 a las 21:00). https://footba
+ llticketscout.com/es/club/sunderland/
+URL:https://footballticketscout.com/es/club/sunderland/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Venta de entradas Sunderland – Jagiellonia Białystok: Abonad
+ os: seat reservation
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sunderland-2027-11-26-lid-2@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271103T150000Z
+DTEND:20271103T151500Z
+SUMMARY:Venta de entradas Sunderland – Jagiellonia Białystok: Ballot: re
+ sults and purchase window open
+DESCRIPTION:Ballot: results and purchase window open. Sunderland – Jagiel
+ lonia Białystok (Europa League\, viernes 26 noviembre 2027 a las 21:00). 
+ https://footballticketscout.com/es/club/sunderland/
+URL:https://footballticketscout.com/es/club/sunderland/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Venta de entradas Sunderland – Jagiellonia Białystok: Ballot
+ : results and purchase window open
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sunderland-2027-11-26-vrij-3@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271106T150000Z
+DTEND:20271106T151500Z
+SUMMARY:Venta de entradas Sunderland – Jagiellonia Białystok: Venta gene
+ ral
+DESCRIPTION:Venta general. Sunderland – Jagiellonia Białystok (Europa Le
+ ague\, viernes 26 noviembre 2027 a las 21:00). https://footballticketscout
+ .com/es/club/sunderland/
+URL:https://footballticketscout.com/es/club/sunderland/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Venta de entradas Sunderland – Jagiellonia Białystok: Venta 
+ general
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sunderland-2027-11-29-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271027T140000Z
+DTEND:20271027T141500Z
+SUMMARY:Venta de entradas Sunderland – Tottenham Hotspur: Socios' ballot:
+  applications open
+DESCRIPTION:Socios' ballot: applications open. Sunderland – Tottenham Hot
+ spur (Premier League\, lunes 29 noviembre 2027 a las 15:05). https://footb
+ allticketscout.com/es/club/sunderland/
+URL:https://footballticketscout.com/es/club/sunderland/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Venta de entradas Sunderland – Tottenham Hotspur: Socios' bal
+ lot: applications open
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sunderland-2027-11-29-lid-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271103T150000Z
+DTEND:20271103T151500Z
+SUMMARY:Venta de entradas Sunderland – Tottenham Hotspur: Ballot: results
+  and purchase window open
+DESCRIPTION:Ballot: results and purchase window open. Sunderland – Totten
+ ham Hotspur (Premier League\, lunes 29 noviembre 2027 a las 15:05). https:
+ //footballticketscout.com/es/club/sunderland/
+URL:https://footballticketscout.com/es/club/sunderland/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Venta de entradas Sunderland – Tottenham Hotspur: Ballot: res
+ ults and purchase window open
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sunderland-2027-11-29-vrij-2@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271106T150000Z
+DTEND:20271106T151500Z
+SUMMARY:Venta de entradas Sunderland – Tottenham Hotspur: Venta general
+DESCRIPTION:Venta general. Sunderland – Tottenham Hotspur (Premier League
+ \, lunes 29 noviembre 2027 a las 15:05). https://footballticketscout.com/e
+ s/club/sunderland/
+URL:https://footballticketscout.com/es/club/sunderland/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Venta de entradas Sunderland – Tottenham Hotspur: Venta gener
+ al
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sunderland-2027-12-13-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271110T150000Z
+DTEND:20271110T151500Z
+SUMMARY:Venta de entradas Sunderland – Nottingham Forest: Socios' ballot:
+  applications open
+DESCRIPTION:Socios' ballot: applications open. Sunderland – Nottingham Fo
+ rest (Premier League\, lunes 13 diciembre 2027 a las 15:00). https://footb
+ allticketscout.com/es/club/sunderland/
+URL:https://footballticketscout.com/es/club/sunderland/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Venta de entradas Sunderland – Nottingham Forest: Socios' bal
+ lot: applications open
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sunderland-2027-12-13-lid-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271113T120000Z
+DTEND:20271113T121500Z
+SUMMARY:Venta de entradas Sunderland – Nottingham Forest: Ballot: results
+  and purchase window open
+DESCRIPTION:Ballot: results and purchase window open. Sunderland – Nottin
+ gham Forest (Premier League\, lunes 13 diciembre 2027 a las 15:00). https:
+ //footballticketscout.com/es/club/sunderland/
+URL:https://footballticketscout.com/es/club/sunderland/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Venta de entradas Sunderland – Nottingham Forest: Ballot: res
+ ults and purchase window open
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sunderland-2027-12-13-vrij-2@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271117T150000Z
+DTEND:20271117T151500Z
+SUMMARY:Venta de entradas Sunderland – Nottingham Forest: Venta general
+DESCRIPTION:Venta general. Sunderland – Nottingham Forest (Premier League
+ \, lunes 13 diciembre 2027 a las 15:00). https://footballticketscout.com/e
+ s/club/sunderland/
+URL:https://footballticketscout.com/es/club/sunderland/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Venta de entradas Sunderland – Nottingham Forest: Venta gener
+ al
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sunderland-2027-12-20-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271117T150000Z
+DTEND:20271117T151500Z
+SUMMARY:Venta de entradas Sunderland – Crystal Palace: Socios' ballot: ap
+ plications open
+DESCRIPTION:Socios' ballot: applications open. Sunderland – Crystal Palac
+ e (Premier League\, lunes 20 diciembre 2027 a las 15:00). https://football
+ ticketscout.com/es/club/sunderland/
+URL:https://footballticketscout.com/es/club/sunderland/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Venta de entradas Sunderland – Crystal Palace: Socios' ballot
+ : applications open
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sunderland-2027-12-20-lid-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271120T120000Z
+DTEND:20271120T121500Z
+SUMMARY:Venta de entradas Sunderland – Crystal Palace: Ballot: results an
+ d purchase window open
+DESCRIPTION:Ballot: results and purchase window open. Sunderland – Crysta
+ l Palace (Premier League\, lunes 20 diciembre 2027 a las 15:00). https://f
+ ootballticketscout.com/es/club/sunderland/
+URL:https://footballticketscout.com/es/club/sunderland/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Venta de entradas Sunderland – Crystal Palace: Ballot: result
+ s and purchase window open
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sunderland-2027-12-20-vrij-2@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271124T150000Z
+DTEND:20271124T151500Z
+SUMMARY:Venta de entradas Sunderland – Crystal Palace: Venta general
+DESCRIPTION:Venta general. Sunderland – Crystal Palace (Premier League\, 
+ lunes 20 diciembre 2027 a las 15:00). https://footballticketscout.com/es/c
+ lub/sunderland/
+URL:https://footballticketscout.com/es/club/sunderland/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Venta de entradas Sunderland – Crystal Palace: Venta general
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT

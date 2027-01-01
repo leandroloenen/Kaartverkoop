@@ -7,4 +7,36 @@ X-WR-CALNAME:Ticket sales Bristol City
 X-WR-TIMEZONE:Europe/Amsterdam
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:bristol-city-2027-01-23-vrij-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271123T100000Z
+DTEND:20271123T101500Z
+SUMMARY:Ticket sale Bristol City – Bolton Wanderers: General sale
+DESCRIPTION:General sale. Bristol City – Bolton Wanderers (Championship\,
+  Saturday 23 January 2027 at 16:00). https://footballticketscout.com/en/cl
+ ub/bristol-city/
+URL:https://footballticketscout.com/en/club/bristol-city/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ticket sale Bristol City – Bolton Wanderers: General sale
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bristol-city-2027-02-05-vrij-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271123T100000Z
+DTEND:20271123T101500Z
+SUMMARY:Ticket sale Bristol City – Middlesbrough: General sale
+DESCRIPTION:General sale. Bristol City – Middlesbrough (Championship\, Fr
+ iday 5 February 2027 at 21:00). https://footballticketscout.com/en/club/br
+ istol-city/
+URL:https://footballticketscout.com/en/club/bristol-city/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ticket sale Bristol City – Middlesbrough: General sale
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
 END:VCALENDAR

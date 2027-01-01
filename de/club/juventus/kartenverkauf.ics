@@ -7,4 +7,117 @@ X-WR-CALNAME:Kartenverkauf Juventus
 X-WR-TIMEZONE:Europe/Amsterdam
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:juventus-2027-01-06-clubkaart-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271124T150000Z
+DTEND:20271124T151500Z
+SUMMARY:Kartenverkauf Juventus – Torino: Juventus Card
+DESCRIPTION:Juventus Card. Juventus – Torino (Serie A\, Mittwoch 6 Januar
+  2027 um 11:30). https://footballticketscout.com/de/club/juventus/
+URL:https://footballticketscout.com/de/club/juventus/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kartenverkauf Juventus – Torino: Juventus Card
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:juventus-2027-01-06-vrij-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271209T110000Z
+DTEND:20271209T111500Z
+SUMMARY:Kartenverkauf Juventus – Torino: Freier Verkauf
+DESCRIPTION:Freier Verkauf. Juventus – Torino (Serie A\, Mittwoch 6 Janua
+ r 2027 um 11:30). https://footballticketscout.com/de/club/juventus/
+URL:https://footballticketscout.com/de/club/juventus/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kartenverkauf Juventus – Torino: Freier Verkauf
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:juventus-2027-01-17-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271130T140000Z
+DTEND:20271130T141500Z
+SUMMARY:Kartenverkauf Juventus – Genoa: Mitglied (J1897 / Black&White)
+DESCRIPTION:Mitglied (J1897 / Black&White). Juventus – Genoa (Serie A\, S
+ onntag 17 Januar 2027 um 19:45). https://footballticketscout.com/de/club/j
+ uventus/
+URL:https://footballticketscout.com/de/club/juventus/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kartenverkauf Juventus – Genoa: Mitglied (J1897 / Black&White
+ )
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:juventus-2027-01-17-vrij-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271204T140000Z
+DTEND:20271204T141500Z
+SUMMARY:Kartenverkauf Juventus – Genoa: Freier Verkauf
+DESCRIPTION:Freier Verkauf. Juventus – Genoa (Serie A\, Sonntag 17 Januar
+  2027 um 19:45). https://footballticketscout.com/de/club/juventus/
+URL:https://footballticketscout.com/de/club/juventus/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kartenverkauf Juventus – Genoa: Freier Verkauf
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:juventus-2027-01-24-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271130T140000Z
+DTEND:20271130T141500Z
+SUMMARY:Kartenverkauf Juventus – Cagliari: Mitglied (J1897 / Black&White)
+DESCRIPTION:Mitglied (J1897 / Black&White). Juventus – Cagliari (Serie A\
+ , Sonntag 24 Januar 2027 um 19:45). https://footballticketscout.com/de/clu
+ b/juventus/
+URL:https://footballticketscout.com/de/club/juventus/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kartenverkauf Juventus – Cagliari: Mitglied (J1897 / Black&Wh
+ ite)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:juventus-2027-01-28-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270928T130000Z
+DTEND:20270928T131500Z
+SUMMARY:Kartenverkauf Juventus – Real Sociedad: Mitglied (J1897 / Black&W
+ hite)
+DESCRIPTION:Mitglied (J1897 / Black&White). Juventus – Real Sociedad (Eur
+ opa League\, Donnerstag 28 Januar 2027 um 20:00). https://footballticketsc
+ out.com/de/club/juventus/
+URL:https://footballticketscout.com/de/club/juventus/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kartenverkauf Juventus – Real Sociedad: Mitglied (J1897 / Bla
+ ck&White)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:juventus-2027-01-28-vrij-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271001T130000Z
+DTEND:20271001T131500Z
+SUMMARY:Kartenverkauf Juventus – Real Sociedad: Freier Verkauf
+DESCRIPTION:Freier Verkauf. Juventus – Real Sociedad (Europa League\, Don
+ nerstag 28 Januar 2027 um 20:00). https://footballticketscout.com/de/club/
+ juventus/
+URL:https://footballticketscout.com/de/club/juventus/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kartenverkauf Juventus – Real Sociedad: Freier Verkauf
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
 END:VCALENDAR

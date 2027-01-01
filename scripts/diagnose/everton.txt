@@ -1,0 +1,30 @@
+ADRES: https://www.evertonfc.com/tickets/on-sale-dates
+
+We value your privacy
+
+We and our 1043 partners use cookies and other tracking technologies to improve your experience on our website. We may store and/or access information on a device and process personal data, such as your IP address and browsing data, for personalised advertising and content, advertising and content measurement, audience research and services development. Additionally, we may utilize precise geolocation data and identification through device scanning.
+
+Please note that your choices will apply only to this website. Once you give consent, a floating button will appear at the bottom of your screen, allowing you to change or withdraw your consent at any time. We respect your choices and are committed to providing you with a transparent and secure browsing experience.
+
+Customise
+Reject All
+Accept All
+Powered by
+----- NETWERKDIAGNOSE -----
+hoofdpagina: 200 https://www.evertonfc.com/tickets/on-sale-dates server=AmazonS3 cf-ray=nee inhoud=text/html
+eindadres: https://www.evertonfc.com/tickets/on-sale-dates
+titel: Everton Football Club
+lengte html: 252672 tekens; frames: 4
+xhr/fetch: 200 GET https://cdn-cookieyes.com/common/iab-gvl-v3.json (application/json)
+xhr/fetch: 200 GET https://cdn-cookieyes.com/client_data/a9a3dca2f4b62d2e24af06e61eefbbe8/kHNT20Tf.json (application/json)
+xhr/fetch: 200 GET https://cdn-cookieyes.com/client_data/a9a3dca2f4b62d2e24af06e61eefbbe8/config/0NwRGzoA.json (application/json)
+xhr/fetch: 200 GET https://cdn-cookieyes.com/client_data/a9a3dca2f4b62d2e24af06e61eefbbe8/translations/z6SE5FRx.json (application/json)
+xhr/fetch: 200 GET https://cdn-cookieyes.com/client_data/a9a3dca2f4b62d2e24af06e61eefbbe8/audit-table/kCHcYfw4.json (application/json)
+xhr/fetch: 200 GET https://ip.veritonicmetrics.com/ (application/json)
+xhr/fetch: 200 POST https://www.google.com/ccm/collect?rcb=1&frm=0&apvc=1&ae=g&auid=1772135071.1798811037&dt=Everton%20Football%20Club&en=page_view&dl=https%3A% (-)
+xhr/fetch: 204 POST https://ad.doubleclick.net/ccm/s/collect?auid=1772135071.1798811037&gtm=45He6cg1v811703463za200zd811703463xeaxf1&fmt=8 (-)
+xhr/fetch: 200 GET https://pixels.spotify.com/v1/config/f8b5d9c9786d4cbf849e12f102e4dc0f (application/json)
+xhr/fetch: 200 POST https://pixels.spotify.com/v1/ingest (application/json)
+xhr/fetch: 200 POST https://atr-eu.veritonicmetrics.com/ (application/json)
+xhr/fetch: 200 POST https://m.stripe.com/6 (application/json;charset=utf-8)
+begin html: <!DOCTYPE html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Everton Football Club</title><link rel="preconnect" href="https://images.gc.evertonfcservices.co.uk"><script id="spdt-capture" async="" src="https://pixel.byspotify.com/ping.min.js"></script><script defer="" async="" src="https://widgets.touch.global/sdk/index.js"></script><script id="vpr-capture" async="" src="https://cdn.veritonic.com/static/vpr-eu.min.js"></script><scrip

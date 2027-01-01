@@ -7,4 +7,20 @@ X-WR-CALNAME:Kaartverkoop Middlesbrough
 X-WR-TIMEZONE:Europe/Amsterdam
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:middlesbrough-2027-01-01-vrij-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271217T100000Z
+DTEND:20271217T101500Z
+SUMMARY:Kaartverkoop Middlesbrough – Preston North End: Vrije verkoop
+DESCRIPTION:Vrije verkoop. Middlesbrough – Preston North End (Championshi
+ p\, vrijdag 1 januari 2027 om 16:00). https://footballticketscout.com/club
+ /middlesbrough/
+URL:https://footballticketscout.com/club/middlesbrough/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop Middlesbrough – Preston North End: Vrije verkoop
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
 END:VCALENDAR

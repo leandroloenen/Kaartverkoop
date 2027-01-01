@@ -434,7 +434,7 @@
   "aftrap": "2027-01-01T16:00",
   "stadion": "St Andrew's",
   "stad": "Birmingham",
-  "status": "La venta ha empezado",
+  "status": "La venta empieza el l|2027-11-30T15:00:00+01:00martes 30 noviembre 2027 a las 15:00",
   "waarom": [
    "Disponible sin ser socio (venta general).",
    "Se juega en St Andrew's (Birmingham)."
@@ -461,7 +461,7 @@
   "aftrap": "2027-01-01T16:00",
   "stadion": "Riverside Stadium",
   "stad": "Middlesbrough",
-  "status": "La venta ha empezado",
+  "status": "La venta empieza el l|2027-12-17T11:00:00+01:00viernes 17 diciembre 2027 a las 11:00",
   "waarom": [
    "Disponible sin ser socio (venta general).",
    "Se juega en Riverside Stadium (Middlesbrough)."
@@ -515,7 +515,7 @@
   "aftrap": "2027-01-01T21:00",
   "stadion": "Elland Road",
   "stad": "Leeds",
-  "status": "La venta ha empezado",
+  "status": "La venta empieza el l|2027-12-07T14:00:00+01:00martes 7 diciembre 2027 a las 14:00",
   "waarom": [
    "Se juega en Elland Road (Leeds)."
   ]
@@ -610,7 +610,7 @@
   "status": "Entradas a la venta",
   "waarom": [
    "Derbi de la ciudad: los dos clubes son de Londres.",
-   "Se puede combinar con Millwall - Wolverhampton Wanderers en Londres el viernes 1 enero.",
+   "Se puede combinar con Chelsea - Newcastle United en Londres el domingo 3 enero.",
    "Se juega en Gtech Community Stadium (Londres)."
   ]
  },
@@ -635,7 +635,7 @@
   "aftrap": "2027-01-02T16:00",
   "stadion": "City Ground",
   "stad": "Nottingham",
-  "status": "La venta ha empezado",
+  "status": "La venta empieza el l|2027-11-30T11:00:00+01:00martes 30 noviembre 2027 a las 11:00",
   "waarom": [
    "Se juega en City Ground (Nottingham)."
   ]
@@ -648,7 +648,7 @@
   "aftrap": "2027-01-02T16:00",
   "stadion": "Stadium of Light",
   "stad": "Sunderland",
-  "status": "La venta ha empezado",
+  "status": "La venta empieza el l|2027-11-17T16:00:00+01:00miércoles 17 noviembre 2027 a las 16:00",
   "waarom": [
    "Disponible sin ser socio (venta general).",
    "Se juega en Stadium of Light (Sunderland)."
@@ -664,7 +664,7 @@
   "stad": "Londres",
   "status": "Información de venta próximamente",
   "waarom": [
-   "Se puede combinar con Millwall - Wolverhampton Wanderers en Londres el viernes 1 enero.",
+   "Se puede combinar con Chelsea - Newcastle United en Londres el domingo 3 enero.",
    "Se juega en Emirates Stadium (Londres)."
   ]
  },
@@ -689,7 +689,7 @@
   "aftrap": "2027-01-02T18:30",
   "stadion": "Vitality Stadium",
   "stad": "Bournemouth",
-  "status": "La venta ha empezado",
+  "status": "La venta empieza el l|2027-11-24T11:00:00+01:00miércoles 24 noviembre 2027 a las 11:00",
   "waarom": [
    "Se juega en Vitality Stadium (Bournemouth)."
   ]

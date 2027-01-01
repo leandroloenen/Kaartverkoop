@@ -43,4 +43,40 @@ DESCRIPTION:Kartenverkauf Newcastle United – Brighton & Hove Albion: Mags
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
+BEGIN:VEVENT
+UID:newcastle-2027-12-26-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271130T100000Z
+DTEND:20271130T101500Z
+SUMMARY:Kartenverkauf Newcastle United – Manchester City: Mags Mitglied s
+ ale
+DESCRIPTION:Mags Mitglied sale. Newcastle United – Manchester City (Premi
+ er League\, Sonntag 26 Dezember 2027 um 21:00). https://footballticketscou
+ t.com/de/club/newcastle-united/
+URL:https://footballticketscout.com/de/club/newcastle-united/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kartenverkauf Newcastle United – Manchester City: Mags Mitgli
+ ed sale
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:newcastle-2027-12-30-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271207T100000Z
+DTEND:20271207T101500Z
+SUMMARY:Kartenverkauf Newcastle United – Nottingham Forest: Mags Mitglied
+  sale
+DESCRIPTION:Mags Mitglied sale. Newcastle United – Nottingham Forest (Pre
+ mier League\, Donnerstag 30 Dezember 2027 um 20:30). https://footballticke
+ tscout.com/de/club/newcastle-united/
+URL:https://footballticketscout.com/de/club/newcastle-united/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kartenverkauf Newcastle United – Nottingham Forest: Mags Mitg
+ lied sale
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
 END:VCALENDAR

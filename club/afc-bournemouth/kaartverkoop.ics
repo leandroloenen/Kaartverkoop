@@ -7,4 +7,217 @@ X-WR-CALNAME:Kaartverkoop AFC Bournemouth
 X-WR-TIMEZONE:Europe/Amsterdam
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:bournemouth-2027-01-02-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271124T100000Z
+DTEND:20271124T101500Z
+SUMMARY:Kaartverkoop AFC Bournemouth – Aston Villa: Leden met 28+ thuispu
+ nten
+DESCRIPTION:Leden met 28+ thuispunten. AFC Bournemouth – Aston Villa (Pre
+ mier League\, zaterdag 2 januari 2027 om 18:30). https://footballticketsco
+ ut.com/club/afc-bournemouth/
+URL:https://footballticketscout.com/club/afc-bournemouth/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop AFC Bournemouth – Aston Villa: Leden met 28+ thu
+ ispunten
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bournemouth-2027-01-02-lid-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271126T100000Z
+DTEND:20271126T101500Z
+SUMMARY:Kaartverkoop AFC Bournemouth – Aston Villa: Leden met 22+ thuispu
+ nten
+DESCRIPTION:Leden met 22+ thuispunten. AFC Bournemouth – Aston Villa (Pre
+ mier League\, zaterdag 2 januari 2027 om 18:30). https://footballticketsco
+ ut.com/club/afc-bournemouth/
+URL:https://footballticketscout.com/club/afc-bournemouth/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop AFC Bournemouth – Aston Villa: Leden met 22+ thu
+ ispunten
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bournemouth-2027-01-02-lid-2@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271129T100000Z
+DTEND:20271129T101500Z
+SUMMARY:Kaartverkoop AFC Bournemouth – Aston Villa: Leden met 16+ thuispu
+ nten
+DESCRIPTION:Leden met 16+ thuispunten. AFC Bournemouth – Aston Villa (Pre
+ mier League\, zaterdag 2 januari 2027 om 18:30). https://footballticketsco
+ ut.com/club/afc-bournemouth/
+URL:https://footballticketscout.com/club/afc-bournemouth/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop AFC Bournemouth – Aston Villa: Leden met 16+ thu
+ ispunten
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bournemouth-2027-01-02-lid-3@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271201T100000Z
+DTEND:20271201T101500Z
+SUMMARY:Kaartverkoop AFC Bournemouth – Aston Villa: Leden met Cherry Tues
+ day (1+ thuispunten)
+DESCRIPTION:Leden met Cherry Tuesday (1+ thuispunten). AFC Bournemouth – 
+ Aston Villa (Premier League\, zaterdag 2 januari 2027 om 18:30). https://f
+ ootballticketscout.com/club/afc-bournemouth/
+URL:https://footballticketscout.com/club/afc-bournemouth/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop AFC Bournemouth – Aston Villa: Leden met Cherry 
+ Tuesday (1+ thuispunten)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bournemouth-2027-01-17-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271208T100000Z
+DTEND:20271208T101500Z
+SUMMARY:Kaartverkoop AFC Bournemouth – Ipswich Town: Leden met 29+ thuisp
+ unten
+DESCRIPTION:Leden met 29+ thuispunten. AFC Bournemouth – Ipswich Town (Pr
+ emier League\, zondag 17 januari 2027 om 15:00). https://footballticketsco
+ ut.com/club/afc-bournemouth/
+URL:https://footballticketscout.com/club/afc-bournemouth/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop AFC Bournemouth – Ipswich Town: Leden met 29+ th
+ uispunten
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bournemouth-2027-01-17-lid-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271210T100000Z
+DTEND:20271210T101500Z
+SUMMARY:Kaartverkoop AFC Bournemouth – Ipswich Town: Leden met 23+ thuisp
+ unten
+DESCRIPTION:Leden met 23+ thuispunten. AFC Bournemouth – Ipswich Town (Pr
+ emier League\, zondag 17 januari 2027 om 15:00). https://footballticketsco
+ ut.com/club/afc-bournemouth/
+URL:https://footballticketscout.com/club/afc-bournemouth/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop AFC Bournemouth – Ipswich Town: Leden met 23+ th
+ uispunten
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bournemouth-2027-01-17-lid-2@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271213T100000Z
+DTEND:20271213T101500Z
+SUMMARY:Kaartverkoop AFC Bournemouth – Ipswich Town: Leden met 17+ thuisp
+ unten
+DESCRIPTION:Leden met 17+ thuispunten. AFC Bournemouth – Ipswich Town (Pr
+ emier League\, zondag 17 januari 2027 om 15:00). https://footballticketsco
+ ut.com/club/afc-bournemouth/
+URL:https://footballticketscout.com/club/afc-bournemouth/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop AFC Bournemouth – Ipswich Town: Leden met 17+ th
+ uispunten
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bournemouth-2027-01-17-lid-3@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271215T100000Z
+DTEND:20271215T101500Z
+SUMMARY:Kaartverkoop AFC Bournemouth – Ipswich Town: Leden met Cherry Tue
+ sday (1+ thuispunten)
+DESCRIPTION:Leden met Cherry Tuesday (1+ thuispunten). AFC Bournemouth – 
+ Ipswich Town (Premier League\, zondag 17 januari 2027 om 15:00). https://f
+ ootballticketscout.com/club/afc-bournemouth/
+URL:https://footballticketscout.com/club/afc-bournemouth/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop AFC Bournemouth – Ipswich Town: Leden met Cherry
+  Tuesday (1+ thuispunten)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bournemouth-2027-01-31-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271222T100000Z
+DTEND:20271222T101500Z
+SUMMARY:Kaartverkoop AFC Bournemouth – Fulham: Leden met 30+ thuispunten
+DESCRIPTION:Leden met 30+ thuispunten. AFC Bournemouth – Fulham (Premier 
+ League\, zondag 31 januari 2027 om 15:00). https://footballticketscout.com
+ /club/afc-bournemouth/
+URL:https://footballticketscout.com/club/afc-bournemouth/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop AFC Bournemouth – Fulham: Leden met 30+ thuispun
+ ten
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bournemouth-2027-01-31-lid-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271224T100000Z
+DTEND:20271224T101500Z
+SUMMARY:Kaartverkoop AFC Bournemouth – Fulham: Leden met 24+ thuispunten
+DESCRIPTION:Leden met 24+ thuispunten. AFC Bournemouth – Fulham (Premier 
+ League\, zondag 31 januari 2027 om 15:00). https://footballticketscout.com
+ /club/afc-bournemouth/
+URL:https://footballticketscout.com/club/afc-bournemouth/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop AFC Bournemouth – Fulham: Leden met 24+ thuispun
+ ten
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bournemouth-2027-01-31-lid-2@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271227T100000Z
+DTEND:20271227T101500Z
+SUMMARY:Kaartverkoop AFC Bournemouth – Fulham: Leden met 18+ thuispunten
+DESCRIPTION:Leden met 18+ thuispunten. AFC Bournemouth – Fulham (Premier 
+ League\, zondag 31 januari 2027 om 15:00). https://footballticketscout.com
+ /club/afc-bournemouth/
+URL:https://footballticketscout.com/club/afc-bournemouth/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop AFC Bournemouth – Fulham: Leden met 18+ thuispun
+ ten
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bournemouth-2027-01-31-lid-3@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271229T100000Z
+DTEND:20271229T101500Z
+SUMMARY:Kaartverkoop AFC Bournemouth – Fulham: Leden met Cherry Tuesday (
+ 1+ thuispunten)
+DESCRIPTION:Leden met Cherry Tuesday (1+ thuispunten). AFC Bournemouth – 
+ Fulham (Premier League\, zondag 31 januari 2027 om 15:00). https://footbal
+ lticketscout.com/club/afc-bournemouth/
+URL:https://footballticketscout.com/club/afc-bournemouth/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop AFC Bournemouth – Fulham: Leden met Cherry Tuesd
+ ay (1+ thuispunten)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
 END:VCALENDAR

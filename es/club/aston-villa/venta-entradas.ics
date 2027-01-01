@@ -8,7 +8,25 @@ X-WR-TIMEZONE:Europe/Amsterdam
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:aston-villa-2027-01-19-vrij-2@footballticketscout.com
+UID:aston-villa-2027-01-16-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271221T093000Z
+DTEND:20271221T094500Z
+SUMMARY:Venta de entradas Aston Villa – Manchester United: Socios (adults
+  and juniors)
+DESCRIPTION:Socios (adults and juniors). Aston Villa – Manchester United 
+ (Premier League\, sábado 16 enero 2027 a las 18:30). https://footballtick
+ etscout.com/es/club/aston-villa/
+URL:https://footballticketscout.com/es/club/aston-villa/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Venta de entradas Aston Villa – Manchester United: Socios (ad
+ ults and juniors)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:aston-villa-2027-01-19-vrij-0@footballticketscout.com
 DTSTAMP:20260101T000000Z
 DTSTART:20270104T093000Z
 DTEND:20270104T094500Z
@@ -21,6 +39,74 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Venta de entradas Aston Villa – Borussia Dortmund: Venta gene
  ral
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:aston-villa-2027-01-19-seizoen-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271221T093000Z
+DTEND:20271221T094500Z
+SUMMARY:Venta de entradas Aston Villa – Borussia Dortmund: Abonados
+DESCRIPTION:Abonados. Aston Villa – Borussia Dortmund (Champions League\,
+  martes 19 enero 2027 a las 21:00). https://footballticketscout.com/es/clu
+ b/aston-villa/
+URL:https://footballticketscout.com/es/club/aston-villa/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Venta de entradas Aston Villa – Borussia Dortmund: Abonados
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:aston-villa-2027-01-19-lid-2@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271224T093000Z
+DTEND:20271224T094500Z
+SUMMARY:Venta de entradas Aston Villa – Borussia Dortmund: Socios (adults
+  and juniors)
+DESCRIPTION:Socios (adults and juniors). Aston Villa – Borussia Dortmund 
+ (Champions League\, martes 19 enero 2027 a las 21:00). https://footballtic
+ ketscout.com/es/club/aston-villa/
+URL:https://footballticketscout.com/es/club/aston-villa/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Venta de entradas Aston Villa – Borussia Dortmund: Socios (ad
+ ults and juniors)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:aston-villa-2027-01-30-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270104T093000Z
+DTEND:20270104T094500Z
+SUMMARY:Venta de entradas Aston Villa – Ipswich Town: Socios (adults and 
+ juniors)
+DESCRIPTION:Socios (adults and juniors). Aston Villa – Ipswich Town (Prem
+ ier League\, sábado 30 enero 2027 a las 16:00). https://footballticketsco
+ ut.com/es/club/aston-villa/
+URL:https://footballticketscout.com/es/club/aston-villa/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Venta de entradas Aston Villa – Ipswich Town: Socios (adults 
+ and juniors)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:aston-villa-2027-01-30-vrij-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270118T093000Z
+DTEND:20270118T094500Z
+SUMMARY:Venta de entradas Aston Villa – Ipswich Town: Venta general
+DESCRIPTION:Venta general. Aston Villa – Ipswich Town (Premier League\, s
+ ábado 30 enero 2027 a las 16:00). https://footballticketscout.com/es/club
+ /aston-villa/
+URL:https://footballticketscout.com/es/club/aston-villa/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Venta de entradas Aston Villa – Ipswich Town: Venta general
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT

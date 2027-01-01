@@ -7,4 +7,94 @@ X-WR-CALNAME:Ticket sales Liverpool
 X-WR-TIMEZONE:Europe/Amsterdam
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:liverpool-2027-01-13-seizoen-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270105T130000Z
+DTEND:20270105T131500Z
+SUMMARY:Ticket sale Liverpool – Crystal Palace: Priority Right Holders (g
+ uaranteed)
+DESCRIPTION:Priority Right Holders (guaranteed). Liverpool – Crystal Pala
+ ce (League Cup\, Wednesday 13 January 2027 at 21:00). https://footballtick
+ etscout.com/en/club/liverpool/
+URL:https://footballticketscout.com/en/club/liverpool/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ticket sale Liverpool – Crystal Palace: Priority Right Holder
+ s (guaranteed)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:liverpool-2027-01-13-lid-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270105T150000Z
+DTEND:20270105T151500Z
+SUMMARY:Ticket sale Liverpool – Crystal Palace: Members with credit balan
+ ce 2 (not guaranteed)
+DESCRIPTION:Members with credit balance 2 (not guaranteed). Liverpool – C
+ rystal Palace (League Cup\, Wednesday 13 January 2027 at 21:00). https://f
+ ootballticketscout.com/en/club/liverpool/
+URL:https://footballticketscout.com/en/club/liverpool/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ticket sale Liverpool – Crystal Palace: Members with credit b
+ alance 2 (not guaranteed)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:liverpool-2027-01-13-lid-2@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270106T081500Z
+DTEND:20270106T083000Z
+SUMMARY:Ticket sale Liverpool – Crystal Palace: Members with credit balan
+ ce 1 (subject to availability)
+DESCRIPTION:Members with credit balance 1 (subject to availability). Liverp
+ ool – Crystal Palace (League Cup\, Wednesday 13 January 2027 at 21:00). 
+ https://footballticketscout.com/en/club/liverpool/
+URL:https://footballticketscout.com/en/club/liverpool/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ticket sale Liverpool – Crystal Palace: Members with credit b
+ alance 1 (subject to availability)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:liverpool-2027-01-13-lid-3@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270107T110000Z
+DTEND:20270107T111500Z
+SUMMARY:Ticket sale Liverpool – Crystal Palace: Registered season ticket 
+ holders and All Red members (only if tickets remain)
+DESCRIPTION:Registered season ticket holders and All Red members (only if t
+ ickets remain). Liverpool – Crystal Palace (League Cup\, Wednesday 13 Ja
+ nuary 2027 at 21:00). https://footballticketscout.com/en/club/liverpool/
+URL:https://footballticketscout.com/en/club/liverpool/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ticket sale Liverpool – Crystal Palace: Registered season tic
+ ket holders and All Red members (only if tickets remain)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:liverpool-2027-01-13-vrij-4@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271230T100000Z
+DTEND:20271230T101500Z
+SUMMARY:Ticket sale Liverpool – Crystal Palace: Local ballot (L postcodes
+ ): registration opens
+DESCRIPTION:Local ballot (L postcodes): registration opens. Liverpool – C
+ rystal Palace (League Cup\, Wednesday 13 January 2027 at 21:00). https://f
+ ootballticketscout.com/en/club/liverpool/
+URL:https://footballticketscout.com/en/club/liverpool/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ticket sale Liverpool – Crystal Palace: Local ballot (L postc
+ odes): registration opens
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
 END:VCALENDAR

@@ -7,4 +7,264 @@ X-WR-CALNAME:Kaartverkoop Coventry City
 X-WR-TIMEZONE:Europe/Amsterdam
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:coventry-2027-01-16-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271223T110000Z
+DTEND:20271223T111500Z
+SUMMARY:Kaartverkoop Coventry City – Everton: Sky Blues Members
+DESCRIPTION:Sky Blues Members. Coventry City – Everton (Premier League\, 
+ zaterdag 16 januari 2027 om 13:30). https://footballticketscout.com/club/c
+ oventry-city/
+URL:https://footballticketscout.com/club/coventry-city/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop Coventry City – Everton: Sky Blues Members
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:coventry-2027-01-16-lid-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271224T110000Z
+DTEND:20271224T111500Z
+SUMMARY:Kaartverkoop Coventry City – Everton: Leden met eerdere aankoopge
+ schiedenis
+DESCRIPTION:Leden met eerdere aankoopgeschiedenis. Coventry City – Everto
+ n (Premier League\, zaterdag 16 januari 2027 om 13:30). https://footballti
+ cketscout.com/club/coventry-city/
+URL:https://footballticketscout.com/club/coventry-city/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop Coventry City – Everton: Leden met eerdere aanko
+ opgeschiedenis
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:coventry-2027-01-16-lid-2@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271229T110000Z
+DTEND:20271229T111500Z
+SUMMARY:Kaartverkoop Coventry City – Everton: Kopers van eerdere wedstrij
+ den: tickets doorgeven aan nieuwe supporters
+DESCRIPTION:Kopers van eerdere wedstrijden: tickets doorgeven aan nieuwe su
+ pporters. Coventry City – Everton (Premier League\, zaterdag 16 januari 
+ 2027 om 13:30). https://footballticketscout.com/club/coventry-city/
+URL:https://footballticketscout.com/club/coventry-city/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop Coventry City – Everton: Kopers van eerdere weds
+ trijden: tickets doorgeven aan nieuwe supporters
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:coventry-2027-01-31-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271223T110000Z
+DTEND:20271223T111500Z
+SUMMARY:Kaartverkoop Coventry City – Leeds United: Sky Blues Members
+DESCRIPTION:Sky Blues Members. Coventry City – Leeds United (Premier Leag
+ ue\, zondag 31 januari 2027 om 15:00). https://footballticketscout.com/clu
+ b/coventry-city/
+URL:https://footballticketscout.com/club/coventry-city/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop Coventry City – Leeds United: Sky Blues Members
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:coventry-2027-01-31-lid-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271224T110000Z
+DTEND:20271224T111500Z
+SUMMARY:Kaartverkoop Coventry City – Leeds United: Leden met eerdere aank
+ oopgeschiedenis
+DESCRIPTION:Leden met eerdere aankoopgeschiedenis. Coventry City – Leeds 
+ United (Premier League\, zondag 31 januari 2027 om 15:00). https://footbal
+ lticketscout.com/club/coventry-city/
+URL:https://footballticketscout.com/club/coventry-city/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop Coventry City – Leeds United: Leden met eerdere 
+ aankoopgeschiedenis
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:coventry-2027-01-31-lid-2@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271229T110000Z
+DTEND:20271229T111500Z
+SUMMARY:Kaartverkoop Coventry City – Leeds United: Kopers van eerdere wed
+ strijden: tickets doorgeven aan nieuwe supporters
+DESCRIPTION:Kopers van eerdere wedstrijden: tickets doorgeven aan nieuwe su
+ pporters. Coventry City – Leeds United (Premier League\, zondag 31 janua
+ ri 2027 om 15:00). https://footballticketscout.com/club/coventry-city/
+URL:https://footballticketscout.com/club/coventry-city/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop Coventry City – Leeds United: Kopers van eerdere
+  wedstrijden: tickets doorgeven aan nieuwe supporters
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:coventry-2027-12-13-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271117T100000Z
+DTEND:20271117T101500Z
+SUMMARY:Kaartverkoop Coventry City – Aston Villa: Sky Blues Members
+DESCRIPTION:Sky Blues Members. Coventry City – Aston Villa (Premier Leagu
+ e\, maandag 13 december 2027 om 17:30). https://footballticketscout.com/cl
+ ub/coventry-city/
+URL:https://footballticketscout.com/club/coventry-city/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop Coventry City – Aston Villa: Sky Blues Members
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:coventry-2027-12-13-lid-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271123T100000Z
+DTEND:20271123T101500Z
+SUMMARY:Kaartverkoop Coventry City – Aston Villa: Leden met eerdere aanko
+ opgeschiedenis
+DESCRIPTION:Leden met eerdere aankoopgeschiedenis. Coventry City – Aston 
+ Villa (Premier League\, maandag 13 december 2027 om 17:30). https://footba
+ llticketscout.com/club/coventry-city/
+URL:https://footballticketscout.com/club/coventry-city/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop Coventry City – Aston Villa: Leden met eerdere a
+ ankoopgeschiedenis
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:coventry-2027-12-13-lid-2@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271125T100000Z
+DTEND:20271125T101500Z
+SUMMARY:Kaartverkoop Coventry City – Aston Villa: Kopers van eerdere weds
+ trijden: tickets doorgeven aan nieuwe supporters
+DESCRIPTION:Kopers van eerdere wedstrijden: tickets doorgeven aan nieuwe su
+ pporters. Coventry City – Aston Villa (Premier League\, maandag 13 decem
+ ber 2027 om 17:30). https://footballticketscout.com/club/coventry-city/
+URL:https://footballticketscout.com/club/coventry-city/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop Coventry City – Aston Villa: Kopers van eerdere 
+ wedstrijden: tickets doorgeven aan nieuwe supporters
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:coventry-2027-12-27-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271117T100000Z
+DTEND:20271117T101500Z
+SUMMARY:Kaartverkoop Coventry City – Chelsea: Sky Blues Members
+DESCRIPTION:Sky Blues Members. Coventry City – Chelsea (Premier League\, 
+ maandag 27 december 2027 om 15:00). https://footballticketscout.com/club/c
+ oventry-city/
+URL:https://footballticketscout.com/club/coventry-city/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop Coventry City – Chelsea: Sky Blues Members
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:coventry-2027-12-27-lid-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271123T100000Z
+DTEND:20271123T101500Z
+SUMMARY:Kaartverkoop Coventry City – Chelsea: Leden met eerdere aankoopge
+ schiedenis
+DESCRIPTION:Leden met eerdere aankoopgeschiedenis. Coventry City – Chelse
+ a (Premier League\, maandag 27 december 2027 om 15:00). https://footballti
+ cketscout.com/club/coventry-city/
+URL:https://footballticketscout.com/club/coventry-city/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop Coventry City – Chelsea: Leden met eerdere aanko
+ opgeschiedenis
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:coventry-2027-12-27-lid-2@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271125T100000Z
+DTEND:20271125T101500Z
+SUMMARY:Kaartverkoop Coventry City – Chelsea: Kopers van eerdere wedstrij
+ den: tickets doorgeven aan nieuwe supporters
+DESCRIPTION:Kopers van eerdere wedstrijden: tickets doorgeven aan nieuwe su
+ pporters. Coventry City – Chelsea (Premier League\, maandag 27 december 
+ 2027 om 15:00). https://footballticketscout.com/club/coventry-city/
+URL:https://footballticketscout.com/club/coventry-city/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop Coventry City – Chelsea: Kopers van eerdere weds
+ trijden: tickets doorgeven aan nieuwe supporters
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:coventry-2027-12-30-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271117T100000Z
+DTEND:20271117T101500Z
+SUMMARY:Kaartverkoop Coventry City – Brentford: Sky Blues Members
+DESCRIPTION:Sky Blues Members. Coventry City – Brentford (Premier League\
+ , donderdag 30 december 2027 om 20:30). https://footballticketscout.com/cl
+ ub/coventry-city/
+URL:https://footballticketscout.com/club/coventry-city/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop Coventry City – Brentford: Sky Blues Members
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:coventry-2027-12-30-lid-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271123T100000Z
+DTEND:20271123T101500Z
+SUMMARY:Kaartverkoop Coventry City – Brentford: Leden met eerdere aankoop
+ geschiedenis
+DESCRIPTION:Leden met eerdere aankoopgeschiedenis. Coventry City – Brentf
+ ord (Premier League\, donderdag 30 december 2027 om 20:30). https://footba
+ llticketscout.com/club/coventry-city/
+URL:https://footballticketscout.com/club/coventry-city/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop Coventry City – Brentford: Leden met eerdere aan
+ koopgeschiedenis
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:coventry-2027-12-30-lid-2@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271125T100000Z
+DTEND:20271125T101500Z
+SUMMARY:Kaartverkoop Coventry City – Brentford: Kopers van eerdere wedstr
+ ijden: tickets doorgeven aan nieuwe supporters
+DESCRIPTION:Kopers van eerdere wedstrijden: tickets doorgeven aan nieuwe su
+ pporters. Coventry City – Brentford (Premier League\, donderdag 30 decem
+ ber 2027 om 20:30). https://footballticketscout.com/club/coventry-city/
+URL:https://footballticketscout.com/club/coventry-city/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop Coventry City – Brentford: Kopers van eerdere we
+ dstrijden: tickets doorgeven aan nieuwe supporters
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
 END:VCALENDAR

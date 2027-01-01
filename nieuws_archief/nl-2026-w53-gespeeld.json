@@ -434,7 +434,7 @@
   "aftrap": "2027-01-01T16:00",
   "stadion": "St Andrew's",
   "stad": "Birmingham",
-  "status": "Verkoop is gestart",
+  "status": "Verkoop start l|2027-11-30T15:00:00+01:00dinsdag 30 november 2027 om 15:00",
   "waarom": [
    "Ook zonder lidmaatschap te koop (vrije verkoop).",
    "Gespeeld in St Andrew's (Birmingham)."
@@ -461,7 +461,7 @@
   "aftrap": "2027-01-01T16:00",
   "stadion": "Riverside Stadium",
   "stad": "Middlesbrough",
-  "status": "Verkoop is gestart",
+  "status": "Verkoop start l|2027-12-17T11:00:00+01:00vrijdag 17 december 2027 om 11:00",
   "waarom": [
    "Ook zonder lidmaatschap te koop (vrije verkoop).",
    "Gespeeld in Riverside Stadium (Middlesbrough)."
@@ -515,7 +515,7 @@
   "aftrap": "2027-01-01T21:00",
   "stadion": "Elland Road",
   "stad": "Leeds",
-  "status": "Verkoop is gestart",
+  "status": "Verkoop start l|2027-12-07T14:00:00+01:00dinsdag 7 december 2027 om 14:00",
   "waarom": [
    "Gespeeld in Elland Road (Leeds)."
   ]
@@ -610,7 +610,7 @@
   "status": "Kaartverkoop is open",
   "waarom": [
    "Stadsderby: beide clubs komen uit Londen.",
-   "Te combineren met Millwall - Wolverhampton Wanderers in Londen op vrijdag 1 januari.",
+   "Te combineren met Chelsea - Newcastle United in Londen op zondag 3 januari.",
    "Gespeeld in Gtech Community Stadium (Londen)."
   ]
  },
@@ -635,7 +635,7 @@
   "aftrap": "2027-01-02T16:00",
   "stadion": "City Ground",
   "stad": "Nottingham",
-  "status": "Verkoop is gestart",
+  "status": "Verkoop start l|2027-11-30T11:00:00+01:00dinsdag 30 november 2027 om 11:00",
   "waarom": [
    "Gespeeld in City Ground (Nottingham)."
   ]
@@ -648,7 +648,7 @@
   "aftrap": "2027-01-02T16:00",
   "stadion": "Stadium of Light",
   "stad": "Sunderland",
-  "status": "Verkoop is gestart",
+  "status": "Verkoop start l|2027-11-17T16:00:00+01:00woensdag 17 november 2027 om 16:00",
   "waarom": [
    "Ook zonder lidmaatschap te koop (vrije verkoop).",
    "Gespeeld in Stadium of Light (Sunderland)."
@@ -664,7 +664,7 @@
   "stad": "Londen",
   "status": "Verkoopinfo volgt",
   "waarom": [
-   "Te combineren met Millwall - Wolverhampton Wanderers in Londen op vrijdag 1 januari.",
+   "Te combineren met Chelsea - Newcastle United in Londen op zondag 3 januari.",
    "Gespeeld in Emirates Stadium (Londen)."
   ]
  },
@@ -689,7 +689,7 @@
   "aftrap": "2027-01-02T18:30",
   "stadion": "Vitality Stadium",
   "stad": "Bournemouth",
-  "status": "Verkoop is gestart",
+  "status": "Verkoop start l|2027-11-24T11:00:00+01:00woensdag 24 november 2027 om 11:00",
   "waarom": [
    "Gespeeld in Vitality Stadium (Bournemouth)."
   ]

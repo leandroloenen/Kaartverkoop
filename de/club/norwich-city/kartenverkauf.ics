@@ -107,4 +107,147 @@ DESCRIPTION:Kartenverkauf Norwich City – Bristol City: Freier Verkauf
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
+BEGIN:VEVENT
+UID:norwich-2027-12-19-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271118T093000Z
+DTEND:20271118T094500Z
+SUMMARY:Kartenverkauf Norwich City – Wolverhampton Wanderers: Mitglieder 
+ – Home Group 1
+DESCRIPTION:Mitglieder – Home Group 1. Norwich City – Wolverhampton Wan
+ derers (Championship\, Sonntag 19 Dezember 2027 um 16:00). https://footbal
+ lticketscout.com/de/club/norwich-city/
+URL:https://footballticketscout.com/de/club/norwich-city/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kartenverkauf Norwich City – Wolverhampton Wanderers: Mitglie
+ der – Home Group 1
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:norwich-2027-12-19-lid-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271119T093000Z
+DTEND:20271119T094500Z
+SUMMARY:Kartenverkauf Norwich City – Wolverhampton Wanderers: Mitglieder 
+ – Home Group 3
+DESCRIPTION:Mitglieder – Home Group 3. Norwich City – Wolverhampton Wan
+ derers (Championship\, Sonntag 19 Dezember 2027 um 16:00). https://footbal
+ lticketscout.com/de/club/norwich-city/
+URL:https://footballticketscout.com/de/club/norwich-city/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kartenverkauf Norwich City – Wolverhampton Wanderers: Mitglie
+ der – Home Group 3
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:norwich-2027-12-19-seizoen-2@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271120T093000Z
+DTEND:20271120T094500Z
+SUMMARY:Kartenverkauf Norwich City – Wolverhampton Wanderers: Dauerkarten
+ inhaber
+DESCRIPTION:Dauerkarteninhaber. Norwich City – Wolverhampton Wanderers (C
+ hampionship\, Sonntag 19 Dezember 2027 um 16:00). https://footballticketsc
+ out.com/de/club/norwich-city/
+URL:https://footballticketscout.com/de/club/norwich-city/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kartenverkauf Norwich City – Wolverhampton Wanderers: Dauerka
+ rteninhaber
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:norwich-2027-12-19-vrij-3@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271123T093000Z
+DTEND:20271123T094500Z
+SUMMARY:Kartenverkauf Norwich City – Wolverhampton Wanderers: Freier Verk
+ auf
+DESCRIPTION:Freier Verkauf. Norwich City – Wolverhampton Wanderers (Champ
+ ionship\, Sonntag 19 Dezember 2027 um 16:00). https://footballticketscout.
+ com/de/club/norwich-city/
+URL:https://footballticketscout.com/de/club/norwich-city/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kartenverkauf Norwich City – Wolverhampton Wanderers: Freier 
+ Verkauf
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:norwich-2027-12-29-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271118T093000Z
+DTEND:20271118T094500Z
+SUMMARY:Kartenverkauf Norwich City – Charlton Athletic: Mitglieder – Ho
+ me Group 1
+DESCRIPTION:Mitglieder – Home Group 1. Norwich City – Charlton Athletic
+  (Championship\, Mittwoch 29 Dezember 2027 um 20:45). https://footballtick
+ etscout.com/de/club/norwich-city/
+URL:https://footballticketscout.com/de/club/norwich-city/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kartenverkauf Norwich City – Charlton Athletic: Mitglieder 
+ – Home Group 1
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:norwich-2027-12-29-lid-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271119T093000Z
+DTEND:20271119T094500Z
+SUMMARY:Kartenverkauf Norwich City – Charlton Athletic: Mitglieder – Ho
+ me Group 3
+DESCRIPTION:Mitglieder – Home Group 3. Norwich City – Charlton Athletic
+  (Championship\, Mittwoch 29 Dezember 2027 um 20:45). https://footballtick
+ etscout.com/de/club/norwich-city/
+URL:https://footballticketscout.com/de/club/norwich-city/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kartenverkauf Norwich City – Charlton Athletic: Mitglieder 
+ – Home Group 3
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:norwich-2027-12-29-seizoen-2@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271120T093000Z
+DTEND:20271120T094500Z
+SUMMARY:Kartenverkauf Norwich City – Charlton Athletic: Dauerkarteninhabe
+ r
+DESCRIPTION:Dauerkarteninhaber. Norwich City – Charlton Athletic (Champio
+ nship\, Mittwoch 29 Dezember 2027 um 20:45). https://footballticketscout.c
+ om/de/club/norwich-city/
+URL:https://footballticketscout.com/de/club/norwich-city/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kartenverkauf Norwich City – Charlton Athletic: Dauerkartenin
+ haber
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:norwich-2027-12-29-vrij-3@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271123T093000Z
+DTEND:20271123T094500Z
+SUMMARY:Kartenverkauf Norwich City – Charlton Athletic: Freier Verkauf
+DESCRIPTION:Freier Verkauf. Norwich City – Charlton Athletic (Championshi
+ p\, Mittwoch 29 Dezember 2027 um 20:45). https://footballticketscout.com/d
+ e/club/norwich-city/
+URL:https://footballticketscout.com/de/club/norwich-city/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kartenverkauf Norwich City – Charlton Athletic: Freier Verkau
+ f
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
 END:VCALENDAR

@@ -693,6 +693,11 @@
 "lid",
 "2026-12-21T10:30",
 "Leden (volwassenen en junioren)"
+],
+[
+"lid",
+"2027-12-21T10:30",
+"Leden (volwassenen en junioren)"
 ]
 ],
 "tegen": "Manchester United"
@@ -723,9 +728,39 @@
 "vrij",
 "2027-01-04T10:30",
 "Vrije verkoop"
+],
+[
+"seizoen",
+"2027-12-21T10:30",
+"Seizoenkaarthouders"
+],
+[
+"lid",
+"2027-12-24T10:30",
+"Leden (volwassenen en junioren)"
 ]
 ],
 "tegen": "Borussia Dortmund"
+},
+"aston-villa|2027-01-30|Ipswich Town": {
+"aftrap": "2027-01-30T16:00",
+"club": "aston-villa",
+"comp": "Premier League",
+"eerst_gezien": "2027-01-01",
+"eerst_nu": null,
+"fases": [
+[
+"lid",
+"2027-01-04T10:30",
+"Leden (volwassenen en junioren)"
+],
+[
+"vrij",
+"2027-01-18T10:30",
+"Vrije verkoop"
+]
+],
+"tegen": "Ipswich Town"
 },
 "atalanta|2027-01-06|Como": {
 "aftrap": "2027-01-06",
@@ -1211,6 +1246,26 @@
 "vrij",
 "2026-12-04T11:00",
 "Vrije verkoop"
+],
+[
+"seizoen",
+"2027-11-30T15:00",
+"Seizoenkaarthouders – online"
+],
+[
+"seizoen",
+"2027-12-02T11:00",
+"Seizoenkaarthouders"
+],
+[
+"vrij",
+"2027-12-02T15:00",
+"Vrije verkoop – online"
+],
+[
+"vrij",
+"2027-12-04T11:00",
+"Vrije verkoop"
 ]
 ],
 "tegen": "Portsmouth"
@@ -1234,6 +1289,26 @@
 ]
 ],
 "tegen": "Nottingham Forest"
+},
+"birmingham|2027-01-10|Stoke City": {
+"aftrap": "2027-01-10T15:00",
+"club": "birmingham",
+"comp": "Championship",
+"eerst_gezien": "2027-01-01",
+"eerst_nu": null,
+"fases": [
+[
+"seizoen",
+"2027-12-15T11:00",
+"Seizoenkaarthouders"
+],
+[
+"vrij",
+"2027-12-17T11:00",
+"Vrije verkoop"
+]
+],
+"tegen": "Stoke City"
 },
 "birmingham|2027-01-10|West Ham United Live On Blues+": {
 "aftrap": "2027-01-10T15:00",
@@ -1281,9 +1356,59 @@
 "vrij",
 "2026-12-18T11:00",
 "Vrije verkoop"
+],
+[
+"seizoen",
+"2027-12-14T15:00",
+"Seizoenkaarthouders – online"
+],
+[
+"seizoen",
+"2027-12-16T11:00",
+"Seizoenkaarthouders"
+],
+[
+"vrij",
+"2027-12-16T15:00",
+"Vrije verkoop – online"
+],
+[
+"vrij",
+"2027-12-18T11:00",
+"Vrije verkoop"
 ]
 ],
 "tegen": "Lincoln City"
+},
+"birmingham|2027-02-06|Stoke City": {
+"aftrap": "2027-02-06T16:00",
+"club": "birmingham",
+"comp": "Championship",
+"eerst_gezien": "2027-01-01",
+"eerst_nu": null,
+"fases": [
+[
+"seizoen",
+"2027-01-04T15:00",
+"Seizoenkaarthouders – online"
+],
+[
+"seizoen",
+"2027-01-06T11:00",
+"Seizoenkaarthouders"
+],
+[
+"vrij",
+"2027-01-06T15:00",
+"Vrije verkoop – online"
+],
+[
+"vrij",
+"2027-01-08T11:00",
+"Vrije verkoop"
+]
+],
+"tegen": "Stoke City"
 },
 "blackburn|2027-01-11|Newcastle United": {
 "aftrap": "2027-01-11T20:30",
@@ -1305,6 +1430,16 @@
 [
 "vrij",
 "2026-12-23T13:00",
+"Vrije verkoop"
+],
+[
+"seizoen",
+"2027-12-16T13:00",
+"Seizoenkaarthouders"
+],
+[
+"vrij",
+"2027-12-23T13:00",
 "Vrije verkoop"
 ]
 ],
@@ -1333,6 +1468,15 @@
 ]
 ],
 "tegen": "Burnley"
+},
+"bolton|2027-11-21|Portsmouth": {
+"aftrap": "2027-11-21T16:00",
+"club": "bolton",
+"comp": "Championship",
+"eerst_gezien": "2027-01-01",
+"eerst_nu": null,
+"fases": [],
+"tegen": "Portsmouth"
 },
 "bournemouth|2026-12-19|Coventry City": {
 "aftrap": "2026-12-19T16:00",
@@ -1390,6 +1534,26 @@
 "lid",
 "2026-12-01T11:00",
 "Leden met Cherry Tuesday (1+ thuispunten)"
+],
+[
+"lid",
+"2027-11-24T11:00",
+"Leden met 28+ thuispunten"
+],
+[
+"lid",
+"2027-11-26T11:00",
+"Leden met 22+ thuispunten"
+],
+[
+"lid",
+"2027-11-29T11:00",
+"Leden met 16+ thuispunten"
+],
+[
+"lid",
+"2027-12-01T11:00",
+"Leden met Cherry Tuesday (1+ thuispunten)"
 ]
 ],
 "tegen": "Aston Villa"
@@ -1420,6 +1584,26 @@
 "lid",
 "2026-12-15T11:00",
 "Leden met Cherry Tuesday (1+ thuispunten)"
+],
+[
+"lid",
+"2027-12-08T11:00",
+"Leden met 29+ thuispunten"
+],
+[
+"lid",
+"2027-12-10T11:00",
+"Leden met 23+ thuispunten"
+],
+[
+"lid",
+"2027-12-13T11:00",
+"Leden met 17+ thuispunten"
+],
+[
+"lid",
+"2027-12-15T11:00",
+"Leden met Cherry Tuesday (1+ thuispunten)"
 ]
 ],
 "tegen": "Ipswich Town"
@@ -1449,6 +1633,26 @@
 [
 "lid",
 "2026-12-29T11:00",
+"Leden met Cherry Tuesday (1+ thuispunten)"
+],
+[
+"lid",
+"2027-12-22T11:00",
+"Leden met 30+ thuispunten"
+],
+[
+"lid",
+"2027-12-24T11:00",
+"Leden met 24+ thuispunten"
+],
+[
+"lid",
+"2027-12-27T11:00",
+"Leden met 18+ thuispunten"
+],
+[
+"lid",
+"2027-12-29T11:00",
 "Leden met Cherry Tuesday (1+ thuispunten)"
 ]
 ],
@@ -1625,6 +1829,21 @@
 "vrij",
 "2026-12-16T10:00",
 "Vrije verkoop"
+],
+[
+"lid",
+"2027-12-08T10:00",
+"MyAlbion+-leden"
+],
+[
+"kids",
+"2027-12-10T10:00",
+"MyAlbion Baller en Little Albion"
+],
+[
+"seizoen",
+"2027-12-10T10:00",
+"Seizoenkaarthouders, 1901 Club-leden en gasten van MyAlbion+-leden"
 ]
 ],
 "tegen": "Manchester City"
@@ -1805,6 +2024,11 @@
 "vrij",
 "2026-11-23T11:00",
 "Vrije verkoop"
+],
+[
+"vrij",
+"2027-11-23T11:00",
+"Vrije verkoop"
 ]
 ],
 "tegen": "Bolton Wanderers"
@@ -1819,6 +2043,11 @@
 [
 "vrij",
 "2026-11-23T11:00",
+"Vrije verkoop"
+],
+[
+"vrij",
+"2027-11-23T11:00",
 "Vrije verkoop"
 ]
 ],
@@ -2070,6 +2299,15 @@
 "fases": [],
 "tegen": "Norwich City"
 },
+"cardiff|2027-12-26|Millwall": {
+"aftrap": "2027-12-26T16:00",
+"club": "cardiff",
+"comp": "Championship",
+"eerst_gezien": "2027-01-01",
+"eerst_nu": "2027-01-01",
+"fases": [],
+"tegen": "Millwall"
+},
 "charlton|2026-12-26|Southampton": {
 "aftrap": "2026-12-26T16:00",
 "club": "charlton",
@@ -2141,6 +2379,11 @@
 "lid",
 "2026-09-21T13:00",
 "Aanvraagvenster voor leden (True Blue+, True Blue, CFC Blue, Junior Blue)"
+],
+[
+"lid",
+"2027-09-21T13:00",
+"Aanvraagvenster voor leden (True Blue+, True Blue, CFC Blue, Junior Blue)"
 ]
 ],
 "tegen": "Manchester United"
@@ -2156,6 +2399,11 @@
 "lid",
 "2026-12-14T13:00",
 "Aanvraagvenster voor leden (True Blue+, True Blue, CFC Blue, Junior Blue)"
+],
+[
+"lid",
+"2027-12-14T13:00",
+"Aanvraagvenster voor leden (True Blue+, True Blue, CFC Blue, Junior Blue)"
 ]
 ],
 "tegen": "Sunderland"
@@ -2170,6 +2418,11 @@
 [
 "lid",
 "2026-12-29T13:00",
+"Aanvraagvenster voor leden (True Blue+, True Blue, CFC Blue, Junior Blue)"
+],
+[
+"lid",
+"2027-12-29T13:00",
 "Aanvraagvenster voor leden (True Blue+, True Blue, CFC Blue, Junior Blue)"
 ]
 ],
@@ -2445,6 +2698,21 @@
 "lid",
 "2026-12-29T12:00",
 "Kopers van eerdere wedstrijden: tickets doorgeven aan nieuwe supporters"
+],
+[
+"lid",
+"2027-12-23T12:00",
+"Sky Blues Members"
+],
+[
+"lid",
+"2027-12-24T12:00",
+"Leden met eerdere aankoopgeschiedenis"
+],
+[
+"lid",
+"2027-12-29T12:00",
+"Kopers van eerdere wedstrijden: tickets doorgeven aan nieuwe supporters"
 ]
 ],
 "tegen": "Everton"
@@ -2470,9 +2738,99 @@
 "lid",
 "2026-12-29T12:00",
 "Kopers van eerdere wedstrijden: tickets doorgeven aan nieuwe supporters"
+],
+[
+"lid",
+"2027-12-23T12:00",
+"Sky Blues Members"
+],
+[
+"lid",
+"2027-12-24T12:00",
+"Leden met eerdere aankoopgeschiedenis"
+],
+[
+"lid",
+"2027-12-29T12:00",
+"Kopers van eerdere wedstrijden: tickets doorgeven aan nieuwe supporters"
 ]
 ],
 "tegen": "Leeds United"
+},
+"coventry|2027-12-13|Aston Villa": {
+"aftrap": "2027-12-13T17:30",
+"club": "coventry",
+"comp": "Premier League",
+"eerst_gezien": "2027-01-01",
+"eerst_nu": null,
+"fases": [
+[
+"lid",
+"2027-11-17T11:00",
+"Sky Blues Members"
+],
+[
+"lid",
+"2027-11-23T11:00",
+"Leden met eerdere aankoopgeschiedenis"
+],
+[
+"lid",
+"2027-11-25T11:00",
+"Kopers van eerdere wedstrijden: tickets doorgeven aan nieuwe supporters"
+]
+],
+"tegen": "Aston Villa"
+},
+"coventry|2027-12-27|Chelsea": {
+"aftrap": "2027-12-27T15:00",
+"club": "coventry",
+"comp": "Premier League",
+"eerst_gezien": "2027-01-01",
+"eerst_nu": null,
+"fases": [
+[
+"lid",
+"2027-11-17T11:00",
+"Sky Blues Members"
+],
+[
+"lid",
+"2027-11-23T11:00",
+"Leden met eerdere aankoopgeschiedenis"
+],
+[
+"lid",
+"2027-11-25T11:00",
+"Kopers van eerdere wedstrijden: tickets doorgeven aan nieuwe supporters"
+]
+],
+"tegen": "Chelsea"
+},
+"coventry|2027-12-30|Brentford": {
+"aftrap": "2027-12-30T20:30",
+"club": "coventry",
+"comp": "Premier League",
+"eerst_gezien": "2027-01-01",
+"eerst_nu": null,
+"fases": [
+[
+"lid",
+"2027-11-17T11:00",
+"Sky Blues Members"
+],
+[
+"lid",
+"2027-11-23T11:00",
+"Leden met eerdere aankoopgeschiedenis"
+],
+[
+"lid",
+"2027-11-25T11:00",
+"Kopers van eerdere wedstrijden: tickets doorgeven aan nieuwe supporters"
+]
+],
+"tegen": "Brentford"
 },
 "crystal-palace|2026-12-12|Manchester United": {
 "aftrap": "2026-12-12",
@@ -3723,6 +4081,36 @@
 "lid",
 "2026-12-04T11:00",
 "Tweede verkoop (leden)"
+],
+[
+"lid",
+"2027-11-30T11:00",
+"MyForest Pro-leden"
+],
+[
+"lid",
+"2027-12-01T11:00",
+"MyForest Plus-leden"
+],
+[
+"lid",
+"2027-12-02T11:00",
+"MyForest Core-leden, Junior Reds, International Reds"
+],
+[
+"lid",
+"2027-12-02T15:00",
+"Loting voor leden: aanvragen openen"
+],
+[
+"lid",
+"2027-12-03T17:00",
+"Loting: uitslag en aankoopvenster opent"
+],
+[
+"lid",
+"2027-12-04T11:00",
+"Tweede verkoop (leden)"
 ]
 ],
 "tegen": "Fulham"
@@ -3787,6 +4175,21 @@
 [
 "lid",
 "2026-12-23T11:00",
+"MyForest Core-leden, Junior Reds, International Reds"
+],
+[
+"lid",
+"2027-12-21T11:00",
+"MyForest Pro-leden"
+],
+[
+"lid",
+"2027-12-22T11:00",
+"MyForest Plus-leden"
+],
+[
+"lid",
+"2027-12-23T11:00",
 "MyForest Core-leden, Junior Reds, International Reds"
 ]
 ],
@@ -4343,9 +4746,39 @@
 "vrij",
 "2027-01-07T10:30",
 "Vrije verkoop"
+],
+[
+"lid",
+"2027-12-30T10:30",
+"Leden"
 ]
 ],
 "tegen": "Aston Villa"
+},
+"fulham|2027-12-30|Arsenal": {
+"aftrap": "2027-12-30T20:30",
+"club": "fulham",
+"comp": "Premier League",
+"eerst_gezien": "2027-01-01",
+"eerst_nu": null,
+"fases": [
+[
+"lid",
+"2027-11-23T10:30",
+"Leden"
+],
+[
+"seizoen",
+"2027-11-25T10:30",
+"Seizoenkaarthouders (extra kaarten)"
+],
+[
+"vrij",
+"2027-11-27T10:30",
+"Supporters met boekingsgeschiedenis"
+]
+],
+"tegen": "Arsenal"
 },
 "gae|2026-12-01|TOP Oss": {
 "aftrap": "2026-12-01T21:00",
@@ -4891,6 +5324,11 @@
 "lid",
 "2026-12-15T10:30",
 "Leden en supporters met aankoopgeschiedenis (max. 2 tickets)"
+],
+[
+"lid",
+"2027-12-15T10:30",
+"Leden en supporters met aankoopgeschiedenis (max. 2 tickets)"
 ]
 ],
 "tegen": "Arsenal"
@@ -5152,6 +5590,21 @@
 "lid",
 "2026-12-21T11:00",
 "Tweede verkoop (leden)"
+],
+[
+"lid",
+"2027-12-15T13:00",
+"Loting voor leden: aanvragen openen"
+],
+[
+"lid",
+"2027-12-18",
+"Loting: uitslag en aankoopvenster opent"
+],
+[
+"lid",
+"2027-12-21T11:00",
+"Tweede verkoop (leden)"
 ]
 ],
 "tegen": "Hull City"
@@ -5282,6 +5735,16 @@
 "vrij",
 "2026-12-09T12:00",
 "Vrije verkoop"
+],
+[
+"clubkaart",
+"2027-11-24T16:00",
+"Juventus Card"
+],
+[
+"vrij",
+"2027-12-09T12:00",
+"Vrije verkoop"
 ]
 ],
 "tegen": "Torino"
@@ -5302,6 +5765,16 @@
 "vrij",
 "2026-12-04T15:00",
 "Vrije verkoop"
+],
+[
+"lid",
+"2027-11-30T15:00",
+"Member (J1897 / Black&White)"
+],
+[
+"vrij",
+"2027-12-04T15:00",
+"Vrije verkoop"
 ]
 ],
 "tegen": "Genoa"
@@ -5316,6 +5789,11 @@
 [
 "lid",
 "2026-11-30T15:00",
+"Member (J1897 / Black&White)"
+],
+[
+"lid",
+"2027-11-30T15:00",
 "Member (J1897 / Black&White)"
 ]
 ],
@@ -5336,6 +5814,16 @@
 [
 "vrij",
 "2026-10-01T15:00",
+"Vrije verkoop"
+],
+[
+"lid",
+"2027-09-28T15:00",
+"Member (J1897 / Black&White)"
+],
+[
+"vrij",
+"2027-10-01T15:00",
 "Vrije verkoop"
 ]
 ],
@@ -5652,6 +6140,21 @@
 "lid",
 "2026-12-10T11:00",
 "Fase 3: loting opent voor alle leden"
+],
+[
+"lid",
+"2027-12-07T14:00",
+"Fase 1: My Leeds Priority-leden (wie het eerst komt, het eerst)"
+],
+[
+"lid",
+"2027-12-08T11:00",
+"Fase 2: loting opent voor leden die vorig seizoen 11+ thuiswedstrijden kochten"
+],
+[
+"lid",
+"2027-12-10T11:00",
+"Fase 3: loting opent voor alle leden"
 ]
 ],
 "tegen": "Everton"
@@ -5677,9 +6180,74 @@
 "lid",
 "2026-12-17T11:00",
 "Fase 3: loting opent voor alle leden"
+],
+[
+"lid",
+"2027-12-14T14:00",
+"Fase 1: My Leeds Priority-leden (wie het eerst komt, het eerst)"
+],
+[
+"lid",
+"2027-12-15T11:00",
+"Fase 2: loting opent voor leden die vorig seizoen 11+ thuiswedstrijden kochten"
+],
+[
+"lid",
+"2027-12-17T11:00",
+"Fase 3: loting opent voor alle leden"
 ]
 ],
 "tegen": "Manchester City"
+},
+"leeds|2027-12-05|Ipswich Town": {
+"aftrap": "2027-12-05T16:00",
+"club": "leeds",
+"comp": "Premier League",
+"eerst_gezien": "2027-01-01",
+"eerst_nu": null,
+"fases": [
+[
+"lid",
+"2027-11-16T14:00",
+"Fase 1: My Leeds Priority-leden (wie het eerst komt, het eerst)"
+],
+[
+"lid",
+"2027-11-17T11:00",
+"Fase 2: loting opent voor leden die vorig seizoen 11+ thuiswedstrijden kochten"
+],
+[
+"lid",
+"2027-11-19T11:00",
+"Fase 3: loting opent voor alle leden"
+]
+],
+"tegen": "Ipswich Town"
+},
+"leeds|2027-12-19|Fulham": {
+"aftrap": "2027-12-19T16:00",
+"club": "leeds",
+"comp": "Premier League",
+"eerst_gezien": "2027-01-01",
+"eerst_nu": null,
+"fases": [
+[
+"lid",
+"2027-11-27T14:00",
+"Fase 1: My Leeds Priority-leden (wie het eerst komt, het eerst)"
+],
+[
+"lid",
+"2027-11-30T11:00",
+"Fase 2: loting opent voor leden die vorig seizoen 11+ thuiswedstrijden kochten"
+],
+[
+"lid",
+"2027-12-02T11:00",
+"Fase 3: loting opent voor alle leden"
+]
+],
+"tegen": "Fulham"
 },
 "leipzig|2026-12-05|1. FSV Mainz 05": {
 "aftrap": "2026-12-05T15:30",
@@ -6130,6 +6698,41 @@
 ],
 "tegen": "FC Porto"
 },
+"liverpool|2027-01-13|Crystal Palace": {
+"aftrap": "2027-01-13T21:00",
+"club": "liverpool",
+"comp": "League Cup",
+"eerst_gezien": "2027-01-01",
+"eerst_nu": null,
+"fases": [
+[
+"seizoen",
+"2027-01-05T14:00",
+"Priority Right Holders (gegarandeerd)"
+],
+[
+"lid",
+"2027-01-05T16:00",
+"Leden met tegoed 2 (niet gegarandeerd)"
+],
+[
+"lid",
+"2027-01-06T09:15",
+"Leden met tegoed 1 (afhankelijk van beschikbaarheid)"
+],
+[
+"lid",
+"2027-01-07T12:00",
+"Geregistreerde seizoenkaarthouders en All Red-leden (alleen als er kaarten over zijn)"
+],
+[
+"vrij",
+"2027-12-30T11:00",
+"Loting voor inwoners (L-postcode): aanmelden opent"
+]
+],
+"tegen": "Crystal Palace"
+},
 "lyon|2026-12-10|Union SG": {
 "aftrap": "2026-12-10T21:00",
 "club": "lyon",
@@ -6448,6 +7051,11 @@
 "vrij",
 "2026-12-17T11:00",
 "Vrije verkoop"
+],
+[
+"vrij",
+"2027-12-17T11:00",
+"Vrije verkoop"
 ]
 ],
 "tegen": "Preston North End"
@@ -6541,6 +7149,71 @@
 ],
 "tegen": "ACF Fiorentina"
 },
+"milan|2027-01-05|Fiorentina": {
+"aftrap": "2027-01-05T20:45",
+"club": "milan",
+"comp": "Serie A",
+"eerst_gezien": "2027-01-01",
+"eerst_nu": "2027-01-01",
+"fases": [
+[
+"seizoen",
+"2026-11-20T15:00",
+"Seizoenkaarthouders"
+],
+[
+"lid",
+"2026-11-20T15:00",
+"Milan Club-leden"
+],
+[
+"vrij",
+"2026-11-23T15:00",
+"Vrije verkoop"
+]
+],
+"tegen": "Fiorentina"
+},
+"milan|2027-01-13|Monza": {
+"aftrap": "2027-01-13T21:00",
+"club": "milan",
+"comp": "Coppa Italia",
+"eerst_gezien": "2027-01-01",
+"eerst_nu": "2027-01-01",
+"fases": [
+[
+"vrij",
+"2026-11-27T15:00",
+"Vrije verkoop"
+],
+[
+"vrij",
+"2026-12-01T12:00",
+"Vrije verkoop"
+]
+],
+"tegen": "Monza"
+},
+"milan|2027-01-17|Torino": {
+"aftrap": "2027-01-17T18:00",
+"club": "milan",
+"comp": "Serie A",
+"eerst_gezien": "2027-01-01",
+"eerst_nu": "2027-01-01",
+"fases": [
+[
+"vrij",
+"2026-11-27T15:00",
+"Vrije verkoop"
+],
+[
+"vrij",
+"2026-12-01T12:00",
+"Vrije verkoop"
+]
+],
+"tegen": "Torino"
+},
 "milan|2027-01-17|Torino FC": {
 "aftrap": "2027-01-17T18:00",
 "club": "milan",
@@ -6560,6 +7233,41 @@
 ]
 ],
 "tegen": "Torino FC"
+},
+"milan|2027-01-28|Ararat-Armenia": {
+"aftrap": "2027-01-28T21:00",
+"club": "milan",
+"comp": "Europa League",
+"eerst_gezien": "2027-01-01",
+"eerst_nu": "2027-01-01",
+"fases": [
+[
+"seizoen",
+"2026-12-01T15:00",
+"Seizoenkaarthouders"
+],
+[
+"seizoen",
+"2026-12-02T15:00",
+"Seizoenkaarthouders"
+],
+[
+"lid",
+"2026-12-02T15:00",
+"Milan Club-leden"
+],
+[
+"vrij",
+"2026-12-04T15:00",
+"Vrije verkoop"
+],
+[
+"lid",
+"2026-12-08T23:59",
+"Vroege vrije verkoop"
+]
+],
+"tegen": "Ararat-Armenia"
 },
 "milan|2027-01-31|Juventus": {
 "aftrap": "2027-01-31",
@@ -7037,6 +7745,36 @@
 ],
 "tegen": "Brighton & Hove Albion"
 },
+"newcastle|2027-12-26|Manchester City": {
+"aftrap": "2027-12-26T21:00",
+"club": "newcastle",
+"comp": "Premier League",
+"eerst_gezien": "2027-01-01",
+"eerst_nu": null,
+"fases": [
+[
+"lid",
+"2027-11-30T11:00",
+"Mags Member-verkoop"
+]
+],
+"tegen": "Manchester City"
+},
+"newcastle|2027-12-30|Nottingham Forest": {
+"aftrap": "2027-12-30T20:30",
+"club": "newcastle",
+"comp": "Premier League",
+"eerst_gezien": "2027-01-01",
+"eerst_nu": null,
+"fases": [
+[
+"lid",
+"2027-12-07T11:00",
+"Mags Member-verkoop"
+]
+],
+"tegen": "Nottingham Forest"
+},
 "norwich|2026-12-19|Wolverhampton Wanderers": {
 "aftrap": "2026-12-19T16:00",
 "club": "norwich",
@@ -7216,6 +7954,66 @@
 ]
 ],
 "tegen": "Robins Travel To Norfolk Later That Week"
+},
+"norwich|2027-12-19|Wolverhampton Wanderers": {
+"aftrap": "2027-12-19T16:00",
+"club": "norwich",
+"comp": "Championship",
+"eerst_gezien": "2027-01-01",
+"eerst_nu": null,
+"fases": [
+[
+"lid",
+"2027-11-18T10:30",
+"Leden – Home Group 1"
+],
+[
+"lid",
+"2027-11-19T10:30",
+"Leden – Home Group 3"
+],
+[
+"seizoen",
+"2027-11-20T10:30",
+"Seizoenkaarthouders"
+],
+[
+"vrij",
+"2027-11-23T10:30",
+"Vrije verkoop"
+]
+],
+"tegen": "Wolverhampton Wanderers"
+},
+"norwich|2027-12-29|Charlton Athletic": {
+"aftrap": "2027-12-29T20:45",
+"club": "norwich",
+"comp": "Championship",
+"eerst_gezien": "2027-01-01",
+"eerst_nu": null,
+"fases": [
+[
+"lid",
+"2027-11-18T10:30",
+"Leden – Home Group 1"
+],
+[
+"lid",
+"2027-11-19T10:30",
+"Leden – Home Group 3"
+],
+[
+"seizoen",
+"2027-11-20T10:30",
+"Seizoenkaarthouders"
+],
+[
+"vrij",
+"2027-11-23T10:30",
+"Vrije verkoop"
+]
+],
+"tegen": "Charlton Athletic"
 },
 "osasuna|2026-12-06|Elche CF": {
 "aftrap": "2026-12-06T14:00",
@@ -7440,6 +8238,16 @@
 "vrij",
 "2026-12-11T11:00",
 "Vrije verkoop"
+],
+[
+"lid",
+"2027-12-10T11:00",
+"Leden"
+],
+[
+"vrij",
+"2027-12-11T11:00",
+"Vrije verkoop"
 ]
 ],
 "tegen": "Norwich"
@@ -7459,6 +8267,16 @@
 [
 "vrij",
 "2026-12-11T11:00",
+"Vrije verkoop"
+],
+[
+"lid",
+"2027-12-10T11:00",
+"Leden"
+],
+[
+"vrij",
+"2027-12-11T11:00",
 "Vrije verkoop"
 ]
 ],
@@ -7480,6 +8298,16 @@
 "vrij",
 "2026-12-11T11:00",
 "Vrije verkoop"
+],
+[
+"lid",
+"2027-12-10T11:00",
+"Leden"
+],
+[
+"vrij",
+"2027-12-11T11:00",
+"Vrije verkoop"
 ]
 ],
 "tegen": "Bolton"
@@ -7499,6 +8327,16 @@
 [
 "vrij",
 "2026-12-11T11:00",
+"Vrije verkoop"
+],
+[
+"lid",
+"2027-12-10T11:00",
+"Leden"
+],
+[
+"vrij",
+"2027-12-11T11:00",
 "Vrije verkoop"
 ]
 ],
@@ -8665,6 +9503,21 @@
 "vrij",
 "2026-11-24T16:00",
 "Vrije verkoop"
+],
+[
+"lid",
+"2027-11-17T16:00",
+"Loting voor leden: aanvragen openen"
+],
+[
+"lid",
+"2027-11-20T13:00",
+"Loting: uitslag en aankoopvenster opent"
+],
+[
+"vrij",
+"2027-11-24T16:00",
+"Vrije verkoop"
 ]
 ],
 "tegen": "Hull City"
@@ -8689,6 +9542,21 @@
 [
 "vrij",
 "2026-12-01T16:00",
+"Vrije verkoop"
+],
+[
+"lid",
+"2027-11-24T16:00",
+"Loting voor leden: aanvragen openen"
+],
+[
+"lid",
+"2027-11-27T13:00",
+"Loting: uitslag en aankoopvenster opent"
+],
+[
+"vrij",
+"2027-12-01T16:00",
 "Vrije verkoop"
 ]
 ],
@@ -8730,6 +9598,21 @@
 "vrij",
 "2027-01-08T16:00",
 "Vrije verkoop"
+],
+[
+"lid",
+"2027-12-18T13:00",
+"Loting: uitslag en aankoopvenster opent"
+],
+[
+"vrij",
+"2027-12-22T16:00",
+"Vrije verkoop"
+],
+[
+"lid",
+"2027-12-29T16:00",
+"Loting voor leden: aanvragen openen"
 ]
 ],
 "tegen": "Coventry City"
@@ -8805,6 +9688,26 @@
 "vrij",
 "2026-11-06T16:00",
 "Vrije verkoop"
+],
+[
+"lid",
+"2027-10-27T16:00",
+"Loting voor leden: aanvragen openen"
+],
+[
+"seizoen",
+"2027-10-29T11:00",
+"Seizoenkaarthouders: plaatsen reserveren"
+],
+[
+"lid",
+"2027-11-03T16:00",
+"Loting: uitslag en aankoopvenster opent"
+],
+[
+"vrij",
+"2027-11-06T16:00",
+"Vrije verkoop"
 ]
 ],
 "tegen": "Jagiellonia Białystok"
@@ -8830,9 +9733,74 @@
 "vrij",
 "2026-11-06T16:00",
 "Vrije verkoop"
+],
+[
+"lid",
+"2027-10-27T16:00",
+"Loting voor leden: aanvragen openen"
+],
+[
+"lid",
+"2027-11-03T16:00",
+"Loting: uitslag en aankoopvenster opent"
+],
+[
+"vrij",
+"2027-11-06T16:00",
+"Vrije verkoop"
 ]
 ],
 "tegen": "Tottenham Hotspur"
+},
+"sunderland|2027-12-13|Nottingham Forest": {
+"aftrap": "2027-12-13T15:00",
+"club": "sunderland",
+"comp": "Premier League",
+"eerst_gezien": "2027-01-01",
+"eerst_nu": null,
+"fases": [
+[
+"lid",
+"2027-11-10T16:00",
+"Loting voor leden: aanvragen openen"
+],
+[
+"lid",
+"2027-11-13T13:00",
+"Loting: uitslag en aankoopvenster opent"
+],
+[
+"vrij",
+"2027-11-17T16:00",
+"Vrije verkoop"
+]
+],
+"tegen": "Nottingham Forest"
+},
+"sunderland|2027-12-20|Crystal Palace": {
+"aftrap": "2027-12-20T15:00",
+"club": "sunderland",
+"comp": "Premier League",
+"eerst_gezien": "2027-01-01",
+"eerst_nu": null,
+"fases": [
+[
+"lid",
+"2027-11-17T16:00",
+"Loting voor leden: aanvragen openen"
+],
+[
+"lid",
+"2027-11-20T13:00",
+"Loting: uitslag en aankoopvenster opent"
+],
+[
+"vrij",
+"2027-11-24T16:00",
+"Vrije verkoop"
+]
+],
+"tegen": "Crystal Palace"
 },
 "swansea|2026-12-19|Preston North End": {
 "aftrap": "2026-12-19T13:30",
@@ -9816,6 +10784,36 @@
 ],
 "tegen": "Udinese"
 },
+"us-sassuolo|2027-11-29|Napoli": {
+"aftrap": "2027-11-29T15:00",
+"club": "us-sassuolo",
+"comp": "Serie A",
+"eerst_gezien": "2027-01-01",
+"eerst_nu": null,
+"fases": [
+[
+"vrij",
+"2027-11-23T16:00",
+"Verkoop (vrije prijs; Tribuna Sud alleen met SassuoloCard)"
+]
+],
+"tegen": "Napoli"
+},
+"us-sassuolo|2027-12-19|Parma": {
+"aftrap": "2027-12-19T15:00",
+"club": "us-sassuolo",
+"comp": "Serie A",
+"eerst_gezien": "2027-01-01",
+"eerst_nu": null,
+"fases": [
+[
+"vrij",
+"2027-12-15T16:00",
+"Verkoop (vrije prijs; Tribuna Sud alleen met SassuoloCard)"
+]
+],
+"tegen": "Parma"
+},
 "utrecht|2026-12-12|Fortuna Sittard": {
 "aftrap": "2026-12-12T16:30",
 "club": "utrecht",
@@ -10116,6 +11114,31 @@
 "vrij",
 "2026-12-07T16:00",
 "Vrije verkoop"
+],
+[
+"lid",
+"2027-11-30T13:00",
+"Leden – Home Group A"
+],
+[
+"lid",
+"2027-12-02T13:00",
+"Leden – Home Group B"
+],
+[
+"lid",
+"2027-12-04T13:00",
+"Leden – Home Group C"
+],
+[
+"lid",
+"2027-12-07T11:00",
+"Leden – Home Group D"
+],
+[
+"vrij",
+"2027-12-07T16:00",
+"Vrije verkoop"
 ]
 ],
 "tegen": "Cardiff City"
@@ -10150,6 +11173,31 @@
 [
 "vrij",
 "2026-12-07T16:00",
+"Vrije verkoop"
+],
+[
+"lid",
+"2027-11-30T13:00",
+"Leden – Home Group A"
+],
+[
+"lid",
+"2027-12-02T13:00",
+"Leden – Home Group B"
+],
+[
+"lid",
+"2027-12-04T13:00",
+"Leden – Home Group C"
+],
+[
+"lid",
+"2027-12-07T11:00",
+"Leden – Home Group D"
+],
+[
+"vrij",
+"2027-12-07T16:00",
 "Vrije verkoop"
 ]
 ],

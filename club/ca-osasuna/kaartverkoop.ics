@@ -8,21 +8,6 @@ X-WR-TIMEZONE:Europe/Amsterdam
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:osasuna-2027-01-10-vrij-1@footballticketscout.com
-DTSTAMP:20260101T000000Z
-DTSTART:20261231T083000Z
-DTEND:20261231T084500Z
-SUMMARY:Kaartverkoop CA Osasuna – FC Barcelona: Vrije verkoop
-DESCRIPTION:Vrije verkoop. CA Osasuna – FC Barcelona (La Liga\, zondag 10
-  januari 2027 om 21:00). https://footballticketscout.com/club/ca-osasuna/
-URL:https://footballticketscout.com/club/ca-osasuna/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Kaartverkoop CA Osasuna – FC Barcelona: Vrije verkoop
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:osasuna-2027-01-10-seizoen-2@footballticketscout.com
 DTSTAMP:20260101T000000Z
 DTSTART:20270104T083000Z

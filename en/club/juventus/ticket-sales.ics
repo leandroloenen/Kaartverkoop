@@ -7,4 +7,115 @@ X-WR-CALNAME:Ticket sales Juventus
 X-WR-TIMEZONE:Europe/Amsterdam
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:juventus-2027-01-06-clubkaart-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271124T150000Z
+DTEND:20271124T151500Z
+SUMMARY:Ticket sale Juventus – Torino: Juventus Card
+DESCRIPTION:Juventus Card. Juventus – Torino (Serie A\, Wednesday 6 Janua
+ ry 2027 at 11:30). https://footballticketscout.com/en/club/juventus/
+URL:https://footballticketscout.com/en/club/juventus/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ticket sale Juventus – Torino: Juventus Card
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:juventus-2027-01-06-vrij-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271209T110000Z
+DTEND:20271209T111500Z
+SUMMARY:Ticket sale Juventus – Torino: General sale
+DESCRIPTION:General sale. Juventus – Torino (Serie A\, Wednesday 6 Januar
+ y 2027 at 11:30). https://footballticketscout.com/en/club/juventus/
+URL:https://footballticketscout.com/en/club/juventus/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ticket sale Juventus – Torino: General sale
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:juventus-2027-01-17-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271130T140000Z
+DTEND:20271130T141500Z
+SUMMARY:Ticket sale Juventus – Genoa: Member (J1897 / Black&White)
+DESCRIPTION:Member (J1897 / Black&White). Juventus – Genoa (Serie A\, Sun
+ day 17 January 2027 at 19:45). https://footballticketscout.com/en/club/juv
+ entus/
+URL:https://footballticketscout.com/en/club/juventus/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ticket sale Juventus – Genoa: Member (J1897 / Black&White)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:juventus-2027-01-17-vrij-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271204T140000Z
+DTEND:20271204T141500Z
+SUMMARY:Ticket sale Juventus – Genoa: General sale
+DESCRIPTION:General sale. Juventus – Genoa (Serie A\, Sunday 17 January 2
+ 027 at 19:45). https://footballticketscout.com/en/club/juventus/
+URL:https://footballticketscout.com/en/club/juventus/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ticket sale Juventus – Genoa: General sale
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:juventus-2027-01-24-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271130T140000Z
+DTEND:20271130T141500Z
+SUMMARY:Ticket sale Juventus – Cagliari: Member (J1897 / Black&White)
+DESCRIPTION:Member (J1897 / Black&White). Juventus – Cagliari (Serie A\, 
+ Sunday 24 January 2027 at 19:45). https://footballticketscout.com/en/club/
+ juventus/
+URL:https://footballticketscout.com/en/club/juventus/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ticket sale Juventus – Cagliari: Member (J1897 / Black&White)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:juventus-2027-01-28-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270928T130000Z
+DTEND:20270928T131500Z
+SUMMARY:Ticket sale Juventus – Real Sociedad: Member (J1897 / Black&White
+ )
+DESCRIPTION:Member (J1897 / Black&White). Juventus – Real Sociedad (Europ
+ a League\, Thursday 28 January 2027 at 20:00). https://footballticketscout
+ .com/en/club/juventus/
+URL:https://footballticketscout.com/en/club/juventus/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ticket sale Juventus – Real Sociedad: Member (J1897 / Black&W
+ hite)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:juventus-2027-01-28-vrij-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271001T130000Z
+DTEND:20271001T131500Z
+SUMMARY:Ticket sale Juventus – Real Sociedad: General sale
+DESCRIPTION:General sale. Juventus – Real Sociedad (Europa League\, Thurs
+ day 28 January 2027 at 20:00). https://footballticketscout.com/en/club/juv
+ entus/
+URL:https://footballticketscout.com/en/club/juventus/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ticket sale Juventus – Real Sociedad: General sale
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
 END:VCALENDAR

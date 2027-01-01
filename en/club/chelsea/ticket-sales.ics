@@ -7,4 +7,59 @@ X-WR-CALNAME:Ticket sales Chelsea
 X-WR-TIMEZONE:Europe/Amsterdam
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:chelsea-2027-01-10-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270921T110000Z
+DTEND:20270921T111500Z
+SUMMARY:Ticket sale Chelsea – Manchester United: Application window for m
+ embers (True Blue+\, True Blue\, CFC Blue\, Junior Blue)
+DESCRIPTION:Application window for members (True Blue+\, True Blue\, CFC Bl
+ ue\, Junior Blue). Chelsea – Manchester United (FA Cup\, Sunday 10 Janua
+ ry 2027 at 17:30). https://footballticketscout.com/en/club/chelsea/
+URL:https://footballticketscout.com/en/club/chelsea/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ticket sale Chelsea – Manchester United: Application window f
+ or members (True Blue+\, True Blue\, CFC Blue\, Junior Blue)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:chelsea-2027-01-16-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271214T120000Z
+DTEND:20271214T121500Z
+SUMMARY:Ticket sale Chelsea – Sunderland: Application window for members 
+ (True Blue+\, True Blue\, CFC Blue\, Junior Blue)
+DESCRIPTION:Application window for members (True Blue+\, True Blue\, CFC Bl
+ ue\, Junior Blue). Chelsea – Sunderland (Premier League\, Saturday 16 Ja
+ nuary 2027 at 16:00). https://footballticketscout.com/en/club/chelsea/
+URL:https://footballticketscout.com/en/club/chelsea/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ticket sale Chelsea – Sunderland: Application window for memb
+ ers (True Blue+\, True Blue\, CFC Blue\, Junior Blue)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:chelsea-2027-01-30-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271229T120000Z
+DTEND:20271229T121500Z
+SUMMARY:Ticket sale Chelsea – Nottingham Forest: Application window for m
+ embers (True Blue+\, True Blue\, CFC Blue\, Junior Blue)
+DESCRIPTION:Application window for members (True Blue+\, True Blue\, CFC Bl
+ ue\, Junior Blue). Chelsea – Nottingham Forest (Premier League\, Saturda
+ y 30 January 2027 at 18:30). https://footballticketscout.com/en/club/chels
+ ea/
+URL:https://footballticketscout.com/en/club/chelsea/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ticket sale Chelsea – Nottingham Forest: Application window f
+ or members (True Blue+\, True Blue\, CFC Blue\, Junior Blue)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
 END:VCALENDAR

@@ -8,7 +8,7 @@ X-WR-TIMEZONE:Europe/Amsterdam
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:fulham-2027-01-23-seizoen-1@footballticketscout.com
+UID:fulham-2027-01-23-seizoen-0@footballticketscout.com
 DTSTAMP:20260101T000000Z
 DTSTART:20270104T093000Z
 DTEND:20270104T094500Z
@@ -26,7 +26,7 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:fulham-2027-01-23-vrij-2@footballticketscout.com
+UID:fulham-2027-01-23-vrij-1@footballticketscout.com
 DTSTAMP:20260101T000000Z
 DTSTART:20270106T093000Z
 DTEND:20270106T094500Z
@@ -44,7 +44,7 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:fulham-2027-01-23-vrij-3@footballticketscout.com
+UID:fulham-2027-01-23-vrij-2@footballticketscout.com
 DTSTAMP:20260101T000000Z
 DTSTART:20270107T093000Z
 DTEND:20270107T094500Z
@@ -56,6 +56,71 @@ URL:https://footballticketscout.com/de/club/fulham/
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Kartenverkauf Fulham – Aston Villa: Freier Verkauf
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fulham-2027-01-23-lid-3@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271230T093000Z
+DTEND:20271230T094500Z
+SUMMARY:Kartenverkauf Fulham – Aston Villa: Mitglieder
+DESCRIPTION:Mitglieder. Fulham – Aston Villa (Premier League\, Samstag 23
+  Januar 2027 um 16:00). https://footballticketscout.com/de/club/fulham/
+URL:https://footballticketscout.com/de/club/fulham/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kartenverkauf Fulham – Aston Villa: Mitglieder
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fulham-2027-12-30-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271123T093000Z
+DTEND:20271123T094500Z
+SUMMARY:Kartenverkauf Fulham – Arsenal: Mitglieder
+DESCRIPTION:Mitglieder. Fulham – Arsenal (Premier League\, Donnerstag 30 
+ Dezember 2027 um 20:30). https://footballticketscout.com/de/club/fulham/
+URL:https://footballticketscout.com/de/club/fulham/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kartenverkauf Fulham – Arsenal: Mitglieder
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fulham-2027-12-30-seizoen-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271125T093000Z
+DTEND:20271125T094500Z
+SUMMARY:Kartenverkauf Fulham – Arsenal: Dauerkarteninhaber (extra tickets
+ )
+DESCRIPTION:Dauerkarteninhaber (extra tickets). Fulham – Arsenal (Premier
+  League\, Donnerstag 30 Dezember 2027 um 20:30). https://footballticketsco
+ ut.com/de/club/fulham/
+URL:https://footballticketscout.com/de/club/fulham/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kartenverkauf Fulham – Arsenal: Dauerkarteninhaber (extra tic
+ kets)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fulham-2027-12-30-vrij-2@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271127T093000Z
+DTEND:20271127T094500Z
+SUMMARY:Kartenverkauf Fulham – Arsenal: Supporters with booking history
+DESCRIPTION:Supporters with booking history. Fulham – Arsenal (Premier Le
+ ague\, Donnerstag 30 Dezember 2027 um 20:30). https://footballticketscout.
+ com/de/club/fulham/
+URL:https://footballticketscout.com/de/club/fulham/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kartenverkauf Fulham – Arsenal: Supporters with booking histo
+ ry
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT

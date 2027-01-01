@@ -7,4 +7,128 @@ X-WR-CALNAME:Ticket sales Portsmouth
 X-WR-TIMEZONE:Europe/Amsterdam
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:portsmouth-2027-01-16-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271210T100000Z
+DTEND:20271210T101500Z
+SUMMARY:Ticket sale Portsmouth – Norwich: Members
+DESCRIPTION:Members. Portsmouth – Norwich (Championship\, Saturday 16 Jan
+ uary 2027 at 16:00). https://footballticketscout.com/en/club/portsmouth/
+URL:https://footballticketscout.com/en/club/portsmouth/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ticket sale Portsmouth – Norwich: Members
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:portsmouth-2027-01-16-vrij-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271211T100000Z
+DTEND:20271211T101500Z
+SUMMARY:Ticket sale Portsmouth – Norwich: General sale
+DESCRIPTION:General sale. Portsmouth – Norwich (Championship\, Saturday 1
+ 6 January 2027 at 16:00). https://footballticketscout.com/en/club/portsmou
+ th/
+URL:https://footballticketscout.com/en/club/portsmouth/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ticket sale Portsmouth – Norwich: General sale
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:portsmouth-2027-01-23-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271210T100000Z
+DTEND:20271210T101500Z
+SUMMARY:Ticket sale Portsmouth – Burnley: Members
+DESCRIPTION:Members. Portsmouth – Burnley (Championship\, Saturday 23 Jan
+ uary 2027 at 16:00). https://footballticketscout.com/en/club/portsmouth/
+URL:https://footballticketscout.com/en/club/portsmouth/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ticket sale Portsmouth – Burnley: Members
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:portsmouth-2027-01-23-vrij-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271211T100000Z
+DTEND:20271211T101500Z
+SUMMARY:Ticket sale Portsmouth – Burnley: General sale
+DESCRIPTION:General sale. Portsmouth – Burnley (Championship\, Saturday 2
+ 3 January 2027 at 16:00). https://footballticketscout.com/en/club/portsmou
+ th/
+URL:https://footballticketscout.com/en/club/portsmouth/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ticket sale Portsmouth – Burnley: General sale
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:portsmouth-2027-02-06-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271210T100000Z
+DTEND:20271210T101500Z
+SUMMARY:Ticket sale Portsmouth – Bolton: Members
+DESCRIPTION:Members. Portsmouth – Bolton (Championship\, Saturday 6 Febru
+ ary 2027 at 16:00). https://footballticketscout.com/en/club/portsmouth/
+URL:https://footballticketscout.com/en/club/portsmouth/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ticket sale Portsmouth – Bolton: Members
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:portsmouth-2027-02-06-vrij-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271211T100000Z
+DTEND:20271211T101500Z
+SUMMARY:Ticket sale Portsmouth – Bolton: General sale
+DESCRIPTION:General sale. Portsmouth – Bolton (Championship\, Saturday 6 
+ February 2027 at 16:00). https://footballticketscout.com/en/club/portsmout
+ h/
+URL:https://footballticketscout.com/en/club/portsmouth/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ticket sale Portsmouth – Bolton: General sale
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:portsmouth-2027-02-13-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271210T100000Z
+DTEND:20271210T101500Z
+SUMMARY:Ticket sale Portsmouth – Charlton: Members
+DESCRIPTION:Members. Portsmouth – Charlton (Championship\, Saturday 13 Fe
+ bruary 2027 at 13:30). https://footballticketscout.com/en/club/portsmouth/
+URL:https://footballticketscout.com/en/club/portsmouth/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ticket sale Portsmouth – Charlton: Members
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:portsmouth-2027-02-13-vrij-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271211T100000Z
+DTEND:20271211T101500Z
+SUMMARY:Ticket sale Portsmouth – Charlton: General sale
+DESCRIPTION:General sale. Portsmouth – Charlton (Championship\, Saturday 
+ 13 February 2027 at 13:30). https://footballticketscout.com/en/club/portsm
+ outh/
+URL:https://footballticketscout.com/en/club/portsmouth/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ticket sale Portsmouth – Charlton: General sale
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
 END:VCALENDAR

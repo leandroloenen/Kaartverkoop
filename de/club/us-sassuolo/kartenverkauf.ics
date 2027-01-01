@@ -8,20 +8,38 @@ X-WR-TIMEZONE:Europe/Amsterdam
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:us-sassuolo-2027-01-07-vrij-0@footballticketscout.com
+UID:us-sassuolo-2027-11-29-vrij-0@footballticketscout.com
 DTSTAMP:20260101T000000Z
-DTSTART:20261230T150000Z
-DTEND:20261230T151500Z
-SUMMARY:Kartenverkauf US Sassuolo – Udinese: Verkauf (Normalpreis\; Tribu
- na Sud nur mit SassuoloCard)
+DTSTART:20271123T150000Z
+DTEND:20271123T151500Z
+SUMMARY:Kartenverkauf US Sassuolo – Napoli: Verkauf (Normalpreis\; Tribun
+ a Sud nur mit SassuoloCard)
 DESCRIPTION:Verkauf (Normalpreis\; Tribuna Sud nur mit SassuoloCard). US Sa
- ssuolo – Udinese (Serie A\, Donnerstag 7 Januar 2027 um 18:30). https://
- footballticketscout.com/de/club/us-sassuolo/
+ ssuolo – Napoli (Serie A\, Montag 29 November 2027 um 15:00). https://fo
+ otballticketscout.com/de/club/us-sassuolo/
 URL:https://footballticketscout.com/de/club/us-sassuolo/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Kartenverkauf US Sassuolo – Udinese: Verkauf (Normalpreis\; T
- ribuna Sud nur mit SassuoloCard)
+DESCRIPTION:Kartenverkauf US Sassuolo – Napoli: Verkauf (Normalpreis\; Tr
+ ibuna Sud nur mit SassuoloCard)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:us-sassuolo-2027-12-19-vrij-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271215T150000Z
+DTEND:20271215T151500Z
+SUMMARY:Kartenverkauf US Sassuolo – Parma: Verkauf (Normalpreis\; Tribuna
+  Sud nur mit SassuoloCard)
+DESCRIPTION:Verkauf (Normalpreis\; Tribuna Sud nur mit SassuoloCard). US Sa
+ ssuolo – Parma (Serie A\, Sonntag 19 Dezember 2027 um 15:00). https://fo
+ otballticketscout.com/de/club/us-sassuolo/
+URL:https://footballticketscout.com/de/club/us-sassuolo/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kartenverkauf US Sassuolo – Parma: Verkauf (Normalpreis\; Tri
+ buna Sud nur mit SassuoloCard)
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT

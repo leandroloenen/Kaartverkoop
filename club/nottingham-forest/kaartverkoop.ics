@@ -7,4 +7,161 @@ X-WR-CALNAME:Kaartverkoop Nottingham Forest
 X-WR-TIMEZONE:Europe/Amsterdam
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:forest-2027-01-02-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271130T100000Z
+DTEND:20271130T101500Z
+SUMMARY:Kaartverkoop Nottingham Forest – Fulham: MyForest Pro-leden
+DESCRIPTION:MyForest Pro-leden. Nottingham Forest – Fulham (Premier Leagu
+ e\, zaterdag 2 januari 2027 om 16:00). https://footballticketscout.com/clu
+ b/nottingham-forest/
+URL:https://footballticketscout.com/club/nottingham-forest/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop Nottingham Forest – Fulham: MyForest Pro-leden
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:forest-2027-01-02-lid-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271201T100000Z
+DTEND:20271201T101500Z
+SUMMARY:Kaartverkoop Nottingham Forest – Fulham: MyForest Plus-leden
+DESCRIPTION:MyForest Plus-leden. Nottingham Forest – Fulham (Premier Leag
+ ue\, zaterdag 2 januari 2027 om 16:00). https://footballticketscout.com/cl
+ ub/nottingham-forest/
+URL:https://footballticketscout.com/club/nottingham-forest/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop Nottingham Forest – Fulham: MyForest Plus-leden
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:forest-2027-01-02-lid-2@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271202T100000Z
+DTEND:20271202T101500Z
+SUMMARY:Kaartverkoop Nottingham Forest – Fulham: MyForest Core-leden\, Ju
+ nior Reds\, International Reds
+DESCRIPTION:MyForest Core-leden\, Junior Reds\, International Reds. Notting
+ ham Forest – Fulham (Premier League\, zaterdag 2 januari 2027 om 16:00).
+  https://footballticketscout.com/club/nottingham-forest/
+URL:https://footballticketscout.com/club/nottingham-forest/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop Nottingham Forest – Fulham: MyForest Core-leden\
+ , Junior Reds\, International Reds
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:forest-2027-01-02-lid-3@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271202T140000Z
+DTEND:20271202T141500Z
+SUMMARY:Kaartverkoop Nottingham Forest – Fulham: Loting voor leden: aanvr
+ agen openen
+DESCRIPTION:Loting voor leden: aanvragen openen. Nottingham Forest – Fulh
+ am (Premier League\, zaterdag 2 januari 2027 om 16:00). https://footballti
+ cketscout.com/club/nottingham-forest/
+URL:https://footballticketscout.com/club/nottingham-forest/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop Nottingham Forest – Fulham: Loting voor leden: a
+ anvragen openen
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:forest-2027-01-02-lid-4@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271203T160000Z
+DTEND:20271203T161500Z
+SUMMARY:Kaartverkoop Nottingham Forest – Fulham: Loting: uitslag en aanko
+ opvenster opent
+DESCRIPTION:Loting: uitslag en aankoopvenster opent. Nottingham Forest – 
+ Fulham (Premier League\, zaterdag 2 januari 2027 om 16:00). https://footba
+ llticketscout.com/club/nottingham-forest/
+URL:https://footballticketscout.com/club/nottingham-forest/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop Nottingham Forest – Fulham: Loting: uitslag en a
+ ankoopvenster opent
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:forest-2027-01-02-lid-5@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271204T100000Z
+DTEND:20271204T101500Z
+SUMMARY:Kaartverkoop Nottingham Forest – Fulham: Tweede verkoop (leden)
+DESCRIPTION:Tweede verkoop (leden). Nottingham Forest – Fulham (Premier L
+ eague\, zaterdag 2 januari 2027 om 16:00). https://footballticketscout.com
+ /club/nottingham-forest/
+URL:https://footballticketscout.com/club/nottingham-forest/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop Nottingham Forest – Fulham: Tweede verkoop (lede
+ n)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:forest-2027-01-24-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271221T100000Z
+DTEND:20271221T101500Z
+SUMMARY:Kaartverkoop Nottingham Forest – AFC Bournemouth: MyForest Pro-le
+ den
+DESCRIPTION:MyForest Pro-leden. Nottingham Forest – AFC Bournemouth (Prem
+ ier League\, zondag 24 januari 2027 om 15:00). https://footballticketscout
+ .com/club/nottingham-forest/
+URL:https://footballticketscout.com/club/nottingham-forest/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop Nottingham Forest – AFC Bournemouth: MyForest Pr
+ o-leden
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:forest-2027-01-24-lid-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271222T100000Z
+DTEND:20271222T101500Z
+SUMMARY:Kaartverkoop Nottingham Forest – AFC Bournemouth: MyForest Plus-l
+ eden
+DESCRIPTION:MyForest Plus-leden. Nottingham Forest – AFC Bournemouth (Pre
+ mier League\, zondag 24 januari 2027 om 15:00). https://footballticketscou
+ t.com/club/nottingham-forest/
+URL:https://footballticketscout.com/club/nottingham-forest/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop Nottingham Forest – AFC Bournemouth: MyForest Pl
+ us-leden
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:forest-2027-01-24-lid-2@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271223T100000Z
+DTEND:20271223T101500Z
+SUMMARY:Kaartverkoop Nottingham Forest – AFC Bournemouth: MyForest Core-l
+ eden\, Junior Reds\, International Reds
+DESCRIPTION:MyForest Core-leden\, Junior Reds\, International Reds. Notting
+ ham Forest – AFC Bournemouth (Premier League\, zondag 24 januari 2027 om
+  15:00). https://footballticketscout.com/club/nottingham-forest/
+URL:https://footballticketscout.com/club/nottingham-forest/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop Nottingham Forest – AFC Bournemouth: MyForest Co
+ re-leden\, Junior Reds\, International Reds
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
 END:VCALENDAR

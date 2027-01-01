@@ -7,4 +7,95 @@ X-WR-CALNAME:Kaartverkoop Liverpool
 X-WR-TIMEZONE:Europe/Amsterdam
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:liverpool-2027-01-13-seizoen-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270105T130000Z
+DTEND:20270105T131500Z
+SUMMARY:Kaartverkoop Liverpool – Crystal Palace: Priority Right Holders (
+ gegarandeerd)
+DESCRIPTION:Priority Right Holders (gegarandeerd). Liverpool – Crystal Pa
+ lace (League Cup\, woensdag 13 januari 2027 om 21:00). https://footballtic
+ ketscout.com/club/liverpool/
+URL:https://footballticketscout.com/club/liverpool/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop Liverpool – Crystal Palace: Priority Right Holde
+ rs (gegarandeerd)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:liverpool-2027-01-13-lid-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270105T150000Z
+DTEND:20270105T151500Z
+SUMMARY:Kaartverkoop Liverpool – Crystal Palace: Leden met tegoed 2 (niet
+  gegarandeerd)
+DESCRIPTION:Leden met tegoed 2 (niet gegarandeerd). Liverpool – Crystal P
+ alace (League Cup\, woensdag 13 januari 2027 om 21:00). https://footballti
+ cketscout.com/club/liverpool/
+URL:https://footballticketscout.com/club/liverpool/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop Liverpool – Crystal Palace: Leden met tegoed 2 (
+ niet gegarandeerd)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:liverpool-2027-01-13-lid-2@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270106T081500Z
+DTEND:20270106T083000Z
+SUMMARY:Kaartverkoop Liverpool – Crystal Palace: Leden met tegoed 1 (afha
+ nkelijk van beschikbaarheid)
+DESCRIPTION:Leden met tegoed 1 (afhankelijk van beschikbaarheid). Liverpool
+  – Crystal Palace (League Cup\, woensdag 13 januari 2027 om 21:00). http
+ s://footballticketscout.com/club/liverpool/
+URL:https://footballticketscout.com/club/liverpool/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop Liverpool – Crystal Palace: Leden met tegoed 1 (
+ afhankelijk van beschikbaarheid)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:liverpool-2027-01-13-lid-3@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270107T110000Z
+DTEND:20270107T111500Z
+SUMMARY:Kaartverkoop Liverpool – Crystal Palace: Geregistreerde seizoenka
+ arthouders en All Red-leden (alleen als er kaarten over zijn)
+DESCRIPTION:Geregistreerde seizoenkaarthouders en All Red-leden (alleen als
+  er kaarten over zijn). Liverpool – Crystal Palace (League Cup\, woensda
+ g 13 januari 2027 om 21:00). https://footballticketscout.com/club/liverpoo
+ l/
+URL:https://footballticketscout.com/club/liverpool/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop Liverpool – Crystal Palace: Geregistreerde seizo
+ enkaarthouders en All Red-leden (alleen als er kaarten over zijn)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:liverpool-2027-01-13-vrij-4@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271230T100000Z
+DTEND:20271230T101500Z
+SUMMARY:Kaartverkoop Liverpool – Crystal Palace: Loting voor inwoners (L-
+ postcode): aanmelden opent
+DESCRIPTION:Loting voor inwoners (L-postcode): aanmelden opent. Liverpool 
+ – Crystal Palace (League Cup\, woensdag 13 januari 2027 om 21:00). https
+ ://footballticketscout.com/club/liverpool/
+URL:https://footballticketscout.com/club/liverpool/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop Liverpool – Crystal Palace: Loting voor inwoners
+  (L-postcode): aanmelden opent
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
 END:VCALENDAR

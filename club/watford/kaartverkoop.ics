@@ -7,4 +7,164 @@ X-WR-CALNAME:Kaartverkoop Watford
 X-WR-TIMEZONE:Europe/Amsterdam
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:watford-2027-02-17-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271130T120000Z
+DTEND:20271130T121500Z
+SUMMARY:Kaartverkoop Watford – Cardiff City: Leden – Home Group A
+DESCRIPTION:Leden – Home Group A. Watford – Cardiff City (Championship\
+ , woensdag 17 februari 2027 om 21:00). https://footballticketscout.com/clu
+ b/watford/
+URL:https://footballticketscout.com/club/watford/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop Watford – Cardiff City: Leden – Home Group A
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:watford-2027-02-17-lid-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271202T120000Z
+DTEND:20271202T121500Z
+SUMMARY:Kaartverkoop Watford – Cardiff City: Leden – Home Group B
+DESCRIPTION:Leden – Home Group B. Watford – Cardiff City (Championship\
+ , woensdag 17 februari 2027 om 21:00). https://footballticketscout.com/clu
+ b/watford/
+URL:https://footballticketscout.com/club/watford/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop Watford – Cardiff City: Leden – Home Group B
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:watford-2027-02-17-lid-2@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271204T120000Z
+DTEND:20271204T121500Z
+SUMMARY:Kaartverkoop Watford – Cardiff City: Leden – Home Group C
+DESCRIPTION:Leden – Home Group C. Watford – Cardiff City (Championship\
+ , woensdag 17 februari 2027 om 21:00). https://footballticketscout.com/clu
+ b/watford/
+URL:https://footballticketscout.com/club/watford/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop Watford – Cardiff City: Leden – Home Group C
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:watford-2027-02-17-lid-3@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271207T100000Z
+DTEND:20271207T101500Z
+SUMMARY:Kaartverkoop Watford – Cardiff City: Leden – Home Group D
+DESCRIPTION:Leden – Home Group D. Watford – Cardiff City (Championship\
+ , woensdag 17 februari 2027 om 21:00). https://footballticketscout.com/clu
+ b/watford/
+URL:https://footballticketscout.com/club/watford/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop Watford – Cardiff City: Leden – Home Group D
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:watford-2027-02-17-vrij-4@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271207T150000Z
+DTEND:20271207T151500Z
+SUMMARY:Kaartverkoop Watford – Cardiff City: Vrije verkoop
+DESCRIPTION:Vrije verkoop. Watford – Cardiff City (Championship\, woensda
+ g 17 februari 2027 om 21:00). https://footballticketscout.com/club/watford
+ /
+URL:https://footballticketscout.com/club/watford/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop Watford – Cardiff City: Vrije verkoop
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:watford-2027-02-20-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271130T120000Z
+DTEND:20271130T121500Z
+SUMMARY:Kaartverkoop Watford – Bristol City: Leden – Home Group A
+DESCRIPTION:Leden – Home Group A. Watford – Bristol City (Championship\
+ , zaterdag 20 februari 2027 om 13:30). https://footballticketscout.com/clu
+ b/watford/
+URL:https://footballticketscout.com/club/watford/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop Watford – Bristol City: Leden – Home Group A
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:watford-2027-02-20-lid-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271202T120000Z
+DTEND:20271202T121500Z
+SUMMARY:Kaartverkoop Watford – Bristol City: Leden – Home Group B
+DESCRIPTION:Leden – Home Group B. Watford – Bristol City (Championship\
+ , zaterdag 20 februari 2027 om 13:30). https://footballticketscout.com/clu
+ b/watford/
+URL:https://footballticketscout.com/club/watford/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop Watford – Bristol City: Leden – Home Group B
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:watford-2027-02-20-lid-2@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271204T120000Z
+DTEND:20271204T121500Z
+SUMMARY:Kaartverkoop Watford – Bristol City: Leden – Home Group C
+DESCRIPTION:Leden – Home Group C. Watford – Bristol City (Championship\
+ , zaterdag 20 februari 2027 om 13:30). https://footballticketscout.com/clu
+ b/watford/
+URL:https://footballticketscout.com/club/watford/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop Watford – Bristol City: Leden – Home Group C
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:watford-2027-02-20-lid-3@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271207T100000Z
+DTEND:20271207T101500Z
+SUMMARY:Kaartverkoop Watford – Bristol City: Leden – Home Group D
+DESCRIPTION:Leden – Home Group D. Watford – Bristol City (Championship\
+ , zaterdag 20 februari 2027 om 13:30). https://footballticketscout.com/clu
+ b/watford/
+URL:https://footballticketscout.com/club/watford/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop Watford – Bristol City: Leden – Home Group D
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:watford-2027-02-20-vrij-4@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271207T150000Z
+DTEND:20271207T151500Z
+SUMMARY:Kaartverkoop Watford – Bristol City: Vrije verkoop
+DESCRIPTION:Vrije verkoop. Watford – Bristol City (Championship\, zaterda
+ g 20 februari 2027 om 13:30). https://footballticketscout.com/club/watford
+ /
+URL:https://footballticketscout.com/club/watford/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop Watford – Bristol City: Vrije verkoop
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
 END:VCALENDAR

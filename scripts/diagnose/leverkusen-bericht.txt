@@ -64,6 +64,24 @@ TRAVEL TO THE GAME TOGETHER WITH 🚘🤝
 Don’t want to drive to the match on your own, or do you still have spare seats in your car? Then use the official Bayer 04 car-share platform, WERKSELFgo! Simply sign up for free using your Bayer 04 account and find the right lift to the match! You can find further details HERE.
 
 RELATED NEWS
+BAYER 04 - 01.01.2027
+RUDI RECOUNTS… VOLLBORN JANUARY HIGHLIGHTS
+
+Rüdiger Vollborn has been at the club for 40 years, he holds the record number of Bundesliga appearances for the club (401) and is the only Bayer 04 player to have won both the UEFA Cup (1988) and the DFB Pokal (1993). And the Berliner stayed with the Werkself after ending his impressive playing career working as a goalkeeping coach for the following nine years. Vollborn now works under the Bayer Cross as a fan liaison officer and club archivist. Since February 2021, the personal Black and Red lexicon takes Werkself fans under the heading of 'Rudi recounts...' on a brief trip through the history of Bayer 04 every month…
+
+SHOW MORE
+BAYER 04 - 31.12.2026
+HOUSE COLLAPSE IN LEVERKUSEN: CITY COUNCIL SETS UP DONATION ACCOUNT FOR THOSE AFFECTED
+
+Following the collapse of a house in the Alkenrath district in the early hours of Monday morning, the City of Leverkusen has set up a donation account for the tenants most directly affected. Bayer 04 would also like to draw attention to this initiative and help ensure that local people receive the support they need.
+
+SHOW MORE
+BAYER 04 - 31.12.2026
+WERKSELF REVIEW 2026: A YEAR OF PROGRESS. A WINTER AT THE TOP.
+
+Anyone looking at the Bundesliga table at the end of this eventful year is likely to let their imagination run wild for a moment. After all, Bayer 04 are right where things could hardly look better: at the top. It is a sight that brings back memories and gives rise to dreams. Behind this top spot, however, lie twelve months that have demanded a great deal from the Werkself. Months that have repeatedly put them to the test and presented them with new challenges, but which have ultimately helped to mould a team in transition into an increasingly cohesive unit. And so, for those who care to look back, what stands out above all is a Werkself side rising to the challenge. A team that has grown closer together through these challenges. The top spot at the end of the year is therefore not just a pleasing sight in the league table, but also an expression of a development that is far from complete. For as tempting as the view of the here and now may be, there is little doubt this wonderful situation needs consolidation…
+
+SHOW MORE
 WOMEN - 30.12.2026
 ‘CHANGE ON THIS SCALE TAKES TIME’: FEIFEL ON THE WOMEN’S TEAM IN 2026
 
@@ -74,24 +92,6 @@ BAYER 04 - 30.12.2026
 CARRO ON HOUSE COLLAPSE IN LEVERKUSEN: ‘WE STAND TOGETHER’
 
 Following the collapse of a house in the Alkenrath district of Leverkusen in the early hours of Monday morning, Fernando Carro, Bayer 04 CEO, has expressed his condolences on behalf of the club.
-
-SHOW MORE
-BAYER 04 - 29.12.2026
-VOTE FOR MOREIRA AS BUNDESLIGA ‘ROOKIE OF THE MONTH’ FOR DECEMBER NOW
-
-The Bundesliga has announced the three nominees for the Bundesliga ‘Rookie of the Month’ award for December. Among those in the running is Werkself player Afonso Moreira. Bayer 04 fans can now vote for their favourite on the Bundesliga app up to Thursday 31 December (19:00 CET).
-
-SHOW MORE
-ESPORTS - 28.12.2026
-#B04ESPORTS REVIEW 2026: BACK AMONGST GERMANY’S BEST – UNLUCKY IN FINAL THIRD OF THE SEASON
-
-Once again, an eventful year has come to an end for the Leverkusen eSports team. A successful start – reaching the semi-finals in the fourth VBL CC showdown last season – was followed in the spring by participation in the biggest club event on the German eSports scene for the third year running, with the final event – and for Bayer 04, then runners-up, a place in the top eight marked yet another successful end to the season. Yet while the Landwehr cousins were still battling for trophies and places in the finals during the first half of the year, their journey through the new season in the autumn turned into a test of patience. Suddenly, strong point totals were no longer enough, and the bit of luck needed to take the next step was on the opponents’ side. A look back at twelve months of success, agonisingly close encounters and the firm resolve to challenge for the top again in 2027.
-
-SHOW MORE
-BAYER 04 - 28.12.2026
-AIMING FOR NEW SUCCESS WITH VISION AND DETERMINATION: CARRO AND ROLFES END-OF-YEAR INTERVIEW
-
-The Werkself have ended the 2026 Hinrunde in the best possible way with an impressive run of six consecutive wins. The Black and Reds have achieved top spot in the table, meaning they head into the winter break leading the Bundesliga. It is a way to end the year that not only inspires enthusiasm on the pitch but also fuels anticipation for everything 2027 has in store. In a major joint interview with bayer04.de, CEO Fernando Carro and Managing Director Sport Simon Rolfes take stock, discuss a ‘bold’ decision made in the summer and draw parallels between the current season and the building of the 2024 double-winning team. They also look ahead to major structural projects and set out clear and ambitious goals for the new year.
 
 SHOW MORE
 
@@ -130,32 +130,30 @@ Contact
 hoofdpagina: 200 https://www.bayer04.de/en-us/news/bundesliga/tickets-for-the-home-match-against-sv-07-elversberg server=- cf-ray=nee inhoud=text/html;charset=UTF-8
 eindadres: https://www.bayer04.de/en-us/news/bundesliga/tickets-for-the-home-match-against-sv-07-elversberg
 titel: Tickets for the home match against SV 07 Elversberg | Bayer04.de
-lengte html: 149562 tekens; frames: 1
-xhr/fetch: 200 POST https://www.google.com/ccm/collect?rcb=18&frm=0&apvc=1&auid=1778469530.1798721945&dt=Tickets%20for%20the%20home%20match%20against%20SV%2007% (-)
-xhr/fetch: 204 POST https://ad.doubleclick.net/ccm/s/collect?auid=1778469530.1798721945&gtm=45be6cg1v9165828971za208zd9165828971xecxf1&fmt=8 (-)
-xhr/fetch: 200 POST https://www.google.com/rmkt/collect/11217995571/?random=1798721945482&cv=11&fst=1798721945482&fmt=8&bg=ffffff&guid=ON&async=1&en=gtag.config (-)
+lengte html: 149458 tekens; frames: 1
 xhr/fetch: 200 GET https://www.bayer04.de/env.json (application/json; charset=UTF-)
+xhr/fetch: 204 POST https://ad.doubleclick.net/ccm/s/collect?auid=1507862276.1798810298&gtm=45be6cg1v9165828971za208zd9165828971xecxf1&fmt=8 (-)
+xhr/fetch: 200 POST https://www.google.com/ccm/collect?rcb=15&frm=0&apvc=1&auid=1507862276.1798810298&dt=Tickets%20for%20the%20home%20match%20against%20SV%2007% (-)
+xhr/fetch: 200 POST https://www.google.com/rmkt/collect/11217995571/?random=1798810298400&cv=11&fst=1798810298400&fmt=8&bg=ffffff&guid=ON&async=1&en=gtag.config (-)
 xhr/fetch: 200 GET https://www.bayer04.de/assets/i18n/de-de.json (application/json; charset=UTF-)
 xhr/fetch: 200 GET https://www.bayer04.de/assets/i18n/en-us.json (application/json; charset=UTF-)
 xhr/fetch: 200 GET https://werkself-web-api-prod-cached.b04itpg.de/api/metadata/settings?exclude=routes (application/json; charset=utf-)
 xhr/fetch: 200 GET https://werkself-web-api-prod-cached.b04itpg.de/api/metadata/translations (text/plain; charset=utf-8)
 xhr/fetch: 200 GET https://werkself-web-api-prod-cached.b04itpg.de/api/metadata/translations (text/plain; charset=utf-8)
 xhr/fetch: 200 GET https://api.usercentrics.eu/settings/GBUfjS3d1/latest/languages.json (application/json)
-xhr/fetch: 200 GET https://werkself-web-api-prod-cached.b04itpg.de/api/live_ticker/game_state (application/json; charset=utf-)
-xhr/fetch: 200 GET https://werkself-web-api-prod-cached.b04itpg.de/api/metadata/menu/web (application/json; charset=utf-)
 xhr/fetch: 200 GET https://werkself-web-api-prod-cached.b04itpg.de/api/metadata/entity/byRoute?route=/en-us/news/bundesliga/tickets-for-the-home-match-against- (application/json; charset=utf-)
+xhr/fetch: 200 GET https://werkself-web-api-prod-cached.b04itpg.de/api/metadata/menu/web (application/json; charset=utf-)
 xhr/fetch: 200 GET https://werkself-web-api-prod-cached.b04itpg.de/api/metadata/available_languages (application/json; charset=utf-)
+xhr/fetch: 200 GET https://werkself-web-api-prod-cached.b04itpg.de/api/live_ticker/game_state (application/json; charset=utf-)
+xhr/fetch: 200 GET https://api.usercentrics.eu/settings/GBUfjS3d1/latest/en.json (application/json)
 xhr/fetch: 200 HEAD https://b04-ep-media-prod.azureedge.net/pickerimages/20250515_Webseite_Flyout-Menue_Hintergrund_729799_XL.jpg (image/jpeg)
 xhr/fetch: 200 GET https://werkself-web-api-prod-cached.b04itpg.de/api/metadata/entity/byRoute?route=/en-us/news/bundesliga/tickets-for-the-home-match-against- (application/json; charset=utf-)
-xhr/fetch: 200 GET https://werkself-web-api-prod-cached.b04itpg.de/api/matchDays/2e8fc5a17ace4a4b8cd52aa121d331b6 (application/json; charset=utf-)
-xhr/fetch: 200 GET https://api.usercentrics.eu/settings/GBUfjS3d1/latest/en.json (application/json)
-xhr/fetch: 200 POST https://www.bayer04.de/shop/api/v1/cart (application/json)
 xhr/fetch: 200 GET https://werkself-web-api-prod-cached.b04itpg.de/api/metadata/seoAndTracking/66141e898142418fa50aa2b7a888c7e2 (application/json; charset=utf-)
 xhr/fetch: 200 GET https://werkself-web-api-prod-cached.b04itpg.de/api/metadata/routes/byEntity/66141e898142418fa50aa2b7a888c7e2 (application/json; charset=utf-)
 xhr/fetch: 200 GET https://werkself-web-api-prod-cached.b04itpg.de/api/news/66141e898142418fa50aa2b7a888c7e2 (application/json; charset=utf-)
 xhr/fetch: 200 GET https://werkself-web-api-prod-cached.b04itpg.de/api/layout/news/66141e898142418fa50aa2b7a888c7e2 (application/json; charset=utf-)
+xhr/fetch: 200 GET https://werkself-web-api-prod-cached.b04itpg.de/api/matchDays/2e8fc5a17ace4a4b8cd52aa121d331b6 (application/json; charset=utf-)
+xhr/fetch: 200 POST https://www.bayer04.de/shop/api/v1/cart (application/json)
 xhr/fetch: 200 GET https://werkself-web-api-prod-cached.b04itpg.de/api/metadata/routes/byEntity/66141e89-8142-418f-a50a-a2b7a888c7e2 (application/json; charset=utf-)
 xhr/fetch: 200 GET https://api.usercentrics.eu/translations/translations-en.json (application/json)
-mislukt: https://responder.wt-safetag.com/resp/api/get/969665527401678?url=https%3A%2F%2Fwww.bayer04.de%2F&v=5 -> net::ERR_ABORTED
-console-fout: Failed to load resource: the server responded with a status of 404 (Not Found)
 begin html: <!DOCTYPE html><html lang="en" translate="no" cdkscrollable="" data-beasties-container=""><head>     <meta charset="utf-8">     <meta name="theme-color" content="#000000">     <title>Tickets for the home match against SV 07 Elversberg | Bayer04.de</title>     <base href="/">     <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=2, viewport-fit=cover">      <link rel="dns-prefetch" href="https://cdn.bayer04.de">     <link rel="dns-prefetch" href="https://app.userce

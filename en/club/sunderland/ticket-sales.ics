@@ -8,10 +8,114 @@ X-WR-TIMEZONE:Europe/Amsterdam
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:sunderland-2027-01-24-lid-1@footballticketscout.com
+UID:sunderland-2027-01-02-lid-0@footballticketscout.com
 DTSTAMP:20260101T000000Z
-DTSTART:20270104T120000Z
-DTEND:20270104T121500Z
+DTSTART:20271117T150000Z
+DTEND:20271117T151500Z
+SUMMARY:Ticket sale Sunderland – Hull City: Members' ballot: applications
+  open
+DESCRIPTION:Members' ballot: applications open. Sunderland – Hull City (P
+ remier League\, Saturday 2 January 2027 at 16:00). https://footballtickets
+ cout.com/en/club/sunderland/
+URL:https://footballticketscout.com/en/club/sunderland/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ticket sale Sunderland – Hull City: Members' ballot: applicat
+ ions open
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sunderland-2027-01-02-lid-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271120T120000Z
+DTEND:20271120T121500Z
+SUMMARY:Ticket sale Sunderland – Hull City: Ballot: results and purchase 
+ window open
+DESCRIPTION:Ballot: results and purchase window open. Sunderland – Hull C
+ ity (Premier League\, Saturday 2 January 2027 at 16:00). https://footballt
+ icketscout.com/en/club/sunderland/
+URL:https://footballticketscout.com/en/club/sunderland/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ticket sale Sunderland – Hull City: Ballot: results and purch
+ ase window open
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sunderland-2027-01-02-vrij-2@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271124T150000Z
+DTEND:20271124T151500Z
+SUMMARY:Ticket sale Sunderland – Hull City: General sale
+DESCRIPTION:General sale. Sunderland – Hull City (Premier League\, Saturd
+ ay 2 January 2027 at 16:00). https://footballticketscout.com/en/club/sunde
+ rland/
+URL:https://footballticketscout.com/en/club/sunderland/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ticket sale Sunderland – Hull City: General sale
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sunderland-2027-01-05-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271124T150000Z
+DTEND:20271124T151500Z
+SUMMARY:Ticket sale Sunderland – Liverpool: Members' ballot: applications
+  open
+DESCRIPTION:Members' ballot: applications open. Sunderland – Liverpool (P
+ remier League\, Tuesday 5 January 2027 at 21:15). https://footballticketsc
+ out.com/en/club/sunderland/
+URL:https://footballticketscout.com/en/club/sunderland/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ticket sale Sunderland – Liverpool: Members' ballot: applicat
+ ions open
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sunderland-2027-01-05-lid-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271127T120000Z
+DTEND:20271127T121500Z
+SUMMARY:Ticket sale Sunderland – Liverpool: Ballot: results and purchase 
+ window open
+DESCRIPTION:Ballot: results and purchase window open. Sunderland – Liverp
+ ool (Premier League\, Tuesday 5 January 2027 at 21:15). https://footballti
+ cketscout.com/en/club/sunderland/
+URL:https://footballticketscout.com/en/club/sunderland/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ticket sale Sunderland – Liverpool: Ballot: results and purch
+ ase window open
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sunderland-2027-01-05-vrij-2@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271201T150000Z
+DTEND:20271201T151500Z
+SUMMARY:Ticket sale Sunderland – Liverpool: General sale
+DESCRIPTION:General sale. Sunderland – Liverpool (Premier League\, Tuesda
+ y 5 January 2027 at 21:15). https://footballticketscout.com/en/club/sunder
+ land/
+URL:https://footballticketscout.com/en/club/sunderland/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ticket sale Sunderland – Liverpool: General sale
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sunderland-2027-01-24-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271218T120000Z
+DTEND:20271218T121500Z
 SUMMARY:Ticket sale Sunderland – Coventry City: Ballot: results and purch
  ase window open
 DESCRIPTION:Ballot: results and purchase window open. Sunderland – Covent
@@ -26,10 +130,10 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:sunderland-2027-01-24-vrij-2@footballticketscout.com
+UID:sunderland-2027-01-24-vrij-1@footballticketscout.com
 DTSTAMP:20260101T000000Z
-DTSTART:20270108T150000Z
-DTEND:20270108T151500Z
+DTSTART:20271222T150000Z
+DTEND:20271222T151500Z
 SUMMARY:Ticket sale Sunderland – Coventry City: General sale
 DESCRIPTION:General sale. Sunderland – Coventry City (Premier League\, Su
  nday 24 January 2027 at 15:00). https://footballticketscout.com/en/club/su
@@ -38,6 +142,24 @@ URL:https://footballticketscout.com/en/club/sunderland/
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Ticket sale Sunderland – Coventry City: General sale
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sunderland-2027-01-24-lid-2@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271229T150000Z
+DTEND:20271229T151500Z
+SUMMARY:Ticket sale Sunderland – Coventry City: Members' ballot: applicat
+ ions open
+DESCRIPTION:Members' ballot: applications open. Sunderland – Coventry Cit
+ y (Premier League\, Sunday 24 January 2027 at 15:00). https://footballtick
+ etscout.com/en/club/sunderland/
+URL:https://footballticketscout.com/en/club/sunderland/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ticket sale Sunderland – Coventry City: Members' ballot: appl
+ ications open
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
@@ -88,6 +210,232 @@ URL:https://footballticketscout.com/en/club/sunderland/
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Ticket sale Sunderland – Aston Villa: General sale
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sunderland-2027-11-26-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271027T140000Z
+DTEND:20271027T141500Z
+SUMMARY:Ticket sale Sunderland – Jagiellonia Białystok: Members' ballot:
+  applications open
+DESCRIPTION:Members' ballot: applications open. Sunderland – Jagiellonia 
+ Białystok (Europa League\, Friday 26 November 2027 at 21:00). https://foo
+ tballticketscout.com/en/club/sunderland/
+URL:https://footballticketscout.com/en/club/sunderland/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ticket sale Sunderland – Jagiellonia Białystok: Members' bal
+ lot: applications open
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sunderland-2027-11-26-seizoen-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271029T090000Z
+DTEND:20271029T091500Z
+SUMMARY:Ticket sale Sunderland – Jagiellonia Białystok: Season ticket ho
+ lders: seat reservation
+DESCRIPTION:Season ticket holders: seat reservation. Sunderland – Jagiell
+ onia Białystok (Europa League\, Friday 26 November 2027 at 21:00). https:
+ //footballticketscout.com/en/club/sunderland/
+URL:https://footballticketscout.com/en/club/sunderland/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ticket sale Sunderland – Jagiellonia Białystok: Season ticke
+ t holders: seat reservation
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sunderland-2027-11-26-lid-2@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271103T150000Z
+DTEND:20271103T151500Z
+SUMMARY:Ticket sale Sunderland – Jagiellonia Białystok: Ballot: results 
+ and purchase window open
+DESCRIPTION:Ballot: results and purchase window open. Sunderland – Jagiel
+ lonia Białystok (Europa League\, Friday 26 November 2027 at 21:00). https
+ ://footballticketscout.com/en/club/sunderland/
+URL:https://footballticketscout.com/en/club/sunderland/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ticket sale Sunderland – Jagiellonia Białystok: Ballot: resu
+ lts and purchase window open
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sunderland-2027-11-26-vrij-3@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271106T150000Z
+DTEND:20271106T151500Z
+SUMMARY:Ticket sale Sunderland – Jagiellonia Białystok: General sale
+DESCRIPTION:General sale. Sunderland – Jagiellonia Białystok (Europa Lea
+ gue\, Friday 26 November 2027 at 21:00). https://footballticketscout.com/e
+ n/club/sunderland/
+URL:https://footballticketscout.com/en/club/sunderland/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ticket sale Sunderland – Jagiellonia Białystok: General sale
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sunderland-2027-11-29-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271027T140000Z
+DTEND:20271027T141500Z
+SUMMARY:Ticket sale Sunderland – Tottenham Hotspur: Members' ballot: appl
+ ications open
+DESCRIPTION:Members' ballot: applications open. Sunderland – Tottenham Ho
+ tspur (Premier League\, Monday 29 November 2027 at 15:05). https://footbal
+ lticketscout.com/en/club/sunderland/
+URL:https://footballticketscout.com/en/club/sunderland/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ticket sale Sunderland – Tottenham Hotspur: Members' ballot: 
+ applications open
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sunderland-2027-11-29-lid-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271103T150000Z
+DTEND:20271103T151500Z
+SUMMARY:Ticket sale Sunderland – Tottenham Hotspur: Ballot: results and p
+ urchase window open
+DESCRIPTION:Ballot: results and purchase window open. Sunderland – Totten
+ ham Hotspur (Premier League\, Monday 29 November 2027 at 15:05). https://f
+ ootballticketscout.com/en/club/sunderland/
+URL:https://footballticketscout.com/en/club/sunderland/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ticket sale Sunderland – Tottenham Hotspur: Ballot: results a
+ nd purchase window open
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sunderland-2027-11-29-vrij-2@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271106T150000Z
+DTEND:20271106T151500Z
+SUMMARY:Ticket sale Sunderland – Tottenham Hotspur: General sale
+DESCRIPTION:General sale. Sunderland – Tottenham Hotspur (Premier League\
+ , Monday 29 November 2027 at 15:05). https://footballticketscout.com/en/cl
+ ub/sunderland/
+URL:https://footballticketscout.com/en/club/sunderland/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ticket sale Sunderland – Tottenham Hotspur: General sale
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sunderland-2027-12-13-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271110T150000Z
+DTEND:20271110T151500Z
+SUMMARY:Ticket sale Sunderland – Nottingham Forest: Members' ballot: appl
+ ications open
+DESCRIPTION:Members' ballot: applications open. Sunderland – Nottingham F
+ orest (Premier League\, Monday 13 December 2027 at 15:00). https://footbal
+ lticketscout.com/en/club/sunderland/
+URL:https://footballticketscout.com/en/club/sunderland/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ticket sale Sunderland – Nottingham Forest: Members' ballot: 
+ applications open
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sunderland-2027-12-13-lid-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271113T120000Z
+DTEND:20271113T121500Z
+SUMMARY:Ticket sale Sunderland – Nottingham Forest: Ballot: results and p
+ urchase window open
+DESCRIPTION:Ballot: results and purchase window open. Sunderland – Nottin
+ gham Forest (Premier League\, Monday 13 December 2027 at 15:00). https://f
+ ootballticketscout.com/en/club/sunderland/
+URL:https://footballticketscout.com/en/club/sunderland/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ticket sale Sunderland – Nottingham Forest: Ballot: results a
+ nd purchase window open
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sunderland-2027-12-13-vrij-2@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271117T150000Z
+DTEND:20271117T151500Z
+SUMMARY:Ticket sale Sunderland – Nottingham Forest: General sale
+DESCRIPTION:General sale. Sunderland – Nottingham Forest (Premier League\
+ , Monday 13 December 2027 at 15:00). https://footballticketscout.com/en/cl
+ ub/sunderland/
+URL:https://footballticketscout.com/en/club/sunderland/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ticket sale Sunderland – Nottingham Forest: General sale
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sunderland-2027-12-20-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271117T150000Z
+DTEND:20271117T151500Z
+SUMMARY:Ticket sale Sunderland – Crystal Palace: Members' ballot: applica
+ tions open
+DESCRIPTION:Members' ballot: applications open. Sunderland – Crystal Pala
+ ce (Premier League\, Monday 20 December 2027 at 15:00). https://footballti
+ cketscout.com/en/club/sunderland/
+URL:https://footballticketscout.com/en/club/sunderland/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ticket sale Sunderland – Crystal Palace: Members' ballot: app
+ lications open
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sunderland-2027-12-20-lid-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271120T120000Z
+DTEND:20271120T121500Z
+SUMMARY:Ticket sale Sunderland – Crystal Palace: Ballot: results and purc
+ hase window open
+DESCRIPTION:Ballot: results and purchase window open. Sunderland – Crysta
+ l Palace (Premier League\, Monday 20 December 2027 at 15:00). https://foot
+ ballticketscout.com/en/club/sunderland/
+URL:https://footballticketscout.com/en/club/sunderland/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ticket sale Sunderland – Crystal Palace: Ballot: results and 
+ purchase window open
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sunderland-2027-12-20-vrij-2@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271124T150000Z
+DTEND:20271124T151500Z
+SUMMARY:Ticket sale Sunderland – Crystal Palace: General sale
+DESCRIPTION:General sale. Sunderland – Crystal Palace (Premier League\, M
+ onday 20 December 2027 at 15:00). https://footballticketscout.com/en/club/
+ sunderland/
+URL:https://footballticketscout.com/en/club/sunderland/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ticket sale Sunderland – Crystal Palace: General sale
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT

@@ -43,4 +43,40 @@ DESCRIPTION:Venta de entradas Newcastle United – Brighton & Hove Albion:
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
+BEGIN:VEVENT
+UID:newcastle-2027-12-26-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271130T100000Z
+DTEND:20271130T101500Z
+SUMMARY:Venta de entradas Newcastle United – Manchester City: Mags Socio 
+ sale
+DESCRIPTION:Mags Socio sale. Newcastle United – Manchester City (Premier 
+ League\, domingo 26 diciembre 2027 a las 21:00). https://footballticketsco
+ ut.com/es/club/newcastle-united/
+URL:https://footballticketscout.com/es/club/newcastle-united/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Venta de entradas Newcastle United – Manchester City: Mags So
+ cio sale
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:newcastle-2027-12-30-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271207T100000Z
+DTEND:20271207T101500Z
+SUMMARY:Venta de entradas Newcastle United – Nottingham Forest: Mags Soci
+ o sale
+DESCRIPTION:Mags Socio sale. Newcastle United – Nottingham Forest (Premie
+ r League\, jueves 30 diciembre 2027 a las 20:30). https://footballticketsc
+ out.com/es/club/newcastle-united/
+URL:https://footballticketscout.com/es/club/newcastle-united/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Venta de entradas Newcastle United – Nottingham Forest: Mags 
+ Socio sale
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
 END:VCALENDAR

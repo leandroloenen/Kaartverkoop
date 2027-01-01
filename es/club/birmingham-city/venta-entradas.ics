@@ -7,4 +7,241 @@ X-WR-CALNAME:Venta de entradas Birmingham City
 X-WR-TIMEZONE:Europe/Amsterdam
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:birmingham-2027-01-01-seizoen-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271130T140000Z
+DTEND:20271130T141500Z
+SUMMARY:Venta de entradas Birmingham City – Portsmouth: Abonados – solo
+  online
+DESCRIPTION:Abonados – solo online. Birmingham City – Portsmouth (Champ
+ ionship\, viernes 1 enero 2027 a las 16:00). https://footballticketscout.c
+ om/es/club/birmingham-city/
+URL:https://footballticketscout.com/es/club/birmingham-city/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Venta de entradas Birmingham City – Portsmouth: Abonados – 
+ solo online
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:birmingham-2027-01-01-seizoen-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271202T100000Z
+DTEND:20271202T101500Z
+SUMMARY:Venta de entradas Birmingham City – Portsmouth: Abonados
+DESCRIPTION:Abonados. Birmingham City – Portsmouth (Championship\, vierne
+ s 1 enero 2027 a las 16:00). https://footballticketscout.com/es/club/birmi
+ ngham-city/
+URL:https://footballticketscout.com/es/club/birmingham-city/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Venta de entradas Birmingham City – Portsmouth: Abonados
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:birmingham-2027-01-01-vrij-2@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271202T140000Z
+DTEND:20271202T141500Z
+SUMMARY:Venta de entradas Birmingham City – Portsmouth: Venta general –
+  solo online
+DESCRIPTION:Venta general – solo online. Birmingham City – Portsmouth (
+ Championship\, viernes 1 enero 2027 a las 16:00). https://footballticketsc
+ out.com/es/club/birmingham-city/
+URL:https://footballticketscout.com/es/club/birmingham-city/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Venta de entradas Birmingham City – Portsmouth: Venta general
+  – solo online
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:birmingham-2027-01-01-vrij-3@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271204T100000Z
+DTEND:20271204T101500Z
+SUMMARY:Venta de entradas Birmingham City – Portsmouth: Venta general
+DESCRIPTION:Venta general. Birmingham City – Portsmouth (Championship\, v
+ iernes 1 enero 2027 a las 16:00). https://footballticketscout.com/es/club/
+ birmingham-city/
+URL:https://footballticketscout.com/es/club/birmingham-city/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Venta de entradas Birmingham City – Portsmouth: Venta general
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:birmingham-2027-01-10-seizoen-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271215T100000Z
+DTEND:20271215T101500Z
+SUMMARY:Venta de entradas Birmingham City – Stoke City: Abonados
+DESCRIPTION:Abonados. Birmingham City – Stoke City (Championship\, doming
+ o 10 enero 2027 a las 15:00). https://footballticketscout.com/es/club/birm
+ ingham-city/
+URL:https://footballticketscout.com/es/club/birmingham-city/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Venta de entradas Birmingham City – Stoke City: Abonados
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:birmingham-2027-01-10-vrij-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271217T100000Z
+DTEND:20271217T101500Z
+SUMMARY:Venta de entradas Birmingham City – Stoke City: Venta general
+DESCRIPTION:Venta general. Birmingham City – Stoke City (Championship\, d
+ omingo 10 enero 2027 a las 15:00). https://footballticketscout.com/es/club
+ /birmingham-city/
+URL:https://footballticketscout.com/es/club/birmingham-city/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Venta de entradas Birmingham City – Stoke City: Venta general
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:birmingham-2027-01-23-seizoen-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271214T140000Z
+DTEND:20271214T141500Z
+SUMMARY:Venta de entradas Birmingham City – Lincoln City: Abonados – so
+ lo online
+DESCRIPTION:Abonados – solo online. Birmingham City – Lincoln City (Cha
+ mpionship\, sábado 23 enero 2027 a las 13:30). https://footballticketscou
+ t.com/es/club/birmingham-city/
+URL:https://footballticketscout.com/es/club/birmingham-city/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Venta de entradas Birmingham City – Lincoln City: Abonados 
+ – solo online
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:birmingham-2027-01-23-seizoen-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271216T100000Z
+DTEND:20271216T101500Z
+SUMMARY:Venta de entradas Birmingham City – Lincoln City: Abonados
+DESCRIPTION:Abonados. Birmingham City – Lincoln City (Championship\, sáb
+ ado 23 enero 2027 a las 13:30). https://footballticketscout.com/es/club/bi
+ rmingham-city/
+URL:https://footballticketscout.com/es/club/birmingham-city/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Venta de entradas Birmingham City – Lincoln City: Abonados
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:birmingham-2027-01-23-vrij-2@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271216T140000Z
+DTEND:20271216T141500Z
+SUMMARY:Venta de entradas Birmingham City – Lincoln City: Venta general 
+ – solo online
+DESCRIPTION:Venta general – solo online. Birmingham City – Lincoln City
+  (Championship\, sábado 23 enero 2027 a las 13:30). https://footballticke
+ tscout.com/es/club/birmingham-city/
+URL:https://footballticketscout.com/es/club/birmingham-city/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Venta de entradas Birmingham City – Lincoln City: Venta gener
+ al – solo online
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:birmingham-2027-01-23-vrij-3@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271218T100000Z
+DTEND:20271218T101500Z
+SUMMARY:Venta de entradas Birmingham City – Lincoln City: Venta general
+DESCRIPTION:Venta general. Birmingham City – Lincoln City (Championship\,
+  sábado 23 enero 2027 a las 13:30). https://footballticketscout.com/es/cl
+ ub/birmingham-city/
+URL:https://footballticketscout.com/es/club/birmingham-city/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Venta de entradas Birmingham City – Lincoln City: Venta gener
+ al
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:birmingham-2027-02-06-seizoen-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270104T140000Z
+DTEND:20270104T141500Z
+SUMMARY:Venta de entradas Birmingham City – Stoke City: Abonados – solo
+  online
+DESCRIPTION:Abonados – solo online. Birmingham City – Stoke City (Champ
+ ionship\, sábado 6 febrero 2027 a las 16:00). https://footballticketscout
+ .com/es/club/birmingham-city/
+URL:https://footballticketscout.com/es/club/birmingham-city/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Venta de entradas Birmingham City – Stoke City: Abonados – 
+ solo online
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:birmingham-2027-02-06-seizoen-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270106T100000Z
+DTEND:20270106T101500Z
+SUMMARY:Venta de entradas Birmingham City – Stoke City: Abonados
+DESCRIPTION:Abonados. Birmingham City – Stoke City (Championship\, sábad
+ o 6 febrero 2027 a las 16:00). https://footballticketscout.com/es/club/bir
+ mingham-city/
+URL:https://footballticketscout.com/es/club/birmingham-city/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Venta de entradas Birmingham City – Stoke City: Abonados
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:birmingham-2027-02-06-vrij-2@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270106T140000Z
+DTEND:20270106T141500Z
+SUMMARY:Venta de entradas Birmingham City – Stoke City: Venta general –
+  solo online
+DESCRIPTION:Venta general – solo online. Birmingham City – Stoke City (
+ Championship\, sábado 6 febrero 2027 a las 16:00). https://footballticket
+ scout.com/es/club/birmingham-city/
+URL:https://footballticketscout.com/es/club/birmingham-city/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Venta de entradas Birmingham City – Stoke City: Venta general
+  – solo online
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:birmingham-2027-02-06-vrij-3@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270108T100000Z
+DTEND:20270108T101500Z
+SUMMARY:Venta de entradas Birmingham City – Stoke City: Venta general
+DESCRIPTION:Venta general. Birmingham City – Stoke City (Championship\, s
+ ábado 6 febrero 2027 a las 16:00). https://footballticketscout.com/es/clu
+ b/birmingham-city/
+URL:https://footballticketscout.com/es/club/birmingham-city/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Venta de entradas Birmingham City – Stoke City: Venta general
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
 END:VCALENDAR

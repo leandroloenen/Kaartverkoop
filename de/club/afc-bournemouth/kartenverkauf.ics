@@ -7,4 +7,220 @@ X-WR-CALNAME:Kartenverkauf AFC Bournemouth
 X-WR-TIMEZONE:Europe/Amsterdam
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:bournemouth-2027-01-02-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271124T100000Z
+DTEND:20271124T101500Z
+SUMMARY:Kartenverkauf AFC Bournemouth – Aston Villa: Mitglieder with 28+ 
+ home points
+DESCRIPTION:Mitglieder with 28+ home points. AFC Bournemouth – Aston Vill
+ a (Premier League\, Samstag 2 Januar 2027 um 18:30). https://footballticke
+ tscout.com/de/club/afc-bournemouth/
+URL:https://footballticketscout.com/de/club/afc-bournemouth/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kartenverkauf AFC Bournemouth – Aston Villa: Mitglieder with 
+ 28+ home points
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bournemouth-2027-01-02-lid-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271126T100000Z
+DTEND:20271126T101500Z
+SUMMARY:Kartenverkauf AFC Bournemouth – Aston Villa: Mitglieder with 22+ 
+ home points
+DESCRIPTION:Mitglieder with 22+ home points. AFC Bournemouth – Aston Vill
+ a (Premier League\, Samstag 2 Januar 2027 um 18:30). https://footballticke
+ tscout.com/de/club/afc-bournemouth/
+URL:https://footballticketscout.com/de/club/afc-bournemouth/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kartenverkauf AFC Bournemouth – Aston Villa: Mitglieder with 
+ 22+ home points
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bournemouth-2027-01-02-lid-2@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271129T100000Z
+DTEND:20271129T101500Z
+SUMMARY:Kartenverkauf AFC Bournemouth – Aston Villa: Mitglieder with 16+ 
+ home points
+DESCRIPTION:Mitglieder with 16+ home points. AFC Bournemouth – Aston Vill
+ a (Premier League\, Samstag 2 Januar 2027 um 18:30). https://footballticke
+ tscout.com/de/club/afc-bournemouth/
+URL:https://footballticketscout.com/de/club/afc-bournemouth/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kartenverkauf AFC Bournemouth – Aston Villa: Mitglieder with 
+ 16+ home points
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bournemouth-2027-01-02-lid-3@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271201T100000Z
+DTEND:20271201T101500Z
+SUMMARY:Kartenverkauf AFC Bournemouth – Aston Villa: Mitglieder: Cherry T
+ uesday (1+ home points)
+DESCRIPTION:Mitglieder: Cherry Tuesday (1+ home points). AFC Bournemouth 
+ – Aston Villa (Premier League\, Samstag 2 Januar 2027 um 18:30). https:/
+ /footballticketscout.com/de/club/afc-bournemouth/
+URL:https://footballticketscout.com/de/club/afc-bournemouth/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kartenverkauf AFC Bournemouth – Aston Villa: Mitglieder: Cher
+ ry Tuesday (1+ home points)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bournemouth-2027-01-17-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271208T100000Z
+DTEND:20271208T101500Z
+SUMMARY:Kartenverkauf AFC Bournemouth – Ipswich Town: Mitglieder with 29+
+  home points
+DESCRIPTION:Mitglieder with 29+ home points. AFC Bournemouth – Ipswich To
+ wn (Premier League\, Sonntag 17 Januar 2027 um 15:00). https://footballtic
+ ketscout.com/de/club/afc-bournemouth/
+URL:https://footballticketscout.com/de/club/afc-bournemouth/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kartenverkauf AFC Bournemouth – Ipswich Town: Mitglieder with
+  29+ home points
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bournemouth-2027-01-17-lid-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271210T100000Z
+DTEND:20271210T101500Z
+SUMMARY:Kartenverkauf AFC Bournemouth – Ipswich Town: Mitglieder with 23+
+  home points
+DESCRIPTION:Mitglieder with 23+ home points. AFC Bournemouth – Ipswich To
+ wn (Premier League\, Sonntag 17 Januar 2027 um 15:00). https://footballtic
+ ketscout.com/de/club/afc-bournemouth/
+URL:https://footballticketscout.com/de/club/afc-bournemouth/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kartenverkauf AFC Bournemouth – Ipswich Town: Mitglieder with
+  23+ home points
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bournemouth-2027-01-17-lid-2@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271213T100000Z
+DTEND:20271213T101500Z
+SUMMARY:Kartenverkauf AFC Bournemouth – Ipswich Town: Mitglieder with 17+
+  home points
+DESCRIPTION:Mitglieder with 17+ home points. AFC Bournemouth – Ipswich To
+ wn (Premier League\, Sonntag 17 Januar 2027 um 15:00). https://footballtic
+ ketscout.com/de/club/afc-bournemouth/
+URL:https://footballticketscout.com/de/club/afc-bournemouth/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kartenverkauf AFC Bournemouth – Ipswich Town: Mitglieder with
+  17+ home points
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bournemouth-2027-01-17-lid-3@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271215T100000Z
+DTEND:20271215T101500Z
+SUMMARY:Kartenverkauf AFC Bournemouth – Ipswich Town: Mitglieder: Cherry 
+ Tuesday (1+ home points)
+DESCRIPTION:Mitglieder: Cherry Tuesday (1+ home points). AFC Bournemouth 
+ – Ipswich Town (Premier League\, Sonntag 17 Januar 2027 um 15:00). https
+ ://footballticketscout.com/de/club/afc-bournemouth/
+URL:https://footballticketscout.com/de/club/afc-bournemouth/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kartenverkauf AFC Bournemouth – Ipswich Town: Mitglieder: Che
+ rry Tuesday (1+ home points)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bournemouth-2027-01-31-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271222T100000Z
+DTEND:20271222T101500Z
+SUMMARY:Kartenverkauf AFC Bournemouth – Fulham: Mitglieder with 30+ home 
+ points
+DESCRIPTION:Mitglieder with 30+ home points. AFC Bournemouth – Fulham (Pr
+ emier League\, Sonntag 31 Januar 2027 um 15:00). https://footballticketsco
+ ut.com/de/club/afc-bournemouth/
+URL:https://footballticketscout.com/de/club/afc-bournemouth/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kartenverkauf AFC Bournemouth – Fulham: Mitglieder with 30+ h
+ ome points
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bournemouth-2027-01-31-lid-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271224T100000Z
+DTEND:20271224T101500Z
+SUMMARY:Kartenverkauf AFC Bournemouth – Fulham: Mitglieder with 24+ home 
+ points
+DESCRIPTION:Mitglieder with 24+ home points. AFC Bournemouth – Fulham (Pr
+ emier League\, Sonntag 31 Januar 2027 um 15:00). https://footballticketsco
+ ut.com/de/club/afc-bournemouth/
+URL:https://footballticketscout.com/de/club/afc-bournemouth/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kartenverkauf AFC Bournemouth – Fulham: Mitglieder with 24+ h
+ ome points
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bournemouth-2027-01-31-lid-2@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271227T100000Z
+DTEND:20271227T101500Z
+SUMMARY:Kartenverkauf AFC Bournemouth – Fulham: Mitglieder with 18+ home 
+ points
+DESCRIPTION:Mitglieder with 18+ home points. AFC Bournemouth – Fulham (Pr
+ emier League\, Sonntag 31 Januar 2027 um 15:00). https://footballticketsco
+ ut.com/de/club/afc-bournemouth/
+URL:https://footballticketscout.com/de/club/afc-bournemouth/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kartenverkauf AFC Bournemouth – Fulham: Mitglieder with 18+ h
+ ome points
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bournemouth-2027-01-31-lid-3@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271229T100000Z
+DTEND:20271229T101500Z
+SUMMARY:Kartenverkauf AFC Bournemouth – Fulham: Mitglieder: Cherry Tuesda
+ y (1+ home points)
+DESCRIPTION:Mitglieder: Cherry Tuesday (1+ home points). AFC Bournemouth 
+ – Fulham (Premier League\, Sonntag 31 Januar 2027 um 15:00). https://foo
+ tballticketscout.com/de/club/afc-bournemouth/
+URL:https://footballticketscout.com/de/club/afc-bournemouth/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kartenverkauf AFC Bournemouth – Fulham: Mitglieder: Cherry Tu
+ esday (1+ home points)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
 END:VCALENDAR

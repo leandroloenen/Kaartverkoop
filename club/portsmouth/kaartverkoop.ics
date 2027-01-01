@@ -7,4 +7,127 @@ X-WR-CALNAME:Kaartverkoop Portsmouth
 X-WR-TIMEZONE:Europe/Amsterdam
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:portsmouth-2027-01-16-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271210T100000Z
+DTEND:20271210T101500Z
+SUMMARY:Kaartverkoop Portsmouth – Norwich: Leden
+DESCRIPTION:Leden. Portsmouth – Norwich (Championship\, zaterdag 16 janua
+ ri 2027 om 16:00). https://footballticketscout.com/club/portsmouth/
+URL:https://footballticketscout.com/club/portsmouth/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop Portsmouth – Norwich: Leden
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:portsmouth-2027-01-16-vrij-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271211T100000Z
+DTEND:20271211T101500Z
+SUMMARY:Kaartverkoop Portsmouth – Norwich: Vrije verkoop
+DESCRIPTION:Vrije verkoop. Portsmouth – Norwich (Championship\, zaterdag 
+ 16 januari 2027 om 16:00). https://footballticketscout.com/club/portsmouth
+ /
+URL:https://footballticketscout.com/club/portsmouth/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop Portsmouth – Norwich: Vrije verkoop
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:portsmouth-2027-01-23-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271210T100000Z
+DTEND:20271210T101500Z
+SUMMARY:Kaartverkoop Portsmouth – Burnley: Leden
+DESCRIPTION:Leden. Portsmouth – Burnley (Championship\, zaterdag 23 janua
+ ri 2027 om 16:00). https://footballticketscout.com/club/portsmouth/
+URL:https://footballticketscout.com/club/portsmouth/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop Portsmouth – Burnley: Leden
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:portsmouth-2027-01-23-vrij-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271211T100000Z
+DTEND:20271211T101500Z
+SUMMARY:Kaartverkoop Portsmouth – Burnley: Vrije verkoop
+DESCRIPTION:Vrije verkoop. Portsmouth – Burnley (Championship\, zaterdag 
+ 23 januari 2027 om 16:00). https://footballticketscout.com/club/portsmouth
+ /
+URL:https://footballticketscout.com/club/portsmouth/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop Portsmouth – Burnley: Vrije verkoop
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:portsmouth-2027-02-06-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271210T100000Z
+DTEND:20271210T101500Z
+SUMMARY:Kaartverkoop Portsmouth – Bolton: Leden
+DESCRIPTION:Leden. Portsmouth – Bolton (Championship\, zaterdag 6 februar
+ i 2027 om 16:00). https://footballticketscout.com/club/portsmouth/
+URL:https://footballticketscout.com/club/portsmouth/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop Portsmouth – Bolton: Leden
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:portsmouth-2027-02-06-vrij-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271211T100000Z
+DTEND:20271211T101500Z
+SUMMARY:Kaartverkoop Portsmouth – Bolton: Vrije verkoop
+DESCRIPTION:Vrije verkoop. Portsmouth – Bolton (Championship\, zaterdag 6
+  februari 2027 om 16:00). https://footballticketscout.com/club/portsmouth/
+URL:https://footballticketscout.com/club/portsmouth/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop Portsmouth – Bolton: Vrije verkoop
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:portsmouth-2027-02-13-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271210T100000Z
+DTEND:20271210T101500Z
+SUMMARY:Kaartverkoop Portsmouth – Charlton: Leden
+DESCRIPTION:Leden. Portsmouth – Charlton (Championship\, zaterdag 13 febr
+ uari 2027 om 13:30). https://footballticketscout.com/club/portsmouth/
+URL:https://footballticketscout.com/club/portsmouth/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop Portsmouth – Charlton: Leden
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:portsmouth-2027-02-13-vrij-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271211T100000Z
+DTEND:20271211T101500Z
+SUMMARY:Kaartverkoop Portsmouth – Charlton: Vrije verkoop
+DESCRIPTION:Vrije verkoop. Portsmouth – Charlton (Championship\, zaterdag
+  13 februari 2027 om 13:30). https://footballticketscout.com/club/portsmou
+ th/
+URL:https://footballticketscout.com/club/portsmouth/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop Portsmouth – Charlton: Vrije verkoop
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
 END:VCALENDAR

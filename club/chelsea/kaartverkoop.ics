@@ -7,4 +7,58 @@ X-WR-CALNAME:Kaartverkoop Chelsea
 X-WR-TIMEZONE:Europe/Amsterdam
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:chelsea-2027-01-10-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270921T110000Z
+DTEND:20270921T111500Z
+SUMMARY:Kaartverkoop Chelsea – Manchester United: Aanvraagvenster voor le
+ den (True Blue+\, True Blue\, CFC Blue\, Junior Blue)
+DESCRIPTION:Aanvraagvenster voor leden (True Blue+\, True Blue\, CFC Blue\,
+  Junior Blue). Chelsea – Manchester United (FA Cup\, zondag 10 januari 2
+ 027 om 17:30). https://footballticketscout.com/club/chelsea/
+URL:https://footballticketscout.com/club/chelsea/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop Chelsea – Manchester United: Aanvraagvenster voo
+ r leden (True Blue+\, True Blue\, CFC Blue\, Junior Blue)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:chelsea-2027-01-16-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271214T120000Z
+DTEND:20271214T121500Z
+SUMMARY:Kaartverkoop Chelsea – Sunderland: Aanvraagvenster voor leden (Tr
+ ue Blue+\, True Blue\, CFC Blue\, Junior Blue)
+DESCRIPTION:Aanvraagvenster voor leden (True Blue+\, True Blue\, CFC Blue\,
+  Junior Blue). Chelsea – Sunderland (Premier League\, zaterdag 16 januar
+ i 2027 om 16:00). https://footballticketscout.com/club/chelsea/
+URL:https://footballticketscout.com/club/chelsea/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop Chelsea – Sunderland: Aanvraagvenster voor leden
+  (True Blue+\, True Blue\, CFC Blue\, Junior Blue)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:chelsea-2027-01-30-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271229T120000Z
+DTEND:20271229T121500Z
+SUMMARY:Kaartverkoop Chelsea – Nottingham Forest: Aanvraagvenster voor le
+ den (True Blue+\, True Blue\, CFC Blue\, Junior Blue)
+DESCRIPTION:Aanvraagvenster voor leden (True Blue+\, True Blue\, CFC Blue\,
+  Junior Blue). Chelsea – Nottingham Forest (Premier League\, zaterdag 30
+  januari 2027 om 18:30). https://footballticketscout.com/club/chelsea/
+URL:https://footballticketscout.com/club/chelsea/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop Chelsea – Nottingham Forest: Aanvraagvenster voo
+ r leden (True Blue+\, True Blue\, CFC Blue\, Junior Blue)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
 END:VCALENDAR

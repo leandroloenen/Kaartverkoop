@@ -7,4 +7,129 @@ X-WR-CALNAME:Kartenverkauf Portsmouth
 X-WR-TIMEZONE:Europe/Amsterdam
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:portsmouth-2027-01-16-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271210T100000Z
+DTEND:20271210T101500Z
+SUMMARY:Kartenverkauf Portsmouth – Norwich: Mitglieder
+DESCRIPTION:Mitglieder. Portsmouth – Norwich (Championship\, Samstag 16 J
+ anuar 2027 um 16:00). https://footballticketscout.com/de/club/portsmouth/
+URL:https://footballticketscout.com/de/club/portsmouth/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kartenverkauf Portsmouth – Norwich: Mitglieder
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:portsmouth-2027-01-16-vrij-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271211T100000Z
+DTEND:20271211T101500Z
+SUMMARY:Kartenverkauf Portsmouth – Norwich: Freier Verkauf
+DESCRIPTION:Freier Verkauf. Portsmouth – Norwich (Championship\, Samstag 
+ 16 Januar 2027 um 16:00). https://footballticketscout.com/de/club/portsmou
+ th/
+URL:https://footballticketscout.com/de/club/portsmouth/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kartenverkauf Portsmouth – Norwich: Freier Verkauf
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:portsmouth-2027-01-23-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271210T100000Z
+DTEND:20271210T101500Z
+SUMMARY:Kartenverkauf Portsmouth – Burnley: Mitglieder
+DESCRIPTION:Mitglieder. Portsmouth – Burnley (Championship\, Samstag 23 J
+ anuar 2027 um 16:00). https://footballticketscout.com/de/club/portsmouth/
+URL:https://footballticketscout.com/de/club/portsmouth/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kartenverkauf Portsmouth – Burnley: Mitglieder
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:portsmouth-2027-01-23-vrij-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271211T100000Z
+DTEND:20271211T101500Z
+SUMMARY:Kartenverkauf Portsmouth – Burnley: Freier Verkauf
+DESCRIPTION:Freier Verkauf. Portsmouth – Burnley (Championship\, Samstag 
+ 23 Januar 2027 um 16:00). https://footballticketscout.com/de/club/portsmou
+ th/
+URL:https://footballticketscout.com/de/club/portsmouth/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kartenverkauf Portsmouth – Burnley: Freier Verkauf
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:portsmouth-2027-02-06-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271210T100000Z
+DTEND:20271210T101500Z
+SUMMARY:Kartenverkauf Portsmouth – Bolton: Mitglieder
+DESCRIPTION:Mitglieder. Portsmouth – Bolton (Championship\, Samstag 6 Feb
+ ruar 2027 um 16:00). https://footballticketscout.com/de/club/portsmouth/
+URL:https://footballticketscout.com/de/club/portsmouth/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kartenverkauf Portsmouth – Bolton: Mitglieder
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:portsmouth-2027-02-06-vrij-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271211T100000Z
+DTEND:20271211T101500Z
+SUMMARY:Kartenverkauf Portsmouth – Bolton: Freier Verkauf
+DESCRIPTION:Freier Verkauf. Portsmouth – Bolton (Championship\, Samstag 6
+  Februar 2027 um 16:00). https://footballticketscout.com/de/club/portsmout
+ h/
+URL:https://footballticketscout.com/de/club/portsmouth/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kartenverkauf Portsmouth – Bolton: Freier Verkauf
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:portsmouth-2027-02-13-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271210T100000Z
+DTEND:20271210T101500Z
+SUMMARY:Kartenverkauf Portsmouth – Charlton: Mitglieder
+DESCRIPTION:Mitglieder. Portsmouth – Charlton (Championship\, Samstag 13 
+ Februar 2027 um 13:30). https://footballticketscout.com/de/club/portsmouth
+ /
+URL:https://footballticketscout.com/de/club/portsmouth/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kartenverkauf Portsmouth – Charlton: Mitglieder
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:portsmouth-2027-02-13-vrij-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271211T100000Z
+DTEND:20271211T101500Z
+SUMMARY:Kartenverkauf Portsmouth – Charlton: Freier Verkauf
+DESCRIPTION:Freier Verkauf. Portsmouth – Charlton (Championship\, Samstag
+  13 Februar 2027 um 13:30). https://footballticketscout.com/de/club/portsm
+ outh/
+URL:https://footballticketscout.com/de/club/portsmouth/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kartenverkauf Portsmouth – Charlton: Freier Verkauf
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
 END:VCALENDAR

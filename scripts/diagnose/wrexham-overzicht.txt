@@ -1,6 +1,6 @@
 ADRES: https://www.wrexhamafc.co.uk/news
 patroon: /news/\d{4}/[a-z]+/\d+/wrexham-afc-vs-[a-z0-9-]+/
-aantal links op de pagina: 59
+aantal links op de pagina: 60
 
 https://www.cookieyes.com/product/cookie-consent/?ref=cypbcyb&utm_source=cookie-banner&utm_medium=fl-branding
 https://www.cookieyes.com/product/cookie-consent/?ref=cypbcyb&utm_source=cookie-banner&utm_medium=sl-branding
@@ -17,16 +17,16 @@ https://www.wrexhamafc.co.uk/tickets
 https://www.wrexhamafc.co.uk/videos
 https://www.wrexhamafc.co.uk/the-club
 https://www.wrexhamafc.co.uk/wrexham-afc-foundation
-https://www.wrexhamafc.co.uk/news/2026/december/31/phil-parkinson-to-be-inducted-into-lma-1-000-club/
-https://www.wrexhamafc.co.uk/news/2026/december/31/cai-is-the-name/
-https://www.wrexhamafc.co.uk/news/2026/december/30/2026-in-review-for-our-academy/
-https://www.wrexhamafc.co.uk/news/2026/december/29/gallery--wrexham-afc-0-1-blackburn-rovers/
-https://www.wrexhamafc.co.uk/news/2026/december/29/george-thomason---we-re-disappointed-and-frustrated-/
-https://www.wrexhamafc.co.uk/news/2026/december/29/phil-parkinson---things-didn-t-quite-fall-for-us-tonight-/
-https://www.wrexhamafc.co.uk/news/2026/december/29/Adroddiad--CPD-Wrecsam-yn-erbyn-CPD-Blackburn-Rovers/
-https://www.wrexhamafc.co.uk/news/2026/december/29/report--wrexham-afc-0-1-blackburn-rovers/
-https://www.wrexhamafc.co.uk/news/2026/december/29/follow-live--wrexham-afc-vs-blackburn-rovers/
-https://www.wrexhamafc.co.uk/news/2026/december/29/audio-programme--wrexham-afc-vs-blackburn-rovers/
+https://www.wrexhamafc.co.uk/news/2027/january/01/follow-live--wrexham-afc-vs-bolton-wanderers/
+https://www.wrexhamafc.co.uk/news/2027/january/01/wrexham-afc-remembers---memorial-day-2027/
+https://www.wrexhamafc.co.uk/news/2027/january/01/audio-programme--wrexham-afc-vs-bolton-wanderers/
+https://www.wrexhamafc.co.uk/news/2027/january/01/ben-whiteman---full-focus-is-on-bolton-/
+https://www.wrexhamafc.co.uk/news/2026/december/31/opposition-focus--bolton-wanderers-/
+https://www.wrexhamafc.co.uk/news/2026/december/31/rip-steve-stacey--1944-2026-/
+https://www.wrexhamafc.co.uk/news/2026/december/31/kop-square-update--joey-jones-statue-to-be-commissioned/
+https://www.wrexhamafc.co.uk/news/2026/december/31/phil-parkinson---we-ll-make-sure-we-re-ready-to-respond-/
+https://www.wrexhamafc.co.uk/news/2026/december/31/preview--wrexham-afc-vs-bolton-wanderers/
+https://www.wrexhamafc.co.uk/news/2026/december/31/sheffield-united--h--ballot-now-open-to-members/
 https://www.firefox.com/
 https://www.macron.com/uk
 https://www.nexplayground.com/
@@ -57,12 +57,13 @@ https://www.wrexhamafc.co.uk/terms-of-use
 https://www.wrexhamafc.co.uk/privacy-policy
 https://www.wrexhamafc.co.uk/accessibility
 https://www.wrexhamafc.co.uk/company-details
+https://www.wrexhamafc.co.uk/matches/mens-team/2026/g2647549
 
 ----- NETWERKDIAGNOSE -----
 hoofdpagina: 302 https://www.wrexhamafc.co.uk/news server=AmazonS3 cf-ray=nee inhoud=text/html; charset=utf-8
 eindadres: https://www.wrexhamafc.co.uk/news/
 titel: News - Wrexham AFC
-lengte html: 274714 tekens; frames: 7
+lengte html: 286302 tekens; frames: 7
 xhr/fetch: 200 GET https://cdn-cookieyes.com/common/iab-gvl-v3.json (application/json)
 xhr/fetch: 200 GET https://cdn-cookieyes.com/client_data/7554c8aeea9144455f034ba0cee81a5d/iNI-FV2_.json (application/json)
 xhr/fetch: 200 GET https://api.usestoryteller.com/api/app/settings/settings/default?ClientPlatform=Web&ClientVersion=10.13.16&x-storyteller-api-key=9d2724ee-11 (application/json; charset=utf-)
@@ -70,22 +71,22 @@ xhr/fetch: 200 GET https://cdn-cookieyes.com/client_data/7554c8aeea9144455f034ba
 xhr/fetch: 200 GET https://cdn-cookieyes.com/client_data/7554c8aeea9144455f034ba0cee81a5d/translations/R6HHZkCT.json (application/json)
 xhr/fetch: 200 GET https://cdn-cookieyes.com/client_data/7554c8aeea9144455f034ba0cee81a5d/audit-table/IfI5igcT.json (application/json)
 xhr/fetch: 200 GET https://web.gc.wrexhamafcservices.co.uk/v2/location (application/json)
-xhr/fetch: 200 POST https://m.stripe.com/6 (application/json;charset=utf-8)
 xhr/fetch: 200 GET https://page-templates.cms.web.gc.wrexhamafcservices.co.uk/v2/news-listing (application/json)
-xhr/fetch: 200 GET https://www.wrexhamafc.co.uk/_nuxt/builds/meta/8b0a79ff-0697-4fd3-b76e-68579e8f6b90.json (application/json)
-xhr/fetch: 200 GET https://www.wrexhamafc.co.uk/news/_payload.json?_b=8b0a79ff-0697-4fd3-b76e-68579e8f6b90 (application/json)
+xhr/fetch: 200 GET https://www.wrexhamafc.co.uk/_nuxt/builds/meta/7c11c430-8520-46b2-b82a-ce2c89662a66.json (application/json)
+xhr/fetch: 200 GET https://www.wrexhamafc.co.uk/news/_payload.json?_b=7c11c430-8520-46b2-b82a-ce2c89662a66 (application/json)
+xhr/fetch: 200 GET https://www.wrexhamafc.co.uk/_payload.json?_b=7c11c430-8520-46b2-b82a-ce2c89662a66 (application/json)
+xhr/fetch: 200 POST https://m.stripe.com/6 (application/json;charset=utf-8)
+xhr/fetch: 200 GET https://www.wrexhamafc.co.uk/teams/_payload.json?_b=7c11c430-8520-46b2-b82a-ce2c89662a66 (application/json)
 xhr/fetch: 200 GET https://news.cms.web.gc.wrexhamafcservices.co.uk/v1/categories?pageSize=100 (application/json)
+xhr/fetch: 200 GET https://www.wrexhamafc.co.uk/matches/_payload.json?_b=7c11c430-8520-46b2-b82a-ce2c89662a66 (text/html)
 xhr/fetch: 200 GET https://sponsors.cms.web.gc.wrexhamafcservices.co.uk/v1/footersponsors?pageSize=10 (application/json)
-xhr/fetch: 200 GET https://promo-overlays.cms.web.gc.wrexhamafcservices.co.uk/v1/promo-overlays/?channel=Web (application/json)
+xhr/fetch: 200 GET https://matches.football.web.gc.wrexhamafcservices.co.uk/v2/matches/2026/t109/g2647549?countryCode=US (application/json)
 xhr/fetch: 200 GET https://pages.cms.web.gc.wrexhamafcservices.co.uk/v2/?page.size=200 (application/json)
-xhr/fetch: 200 GET https://www.wrexhamafc.co.uk/teams/_payload.json?_b=8b0a79ff-0697-4fd3-b76e-68579e8f6b90 (application/json)
-xhr/fetch: 200 GET https://www.wrexhamafc.co.uk/_payload.json?_b=8b0a79ff-0697-4fd3-b76e-68579e8f6b90 (application/json)
-xhr/fetch: 200 GET https://www.wrexhamafc.co.uk/matches/_payload.json?_b=8b0a79ff-0697-4fd3-b76e-68579e8f6b90 (text/html)
 xhr/fetch: 200 GET https://advertising.cms.web.gc.wrexhamafcservices.co.uk/v2/slots/news_page_slot?includeAllAdverts=true (application/json)
 xhr/fetch: 200 GET https://news.cms.web.gc.wrexhamafcservices.co.uk/v2/search?page.size=10&page.number=1&sort=publishedDateTime%3Adesc (application/json)
 console-fout: requestStorageAccess: Permission denied.
-console-fout: requestStorageAccess: Permission denied.
 console-fout: Hydration completed but contains mismatches.
+console-fout: requestStorageAccess: Permission denied.
 console-fout: Failed to initialize parser
 console-fout: [NUXT_E7002]
 begin html: <!DOCTYPE html><html style="--header-offset: 0px;"><head><link rel="canonical" href="/news/"><script id="SEOSchema" type="application/ld+json">[{"@context":"https://schema.org","@type":"WebPage","name":"Wrexham AFC","author":"Wrexham AFC","url":"https://www.wrexhamafc.co.uk/news/","mainEntityOfPage":"https://www.wrexhamafc.co.uk/news/","description":"The Official website of Wrexham AFC","creator":{"@type":"SportsTeam","name":"Wrexham AFC","sport":"Football"}},{"@context":"https://schema.org","@t

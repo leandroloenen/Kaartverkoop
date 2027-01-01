@@ -105,4 +105,146 @@ DESCRIPTION:Kaartverkoop Norwich City – Bristol City: Vrije verkoop
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
+BEGIN:VEVENT
+UID:norwich-2027-12-19-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271118T093000Z
+DTEND:20271118T094500Z
+SUMMARY:Kaartverkoop Norwich City – Wolverhampton Wanderers: Leden – Ho
+ me Group 1
+DESCRIPTION:Leden – Home Group 1. Norwich City – Wolverhampton Wanderer
+ s (Championship\, zondag 19 december 2027 om 16:00). https://footballticke
+ tscout.com/club/norwich-city/
+URL:https://footballticketscout.com/club/norwich-city/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop Norwich City – Wolverhampton Wanderers: Leden 
+ – Home Group 1
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:norwich-2027-12-19-lid-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271119T093000Z
+DTEND:20271119T094500Z
+SUMMARY:Kaartverkoop Norwich City – Wolverhampton Wanderers: Leden – Ho
+ me Group 3
+DESCRIPTION:Leden – Home Group 3. Norwich City – Wolverhampton Wanderer
+ s (Championship\, zondag 19 december 2027 om 16:00). https://footballticke
+ tscout.com/club/norwich-city/
+URL:https://footballticketscout.com/club/norwich-city/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop Norwich City – Wolverhampton Wanderers: Leden 
+ – Home Group 3
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:norwich-2027-12-19-seizoen-2@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271120T093000Z
+DTEND:20271120T094500Z
+SUMMARY:Kaartverkoop Norwich City – Wolverhampton Wanderers: Seizoenkaart
+ houders
+DESCRIPTION:Seizoenkaarthouders. Norwich City – Wolverhampton Wanderers (
+ Championship\, zondag 19 december 2027 om 16:00). https://footballticketsc
+ out.com/club/norwich-city/
+URL:https://footballticketscout.com/club/norwich-city/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop Norwich City – Wolverhampton Wanderers: Seizoenk
+ aarthouders
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:norwich-2027-12-19-vrij-3@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271123T093000Z
+DTEND:20271123T094500Z
+SUMMARY:Kaartverkoop Norwich City – Wolverhampton Wanderers: Vrije verkoo
+ p
+DESCRIPTION:Vrije verkoop. Norwich City – Wolverhampton Wanderers (Champi
+ onship\, zondag 19 december 2027 om 16:00). https://footballticketscout.co
+ m/club/norwich-city/
+URL:https://footballticketscout.com/club/norwich-city/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop Norwich City – Wolverhampton Wanderers: Vrije ve
+ rkoop
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:norwich-2027-12-29-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271118T093000Z
+DTEND:20271118T094500Z
+SUMMARY:Kaartverkoop Norwich City – Charlton Athletic: Leden – Home Gro
+ up 1
+DESCRIPTION:Leden – Home Group 1. Norwich City – Charlton Athletic (Cha
+ mpionship\, woensdag 29 december 2027 om 20:45). https://footballticketsco
+ ut.com/club/norwich-city/
+URL:https://footballticketscout.com/club/norwich-city/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop Norwich City – Charlton Athletic: Leden – Home
+  Group 1
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:norwich-2027-12-29-lid-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271119T093000Z
+DTEND:20271119T094500Z
+SUMMARY:Kaartverkoop Norwich City – Charlton Athletic: Leden – Home Gro
+ up 3
+DESCRIPTION:Leden – Home Group 3. Norwich City – Charlton Athletic (Cha
+ mpionship\, woensdag 29 december 2027 om 20:45). https://footballticketsco
+ ut.com/club/norwich-city/
+URL:https://footballticketscout.com/club/norwich-city/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop Norwich City – Charlton Athletic: Leden – Home
+  Group 3
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:norwich-2027-12-29-seizoen-2@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271120T093000Z
+DTEND:20271120T094500Z
+SUMMARY:Kaartverkoop Norwich City – Charlton Athletic: Seizoenkaarthouder
+ s
+DESCRIPTION:Seizoenkaarthouders. Norwich City – Charlton Athletic (Champi
+ onship\, woensdag 29 december 2027 om 20:45). https://footballticketscout.
+ com/club/norwich-city/
+URL:https://footballticketscout.com/club/norwich-city/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop Norwich City – Charlton Athletic: Seizoenkaartho
+ uders
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:norwich-2027-12-29-vrij-3@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271123T093000Z
+DTEND:20271123T094500Z
+SUMMARY:Kaartverkoop Norwich City – Charlton Athletic: Vrije verkoop
+DESCRIPTION:Vrije verkoop. Norwich City – Charlton Athletic (Championship
+ \, woensdag 29 december 2027 om 20:45). https://footballticketscout.com/cl
+ ub/norwich-city/
+URL:https://footballticketscout.com/club/norwich-city/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop Norwich City – Charlton Athletic: Vrije verkoop
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
 END:VCALENDAR

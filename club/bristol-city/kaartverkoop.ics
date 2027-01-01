@@ -7,4 +7,36 @@ X-WR-CALNAME:Kaartverkoop Bristol City
 X-WR-TIMEZONE:Europe/Amsterdam
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:bristol-city-2027-01-23-vrij-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271123T100000Z
+DTEND:20271123T101500Z
+SUMMARY:Kaartverkoop Bristol City – Bolton Wanderers: Vrije verkoop
+DESCRIPTION:Vrije verkoop. Bristol City – Bolton Wanderers (Championship\
+ , zaterdag 23 januari 2027 om 16:00). https://footballticketscout.com/club
+ /bristol-city/
+URL:https://footballticketscout.com/club/bristol-city/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop Bristol City – Bolton Wanderers: Vrije verkoop
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bristol-city-2027-02-05-vrij-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271123T100000Z
+DTEND:20271123T101500Z
+SUMMARY:Kaartverkoop Bristol City – Middlesbrough: Vrije verkoop
+DESCRIPTION:Vrije verkoop. Bristol City – Middlesbrough (Championship\, v
+ rijdag 5 februari 2027 om 21:00). https://footballticketscout.com/club/bri
+ stol-city/
+URL:https://footballticketscout.com/club/bristol-city/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop Bristol City – Middlesbrough: Vrije verkoop
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
 END:VCALENDAR

@@ -7,4 +7,160 @@ X-WR-CALNAME:Ticket sales Nottingham Forest
 X-WR-TIMEZONE:Europe/Amsterdam
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:forest-2027-01-02-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271130T100000Z
+DTEND:20271130T101500Z
+SUMMARY:Ticket sale Nottingham Forest – Fulham: MyForest Pro members
+DESCRIPTION:MyForest Pro members. Nottingham Forest – Fulham (Premier Lea
+ gue\, Saturday 2 January 2027 at 16:00). https://footballticketscout.com/e
+ n/club/nottingham-forest/
+URL:https://footballticketscout.com/en/club/nottingham-forest/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ticket sale Nottingham Forest – Fulham: MyForest Pro members
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:forest-2027-01-02-lid-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271201T100000Z
+DTEND:20271201T101500Z
+SUMMARY:Ticket sale Nottingham Forest – Fulham: MyForest Plus members
+DESCRIPTION:MyForest Plus members. Nottingham Forest – Fulham (Premier Le
+ ague\, Saturday 2 January 2027 at 16:00). https://footballticketscout.com/
+ en/club/nottingham-forest/
+URL:https://footballticketscout.com/en/club/nottingham-forest/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ticket sale Nottingham Forest – Fulham: MyForest Plus members
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:forest-2027-01-02-lid-2@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271202T100000Z
+DTEND:20271202T101500Z
+SUMMARY:Ticket sale Nottingham Forest – Fulham: MyForest Core members\, J
+ unior Reds\, International Reds
+DESCRIPTION:MyForest Core members\, Junior Reds\, International Reds. Notti
+ ngham Forest – Fulham (Premier League\, Saturday 2 January 2027 at 16:00
+ ). https://footballticketscout.com/en/club/nottingham-forest/
+URL:https://footballticketscout.com/en/club/nottingham-forest/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ticket sale Nottingham Forest – Fulham: MyForest Core members
+ \, Junior Reds\, International Reds
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:forest-2027-01-02-lid-3@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271202T140000Z
+DTEND:20271202T141500Z
+SUMMARY:Ticket sale Nottingham Forest – Fulham: Members' ballot: applicat
+ ions open
+DESCRIPTION:Members' ballot: applications open. Nottingham Forest – Fulha
+ m (Premier League\, Saturday 2 January 2027 at 16:00). https://footballtic
+ ketscout.com/en/club/nottingham-forest/
+URL:https://footballticketscout.com/en/club/nottingham-forest/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ticket sale Nottingham Forest – Fulham: Members' ballot: appl
+ ications open
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:forest-2027-01-02-lid-4@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271203T160000Z
+DTEND:20271203T161500Z
+SUMMARY:Ticket sale Nottingham Forest – Fulham: Ballot: results and purch
+ ase window open
+DESCRIPTION:Ballot: results and purchase window open. Nottingham Forest –
+  Fulham (Premier League\, Saturday 2 January 2027 at 16:00). https://footb
+ allticketscout.com/en/club/nottingham-forest/
+URL:https://footballticketscout.com/en/club/nottingham-forest/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ticket sale Nottingham Forest – Fulham: Ballot: results and p
+ urchase window open
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:forest-2027-01-02-lid-5@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271204T100000Z
+DTEND:20271204T101500Z
+SUMMARY:Ticket sale Nottingham Forest – Fulham: Second sale (members)
+DESCRIPTION:Second sale (members). Nottingham Forest – Fulham (Premier Le
+ ague\, Saturday 2 January 2027 at 16:00). https://footballticketscout.com/
+ en/club/nottingham-forest/
+URL:https://footballticketscout.com/en/club/nottingham-forest/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ticket sale Nottingham Forest – Fulham: Second sale (members)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:forest-2027-01-24-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271221T100000Z
+DTEND:20271221T101500Z
+SUMMARY:Ticket sale Nottingham Forest – AFC Bournemouth: MyForest Pro mem
+ bers
+DESCRIPTION:MyForest Pro members. Nottingham Forest – AFC Bournemouth (Pr
+ emier League\, Sunday 24 January 2027 at 15:00). https://footballticketsco
+ ut.com/en/club/nottingham-forest/
+URL:https://footballticketscout.com/en/club/nottingham-forest/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ticket sale Nottingham Forest – AFC Bournemouth: MyForest Pro
+  members
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:forest-2027-01-24-lid-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271222T100000Z
+DTEND:20271222T101500Z
+SUMMARY:Ticket sale Nottingham Forest – AFC Bournemouth: MyForest Plus me
+ mbers
+DESCRIPTION:MyForest Plus members. Nottingham Forest – AFC Bournemouth (P
+ remier League\, Sunday 24 January 2027 at 15:00). https://footballticketsc
+ out.com/en/club/nottingham-forest/
+URL:https://footballticketscout.com/en/club/nottingham-forest/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ticket sale Nottingham Forest – AFC Bournemouth: MyForest Plu
+ s members
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:forest-2027-01-24-lid-2@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271223T100000Z
+DTEND:20271223T101500Z
+SUMMARY:Ticket sale Nottingham Forest – AFC Bournemouth: MyForest Core me
+ mbers\, Junior Reds\, International Reds
+DESCRIPTION:MyForest Core members\, Junior Reds\, International Reds. Notti
+ ngham Forest – AFC Bournemouth (Premier League\, Sunday 24 January 2027 
+ at 15:00). https://footballticketscout.com/en/club/nottingham-forest/
+URL:https://footballticketscout.com/en/club/nottingham-forest/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ticket sale Nottingham Forest – AFC Bournemouth: MyForest Cor
+ e members\, Junior Reds\, International Reds
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
 END:VCALENDAR

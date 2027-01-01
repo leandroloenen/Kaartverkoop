@@ -46,6 +46,54 @@
   }
  },
  "acmilan.com": {
+  "https://www.acmilan.com/en/news/articles/ticketing/2026-10-29/ac-milan-vs-inter-women-tickets-time-for-the-derby": {
+   "eerst": "2027-01-01",
+   "fout": 0
+  },
+  "https://www.acmilan.com/en/news/articles/ticketing/2026-11-02/milan-futuro-vs-piacenza-ticket-information": {
+   "eerst": "2027-01-01",
+   "fout": 0
+  },
+  "https://www.acmilan.com/en/news/articles/ticketing/2026-11-03/ac-milan-vs-sunderland-san-siro-awaits-you": {
+   "eerst": "2027-01-01",
+   "fout": 0
+  },
+  "https://www.acmilan.com/en/news/articles/ticketing/2026-11-12/ac-milan-vs-como-finishing-on-a-high": {
+   "eerst": "2027-01-01",
+   "fout": 0
+  },
+  "https://www.acmilan.com/en/news/articles/ticketing/2026-11-18/ac-milan-vs-sassuolo-tickets-experience-it-together": {
+   "eerst": "2027-01-01",
+   "fout": 0
+  },
+  "https://www.acmilan.com/en/news/articles/ticketing/2026-11-19/ac-milan-vs-fiorentina-first-home-game-of-2027": {
+   "eerst": "2027-01-01",
+   "fout": 0
+  },
+  "https://www.acmilan.com/en/news/articles/ticketing/2026-11-26/ac-milan-vs-torino-tickets-on-sale": {
+   "eerst": "2027-01-01",
+   "fout": 0
+  },
+  "https://www.acmilan.com/en/news/articles/ticketing/2026-11-27/ac-milan-vs-monza-the-coppa-italia-returns-to-san-siro": {
+   "eerst": "2027-01-01",
+   "fout": 0
+  },
+  "https://www.acmilan.com/en/news/articles/ticketing/2026-11-30/ac-milan-vs-ararat-armenia-together-at-san-siro": {
+   "eerst": "2027-01-01",
+   "fout": 0
+  },
+  "https://www.acmilan.com/en/news/articles/ticketing/2026-12-04/ac-milan-vs-fiorentina-tickets-the-final-home-game-of-2026": {
+   "eerst": "2027-01-01",
+   "fout": 0
+  },
+  "https://www.acmilan.com/en/news/articles/ticketing/2026-12-08/ac-milan-vs-juventus-a-never-ending-rivalry": {
+   "eerst": "2027-01-01",
+   "fout": 0
+  },
+  "https://www.acmilan.com/en/news/articles/ticketing/2026-12-14/levski-sofia-vs-ac-milan-tickets-set-to-go-on-sale": {
+   "eerst": "2027-01-01",
+   "fout": 0
+  },
   "https://www.acmilan.com/it/news/articoli/abbonamenti": {
    "eerst": "2026-12-30",
    "fout": 0
@@ -324,6 +372,10 @@
    "eerst": "2026-12-30",
    "fout": 0
   },
+  "https://www.avfc.co.uk/news/2026/december/31/ticketing-ipswich-town-home-ticket-details-26-27/": {
+   "eerst": "2027-01-01",
+   "fout": 0
+  },
   "https://www.avfc.co.uk/news/2026/november/06/ticketing-crystal-palace-home-ticket-details-26-27/": {
    "eerst": "2026-12-30",
    "fout": 0
@@ -396,6 +448,10 @@
   },
   "https://www.bcfc.com/pages/en/media-article/ticket-details-birmingham-city-v-portsmouth": {
    "eerst": "2026-12-30",
+   "fout": 0
+  },
+  "https://www.bcfc.com/pages/en/media-article/ticket-details-birmingham-city-v-stoke-city": {
+   "eerst": "2027-01-01",
    "fout": 0
   },
   "https://www.bcfc.com/pages/en/media-article/ticket-details-birmingham-city-women-v-aston-villa": {
@@ -590,6 +646,10 @@
    "eerst": "2026-12-30",
    "fout": 0
   },
+  "https://comofootball.com/match-detail/como-vs-bologna-feb-14-2027": {
+   "eerst": "2027-01-01",
+   "fout": 0
+  },
   "https://comofootball.com/match-detail/como-vs-cagliari-jan-17-2027": {
    "eerst": "2026-12-30",
    "fout": 0
@@ -606,8 +666,16 @@
    "eerst": "2026-12-30",
    "fout": 0
   },
+  "https://comofootball.com/match-detail/como-vs-lecce-mar-7-2027": {
+   "eerst": "2027-01-01",
+   "fout": 0
+  },
   "https://comofootball.com/match-detail/como-vs-milan-dec-20-2026": {
    "eerst": "2026-12-30",
+   "fout": 0
+  },
+  "https://comofootball.com/match-detail/como-vs-milan-feb-28-2027": {
+   "eerst": "2027-01-01",
    "fout": 0
   },
   "https://comofootball.com/match-detail/como-vs-monza-dec-6-2026": {
@@ -632,6 +700,14 @@
   },
   "https://comofootball.com/match-detail/como-vs-sassuolo-jan-31-2027": {
    "eerst": "2026-12-30",
+   "fout": 0
+  },
+  "https://comofootball.com/match-detail/como-vs-torino-feb-21-2027": {
+   "eerst": "2027-01-01",
+   "fout": 0
+  },
+  "https://comofootball.com/match-detail/como-vs-udinese-mar-14-2027": {
+   "eerst": "2027-01-01",
    "fout": 0
   },
   "https://comofootball.com/season-tickets-2026-27/": {
@@ -677,7 +753,7 @@
  "fc.de": {
   "https://fc.de/aktuelles/news/early-bird-vorverkauf-exklusiv-fuer-fc-mitglieder": {
    "eerst": "2026-12-30",
-   "fout": 1,
+   "fout": 2,
    "n": true
   },
   "https://fc.de/aktuelles/news/rueckrunden-vvk-early-bird-fuer-fc-mitglieder-startet-am-freitag": {
@@ -1172,6 +1248,10 @@
    "eerst": "2026-12-30",
    "fout": 0
   },
+  "https://www.southamptonfc.com/en/news/article/ticket-exchange-open-for-cardiff-01-01-2027": {
+   "eerst": "2027-01-01",
+   "fout": 0
+  },
   "https://www.southamptonfc.com/en/news/article/ticket-exchange-open-for-west-ham-game-2627": {
    "eerst": "2026-12-30",
    "fout": 0
@@ -1308,6 +1388,11 @@
   "https://www.veneziafc.it/news/serie-a-enilive-la-prevendita-del-settore-ospiti-per-torino-venezia-fc": {
    "eerst": "2026-12-30",
    "fout": 0
+  },
+  "https://www.veneziafc.it/news/venezia-roma-la-prevendita-per-il-settore-ospiti": {
+   "eerst": "2027-01-01",
+   "fout": 0,
+   "n": true
   },
   "https://www.veneziafc.it/tickets/biglietteria": {
    "eerst": "2026-12-30",

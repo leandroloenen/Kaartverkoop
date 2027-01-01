@@ -7,4 +7,244 @@ X-WR-CALNAME:Kaartverkoop Birmingham City
 X-WR-TIMEZONE:Europe/Amsterdam
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:birmingham-2027-01-01-seizoen-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271130T140000Z
+DTEND:20271130T141500Z
+SUMMARY:Kaartverkoop Birmingham City – Portsmouth: Seizoenkaarthouders 
+ – online
+DESCRIPTION:Seizoenkaarthouders – online. Birmingham City – Portsmouth 
+ (Championship\, vrijdag 1 januari 2027 om 16:00). https://footballticketsc
+ out.com/club/birmingham-city/
+URL:https://footballticketscout.com/club/birmingham-city/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop Birmingham City – Portsmouth: Seizoenkaarthouder
+ s – online
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:birmingham-2027-01-01-seizoen-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271202T100000Z
+DTEND:20271202T101500Z
+SUMMARY:Kaartverkoop Birmingham City – Portsmouth: Seizoenkaarthouders
+DESCRIPTION:Seizoenkaarthouders. Birmingham City – Portsmouth (Championsh
+ ip\, vrijdag 1 januari 2027 om 16:00). https://footballticketscout.com/clu
+ b/birmingham-city/
+URL:https://footballticketscout.com/club/birmingham-city/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop Birmingham City – Portsmouth: Seizoenkaarthouder
+ s
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:birmingham-2027-01-01-vrij-2@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271202T140000Z
+DTEND:20271202T141500Z
+SUMMARY:Kaartverkoop Birmingham City – Portsmouth: Vrije verkoop – onli
+ ne
+DESCRIPTION:Vrije verkoop – online. Birmingham City – Portsmouth (Champ
+ ionship\, vrijdag 1 januari 2027 om 16:00). https://footballticketscout.co
+ m/club/birmingham-city/
+URL:https://footballticketscout.com/club/birmingham-city/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop Birmingham City – Portsmouth: Vrije verkoop – 
+ online
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:birmingham-2027-01-01-vrij-3@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271204T100000Z
+DTEND:20271204T101500Z
+SUMMARY:Kaartverkoop Birmingham City – Portsmouth: Vrije verkoop
+DESCRIPTION:Vrije verkoop. Birmingham City – Portsmouth (Championship\, v
+ rijdag 1 januari 2027 om 16:00). https://footballticketscout.com/club/birm
+ ingham-city/
+URL:https://footballticketscout.com/club/birmingham-city/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop Birmingham City – Portsmouth: Vrije verkoop
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:birmingham-2027-01-10-seizoen-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271215T100000Z
+DTEND:20271215T101500Z
+SUMMARY:Kaartverkoop Birmingham City – Stoke City: Seizoenkaarthouders
+DESCRIPTION:Seizoenkaarthouders. Birmingham City – Stoke City (Championsh
+ ip\, zondag 10 januari 2027 om 15:00). https://footballticketscout.com/clu
+ b/birmingham-city/
+URL:https://footballticketscout.com/club/birmingham-city/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop Birmingham City – Stoke City: Seizoenkaarthouder
+ s
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:birmingham-2027-01-10-vrij-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271217T100000Z
+DTEND:20271217T101500Z
+SUMMARY:Kaartverkoop Birmingham City – Stoke City: Vrije verkoop
+DESCRIPTION:Vrije verkoop. Birmingham City – Stoke City (Championship\, z
+ ondag 10 januari 2027 om 15:00). https://footballticketscout.com/club/birm
+ ingham-city/
+URL:https://footballticketscout.com/club/birmingham-city/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop Birmingham City – Stoke City: Vrije verkoop
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:birmingham-2027-01-23-seizoen-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271214T140000Z
+DTEND:20271214T141500Z
+SUMMARY:Kaartverkoop Birmingham City – Lincoln City: Seizoenkaarthouders 
+ – online
+DESCRIPTION:Seizoenkaarthouders – online. Birmingham City – Lincoln Cit
+ y (Championship\, zaterdag 23 januari 2027 om 13:30). https://footballtick
+ etscout.com/club/birmingham-city/
+URL:https://footballticketscout.com/club/birmingham-city/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop Birmingham City – Lincoln City: Seizoenkaarthoud
+ ers – online
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:birmingham-2027-01-23-seizoen-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271216T100000Z
+DTEND:20271216T101500Z
+SUMMARY:Kaartverkoop Birmingham City – Lincoln City: Seizoenkaarthouders
+DESCRIPTION:Seizoenkaarthouders. Birmingham City – Lincoln City (Champion
+ ship\, zaterdag 23 januari 2027 om 13:30). https://footballticketscout.com
+ /club/birmingham-city/
+URL:https://footballticketscout.com/club/birmingham-city/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop Birmingham City – Lincoln City: Seizoenkaarthoud
+ ers
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:birmingham-2027-01-23-vrij-2@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271216T140000Z
+DTEND:20271216T141500Z
+SUMMARY:Kaartverkoop Birmingham City – Lincoln City: Vrije verkoop – on
+ line
+DESCRIPTION:Vrije verkoop – online. Birmingham City – Lincoln City (Cha
+ mpionship\, zaterdag 23 januari 2027 om 13:30). https://footballticketscou
+ t.com/club/birmingham-city/
+URL:https://footballticketscout.com/club/birmingham-city/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop Birmingham City – Lincoln City: Vrije verkoop 
+ – online
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:birmingham-2027-01-23-vrij-3@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271218T100000Z
+DTEND:20271218T101500Z
+SUMMARY:Kaartverkoop Birmingham City – Lincoln City: Vrije verkoop
+DESCRIPTION:Vrije verkoop. Birmingham City – Lincoln City (Championship\,
+  zaterdag 23 januari 2027 om 13:30). https://footballticketscout.com/club/
+ birmingham-city/
+URL:https://footballticketscout.com/club/birmingham-city/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop Birmingham City – Lincoln City: Vrije verkoop
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:birmingham-2027-02-06-seizoen-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270104T140000Z
+DTEND:20270104T141500Z
+SUMMARY:Kaartverkoop Birmingham City – Stoke City: Seizoenkaarthouders 
+ – online
+DESCRIPTION:Seizoenkaarthouders – online. Birmingham City – Stoke City 
+ (Championship\, zaterdag 6 februari 2027 om 16:00). https://footballticket
+ scout.com/club/birmingham-city/
+URL:https://footballticketscout.com/club/birmingham-city/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop Birmingham City – Stoke City: Seizoenkaarthouder
+ s – online
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:birmingham-2027-02-06-seizoen-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270106T100000Z
+DTEND:20270106T101500Z
+SUMMARY:Kaartverkoop Birmingham City – Stoke City: Seizoenkaarthouders
+DESCRIPTION:Seizoenkaarthouders. Birmingham City – Stoke City (Championsh
+ ip\, zaterdag 6 februari 2027 om 16:00). https://footballticketscout.com/c
+ lub/birmingham-city/
+URL:https://footballticketscout.com/club/birmingham-city/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop Birmingham City – Stoke City: Seizoenkaarthouder
+ s
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:birmingham-2027-02-06-vrij-2@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270106T140000Z
+DTEND:20270106T141500Z
+SUMMARY:Kaartverkoop Birmingham City – Stoke City: Vrije verkoop – onli
+ ne
+DESCRIPTION:Vrije verkoop – online. Birmingham City – Stoke City (Champ
+ ionship\, zaterdag 6 februari 2027 om 16:00). https://footballticketscout.
+ com/club/birmingham-city/
+URL:https://footballticketscout.com/club/birmingham-city/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop Birmingham City – Stoke City: Vrije verkoop – 
+ online
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:birmingham-2027-02-06-vrij-3@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270108T100000Z
+DTEND:20270108T101500Z
+SUMMARY:Kaartverkoop Birmingham City – Stoke City: Vrije verkoop
+DESCRIPTION:Vrije verkoop. Birmingham City – Stoke City (Championship\, z
+ aterdag 6 februari 2027 om 16:00). https://footballticketscout.com/club/bi
+ rmingham-city/
+URL:https://footballticketscout.com/club/birmingham-city/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop Birmingham City – Stoke City: Vrije verkoop
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
 END:VCALENDAR

@@ -38,8 +38,6 @@ DAR FEEDBACK
 
 PTENES
 Iniciar Sessão
-SAVE THE DATE 📆 HORÁRIO DEFINIDO PARA O FC PORTO-RIO AVE ⚽
-19.ª JORNADA
 NOTÍCIASFC PORTO
 TAÇA DA LIGA: BILHETES À VENDA A PARTIR DE TERÇA-FEIRA
 24 DE DEZEMBRO DE 2026 10:00
@@ -62,26 +60,26 @@ FINALFOUR
 2026/2027
 Partilhar
 NOTÍCIAS RELACIONADAS
-Há 3 Dias
+Há 4 Dias
 Taça da Liga: bilhetes à venda para o FC Porto-Benfica
 
 A partir das 10h00 desta terça-feira
 
 Há 2 Dias
-Bilhetes esgotados para a meia-final da Taça da Liga
-
-FC Porto-Benfica joga-se dia 5 de janeiro às 20h15 em Leiria
-
-Há Um Dia
 Informações sobre os bilhetes para a meia-final da Taça da Liga
 
 FC Porto-Benfica joga-se terça-feira às 20h15 em Leiria
+
+Há Uma Hora
+“Ainda não ganhámos nada, mas juntos podemos ganhar muito”
+
+Francesco Farioli falou aos 27.225 portistas que assistiram ao treino aberto no Estádio do Dragão
 
 APPS OFICIAIS
 SUBSCREVE A NEWSLETTER OFICIAL DO FC PORTO
 LIVRO DE RECLAMAÇÕESTERMOS & CONDIÇÕESPRIVACIDADERECRUTAMENTOCONTACTOSACREDITAÇÕES
 
-Nenhuma parte deste site pode ser reproduzida sem autorização do FC Porto © 2026 FC Porto
+Nenhuma parte deste site pode ser reproduzida sem autorização do FC Porto © 2027 FC Porto
 
 O Portal do FC Porto utiliza cookies de diferentes formas. Sabe mais aqui.
 Ao continuares a navegar no site estás a consentir a sua utilização.
@@ -91,15 +89,15 @@ ACEITO
 hoofdpagina: 200 https://www.fcporto.pt/pt/noticias/20261224-pt-taca-da-liga-bilhetes-a-venda-a-partir-de-terca-feira server=cloudflare cf-ray=ja inhoud=text/html; charset=utf-8
 eindadres: https://www.fcporto.pt/pt/noticias/20261224-pt-taca-da-liga-bilhetes-a-venda-a-partir-de-terca-feira
 titel: FC Porto - Notícias - Taça da Liga: bilhetes à venda a partir de terça-feira
-lengte html: 226042 tekens; frames: 4
-xhr/fetch: 200 POST https://www.google-analytics.com/j/collect?v=1&_v=j102&a=1001707918&t=pageview&_s=1&dl=https%3A%2F%2Fwww.fcporto.pt%2Fpt%2Fnoticias%2F202612 (text/plain)
-xhr/fetch: 204 POST https://analytics.google.com/g/collect?v=2&tid=G-T5DCM09DCZ&gtm=45je6cg1v9125817282za20gxf1&_p=1798724099176&_gaz=1&gcd=13l3l3l3l2l1&npa=0&d (text/plain)
-xhr/fetch: 200 POST https://www.fcporto.pt/cdn-cgi/challenge-platform/h/g/precursor/17ee31ac63b7/0.6818666468220412:1798722617:A7c7PKdDNqh2iGBsTDcBl98qkS1zp-uOs (application/json; charset=UTF-)
-xhr/fetch: 200 POST https://www.googleapis.com/identitytoolkit/v3/relyingparty/signupNewUser?key=AIzaSyDYEGs1z3GMow626bIZuqfxHwA-aj21Asg (application/json; charset=UTF-)
+lengte html: 228744 tekens; frames: 4
+xhr/fetch: 200 POST https://www.google-analytics.com/j/collect?v=1&_v=j102&a=1357624012&t=pageview&_s=1&dl=https%3A%2F%2Fwww.fcporto.pt%2Fpt%2Fnoticias%2F202612 (text/plain)
+xhr/fetch: 204 POST https://analytics.google.com/g/collect?v=2&tid=G-T5DCM09DCZ&gtm=45je6cg1v9125817282za20gxf1&_p=1798812605543&_gaz=1&gcd=13l3l3l3l2l1&npa=0&d (text/plain)
 xhr/fetch: 200 GET https://connect.facebook.net/app_config/json/510215085792813/ (application/json; charset=utf-)
+xhr/fetch: 200 POST https://www.fcporto.pt/cdn-cgi/challenge-platform/h/g/precursor/17ee31ac63b7/0.6511022791650962:1798809021:GXugYSFZoFiPQscxHyHZ3Sqvkj3TTWHOm (application/json; charset=UTF-)
+xhr/fetch: 200 POST https://www.googleapis.com/identitytoolkit/v3/relyingparty/signupNewUser?key=AIzaSyDYEGs1z3GMow626bIZuqfxHwA-aj21Asg (application/json; charset=UTF-)
+xhr/fetch: 200 POST https://www.googleapis.com/identitytoolkit/v3/relyingparty/getAccountInfo?key=AIzaSyDYEGs1z3GMow626bIZuqfxHwA-aj21Asg (application/json; charset=UTF-)
 xhr/fetch: 200 GET https://api.app.fcporto.pt/v2/containerSections/3?fields=slug,media,category,target,blocks&locale=pt&bundle=pt.thingpink.web.fcporto&platfor (application/json; charset=UTF-)
 xhr/fetch: 200 GET https://api.app.fcporto.pt/v2/news/20261224-pt-taca-da-liga-bilhetes-a-venda-a-partir-de-terca-feira?locale=pt&fields=message,category,media (application/json; charset=UTF-)
-xhr/fetch: 200 POST https://www.googleapis.com/identitytoolkit/v3/relyingparty/getAccountInfo?key=AIzaSyDYEGs1z3GMow626bIZuqfxHwA-aj21Asg (application/json; charset=UTF-)
 xhr/fetch: 200 GET https://api.app.fcporto.pt/v2/search/related?limit=3&visibility[website]=1&fields=slug&target=news&action=relation&locale=pt&subject=news&si (application/json; charset=UTF-)
 console-fout: requestStorageAccess: Permission denied.
 begin html: <!DOCTYPE html><html lang="pt" amp="" data-react-helmet="lang,amp"><head><meta http-equiv="origin-trial" content="A7vZI3v+Gz7JfuRolKNM4Aff6zaGuT7X0mf3wtoZTnKv6497cVMnhy03KDqX7kBz/q/iidW7srW31oQbBt4VhgoAAACUeyJvcmlnaW4iOiJodHRwczovL3d3dy5nb29nbGUuY29tOjQ0MyIsImZlYXR1cmUiOiJEaXNhYmxlVGhpcmRQYXJ0eVN0b3JhZ2VQYXJ0aXRpb25pbmczIiwiZXhwaXJ5IjoxNzU3OTgwODAwLCJpc1N1YmRvbWFpbiI6dHJ1ZSwiaXNUaGlyZFBhcnR5Ijp0cnVlfQ==">     <meta charset="UTF-8">     <link async="" defer="" rel="stylesheet" type="text/css" hre

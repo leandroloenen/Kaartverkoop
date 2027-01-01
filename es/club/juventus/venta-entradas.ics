@@ -7,4 +7,118 @@ X-WR-CALNAME:Venta de entradas Juventus
 X-WR-TIMEZONE:Europe/Amsterdam
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:juventus-2027-01-06-clubkaart-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271124T150000Z
+DTEND:20271124T151500Z
+SUMMARY:Venta de entradas Juventus – Torino: Juventus Card
+DESCRIPTION:Juventus Card. Juventus – Torino (Serie A\, miércoles 6 ener
+ o 2027 a las 11:30). https://footballticketscout.com/es/club/juventus/
+URL:https://footballticketscout.com/es/club/juventus/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Venta de entradas Juventus – Torino: Juventus Card
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:juventus-2027-01-06-vrij-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271209T110000Z
+DTEND:20271209T111500Z
+SUMMARY:Venta de entradas Juventus – Torino: Venta general
+DESCRIPTION:Venta general. Juventus – Torino (Serie A\, miércoles 6 ener
+ o 2027 a las 11:30). https://footballticketscout.com/es/club/juventus/
+URL:https://footballticketscout.com/es/club/juventus/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Venta de entradas Juventus – Torino: Venta general
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:juventus-2027-01-17-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271130T140000Z
+DTEND:20271130T141500Z
+SUMMARY:Venta de entradas Juventus – Genoa: Socio (J1897 / Black&White)
+DESCRIPTION:Socio (J1897 / Black&White). Juventus – Genoa (Serie A\, domi
+ ngo 17 enero 2027 a las 19:45). https://footballticketscout.com/es/club/ju
+ ventus/
+URL:https://footballticketscout.com/es/club/juventus/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Venta de entradas Juventus – Genoa: Socio (J1897 / Black&Whit
+ e)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:juventus-2027-01-17-vrij-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271204T140000Z
+DTEND:20271204T141500Z
+SUMMARY:Venta de entradas Juventus – Genoa: Venta general
+DESCRIPTION:Venta general. Juventus – Genoa (Serie A\, domingo 17 enero 2
+ 027 a las 19:45). https://footballticketscout.com/es/club/juventus/
+URL:https://footballticketscout.com/es/club/juventus/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Venta de entradas Juventus – Genoa: Venta general
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:juventus-2027-01-24-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271130T140000Z
+DTEND:20271130T141500Z
+SUMMARY:Venta de entradas Juventus – Cagliari: Socio (J1897 / Black&White
+ )
+DESCRIPTION:Socio (J1897 / Black&White). Juventus – Cagliari (Serie A\, d
+ omingo 24 enero 2027 a las 19:45). https://footballticketscout.com/es/club
+ /juventus/
+URL:https://footballticketscout.com/es/club/juventus/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Venta de entradas Juventus – Cagliari: Socio (J1897 / Black&W
+ hite)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:juventus-2027-01-28-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270928T130000Z
+DTEND:20270928T131500Z
+SUMMARY:Venta de entradas Juventus – Real Sociedad: Socio (J1897 / Black&
+ White)
+DESCRIPTION:Socio (J1897 / Black&White). Juventus – Real Sociedad (Europa
+  League\, jueves 28 enero 2027 a las 20:00). https://footballticketscout.c
+ om/es/club/juventus/
+URL:https://footballticketscout.com/es/club/juventus/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Venta de entradas Juventus – Real Sociedad: Socio (J1897 / Bl
+ ack&White)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:juventus-2027-01-28-vrij-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271001T130000Z
+DTEND:20271001T131500Z
+SUMMARY:Venta de entradas Juventus – Real Sociedad: Venta general
+DESCRIPTION:Venta general. Juventus – Real Sociedad (Europa League\, juev
+ es 28 enero 2027 a las 20:00). https://footballticketscout.com/es/club/juv
+ entus/
+URL:https://footballticketscout.com/es/club/juventus/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Venta de entradas Juventus – Real Sociedad: Venta general
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
 END:VCALENDAR

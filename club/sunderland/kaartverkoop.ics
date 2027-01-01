@@ -8,10 +8,114 @@ X-WR-TIMEZONE:Europe/Amsterdam
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:sunderland-2027-01-24-lid-1@footballticketscout.com
+UID:sunderland-2027-01-02-lid-0@footballticketscout.com
 DTSTAMP:20260101T000000Z
-DTSTART:20270104T120000Z
-DTEND:20270104T121500Z
+DTSTART:20271117T150000Z
+DTEND:20271117T151500Z
+SUMMARY:Kaartverkoop Sunderland – Hull City: Loting voor leden: aanvragen
+  openen
+DESCRIPTION:Loting voor leden: aanvragen openen. Sunderland – Hull City (
+ Premier League\, zaterdag 2 januari 2027 om 16:00). https://footballticket
+ scout.com/club/sunderland/
+URL:https://footballticketscout.com/club/sunderland/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop Sunderland – Hull City: Loting voor leden: aanvr
+ agen openen
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sunderland-2027-01-02-lid-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271120T120000Z
+DTEND:20271120T121500Z
+SUMMARY:Kaartverkoop Sunderland – Hull City: Loting: uitslag en aankoopve
+ nster opent
+DESCRIPTION:Loting: uitslag en aankoopvenster opent. Sunderland – Hull Ci
+ ty (Premier League\, zaterdag 2 januari 2027 om 16:00). https://footballti
+ cketscout.com/club/sunderland/
+URL:https://footballticketscout.com/club/sunderland/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop Sunderland – Hull City: Loting: uitslag en aanko
+ opvenster opent
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sunderland-2027-01-02-vrij-2@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271124T150000Z
+DTEND:20271124T151500Z
+SUMMARY:Kaartverkoop Sunderland – Hull City: Vrije verkoop
+DESCRIPTION:Vrije verkoop. Sunderland – Hull City (Premier League\, zater
+ dag 2 januari 2027 om 16:00). https://footballticketscout.com/club/sunderl
+ and/
+URL:https://footballticketscout.com/club/sunderland/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop Sunderland – Hull City: Vrije verkoop
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sunderland-2027-01-05-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271124T150000Z
+DTEND:20271124T151500Z
+SUMMARY:Kaartverkoop Sunderland – Liverpool: Loting voor leden: aanvragen
+  openen
+DESCRIPTION:Loting voor leden: aanvragen openen. Sunderland – Liverpool (
+ Premier League\, dinsdag 5 januari 2027 om 21:15). https://footballtickets
+ cout.com/club/sunderland/
+URL:https://footballticketscout.com/club/sunderland/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop Sunderland – Liverpool: Loting voor leden: aanvr
+ agen openen
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sunderland-2027-01-05-lid-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271127T120000Z
+DTEND:20271127T121500Z
+SUMMARY:Kaartverkoop Sunderland – Liverpool: Loting: uitslag en aankoopve
+ nster opent
+DESCRIPTION:Loting: uitslag en aankoopvenster opent. Sunderland – Liverpo
+ ol (Premier League\, dinsdag 5 januari 2027 om 21:15). https://footballtic
+ ketscout.com/club/sunderland/
+URL:https://footballticketscout.com/club/sunderland/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop Sunderland – Liverpool: Loting: uitslag en aanko
+ opvenster opent
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sunderland-2027-01-05-vrij-2@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271201T150000Z
+DTEND:20271201T151500Z
+SUMMARY:Kaartverkoop Sunderland – Liverpool: Vrije verkoop
+DESCRIPTION:Vrije verkoop. Sunderland – Liverpool (Premier League\, dinsd
+ ag 5 januari 2027 om 21:15). https://footballticketscout.com/club/sunderla
+ nd/
+URL:https://footballticketscout.com/club/sunderland/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop Sunderland – Liverpool: Vrije verkoop
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sunderland-2027-01-24-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271218T120000Z
+DTEND:20271218T121500Z
 SUMMARY:Kaartverkoop Sunderland – Coventry City: Loting: uitslag en aanko
  opvenster opent
 DESCRIPTION:Loting: uitslag en aankoopvenster opent. Sunderland – Coventr
@@ -26,10 +130,10 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:sunderland-2027-01-24-vrij-2@footballticketscout.com
+UID:sunderland-2027-01-24-vrij-1@footballticketscout.com
 DTSTAMP:20260101T000000Z
-DTSTART:20270108T150000Z
-DTEND:20270108T151500Z
+DTSTART:20271222T150000Z
+DTEND:20271222T151500Z
 SUMMARY:Kaartverkoop Sunderland – Coventry City: Vrije verkoop
 DESCRIPTION:Vrije verkoop. Sunderland – Coventry City (Premier League\, z
  ondag 24 januari 2027 om 15:00). https://footballticketscout.com/club/sund
@@ -38,6 +142,24 @@ URL:https://footballticketscout.com/club/sunderland/
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Kaartverkoop Sunderland – Coventry City: Vrije verkoop
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sunderland-2027-01-24-lid-2@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271229T150000Z
+DTEND:20271229T151500Z
+SUMMARY:Kaartverkoop Sunderland – Coventry City: Loting voor leden: aanvr
+ agen openen
+DESCRIPTION:Loting voor leden: aanvragen openen. Sunderland – Coventry Ci
+ ty (Premier League\, zondag 24 januari 2027 om 15:00). https://footballtic
+ ketscout.com/club/sunderland/
+URL:https://footballticketscout.com/club/sunderland/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop Sunderland – Coventry City: Loting voor leden: a
+ anvragen openen
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
@@ -88,6 +210,233 @@ URL:https://footballticketscout.com/club/sunderland/
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Kaartverkoop Sunderland – Aston Villa: Vrije verkoop
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sunderland-2027-11-26-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271027T140000Z
+DTEND:20271027T141500Z
+SUMMARY:Kaartverkoop Sunderland – Jagiellonia Białystok: Loting voor led
+ en: aanvragen openen
+DESCRIPTION:Loting voor leden: aanvragen openen. Sunderland – Jagiellonia
+  Białystok (Europa League\, vrijdag 26 november 2027 om 21:00). https://f
+ ootballticketscout.com/club/sunderland/
+URL:https://footballticketscout.com/club/sunderland/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop Sunderland – Jagiellonia Białystok: Loting voor
+  leden: aanvragen openen
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sunderland-2027-11-26-seizoen-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271029T090000Z
+DTEND:20271029T091500Z
+SUMMARY:Kaartverkoop Sunderland – Jagiellonia Białystok: Seizoenkaarthou
+ ders: plaatsen reserveren
+DESCRIPTION:Seizoenkaarthouders: plaatsen reserveren. Sunderland – Jagiel
+ lonia Białystok (Europa League\, vrijdag 26 november 2027 om 21:00). http
+ s://footballticketscout.com/club/sunderland/
+URL:https://footballticketscout.com/club/sunderland/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop Sunderland – Jagiellonia Białystok: Seizoenkaar
+ thouders: plaatsen reserveren
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sunderland-2027-11-26-lid-2@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271103T150000Z
+DTEND:20271103T151500Z
+SUMMARY:Kaartverkoop Sunderland – Jagiellonia Białystok: Loting: uitslag
+  en aankoopvenster opent
+DESCRIPTION:Loting: uitslag en aankoopvenster opent. Sunderland – Jagiell
+ onia Białystok (Europa League\, vrijdag 26 november 2027 om 21:00). https
+ ://footballticketscout.com/club/sunderland/
+URL:https://footballticketscout.com/club/sunderland/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop Sunderland – Jagiellonia Białystok: Loting: uit
+ slag en aankoopvenster opent
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sunderland-2027-11-26-vrij-3@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271106T150000Z
+DTEND:20271106T151500Z
+SUMMARY:Kaartverkoop Sunderland – Jagiellonia Białystok: Vrije verkoop
+DESCRIPTION:Vrije verkoop. Sunderland – Jagiellonia Białystok (Europa Le
+ ague\, vrijdag 26 november 2027 om 21:00). https://footballticketscout.com
+ /club/sunderland/
+URL:https://footballticketscout.com/club/sunderland/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop Sunderland – Jagiellonia Białystok: Vrije verko
+ op
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sunderland-2027-11-29-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271027T140000Z
+DTEND:20271027T141500Z
+SUMMARY:Kaartverkoop Sunderland – Tottenham Hotspur: Loting voor leden: a
+ anvragen openen
+DESCRIPTION:Loting voor leden: aanvragen openen. Sunderland – Tottenham H
+ otspur (Premier League\, maandag 29 november 2027 om 15:05). https://footb
+ allticketscout.com/club/sunderland/
+URL:https://footballticketscout.com/club/sunderland/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop Sunderland – Tottenham Hotspur: Loting voor lede
+ n: aanvragen openen
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sunderland-2027-11-29-lid-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271103T150000Z
+DTEND:20271103T151500Z
+SUMMARY:Kaartverkoop Sunderland – Tottenham Hotspur: Loting: uitslag en a
+ ankoopvenster opent
+DESCRIPTION:Loting: uitslag en aankoopvenster opent. Sunderland – Tottenh
+ am Hotspur (Premier League\, maandag 29 november 2027 om 15:05). https://f
+ ootballticketscout.com/club/sunderland/
+URL:https://footballticketscout.com/club/sunderland/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop Sunderland – Tottenham Hotspur: Loting: uitslag 
+ en aankoopvenster opent
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sunderland-2027-11-29-vrij-2@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271106T150000Z
+DTEND:20271106T151500Z
+SUMMARY:Kaartverkoop Sunderland – Tottenham Hotspur: Vrije verkoop
+DESCRIPTION:Vrije verkoop. Sunderland – Tottenham Hotspur (Premier League
+ \, maandag 29 november 2027 om 15:05). https://footballticketscout.com/clu
+ b/sunderland/
+URL:https://footballticketscout.com/club/sunderland/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop Sunderland – Tottenham Hotspur: Vrije verkoop
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sunderland-2027-12-13-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271110T150000Z
+DTEND:20271110T151500Z
+SUMMARY:Kaartverkoop Sunderland – Nottingham Forest: Loting voor leden: a
+ anvragen openen
+DESCRIPTION:Loting voor leden: aanvragen openen. Sunderland – Nottingham 
+ Forest (Premier League\, maandag 13 december 2027 om 15:00). https://footb
+ allticketscout.com/club/sunderland/
+URL:https://footballticketscout.com/club/sunderland/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop Sunderland – Nottingham Forest: Loting voor lede
+ n: aanvragen openen
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sunderland-2027-12-13-lid-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271113T120000Z
+DTEND:20271113T121500Z
+SUMMARY:Kaartverkoop Sunderland – Nottingham Forest: Loting: uitslag en a
+ ankoopvenster opent
+DESCRIPTION:Loting: uitslag en aankoopvenster opent. Sunderland – Notting
+ ham Forest (Premier League\, maandag 13 december 2027 om 15:00). https://f
+ ootballticketscout.com/club/sunderland/
+URL:https://footballticketscout.com/club/sunderland/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop Sunderland – Nottingham Forest: Loting: uitslag 
+ en aankoopvenster opent
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sunderland-2027-12-13-vrij-2@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271117T150000Z
+DTEND:20271117T151500Z
+SUMMARY:Kaartverkoop Sunderland – Nottingham Forest: Vrije verkoop
+DESCRIPTION:Vrije verkoop. Sunderland – Nottingham Forest (Premier League
+ \, maandag 13 december 2027 om 15:00). https://footballticketscout.com/clu
+ b/sunderland/
+URL:https://footballticketscout.com/club/sunderland/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop Sunderland – Nottingham Forest: Vrije verkoop
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sunderland-2027-12-20-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271117T150000Z
+DTEND:20271117T151500Z
+SUMMARY:Kaartverkoop Sunderland – Crystal Palace: Loting voor leden: aanv
+ ragen openen
+DESCRIPTION:Loting voor leden: aanvragen openen. Sunderland – Crystal Pal
+ ace (Premier League\, maandag 20 december 2027 om 15:00). https://football
+ ticketscout.com/club/sunderland/
+URL:https://footballticketscout.com/club/sunderland/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop Sunderland – Crystal Palace: Loting voor leden: 
+ aanvragen openen
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sunderland-2027-12-20-lid-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271120T120000Z
+DTEND:20271120T121500Z
+SUMMARY:Kaartverkoop Sunderland – Crystal Palace: Loting: uitslag en aank
+ oopvenster opent
+DESCRIPTION:Loting: uitslag en aankoopvenster opent. Sunderland – Crystal
+  Palace (Premier League\, maandag 20 december 2027 om 15:00). https://foot
+ ballticketscout.com/club/sunderland/
+URL:https://footballticketscout.com/club/sunderland/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop Sunderland – Crystal Palace: Loting: uitslag en 
+ aankoopvenster opent
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sunderland-2027-12-20-vrij-2@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271124T150000Z
+DTEND:20271124T151500Z
+SUMMARY:Kaartverkoop Sunderland – Crystal Palace: Vrije verkoop
+DESCRIPTION:Vrije verkoop. Sunderland – Crystal Palace (Premier League\, 
+ maandag 20 december 2027 om 15:00). https://footballticketscout.com/club/s
+ underland/
+URL:https://footballticketscout.com/club/sunderland/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop Sunderland – Crystal Palace: Vrije verkoop
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT

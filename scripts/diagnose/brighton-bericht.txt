@@ -28,18 +28,18 @@ Next Article
 
 Latest
 
+Manchester United facts and stats
+7 Hours Ago
+Manchester City sold out - ticket exchange open
+22 Hours Ago
+Further 1,000 tickets available for Fulham FA Cup tie
+23 Hours Ago
 Fantasy Football Scout: Gameweek 19 hints, tips and advice
-1 Hour Ago
+1 Day Ago
 Every word from Fabian Hurzeler's pre-Manchester United press conference
-3 Hours Ago
+1 Day Ago
 Albion Analytics: 2026 wrapped
-3 Hours Ago
-Chris Hughton awarded OBE in New Year Honours
-14 Hours Ago
-Eddie Spearritt RIP
-17 Hours Ago
-Loan report: Beadle nets for Blues
-20 Hours Ago
+1 Day Ago
 
 Together Making History
 
@@ -118,18 +118,18 @@ Next Article
 
 Latest
 
+Manchester United facts and stats
+7 Hours Ago
+Manchester City sold out - ticket exchange open
+22 Hours Ago
+Further 1,000 tickets available for Fulham FA Cup tie
+23 Hours Ago
 Fantasy Football Scout: Gameweek 19 hints, tips and advice
-1 Hour Ago
+1 Day Ago
 Every word from Fabian Hurzeler's pre-Manchester United press conference
-3 Hours Ago
+1 Day Ago
 Albion Analytics: 2026 wrapped
-3 Hours Ago
-Chris Hughton awarded OBE in New Year Honours
-14 Hours Ago
-Eddie Spearritt RIP
-17 Hours Ago
-De Cuyper on Spurs and set-piece importance
-20 Hours Ago
+1 Day Ago
 
 Together Making History
 
@@ -172,26 +172,27 @@ Settings
 hoofdpagina: 200 https://www.brightonandhovealbion.com/media-article/manchester-city-ticket-information server=- cf-ray=nee inhoud=text/html
 eindadres: https://www.brightonandhovealbion.com/media-article/manchester-city-ticket-information
 titel: Manchester City ticket information
-lengte html: 1071236 tekens; frames: 11
+lengte html: 1062320 tekens; frames: 11
+xhr/fetch: 200 POST https://www.google.com/rmkt/collect/761835181/?random=1798811866053&cv=11&fst=1798811866053&fmt=8&bg=ffffff&guid=ON&async=1&gtm=45He6cg1v791 (-)
+xhr/fetch: 200 POST https://www.google.com/ccm/collect?rcb=14&frm=0&apvc=1&ae=g&auid=1470822760.1798811866&dt=Manchester%20City%20ticket%20information&en=page_v (-)
+xhr/fetch: 204 POST https://ad.doubleclick.net/ccm/s/collect?auid=1470822760.1798811866&gtm=45He6cg1v79190356za200zd79190356xeaxf1&fmt=8 (-)
+xhr/fetch: 200 POST https://www.google.com/ccm/collect?rcb=14&frm=0&apvc=0&ae=g&auid=1470822760.1798811866&dt=Manchester%20City%20ticket%20information&tid=AW-76 (-)
 xhr/fetch: 200 POST https://api-ro.userway.org/api/v1/tunings/BpN7tzSiPt (application/json; charset=utf-)
+xhr/fetch: 204 POST https://analytics.google.com/g/collect?v=2&tid=G-2RR57CL16X&gtm=45je6cg1v9192610048za20ozb79190356zd79190356xf1&_p=1798811865621&_gaz=1&gcd= (text/plain)
+xhr/fetch: 204 POST https://analytics.google.com/g/collect?v=2&tid=G-WDL7D8XHY4&gtm=45je6cg1v9192611467za20ozb79190356zd79190356xf1&_p=1798811865621&_gaz=1&gcd= (text/plain)
 xhr/fetch: 200 GET https://cdn.userway.org/widgetapp/2026-12-22-16-36-25/locales/en-US.json (application/json)
-xhr/fetch: 200 POST https://www.google.com/ccm/collect?rcb=4&frm=0&apvc=1&ae=g&auid=673970993.1798723300&dt=Manchester%20City%20ticket%20information&en=page_vie (-)
-xhr/fetch: 200 POST https://www.google.com/ccm/collect?rcb=4&frm=0&apvc=0&ae=g&auid=673970993.1798723300&dt=Manchester%20City%20ticket%20information&tid=AW-7618 (-)
-xhr/fetch: 204 POST https://ad.doubleclick.net/ccm/s/collect?auid=673970993.1798723300&gtm=45He6cg1v79190356za200zd79190356xeaxf1&fmt=8 (-)
-xhr/fetch: 200 POST https://www.google.com/rmkt/collect/761835181/?random=1798723300307&cv=11&fst=1798723300307&fmt=8&bg=ffffff&guid=ON&async=1&gtm=45He6cg1v791 (-)
-xhr/fetch: 204 POST https://analytics.google.com/g/collect?v=2&tid=G-2RR57CL16X&gtm=45je6cg1v9192610048za20ozb79190356zd79190356xf1&_p=1798723299928&_gaz=1&gcd= (text/plain)
-xhr/fetch: 204 POST https://analytics.google.com/g/collect?v=2&tid=G-WDL7D8XHY4&gtm=45je6cg1v9192611467za20ozb79190356zd79190356xf1&_p=1798723299928&_gaz=1&gcd= (text/plain)
-xhr/fetch: 200 POST https://www.google.com/measurement/conversion?random=1798723300460&cv=11&tid=G-WDL7D8XHY4&fst=1798723300460&fmt=8&en=session_start&gtm=45je6 (-)
-xhr/fetch: 200 POST https://www.google.com/ccm/collect?rcb=2&frm=0&apvc=0&ae=g&auid=673970993.1798723300&dt=Manchester%20City%20ticket%20information&tid=AW-7611 (-)
-xhr/fetch: 200 POST https://www.google.com/rmkt/collect/761132937/?random=1798723300530&cv=11&fst=1798723300530&fmt=8&bg=ffffff&guid=ON&async=1&gtm=45be6cg1z879 (-)
-xhr/fetch: 200 POST https://r1.trackedweb.net/cartInsight?accountID=DM-7781033943-01&recordID=bfd0669d-bf1f-4df2-bf21-2491a4f0c848&sessionID=d59d5023-f679-4259- (image/gif)
-xhr/fetch: 200 GET https://c5.dycdn.net/tlwd6yxw/campaigns/?k=54rbdz6&d=1030ulet8w&url=https%3A%2F%2Fwww.brightonandhovealbion.com%2Fmedia-article%2Fmanchester (application/json; charset=utf-)
-xhr/fetch: 200 GET https://r1-am.dycdn.net/get?data=%7B%22type%22%3A%22heartbeat%22%2C%22data%22%3A%7B%22c%22%3A%221030ulet8w%22%2C%22ua%22%3A%22Mozilla%2F5.0% (text/plain; charset=utf-8)
-xhr/fetch: 204 POST https://p.clarity.ms/collect (-)
-xhr/fetch: 204 POST https://p.clarity.ms/collect (-)
+xhr/fetch: 200 POST https://www.google.com/measurement/conversion?random=1798811866275&cv=11&tid=G-WDL7D8XHY4&fst=1798811866275&fmt=8&en=session_start&gtm=45je6 (-)
+xhr/fetch: 200 POST https://r1.trackedweb.net/cartInsight?accountID=DM-7781033943-01&recordID=c0685a11-86e7-456e-a099-8b1d12069223&sessionID=05b91553-4c1c-498a- (image/gif)
+xhr/fetch: 200 POST https://www.google.com/rmkt/collect/761132937/?random=1798811866395&cv=11&fst=1798811866395&fmt=8&bg=ffffff&guid=ON&async=1&gtm=45be6cg1z879 (-)
+xhr/fetch: 200 POST https://www.google.com/ccm/collect?rcb=17&frm=0&apvc=0&ae=g&auid=1470822760.1798811866&dt=Manchester%20City%20ticket%20information&tid=AW-76 (-)
+xhr/fetch: 200 GET https://c5.dycdn.net/tlwd6yxw/campaigns/?k=54rbdz6&d=jcact25305&url=https%3A%2F%2Fwww.brightonandhovealbion.com%2Fmedia-article%2Fmanchester (application/json; charset=utf-)
+xhr/fetch: 204 POST https://r.clarity.ms/collect (-)
+xhr/fetch: 200 GET https://r1-am.dycdn.net/get?data=%7B%22type%22%3A%22heartbeat%22%2C%22data%22%3A%7B%22c%22%3A%22jcact25305%22%2C%22ua%22%3A%22Mozilla%2F5.0% (text/plain; charset=utf-8)
+xhr/fetch: 204 POST https://r.clarity.ms/collect (-)
+xhr/fetch: 204 POST https://r.clarity.ms/collect (-)
 mislukt: https://wisepops.net/id?h=z8xxZG89Cy&vid=&eid= -> net::ERR_FAILED
 console-fout: Failed to load resource: the server responded with a status of 404 ()
 console-fout: Access to fetch at 'https://wisepops.net/id?h=z8xxZG89Cy&vid=&eid=' from origin 'https://www.brightonandhovealbion.com' has been blocked by CORS polic
 console-fout: Failed to load resource: net::ERR_FAILED
 console-fout: WisePops - Failed to fetch visitor
-begin html: <!DOCTYPE html><html lang="en" dir="ltr" style="overscroll-behavior-y: none;" data-uw-w-loader=""><!--<html lang="%paraglide.lang%" dir="%paraglide.textDirection%">--><head><script async="" src="https://scripts.clarity.ms/0.8.78/clarity.js"></script><script type="text/javascript" async="" src="https://www.googletagmanager.com/gtag/destination?id=AW-761132937&amp;cx=c&amp;gtm=4e6cg1"></script><script src="https://cfg.dycdn.net/tlwd6yxw_1778845116976.js"></script><script src="https://r1-am.dycdn.n
+begin html: <!DOCTYPE html><html lang="en" dir="ltr" style="overscroll-behavior-y: none;" data-uw-w-loader=""><!--<html lang="%paraglide.lang%" dir="%paraglide.textDirection%">--><head><script type="text/javascript" async="" src="https://www.googletagmanager.com/gtag/destination?id=AW-761132937&amp;cx=c&amp;gtm=4e6cg1"></script><script async="" src="https://scripts.clarity.ms/0.8.82-beta/clarity.js"></script><script src="https://cfg.dycdn.net/tlwd6yxw_1778845116976.js"></script><script src="https://r1-am.dy

@@ -7,4 +7,222 @@ X-WR-CALNAME:Kaartverkoop Leeds United
 X-WR-TIMEZONE:Europe/Amsterdam
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:leeds-2027-01-01-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271207T130000Z
+DTEND:20271207T131500Z
+SUMMARY:Kaartverkoop Leeds United – Everton: Fase 1: My Leeds Priority-le
+ den (wie het eerst komt\, het eerst)
+DESCRIPTION:Fase 1: My Leeds Priority-leden (wie het eerst komt\, het eerst
+ ). Leeds United – Everton (Premier League\, vrijdag 1 januari 2027 om 21
+ :00). https://footballticketscout.com/club/leeds-united/
+URL:https://footballticketscout.com/club/leeds-united/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop Leeds United – Everton: Fase 1: My Leeds Priorit
+ y-leden (wie het eerst komt\, het eerst)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:leeds-2027-01-01-lid-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271208T100000Z
+DTEND:20271208T101500Z
+SUMMARY:Kaartverkoop Leeds United – Everton: Fase 2: loting opent voor le
+ den die vorig seizoen 11+ thuiswedstrijden kochten
+DESCRIPTION:Fase 2: loting opent voor leden die vorig seizoen 11+ thuisweds
+ trijden kochten. Leeds United – Everton (Premier League\, vrijdag 1 janu
+ ari 2027 om 21:00). https://footballticketscout.com/club/leeds-united/
+URL:https://footballticketscout.com/club/leeds-united/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop Leeds United – Everton: Fase 2: loting opent voo
+ r leden die vorig seizoen 11+ thuiswedstrijden kochten
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:leeds-2027-01-01-lid-2@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271210T100000Z
+DTEND:20271210T101500Z
+SUMMARY:Kaartverkoop Leeds United – Everton: Fase 3: loting opent voor al
+ le leden
+DESCRIPTION:Fase 3: loting opent voor alle leden. Leeds United – Everton 
+ (Premier League\, vrijdag 1 januari 2027 om 21:00). https://footballticket
+ scout.com/club/leeds-united/
+URL:https://footballticketscout.com/club/leeds-united/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop Leeds United – Everton: Fase 3: loting opent voo
+ r alle leden
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:leeds-2027-01-06-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271214T130000Z
+DTEND:20271214T131500Z
+SUMMARY:Kaartverkoop Leeds United – Manchester City: Fase 1: My Leeds Pri
+ ority-leden (wie het eerst komt\, het eerst)
+DESCRIPTION:Fase 1: My Leeds Priority-leden (wie het eerst komt\, het eerst
+ ). Leeds United – Manchester City (Premier League\, woensdag 6 januari 2
+ 027 om 21:15). https://footballticketscout.com/club/leeds-united/
+URL:https://footballticketscout.com/club/leeds-united/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop Leeds United – Manchester City: Fase 1: My Leeds
+  Priority-leden (wie het eerst komt\, het eerst)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:leeds-2027-01-06-lid-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271215T100000Z
+DTEND:20271215T101500Z
+SUMMARY:Kaartverkoop Leeds United – Manchester City: Fase 2: loting opent
+  voor leden die vorig seizoen 11+ thuiswedstrijden kochten
+DESCRIPTION:Fase 2: loting opent voor leden die vorig seizoen 11+ thuisweds
+ trijden kochten. Leeds United – Manchester City (Premier League\, woensd
+ ag 6 januari 2027 om 21:15). https://footballticketscout.com/club/leeds-un
+ ited/
+URL:https://footballticketscout.com/club/leeds-united/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop Leeds United – Manchester City: Fase 2: loting o
+ pent voor leden die vorig seizoen 11+ thuiswedstrijden kochten
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:leeds-2027-01-06-lid-2@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271217T100000Z
+DTEND:20271217T101500Z
+SUMMARY:Kaartverkoop Leeds United – Manchester City: Fase 3: loting opent
+  voor alle leden
+DESCRIPTION:Fase 3: loting opent voor alle leden. Leeds United – Manchest
+ er City (Premier League\, woensdag 6 januari 2027 om 21:15). https://footb
+ allticketscout.com/club/leeds-united/
+URL:https://footballticketscout.com/club/leeds-united/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop Leeds United – Manchester City: Fase 3: loting o
+ pent voor alle leden
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:leeds-2027-12-05-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271116T130000Z
+DTEND:20271116T131500Z
+SUMMARY:Kaartverkoop Leeds United – Ipswich Town: Fase 1: My Leeds Priori
+ ty-leden (wie het eerst komt\, het eerst)
+DESCRIPTION:Fase 1: My Leeds Priority-leden (wie het eerst komt\, het eerst
+ ). Leeds United – Ipswich Town (Premier League\, zondag 5 december 2027 
+ om 16:00). https://footballticketscout.com/club/leeds-united/
+URL:https://footballticketscout.com/club/leeds-united/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop Leeds United – Ipswich Town: Fase 1: My Leeds Pr
+ iority-leden (wie het eerst komt\, het eerst)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:leeds-2027-12-05-lid-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271117T100000Z
+DTEND:20271117T101500Z
+SUMMARY:Kaartverkoop Leeds United – Ipswich Town: Fase 2: loting opent vo
+ or leden die vorig seizoen 11+ thuiswedstrijden kochten
+DESCRIPTION:Fase 2: loting opent voor leden die vorig seizoen 11+ thuisweds
+ trijden kochten. Leeds United – Ipswich Town (Premier League\, zondag 5 
+ december 2027 om 16:00). https://footballticketscout.com/club/leeds-united
+ /
+URL:https://footballticketscout.com/club/leeds-united/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop Leeds United – Ipswich Town: Fase 2: loting open
+ t voor leden die vorig seizoen 11+ thuiswedstrijden kochten
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:leeds-2027-12-05-lid-2@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271119T100000Z
+DTEND:20271119T101500Z
+SUMMARY:Kaartverkoop Leeds United – Ipswich Town: Fase 3: loting opent vo
+ or alle leden
+DESCRIPTION:Fase 3: loting opent voor alle leden. Leeds United – Ipswich 
+ Town (Premier League\, zondag 5 december 2027 om 16:00). https://footballt
+ icketscout.com/club/leeds-united/
+URL:https://footballticketscout.com/club/leeds-united/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop Leeds United – Ipswich Town: Fase 3: loting open
+ t voor alle leden
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:leeds-2027-12-19-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271127T130000Z
+DTEND:20271127T131500Z
+SUMMARY:Kaartverkoop Leeds United – Fulham: Fase 1: My Leeds Priority-led
+ en (wie het eerst komt\, het eerst)
+DESCRIPTION:Fase 1: My Leeds Priority-leden (wie het eerst komt\, het eerst
+ ). Leeds United – Fulham (Premier League\, zondag 19 december 2027 om 16
+ :00). https://footballticketscout.com/club/leeds-united/
+URL:https://footballticketscout.com/club/leeds-united/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop Leeds United – Fulham: Fase 1: My Leeds Priority
+ -leden (wie het eerst komt\, het eerst)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:leeds-2027-12-19-lid-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271130T100000Z
+DTEND:20271130T101500Z
+SUMMARY:Kaartverkoop Leeds United – Fulham: Fase 2: loting opent voor led
+ en die vorig seizoen 11+ thuiswedstrijden kochten
+DESCRIPTION:Fase 2: loting opent voor leden die vorig seizoen 11+ thuisweds
+ trijden kochten. Leeds United – Fulham (Premier League\, zondag 19 decem
+ ber 2027 om 16:00). https://footballticketscout.com/club/leeds-united/
+URL:https://footballticketscout.com/club/leeds-united/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop Leeds United – Fulham: Fase 2: loting opent voor
+  leden die vorig seizoen 11+ thuiswedstrijden kochten
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:leeds-2027-12-19-lid-2@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271202T100000Z
+DTEND:20271202T101500Z
+SUMMARY:Kaartverkoop Leeds United – Fulham: Fase 3: loting opent voor all
+ e leden
+DESCRIPTION:Fase 3: loting opent voor alle leden. Leeds United – Fulham (
+ Premier League\, zondag 19 december 2027 om 16:00). https://footballticket
+ scout.com/club/leeds-united/
+URL:https://footballticketscout.com/club/leeds-united/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop Leeds United – Fulham: Fase 3: loting opent voor
+  alle leden
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
 END:VCALENDAR

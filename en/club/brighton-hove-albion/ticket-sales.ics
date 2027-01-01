@@ -8,21 +8,57 @@ X-WR-TIMEZONE:Europe/Amsterdam
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:brighton-2027-02-06-seizoen-1@footballticketscout.com
+UID:brighton-2027-01-23-lid-1@footballticketscout.com
 DTSTAMP:20260101T000000Z
-DTSTART:20261231T090000Z
-DTEND:20261231T091500Z
-SUMMARY:Ticket sale Brighton & Hove Albion – Hull City: Season ticket hol
- ders\, 1901 Club members and guests of MyAlbion+ members
-DESCRIPTION:Season ticket holders\, 1901 Club members and guests of MyAlbio
- n+ members. Brighton & Hove Albion – Hull City (Premier League\, Saturda
- y 6 February 2027 at 16:00). https://footballticketscout.com/en/club/brigh
- ton-hove-albion/
+DTSTART:20271208T090000Z
+DTEND:20271208T091500Z
+SUMMARY:Ticket sale Brighton & Hove Albion – Manchester City: MyAlbion+ m
+ embers
+DESCRIPTION:MyAlbion+ members. Brighton & Hove Albion – Manchester City (
+ Premier League\, Saturday 23 January 2027 at 21:00). https://footballticke
+ tscout.com/en/club/brighton-hove-albion/
 URL:https://footballticketscout.com/en/club/brighton-hove-albion/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Ticket sale Brighton & Hove Albion – Hull City: Season ticket
-  holders\, 1901 Club members and guests of MyAlbion+ members
+DESCRIPTION:Ticket sale Brighton & Hove Albion – Manchester City: MyAlbio
+ n+ members
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:brighton-2027-01-23-kids-2@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271210T090000Z
+DTEND:20271210T091500Z
+SUMMARY:Ticket sale Brighton & Hove Albion – Manchester City: MyAlbion Ba
+ ller and Little Albion
+DESCRIPTION:MyAlbion Baller and Little Albion. Brighton & Hove Albion – M
+ anchester City (Premier League\, Saturday 23 January 2027 at 21:00). https
+ ://footballticketscout.com/en/club/brighton-hove-albion/
+URL:https://footballticketscout.com/en/club/brighton-hove-albion/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ticket sale Brighton & Hove Albion – Manchester City: MyAlbio
+ n Baller and Little Albion
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:brighton-2027-01-23-seizoen-3@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271210T090000Z
+DTEND:20271210T091500Z
+SUMMARY:Ticket sale Brighton & Hove Albion – Manchester City: Season tick
+ et holders\, 1901 Club members and guests of MyAlbion+ members
+DESCRIPTION:Season ticket holders\, 1901 Club members and guests of MyAlbio
+ n+ members. Brighton & Hove Albion – Manchester City (Premier League\, S
+ aturday 23 January 2027 at 21:00). https://footballticketscout.com/en/club
+ /brighton-hove-albion/
+URL:https://footballticketscout.com/en/club/brighton-hove-albion/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ticket sale Brighton & Hove Albion – Manchester City: Season 
+ ticket holders\, 1901 Club members and guests of MyAlbion+ members
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
@@ -39,25 +75,6 @@ URL:https://footballticketscout.com/en/club/brighton-hove-albion/
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Ticket sale Brighton & Hove Albion – Hull City: General sale
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:brighton-2027-02-22-seizoen-1@footballticketscout.com
-DTSTAMP:20260101T000000Z
-DTSTART:20261231T090000Z
-DTEND:20261231T091500Z
-SUMMARY:Ticket sale Brighton & Hove Albion – Tottenham Hotspur: Season ti
- cket holders\, 1901 Club members and guests of MyAlbion+ members
-DESCRIPTION:Season ticket holders\, 1901 Club members and guests of MyAlbio
- n+ members. Brighton & Hove Albion – Tottenham Hotspur (Premier League\,
-  Monday 22 February 2027 at 21:00). https://footballticketscout.com/en/clu
- b/brighton-hove-albion/
-URL:https://footballticketscout.com/en/club/brighton-hove-albion/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Ticket sale Brighton & Hove Albion – Tottenham Hotspur: Seaso
- n ticket holders\, 1901 Club members and guests of MyAlbion+ members
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT

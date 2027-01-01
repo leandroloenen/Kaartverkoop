@@ -7,4 +7,264 @@ X-WR-CALNAME:Ticket sales Coventry City
 X-WR-TIMEZONE:Europe/Amsterdam
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:coventry-2027-01-16-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271223T110000Z
+DTEND:20271223T111500Z
+SUMMARY:Ticket sale Coventry City – Everton: Sky Blues Members
+DESCRIPTION:Sky Blues Members. Coventry City – Everton (Premier League\, 
+ Saturday 16 January 2027 at 13:30). https://footballticketscout.com/en/clu
+ b/coventry-city/
+URL:https://footballticketscout.com/en/club/coventry-city/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ticket sale Coventry City – Everton: Sky Blues Members
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:coventry-2027-01-16-lid-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271224T110000Z
+DTEND:20271224T111500Z
+SUMMARY:Ticket sale Coventry City – Everton: Members with a previous purc
+ hase history
+DESCRIPTION:Members with a previous purchase history. Coventry City – Eve
+ rton (Premier League\, Saturday 16 January 2027 at 13:30). https://footbal
+ lticketscout.com/en/club/coventry-city/
+URL:https://footballticketscout.com/en/club/coventry-city/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ticket sale Coventry City – Everton: Members with a previous 
+ purchase history
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:coventry-2027-01-16-lid-2@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271229T110000Z
+DTEND:20271229T111500Z
+SUMMARY:Ticket sale Coventry City – Everton: Previous buyers: assign tick
+ ets to new supporters
+DESCRIPTION:Previous buyers: assign tickets to new supporters. Coventry Cit
+ y – Everton (Premier League\, Saturday 16 January 2027 at 13:30). https:
+ //footballticketscout.com/en/club/coventry-city/
+URL:https://footballticketscout.com/en/club/coventry-city/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ticket sale Coventry City – Everton: Previous buyers: assign 
+ tickets to new supporters
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:coventry-2027-01-31-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271223T110000Z
+DTEND:20271223T111500Z
+SUMMARY:Ticket sale Coventry City – Leeds United: Sky Blues Members
+DESCRIPTION:Sky Blues Members. Coventry City – Leeds United (Premier Leag
+ ue\, Sunday 31 January 2027 at 15:00). https://footballticketscout.com/en/
+ club/coventry-city/
+URL:https://footballticketscout.com/en/club/coventry-city/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ticket sale Coventry City – Leeds United: Sky Blues Members
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:coventry-2027-01-31-lid-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271224T110000Z
+DTEND:20271224T111500Z
+SUMMARY:Ticket sale Coventry City – Leeds United: Members with a previous
+  purchase history
+DESCRIPTION:Members with a previous purchase history. Coventry City – Lee
+ ds United (Premier League\, Sunday 31 January 2027 at 15:00). https://foot
+ ballticketscout.com/en/club/coventry-city/
+URL:https://footballticketscout.com/en/club/coventry-city/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ticket sale Coventry City – Leeds United: Members with a prev
+ ious purchase history
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:coventry-2027-01-31-lid-2@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271229T110000Z
+DTEND:20271229T111500Z
+SUMMARY:Ticket sale Coventry City – Leeds United: Previous buyers: assign
+  tickets to new supporters
+DESCRIPTION:Previous buyers: assign tickets to new supporters. Coventry Cit
+ y – Leeds United (Premier League\, Sunday 31 January 2027 at 15:00). htt
+ ps://footballticketscout.com/en/club/coventry-city/
+URL:https://footballticketscout.com/en/club/coventry-city/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ticket sale Coventry City – Leeds United: Previous buyers: as
+ sign tickets to new supporters
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:coventry-2027-12-13-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271117T100000Z
+DTEND:20271117T101500Z
+SUMMARY:Ticket sale Coventry City – Aston Villa: Sky Blues Members
+DESCRIPTION:Sky Blues Members. Coventry City – Aston Villa (Premier Leagu
+ e\, Monday 13 December 2027 at 17:30). https://footballticketscout.com/en/
+ club/coventry-city/
+URL:https://footballticketscout.com/en/club/coventry-city/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ticket sale Coventry City – Aston Villa: Sky Blues Members
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:coventry-2027-12-13-lid-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271123T100000Z
+DTEND:20271123T101500Z
+SUMMARY:Ticket sale Coventry City – Aston Villa: Members with a previous 
+ purchase history
+DESCRIPTION:Members with a previous purchase history. Coventry City – Ast
+ on Villa (Premier League\, Monday 13 December 2027 at 17:30). https://foot
+ ballticketscout.com/en/club/coventry-city/
+URL:https://footballticketscout.com/en/club/coventry-city/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ticket sale Coventry City – Aston Villa: Members with a previ
+ ous purchase history
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:coventry-2027-12-13-lid-2@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271125T100000Z
+DTEND:20271125T101500Z
+SUMMARY:Ticket sale Coventry City – Aston Villa: Previous buyers: assign 
+ tickets to new supporters
+DESCRIPTION:Previous buyers: assign tickets to new supporters. Coventry Cit
+ y – Aston Villa (Premier League\, Monday 13 December 2027 at 17:30). htt
+ ps://footballticketscout.com/en/club/coventry-city/
+URL:https://footballticketscout.com/en/club/coventry-city/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ticket sale Coventry City – Aston Villa: Previous buyers: ass
+ ign tickets to new supporters
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:coventry-2027-12-27-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271117T100000Z
+DTEND:20271117T101500Z
+SUMMARY:Ticket sale Coventry City – Chelsea: Sky Blues Members
+DESCRIPTION:Sky Blues Members. Coventry City – Chelsea (Premier League\, 
+ Monday 27 December 2027 at 15:00). https://footballticketscout.com/en/club
+ /coventry-city/
+URL:https://footballticketscout.com/en/club/coventry-city/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ticket sale Coventry City – Chelsea: Sky Blues Members
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:coventry-2027-12-27-lid-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271123T100000Z
+DTEND:20271123T101500Z
+SUMMARY:Ticket sale Coventry City – Chelsea: Members with a previous purc
+ hase history
+DESCRIPTION:Members with a previous purchase history. Coventry City – Che
+ lsea (Premier League\, Monday 27 December 2027 at 15:00). https://football
+ ticketscout.com/en/club/coventry-city/
+URL:https://footballticketscout.com/en/club/coventry-city/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ticket sale Coventry City – Chelsea: Members with a previous 
+ purchase history
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:coventry-2027-12-27-lid-2@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271125T100000Z
+DTEND:20271125T101500Z
+SUMMARY:Ticket sale Coventry City – Chelsea: Previous buyers: assign tick
+ ets to new supporters
+DESCRIPTION:Previous buyers: assign tickets to new supporters. Coventry Cit
+ y – Chelsea (Premier League\, Monday 27 December 2027 at 15:00). https:/
+ /footballticketscout.com/en/club/coventry-city/
+URL:https://footballticketscout.com/en/club/coventry-city/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ticket sale Coventry City – Chelsea: Previous buyers: assign 
+ tickets to new supporters
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:coventry-2027-12-30-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271117T100000Z
+DTEND:20271117T101500Z
+SUMMARY:Ticket sale Coventry City – Brentford: Sky Blues Members
+DESCRIPTION:Sky Blues Members. Coventry City – Brentford (Premier League\
+ , Thursday 30 December 2027 at 20:30). https://footballticketscout.com/en/
+ club/coventry-city/
+URL:https://footballticketscout.com/en/club/coventry-city/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ticket sale Coventry City – Brentford: Sky Blues Members
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:coventry-2027-12-30-lid-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271123T100000Z
+DTEND:20271123T101500Z
+SUMMARY:Ticket sale Coventry City – Brentford: Members with a previous pu
+ rchase history
+DESCRIPTION:Members with a previous purchase history. Coventry City – Bre
+ ntford (Premier League\, Thursday 30 December 2027 at 20:30). https://foot
+ ballticketscout.com/en/club/coventry-city/
+URL:https://footballticketscout.com/en/club/coventry-city/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ticket sale Coventry City – Brentford: Members with a previou
+ s purchase history
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:coventry-2027-12-30-lid-2@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20271125T100000Z
+DTEND:20271125T101500Z
+SUMMARY:Ticket sale Coventry City – Brentford: Previous buyers: assign ti
+ ckets to new supporters
+DESCRIPTION:Previous buyers: assign tickets to new supporters. Coventry Cit
+ y – Brentford (Premier League\, Thursday 30 December 2027 at 20:30). htt
+ ps://footballticketscout.com/en/club/coventry-city/
+URL:https://footballticketscout.com/en/club/coventry-city/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ticket sale Coventry City – Brentford: Previous buyers: assig
+ n tickets to new supporters
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
 END:VCALENDAR
