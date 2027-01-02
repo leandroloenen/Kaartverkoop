@@ -38,6 +38,8 @@ DAR FEEDBACK
 
 PTENES
 Iniciar Sessão
+2026 EM REVISTA NA DRAGÕES 🗞️ NOVA EDIÇÃO JÁ DISPONÍVEL NA APP FC PORTO 📲
+LER
 NOTÍCIASFC PORTO
 TAÇA DA LIGA: BILHETES À VENDA A PARTIR DE TERÇA-FEIRA
 24 DE DEZEMBRO DE 2026 10:00
@@ -60,20 +62,20 @@ FINALFOUR
 2026/2027
 Partilhar
 NOTÍCIAS RELACIONADAS
-Há 4 Dias
-Taça da Liga: bilhetes à venda para o FC Porto-Benfica
-
-A partir das 10h00 desta terça-feira
-
-Há 2 Dias
+Há 3 Dias
 Informações sobre os bilhetes para a meia-final da Taça da Liga
 
 FC Porto-Benfica joga-se terça-feira às 20h15 em Leiria
 
-Há Uma Hora
+Há Um Dia
 “Ainda não ganhámos nada, mas juntos podemos ganhar muito”
 
 Francesco Farioli falou aos 27.225 portistas que assistiram ao treino aberto no Estádio do Dragão
+
+Há 20 Horas
+31 jogadores na comitiva para o estágio em Tróia
+
+Campeões Nacionais prosseguem no Sul do país a preparação para o clássico com o Benfica (terça-feira, 20h15)
 
 APPS OFICIAIS
 SUBSCREVE A NEWSLETTER OFICIAL DO FC PORTO
@@ -89,12 +91,12 @@ ACEITO
 hoofdpagina: 200 https://www.fcporto.pt/pt/noticias/20261224-pt-taca-da-liga-bilhetes-a-venda-a-partir-de-terca-feira server=cloudflare cf-ray=ja inhoud=text/html; charset=utf-8
 eindadres: https://www.fcporto.pt/pt/noticias/20261224-pt-taca-da-liga-bilhetes-a-venda-a-partir-de-terca-feira
 titel: FC Porto - Notícias - Taça da Liga: bilhetes à venda a partir de terça-feira
-lengte html: 228744 tekens; frames: 4
-xhr/fetch: 200 POST https://www.google-analytics.com/j/collect?v=1&_v=j102&a=1357624012&t=pageview&_s=1&dl=https%3A%2F%2Fwww.fcporto.pt%2Fpt%2Fnoticias%2F202612 (text/plain)
-xhr/fetch: 204 POST https://analytics.google.com/g/collect?v=2&tid=G-T5DCM09DCZ&gtm=45je6cg1v9125817282za20gxf1&_p=1798812605543&_gaz=1&gcd=13l3l3l3l2l1&npa=0&d (text/plain)
-xhr/fetch: 200 GET https://connect.facebook.net/app_config/json/510215085792813/ (application/json; charset=utf-)
-xhr/fetch: 200 POST https://www.fcporto.pt/cdn-cgi/challenge-platform/h/g/precursor/17ee31ac63b7/0.6511022791650962:1798809021:GXugYSFZoFiPQscxHyHZ3Sqvkj3TTWHOm (application/json; charset=UTF-)
+lengte html: 226146 tekens; frames: 4
+xhr/fetch: 200 POST https://www.google-analytics.com/j/collect?v=1&_v=j102&a=1922595927&t=pageview&_s=1&dl=https%3A%2F%2Fwww.fcporto.pt%2Fpt%2Fnoticias%2F202612 (text/plain)
+xhr/fetch: 204 POST https://analytics.google.com/g/collect?v=2&tid=G-T5DCM09DCZ&gtm=45je6cg1v9125817282za20gxf1&_p=1798893684878&_gaz=1&gcd=13l3l3l3l2l1&npa=0&d (text/plain)
+xhr/fetch: 200 POST https://www.fcporto.pt/cdn-cgi/challenge-platform/h/g/precursor/17ee31ac63b7/0.8946362227342561:1798891819:Qku4wGmHRxACKE8XF6i1VA2HAiNzGEqfn (application/json; charset=UTF-)
 xhr/fetch: 200 POST https://www.googleapis.com/identitytoolkit/v3/relyingparty/signupNewUser?key=AIzaSyDYEGs1z3GMow626bIZuqfxHwA-aj21Asg (application/json; charset=UTF-)
+xhr/fetch: 200 GET https://connect.facebook.net/app_config/json/510215085792813/ (application/json; charset=utf-)
 xhr/fetch: 200 POST https://www.googleapis.com/identitytoolkit/v3/relyingparty/getAccountInfo?key=AIzaSyDYEGs1z3GMow626bIZuqfxHwA-aj21Asg (application/json; charset=UTF-)
 xhr/fetch: 200 GET https://api.app.fcporto.pt/v2/containerSections/3?fields=slug,media,category,target,blocks&locale=pt&bundle=pt.thingpink.web.fcporto&platfor (application/json; charset=UTF-)
 xhr/fetch: 200 GET https://api.app.fcporto.pt/v2/news/20261224-pt-taca-da-liga-bilhetes-a-venda-a-partir-de-terca-feira?locale=pt&fields=message,category,media (application/json; charset=UTF-)

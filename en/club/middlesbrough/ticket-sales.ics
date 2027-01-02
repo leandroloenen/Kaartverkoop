@@ -7,20 +7,4 @@ X-WR-CALNAME:Ticket sales Middlesbrough
 X-WR-TIMEZONE:Europe/Amsterdam
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
-BEGIN:VEVENT
-UID:middlesbrough-2027-01-01-vrij-0@footballticketscout.com
-DTSTAMP:20260101T000000Z
-DTSTART:20271217T100000Z
-DTEND:20271217T101500Z
-SUMMARY:Ticket sale Middlesbrough – Preston North End: General sale
-DESCRIPTION:General sale. Middlesbrough – Preston North End (Championship
- \, Friday 1 January 2027 at 16:00). https://footballticketscout.com/en/clu
- b/middlesbrough/
-URL:https://footballticketscout.com/en/club/middlesbrough/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Ticket sale Middlesbrough – Preston North End: General sale
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
 END:VCALENDAR

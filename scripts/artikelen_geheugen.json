@@ -634,6 +634,22 @@
    "fout": 0,
    "n": true
   },
+  "https://comofootball.com/en/fixtures-and-results/match-detail/como-vs-lazio-jan-10-2027/": {
+   "eerst": "2027-01-02",
+   "fout": 0
+  },
+  "https://comofootball.com/en/fixtures-and-results/match-detail/como-vs-lecce-jan-3-2027/": {
+   "eerst": "2027-01-02",
+   "fout": 0
+  },
+  "https://comofootball.com/en/fixtures-and-results/match-detail/como-vs-napoli-jan-24-2027/": {
+   "eerst": "2027-01-02",
+   "fout": 0
+  },
+  "https://comofootball.com/en/fixtures-and-results/match-detail/como-vs-paris-saint-germain-jan-20-2027/": {
+   "eerst": "2027-01-02",
+   "fout": 0
+  },
   "https://comofootball.com/match-detail/como-vs-atalanta-jan-6-2027": {
    "eerst": "2026-12-30",
    "fout": 0
@@ -752,8 +768,8 @@
  },
  "fc.de": {
   "https://fc.de/aktuelles/news/early-bird-vorverkauf-exklusiv-fuer-fc-mitglieder": {
-   "eerst": "2026-12-30",
-   "fout": 2,
+   "eerst": "2027-01-02",
+   "fout": 0,
    "n": true
   },
   "https://fc.de/aktuelles/news/rueckrunden-vvk-early-bird-fuer-fc-mitglieder-startet-am-freitag": {
@@ -767,8 +783,16 @@
   }
  },
  "fcporto.pt": {
+  "https://www.fcporto.pt/pt/noticias/20261221-pt-informacao-sobre-os-bilhetes-para-o-nun-alvares-b-fc-porto": {
+   "eerst": "2027-01-02",
+   "fout": 0
+  },
   "https://www.fcporto.pt/pt/noticias/20261222-pt-bilhetes-a-venda-para-o-fc-porto-rio-ave": {
    "eerst": "2026-12-31",
+   "fout": 0
+  },
+  "https://www.fcporto.pt/pt/noticias/20261228-pt-informacao-sobre-os-bilhetes-para-o-fc-porto-cd-fiaes": {
+   "eerst": "2027-01-02",
    "fout": 0
   },
   "https://www.fcporto.pt/pt/noticias/20261228-pt-taca-da-liga-bilhetes-a-venda-para-o-fc-porto-benfica": {
@@ -905,6 +929,10 @@
   },
   "https://www.leedsunited.com/en/news/ticket-information-for-visit-to-manchester-city": {
    "eerst": "2026-12-30",
+   "fout": 0
+  },
+  "https://www.leedsunited.com/en/news/ticket-information-revealed-for-chelsea-clash": {
+   "eerst": "2027-01-02",
    "fout": 0
   }
  },

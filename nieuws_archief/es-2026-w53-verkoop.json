@@ -686,5 +686,20 @@
    "Disponible sin ser socio (venta general).",
    "Se juega en Estádio José Alvalade (Lisboa)."
   ]
+ },
+ {
+  "k": "roma",
+  "naam": "AS Roma",
+  "tegen": "Frosinone",
+  "comp": "Serie A",
+  "aftrap": "2027-01-02T18:00",
+  "stadion": "Stadio Olimpico",
+  "stad": "Roma",
+  "moment": "2027-01-02T13:00",
+  "label": "Venta general",
+  "waarom": [
+   "Disponible sin ser socio (venta general).",
+   "Se juega en Stadio Olimpico (Roma)."
+  ]
  }
 ]

@@ -1,0 +1,119 @@
+ADRES: https://www.mfc.co.uk/news/2026/november/19/on-sale-dates-confirmed-for-festive-fixtures/
+
+We value your privacy
+
+We and our 1043 partners use cookies and other tracking technologies to improve your experience on our website. We may store and/or access information on a device and process personal data, such as your IP address and browsing data, for personalised advertising and content, advertising and content measurement, audience research and services development. Additionally, we may utilize precise geolocation data and identification through device scanning.
+
+Please note that your choices will apply only to this website. Once you give consent, a floating button will appear at the bottom of your screen, allowing you to change or withdraw your consent at any time. We respect your choices and are committed to providing you with a transparent and secure browsing experience.
+
+Customise
+Reject All
+Accept All
+Powered by
+
+MIDDLESBROUGH FC
+
+BORO LIVE
+
+SHOP
+
+BUY TICKETS
+
+LOG IN
+NEWS
+MATCHES
+TEAMS
+TICKETS
+On Sale Dates Confirmed For Festive Fixtures
+
+Tickets
+
+19 November 26
+
+By Middlesbrough FC
+
+Share
+
+TUE 29 DEC
+
+19:45
+
+HOME
+
+RIVERSIDE STADIUM
+
+MIDDLESBROUGH
+3
+BOLTON WANDERERS
+2
+MATCH REPORT
+
+FRI 01 JAN
+
+15:00
+
+HOME
+
+RIVERSIDE STADIUM
+
+MIDDLESBROUGH
+7
+PRESTON NORTH END
+1
+MATCH REPORT
+Tickets for Boro's festive home fixtures against Bolton Wanderers and Preston North End will go on sale from Thursday 17 December.
+
+With the Boro away to Sheffield United on Boxing Day, our first home Festive Fixture is against Bolton Wanderers on Tuesday 29 December. We then host Preston North End on New Year's Day on Friday 1 January.
+
+Tickets for both of these matches will go on general sale from 10am on Thursday 17 December.
+
+These dates are in line with Half Season Ticket sales - Half Season Tickets are available from now until 5pm on Wednesday 16 December. Half Season Tickets include access to both these home fixtures, plus the other ten Boro home league games in 2027.
+
+A maximum of 4,000 Half Season Tickets are available, with the club also ensuring that a proportion of seats will remain available for individual match-by-match purchases throughout the remainder of the season.
+
+Any remaining unsold seats from this 4,000, plus the match-by-match allocation, will be on sale for the Bolton and Preston games from 10am on Thursday 17 December.
+
+Buy Half Season tickets online here
+
+Principal Partners
+Elite Partners
+Safeguarding
+Policies
+Privacy Notice
+Cookie Policy
+RiverSideBySide
+Careers
+Contact Us
+
+© 2027 Middlesbrough FC
+----- NETWERKDIAGNOSE -----
+hoofdpagina: 200 https://www.mfc.co.uk/news/2026/november/19/on-sale-dates-confirmed-for-festive-fixtures/ server=cloudflare cf-ray=ja inhoud=text/html
+eindadres: https://www.mfc.co.uk/news/2026/november/19/on-sale-dates-confirmed-for-festive-fixtures/
+titel: On Sale Dates Confirmed For Festive Fixtures
+lengte html: 259371 tekens; frames: 9
+xhr/fetch: 200 GET https://cdn-cookieyes.com/common/iab-gvl-v3.json (application/json)
+xhr/fetch: 200 GET https://cdn-cookieyes.com/client_data/e70ffc4a65ec7e3b32e83c772f74689b/3x3Wy8z0.json (application/json)
+xhr/fetch: 200 GET https://cdn-cookieyes.com/client_data/e70ffc4a65ec7e3b32e83c772f74689b/config/O4hH04Yo.json (application/json)
+xhr/fetch: 200 GET https://cdn-cookieyes.com/client_data/e70ffc4a65ec7e3b32e83c772f74689b/translations/YrxxM90F.json (application/json)
+xhr/fetch: 200 GET https://cdn-cookieyes.com/client_data/e70ffc4a65ec7e3b32e83c772f74689b/audit-table/7fTJbUkj.json (application/json)
+xhr/fetch: 200 GET https://web.gc.middlesbroughfcservices.co.uk/v2/location (application/json)
+xhr/fetch: 200 POST https://m.stripe.com/6 (application/json;charset=utf-8)
+xhr/fetch: 200 GET https://news.cms.web.gc.middlesbroughfcservices.co.uk/v1/byslug?postSlug=/news/2026/november/19/on-sale-dates-confirmed-for-festive-fixtures (application/json)
+xhr/fetch: 200 GET https://page-templates.cms.web.gc.middlesbroughfcservices.co.uk/v2/news-single (application/json)
+xhr/fetch: 200 GET https://matches.football.web.gc.middlesbroughfcservices.co.uk/v2/matches/2026/t25/g2647542?countryCode=US (application/json)
+xhr/fetch: 200 GET https://matches.football.web.gc.middlesbroughfcservices.co.uk/v2/matches/2026/t25/g2647530?countryCode=US (application/json)
+xhr/fetch: 200 GET https://www.mfc.co.uk/_nuxt/builds/meta/b7c986c8-e9b4-4044-9b4b-322e66077f18.json (application/json)
+xhr/fetch: 200 GET https://syndication.twitter.com/settings?session_id=9476b0b221c030289af78535a3637765a85cbb0f (application/json; charset=utf-)
+xhr/fetch: 200 GET https://www.mfc.co.uk/_payload.json?_b=b7c986c8-e9b4-4044-9b4b-322e66077f18 (application/json)
+xhr/fetch: 200 GET https://www.mfc.co.uk/teams/_payload.json?_b=b7c986c8-e9b4-4044-9b4b-322e66077f18 (application/json)
+xhr/fetch: 200 GET https://pages.cms.web.gc.middlesbroughfcservices.co.uk/v2/?page.size=200 (application/json)
+xhr/fetch: 200 GET https://www.mfc.co.uk/matches/_payload.json?_b=b7c986c8-e9b4-4044-9b4b-322e66077f18 (text/html)
+xhr/fetch: 200 GET https://sponsors.cms.web.gc.middlesbroughfcservices.co.uk/v1/footersponsors?pageSize=10 (application/json)
+xhr/fetch: 200 GET https://promo-overlays.cms.web.gc.middlesbroughfcservices.co.uk/v1/promo-overlays/?channel=Web (application/json)
+xhr/fetch: 200 GET https://www.mfc.co.uk/news/_payload.json?_b=b7c986c8-e9b4-4044-9b4b-322e66077f18 (application/json)
+xhr/fetch: 200 GET https://advertising.cms.web.gc.middlesbroughfcservices.co.uk/v2/slots/news_article_slot?includeAllAdverts=true (application/json)
+console-fout: requestStorageAccess: Permission denied.
+console-fout: requestStorageAccess: Permission denied.
+console-fout: Failed to initialize parser
+console-fout: [NUXT_E7002]
+begin html: <!DOCTYPE html><html style="--header-offset: 0px;"><head><link rel="canonical" href="/news/2026/november/19/on-sale-dates-confirmed-for-festive-fixtures/"><script id="SEOSchema" type="application/ld+json">[{"@context":"https://schema.org","@type":"WebPage","name":"","author":"Middlesbrough FC","url":"https://www.mfc.co.uk/news/2026/november/19/on-sale-dates-confirmed-for-festive-fixtures/","mainEntityOfPage":"https://www.mfc.co.uk/news/2026/november/19/on-sale-dates-confirmed-for-festive-fixture

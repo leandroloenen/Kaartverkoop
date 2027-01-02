@@ -7,4 +7,19 @@ X-WR-CALNAME:Ticket sales AS Roma
 X-WR-TIMEZONE:Europe/Amsterdam
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:roma-2027-01-02-vrij-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270102T120000Z
+DTEND:20270102T121500Z
+SUMMARY:Ticket sale AS Roma – Frosinone: General sale
+DESCRIPTION:General sale. AS Roma – Frosinone (Serie A\, Saturday 2 Janua
+ ry 2027 at 18:00). https://footballticketscout.com/en/club/as-roma/
+URL:https://footballticketscout.com/en/club/as-roma/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ticket sale AS Roma – Frosinone: General sale
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
 END:VCALENDAR

@@ -8,60 +8,6 @@ X-WR-TIMEZONE:Europe/Amsterdam
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:leeds-2027-01-01-lid-0@footballticketscout.com
-DTSTAMP:20260101T000000Z
-DTSTART:20271207T130000Z
-DTEND:20271207T131500Z
-SUMMARY:Kaartverkoop Leeds United – Everton: Fase 1: My Leeds Priority-le
- den (wie het eerst komt\, het eerst)
-DESCRIPTION:Fase 1: My Leeds Priority-leden (wie het eerst komt\, het eerst
- ). Leeds United – Everton (Premier League\, vrijdag 1 januari 2027 om 21
- :00). https://footballticketscout.com/club/leeds-united/
-URL:https://footballticketscout.com/club/leeds-united/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Kaartverkoop Leeds United – Everton: Fase 1: My Leeds Priorit
- y-leden (wie het eerst komt\, het eerst)
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:leeds-2027-01-01-lid-1@footballticketscout.com
-DTSTAMP:20260101T000000Z
-DTSTART:20271208T100000Z
-DTEND:20271208T101500Z
-SUMMARY:Kaartverkoop Leeds United – Everton: Fase 2: loting opent voor le
- den die vorig seizoen 11+ thuiswedstrijden kochten
-DESCRIPTION:Fase 2: loting opent voor leden die vorig seizoen 11+ thuisweds
- trijden kochten. Leeds United – Everton (Premier League\, vrijdag 1 janu
- ari 2027 om 21:00). https://footballticketscout.com/club/leeds-united/
-URL:https://footballticketscout.com/club/leeds-united/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Kaartverkoop Leeds United – Everton: Fase 2: loting opent voo
- r leden die vorig seizoen 11+ thuiswedstrijden kochten
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:leeds-2027-01-01-lid-2@footballticketscout.com
-DTSTAMP:20260101T000000Z
-DTSTART:20271210T100000Z
-DTEND:20271210T101500Z
-SUMMARY:Kaartverkoop Leeds United – Everton: Fase 3: loting opent voor al
- le leden
-DESCRIPTION:Fase 3: loting opent voor alle leden. Leeds United – Everton 
- (Premier League\, vrijdag 1 januari 2027 om 21:00). https://footballticket
- scout.com/club/leeds-united/
-URL:https://footballticketscout.com/club/leeds-united/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Kaartverkoop Leeds United – Everton: Fase 3: loting opent voo
- r alle leden
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:leeds-2027-01-06-lid-0@footballticketscout.com
 DTSTAMP:20260101T000000Z
 DTSTART:20271214T130000Z
@@ -113,6 +59,60 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Kaartverkoop Leeds United – Manchester City: Fase 3: loting o
  pent voor alle leden
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:leeds-2027-01-25-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270104T130000Z
+DTEND:20270104T131500Z
+SUMMARY:Kaartverkoop Leeds United – Chelsea: Fase 1: My Leeds Priority-le
+ den (wie het eerst komt\, het eerst)
+DESCRIPTION:Fase 1: My Leeds Priority-leden (wie het eerst komt\, het eerst
+ ). Leeds United – Chelsea (Premier League\, maandag 25 januari 2027 om 2
+ 1:00). https://footballticketscout.com/club/leeds-united/
+URL:https://footballticketscout.com/club/leeds-united/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop Leeds United – Chelsea: Fase 1: My Leeds Priorit
+ y-leden (wie het eerst komt\, het eerst)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:leeds-2027-01-25-lid-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270105T100000Z
+DTEND:20270105T101500Z
+SUMMARY:Kaartverkoop Leeds United – Chelsea: Fase 2: loting opent voor le
+ den die vorig seizoen 11+ thuiswedstrijden kochten
+DESCRIPTION:Fase 2: loting opent voor leden die vorig seizoen 11+ thuisweds
+ trijden kochten. Leeds United – Chelsea (Premier League\, maandag 25 jan
+ uari 2027 om 21:00). https://footballticketscout.com/club/leeds-united/
+URL:https://footballticketscout.com/club/leeds-united/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop Leeds United – Chelsea: Fase 2: loting opent voo
+ r leden die vorig seizoen 11+ thuiswedstrijden kochten
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:leeds-2027-01-25-lid-2@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270108T100000Z
+DTEND:20270108T101500Z
+SUMMARY:Kaartverkoop Leeds United – Chelsea: Fase 3: loting opent voor al
+ le leden
+DESCRIPTION:Fase 3: loting opent voor alle leden. Leeds United – Chelsea 
+ (Premier League\, maandag 25 januari 2027 om 21:00). https://footballticke
+ tscout.com/club/leeds-united/
+URL:https://footballticketscout.com/club/leeds-united/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop Leeds United – Chelsea: Fase 3: loting opent voo
+ r alle leden
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT

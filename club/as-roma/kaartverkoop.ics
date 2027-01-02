@@ -7,4 +7,19 @@ X-WR-CALNAME:Kaartverkoop AS Roma
 X-WR-TIMEZONE:Europe/Amsterdam
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:roma-2027-01-02-vrij-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270102T120000Z
+DTEND:20270102T121500Z
+SUMMARY:Kaartverkoop AS Roma – Frosinone: Vrije verkoop
+DESCRIPTION:Vrije verkoop. AS Roma – Frosinone (Serie A\, zaterdag 2 janu
+ ari 2027 om 18:00). https://footballticketscout.com/club/as-roma/
+URL:https://footballticketscout.com/club/as-roma/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kaartverkoop AS Roma – Frosinone: Vrije verkoop
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
 END:VCALENDAR

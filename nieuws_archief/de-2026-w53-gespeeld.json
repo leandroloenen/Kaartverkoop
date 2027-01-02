@@ -676,8 +676,9 @@
   "aftrap": "2027-01-02T18:00",
   "stadion": "Stadio Olimpico",
   "stad": "Rom",
-  "status": "Karten im Verkauf",
+  "status": "Verkauf hat begonnen",
   "waarom": [
+   "Ohne Mitgliedschaft erhältlich (freier Verkauf).",
    "Gespielt im Stadio Olimpico (Rom)."
   ]
  },
@@ -809,7 +810,7 @@
   "aftrap": "2027-01-03T15:00",
   "stadion": "Stadio Giuseppe Sinigaglia",
   "stad": "Como",
-  "status": "Karten im Verkauf",
+  "status": "Verkauf hat begonnen",
   "waarom": [
    "Ohne Mitgliedschaft erhältlich (freier Verkauf).",
    "Gespielt im Stadio Giuseppe Sinigaglia (Como)."

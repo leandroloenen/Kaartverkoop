@@ -420,10 +420,6 @@
    "camref": "1110l3vRQ2",
    "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fbundesliga%2Fborussia-monchengladbach-vs-hamburger-sv"
   },
-  "inter|2027-01-03": {
-   "camref": "1110l3vRQ2",
-   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fserie-a%2Ffc-internazionale-milano-vs-sassuolo"
-  },
   "inter|2027-01-10": {
    "camref": "1110l3vRQ2",
    "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fserie-a%2Ffc-internazionale-milano-vs-juventus"
@@ -620,10 +616,6 @@
    "camref": "1110l3vRQ2",
    "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fligue-1%2Folympique-lyonnais-vs-troyes"
   },
-  "mancity|2027-01-03": {
-   "camref": "1110l3vRQ2",
-   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fpremier-league%2Fmanchester-city-vs-tottenham-hotspur"
-  },
   "mancity|2027-01-16": {
    "camref": "1110l3vRQ2",
    "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fpremier-league%2Fmanchester-city-vs-nottingham-forest"
@@ -747,6 +739,10 @@
   "millwall|2027-03-06": {
    "camref": "1110l3vRQ2",
    "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fchampionship%2Fmillwall-fc-vs-bristol-city"
+  },
+  "millwall|2027-03-17": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fchampionship%2Fmillwall-fc-vs-watford"
   },
   "monza|2027-01-09": {
    "camref": "1110l3vRQ2",
@@ -876,10 +872,6 @@
    "camref": "1110l3vRQ2",
    "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fla-liga%2Frcd-espanyol-vs-alaves"
   },
-  "real-madrid|2027-01-09": {
-   "camref": "1110l3vRQ2",
-   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fla-liga%2Freal-madrid-vs-levante"
-  },
   "real-madrid|2027-01-24": {
    "camref": "1110l3vRQ2",
    "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fla-liga%2Freal-madrid-vs-real-betis"
@@ -1003,10 +995,6 @@
   "southampton|2027-03-16": {
    "camref": "1110l3vRQ2",
    "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fchampionship%2Fsouthampton-vs-wolverhampton-wanderers"
-  },
-  "sporting|2027-01-02": {
-   "camref": "1110l3vRQ2",
-   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fprimeira-liga%2Fsporting-cp-vs-cd-santa-clara"
   },
   "sporting|2027-01-16": {
    "camref": "1110l3vRQ2",
@@ -1147,6 +1135,10 @@
   "west-ham|2027-03-06": {
    "camref": "1110l3vRQ2",
    "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fchampionship%2Fwest-ham-united-vs-burnley"
+  },
+  "west-ham|2027-03-17": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fen%2Ffootball%2Fchampionship%2Fwest-ham-united-vs-sheffield-united-fc"
   }
  },
  "nl": {
@@ -1574,10 +1566,6 @@
    "camref": "1110l3vRQ2",
    "dest": "https%3A%2F%2Fwww.p1travel.com%2Fnl%2Ffootball%2Fbundesliga%2Fborussia-monchengladbach-vs-hamburger-sv"
   },
-  "inter|2027-01-03": {
-   "camref": "1110l3vRQ2",
-   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fnl%2Ffootball%2Fserie-a%2Ffc-internazionale-milano-vs-sassuolo"
-  },
   "inter|2027-01-10": {
    "camref": "1110l3vRQ2",
    "dest": "https%3A%2F%2Fwww.p1travel.com%2Fnl%2Ffootball%2Fserie-a%2Ffc-internazionale-milano-vs-juventus"
@@ -1918,6 +1906,10 @@
    "camref": "1110l3vRQ2",
    "dest": "https%3A%2F%2Fwww.p1travel.com%2Fnl%2Ffootball%2Fchampionship%2Fmillwall-fc-vs-bristol-city"
   },
+  "millwall|2027-03-17": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fnl%2Ffootball%2Fchampionship%2Fmillwall-fc-vs-watford"
+  },
   "monza|2027-01-09": {
    "camref": "1110l3vRQ2",
    "dest": "https%3A%2F%2Fwww.p1travel.com%2Fnl%2Ffootball%2Fserie-a%2Fas-monza-vs-frosinone"
@@ -2170,10 +2162,6 @@
    "camref": "1110l3vRQ2",
    "dest": "https%3A%2F%2Fwww.p1travel.com%2Fnl%2Ffootball%2Fchampionship%2Fsouthampton-vs-wolverhampton-wanderers"
   },
-  "sporting|2027-01-02": {
-   "camref": "1110l3vRQ2",
-   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fnl%2Ffootball%2Fprimeira-liga%2Fsporting-cp-vs-cd-santa-clara"
-  },
   "sporting|2027-01-16": {
    "camref": "1110l3vRQ2",
    "dest": "https%3A%2F%2Fwww.p1travel.com%2Fnl%2Ffootball%2Fprimeira-liga%2Fsporting-cp-vs-estrela-da-amadora"
@@ -2313,6 +2301,10 @@
   "west-ham|2027-03-06": {
    "camref": "1110l3vRQ2",
    "dest": "https%3A%2F%2Fwww.p1travel.com%2Fnl%2Ffootball%2Fchampionship%2Fwest-ham-united-vs-burnley"
+  },
+  "west-ham|2027-03-17": {
+   "camref": "1110l3vRQ2",
+   "dest": "https%3A%2F%2Fwww.p1travel.com%2Fnl%2Ffootball%2Fchampionship%2Fwest-ham-united-vs-sheffield-united-fc"
   }
  }
 }

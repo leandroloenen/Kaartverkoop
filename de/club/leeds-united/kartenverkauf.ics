@@ -8,60 +8,6 @@ X-WR-TIMEZONE:Europe/Amsterdam
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:leeds-2027-01-01-lid-0@footballticketscout.com
-DTSTAMP:20260101T000000Z
-DTSTART:20271207T130000Z
-DTEND:20271207T131500Z
-SUMMARY:Kartenverkauf Leeds United – Everton: Phase 1: My Leeds Priority 
- Mitglieder (first come\, first served)
-DESCRIPTION:Phase 1: My Leeds Priority Mitglieder (first come\, first serve
- d). Leeds United – Everton (Premier League\, Freitag 1 Januar 2027 um 21
- :00). https://footballticketscout.com/de/club/leeds-united/
-URL:https://footballticketscout.com/de/club/leeds-united/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Kartenverkauf Leeds United – Everton: Phase 1: My Leeds Prior
- ity Mitglieder (first come\, first served)
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:leeds-2027-01-01-lid-1@footballticketscout.com
-DTSTAMP:20260101T000000Z
-DTSTART:20271208T100000Z
-DTEND:20271208T101500Z
-SUMMARY:Kartenverkauf Leeds United – Everton: Phase 2: ballot opens for M
- itglieder who bought 11+ home games last season
-DESCRIPTION:Phase 2: ballot opens for Mitglieder who bought 11+ home games 
- last season. Leeds United – Everton (Premier League\, Freitag 1 Januar 2
- 027 um 21:00). https://footballticketscout.com/de/club/leeds-united/
-URL:https://footballticketscout.com/de/club/leeds-united/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Kartenverkauf Leeds United – Everton: Phase 2: ballot opens f
- or Mitglieder who bought 11+ home games last season
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:leeds-2027-01-01-lid-2@footballticketscout.com
-DTSTAMP:20260101T000000Z
-DTSTART:20271210T100000Z
-DTEND:20271210T101500Z
-SUMMARY:Kartenverkauf Leeds United – Everton: Phase 3: ballot opens for a
- ll Mitglieder
-DESCRIPTION:Phase 3: ballot opens for all Mitglieder. Leeds United – Ever
- ton (Premier League\, Freitag 1 Januar 2027 um 21:00). https://footballtic
- ketscout.com/de/club/leeds-united/
-URL:https://footballticketscout.com/de/club/leeds-united/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Kartenverkauf Leeds United – Everton: Phase 3: ballot opens f
- or all Mitglieder
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:leeds-2027-01-06-lid-0@footballticketscout.com
 DTSTAMP:20260101T000000Z
 DTSTART:20271214T130000Z
@@ -113,6 +59,60 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Kartenverkauf Leeds United – Manchester City: Phase 3: ballot
   opens for all Mitglieder
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:leeds-2027-01-25-lid-0@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270104T130000Z
+DTEND:20270104T131500Z
+SUMMARY:Kartenverkauf Leeds United – Chelsea: Phase 1: My Leeds Priority 
+ Mitglieder (first come\, first served)
+DESCRIPTION:Phase 1: My Leeds Priority Mitglieder (first come\, first serve
+ d). Leeds United – Chelsea (Premier League\, Montag 25 Januar 2027 um 21
+ :00). https://footballticketscout.com/de/club/leeds-united/
+URL:https://footballticketscout.com/de/club/leeds-united/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kartenverkauf Leeds United – Chelsea: Phase 1: My Leeds Prior
+ ity Mitglieder (first come\, first served)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:leeds-2027-01-25-lid-1@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270105T100000Z
+DTEND:20270105T101500Z
+SUMMARY:Kartenverkauf Leeds United – Chelsea: Phase 2: ballot opens for M
+ itglieder who bought 11+ home games last season
+DESCRIPTION:Phase 2: ballot opens for Mitglieder who bought 11+ home games 
+ last season. Leeds United – Chelsea (Premier League\, Montag 25 Januar 2
+ 027 um 21:00). https://footballticketscout.com/de/club/leeds-united/
+URL:https://footballticketscout.com/de/club/leeds-united/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kartenverkauf Leeds United – Chelsea: Phase 2: ballot opens f
+ or Mitglieder who bought 11+ home games last season
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:leeds-2027-01-25-lid-2@footballticketscout.com
+DTSTAMP:20260101T000000Z
+DTSTART:20270108T100000Z
+DTEND:20270108T101500Z
+SUMMARY:Kartenverkauf Leeds United – Chelsea: Phase 3: ballot opens for a
+ ll Mitglieder
+DESCRIPTION:Phase 3: ballot opens for all Mitglieder. Leeds United – Chel
+ sea (Premier League\, Montag 25 Januar 2027 um 21:00). https://footballtic
+ ketscout.com/de/club/leeds-united/
+URL:https://footballticketscout.com/de/club/leeds-united/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kartenverkauf Leeds United – Chelsea: Phase 3: ballot opens f
+ or all Mitglieder
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT

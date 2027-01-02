@@ -179,20 +179,20 @@ The Ticket Office, presented by Seat Geek, is open from 10am-4pm between Monday 
 
 RELATED TO THIS
 DERBY DEBRIEF: Sheffield United (H)
-5 hours ago
+3 days ago
 DERBY DEBRIEF
 HIGHLIGHTS: Derby County 2-2 Sheffield United
-5 hours ago
+3 days ago
 MATCH HIGHLIGHTS
 POST-MATCH: John Eustace - Sheffield United (H)
-6 hours ago
+3 days ago
 RAMSTV INTERVIEW
 POST-MATCH: Eiran Cashin - Sheffield United (H)
-6 hours ago
+3 days ago
 RAMSTV INTERVIEW
 REPORT: Derby County 2-2 Sheffield United
 4mins
-7 hours ago
+3 days ago
 MATCH REPORT
 Tue 29 December - 19:45
 -
@@ -209,38 +209,38 @@ GD
 PTS
 18
 Charlton Athletic
-24
--9
+25
+-11
 28
 19
-Watford
-24
--16
-22
+Burnley
+25
+-11
+23
 20
-Lincoln City
-24
--16
+Watford
+25
+-17
 22
 21
 Derby County
-24
+25
 -17
-21
 22
-Burnley
-24
--13
-20
+22
+Lincoln City
+25
+-19
+22
 23
 Bristol City
-24
--24
+25
+-25
 20
 24
 Preston North End
-24
--10
+25
+-16
 19
 VIEW FULL TABLE
 ARTICLES LIKE THIS
@@ -252,106 +252,106 @@ Tickets
 Share this article
 WATCH MORE
  FREE
+ 11:02
+DERBY DEBRIEF
+DERBY DEBRIEF: BLACKBURN ROVERS (H)
+1 hour ago
+11:02
+ FREE
+ 11:43
+MATCH HIGHLIGHTS
+HIGHLIGHTS: DERBY COUNTY 1-1 BLACKBURN ROVERS
+1 hour ago
+11:43
+ FREE
+ 02:50
+RAMSTV INTERVIEW
+POST-MATCH: JOHN EUSTACE - BLACKBURN ROVERS (H)
+8 hours ago
+02:50
+ FREE
+ 02:40
+RAMSTV INTERVIEW
+POST-MATCH: JACOB WIDELL ZETTERSTRÖM - BLACKBURN ROVERS (H)
+8 hours ago
+02:40
+ FREE
+ 05:01
+RAMSTV INTERVIEW
+PRE-MATCH: LARS-JØRGEN SALVESEN - BLACKBURN ROVERS (H)
+1 day ago
+05:01
+ FREE
  12:20
 DERBY DEBRIEF
 DERBY DEBRIEF: SHEFFIELD UNITED (H)
-5 hours ago
+3 days ago
 12:20
  FREE
  11:43
 MATCH HIGHLIGHTS
 HIGHLIGHTS: DERBY COUNTY 2-2 SHEFFIELD UNITED
-5 hours ago
+3 days ago
 11:43
  FREE
  02:39
 RAMSTV INTERVIEW
 POST-MATCH: JOHN EUSTACE - SHEFFIELD UNITED (H)
-6 hours ago
+3 days ago
 02:39
  FREE
  03:41
 RAMSTV INTERVIEW
 POST-MATCH: EIRAN CASHIN - SHEFFIELD UNITED (H)
-6 hours ago
+3 days ago
 03:41
  FREE
  04:18
 RAMSTV INTERVIEW
 PRE-MATCH: JOHN EUSTACE - SHEFFIELD UNITED (H)
-1 day ago
+4 days ago
 04:18
- FREE
- 14:48
-DERBY DEBRIEF
-DERBY DEBRIEF: PRESTON NORTH END (A)
-3 days ago
-14:48
- FREE
- 11:55
-MATCH HIGHLIGHTS
-HIGHLIGHTS: PRESTON NORTH END 1-1 DERBY COUNTY
-3 days ago
-11:55
- FREE
- 03:16
-RAMSTV INTERVIEW
-POST-MATCH: JOHN EUSTACE - PRESTON NORTH END (A)
-3 days ago
-03:16
- FREE
- 02:45
-RAMSTV INTERVIEW
-POST-MATCH: SHANE DUFFY - PRESTON NORTH END (A)
-3 days ago
-02:45
- FREE
- 06:02
-RAMSTV INTERVIEW
-PRE-MATCH: SAM SZMODICS - PRESTON NORTH END (A)
-5 days ago
-06:02
 READ MORE
 MATCH REPORT
+REPORT: DERBY COUNTY 1-1 BLACKBURN ROVERS
+8 hours ago
+4mins
+TEAM NEWS
+TEAM NEWS: DERBY COUNTY VS BLACKBURN ROVERS
+11 hours ago
+1min
+SUPPORTER INFORMATION
+FANS' GUIDE: BLACKBURN ROVERS (H)
+1 day ago
+2mins
+AWAY TICKETS
+TICKETS: STOKE CITY (A)
+2 days ago
+4mins
+HOME TICKETS
+TICKETS: BLACKBURN ROVERS (H)
+2 days ago
+2mins
+MATCH REPORT
 REPORT: DERBY COUNTY 2-2 SHEFFIELD UNITED
-7 hours ago
+3 days ago
 4mins
 TEAM NEWS
 TEAM NEWS: DERBY COUNTY VS SHEFFIELD UNITED
-10 hours ago
+3 days ago
 1min
 MATCHDAY LIVE
 RAMSTV LIVE: SHEFFIELD UNITED (H)
-14 hours ago
+3 days ago
 2mins
 SUPPORTER INFORMATION
 FANS' GUIDE: SHEFFIELD UNITED (H)
-1 day ago
+4 days ago
 2mins
 MATCH REPORT
 REPORT: PRESTON NORTH END 1-1 DERBY COUNTY
-3 days ago
+6 days ago
 5mins
-TEAM NEWS
-TEAM NEWS: PRESTON NORTH END VS DERBY COUNTY
-3 days ago
-1min
-ACADEMY NEWS
-ACADEMY: BANKS COMPLETES CHASETOWN LOAN MOVE
-5 days ago
-1min
-REST IN PEACE
-REST IN PEACE: RUSSELL HOULT (1972-2026)
-6 days ago
-1min
-MATCHDAY LIVE
-RAMSTV LIVE: PRESTON NORTH END (A)
-6 days ago
-2mins
-AWAY TICKETS
-TICKETS: NORWICH CITY FA CUP (A)
-6 days ago
-3mins
 
 Don't miss a thing! Register for a Rams account today.
 
@@ -361,7 +361,7 @@ OFFICIAL PARTNERS
 
 DOWNLOAD THE OFFICIAL DERBY COUNTY APP
 
-©2026 Derby County Football Club
+©2027 Derby County Football Club
 News
 Tickets
 Fixtures and Results
@@ -376,11 +376,11 @@ This website uses cookies to ensure you get the best experience on our website. 
 hoofdpagina: 200 https://www.dcfc.co.uk/news/2026/12/tickets-sheffield-united-h-202627 server=cloudflare cf-ray=ja inhoud=text/html; charset=utf-8
 eindadres: https://www.dcfc.co.uk/news/2026/12/tickets-sheffield-united-h-202627
 titel: TICKETS: Sheffield United (H) - Blog - Derby County
-lengte html: 154705 tekens; frames: 2
+lengte html: 154668 tekens; frames: 2
 xhr/fetch: 200 GET https://settings.luckyorange.net/?u=https%3A%2F%2Fwww.dcfc.co.uk%2Fnews%2F2026%2F12%2Ftickets-sheffield-united-h-202627&s=188864 (application/json)
+xhr/fetch: 204 POST https://www.google-analytics.com/g/collect?v=2&tid=G-Y4P7QQLGM2&gtm=45je6cg1v9103822968za20ozb9104303114zd9104303114xf1&_p=1798893989456&gcd (text/plain)
+xhr/fetch: 204 POST https://www.google-analytics.com/g/collect?v=2&tid=G-K2ECMCJBFQ&gtm=45je6cg1v894627690za208zb9104303114zd9104303114xf1&_p=1798893989456&gcd= (text/plain)
 xhr/fetch: 200 GET https://www.dcfc.co.uk/api/render?actions%5B0%5D%5Bmethod%5D=account-bar&actions%5B0%5D%5Bcallback%5D=renderAccountBar&actions%5B0%5D%5Bguid (application/json)
-xhr/fetch: 204 POST https://www.google-analytics.com/g/collect?v=2&tid=G-K2ECMCJBFQ&gtm=45je6cg1v894627690za208zb9104303114zd9104303114xf1&_p=1798622333562&gcd= (text/plain)
-xhr/fetch: 204 POST https://www.google-analytics.com/g/collect?v=2&tid=G-Y4P7QQLGM2&gtm=45je6cg1v9103822968za20ozb9104303114zd9104303114xf1&_p=1798622333562&gcd (text/plain)
-xhr/fetch: 204 POST https://www.google-analytics.com/g/collect?v=2&tid=G-SQ24F7Q7YW&gtm=45je6cg1v889735285za200zb9104303114zd9104303114xf1&_p=1798622333562&gcd= (text/plain)
+xhr/fetch: 204 POST https://www.google-analytics.com/g/collect?v=2&tid=G-SQ24F7Q7YW&gtm=45je6cg1v889735285za200zb9104303114zd9104303114xf1&_p=1798893989456&gcd= (text/plain)
 mislukt: https://piroga.dcfc.co.uk/media/get/Match%20pricing%20B-2.jpg -> net::ERR_BLOCKED_BY_ORB
 begin html: <!DOCTYPE html><html lang="en" xmlns:esro="https://tickets.dcfc.co.uk/"><head><meta charset="utf-8"><meta http-equiv="X-UA-Compatible" content="IE=Edge"><title>                     TICKETS: Sheffield United (H) - Blog          - Derby County     </title><meta name="author" content=""><meta name="description" content="Ticket information has been confirmed for Derby County’s Sky Bet Championship fixture against Sheffield United at Pride Park Stadium."><meta name="viewport" content="width=device-wi

@@ -8,58 +8,6 @@ X-WR-TIMEZONE:Europe/Amsterdam
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:swansea-2027-01-01-lid-0@footballticketscout.com
-DTSTAMP:20260101T000000Z
-DTSTART:20271201T100000Z
-DTEND:20271201T101500Z
-SUMMARY:Ticket sale Swansea City – Charlton Athletic: Members (Jack Army+
- \, Jack Army en International)
-DESCRIPTION:Members (Jack Army+\, Jack Army en International). Swansea City
-  – Charlton Athletic (Championship\, Friday 1 January 2027 at 16:00). ht
- tps://footballticketscout.com/en/club/swansea-city/
-URL:https://footballticketscout.com/en/club/swansea-city/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Ticket sale Swansea City – Charlton Athletic: Members (Jack A
- rmy+\, Jack Army en International)
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:swansea-2027-01-01-seizoen-1@footballticketscout.com
-DTSTAMP:20260101T000000Z
-DTSTART:20271204T100000Z
-DTEND:20271204T101500Z
-SUMMARY:Ticket sale Swansea City – Charlton Athletic: Season ticket holde
- rs (extra tickets)
-DESCRIPTION:Season ticket holders (extra tickets). Swansea City – Charlto
- n Athletic (Championship\, Friday 1 January 2027 at 16:00). https://footba
- llticketscout.com/en/club/swansea-city/
-URL:https://footballticketscout.com/en/club/swansea-city/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Ticket sale Swansea City – Charlton Athletic: Season ticket h
- olders (extra tickets)
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:swansea-2027-01-01-vrij-2@footballticketscout.com
-DTSTAMP:20260101T000000Z
-DTSTART:20271208T100000Z
-DTEND:20271208T101500Z
-SUMMARY:Ticket sale Swansea City – Charlton Athletic: General sale
-DESCRIPTION:General sale. Swansea City – Charlton Athletic (Championship\
- , Friday 1 January 2027 at 16:00). https://footballticketscout.com/en/club
- /swansea-city/
-URL:https://footballticketscout.com/en/club/swansea-city/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Ticket sale Swansea City – Charlton Athletic: General sale
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:swansea-2027-01-27-seizoen-0@footballticketscout.com
 DTSTAMP:20260101T000000Z
 DTSTART:20270105T100000Z

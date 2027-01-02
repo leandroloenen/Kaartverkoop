@@ -6199,6 +6199,31 @@
 ],
 "tegen": "Manchester City"
 },
+"leeds|2027-01-25|Chelsea": {
+"aftrap": "2027-01-25T21:00",
+"club": "leeds",
+"comp": "Premier League",
+"eerst_gezien": "2027-01-02",
+"eerst_nu": null,
+"fases": [
+[
+"lid",
+"2027-01-04T14:00",
+"Fase 1: My Leeds Priority-leden (wie het eerst komt, het eerst)"
+],
+[
+"lid",
+"2027-01-05T11:00",
+"Fase 2: loting opent voor leden die vorig seizoen 11+ thuiswedstrijden kochten"
+],
+[
+"lid",
+"2027-01-08T11:00",
+"Fase 3: loting opent voor alle leden"
+]
+],
+"tegen": "Chelsea"
+},
 "leeds|2027-12-05|Ipswich Town": {
 "aftrap": "2027-12-05T16:00",
 "club": "leeds",
@@ -8667,7 +8692,13 @@
 "comp": "Serie A",
 "eerst_gezien": "2026-12-03",
 "eerst_nu": "2026-12-01",
-"fases": [],
+"fases": [
+[
+"vrij",
+"2027-01-02T13:00",
+"Vrije verkoop"
+]
+],
 "tegen": "Frosinone"
 },
 "roma|2027-01-09|AC Milan": {

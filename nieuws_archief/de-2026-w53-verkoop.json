@@ -686,5 +686,20 @@
    "Ohne Mitgliedschaft erhältlich (freier Verkauf).",
    "Gespielt im Estádio José Alvalade (Lissabon)."
   ]
+ },
+ {
+  "k": "roma",
+  "naam": "AS Roma",
+  "tegen": "Frosinone",
+  "comp": "Serie A",
+  "aftrap": "2027-01-02T18:00",
+  "stadion": "Stadio Olimpico",
+  "stad": "Rom",
+  "moment": "2027-01-02T13:00",
+  "label": "Freier Verkauf",
+  "waarom": [
+   "Ohne Mitgliedschaft erhältlich (freier Verkauf).",
+   "Gespielt im Stadio Olimpico (Rom)."
+  ]
  }
 ]
